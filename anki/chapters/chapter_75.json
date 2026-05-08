@@ -1,0 +1,149 @@
+{
+  "chapter_id": 75,
+  "title_cz": "Telefon a zprávy",
+  "title_sk": "Telefón a správy",
+  "title_th": "โทรศัพท์และข้อความ",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "กู้ง",
+      "cz": "kreveta",
+      "sk": "kreveta",
+      "czph": "kung"
+    },
+    {
+      "th": "ปู",
+      "cz": "krab",
+      "sk": "krab",
+      "czph": "pú"
+    },
+    {
+      "th": "ไข่",
+      "cz": "vejce",
+      "sk": "vajcia",
+      "czph": "khaj"
+    },
+    {
+      "th": "อาหารกรแปอง",
+      "cz": "konzerva",
+      "sk": "konzerva",
+      "czph": "áhán krapong"
+    },
+    {
+      "th": "เครึ่องปรุงรส",
+      "cz": "koření",
+      "sk": "koření",
+      "czph": "khrúang prung rot"
+    },
+    {
+      "th": "นํ้าสลัด",
+      "cz": "dresing",
+      "sk": "dresing",
+      "czph": "nám salat"
+    },
+    {
+      "th": "นํ้าปลา",
+      "cz": "rybí omáčka",
+      "sk": "rybia omáčka",
+      "czph": "nám plá"
+    },
+    {
+      "th": "ซีอิ๊ว",
+      "cz": "sojová omáčka",
+      "sk": "sójová omáčka",
+      "czph": "sí íju"
+    },
+    {
+      "th": "นํ้าตาล",
+      "cz": "cukr",
+      "sk": "cukor",
+      "czph": "nám tán"
+    },
+    {
+      "th": "เกลือ",
+      "cz": "sůl",
+      "sk": "sůl",
+      "czph": "klúa"
+    },
+    {
+      "th": "พริกไทย",
+      "cz": "pepř",
+      "sk": "čierne korenie",
+      "czph": "phryk thaj"
+    },
+    {
+      "th": "ซอสมะเขือเทศ",
+      "cz": "kečup",
+      "sk": "kečup",
+      "czph": "sót makchuathét"
+    },
+    {
+      "th": "ซอส",
+      "cz": "omáčka",
+      "sk": "omáčka",
+      "czph": "sót"
+    },
+    {
+      "th": "มายองเนส",
+      "cz": "majonéza",
+      "sk": "majonéza",
+      "czph": "májóngnét"
+    },
+    {
+      "th": "น ๋ามัน",
+      "cz": "olej",
+      "sk": "olej",
+      "czph": "nám man"
+    },
+    {
+      "th": "ใบเสร็จรับเงิน",
+      "cz": "účet, stvrzenka",
+      "sk": "účet, stvrzenka",
+      "czph": "baj set rap ngen"
+    },
+    {
+      "th": "บิล",
+      "cz": "účet, stvrzenka",
+      "sk": "účet, stvrzenka",
+      "czph": "bin"
+    },
+    {
+      "th": "ลดราคา",
+      "cz": "sleva",
+      "sk": "zľava",
+      "czph": "lot rákhá"
+    },
+    {
+      "th": "สินค้าราคาพเิ ศษ",
+      "cz": "speciální nabídka",
+      "sk": "špeciálna ponuka",
+      "czph": "sinkhá rákhá physét"
+    },
+    {
+      "th": "โรงละคร",
+      "cz": "divadlo",
+      "sk": "divadlo",
+      "czph": "róng lakhón"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันจะโทรหาคุณพรุ่งนี้ค่ะ",
+      "cz": "Zítra ti zavolám.",
+      "sk": "Zajtra ti zavolám.",
+      "czph": "čan dža thón há khun phrung ný kha"
+    },
+    {
+      "th": "สัญญาณไม่ดีเลยครับ",
+      "cz": "Signál je špatný.",
+      "sk": "Signál je zlý.",
+      "czph": "san ján maj dý loéj khrap"
+    },
+    {
+      "th": "ส่งข้อความมานะ",
+      "cz": "Pošli mi zprávu.",
+      "sk": "Pošli mi správu.",
+      "czph": "song khó khuaám má na"
+    }
+  ]
+}

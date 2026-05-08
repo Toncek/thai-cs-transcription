@@ -1,0 +1,149 @@
+{
+  "chapter_id": 74,
+  "title_cz": "Mimořádné události",
+  "title_sk": "Mimoriadne udalosti",
+  "title_th": "เหตุฉุกเฉิน",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "รถเข็น",
+      "cz": "vozík (nákupní)",
+      "sk": "vozík (nákupný)",
+      "czph": "rot khen"
+    },
+    {
+      "th": "คุ้กกี้",
+      "cz": "pečivo",
+      "sk": "pečivo",
+      "czph": "khuk ký"
+    },
+    {
+      "th": "เค้ก",
+      "cz": "moučník",
+      "sk": "múčník",
+      "czph": "khék"
+    },
+    {
+      "th": "ขนมปังกรอบ",
+      "cz": "sušenky",
+      "sk": "sušienky",
+      "czph": "khanom pang króp"
+    },
+    {
+      "th": "แฮม",
+      "cz": "šunka",
+      "sk": "šunka",
+      "czph": "hém"
+    },
+    {
+      "th": "เบคอน",
+      "cz": "slanina",
+      "sk": "slanina",
+      "czph": "békhón"
+    },
+    {
+      "th": "ไส้กรอก",
+      "cz": "klobása",
+      "sk": "klobása",
+      "czph": "sajkrók"
+    },
+    {
+      "th": "แยม",
+      "cz": "marmeláda",
+      "sk": "marmeláda",
+      "czph": "jém"
+    },
+    {
+      "th": "เนย",
+      "cz": "máslo",
+      "sk": "maslo",
+      "czph": "néj"
+    },
+    {
+      "th": "เนยแข็ง",
+      "cz": "sýr",
+      "sk": "syr",
+      "czph": "néj khéng"
+    },
+    {
+      "th": "นม",
+      "cz": "mléko",
+      "sk": "mlieko",
+      "czph": "nom"
+    },
+    {
+      "th": "ไอศกรีม",
+      "cz": "zmrzlina",
+      "sk": "zmrzlina",
+      "czph": "ajskrým"
+    },
+    {
+      "th": "โยเกิร์ต",
+      "cz": "jogurt",
+      "sk": "jogurt",
+      "czph": "jókét"
+    },
+    {
+      "th": "เต้าหู้",
+      "cz": "bean curd (?)",
+      "sk": "bean curd (?)",
+      "czph": "táu hú"
+    },
+    {
+      "th": "เนึ้อ",
+      "cz": "maso",
+      "sk": "mäso",
+      "czph": "núa"
+    },
+    {
+      "th": "เนึ้อวัว",
+      "cz": "hovězí maso",
+      "sk": "hovädzie mäso",
+      "czph": "núa vua"
+    },
+    {
+      "th": "เนึ้อหมู",
+      "cz": "vepřové maso",
+      "sk": "bravčové mäso",
+      "czph": "núa mú"
+    },
+    {
+      "th": "เนึ้อไก่",
+      "cz": "slepičí maso",
+      "sk": "sliepčie mäso",
+      "czph": "núa kaj"
+    },
+    {
+      "th": "หอย",
+      "cz": "ústřice",
+      "sk": "ústřice",
+      "czph": "hój"
+    },
+    {
+      "th": "ปลา",
+      "cz": "ryba",
+      "sk": "ryba",
+      "czph": "plá"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ช่วยด้วยค่ะ",
+      "cz": "Pomoc!",
+      "sk": "Pomoc!",
+      "czph": "čuaj dúaj kha"
+    },
+    {
+      "th": "เรียกรถพยาบาลด่วนครับ",
+      "cz": "Zavolejte sanitku, rychle!",
+      "sk": "Zavolajte sanitku, rýchlo!",
+      "czph": "riak rot phajá bán duan khrap"
+    },
+    {
+      "th": "โทรแจ้งตำรวจเลยครับ",
+      "cz": "Zavolejte policii.",
+      "sk": "Zavolajte políciu.",
+      "czph": "thón džéng tam ruat loéj khrap"
+    }
+  ]
+}

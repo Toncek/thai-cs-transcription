@@ -1,0 +1,149 @@
+{
+  "chapter_id": 45,
+  "title_cz": "Roční období a kalendář",
+  "title_sk": "Ročné obdobia a kalendár",
+  "title_th": "ฤดูกาลและปฏิทิน",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "วันจันทร์",
+      "cz": "pondělí",
+      "sk": "pondelok",
+      "czph": "van džan"
+    },
+    {
+      "th": "วันอังคาร",
+      "cz": "úterý",
+      "sk": "utorok",
+      "czph": "van anghán"
+    },
+    {
+      "th": "วันพุธ",
+      "cz": "středa",
+      "sk": "streda",
+      "czph": "van phut"
+    },
+    {
+      "th": "วันพฦหัสบดี",
+      "cz": "čtvrtek",
+      "sk": "čtvrtek",
+      "czph": "van pharuhat sabodý"
+    },
+    {
+      "th": "วันศุกร์",
+      "cz": "pátek",
+      "sk": "piatok",
+      "czph": "van suk"
+    },
+    {
+      "th": "วันสาร์",
+      "cz": "sobota",
+      "sk": "sobota",
+      "czph": "van sao"
+    },
+    {
+      "th": "ราศี",
+      "cz": "zvěrokruh",
+      "sk": "zverokruh",
+      "czph": "rásí"
+    },
+    {
+      "th": "12 นักษตร",
+      "cz": "jména v 12-ti letém cyklu",
+      "sk": "mená v 12-ročnom cykle",
+      "czph": "sip sóng naksat"
+    },
+    {
+      "th": "ปฺชวด",
+      "cz": "rok krysy",
+      "sk": "rok potkana",
+      "czph": "pí čuat"
+    },
+    {
+      "th": "ปฺฉลู",
+      "cz": "rok krávy",
+      "sk": "rok kravy",
+      "czph": "pí čalú"
+    },
+    {
+      "th": "ปฺฃาล",
+      "cz": "rok tygra",
+      "sk": "rok tigra",
+      "czph": "pí khán"
+    },
+    {
+      "th": "ปฺเถาะ",
+      "cz": "rok králíka",
+      "sk": "rok králika",
+      "czph": "pí tho"
+    },
+    {
+      "th": "ปฺมะโรง",
+      "cz": "rok draka",
+      "sk": "rok draka",
+      "czph": "pí maróng"
+    },
+    {
+      "th": "ปฺมะเส็ง",
+      "cz": "rok hada",
+      "sk": "rok hada",
+      "czph": "pí maseng"
+    },
+    {
+      "th": "ปฺมะมีย",
+      "cz": "rok koně",
+      "sk": "rok koňa",
+      "czph": "pí mamíja"
+    },
+    {
+      "th": "ปฺมะแม",
+      "cz": "rok kozy",
+      "sk": "rok kozy",
+      "czph": "pí mamaé"
+    },
+    {
+      "th": "ปฺวอก",
+      "cz": "rok opice",
+      "sk": "rok opice",
+      "czph": "pí vók"
+    },
+    {
+      "th": "ปฺระกา",
+      "cz": "rok kohouta",
+      "sk": "rok kohúta",
+      "czph": "pí raká"
+    },
+    {
+      "th": "ปฺจอ",
+      "cz": "rok psa",
+      "sk": "rok psa",
+      "czph": "pí džó"
+    },
+    {
+      "th": "ปฺกุน",
+      "cz": "rok prasete",
+      "sk": "rok prasete",
+      "czph": "pí kun"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันเกิดเดือนมกราคมค่ะ",
+      "cz": "Narodila jsem se v lednu.",
+      "sk": "Narodila som sa v januári.",
+      "czph": "čan köt dúan mok rá khom kha"
+    },
+    {
+      "th": "วันนี้เป็นวันจันทร์ครับ",
+      "cz": "Dnes je pondělí.",
+      "sk": "Dnes je pondelok.",
+      "czph": "van ný pen van džantha khrap"
+    },
+    {
+      "th": "ฤดูหนาวอากาศเย็นสบายครับ",
+      "cz": "V zimě je příjemně chladno.",
+      "sk": "V zime je príjemne chladno.",
+      "czph": "ridú náu á kát jen sabáj khrap"
+    }
+  ]
+}

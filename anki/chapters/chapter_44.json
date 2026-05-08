@@ -1,0 +1,149 @@
+{
+  "chapter_id": 44,
+  "title_cz": "Svátky a oslavy",
+  "title_sk": "Sviatky a oslavy",
+  "title_th": "วันหยุดและการเฉลิมฉลอง",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "วันหยุด",
+      "cz": "svátek, pracovní volno",
+      "sk": "sviatok, voľno",
+      "czph": "van jut"
+    },
+    {
+      "th": "วันขึ้นปฺใหม่",
+      "cz": "Nový rok",
+      "sk": "Nový rok",
+      "czph": "van khun pí máj"
+    },
+    {
+      "th": "วันมาฆบูชา",
+      "cz": "všichni svatí",
+      "sk": "všichni svatí",
+      "czph": "van má khabúčá"
+    },
+    {
+      "th": "วันจักรี",
+      "cz": "den dynastie Džakrý",
+      "sk": "deň dynastie Džakrý",
+      "czph": "van džakrí"
+    },
+    {
+      "th": "วันครอบครัว",
+      "cz": "den rodiny",
+      "sk": "deň rodiny",
+      "czph": "van khróp khrúa"
+    },
+    {
+      "th": "วันแรงงาน",
+      "cz": "svátek práce",
+      "sk": "sviatok práce",
+      "czph": "van réng ngán"
+    },
+    {
+      "th": "วันฉัตรมงคล",
+      "cz": "den korunovace",
+      "sk": "deň korunovácie",
+      "czph": "van čat mong khon"
+    },
+    {
+      "th": "วันวิสาขบูชา",
+      "cz": "narození, osvícení a",
+      "sk": "narození, osvícení a",
+      "czph": "van visák kha búčá"
+    },
+    {
+      "th": "วนั เฉลิมพระราชินิ",
+      "cz": "narozeniny královny",
+      "sk": "narozeniny královny",
+      "czph": "van čaloém phra rá činý"
+    },
+    {
+      "th": "วันแม่",
+      "cz": "den matky (královna)",
+      "sk": "deň matky (kráľovná)",
+      "czph": "van maé"
+    },
+    {
+      "th": "วันปูยะมหาราช",
+      "cz": "(výročí úmrtí krále",
+      "sk": "(výročí úmrtí krále",
+      "czph": "van pijamahárát"
+    },
+    {
+      "th": "วันเฉลิมพระเจ้าอยู่ทัว",
+      "cz": "narozeniny krále",
+      "sk": "narodeniny kráľa",
+      "czph": "van čaloém phradžau jú húa"
+    },
+    {
+      "th": "วันพ่อ",
+      "cz": "den otce (krále)",
+      "sk": "deň otca (kráľa)",
+      "czph": "van phó"
+    },
+    {
+      "th": "วันรัฐธรรมนูญ",
+      "cz": "den ústavy",
+      "sk": "deň ústavy",
+      "czph": "van rat thatham manún"
+    },
+    {
+      "th": "วันสิ้นปฺ",
+      "cz": "konec roku (silvestr)",
+      "sk": "konec roku (silvestr)",
+      "czph": "van sin pí"
+    },
+    {
+      "th": "เดือนกันยายน",
+      "cz": "září",
+      "sk": "september",
+      "czph": "dúan kanjájon"
+    },
+    {
+      "th": "เดือนตุลาคม",
+      "cz": "říjen",
+      "sk": "október",
+      "czph": "dúan tulákhom"
+    },
+    {
+      "th": "เดือนพฦศจิกายน",
+      "cz": "listopad",
+      "sk": "november",
+      "czph": "dúan phrutsadžikájon"
+    },
+    {
+      "th": "เดือนธันวาคม",
+      "cz": "prosinec",
+      "sk": "december",
+      "czph": "dúan thanvákhom"
+    },
+    {
+      "th": "วันอาทิตย์",
+      "cz": "neděle",
+      "sk": "nedeľa",
+      "czph": "van áthyt"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "สุขสันต์วันเกิดครับ",
+      "cz": "Všechno nejlepší k narozeninám.",
+      "sk": "Všetko najlepšie k narodeninám.",
+      "czph": "suk san van köt khrap"
+    },
+    {
+      "th": "ปีใหม่คุณจะไปไหนคะ",
+      "cz": "Kam jedete na Nový rok?",
+      "sk": "Kam idete na Nový rok?",
+      "czph": "pí maj khun dža paj haj na kha"
+    },
+    {
+      "th": "ขอให้มีความสุขมากๆ ครับ",
+      "cz": "Přeji ti hodně štěstí.",
+      "sk": "Prajem ti veľa šťastia.",
+      "czph": "khó haj mí khuaám suk mák mák khrap"
+    }
+  ]
+}

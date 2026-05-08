@@ -1,0 +1,149 @@
+{
+  "chapter_id": 30,
+  "title_cz": "Technologie",
+  "title_sk": "Technológie",
+  "title_th": "เทคโนโลยี",
+  "level": "mírně pokročilý",
+  "words": [
+    {
+      "th": "ทุกข์",
+      "cz": "nešťastný",
+      "sk": "nešťastný",
+      "czph": "thuk"
+    },
+    {
+      "th": "หึงหวง",
+      "cz": "žárlivý",
+      "sk": "žiarlivý",
+      "czph": "hung húang"
+    },
+    {
+      "th": "เจ้าชู้",
+      "cz": "nevěrný, záletník",
+      "sk": "neverný, zrádca",
+      "czph": "džau čú"
+    },
+    {
+      "th": "โบราณ",
+      "cz": "tradiční, starobylý",
+      "sk": "tradičný, starobylý",
+      "czph": "bó rán"
+    },
+    {
+      "th": "สมัย",
+      "cz": "moderní",
+      "sk": "moderný",
+      "czph": "sa maj"
+    },
+    {
+      "th": "คม",
+      "cz": "ostrý",
+      "sk": "ostrý",
+      "czph": "khom"
+    },
+    {
+      "th": "ทื่อ",
+      "cz": "tupý",
+      "sk": "tupý",
+      "czph": "thú"
+    },
+    {
+      "th": "ฉลาด",
+      "cz": "chytrý",
+      "sk": "chytrý",
+      "czph": "čalád"
+    },
+    {
+      "th": "โง่เง่า",
+      "cz": "hloupý",
+      "sk": "hlúpy",
+      "czph": "ngó ngau"
+    },
+    {
+      "th": "บ้า",
+      "cz": "bláznivý",
+      "sk": "bláznivý",
+      "czph": "bá"
+    },
+    {
+      "th": "รวย",
+      "cz": "bohatý",
+      "sk": "bohatý",
+      "czph": "rúaj"
+    },
+    {
+      "th": "คนจน",
+      "cz": "chudý",
+      "sk": "chudý",
+      "czph": "khon džon"
+    },
+    {
+      "th": "สันธาน, บุพบท",
+      "cz": "spojky,předložky",
+      "sk": "spojky,predložky",
+      "czph": "san thán, bup bot"
+    },
+    {
+      "th": "และ",
+      "cz": "a",
+      "sk": "a",
+      "czph": "le"
+    },
+    {
+      "th": "กับ",
+      "cz": "s",
+      "sk": "s",
+      "czph": "kap"
+    },
+    {
+      "th": "แต่",
+      "cz": "ale",
+      "sk": "ale",
+      "czph": "té"
+    },
+    {
+      "th": "หรือ",
+      "cz": "nebo",
+      "sk": "alebo",
+      "czph": "rú"
+    },
+    {
+      "th": "ว่า",
+      "cz": "že",
+      "sk": "že",
+      "czph": "vá"
+    },
+    {
+      "th": "โดยไม่",
+      "cz": "bez",
+      "sk": "bez",
+      "czph": "dój maj"
+    },
+    {
+      "th": "เว้น",
+      "cz": "kromě",
+      "sk": "okrem",
+      "czph": "vén"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "โทรศัพท์ของฉันแบตหมดค่ะ",
+      "cz": "Mému telefonu došla baterie.",
+      "sk": "Môjmu telefónu došla batéria.",
+      "czph": "thón sap khóng čan bét mot kha"
+    },
+    {
+      "th": "คอมพิวเตอร์เสียครับ",
+      "cz": "Počítač je rozbitý.",
+      "sk": "Počítač je pokazený.",
+      "czph": "khóm phiu téó sia khrap"
+    },
+    {
+      "th": "รหัสผ่านคืออะไรครับ",
+      "cz": "Jaké je heslo?",
+      "sk": "Aké je heslo?",
+      "czph": "rahat phán khü a raj khrap"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "chapter_id": 31,
+  "title_cz": "Internet a média",
+  "title_sk": "Internet a médiá",
+  "title_th": "อินเทอร์เน็ตและสื่อ",
+  "level": "mírně pokročilý",
+  "words": [
+    {
+      "th": "เว้นแต่",
+      "cz": "kromě",
+      "sk": "okrem",
+      "czph": "vén té"
+    },
+    {
+      "th": "ยกเว้น",
+      "cz": "kromě",
+      "sk": "okrem",
+      "czph": "jok vén"
+    },
+    {
+      "th": "จาก",
+      "cz": "z (odkud)",
+      "sk": "z (odkiaľ)",
+      "czph": "džák"
+    },
+    {
+      "th": "ใน",
+      "cz": "v (uvnitř)",
+      "sk": "v (vnútri)",
+      "czph": "naj"
+    },
+    {
+      "th": "ภายใน",
+      "cz": "v",
+      "sk": "v",
+      "czph": "pháj naj"
+    },
+    {
+      "th": "บน",
+      "cz": "na",
+      "sk": "na",
+      "czph": "bon"
+    },
+    {
+      "th": "ใต้",
+      "cz": "pod",
+      "sk": "pod",
+      "czph": "táj"
+    },
+    {
+      "th": "ที",
+      "cz": "do (místně)",
+      "sk": "do (miestne)",
+      "czph": "thý"
+    },
+    {
+      "th": "ทิศ",
+      "cz": "k (směrem k …)",
+      "sk": "k (smerom k …)",
+      "czph": "thyt"
+    },
+    {
+      "th": "ตาม",
+      "cz": "podél, po",
+      "sk": "popri, po",
+      "czph": "thám"
+    },
+    {
+      "th": "ทาง",
+      "cz": "čím, s čím, přes, skrz",
+      "sk": "čím, s čím, cez, skrz",
+      "czph": "tháng"
+    },
+    {
+      "th": "ด้วย",
+      "cz": "čím (pomocí čeho)",
+      "sk": "čím (pomocou čoho)",
+      "czph": "dúaj"
+    },
+    {
+      "th": "ทําด้วย",
+      "cz": "vyrobeno z čeho",
+      "sk": "vyrobeno z čeho",
+      "czph": "tham dúaj"
+    },
+    {
+      "th": "เพือ",
+      "cz": "aby, proto aby",
+      "sk": "aby, preto aby",
+      "czph": "phúa"
+    },
+    {
+      "th": "ให",
+      "cz": "aby, proto aby",
+      "sk": "aby, preto aby",
+      "czph": "haj"
+    },
+    {
+      "th": "เพือว่า",
+      "cz": "aby, proto aby",
+      "sk": "aby, preto aby",
+      "czph": "phúa vá"
+    },
+    {
+      "th": "เพือให",
+      "cz": "aby, proto aby",
+      "sk": "aby, preto aby",
+      "czph": "phúa haj"
+    },
+    {
+      "th": "เพราะ",
+      "cz": "proto",
+      "sk": "preto",
+      "czph": "phro"
+    },
+    {
+      "th": "เพราะฉะนั้น",
+      "cz": "proto",
+      "sk": "preto",
+      "czph": "phro ča nan"
+    },
+    {
+      "th": "เพราะว่า",
+      "cz": "protože",
+      "sk": "pretože",
+      "czph": "phro vá"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "มีอินเทอร์เน็ตไหมครับ",
+      "cz": "Máte tu internet?",
+      "sk": "Máte tu internet?",
+      "czph": "mí in théó net maj khrap"
+    },
+    {
+      "th": "ฉันชอบดูข่าวตอนเช้าค่ะ",
+      "cz": "Ráda sleduji ranní zprávy.",
+      "sk": "Rada sledujem ranné správy.",
+      "czph": "čan čóp dú kháu tón čao kha"
+    },
+    {
+      "th": "ส่งอีเมลมาให้ฉันนะ",
+      "cz": "Pošli mi email.",
+      "sk": "Pošli mi email.",
+      "czph": "song í mén má haj čan na"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "chapter_id": 79,
+  "title_cz": "Konverzační praxe",
+  "title_sk": "Konverzačná prax",
+  "title_th": "ฝึกสนทนา",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "ที่สนามบิน",
+      "cz": "na letišti",
+      "sk": "na letisku",
+      "czph": "thý sanám bin"
+    },
+    {
+      "th": "ออกเดินทาง",
+      "cz": "odlet",
+      "sk": "odlet",
+      "czph": "ók dént háng"
+    },
+    {
+      "th": "ถึง",
+      "cz": "přílet",
+      "sk": "přílet",
+      "czph": "thúng"
+    },
+    {
+      "th": "รับผู้โดยสาร",
+      "cz": "čekat na přílet",
+      "sk": "čakať na prílet",
+      "czph": "rap phú dój sán"
+    },
+    {
+      "th": "ส่ง",
+      "cz": "vyprovodit",
+      "sk": "odviezť",
+      "czph": "song"
+    },
+    {
+      "th": "เครื่องบิน",
+      "cz": "letadlo",
+      "sk": "lietadlo",
+      "czph": "khrúang bin"
+    },
+    {
+      "th": "เครื่องบินโดยสาร",
+      "cz": "letadlo osobní",
+      "sk": "osobné lietadlo",
+      "czph": "khrúang bin dój sán"
+    },
+    {
+      "th": "สนามบิน",
+      "cz": "letiště",
+      "sk": "letisko",
+      "czph": "sanám bin"
+    },
+    {
+      "th": "ลอบบี้ขาออก",
+      "cz": "departure lobby",
+      "sk": "departure lobby",
+      "czph": "lopbí khá ók"
+    },
+    {
+      "th": "ลอบบี้ขาเข้า",
+      "cz": "arrival lobby",
+      "sk": "arrival lobby",
+      "czph": "lopbí khá khao"
+    },
+    {
+      "th": "ตารางการบิน",
+      "cz": "letový řád",
+      "sk": "letový rozpis",
+      "czph": "taráng kán bin"
+    },
+    {
+      "th": "สายการบิน",
+      "cz": "letecká linka",
+      "sk": "letecká linka",
+      "czph": "sáj kán bin"
+    },
+    {
+      "th": "กราวนดํโฮสเตส",
+      "cz": "letuška",
+      "sk": "letuška",
+      "czph": "kráu hóstes"
+    },
+    {
+      "th": "แอรํโฮสเตส",
+      "cz": "stevardka",
+      "sk": "stevardka",
+      "czph": "éhóstét"
+    },
+    {
+      "th": "สจ๊วต",
+      "cz": "stevard",
+      "sk": "stevard",
+      "czph": "sadžuat"
+    },
+    {
+      "th": "กัปตัน",
+      "cz": "pilot, kapitán",
+      "sk": "pilot, kapitán",
+      "czph": "kaptan"
+    },
+    {
+      "th": "ตั๋วเครื่องบิน",
+      "cz": "letenka",
+      "sk": "letenka",
+      "czph": "tua khrúang bin"
+    },
+    {
+      "th": "บัตรขึ้นเครื่อง",
+      "cz": "palubní lístek",
+      "sk": "palubný lístok",
+      "czph": "bat khun khrúang"
+    },
+    {
+      "th": "ลานบิน",
+      "cz": "přistávací dráha",
+      "sk": "pristávacia dráha",
+      "czph": "lán bin"
+    },
+    {
+      "th": "ร่อนลง",
+      "cz": "přistání",
+      "sk": "přistání",
+      "czph": "ron long"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "วันนี้คุณทำอะไรบ้างคะ",
+      "cz": "Co jste dnes dělal?",
+      "sk": "Čo ste dnes robili?",
+      "czph": "van ný khun tham a raj báng kha"
+    },
+    {
+      "th": "คุยด้วยแล้วสนุกดีครับ",
+      "cz": "Je zábava s vámi mluvit.",
+      "sk": "Je zábava s vami hovoriť.",
+      "czph": "khuj dúaj léu sanuk dý khrap"
+    },
+    {
+      "th": "ไว้เจอกันใหม่นะครับ",
+      "cz": "Uvidíme se příště.",
+      "sk": "Uvidíme sa nabudúce.",
+      "czph": "vaj džéó kan maj na khrap"
+    }
+  ]
+}

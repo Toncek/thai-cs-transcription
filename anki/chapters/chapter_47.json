@@ -1,0 +1,149 @@
+{
+  "chapter_id": 47,
+  "title_cz": "Životní prostředí",
+  "title_sk": "Životné prostredie",
+  "title_th": "สิ่งแวดล้อม",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "จักรราศี",
+      "cz": "znamení zvěrokruhu",
+      "sk": "znamenie zverokruhu",
+      "czph": "džaka rásí"
+    },
+    {
+      "th": "ราศีเมษ",
+      "cz": "znamení berana",
+      "sk": "znamenie barana",
+      "czph": "rásí mét"
+    },
+    {
+      "th": "ราศีพฦษภ",
+      "cz": "znamení býka",
+      "sk": "znamenie býka",
+      "czph": "rásí phrút sop"
+    },
+    {
+      "th": "ราศีเมถุน",
+      "cz": "znamení blíženců",
+      "sk": "znamenie blížencov",
+      "czph": "rásí méthun"
+    },
+    {
+      "th": "ราศีกรกฎ",
+      "cz": "znamení raka",
+      "sk": "znamení raka",
+      "czph": "rásí kórakot"
+    },
+    {
+      "th": "ราศีสิงห์",
+      "cz": "znamení lva",
+      "sk": "znamenie leva",
+      "czph": "rásí sing"
+    },
+    {
+      "th": "ราศีกันย์",
+      "cz": "znamení panny",
+      "sk": "znamenie panny",
+      "czph": "rásí kan"
+    },
+    {
+      "th": "ราศีตุลย์",
+      "cz": "znamení vah",
+      "sk": "znamenie váh",
+      "czph": "rásí tun"
+    },
+    {
+      "th": "ราศีพิจิก",
+      "cz": "znamení štíra",
+      "sk": "znamenie škreca",
+      "czph": "rásí phydžik"
+    },
+    {
+      "th": "ราศีธนู",
+      "cz": "znamení střelce",
+      "sk": "znamenie strelca",
+      "czph": "rásí thanú"
+    },
+    {
+      "th": "ราศีนังกร",
+      "cz": "znamení kozoroha",
+      "sk": "znamenie kozoroha",
+      "czph": "rásí nang kon"
+    },
+    {
+      "th": "ราศีกุนภ์",
+      "cz": "znamení vodnáře",
+      "sk": "znamenie vodnára",
+      "czph": "rásí kum"
+    },
+    {
+      "th": "ราศีมีน",
+      "cz": "znamení ryb",
+      "sk": "znamenie rýb",
+      "czph": "rásí mín"
+    },
+    {
+      "th": "ครอบครัว",
+      "cz": "rodina",
+      "sk": "rodina",
+      "czph": "khrób khrúa"
+    },
+    {
+      "th": "ปู็",
+      "cz": "dědeček (z otcovy strany)",
+      "sk": "dedko (z otcovej strany)",
+      "czph": "pú"
+    },
+    {
+      "th": "ย่า",
+      "cz": "babička (z otcovy strany)",
+      "sk": "babička (z otcovy strany)",
+      "czph": "já"
+    },
+    {
+      "th": "ตา",
+      "cz": "dědeček (z matčiny strany)",
+      "sk": "dedko (z matkiny strany)",
+      "czph": "tá"
+    },
+    {
+      "th": "ยาย",
+      "cz": "babička (z matčiny strany)",
+      "sk": "babička (z matkiny strany)",
+      "czph": "jáj"
+    },
+    {
+      "th": "ลุง",
+      "cz": "strýc (starší bratr rodičů)",
+      "sk": "strýko (starší brat rodičov)",
+      "czph": "lung"
+    },
+    {
+      "th": "ปา",
+      "cz": "teta (starší sestra rodičů)",
+      "sk": "teta (staršia sestra rodičov)",
+      "czph": "pá"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "เราต้องช่วยกันรักษาโลกครับ",
+      "cz": "Musíme chránit naši planetu.",
+      "sk": "Musíme chrániť našu planétu.",
+      "czph": "rao tóng čuaj kan rak sá lók khrap"
+    },
+    {
+      "th": "อากาศบริสุทธิ์ดีจังเลยค่ะ",
+      "cz": "Čerstvý vzduch je tak příjemný.",
+      "sk": "Čerstvý vzduch je tak príjemný.",
+      "czph": "á kát bori suttha dý džang loéj kha"
+    },
+    {
+      "th": "อย่าทิ้งขยะที่นี่ครับ",
+      "cz": "Zákaz odhazování odpadků.",
+      "sk": "Zákaz odhadzovania odpadkov.",
+      "czph": "já thing khoja thí ný khrap"
+    }
+  ]
+}

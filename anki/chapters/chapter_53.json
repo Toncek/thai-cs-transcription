@@ -1,0 +1,149 @@
+{
+  "chapter_id": 53,
+  "title_cz": "Rutiny",
+  "title_sk": "Rutiny",
+  "title_th": "กิจวัตรประจำวัน",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "ชั้นหนังสือ",
+      "cz": "knihovna (skříň)",
+      "sk": "knižnica (skrinka)",
+      "czph": "čan nangsú"
+    },
+    {
+      "th": "ที่วางนิตยสาร",
+      "cz": "stojan na časopisy",
+      "sk": "stojan na časopisy",
+      "czph": "thý váng nytajasán"
+    },
+    {
+      "th": "นิตยสาร",
+      "cz": "časopis",
+      "sk": "časopis",
+      "czph": "nytajasán"
+    },
+    {
+      "th": "โซฟา",
+      "cz": "pohovka, sofa",
+      "sk": "pohovka, sofa",
+      "czph": "sófá"
+    },
+    {
+      "th": "หมอนอิง",
+      "cz": "polštář, poduška",
+      "sk": "vankúš, vankúšik",
+      "czph": "món ing"
+    },
+    {
+      "th": "เก้าอี้เท้าแขน",
+      "cz": "křeslo s opěradly",
+      "sk": "stolička s opierkou",
+      "czph": "kau í tháu khén"
+    },
+    {
+      "th": "หนังสือพิมพ ์",
+      "cz": "noviny",
+      "sk": "noviny",
+      "czph": "nangsú phym"
+    },
+    {
+      "th": "ชั้น",
+      "cz": "police",
+      "sk": "polica",
+      "czph": "čan"
+    },
+    {
+      "th": "โทรทัศน์",
+      "cz": "televize (přístroj)",
+      "sk": "televize (přístroj)",
+      "czph": "thórathat"
+    },
+    {
+      "th": "วีดีโอ",
+      "cz": "video (obecně)",
+      "sk": "video (všeobecne)",
+      "czph": "vídýó"
+    },
+    {
+      "th": "เครื่องเล่นวีดีโอ",
+      "cz": "videopřehrávač",
+      "sk": "videoprehrávač",
+      "czph": "khrúang len vídýó"
+    },
+    {
+      "th": "สเตอริโอ",
+      "cz": "stereo",
+      "sk": "stereo",
+      "czph": "satéryó"
+    },
+    {
+      "th": "เครื่องขยายเสียง",
+      "cz": "zesilovač",
+      "sk": "zosilňovač",
+      "czph": "khrúang khajáj síjang"
+    },
+    {
+      "th": "เครื่องเล่นเทป",
+      "cz": "magnetofon, tape deck",
+      "sk": "magnetofon, tape deck",
+      "czph": "khrúang len thép"
+    },
+    {
+      "th": "เครื่องเล่นซีดี",
+      "cz": "CD přehrávač",
+      "sk": "CD prehrávač",
+      "czph": "khrúang len sídý"
+    },
+    {
+      "th": "ลําโพง",
+      "cz": "reproduktor",
+      "sk": "reproduktor",
+      "czph": "lamphong"
+    },
+    {
+      "th": "วิทยุเทป",
+      "cz": "radiomagnetofon",
+      "sk": "radiomagnetofón",
+      "czph": "víthaju thép"
+    },
+    {
+      "th": "โคมไฟตั้งโต๊ะ",
+      "cz": "lampa (stolní)",
+      "sk": "lampa (stolní)",
+      "czph": "khóm faj tang to"
+    },
+    {
+      "th": "ชาม",
+      "cz": "miska (jídelní)",
+      "sk": "miska (jedálenská)",
+      "czph": "čám"
+    },
+    {
+      "th": "อ่างล้าง",
+      "cz": "umyvadlo (na nádobí)",
+      "sk": "umyvadlo (na riad)",
+      "czph": "áng láng"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันตื่นนอนตอนหกโมงเช้าค่ะ",
+      "cz": "Vstávám v šest ráno.",
+      "sk": "Vstávam o šiestej ráno.",
+      "czph": "čan tún nón tón hok móng čao kha"
+    },
+    {
+      "th": "เขาดื่มกาแฟทุกเช้าครับ",
+      "cz": "Každé ráno pije kávu.",
+      "sk": "Každé ráno pije kávu.",
+      "czph": "khau dúm ká fé thuk čao khrap"
+    },
+    {
+      "th": "ผมออกกำลังกายตอนเย็นครับ",
+      "cz": "Cvičím večer.",
+      "sk": "Cvičím večer.",
+      "czph": "phom aok kam lang káj tón jen khrap"
+    }
+  ]
+}

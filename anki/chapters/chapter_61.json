@@ -1,0 +1,149 @@
+{
+  "chapter_id": 61,
+  "title_cz": "Kladení otázek",
+  "title_sk": "Kladenie otázok",
+  "title_th": "การตั้งคำถาม",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "ยิมนาสติก",
+      "cz": "gymnastika",
+      "sk": "gymnastika",
+      "czph": "jimnástyk"
+    },
+    {
+      "th": "สกี",
+      "cz": "lyžování",
+      "sk": "lyžovanie",
+      "czph": "saký"
+    },
+    {
+      "th": "สนุกเกอร์",
+      "cz": "snooker, kulečník",
+      "sk": "snooker, kulečník",
+      "czph": "sanúk kéo"
+    },
+    {
+      "th": "มวยปลํ้า",
+      "cz": "wrestling, zápas",
+      "sk": "wrestling, zápas",
+      "czph": "muaj plam"
+    },
+    {
+      "th": "กรีฑา",
+      "cz": "atletika",
+      "sk": "atletika",
+      "czph": "krythá"
+    },
+    {
+      "th": "โรงยิม",
+      "cz": "tělocvična",
+      "sk": "telocvičňa",
+      "czph": "róng jim"
+    },
+    {
+      "th": "สนาม",
+      "cz": "hřiště",
+      "sk": "športové ihrisko",
+      "czph": "sanám"
+    },
+    {
+      "th": "ฉาบ",
+      "cz": "činely",
+      "sk": "činely",
+      "czph": "čáp"
+    },
+    {
+      "th": "อากาศ",
+      "cz": "počasí",
+      "sk": "počasie",
+      "czph": "ákát"
+    },
+    {
+      "th": "ฦดูใบไม้ผลิ",
+      "cz": "jaro",
+      "sk": "jar",
+      "czph": "rudú bajmáj phli"
+    },
+    {
+      "th": "ฦดูร้อน",
+      "cz": "léto",
+      "sk": "léto",
+      "czph": "rudú rón"
+    },
+    {
+      "th": "ฦดูฝน",
+      "cz": "období dešťů",
+      "sk": "dážďové obdobie",
+      "czph": "rudú fon"
+    },
+    {
+      "th": "ฦดูใบไม้ร่วง",
+      "cz": "podzim",
+      "sk": "jeseň",
+      "czph": "rudú bajmáj ruang"
+    },
+    {
+      "th": "ฦดูหนาว",
+      "cz": "zima",
+      "sk": "zima",
+      "czph": "rudú náu"
+    },
+    {
+      "th": "มีเมฆ",
+      "cz": "oblačno",
+      "sk": "oblačno",
+      "czph": "mí mék"
+    },
+    {
+      "th": "มีฝน",
+      "cz": "deštivo",
+      "sk": "daždivo",
+      "czph": "mí fon"
+    },
+    {
+      "th": "ท้องฟาแจ่มใส",
+      "cz": "jasno",
+      "sk": "jasno",
+      "czph": "thóng fá džemsaj"
+    },
+    {
+      "th": "มีลม",
+      "cz": "větrno",
+      "sk": "veterno",
+      "czph": "mí lom"
+    },
+    {
+      "th": "มีหิมะ",
+      "cz": "sněžení",
+      "sk": "snehové zrážky",
+      "czph": "mí hyma"
+    },
+    {
+      "th": "ฟาร้อง",
+      "cz": "hrom, hromobití",
+      "sk": "hromy",
+      "czph": "fá róng"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "นี่คืออะไรคะ",
+      "cz": "Co je to?",
+      "sk": "Čo je to?",
+      "czph": "ný khü a raj kha"
+    },
+    {
+      "th": "ทำไมคุณถึงมาช้าครับ",
+      "cz": "Proč jsi přišel pozdě?",
+      "sk": "Prečo si prišiel neskoro?",
+      "czph": "tham maj khun thúng má čá khrap"
+    },
+    {
+      "th": "ใครอยู่ในห้องครับ",
+      "cz": "Kdo je v té místnosti?",
+      "sk": "Kto je v tej miestnosti?",
+      "czph": "khraj jú naj hóng khrap"
+    }
+  ]
+}

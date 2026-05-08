@@ -1,0 +1,149 @@
+{
+  "chapter_id": 34,
+  "title_cz": "Služby",
+  "title_sk": "Služby",
+  "title_th": "บริการ",
+  "level": "mírně pokročilý",
+  "words": [
+    {
+      "th": "ตรงนี้",
+      "cz": "právě zde, přesně",
+      "sk": "presne tu, presne",
+      "czph": "trong ný"
+    },
+    {
+      "th": "ที่นั่น",
+      "cz": "tam",
+      "sk": "tam",
+      "czph": "thý nan"
+    },
+    {
+      "th": "ที่โน่น",
+      "cz": "tamhle",
+      "sk": "tamto",
+      "czph": "thý nón"
+    },
+    {
+      "th": "ติดข้าง",
+      "cz": "vedle sebe, těsně",
+      "sk": "vedle sebe, těsně",
+      "czph": "tyt kháng"
+    },
+    {
+      "th": "ข้าม",
+      "cz": "přes (co, něco)",
+      "sk": "cez (čo, niečo)",
+      "czph": "khám"
+    },
+    {
+      "th": "ตรง",
+      "cz": "přímo, rovně",
+      "sk": "priamo, rovno",
+      "czph": "trong"
+    },
+    {
+      "th": "ฝั้งโน้น",
+      "cz": "na druhé straně",
+      "sk": "na druhej strane",
+      "czph": "fang nón"
+    },
+    {
+      "th": "ตรงมุม",
+      "cz": "na rohu",
+      "sk": "na rohu",
+      "czph": "trongmum"
+    },
+    {
+      "th": "ดา้ นหม้า",
+      "cz": "před",
+      "sk": "pred",
+      "czph": "dán ná"
+    },
+    {
+      "th": "ตรงปลาย",
+      "cz": "na konci",
+      "sk": "na konci",
+      "czph": "trong pláj"
+    },
+    {
+      "th": "ตรงกลาง",
+      "cz": "uprostřed",
+      "sk": "uprostred",
+      "czph": "trong kláng"
+    },
+    {
+      "th": "ต่อจาก",
+      "cz": "vedle (čeho)",
+      "sk": "vedľa (niečo)",
+      "czph": "tó džák"
+    },
+    {
+      "th": "เยื้อง",
+      "cz": "přes (napříč)",
+      "sk": "cez (napriac)",
+      "czph": "júang"
+    },
+    {
+      "th": "ฝั้งตรงข้าม",
+      "cz": "naproti (od)",
+      "sk": "naproti (od)",
+      "czph": "fang trong khám"
+    },
+    {
+      "th": "รอบ",
+      "cz": "kolem, okolo",
+      "sk": "okolo, okolo",
+      "czph": "róp"
+    },
+    {
+      "th": "ใกล้ ๆ",
+      "cz": "blízko, blizoučko",
+      "sk": "blízko, blízkoučko",
+      "czph": "klaj klaj"
+    },
+    {
+      "th": "(เมื่อ) ก่อน",
+      "cz": "před (časově)",
+      "sk": "pred (časovo)",
+      "czph": "(múa) kón"
+    },
+    {
+      "th": "ตอนนี้",
+      "cz": "teď, v tomto okamžiku",
+      "sk": "teraz, v tomto okamihu",
+      "czph": "tón ný"
+    },
+    {
+      "th": "เวลานี้",
+      "cz": "nyní, v tuto dobu",
+      "sk": "nyní, v tuto dobu",
+      "czph": "vélá ný"
+    },
+    {
+      "th": "เวลาที",
+      "cz": "v dobu kdy …, až",
+      "sk": "v dobu keď …, až",
+      "czph": "vélá thý"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "บริการที่นี่ดีมากครับ",
+      "cz": "Služby jsou zde velmi dobré.",
+      "sk": "Služby sú tu veľmi dobré.",
+      "czph": "bori kán thí ný dý mák khrap"
+    },
+    {
+      "th": "ฉันต้องการความช่วยเหลือค่ะ",
+      "cz": "Potřebuji pomoc.",
+      "sk": "Potrebujem pomoc.",
+      "czph": "čan tóng kán khuaám čuaj lúa kha"
+    },
+    {
+      "th": "มีร้านซักรีดแถวนี้ไหมครับ",
+      "cz": "Je tady někde prádelna?",
+      "sk": "Je tu niekde práčovňa?",
+      "czph": "mí rán sak rýt théu ný maj khrap"
+    }
+  ]
+}

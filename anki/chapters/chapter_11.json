@@ -3,7 +3,7 @@
   "title_cz": "Dům a byt",
   "title_sk": "Dom a byt",
   "title_th": "บ้านและอพาร์ตเมนต์",
-  "level": "pokročilý začátečník",
+  "level": "mírně pokročilý",
   "words": [
     {
       "th": "บ้าน",
@@ -12,16 +12,28 @@
       "czph": "bán"
     },
     {
-      "th": "ห้อง",
-      "cz": "pokoj",
-      "sk": "izba",
-      "czph": "hóng"
+      "th": "หลังคา",
+      "cz": "střecha šikmá",
+      "sk": "šikmá strecha",
+      "czph": "lang khá"
     },
     {
-      "th": "ประตู",
-      "cz": "dveře",
-      "sk": "dvere",
-      "czph": "pona tú"
+      "th": "ดาดฟา",
+      "cz": "střecha rovná",
+      "sk": "střecha rovná",
+      "czph": "dád fá"
+    },
+    {
+      "th": "เสาอากาศ",
+      "cz": "anténa",
+      "sk": "anténa",
+      "czph": "sau ákát"
+    },
+    {
+      "th": "จานดาวเทียม",
+      "cz": "anténa satelitní",
+      "sk": "satelitná anténa",
+      "czph": "džán dáu thiam"
     },
     {
       "th": "หน้าต่าง",
@@ -30,162 +42,108 @@
       "czph": "nátáng"
     },
     {
-      "th": "พื้น",
-      "cz": "podlaha",
-      "sk": "podlaha",
-      "czph": "phún"
+      "th": "ระเบียง",
+      "cz": "balkón",
+      "sk": "balkón",
+      "czph": "rabíjang"
     },
     {
-      "th": "หลังคา",
-      "cz": "střecha",
-      "sk": "strecha",
-      "czph": "lang khá"
+      "th": "ประต ู",
+      "cz": "dveře",
+      "sk": "dvere",
+      "czph": "pratú"
     },
     {
-      "th": "กำแพง",
-      "cz": "zeď",
-      "sk": "stena",
-      "czph": "kam phéng"
+      "th": "สวน",
+      "cz": "zahrada",
+      "sk": "zahrada",
+      "czph": "suan"
     },
     {
-      "th": "เตียง",
-      "cz": "postel",
-      "sk": "posteľ",
-      "czph": "týjang"
+      "th": "บันได",
+      "cz": "žebřík",
+      "sk": "rebrík",
+      "czph": "bandaj"
     },
     {
-      "th": "โต๊ะ",
-      "cz": "stůl",
-      "sk": "stôl",
-      "czph": "to"
+      "th": "โรงรถ",
+      "cz": "garáž",
+      "sk": "garáž",
+      "czph": "róng rot"
     },
     {
-      "th": "เก้าอี้",
-      "cz": "židle",
-      "sk": "stolička",
-      "czph": "kau í"
+      "th": "ห้องเก็บของ",
+      "cz": "sklad, kůlna",
+      "sk": "sklad, stodola",
+      "czph": "hóng kep khong"
     },
     {
-      "th": "ตู้",
-      "cz": "skříň",
-      "sk": "skriňa",
-      "czph": "tú"
+      "th": "ประตูเหล็กม้วน",
+      "cz": "roleta",
+      "sk": "roleta",
+      "czph": "pratú lek muan"
     },
     {
-      "th": "โซฟา",
-      "cz": "pohovka",
-      "sk": "pohovka",
-      "czph": "sófá"
+      "th": "สนามหญา",
+      "cz": "trávník",
+      "sk": "trávnik",
+      "czph": "sanám já"
     },
     {
-      "th": "เปิด",
-      "cz": "otevřít",
-      "sk": "otvoriť",
-      "czph": "pöt"
+      "th": "ลาน",
+      "cz": "trávník před domem",
+      "sk": "trávník před domem",
+      "czph": "lán"
     },
     {
-      "th": "ปิด",
-      "cz": "zavřít",
-      "sk": "zatvoriť",
-      "czph": "pit"
+      "th": "รั้ว",
+      "cz": "plot",
+      "sk": "plot",
+      "czph": "rúa"
     },
     {
-      "th": "อยู่",
-      "cz": "být (někde)",
-      "sk": "byť (niekde)",
-      "czph": "jú"
+      "th": "รั้วบ้าน",
+      "cz": "plot kolem domu",
+      "sk": "plot okolo domu",
+      "czph": "rúa bán"
     },
     {
-      "th": "ใน",
-      "cz": "v, uvnitř",
-      "sk": "v, vnútri",
-      "czph": "naj"
+      "th": "ประตูรั้ว",
+      "cz": "vrata, brána",
+      "sk": "vráta, brána",
+      "czph": "pratú rúa"
     },
     {
-      "th": "นอก",
-      "cz": "venku",
-      "sk": "vonku",
-      "czph": "nók"
+      "th": "ออด",
+      "cz": "zvonek (domovní)",
+      "sk": "zvonček (domový)",
+      "czph": "ót"
     },
     {
-      "th": "บน",
-      "cz": "na",
-      "sk": "na",
-      "czph": "bon"
-    },
-    {
-      "th": "ใต้",
-      "cz": "pod",
-      "sk": "pod",
-      "czph": "táj"
-    },
-    {
-      "th": "สะอาด",
-      "cz": "čistý",
-      "sk": "čistý",
-      "czph": "sa át"
+      "th": "ปายชื่อ",
+      "cz": "domovní deska",
+      "sk": "domová doska",
+      "czph": "páj čú"
     }
   ],
   "sentences": [
     {
-      "th": "บ้านหลังนี้ใหญ่",
-      "cz": "Tento dům je velký.",
-      "sk": "Tento dom je veľký.",
-      "czph": "bán lang ný jaj"
+      "th": "บ้านของฉันใหญ่มากค่ะ",
+      "cz": "Můj dům je velmi velký.",
+      "sk": "Môj dom je veľmi veľký.",
+      "czph": "bán khóng čan jaj mák kha"
     },
     {
-      "th": "เขาอยู่ในห้อง",
-      "cz": "On je v pokoji.",
-      "sk": "On je v izbe.",
-      "czph": "khau jú naj hóng"
+      "th": "อพาร์ตเมนต์นี้มีสามห้องนอนครับ",
+      "cz": "Tento byt má tři ložnice.",
+      "sk": "Tento byt má tri spálne.",
+      "czph": "apháta mén ný mí sám hóng nón khrap"
     },
     {
-      "th": "เปิดประตูครับ",
-      "cz": "Otevřete dveře, prosím.",
-      "sk": "Otvorte dvere, prosím.",
-      "czph": "pöt pona tú khrap"
-    },
-    {
-      "th": "ปิดหน้าต่างค่ะ",
-      "cz": "Zavřete okno.",
-      "sk": "Zatvorte okno.",
-      "czph": "pit nátáng kha"
-    },
-    {
-      "th": "โต๊ะอยู่บนพื้น",
-      "cz": "Stůl je na podlaze.",
-      "sk": "Stôl je na podlahe.",
-      "czph": "to jú bon phún"
-    },
-    {
-      "th": "เก้าอี้อยู่ใกล้โต๊ะ",
-      "cz": "Židle je blízko stolu.",
-      "sk": "Stolička je blízko stola.",
-      "czph": "kau í jú klaj (vyslov klesající tón) to"
-    },
-    {
-      "th": "ห้องนี้สะอาด",
-      "cz": "Tento pokoj je čistý.",
-      "sk": "Táto izba je čistá.",
-      "czph": "hóng ný sa át"
-    },
-    {
-      "th": "ฉันอยากได้เตียง",
-      "cz": "Chci postel.",
-      "sk": "Chcem posteľ.",
-      "czph": "čan ják daj týjang"
-    },
-    {
-      "th": "มีตู้ในห้อง",
-      "cz": "V pokoji je skříň.",
-      "sk": "V izbe je skriňa.",
-      "czph": "mí tú naj hóng"
-    },
-    {
-      "th": "โซฟาสีแดง",
-      "cz": "Červená pohovka.",
-      "sk": "Červená pohovka.",
-      "czph": "sófá sí déng"
+      "th": "เราเพิ่งย้ายบ้านใหม่ครับ",
+      "cz": "Právě jsme se přestěhovali.",
+      "sk": "Práve sme sa presťahovali.",
+      "czph": "rao phöng jáj bán maj khrap"
     }
   ]
 }

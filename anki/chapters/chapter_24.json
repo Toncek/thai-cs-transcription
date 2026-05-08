@@ -1,0 +1,149 @@
+{
+  "chapter_id": 24,
+  "title_cz": "Základní slovesa I",
+  "title_sk": "Základné slovesá I",
+  "title_th": "คำกริยาพื้นฐาน I",
+  "level": "mírně pokročilý",
+  "words": [
+    {
+      "th": "ชิม",
+      "cz": "ochutnat",
+      "sk": "ochutnať",
+      "czph": "čim"
+    },
+    {
+      "th": "เลีย",
+      "cz": "lízat",
+      "sk": "lízť",
+      "czph": "líja"
+    },
+    {
+      "th": "ดู",
+      "cz": "vidět, dívat se",
+      "sk": "vidieť, dívať sa",
+      "czph": "dú"
+    },
+    {
+      "th": "ยิน, ได้ยิน",
+      "cz": "slyšet",
+      "sk": "počúvať",
+      "czph": "jin, dáj jin"
+    },
+    {
+      "th": "ฟัง",
+      "cz": "poslouchat",
+      "sk": "počúvať",
+      "czph": "fang"
+    },
+    {
+      "th": "พูด",
+      "cz": "mluvit, povídat",
+      "sk": "hovoriť, rozprávať",
+      "czph": "phút"
+    },
+    {
+      "th": "บอก",
+      "cz": "říkat",
+      "sk": "hovoriť",
+      "czph": "bók"
+    },
+    {
+      "th": "ถาม",
+      "cz": "ptát se",
+      "sk": "ptát se",
+      "czph": "thám"
+    },
+    {
+      "th": "ตอบ",
+      "cz": "odpovídat",
+      "sk": "odpovedať",
+      "czph": "tóp"
+    },
+    {
+      "th": "ยิ้ม",
+      "cz": "smát se, usmívat",
+      "sk": "smiať sa, usmievať",
+      "czph": "jim"
+    },
+    {
+      "th": "หัวเราะ",
+      "cz": "smát se hlasitě",
+      "sk": "smiať sa hlasno",
+      "czph": "hua ro"
+    },
+    {
+      "th": "ร้องไห้",
+      "cz": "plakat",
+      "sk": "plakať",
+      "czph": "róng haj"
+    },
+    {
+      "th": "หลงใหล",
+      "cz": "milovat",
+      "sk": "milovať",
+      "czph": "long laj"
+    },
+    {
+      "th": "เต้น (รํา)",
+      "cz": "tančit",
+      "sk": "tančit",
+      "czph": "ten (ram)"
+    },
+    {
+      "th": "ร้องเพลง",
+      "cz": "zpívat",
+      "sk": "spievať",
+      "czph": "róng phléng"
+    },
+    {
+      "th": "อ่าน",
+      "cz": "číst",
+      "sk": "čítať",
+      "czph": "án"
+    },
+    {
+      "th": "เขียน",
+      "cz": "psát (rukou)",
+      "sk": "písať (rukou)",
+      "czph": "khýjan"
+    },
+    {
+      "th": "วาด",
+      "cz": "kreslit, malovat",
+      "sk": "kresliť, maľovať",
+      "czph": "vát"
+    },
+    {
+      "th": "ล้าง",
+      "cz": "mýt",
+      "sk": "umývať",
+      "czph": "láng"
+    },
+    {
+      "th": "อาบนํ้า",
+      "cz": "sprchovat se",
+      "sk": "sprchovat se",
+      "czph": "áp nám"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันเดินไปทำงานครับ",
+      "cz": "Chodím do práce pěšky.",
+      "sk": "Chodím do práce pešo.",
+      "czph": "čan dön paj tham gán khrap"
+    },
+    {
+      "th": "เขานอนแล้วค่ะ",
+      "cz": "Už spí.",
+      "sk": "Už spí.",
+      "czph": "khau nón léu kha"
+    },
+    {
+      "th": "ผมกินข้าวเสร็จแล้วครับ",
+      "cz": "Už jsem dojedl.",
+      "sk": "Už som dojedol.",
+      "czph": "phom kin kháu sérot léu khrap"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "chapter_id": 46,
+  "title_cz": "Zeměpis",
+  "title_sk": "Zemepis",
+  "title_th": "ภูมิศาสตร์",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "ภูมิศาสตร์",
+      "cz": "zeměpis",
+      "sk": "geografia",
+      "czph": "phúmisásat"
+    },
+    {
+      "th": "แผนที่",
+      "cz": "mapa",
+      "sk": "mapa",
+      "czph": "phén thý"
+    },
+    {
+      "th": "สมุดแผนที่",
+      "cz": "atlas",
+      "sk": "atlas",
+      "czph": "samut phén thý"
+    },
+    {
+      "th": "ลูกกลม",
+      "cz": "globus",
+      "sk": "guľa",
+      "czph": "lúk klom"
+    },
+    {
+      "th": "ประเทศ",
+      "cz": "stát, země",
+      "sk": "štát, krajina",
+      "czph": "prathét"
+    },
+    {
+      "th": "เมืองหลวง",
+      "cz": "město, hlavní",
+      "sk": "mesto, hlavné",
+      "czph": "múang lúang"
+    },
+    {
+      "th": "กรุง",
+      "cz": "město, metropole",
+      "sk": "město, metropole",
+      "czph": "krung"
+    },
+    {
+      "th": "นคร",
+      "cz": "město (samosprávní)",
+      "sk": "mesto (samosprávne)",
+      "czph": "nakhon"
+    },
+    {
+      "th": "บุรี",
+      "cz": "město (velké)",
+      "sk": "mesto (veľké)",
+      "czph": "burý"
+    },
+    {
+      "th": "หมู่บ้าน",
+      "cz": "vesnice",
+      "sk": "dedina",
+      "czph": "mú bán"
+    },
+    {
+      "th": "จังหวัด",
+      "cz": "kraj, provincie",
+      "sk": "kraj, provincia",
+      "czph": "džang vat"
+    },
+    {
+      "th": "อําเภอ",
+      "cz": "okres",
+      "sk": "okres",
+      "czph": "amphé"
+    },
+    {
+      "th": "เขตแดน",
+      "cz": "hranice",
+      "sk": "hranice",
+      "czph": "khét dén"
+    },
+    {
+      "th": "ทางด่วน",
+      "cz": "dálnice",
+      "sk": "diaľnica",
+      "czph": "tháng duan"
+    },
+    {
+      "th": "ทางหลวง",
+      "cz": "dálnice, výpadovka",
+      "sk": "diaľnica, výjazd",
+      "czph": "tháng lúang"
+    },
+    {
+      "th": "ทางรถไฟ",
+      "cz": "železnice",
+      "sk": "železnice",
+      "czph": "tháng rot faj"
+    },
+    {
+      "th": "ลําธาร",
+      "cz": "potok",
+      "sk": "potok",
+      "czph": "lam thán"
+    },
+    {
+      "th": "บ่อเสี้ยงปสา",
+      "cz": "rybník (chovný)",
+      "sk": "rybník (chovný)",
+      "czph": "bó líjang plá"
+    },
+    {
+      "th": "บึง",
+      "cz": "vodní nádrž (větší)",
+      "sk": "vodná nádrž (väčšia)",
+      "czph": "bung"
+    },
+    {
+      "th": "(ภู)เขา",
+      "cz": "hora",
+      "sk": "hora",
+      "czph": "(phú) khao"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ประเทศไทยอยู่ในเอเชียครับ",
+      "cz": "Thajsko je v Asii.",
+      "sk": "Thajsko je v Ázii.",
+      "czph": "pona thét thaj jú naj é čia khrap"
+    },
+    {
+      "th": "ทะเลที่นี่สวยมากค่ะ",
+      "cz": "Moře tady je velmi krásné.",
+      "sk": "More tu je veľmi krásne.",
+      "czph": "tha lé thí ný suaj mák kha"
+    },
+    {
+      "th": "ภูเขาสูงมากครับ",
+      "cz": "Hora je velmi vysoká.",
+      "sk": "Hora je veľmi vysoká.",
+      "czph": "phú khau súng mák khrap"
+    }
+  ]
+}

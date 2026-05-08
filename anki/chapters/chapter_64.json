@@ -1,0 +1,149 @@
+{
+  "chapter_id": 64,
+  "title_cz": "Počasí II",
+  "title_sk": "Počasie II",
+  "title_th": "สภาพอากาศ II",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "เสื้อคลุมกิโมโน",
+      "cz": "plášť pánský, kimono",
+      "sk": "plášť pánský, kimono",
+      "czph": "súa khlum kymónó"
+    },
+    {
+      "th": "กางเกงฮากามะ",
+      "cz": "kalhoty pánské (Jap.)",
+      "sk": "pánske nohavice (jap.)",
+      "czph": "káng kéng hakama"
+    },
+    {
+      "th": "กิโมโน",
+      "cz": "kimono (ženské, Jap.)",
+      "sk": "kimono (ženské, jap.)",
+      "czph": "kymónó"
+    },
+    {
+      "th": "ผ้าโอบิ",
+      "cz": "šerpa ke kimonu",
+      "sk": "šerpa ku kimonu",
+      "czph": "phá óbi"
+    },
+    {
+      "th": "สายรัดโอบิ",
+      "cz": "stuha na šerpě kimona",
+      "sk": "stuha na šerpe kimona",
+      "czph": "sájrat óbi"
+    },
+    {
+      "th": "เกี๊ยะ",
+      "cz": "dřeváky",
+      "sk": "drevené topánky",
+      "czph": "kýja"
+    },
+    {
+      "th": "ถุงเท้าทะบิ",
+      "cz": "ponožky (Jap.)",
+      "sk": "ponožky (Jap.)",
+      "czph": "thung tháu thabi"
+    },
+    {
+      "th": "รองเท้าแตะโซริ",
+      "cz": "sandály (Jap.)",
+      "sk": "sandále (jap.)",
+      "czph": "róng tháu tae sóry"
+    },
+    {
+      "th": "กิโมโนหน้าร้อน",
+      "cz": "kimono (ženské, letní)",
+      "sk": "kimono (ženské, letné)",
+      "czph": "kymónó ná rón"
+    },
+    {
+      "th": "เสื้อคลุมทันเซ็น",
+      "cz": "šaty taneční (Jap.)",
+      "sk": "tanečné šaty (jap.)",
+      "czph": "súa khlum thansen"
+    },
+    {
+      "th": "ชุดไทย",
+      "cz": "kostým (thajský trad.)",
+      "sk": "kostým (thajský trad.)",
+      "czph": "čut thaj"
+    },
+    {
+      "th": "เสื้อราชปะแตน",
+      "cz": "blůza mužská trad. thaj.",
+      "sk": "blůza mužská trad. thaj.",
+      "czph": "súa rátčapaten"
+    },
+    {
+      "th": "ผ้าม่วง",
+      "cz": "kalhoty (k trad.th.oděvu)",
+      "sk": "nohavice (k trad.th.oděvu)",
+      "czph": "phá múang"
+    },
+    {
+      "th": "ผ้าถุง",
+      "cz": "šaty (ženské, trad. th.)",
+      "sk": "šaty (ženské, trad. th.)",
+      "czph": "pháthung"
+    },
+    {
+      "th": "เสื้อ",
+      "cz": "blůza",
+      "sk": "blúzka",
+      "czph": "súa"
+    },
+    {
+      "th": "สไบ",
+      "cz": "sabaj (šerpa k trad.th.oděvu)",
+      "sk": "sabaj (šerpa k trad.th.oděvu)",
+      "czph": "sabaj"
+    },
+    {
+      "th": "มะพร้าว",
+      "cz": "kokosový ořech",
+      "sk": "kokosový ořech",
+      "czph": "maphráu"
+    },
+    {
+      "th": "เกรฟฟรุต",
+      "cz": "grapefruit",
+      "sk": "grapefruit",
+      "czph": "krépfrut"
+    },
+    {
+      "th": "ส้มโอ",
+      "cz": "pomelo",
+      "sk": "pomelo",
+      "czph": "som ó"
+    },
+    {
+      "th": "อะโวคาโด",
+      "cz": "avokádo",
+      "sk": "avokádo",
+      "czph": "avókhádó"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "พายุแรงมากค่ะ",
+      "cz": "Bouře je velmi silná.",
+      "sk": "Búrka je veľmi silná.",
+      "czph": "phá ju réng mák kha"
+    },
+    {
+      "th": "วันนี้แดดออกดีจังเลยครับ",
+      "cz": "Dnes je krásně slunečno.",
+      "sk": "Dnes je krásne slnečno.",
+      "czph": "van ný dét aok dý džang loéj khrap"
+    },
+    {
+      "th": "หิมะตกแล้วครับ",
+      "cz": "Už sněží.",
+      "sk": "Už sneží.",
+      "czph": "hi ma tok léu khrap"
+    }
+  ]
+}

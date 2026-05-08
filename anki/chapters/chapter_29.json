@@ -1,0 +1,149 @@
+{
+  "chapter_id": 29,
+  "title_cz": "Komunikace",
+  "title_sk": "Komunikácia",
+  "title_th": "การสื่อสาร",
+  "level": "mírně pokročilý",
+  "words": [
+    {
+      "th": "เปรี้ยว",
+      "cz": "kyselý",
+      "sk": "kyselý",
+      "czph": "pryjao"
+    },
+    {
+      "th": "หวาน",
+      "cz": "sladký",
+      "sk": "sladký",
+      "czph": "ván"
+    },
+    {
+      "th": "เค็ม",
+      "cz": "slaný",
+      "sk": "slaný",
+      "czph": "khem"
+    },
+    {
+      "th": "จืด",
+      "cz": "lehký, light",
+      "sk": "ľahký, light",
+      "czph": "džút"
+    },
+    {
+      "th": "จัด",
+      "cz": "silný",
+      "sk": "silný",
+      "czph": "džat"
+    },
+    {
+      "th": "น่ากลียด",
+      "cz": "ošklivý",
+      "sk": "škaredý",
+      "czph": "ná klijat"
+    },
+    {
+      "th": "สวย",
+      "cz": "hezký, krásný",
+      "sk": "pekný, krásny",
+      "czph": "suaj"
+    },
+    {
+      "th": "สกปรก",
+      "cz": "špinavý",
+      "sk": "špinavý",
+      "czph": "sok kaprok"
+    },
+    {
+      "th": "สะอาด",
+      "cz": "čistý",
+      "sk": "čistý",
+      "czph": "sa át"
+    },
+    {
+      "th": "เงียบ",
+      "cz": "tichý, klidný",
+      "sk": "tichý, pokojný",
+      "czph": "ngyjap"
+    },
+    {
+      "th": "อึกทึก, จอแจ",
+      "cz": "hlučný",
+      "sk": "hlučný",
+      "czph": "úk kathúk, džódžé"
+    },
+    {
+      "th": "ชอบ",
+      "cz": "milý",
+      "sk": "milý",
+      "czph": "čóp"
+    },
+    {
+      "th": "เกลียด",
+      "cz": "odporný, nenáviděný",
+      "sk": "odporný, nenávidený",
+      "czph": "klijat"
+    },
+    {
+      "th": "เก่ง",
+      "cz": "vynikající, výborný",
+      "sk": "vynikajúci, výborný",
+      "czph": "kéng"
+    },
+    {
+      "th": "ไม่เก่ง",
+      "cz": "špatný (výkon)",
+      "sk": "špatný (výkon)",
+      "czph": "maj kéng"
+    },
+    {
+      "th": "เรียบ, ขรึม",
+      "cz": "hladký, rovný",
+      "sk": "hladký, rovný",
+      "czph": "rýjap, khrúm"
+    },
+    {
+      "th": "ฉูดฉาด",
+      "cz": "nápadný",
+      "sk": "nápadný",
+      "czph": "čút čát"
+    },
+    {
+      "th": "สําคัญ",
+      "cz": "důležitý, významný",
+      "sk": "dôležitý, významný",
+      "czph": "samkhan"
+    },
+    {
+      "th": "มีชื่อเสียง",
+      "cz": "slavný, proslulý",
+      "sk": "slávny, preslávny",
+      "czph": "mí čú sijang"
+    },
+    {
+      "th": "สุข",
+      "cz": "šťastný",
+      "sk": "šťastný",
+      "czph": "suk"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "คุณพูดภาษาอังกฤษได้ไหมครับ",
+      "cz": "Mluvíte anglicky?",
+      "sk": "Hovoríte po anglicky?",
+      "czph": "khun phút phá sá ang karidt daj maj khrap"
+    },
+    {
+      "th": "ฉันไม่เข้าใจค่ะ",
+      "cz": "Nerozumím.",
+      "sk": "Nerozumiem.",
+      "czph": "čan maj khao džaj kha"
+    },
+    {
+      "th": "กรุณาพูดช้าๆ หน่อยครับ",
+      "cz": "Prosím, mluvte pomalu.",
+      "sk": "Prosím, hovorte pomaly.",
+      "czph": "kun ná phút čá čá nój khrap"
+    }
+  ]
+}

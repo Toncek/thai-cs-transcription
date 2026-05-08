@@ -1,0 +1,149 @@
+{
+  "chapter_id": 43,
+  "title_cz": "Umění a kultura",
+  "title_sk": "Umenie a kultúra",
+  "title_th": "ศิลปะและวัฒนธรรม",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "ร เรือ",
+      "cz": "ró rúa",
+      "sk": "ró rúa",
+      "czph": "loď"
+    },
+    {
+      "th": "ล ลิง",
+      "cz": "ló ling",
+      "sk": "ló ling",
+      "czph": "opice"
+    },
+    {
+      "th": "ว แหวน",
+      "cz": "vó vén",
+      "sk": "vó vén",
+      "czph": "prsten"
+    },
+    {
+      "th": "ศ ศาลา",
+      "cz": "só sálá",
+      "sk": "só sálá",
+      "czph": "sálá (přístřeší)"
+    },
+    {
+      "th": "ษ ฤษี",
+      "cz": "só rúsí",
+      "sk": "só rúsí",
+      "czph": "poustevník"
+    },
+    {
+      "th": "ส เสือ",
+      "cz": "só súa",
+      "sk": "só súa",
+      "czph": "tygr"
+    },
+    {
+      "th": "ห หีบ",
+      "cz": "hó hýb",
+      "sk": "hó hýb",
+      "czph": "krabice"
+    },
+    {
+      "th": "ฬ จฬา",
+      "cz": "ló džulá",
+      "sk": "ló džulá",
+      "czph": "drak - hvězda"
+    },
+    {
+      "th": "อ อ่าง",
+      "cz": "ó áng",
+      "sk": "ó áng",
+      "czph": "umyvadlo"
+    },
+    {
+      "th": "ฮ นกฮุก",
+      "cz": "hó nok húk",
+      "sk": "hó nok húk",
+      "czph": "sova"
+    },
+    {
+      "th": "สระ",
+      "cz": "samohlásky",
+      "sk": "samohlásky",
+      "czph": "sa ra"
+    },
+    {
+      "th": "ปฏิทิน",
+      "cz": "kalendář",
+      "sk": "kalendár",
+      "czph": "patythyn"
+    },
+    {
+      "th": "เดือนมกราคม",
+      "cz": "leden",
+      "sk": "leden",
+      "czph": "dúan makarákhom"
+    },
+    {
+      "th": "เดือนกุมภาพันธ์",
+      "cz": "únor",
+      "sk": "február",
+      "czph": "dúan kumpcháphan"
+    },
+    {
+      "th": "เดือนมีนาคม",
+      "cz": "březen",
+      "sk": "marec",
+      "czph": "dúan mínákhom"
+    },
+    {
+      "th": "เดือนเมษายน",
+      "cz": "duben",
+      "sk": "apríl",
+      "czph": "dúan mésájon"
+    },
+    {
+      "th": "เดือนพฦษภาคม",
+      "cz": "květen",
+      "sk": "máj",
+      "czph": "dúan pht phá khom"
+    },
+    {
+      "th": "เดือนมิถุนายน",
+      "cz": "červen",
+      "sk": "jún",
+      "czph": "dúan mithunájon"
+    },
+    {
+      "th": "เดือนกรกฎาคม",
+      "cz": "červenec",
+      "sk": "červenec",
+      "czph": "dúan karakadákhom"
+    },
+    {
+      "th": "เดือนสิงหาคม",
+      "cz": "srpen",
+      "sk": "august",
+      "czph": "dúan singhákhom"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันชอบดูภาพวาดนี้ค่ะ",
+      "cz": "Tento obraz se mi líbí.",
+      "sk": "Tento obraz sa mi páči.",
+      "czph": "čan čóp dú pháp vát ný kha"
+    },
+    {
+      "th": "วัฒนธรรมไทยน่าสนใจมากครับ",
+      "cz": "Thajská kultura je velmi zajímavá.",
+      "sk": "Thajská kultúra je veľmi zaujímavá.",
+      "czph": "vatna tham thaj ná son džaj mák khrap"
+    },
+    {
+      "th": "พรุ่งนี้เราจะไปพิพิธภัณฑ์ครับ",
+      "cz": "Zítra jdeme do muzea.",
+      "sk": "Zajtra ideme do múzea.",
+      "czph": "phrung ný rao dža paj phi phit phan khrap"
+    }
+  ]
+}

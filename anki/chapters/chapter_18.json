@@ -1,191 +1,149 @@
 {
   "chapter_id": 18,
-  "title_cz": "Cestování a doprava",
-  "title_sk": "Cestovanie a doprava",
-  "title_th": "การเดินทางและการคมนาคม",
+  "title_cz": "Škola a studium",
+  "title_sk": "Škola a štúdium",
+  "title_th": "โรงเรียนและการเรียน",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "เดินทาง",
-      "cz": "cestovat",
-      "sk": "cestovať",
-      "czph": "dön tháng"
+      "th": "โรงเรียน",
+      "cz": "škola",
+      "sk": "škola",
+      "czph": "róng rýjan"
     },
     {
-      "th": "ตั๋ว",
-      "cz": "jízdenka / letenka",
-      "sk": "lístok / letenka",
-      "czph": "tua"
+      "th": "ครู",
+      "cz": "učitel",
+      "sk": "učiteľ",
+      "czph": "khrú"
     },
     {
-      "th": "สถานีรถไฟ",
-      "cz": "vlakové nádraží",
-      "sk": "vlaková stanica",
-      "czph": "satháný rot faj"
+      "th": "อาจารย์",
+      "cz": "učitel, profesor",
+      "sk": "učitel, profesor",
+      "czph": "ádžán"
     },
     {
-      "th": "สนามบิน",
-      "cz": "letiště",
-      "sk": "letisko",
-      "czph": "sanám bin"
+      "th": "นักเรียน",
+      "cz": "žák, student",
+      "sk": "žiak, študent",
+      "czph": "nak rýjan"
     },
     {
-      "th": "กระเป๋าเดินทาง",
-      "cz": "zavazadlo",
-      "sk": "batožina",
-      "czph": "kona pao dön tháng"
+      "th": "นักศึกษา",
+      "cz": "student, vysokoškolák",
+      "sk": "študent, vysokoškolák",
+      "czph": "nak suksá"
     },
     {
-      "th": "พาสปอร์ต",
-      "cz": "pas",
-      "sk": "pas",
-      "czph": "páspórt"
+      "th": "ท้องเรียน",
+      "cz": "třída (ve škole)",
+      "sk": "trieda (vo škole)",
+      "czph": "hóng rýjan"
     },
     {
-      "th": "เที่ยวบิน",
-      "cz": "let",
-      "sk": "let",
-      "czph": "thiau bin"
+      "th": "กระดานดํา",
+      "cz": "tabule (školní, černá)",
+      "sk": "tabuľa (školská, čierna)",
+      "czph": "kradán dam"
     },
     {
-      "th": "ออก",
-      "cz": "odjet, opustit",
-      "sk": "odísť, opustiť",
-      "czph": "aok"
+      "th": "ชอล์ก",
+      "cz": "křída",
+      "sk": "krieda",
+      "czph": "čók"
     },
     {
-      "th": "ถึง",
-      "cz": "dorazit",
-      "sk": "doraziť",
-      "czph": "thúng"
+      "th": "แปรงลบกระดาน",
+      "cz": "houba (na tabuli)",
+      "sk": "houba (na tabuli)",
+      "czph": "préng lop kradán"
     },
     {
-      "th": "ช้า",
-      "cz": "pozdě, pomalu",
-      "sk": "neskoro, pomaly",
-      "czph": "čá"
+      "th": "บอร์ดประกาศ",
+      "cz": "nástěnka",
+      "sk": "nástenka",
+      "czph": "bót prakát"
     },
     {
-      "th": "เร็ว",
-      "cz": "rychle, brzy",
-      "sk": "rýchlo, skoro",
-      "czph": "reu"
+      "th": "สมุด",
+      "cz": "sešit",
+      "sk": "zošit",
+      "czph": "samut"
     },
     {
-      "th": "จอง",
-      "cz": "rezervovat",
-      "sk": "rezervovať",
-      "czph": "džóng"
+      "th": "หนังสือ",
+      "cz": "kniha",
+      "sk": "kniha",
+      "czph": "nangsú"
     },
     {
-      "th": "ที่นั่ง",
-      "cz": "sedadlo",
-      "sk": "sedadlo",
-      "czph": "thý nang"
+      "th": "ตํารา /เรียน/",
+      "cz": "učebnice",
+      "sk": "učebnica",
+      "czph": "tamrá (rýjan)"
     },
     {
-      "th": "ตรงเวลา",
-      "cz": "včas",
-      "sk": "včas",
-      "czph": "trong velá"
+      "th": "ปากกาหมึกซึน",
+      "cz": "pero (plnící)",
+      "sk": "pero (plniaci)",
+      "czph": "pák ká múksún"
     },
     {
-      "th": "แผนที่",
-      "cz": "mapa",
-      "sk": "mapa",
-      "czph": "phén thý"
+      "th": "ปากกาลูกลื่น",
+      "cz": "pero (kuličkové)",
+      "sk": "pero (kuličkové)",
+      "czph": "pák ká lúk lún"
     },
     {
-      "th": "ทิศเหนือ",
-      "cz": "sever",
-      "sk": "sever",
-      "czph": "thyt núa"
+      "th": "นํ้าหมึก",
+      "cz": "inkoust",
+      "sk": "inkoust",
+      "czph": "nám múk"
     },
     {
-      "th": "ทิศใต้",
-      "cz": "jih",
-      "sk": "juh",
-      "czph": "thyt táj"
+      "th": "ดินสอ",
+      "cz": "tužka",
+      "sk": "ceruzka",
+      "czph": "dynsó"
     },
     {
-      "th": "ทางเข้า",
-      "cz": "vchod",
-      "sk": "vchod",
-      "czph": "tháng khao"
+      "th": "ปากกาดินสอ",
+      "cz": "krajon (tužka)",
+      "sk": "krajón (ceruzka)",
+      "czph": "pák ká dynsó"
     },
     {
-      "th": "ทางออก",
-      "cz": "východ",
-      "sk": "východ",
-      "czph": "tháng aok"
+      "th": "ยางลบ",
+      "cz": "guma (školní)",
+      "sk": "guma (školská)",
+      "czph": "jáng lop"
     },
     {
-      "th": "ไปรษณีย์",
-      "cz": "pošta (služba)",
-      "sk": "pošta (služba)",
-      "czph": "pajn saný"
+      "th": "ไม้บรรทัด",
+      "cz": "pravítko",
+      "sk": "pravidlo",
+      "czph": "máj banthat"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันอยากซื้อตั๋วรถไฟ",
-      "cz": "Chci koupit jízdenku na vlak.",
-      "sk": "Chcem kúpiť lístok na vlak.",
-      "czph": "čan ják sú tua rot faj"
+      "th": "นักเรียนกำลังเรียนหนังสือครับ",
+      "cz": "Studenti se učí.",
+      "sk": "Študenti sa učia.",
+      "czph": "nak rýjan kam lang rýjan nang sü khrap"
     },
     {
-      "th": "รถไฟออกตอนไหน",
-      "cz": "Kdy odjíždí vlak?",
-      "sk": "Kedy odchádza vlak?",
-      "czph": "rot faj aok tón naj"
+      "th": "ฉันชอบวิชาภาษาไทยค่ะ",
+      "cz": "Mám ráda thajštinu.",
+      "sk": "Mám rada thajčinu.",
+      "czph": "čan čóp vi čá phá sá thaj kha"
     },
     {
-      "th": "เที่ยวบินตรงเวลา",
-      "cz": "Let je na čas.",
-      "sk": "Let je na čas.",
-      "czph": "thiau bin trong velá"
-    },
-    {
-      "th": "ถึงสนามบินแล้ว",
-      "cz": "Už jsme dorazili na letiště.",
-      "sk": "Už sme dorazili na letisko.",
-      "czph": "thúng sanám bin léu"
-    },
-    {
-      "th": "จองที่นั่งได้ไหม",
-      "cz": "Můžu si rezervovat sedadlo?",
-      "sk": "Môžem si rezervovať sedadlo?",
-      "czph": "džóng thý nang daj maj"
-    },
-    {
-      "th": "กระเป๋าเดินทางของผม",
-      "cz": "Moje zavazadlo.",
-      "sk": "Moja batožina.",
-      "czph": "kona pao dön tháng khóng phom"
-    },
-    {
-      "th": "ขอดูพาสปอร์ตหน่อย",
-      "cz": "Ukažte mi svůj pas.",
-      "sk": "Ukážte mi svoj pas.",
-      "czph": "khó dú páspórt nój"
-    },
-    {
-      "th": "รถไฟมาช้า",
-      "cz": "Vlak má zpoždění.",
-      "sk": "Vlak mešká.",
-      "czph": "rot faj má čá"
-    },
-    {
-      "th": "ทางออกอยู่ไหน",
-      "cz": "Kde je východ?",
-      "sk": "Kde je východ?",
-      "czph": "tháng aok jú naj"
-    },
-    {
-      "th": "คุณมีแผนที่ไหม",
-      "cz": "Máte mapu?",
-      "sk": "Máte mapu?",
-      "czph": "khun mí phén thý maj"
+      "th": "มหาวิทยาลัยนี้ใหญ่มากครับ",
+      "cz": "Tato univerzita je velmi velká.",
+      "sk": "Táto univerzita je veľmi veľká.",
+      "czph": "mahá vitjá laj ný jaj mák khrap"
     }
   ]
 }

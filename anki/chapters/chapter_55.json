@@ -1,0 +1,149 @@
+{
+  "chapter_id": 55,
+  "title_cz": "Domácí práce",
+  "title_sk": "Domáce práce",
+  "title_th": "งานบ้าน",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "ปลอกหมอน",
+      "cz": "povlak na polštář",
+      "sk": "povlak na vankúš",
+      "czph": "plók món"
+    },
+    {
+      "th": "ผ้าปูที่นอน",
+      "cz": "prostěradlo",
+      "sk": "plachtá",
+      "czph": "phá phú thýnón"
+    },
+    {
+      "th": "ที่นอน",
+      "cz": "matrace",
+      "sk": "matrac",
+      "czph": "thý nón"
+    },
+    {
+      "th": "ผ้าห่ม",
+      "cz": "přikrývka",
+      "sk": "prikrývka",
+      "czph": "phá hom"
+    },
+    {
+      "th": "ผ้าคลุมเตียง",
+      "cz": "přehoz na postel",
+      "sk": "přehoz na postel",
+      "czph": "phá khlum týjang"
+    },
+    {
+      "th": "โต๊ะหัวเตียง",
+      "cz": "noční stolek",
+      "sk": "nočný stolík",
+      "czph": "to hua týjang"
+    },
+    {
+      "th": "นาฬิกาปลุก",
+      "cz": "budík",
+      "sk": "budík",
+      "czph": "náliká pluk"
+    },
+    {
+      "th": "ตู้เสึ้อผ้า",
+      "cz": "skříň na šaty, šatník",
+      "sk": "skriňa na šaty, šatník",
+      "czph": "tú súa phá"
+    },
+    {
+      "th": "แอร้",
+      "cz": "klimatizace",
+      "sk": "klimatizácia",
+      "czph": "é"
+    },
+    {
+      "th": "โต๊ะเครื่องแปง",
+      "cz": "toaletní stolek",
+      "sk": "toaletný stolík",
+      "czph": "to khrúang péng"
+    },
+    {
+      "th": "เก้าอี้โต๊ะเครื่องแปง",
+      "cz": "stolička",
+      "sk": "stolička",
+      "czph": "kau í to khrúang péng"
+    },
+    {
+      "th": "กระจก",
+      "cz": "zrcadlo",
+      "sk": "zrkadlo",
+      "czph": "kradžok"
+    },
+    {
+      "th": "กล่องทิชชู",
+      "cz": "krabice s papír. ubr.",
+      "sk": "krabica s papierovou úpravou",
+      "czph": "klóng thytčú"
+    },
+    {
+      "th": "แปรง",
+      "cz": "kartáč na vlasy",
+      "sk": "kefa na vlasy",
+      "czph": "préng"
+    },
+    {
+      "th": "กล่องเครื่องเพชร",
+      "cz": "šperkovnice",
+      "sk": "klenotnica",
+      "czph": "klóng khrúang phét"
+    },
+    {
+      "th": "ห้องนํ้า",
+      "cz": "koupelna",
+      "sk": "kúpeľňa",
+      "czph": "hóng nám"
+    },
+    {
+      "th": "อ่างอาบนํ้า",
+      "cz": "vana",
+      "sk": "vaňa",
+      "czph": "áng ápnám"
+    },
+    {
+      "th": "ก๊อกปรับทางนํ้า",
+      "cz": "kohoutek (vodovodní)",
+      "sk": "kohoutek (vodovodní)",
+      "czph": "kók phrap thang nám"
+    },
+    {
+      "th": "จุก",
+      "cz": "zátka, špunt",
+      "sk": "zátka, kolík",
+      "czph": "džuk"
+    },
+    {
+      "th": "ท่อนํ้าทิ้ง",
+      "cz": "odpad (např. u vany)",
+      "sk": "odpad (napr. pri vani)",
+      "czph": "thó nám thyg"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันต้องซักผ้าวันนี้ค่ะ",
+      "cz": "Dnes musím vyprat.",
+      "sk": "Dnes musím vyprať.",
+      "czph": "čan tóng sak phá van ný kha"
+    },
+    {
+      "th": "ช่วยกวาดบ้านหน่อยครับ",
+      "cz": "Prosím, zameť podlahu.",
+      "sk": "Prosím, zameť podlahu.",
+      "czph": "čuaj kvát bán nój khrap"
+    },
+    {
+      "th": "เราล้างจานเสร็จแล้วครับ",
+      "cz": "Umyly jsme nádobí.",
+      "sk": "Umyli sme riad.",
+      "czph": "rao láng džán sérot léu khrap"
+    }
+  ]
+}

@@ -22,16 +22,19 @@ def main():
         # Process words
         for word in chapter["words"]:
             czph = transcribe(word["th"], rules)
-            word["czph"] = czph
             if "?" in czph:
                 warnings.append({"type": "word", "th": word["th"], "czph": czph, "chapter": chapter_id})
+                # Fallback: remove the '?' so the raw output does not contain it
+                czph = czph.replace("?", "")
+            word["czph"] = czph
 
         # Process sentences
         for sentence in chapter["sentences"]:
             czph = transcribe(sentence["th"], rules)
-            sentence["czph"] = czph
             if "?" in czph:
                 warnings.append({"type": "sentence", "th": sentence["th"], "czph": czph, "chapter": chapter_id})
+                czph = czph.replace("?", "")
+            sentence["czph"] = czph
 
         # Save chapter
         filename = f"anki/chapters/chapter_{chapter_id}.json"

@@ -1,0 +1,149 @@
+{
+  "chapter_id": 27,
+  "title_cz": "Přídavná jména II",
+  "title_sk": "Prídavné mená II",
+  "title_th": "คำคุณศัพท์ II",
+  "level": "mírně pokročilý",
+  "words": [
+    {
+      "th": "มืด",
+      "cz": "tmavý",
+      "sk": "tmavý",
+      "czph": "mút"
+    },
+    {
+      "th": "ไกล",
+      "cz": "daleko",
+      "sk": "ďalej",
+      "czph": "klaj"
+    },
+    {
+      "th": "ใกล้",
+      "cz": "blízko",
+      "sk": "blízko",
+      "czph": "klaj (vyslov klesající tón)"
+    },
+    {
+      "th": "น่าสนใจ",
+      "cz": "zajímavý",
+      "sk": "zaujímavý",
+      "czph": "ná sondžaj"
+    },
+    {
+      "th": "น่าเบื่อ",
+      "cz": "nudný",
+      "sk": "nudný",
+      "czph": "ná búa"
+    },
+    {
+      "th": "แข็ง",
+      "cz": "tvrdý",
+      "sk": "tvrdý",
+      "czph": "khéng"
+    },
+    {
+      "th": "นิ่ม",
+      "cz": "měkký",
+      "sk": "mäkký",
+      "czph": "nym"
+    },
+    {
+      "th": "ดี",
+      "cz": "dobrý",
+      "sk": "dobrý",
+      "czph": "dý"
+    },
+    {
+      "th": "ไม่ดี",
+      "cz": "špatný",
+      "sk": "zlý",
+      "czph": "maj dý"
+    },
+    {
+      "th": "เลว",
+      "cz": "špatný",
+      "sk": "zlý",
+      "czph": "léu"
+    },
+    {
+      "th": "ร้าย",
+      "cz": "zlý",
+      "sk": "zlý",
+      "czph": "ráj"
+    },
+    {
+      "th": "แคบ",
+      "cz": "úzký",
+      "sk": "úzký",
+      "czph": "khép"
+    },
+    {
+      "th": "กว้าง",
+      "cz": "široký",
+      "sk": "široký",
+      "czph": "kváng"
+    },
+    {
+      "th": "อ้วน",
+      "cz": "tlustý",
+      "sk": "tučný",
+      "czph": "uan"
+    },
+    {
+      "th": "ผอม",
+      "cz": "hubený",
+      "sk": "štíhly",
+      "czph": "phóm"
+    },
+    {
+      "th": "หนัก",
+      "cz": "těžký (váhou)",
+      "sk": "ťažký (váhou)",
+      "czph": "nak"
+    },
+    {
+      "th": "เบา",
+      "cz": "lehký (váhou)",
+      "sk": "ľahký (váhou)",
+      "czph": "bao"
+    },
+    {
+      "th": "สนุก",
+      "cz": "zábavný, příjemný",
+      "sk": "zábavný, příjemný",
+      "czph": "sanuk"
+    },
+    {
+      "th": "หลวม",
+      "cz": "volný",
+      "sk": "voľný",
+      "czph": "luam"
+    },
+    {
+      "th": "คับ",
+      "cz": "těsný",
+      "sk": "tesný",
+      "czph": "khap"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "อากาศวันนี้ร้อนมากครับ",
+      "cz": "Dnes je velmi horko.",
+      "sk": "Dnes je veľmi horúco.",
+      "czph": "á kát van ný rón mák khrap"
+    },
+    {
+      "th": "ฉันชอบสีน้ำเงินอ่อนค่ะ",
+      "cz": "Mám ráda světle modrou barvu.",
+      "sk": "Mám rada svetlomodrú farbu.",
+      "czph": "čan čóp sí nam gön aon kha"
+    },
+    {
+      "th": "ชายคนนั้นสูงมากครับ",
+      "cz": "Ten muž je velmi vysoký.",
+      "sk": "Ten muž je veľmi vysoký.",
+      "czph": "čáj khon nan súng mák khrap"
+    }
+  ]
+}

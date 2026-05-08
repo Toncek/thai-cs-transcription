@@ -1,0 +1,149 @@
+{
+  "chapter_id": 73,
+  "title_cz": "Služby II",
+  "title_sk": "Služby II",
+  "title_th": "บริการ II",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "อาหารเช้า",
+      "cz": "snídaně",
+      "sk": "raňajky",
+      "czph": "áhán čáo"
+    },
+    {
+      "th": "อาหารกลางวัน",
+      "cz": "oběd",
+      "sk": "obed",
+      "czph": "áhán kláng van"
+    },
+    {
+      "th": "อาหารว่าง",
+      "cz": "přesnídávka",
+      "sk": "preobedová desiata",
+      "czph": "áhán váng"
+    },
+    {
+      "th": "อาหารเย็น",
+      "cz": "večeře",
+      "sk": "večera",
+      "czph": "áhán jen"
+    },
+    {
+      "th": "อาหารแช่แข็ง",
+      "cz": "jídlo mražené",
+      "sk": "jídlo mražené",
+      "czph": "áhán čí kheng"
+    },
+    {
+      "th": "อาหารกระปอ ง",
+      "cz": "jídlo konzervované",
+      "sk": "konzervované jedlo",
+      "czph": "áhán krapong"
+    },
+    {
+      "th": "อาหารแห้ง",
+      "cz": "jídlo sušené",
+      "sk": "sušené jedlo",
+      "czph": "áhán héng"
+    },
+    {
+      "th": "อาหารญี่ปุ็น",
+      "cz": "jídlo japonské",
+      "sk": "japonské jedlo",
+      "czph": "áhán jípun"
+    },
+    {
+      "th": "อาหารจีน",
+      "cz": "jídlo čínské",
+      "sk": "čínske jedlo",
+      "czph": "áhán džín"
+    },
+    {
+      "th": "อาหารฝรั่ง",
+      "cz": "jídlo evropské",
+      "sk": "európske jedlo",
+      "czph": "áhán faranf"
+    },
+    {
+      "th": "อาหารมังสวิรัติ",
+      "cz": "jídlo vegetariánské",
+      "sk": "jídlo vegetariánské",
+      "czph": "áhán mangsavírát"
+    },
+    {
+      "th": "โปรตีน",
+      "cz": "bílkovina",
+      "sk": "bielkovina",
+      "czph": "prótýn"
+    },
+    {
+      "th": "ไขมัน",
+      "cz": "tuk",
+      "sk": "tuk",
+      "czph": "khaj man"
+    },
+    {
+      "th": "แปง",
+      "cz": "škrob",
+      "sk": "škrob",
+      "czph": "péng"
+    },
+    {
+      "th": "ไวตามิน",
+      "cz": "vitamín",
+      "sk": "vitamín",
+      "czph": "vajtámin"
+    },
+    {
+      "th": "แคลเซี่ยม",
+      "cz": "vápník",
+      "sk": "vápnik",
+      "czph": "khélsíjam"
+    },
+    {
+      "th": "ซื้อของ",
+      "cz": "nákupy",
+      "sk": "nákupy",
+      "czph": "sú khóng"
+    },
+    {
+      "th": "พนักงานขายของ",
+      "cz": "zaměstnanec obchodu",
+      "sk": "zamestnanec obchodu",
+      "czph": "phanak ngán kháj khóng"
+    },
+    {
+      "th": "แคชเชียร์",
+      "cz": "pokladní",
+      "sk": "pokladní",
+      "czph": "khétčíja"
+    },
+    {
+      "th": "ถุง",
+      "cz": "taška (nákupní)",
+      "sk": "taška (nákupná)",
+      "czph": "thung"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันอยากตัดผมค่ะ",
+      "cz": "Chci se nechat ostříhat.",
+      "sk": "Chcem sa dať ostrihať.",
+      "czph": "čan ják tat phom kha"
+    },
+    {
+      "th": "เรียกแท็กซี่ให้หน่อยครับ",
+      "cz": "Můžete mi zavolat taxi?",
+      "sk": "Môžete mi zavolať taxík?",
+      "czph": "riak thek sí haj nój khrap"
+    },
+    {
+      "th": "แอร์ไม่เย็นเลยครับ",
+      "cz": "Klimatizace nefunguje.",
+      "sk": "Klimatizácia nefunguje.",
+      "czph": "é maj jen loéj khrap"
+    }
+  ]
+}

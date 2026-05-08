@@ -1,0 +1,149 @@
+{
+  "chapter_id": 50,
+  "title_cz": "Cestování II",
+  "title_sk": "Cestovanie II",
+  "title_th": "การเดินทาง II",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "ชุดว่ายนํ้า",
+      "cz": "plavky",
+      "sk": "plavky",
+      "czph": "čut váj nám"
+    },
+    {
+      "th": "ผ้าเช็ดตัว",
+      "cz": "ručník",
+      "sk": "ručník",
+      "czph": "phá čet tua"
+    },
+    {
+      "th": "แว่นตาว่ายนํ้า",
+      "cz": "brýle (plavecké)",
+      "sk": "okuliare (plavecké)",
+      "czph": "véntá váj nám"
+    },
+    {
+      "th": "บังกาโล",
+      "cz": "bungalov",
+      "sk": "bungalov",
+      "czph": "bangkáló"
+    },
+    {
+      "th": "ห้องทานข้าว",
+      "cz": "jídelna",
+      "sk": "jedáleň",
+      "czph": "hóng thán kháu"
+    },
+    {
+      "th": "ห้องนั่งล่น",
+      "cz": "obývací pokoj",
+      "sk": "obývací pokoj",
+      "czph": "hóng nang len"
+    },
+    {
+      "th": "ห้องหนังสือ",
+      "cz": "studovna",
+      "sk": "študovňa",
+      "czph": "hóng nangsú"
+    },
+    {
+      "th": "ห้องสมุด",
+      "cz": "knihovna (místnost)",
+      "sk": "knižnica (miestnosť)",
+      "czph": "hóng samut"
+    },
+    {
+      "th": "ห้องด็ก",
+      "cz": "dětský pokoj",
+      "sk": "detská izba",
+      "czph": "hóng dek"
+    },
+    {
+      "th": "ห้องนอน",
+      "cz": "ložnice",
+      "sk": "spálňa",
+      "czph": "hóng nón"
+    },
+    {
+      "th": "ห้องอาบนํ้า",
+      "cz": "koupelna",
+      "sk": "kúpeľňa",
+      "czph": "hóng ápnám"
+    },
+    {
+      "th": "ทางเดิน",
+      "cz": "chodba",
+      "sk": "chodba",
+      "czph": "tháng dén"
+    },
+    {
+      "th": "ห้องโถง",
+      "cz": "vstupní hala",
+      "sk": "vstupná hala",
+      "czph": "hóng thóng"
+    },
+    {
+      "th": "กลอน",
+      "cz": "zástrčka",
+      "sk": "zástrčka",
+      "czph": "klón"
+    },
+    {
+      "th": "แม่กุญแง",
+      "cz": "zámek (na klíč)",
+      "sk": "zámok (na kľúč)",
+      "czph": "maé kundžaé"
+    },
+    {
+      "th": "ล็อค",
+      "cz": "zámek (visací)",
+      "sk": "visací zámok",
+      "czph": "lok"
+    },
+    {
+      "th": "ลูกบิด",
+      "cz": "klika (kulovitá u dveří)",
+      "sk": "klinka (guľatá pri dverách)",
+      "czph": "lúk bit"
+    },
+    {
+      "th": "บานพับ",
+      "cz": "závěs (u dveří)",
+      "sk": "záves (pri dverách)",
+      "czph": "bán phap"
+    },
+    {
+      "th": "กุญแจ",
+      "cz": "klíč",
+      "sk": "kľúč",
+      "czph": "kundžaé"
+    },
+    {
+      "th": "สวิตช์ไฟ",
+      "cz": "vypínač",
+      "sk": "vypínač",
+      "czph": "savit faj"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "คุณมีพาสปอร์ตไหมครับ",
+      "cz": "Máte pas?",
+      "sk": "Máte pas?",
+      "czph": "khun mí phá spóta maj khrap"
+    },
+    {
+      "th": "ฉันจะไปเที่ยวทะเลพรุ่งนี้ค่ะ",
+      "cz": "Zítra jedu na pláž.",
+      "sk": "Zajtra idem na pláž.",
+      "czph": "čan dža paj thiau tha lé phrung ný kha"
+    },
+    {
+      "th": "เที่ยวให้สนุกนะครับ",
+      "cz": "Užijte si výlet.",
+      "sk": "Užite si výlet.",
+      "czph": "thiau haj sanuk na khrap"
+    }
+  ]
+}

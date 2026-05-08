@@ -3,7 +3,7 @@
   "title_cz": "Ovoce a zelenina",
   "title_sk": "Ovocie a zelenina",
   "title_th": "ผลไม้และผัก",
-  "level": "pokročilý začátečník",
+  "level": "mírně pokročilý",
   "words": [
     {
       "th": "ผลไม้",
@@ -12,22 +12,22 @@
       "czph": "phonlamáj"
     },
     {
-      "th": "กล้วย",
-      "cz": "banán",
-      "sk": "banán",
-      "czph": "kluaj"
-    },
-    {
-      "th": "มะม่วง",
-      "cz": "mango",
-      "sk": "mango",
-      "czph": "mamuang"
-    },
-    {
-      "th": "แอปเปิ้ล",
+      "th": "แอปเปู๊ล",
       "cz": "jablko",
       "sk": "jablko",
-      "czph": "ép pön"
+      "czph": "éppen"
+    },
+    {
+      "th": "แตงโม",
+      "cz": "meloun",
+      "sk": "meloun",
+      "czph": "téngmó"
+    },
+    {
+      "th": "สาลื่",
+      "cz": "hruška",
+      "sk": "hruška",
+      "czph": "sálí"
     },
     {
       "th": "ส้ม",
@@ -36,156 +36,114 @@
       "czph": "som"
     },
     {
-      "th": "แตงโม",
-      "cz": "meloun",
-      "sk": "melón",
-      "czph": "téngmó"
+      "th": "ลูกท้อ",
+      "cz": "broskev",
+      "sk": "broskyňa",
+      "czph": "lúkthó"
+    },
+    {
+      "th": "เมล็ด",
+      "cz": "pecka ovoce",
+      "sk": "jadrovina ovocia",
+      "czph": "malet"
+    },
+    {
+      "th": "องุ่น",
+      "cz": "víno (hroznové)",
+      "sk": "víno (hroznové)",
+      "czph": "angun"
+    },
+    {
+      "th": "กล้วยหอม",
+      "cz": "banán",
+      "sk": "banán",
+      "czph": "kluaj hóm"
     },
     {
       "th": "สับปะรด",
       "cz": "ananas",
-      "sk": "ananás",
+      "sk": "ananas",
       "czph": "sapparot"
     },
     {
-      "th": "ผัก",
-      "cz": "zelenina",
-      "sk": "zelenina",
-      "czph": "phak"
+      "th": "ลูกบ๊วย",
+      "cz": "švestka",
+      "sk": "slivka",
+      "czph": "lúk buaj"
     },
     {
-      "th": "แครอท",
-      "cz": "mrkev",
-      "sk": "mrkva",
-      "czph": "khérót"
+      "th": "มะเดื่อ",
+      "cz": "fík",
+      "sk": "fig",
+      "czph": "madúa"
     },
     {
-      "th": "มะเขือเทศ",
-      "cz": "rajče",
-      "sk": "paradajka",
-      "czph": "makhúa thét"
+      "th": "ทับทิม",
+      "cz": "granátové jablko",
+      "sk": "granátové jablko",
+      "czph": "thapthym"
     },
     {
-      "th": "หอมหัวใหญ่",
-      "cz": "cibule",
-      "sk": "cibuľa",
-      "czph": "hóm húa jaj"
+      "th": "แอบปริคอต",
+      "cz": "meruňka",
+      "sk": "marhuľa",
+      "czph": "épprykhot"
     },
     {
-      "th": "กระเทียม",
-      "cz": "česnek",
-      "sk": "cesnak",
-      "czph": "krathyjam"
+      "th": "พลับ",
+      "cz": "persimmon",
+      "sk": "persimmon",
+      "czph": "phlap"
     },
     {
-      "th": "มันฝรั่ง",
-      "cz": "brambor",
-      "sk": "zemiak",
-      "czph": "man farang"
+      "th": "แคนตาลูบ",
+      "cz": "meloun (žlutý)",
+      "sk": "melón (žltý)",
+      "czph": "khéntálúp"
     },
     {
-      "th": "แตงกวา",
-      "cz": "okurka",
-      "sk": "uhorka",
-      "czph": "téngkvá"
+      "th": "เลมอน",
+      "cz": "citrón",
+      "sk": "citrón",
+      "czph": "lémon"
     },
     {
-      "th": "เห็ด",
-      "cz": "houba",
-      "sk": "huba",
-      "czph": "het"
+      "th": "มะนาว",
+      "cz": "limeta (citrus)",
+      "sk": "limetka (citrus)",
+      "czph": "manáo"
     },
     {
-      "th": "สด",
-      "cz": "čerstvý",
-      "sk": "čerstvý",
-      "czph": "sot"
+      "th": "เชอรี่",
+      "cz": "třešeň",
+      "sk": "čerešňa",
+      "czph": "čérý"
     },
     {
-      "th": "โล",
-      "cz": "kilo (hovorově)",
-      "sk": "kilo (hovorovo)",
-      "czph": "ló"
-    },
-    {
-      "th": "ลูก",
-      "cz": "klasifikátor (pro ovoce)",
-      "sk": "klasifikátor (pre ovocie)",
-      "czph": "lúk"
-    },
-    {
-      "th": "หวี",
-      "cz": "klasifikátor (trsy banánů)",
-      "sk": "klasifikátor (trsy banánov)",
-      "czph": "ví"
-    },
-    {
-      "th": "อร่อย",
-      "cz": "chutný",
-      "sk": "chutný",
-      "czph": "arój"
+      "th": "สตรอเบอรี่",
+      "cz": "jahoda",
+      "sk": "jahoda",
+      "czph": "satróbérý"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันชอบกล้วย",
-      "cz": "Mám rád banán.",
-      "sk": "Mám rád banán.",
-      "czph": "čan čóp kluaj"
+      "th": "ฉันชอบกินผลไม้ค่ะ",
+      "cz": "Ráda jím ovoce.",
+      "sk": "Rada jem ovocie.",
+      "czph": "čan čóp kin phon maj kha"
     },
     {
-      "th": "มะม่วงอร่อยมาก",
-      "cz": "Mango je velmi chutné.",
-      "sk": "Mango je veľmi chutné.",
-      "czph": "mamuang arój mák"
+      "th": "ผักสดมีประโยชน์ครับ",
+      "cz": "Čerstvá zelenina je zdravá.",
+      "sk": "Čerstvá zelenina je zdravá.",
+      "czph": "phak sot mí pona jót khrap"
     },
     {
-      "th": "ซื้อส้มสองโล",
-      "cz": "Koupit dvě kila pomerančů.",
-      "sk": "Kúpiť dve kilá pomarančov.",
-      "czph": "sú som sóng ló"
-    },
-    {
-      "th": "แตงโมลูกใหญ่",
-      "cz": "Velký meloun.",
-      "sk": "Veľký melón.",
-      "czph": "téngmó lúk jaj"
-    },
-    {
-      "th": "สับปะรดเปรี้ยว",
-      "cz": "Ananas je kyselý.",
-      "sk": "Ananás je kyslý.",
-      "czph": "sapparot pryjao"
-    },
-    {
-      "th": "แครอทและมะเขือเทศ",
-      "cz": "Mrkev a rajče.",
-      "sk": "Mrkva a paradajka.",
-      "czph": "khérót le makhúa thét"
-    },
-    {
-      "th": "ผักสดดีไหม",
-      "cz": "Je ta zelenina čerstvá?",
-      "sk": "Je tá zelenina čerstvá?",
-      "czph": "phak sot dý maj"
-    },
-    {
-      "th": "ไม่กินกระเทียมครับ",
-      "cz": "Nejím česnek.",
-      "sk": "Nejem cesnak.",
-      "czph": "maj kin krathyjam khrap"
-    },
-    {
-      "th": "หอมหัวใหญ่ราคาเท่าไหร่",
-      "cz": "Kolik stojí cibule?",
-      "sk": "Koľko stojí cibuľa?",
-      "czph": "hóm húa jaj rá khá thao raj"
-    },
-    {
-      "th": "มันฝรั่งอยู่ไหน",
-      "cz": "Kde jsou brambory?",
-      "sk": "Kde sú zemiaky?",
-      "czph": "man farang jú naj"
+      "th": "แอปเปิ้ลนี้หวานมากครับ",
+      "cz": "Toto jablko je velmi sladké.",
+      "sk": "Toto jablko je veľmi sladké.",
+      "czph": "ép pön ný ván mák khrap"
     }
   ]
 }

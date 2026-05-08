@@ -1,0 +1,149 @@
+{
+  "chapter_id": 78,
+  "title_cz": "Učení jazyků",
+  "title_sk": "Učenie sa jazykov",
+  "title_th": "การเรียนภาษา",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "รถติด",
+      "cz": "dopravní zácpa",
+      "sk": "dopravná zápcha",
+      "czph": "rot tyt"
+    },
+    {
+      "th": "การรถไฟ",
+      "cz": "železnice",
+      "sk": "železnica",
+      "czph": "kán rot faj"
+    },
+    {
+      "th": "สถานีรถไฟ",
+      "cz": "nádraží",
+      "sk": "stanica",
+      "czph": "satháný rot faj"
+    },
+    {
+      "th": "ตารางเวลาเดินรถ",
+      "cz": "jízdní řád",
+      "sk": "jazdný poriadok",
+      "czph": "táráng vélá dén rot"
+    },
+    {
+      "th": "ทางเข้าชานชลา",
+      "cz": "východ (brána)",
+      "sk": "východ (brána)",
+      "czph": "tháng khao čánčalá"
+    },
+    {
+      "th": "ชานชลา",
+      "cz": "nástupiště",
+      "sk": "nástupište",
+      "czph": "čánčalá"
+    },
+    {
+      "th": "รางรถไฟ",
+      "cz": "kolejnice",
+      "sk": "koľaje",
+      "czph": "ráng rot faj"
+    },
+    {
+      "th": "รถไฟ",
+      "cz": "vlak",
+      "sk": "vlak",
+      "czph": "rot faj"
+    },
+    {
+      "th": "ชั้นหนึ่ง",
+      "cz": "první třída",
+      "sk": "první třída",
+      "czph": "čan núng"
+    },
+    {
+      "th": "ชั้นสอง",
+      "cz": "druhá třída",
+      "sk": "druhá trieda",
+      "czph": "čan sóng"
+    },
+    {
+      "th": "ชั้นสาม",
+      "cz": "třetí třída",
+      "sk": "tretia trieda",
+      "czph": "čan sám"
+    },
+    {
+      "th": "รถด่วน",
+      "cz": "expres",
+      "sk": "expres",
+      "czph": "rot duan"
+    },
+    {
+      "th": "รถธรรมดา",
+      "cz": "osobní vlak",
+      "sk": "osobný vlak",
+      "czph": "rot tham madá"
+    },
+    {
+      "th": "รถนอน",
+      "cz": "spací vagón",
+      "sk": "spací vagon",
+      "czph": "rot nón"
+    },
+    {
+      "th": "รถเสบียง",
+      "cz": "jídelní vagón",
+      "sk": "jídelní vagón",
+      "czph": "rot sabijang"
+    },
+    {
+      "th": "รถสินค้า",
+      "cz": "nákladní vagón",
+      "sk": "nákladný vagon",
+      "czph": "rot sinkhá"
+    },
+    {
+      "th": "ขบวนรถ",
+      "cz": "vlak",
+      "sk": "vlak",
+      "czph": "khabuan rot"
+    },
+    {
+      "th": "ที่นั่ง",
+      "cz": "sedadlo",
+      "sk": "sedadlo",
+      "czph": "thý nang"
+    },
+    {
+      "th": "ผู้โดยสาร",
+      "cz": "cestující, pasažér",
+      "sk": "cestujúci, pasažier",
+      "czph": "phú dój sán"
+    },
+    {
+      "th": "พนักงานตรวจตั๋ว",
+      "cz": "průvodčí",
+      "sk": "průvodčí",
+      "czph": "phanak ngán truat tua"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ภาษาไทยออกเสียงยากค่ะ",
+      "cz": "Thajská výslovnost je těžká.",
+      "sk": "Thajská výslovnosť je ťažká.",
+      "czph": "phá sá thaj aok siang ják kha"
+    },
+    {
+      "th": "ฉันกำลังฝึกอ่านครับ",
+      "cz": "Trénuji čtení.",
+      "sk": "Trénujem čítanie.",
+      "czph": "čan kam lang fuk án khrap"
+    },
+    {
+      "th": "ช่วยสอนคำนี้หน่อยได้ไหมครับ",
+      "cz": "Mohl byste mě naučit toto slovo?",
+      "sk": "Mohol by ste ma naučiť toto slovo?",
+      "czph": "čuaj són kham ný nój daj maj khrap"
+    }
+  ]
+}

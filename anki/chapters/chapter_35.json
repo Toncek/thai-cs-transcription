@@ -1,0 +1,149 @@
+{
+  "chapter_id": 35,
+  "title_cz": "Pošta a doručování",
+  "title_sk": "Pošta a doručovanie",
+  "title_th": "ไปรษณีย์และการจัดส่ง",
+  "level": "mírně pokročilý",
+  "words": [
+    {
+      "th": "ก่อนถึง",
+      "cz": "dříve",
+      "sk": "skôr",
+      "czph": "kón thúng"
+    },
+    {
+      "th": "เลยไป",
+      "cz": "napřed",
+      "sk": "napred",
+      "czph": "lé paj"
+    },
+    {
+      "th": "หลัง (จาก)",
+      "cz": "potom",
+      "sk": "potom",
+      "czph": "lang (džák)"
+    },
+    {
+      "th": "เสมอ",
+      "cz": "vždy",
+      "sk": "vždy",
+      "czph": "samoé"
+    },
+    {
+      "th": "บ่อย",
+      "cz": "často",
+      "sk": "často",
+      "czph": "bój"
+    },
+    {
+      "th": "ปกติ",
+      "cz": "obvykle",
+      "sk": "zvyčajne",
+      "czph": "pokaty"
+    },
+    {
+      "th": "ประจํา",
+      "cz": "stále (opakovaně)",
+      "sk": "stále (opakovane)",
+      "czph": "pradžam"
+    },
+    {
+      "th": "บางครั้ง",
+      "cz": "někdy",
+      "sk": "niekedy",
+      "czph": "báng khrang"
+    },
+    {
+      "th": "ไม่เคย",
+      "cz": "nikdy",
+      "sk": "nikdy",
+      "czph": "maj khoéj"
+    },
+    {
+      "th": "สี",
+      "cz": "barvy",
+      "sk": "farby",
+      "czph": "sí"
+    },
+    {
+      "th": "สีขาว",
+      "cz": "bílý",
+      "sk": "biely",
+      "czph": "sí kháu"
+    },
+    {
+      "th": "สีเหลือง",
+      "cz": "žlutý",
+      "sk": "žltý",
+      "czph": "sí lúang"
+    },
+    {
+      "th": "สีกากี",
+      "cz": "béžový",
+      "sk": "béžový",
+      "czph": "sí káký"
+    },
+    {
+      "th": "สีส้ม",
+      "cz": "oranžový, pomeranč.",
+      "sk": "oranžový, pomarančový",
+      "czph": "sí som"
+    },
+    {
+      "th": "สีชมพ ู",
+      "cz": "růžový",
+      "sk": "ružový",
+      "czph": "sí čomphú"
+    },
+    {
+      "th": "สีแดง",
+      "cz": "červený",
+      "sk": "červený",
+      "czph": "sí déng"
+    },
+    {
+      "th": "สีม่วง",
+      "cz": "fialový, purpurový",
+      "sk": "fialový, purpurový",
+      "czph": "sí muang"
+    },
+    {
+      "th": "สีนํ้า",
+      "cz": "modrý, světle",
+      "sk": "modrý, svetlý",
+      "czph": "sí nám"
+    },
+    {
+      "th": "สีฟา",
+      "cz": "modrý",
+      "sk": "modrý",
+      "czph": "sí fá"
+    },
+    {
+      "th": "สีนํ้าเงิน",
+      "cz": "modrý, tmavě",
+      "sk": "modrý, tmavý",
+      "czph": "sí nám ngoén"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันอยากส่งพัสดุครับ",
+      "cz": "Chci poslat balík.",
+      "sk": "Chcem poslať balík.",
+      "czph": "čan ják song phat du khrap"
+    },
+    {
+      "th": "จดหมายมาถึงแล้วค่ะ",
+      "cz": "Dopis už dorazil.",
+      "sk": "List už dorazil.",
+      "czph": "džot máj má thúng léu kha"
+    },
+    {
+      "th": "ค่าส่งเท่าไหร่ครับ",
+      "cz": "Kolik stojí poštovné?",
+      "sk": "Koľko stojí poštovné?",
+      "czph": "khá song thao raj khrap"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "chapter_id": 66,
+  "title_cz": "Hmyz a malá zvířata",
+  "title_sk": "Hmyz a malé zvieratá",
+  "title_th": "แมลงและสัตว์เล็ก",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "แมลง",
+      "cz": "hmyz",
+      "sk": "hmyz",
+      "czph": "maléng"
+    },
+    {
+      "th": "ตัวหนอนแมลง",
+      "cz": "larva",
+      "sk": "larva",
+      "czph": "tua nón maléng"
+    },
+    {
+      "th": "ปลอกดักแด้",
+      "cz": "kokon, zámotek",
+      "sk": "kokon, zámok",
+      "czph": "plók dak dé"
+    },
+    {
+      "th": "ตัวบุ้ง",
+      "cz": "housenka",
+      "sk": "húsenica",
+      "czph": "tua bung"
+    },
+    {
+      "th": "ตัวดักแด้",
+      "cz": "kukla",
+      "sk": "kukla",
+      "czph": "tua dak dé"
+    },
+    {
+      "th": "ตั๊กแตน",
+      "cz": "kobylka (luční)",
+      "sk": "kobylka (lúčna)",
+      "czph": "tak katén"
+    },
+    {
+      "th": "จิ้งหรีด",
+      "cz": "cvrček",
+      "sk": "cvrček",
+      "czph": "džing rýt"
+    },
+    {
+      "th": "ตั๊กแตนยักษ์",
+      "cz": "saranče",
+      "sk": "saranče",
+      "czph": "tak katén jak"
+    },
+    {
+      "th": "ตั๊กแตนตําข้าว",
+      "cz": "mantis (zoo)",
+      "sk": "mantis (zoo)",
+      "czph": "tak katén tam khao"
+    },
+    {
+      "th": "ด้วง",
+      "cz": "brouk",
+      "sk": "brouk",
+      "czph": "duang"
+    },
+    {
+      "th": "จักจั่น",
+      "cz": "cikáda",
+      "sk": "cikáda",
+      "czph": "džak kadžan"
+    },
+    {
+      "th": "แมลงสาบ",
+      "cz": "šváb",
+      "sk": "šváb",
+      "czph": "maléng sáp"
+    },
+    {
+      "th": "แมลงปอ",
+      "cz": "vážka, šídlo",
+      "sk": "vážka, šídlo",
+      "czph": "maléng pó"
+    },
+    {
+      "th": "ผีเสื้อ",
+      "cz": "motýl",
+      "sk": "motýl",
+      "czph": "phý súa"
+    },
+    {
+      "th": "หิ่งห้อย",
+      "cz": "světluška",
+      "sk": "svietluška",
+      "czph": "hyng hój"
+    },
+    {
+      "th": "ปลวก",
+      "cz": "termit, všekaz",
+      "sk": "termít, všekaz",
+      "czph": "pluak"
+    },
+    {
+      "th": "มด",
+      "cz": "mravenec",
+      "sk": "mravenec",
+      "czph": "mot"
+    },
+    {
+      "th": "เต่าทอง",
+      "cz": "beruška (zoo)",
+      "sk": "beruška (zoo)",
+      "czph": "tau thóng"
+    },
+    {
+      "th": "ยุง",
+      "cz": "komár",
+      "sk": "komár",
+      "czph": "jung"
+    },
+    {
+      "th": "แมงมุม",
+      "cz": "pavouk",
+      "sk": "pavouk",
+      "czph": "méng mum"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ยุงกัดฉันค่ะ",
+      "cz": "Kousl mě komár.",
+      "sk": "Uštiopol ma komár.",
+      "czph": "jung kat čan kha"
+    },
+    {
+      "th": "ผีเสื้อตัวนั้นสวยจังครับ",
+      "cz": "Tenhle motýl je krásný.",
+      "sk": "Tento motýľ je krásny.",
+      "czph": "phí súa túa nan suaj džang khrap"
+    },
+    {
+      "th": "ฉันกลัวแมงมุมครับ",
+      "cz": "Bojím se pavouků.",
+      "sk": "Bojím sa pavúkov.",
+      "czph": "čan klúa méng mum khrap"
+    }
+  ]
+}

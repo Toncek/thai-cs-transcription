@@ -1,0 +1,149 @@
+{
+  "chapter_id": 37,
+  "title_cz": "Vaření",
+  "title_sk": "Varenie",
+  "title_th": "การทำอาหาร",
+  "level": "mírně pokročilý",
+  "words": [
+    {
+      "th": "หนึงทุ่ม",
+      "cz": "devatenáct hodin",
+      "sk": "devätnásť hodín",
+      "czph": "nung thum"
+    },
+    {
+      "th": "สองทม ่",
+      "cz": "dvacet hodin",
+      "sk": "dvadsať hodín",
+      "czph": "són thum"
+    },
+    {
+      "th": "สามท ่ม",
+      "cz": "dvacet jedna hodin",
+      "sk": "dvadsať jedna hodín",
+      "czph": "sám thum"
+    },
+    {
+      "th": "สีท ่ม",
+      "cz": "dvacet dva hodin",
+      "sk": "dvadsať dva hodín",
+      "czph": "sí thum"
+    },
+    {
+      "th": "ห้าท ่ม",
+      "cz": "dvacet tři hodin",
+      "sk": "dvadsaťtri hodín",
+      "czph": "há thum"
+    },
+    {
+      "th": "เที่ยงคืน",
+      "cz": "půlnoc",
+      "sk": "polnoc",
+      "czph": "thýjang khún"
+    },
+    {
+      "th": "วัน",
+      "cz": "den",
+      "sk": "den",
+      "czph": "van"
+    },
+    {
+      "th": "สัปดาห์",
+      "cz": "týden",
+      "sk": "týždeň",
+      "czph": "sapadá"
+    },
+    {
+      "th": "อาทิตย์",
+      "cz": "týden (hovor. neděle)",
+      "sk": "týždeň (hovor. nedeľa)",
+      "czph": "áthyt"
+    },
+    {
+      "th": "เดือน",
+      "cz": "měsíc",
+      "sk": "mesiac",
+      "czph": "dúan"
+    },
+    {
+      "th": "ปฺ",
+      "cz": "rok",
+      "sk": "rok",
+      "czph": "pí"
+    },
+    {
+      "th": "สตวรรษ",
+      "cz": "století",
+      "sk": "storočie",
+      "czph": "satavat"
+    },
+    {
+      "th": "เมือวานนี้",
+      "cz": "včera",
+      "sk": "včera",
+      "czph": "múa ván ný"
+    },
+    {
+      "th": "วันนี้",
+      "cz": "dnes",
+      "sk": "dnes",
+      "czph": "van ný"
+    },
+    {
+      "th": "พร ่งนี้",
+      "cz": "zítra",
+      "sk": "zajtra",
+      "czph": "phrung ný"
+    },
+    {
+      "th": "มะรืนนี้",
+      "cz": "pozítří",
+      "sk": "pozajtra",
+      "czph": "marún ný"
+    },
+    {
+      "th": "อรุณ",
+      "cz": "ráno (úsvit, svítání)",
+      "sk": "ráno (úsvit, svitanie)",
+      "czph": "arun"
+    },
+    {
+      "th": "คืน",
+      "cz": "noc",
+      "sk": "noc",
+      "czph": "khún"
+    },
+    {
+      "th": "อักขระ",
+      "cz": "abeceda",
+      "sk": "abeceda",
+      "czph": "ak kcha rá"
+    },
+    {
+      "th": "ใ",
+      "cz": "slova s „aj“",
+      "sk": "slová s „aj“",
+      "czph": "aj máj múan"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันกำลังทำอาหารเย็นค่ะ",
+      "cz": "Připravuji večeři.",
+      "sk": "Pripravujem večeru.",
+      "czph": "čan kam lang tham á hán jen kha"
+    },
+    {
+      "th": "ใส่น้ำตาลนิดหน่อยครับ",
+      "cz": "Přidej trochu cukru.",
+      "sk": "Pridaj trochu cukru.",
+      "czph": "saj nam tán nyt nój khrap"
+    },
+    {
+      "th": "เนื้อหมูยังไม่สุกครับ",
+      "cz": "Vepřové ještě není hotové.",
+      "sk": "Bravčové ešte nie je hotové.",
+      "czph": "núa mú jang maj suk khrap"
+    }
+  ]
+}

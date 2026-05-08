@@ -1,0 +1,149 @@
+{
+  "chapter_id": 48,
+  "title_cz": "Doprava II",
+  "title_sk": "Doprava II",
+  "title_th": "การขนส่ง II",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "น้า",
+      "cz": "teta, strýc (ml.bratr nebo sestra matky)",
+      "sk": "teta, strýc (ml.bratr nebo sestra matky)",
+      "czph": "ná"
+    },
+    {
+      "th": "อา",
+      "cz": "teta, strýc (ml.bratr nebo sestra otce)",
+      "sk": "teta, strýc (ml.bratr nebo sestra otce)",
+      "czph": "á"
+    },
+    {
+      "th": "พ่อ",
+      "cz": "otec",
+      "sk": "otec",
+      "czph": "phó"
+    },
+    {
+      "th": "แม่",
+      "cz": "matka",
+      "sk": "matka",
+      "czph": "mé"
+    },
+    {
+      "th": "ลูกชาย",
+      "cz": "syn",
+      "sk": "syn",
+      "czph": "lúk čáj"
+    },
+    {
+      "th": "ลูกสาว",
+      "cz": "dcera",
+      "sk": "dcéra",
+      "czph": "lúk sáu"
+    },
+    {
+      "th": "พี่ชาย",
+      "cz": "bratr (starší)",
+      "sk": "brat (starší)",
+      "czph": "phý čáj"
+    },
+    {
+      "th": "พี่สาว",
+      "cz": "sestra (starší)",
+      "sk": "sestra (starší)",
+      "czph": "phý sáu"
+    },
+    {
+      "th": "น้องชาย",
+      "cz": "bratr (mladší)",
+      "sk": "brat (mladší)",
+      "czph": "nóng čáj"
+    },
+    {
+      "th": "น้องสาว",
+      "cz": "sestra (mladší)",
+      "sk": "sestra (mladší)",
+      "czph": "nóng sáu"
+    },
+    {
+      "th": "ลูกพี่ ลูกน้อง",
+      "cz": "sestřenice, bratranec",
+      "sk": "sesternica, bratranec",
+      "czph": "lúk phý, lúk nóng"
+    },
+    {
+      "th": "หลาน",
+      "cz": "vnouče",
+      "sk": "vnuk",
+      "czph": "lán"
+    },
+    {
+      "th": "หลานชาย",
+      "cz": "synovec",
+      "sk": "synovec",
+      "czph": "lán čáj"
+    },
+    {
+      "th": "หลานสาว",
+      "cz": "neteř",
+      "sk": "neteř",
+      "czph": "lán sáu"
+    },
+    {
+      "th": "สาม ี",
+      "cz": "manžel",
+      "sk": "manžel",
+      "czph": "sámí"
+    },
+    {
+      "th": "ภรรยา",
+      "cz": "manželka",
+      "sk": "manželka",
+      "czph": "phanrajá"
+    },
+    {
+      "th": "เมีย",
+      "cz": "manželka",
+      "sk": "manželka",
+      "czph": "míja"
+    },
+    {
+      "th": "พ่อแม่",
+      "cz": "rodiče",
+      "sk": "rodičia",
+      "czph": "phó mé"
+    },
+    {
+      "th": "ลูก",
+      "cz": "dítě",
+      "sk": "dieťa",
+      "czph": "lúk"
+    },
+    {
+      "th": "ลูกชายคนโต",
+      "cz": "syn (nejstarší)",
+      "sk": "syn (najstarší)",
+      "czph": "lúk čáj khontó"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "รถเมล์สายนี้ไปสนามบินไหมครับ",
+      "cz": "Jede tento autobus na letiště?",
+      "sk": "Ide tento autobus na letisko?",
+      "czph": "rot mé sáj ný paj sanám bin maj khrap"
+    },
+    {
+      "th": "ฉันอยากเช่ารถยนต์ค่ะ",
+      "cz": "Chci si pronajmout auto.",
+      "sk": "Chcem si prenajať auto.",
+      "czph": "čan ják čao rot jon kha"
+    },
+    {
+      "th": "รถไฟใต้ดินสะดวกมากครับ",
+      "cz": "Metro je velmi pohodlné.",
+      "sk": "Metro je veľmi pohodlné.",
+      "czph": "rot faj táj dyn sa duak mák khrap"
+    }
+  ]
+}

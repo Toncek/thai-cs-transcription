@@ -1,0 +1,149 @@
+{
+  "chapter_id": 63,
+  "title_cz": "Souhlas a nesouhlas",
+  "title_sk": "Súhlas a nesúhlas",
+  "title_th": "การเห็นด้วยและไม่เห็นด้วย",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "รองเท้าแตะ",
+      "cz": "sandály",
+      "sk": "sandále",
+      "czph": "róng thau tae"
+    },
+    {
+      "th": "การแต่งกาย",
+      "cz": "oblek",
+      "sk": "oblek",
+      "czph": "kán taéng káj"
+    },
+    {
+      "th": "แต่งกายชุดสากถ",
+      "cz": "v obleku (společenském)",
+      "sk": "v obleku (spoločenskom)",
+      "czph": "taéng káj čut sákon"
+    },
+    {
+      "th": "หมวก",
+      "cz": "čepice",
+      "sk": "čapka",
+      "czph": "múak"
+    },
+    {
+      "th": "หมวกแก๊ป",
+      "cz": "čepice (s kšiltem)",
+      "sk": "čapka (so šiltom)",
+      "czph": "múak kaép"
+    },
+    {
+      "th": "หมวกปฺก",
+      "cz": "klobouk",
+      "sk": "klobúk",
+      "czph": "múak pík"
+    },
+    {
+      "th": "งอบ",
+      "cz": "klobouk (bambusový)",
+      "sk": "klobúk (bambusový)",
+      "czph": "ngóp"
+    },
+    {
+      "th": "เครื่องแบบ",
+      "cz": "uniforma",
+      "sk": "uniforma",
+      "czph": "khrúang baéb"
+    },
+    {
+      "th": "เสื้อยืด",
+      "cz": "tričko",
+      "sk": "tričko",
+      "czph": "súa jút"
+    },
+    {
+      "th": "กางเกงใน",
+      "cz": "slipy, spodky",
+      "sk": "slipy, spodky",
+      "czph": "káng kéng naj"
+    },
+    {
+      "th": "ถุงน่องเต็มตัว",
+      "cz": "punčochové kalhoty",
+      "sk": "pančuchové nohavice",
+      "czph": "thung nóng tem túa"
+    },
+    {
+      "th": "ถุงน่อง",
+      "cz": "punčochy (dámské)",
+      "sk": "pančuchy (dámske)",
+      "czph": "thung nóng"
+    },
+    {
+      "th": "ยกทรง",
+      "cz": "podprsenka",
+      "sk": "podprsenka",
+      "czph": "jok song"
+    },
+    {
+      "th": "ถุงท้า",
+      "cz": "ponožky",
+      "sk": "ponožky",
+      "czph": "thung tháu"
+    },
+    {
+      "th": "ถุงท้ายาว",
+      "cz": "punčochy, podkolenky",
+      "sk": "pančuchy, podkolenky",
+      "czph": "thung tháu jáu"
+    },
+    {
+      "th": "ชุดว่ยมํ้า",
+      "cz": "plavky",
+      "sk": "plavky",
+      "czph": "čut váj nám"
+    },
+    {
+      "th": "สวม",
+      "cz": "obléci",
+      "sk": "obliecť",
+      "czph": "súam"
+    },
+    {
+      "th": "ถอด",
+      "cz": "svléknout",
+      "sk": "svliecť",
+      "czph": "thót"
+    },
+    {
+      "th": "เครื่องแต่งกาย",
+      "cz": "kostým (tradiční)",
+      "sk": "kostým (tradičný)",
+      "czph": "khrúang téng káj"
+    },
+    {
+      "th": "เครื่องแต่งญี่ปุ็น",
+      "cz": "kostým (japonský trad.)",
+      "sk": "kostým (japonský trad.)",
+      "czph": "khrúang téng káj jípun"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันเห็นด้วยค่ะ",
+      "cz": "Souhlasím.",
+      "sk": "Súhlasím.",
+      "czph": "čan hen dúaj kha"
+    },
+    {
+      "th": "ผมไม่คิดอย่างนั้นครับ",
+      "cz": "Já si to nemyslím.",
+      "sk": "Ja si to nemyslím.",
+      "czph": "phom maj khyd jáng nan khrap"
+    },
+    {
+      "th": "แน่นอนครับ",
+      "cz": "Samozřejmě.",
+      "sk": "Samozrejme.",
+      "czph": "né nón khrap"
+    }
+  ]
+}

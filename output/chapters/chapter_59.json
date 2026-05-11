@@ -1,0 +1,152 @@
+{
+  "id": 59,
+  "blockId": 6,
+  "name": "Úrady III",
+  "orderIndex": 58,
+  "words": [
+    {
+      "id": 1733,
+      "th": "ภูมิลําเนา",
+      "cz": "bydliště (sídlo)",
+      "sk": "bydlisko (sídlo)",
+      "czph": "phúmlamnau",
+      "skph": "phúmlamnau"
+    },
+    {
+      "id": 1734,
+      "th": "จดทะเบียนสมรส",
+      "cz": "registrace manželství",
+      "sk": "registrácia sobáša",
+      "czph": "džot thabíjan somrot",
+      "skph": "džot thabíjan somrot"
+    },
+    {
+      "id": 1735,
+      "th": "ใบทะเบียนสมรส",
+      "cz": "oddací list",
+      "sk": "odvodný list",
+      "czph": "baj thabíjan somrot",
+      "skph": "baj thabíjan somrot"
+    },
+    {
+      "id": 1736,
+      "th": "จดทะเบียนหย่า",
+      "cz": "registrace rozvodu",
+      "sk": "registrácia rozvodu",
+      "czph": "džot thabíjan já",
+      "skph": "džot thabíjan já"
+    },
+    {
+      "id": 1737,
+      "th": "สูติบัตร",
+      "cz": "rodný list",
+      "sk": "rodný list",
+      "czph": "súty bat",
+      "skph": "súty bat"
+    },
+    {
+      "id": 1738,
+      "th": "แจ้งเกิด",
+      "cz": "ohlášení narození",
+      "sk": "ohlášení narození",
+      "czph": "džéng két",
+      "skph": "džéng két"
+    },
+    {
+      "id": 1739,
+      "th": "ใบมรณบัตร",
+      "cz": "úmrtní list",
+      "sk": "úmrtný list",
+      "czph": "baj morana bát",
+      "skph": "baj morana bát"
+    },
+    {
+      "id": 1740,
+      "th": "แจ้งตาย",
+      "cz": "ohlášení úmrtí",
+      "sk": "ohlásenie úmrtia",
+      "czph": "džéng táj",
+      "skph": "džéng táj"
+    },
+    {
+      "id": 1741,
+      "th": "กองตรวจคนเข้าเมือง",
+      "cz": "imigrační úřad",
+      "sk": "imigračný úrad",
+      "czph": "kóng truat khon kháu múang",
+      "skph": "kóng truat khon kháu múang"
+    },
+    {
+      "id": 1742,
+      "th": "ใบทะเบียนคนต่างด้าว",
+      "cz": "přihlášení k pobytu (cizinec)",
+      "sk": "přihlášení k pobytu (cizinec)",
+      "czph": "baj thabíjan khon táng dáu",
+      "skph": "baj thabíjan khon táng dáu"
+    },
+    {
+      "id": 1743,
+      "th": "กรมศุลกากร",
+      "cz": "celní úřad",
+      "sk": "celní úřad",
+      "czph": "krom sunlakákon",
+      "skph": "krom sunlakákon"
+    },
+    {
+      "id": 1744,
+      "th": "ภาษีศุลกากร",
+      "cz": "clo",
+      "sk": "clo",
+      "czph": "phásí sunlakákon",
+      "skph": "phásí sunlakákon"
+    },
+    {
+      "id": 1745,
+      "th": "เงินภาษี",
+      "cz": "daň",
+      "sk": "daň",
+      "czph": "ngén phásí",
+      "skph": "ngén phásí"
+    },
+    {
+      "id": 1746,
+      "th": "กรมสรรพากร",
+      "cz": "finanční úřad",
+      "sk": "finančný úrad",
+      "czph": "krom sanphákón",
+      "skph": "krom sanphákón"
+    },
+    {
+      "id": 1747,
+      "th": "ภาษีเงินได้",
+      "cz": "daň ze zisku (příjmu)",
+      "sk": "daň z príjmu",
+      "czph": "phásí ngén dáj",
+      "skph": "phásí ngén dáj"
+    },
+    {
+      "id": 1748,
+      "th": "ภาษีมูลค่าเพิ่ม",
+      "cz": "DPH",
+      "sk": "DPH",
+      "czph": "phásí múnlakháphém",
+      "skph": "phásí múnlakháphém"
+    },
+    {
+      "id": 1749,
+      "th": "หนังสือมอบอํานาจ",
+      "cz": "plná moc",
+      "sk": "plná moc",
+      "czph": "nangsú móp amnát",
+      "skph": "nangsú móp amnát"
+    },
+    {
+      "id": 1750,
+      "th": "อากรแสตมป",
+      "cz": "cenina",
+      "sk": "cenník",
+      "czph": "ákon satém",
+      "skph": "ákon satém"
+    }
+  ]
+}

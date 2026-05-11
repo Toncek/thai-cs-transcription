@@ -1,0 +1,296 @@
+{
+  "id": 46,
+  "blockId": 5,
+  "name": "Stavy a príznaky",
+  "orderIndex": 45,
+  "words": [
+    {
+      "id": 1378,
+      "th": "การรักษาพยาบาล",
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "czph": "kánraksá phajábán",
+      "skph": "kánraksá phajábán"
+    },
+    {
+      "id": 1379,
+      "th": "อาการป็วย",
+      "cz": "stavy, pocity (med.)",
+      "sk": "stavy, pocity (med.)",
+      "czph": "ákán puaj",
+      "skph": "ákán puaj"
+    },
+    {
+      "id": 1380,
+      "th": "เหนื่อย",
+      "cz": "unavený",
+      "sk": "unavený",
+      "czph": "núaj",
+      "skph": "núaj"
+    },
+    {
+      "id": 1381,
+      "th": "อ่อนเพลีย",
+      "cz": "vyčerpaný",
+      "sk": "vyčerpaný",
+      "czph": "ón plíja",
+      "skph": "ón plíja"
+    },
+    {
+      "id": 1382,
+      "th": "หน้าซีด",
+      "cz": "bledý",
+      "sk": "bledý",
+      "czph": "ná sít",
+      "skph": "ná sít"
+    },
+    {
+      "id": 1383,
+      "th": "ปวดหัว",
+      "cz": "bolest hlavy",
+      "sk": "bolesť hlavy",
+      "czph": "puat hua",
+      "skph": "puat hua"
+    },
+    {
+      "id": 1384,
+      "th": "ปวดท้อง",
+      "cz": "bolest břicha (žaludku)",
+      "sk": "bolesť brucha (žalúdka)",
+      "czph": "puat thóng",
+      "skph": "puat thóng"
+    },
+    {
+      "id": 1385,
+      "th": "หน้ามืด",
+      "cz": "mdloby",
+      "sk": "mdloby",
+      "czph": "ná mút",
+      "skph": "ná mút"
+    },
+    {
+      "id": 1386,
+      "th": "หูอื้อ",
+      "cz": "zvonit v uších",
+      "sk": "zvonit v uších",
+      "czph": "hú ú",
+      "skph": "hú ú"
+    },
+    {
+      "id": 1387,
+      "th": "คลื่นไส้",
+      "cz": "nevolno, mdlo",
+      "sk": "nevoľno, mdlá",
+      "czph": "khlún saj",
+      "skph": "khlún saj"
+    },
+    {
+      "id": 1388,
+      "th": "อาเจียน",
+      "cz": "zvracet",
+      "sk": "vrátiť",
+      "czph": "ádžijan",
+      "skph": "ádžijan"
+    },
+    {
+      "id": 1389,
+      "th": "อาหารไม่ย่อย",
+      "cz": "trávicí potíže",
+      "sk": "tráviace ťažkosti",
+      "czph": "áhán maj jój",
+      "skph": "áhán maj jój"
+    },
+    {
+      "id": 1390,
+      "th": "หมดสต ิ",
+      "cz": "ztratit vědomí",
+      "sk": "stratiť vedomie",
+      "czph": "mot saty",
+      "skph": "mot saty"
+    },
+    {
+      "id": 1391,
+      "th": "ได้สติ / ฟั๊น",
+      "cz": "probrat se z bezvědomí",
+      "sk": "prebudiť sa z bezvedomia",
+      "czph": "dáj saty / fún",
+      "skph": "dáj saty / fún"
+    },
+    {
+      "id": 1392,
+      "th": "อึดอัด / แน่นหน้าอก",
+      "cz": "tlak na prsou",
+      "sk": "tlak na prsou",
+      "czph": "út at / nén náok",
+      "skph": "út at / nén náok"
+    },
+    {
+      "id": 1393,
+      "th": "เบื่ออาหาร",
+      "cz": "nechutenství",
+      "sk": "nechutenstvo",
+      "czph": "búa áhán",
+      "skph": "búa áhán"
+    },
+    {
+      "id": 1394,
+      "th": "ท้องผูก",
+      "cz": "zácpa",
+      "sk": "zácpa",
+      "czph": "thóng phúk",
+      "skph": "thóng phúk"
+    },
+    {
+      "id": 1395,
+      "th": "ท้องร่วง",
+      "cz": "průjem",
+      "sk": "průjem",
+      "czph": "thóng ruang",
+      "skph": "thóng ruang"
+    },
+    {
+      "id": 1396,
+      "th": "หนาวสั่น",
+      "cz": "třást se, chvět",
+      "sk": "trasieť sa, chvet",
+      "czph": "náu san",
+      "skph": "náu san"
+    },
+    {
+      "id": 1397,
+      "th": "คัน",
+      "cz": "svědět",
+      "sk": "svedieť",
+      "czph": "khan",
+      "skph": "khan"
+    },
+    {
+      "id": 1398,
+      "th": "บวม",
+      "cz": "otok",
+      "sk": "opuch",
+      "czph": "buam",
+      "skph": "buam"
+    },
+    {
+      "id": 1399,
+      "th": "มีไข้",
+      "cz": "mít horečku",
+      "sk": "mať horúčku",
+      "czph": "mí khaj",
+      "skph": "mí khaj"
+    },
+    {
+      "id": 1400,
+      "th": "ไอ",
+      "cz": "kašlat, kašel",
+      "sk": "kašľať, kašeľ",
+      "czph": "aj",
+      "skph": "aj"
+    },
+    {
+      "id": 1401,
+      "th": "จาม",
+      "cz": "kýchat",
+      "sk": "kýchat",
+      "czph": "džám",
+      "skph": "džám"
+    },
+    {
+      "id": 1402,
+      "th": "สะอึก",
+      "cz": "škytat, škytavka",
+      "sk": "škriabeť, škriabanie",
+      "czph": "saúk",
+      "skph": "saúk"
+    },
+    {
+      "id": 1403,
+      "th": "เรอ",
+      "cz": "říhat, krkat",
+      "sk": "rieť, krkať",
+      "czph": "ré",
+      "skph": "ré"
+    },
+    {
+      "id": 1404,
+      "th": "มีเสมหะ",
+      "cz": "vykašlávat hlen",
+      "sk": "vykašľať hlien",
+      "czph": "mí sémha",
+      "skph": "mí sémha"
+    },
+    {
+      "id": 1405,
+      "th": "นํ้ามูก",
+      "cz": "nosní sekret („holub“)",
+      "sk": "nosný sekret („holub“)",
+      "czph": "nám múk",
+      "skph": "nám múk"
+    },
+    {
+      "id": 1406,
+      "th": "นํ้าลาย",
+      "cz": "sliny",
+      "sk": "sliny",
+      "czph": "nám láj",
+      "skph": "nám láj"
+    },
+    {
+      "id": 1407,
+      "th": "นํ้าลายไหล",
+      "cz": "slinit",
+      "sk": "slinit",
+      "czph": "nám láj laj",
+      "skph": "nám láj laj"
+    },
+    {
+      "id": 1408,
+      "th": "เหงื่อออก",
+      "cz": "potit se",
+      "sk": "pociťovať sa",
+      "czph": "ngúa ók",
+      "skph": "ngúa ók"
+    },
+    {
+      "id": 1409,
+      "th": "เลือดออก",
+      "cz": "krvácení",
+      "sk": "krvácanie",
+      "czph": "lúat ók",
+      "skph": "lúat ók"
+    },
+    {
+      "id": 1410,
+      "th": "เจ็บ / ปวด",
+      "cz": "bolet",
+      "sk": "bolíť",
+      "czph": "džep / puat",
+      "skph": "džep / puat"
+    },
+    {
+      "id": 1411,
+      "th": "อักเสบ",
+      "cz": "zánět, zápal",
+      "sk": "zápal",
+      "czph": "aksép",
+      "skph": "aksép"
+    },
+    {
+      "id": 1412,
+      "th": "ติดเชื้อ",
+      "cz": "infekce",
+      "sk": "infekcia",
+      "czph": "tytčúa",
+      "skph": "tytčúa"
+    },
+    {
+      "id": 1413,
+      "th": "เป่นหนอง",
+      "cz": "mít vřed",
+      "sk": "mít vřed",
+      "czph": "pen nóng",
+      "skph": "pen nóng"
+    }
+  ]
+}

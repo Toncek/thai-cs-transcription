@@ -1,0 +1,224 @@
+{
+  "id": 26,
+  "blockId": 3,
+  "name": "Reštaurácia III",
+  "orderIndex": 25,
+  "words": [
+    {
+      "id": 748,
+      "th": "สปาเกตตี้",
+      "cz": "špagety",
+      "sk": "špagety",
+      "czph": "sapáket tý",
+      "skph": "sapáket tý"
+    },
+    {
+      "id": 749,
+      "th": "สตูเนึ้อ",
+      "cz": "biftek dušený",
+      "sk": "biftek dusený",
+      "czph": "satú núa",
+      "skph": "satú núa"
+    },
+    {
+      "id": 750,
+      "th": "ไข่เจียว",
+      "cz": "omeleta",
+      "sk": "omeleta",
+      "czph": "khaj džijao",
+      "skph": "khaj džijao"
+    },
+    {
+      "id": 751,
+      "th": "สลัด",
+      "cz": "salát",
+      "sk": "šalát",
+      "czph": "salat",
+      "skph": "salat"
+    },
+    {
+      "id": 752,
+      "th": "ข้าวแกงกะหรี่",
+      "cz": "rýže s duš.mas. na kari (Jap)",
+      "sk": "ryža s duš. mäsom na kari (Jap)",
+      "czph": "kháo kéng karý",
+      "skph": "kháo kéng karý"
+    },
+    {
+      "id": 753,
+      "th": "หอยนางรนชุบแปงทอด",
+      "cz": "smažené ústřice",
+      "sk": "smažené ústřice",
+      "czph": "hój náng rom čup péng thót",
+      "skph": "hój náng rom čup péng thót"
+    },
+    {
+      "id": 754,
+      "th": "ไก่ทอด",
+      "cz": "smažené kuře",
+      "sk": "vyprážané kura",
+      "czph": "kaj thót",
+      "skph": "kaj thót"
+    },
+    {
+      "id": 755,
+      "th": "ร้านกาแพ",
+      "cz": "kavárna",
+      "sk": "kaviareň",
+      "czph": "rán káfé",
+      "skph": "rán káfé"
+    },
+    {
+      "id": 756,
+      "th": "เบียร์การ์เดน",
+      "cz": "pivní zahrada",
+      "sk": "pivná záhrada",
+      "czph": "bija káden",
+      "skph": "bija káden"
+    },
+    {
+      "id": 757,
+      "th": "สวนอาหาร",
+      "cz": "zahradní restaurace",
+      "sk": "záhradná reštaurácia",
+      "czph": "suan áhán",
+      "skph": "suan áhán"
+    },
+    {
+      "id": 758,
+      "th": "โรงอาหาร",
+      "cz": "jídelna",
+      "sk": "jedáleň",
+      "czph": "róng áhán",
+      "skph": "róng áhán"
+    },
+    {
+      "id": 759,
+      "th": "อาหารเช้า",
+      "cz": "snídaně",
+      "sk": "raňajky",
+      "czph": "áhán čáo",
+      "skph": "áhán čáo"
+    },
+    {
+      "id": 760,
+      "th": "อาหารกลางวัน",
+      "cz": "oběd",
+      "sk": "obed",
+      "czph": "áhán kláng van",
+      "skph": "áhán kláng van"
+    },
+    {
+      "id": 761,
+      "th": "อาหารว่าง",
+      "cz": "přesnídávka",
+      "sk": "preobedová desiata",
+      "czph": "áhán váng",
+      "skph": "áhán váng"
+    },
+    {
+      "id": 762,
+      "th": "อาหารเย็น",
+      "cz": "večeře",
+      "sk": "večera",
+      "czph": "áhán jen",
+      "skph": "áhán jen"
+    },
+    {
+      "id": 763,
+      "th": "อาหารแช่แข็ง",
+      "cz": "jídlo mražené",
+      "sk": "jídlo mražené",
+      "czph": "áhán čí kheng",
+      "skph": "áhán čí kheng"
+    },
+    {
+      "id": 764,
+      "th": "อาหารกระปอ ง",
+      "cz": "jídlo konzervované",
+      "sk": "konzervované jedlo",
+      "czph": "áhán krapong",
+      "skph": "áhán krapong"
+    },
+    {
+      "id": 765,
+      "th": "อาหารแห้ง",
+      "cz": "jídlo sušené",
+      "sk": "sušené jedlo",
+      "czph": "áhán héng",
+      "skph": "áhán héng"
+    },
+    {
+      "id": 766,
+      "th": "อาหารญี่ปุ็น",
+      "cz": "jídlo japonské",
+      "sk": "japonské jedlo",
+      "czph": "áhán jípun",
+      "skph": "áhán jípun"
+    },
+    {
+      "id": 767,
+      "th": "อาหารจีน",
+      "cz": "jídlo čínské",
+      "sk": "čínske jedlo",
+      "czph": "áhán džín",
+      "skph": "áhán džín"
+    },
+    {
+      "id": 768,
+      "th": "อาหารฝรั่ง",
+      "cz": "jídlo evropské",
+      "sk": "európske jedlo",
+      "czph": "áhán faranf",
+      "skph": "áhán faranf"
+    },
+    {
+      "id": 769,
+      "th": "อาหารมังสวิรัติ",
+      "cz": "jídlo vegetariánské",
+      "sk": "jídlo vegetariánské",
+      "czph": "áhán mangsavírát",
+      "skph": "áhán mangsavírát"
+    },
+    {
+      "id": 770,
+      "th": "โปรตีน",
+      "cz": "bílkovina",
+      "sk": "bielkovina",
+      "czph": "prótýn",
+      "skph": "prótýn"
+    },
+    {
+      "id": 771,
+      "th": "ไขมัน",
+      "cz": "tuk",
+      "sk": "tuk",
+      "czph": "khaj man",
+      "skph": "khaj man"
+    },
+    {
+      "id": 772,
+      "th": "แปง",
+      "cz": "škrob",
+      "sk": "škrob",
+      "czph": "péng",
+      "skph": "péng"
+    },
+    {
+      "id": 773,
+      "th": "ไวตามิน",
+      "cz": "vitamín",
+      "sk": "vitamín",
+      "czph": "vajtámin",
+      "skph": "vajtámin"
+    },
+    {
+      "id": 774,
+      "th": "แคลเซี่ยม",
+      "cz": "vápník",
+      "sk": "vápnik",
+      "czph": "khélsíjam",
+      "skph": "khélsíjam"
+    }
+  ]
+}

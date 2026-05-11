@@ -1,0 +1,104 @@
+{
+  "id": 20,
+  "blockId": 2,
+  "name": "PRAX 2 – Popis domova",
+  "orderIndex": 19,
+  "words": [
+    {
+      "id": 579,
+      "th": "ผมสบายดีครับ",
+      "cz": "Mám se dobře (říká muž).",
+      "sk": "Mám sa dobre (hovorí muž).",
+      "czph": "phom sabáj dý khrap",
+      "skph": "phom sabáj dý khrap"
+    },
+    {
+      "id": 580,
+      "th": "สวัสดีครับ",
+      "cz": "Dobrý den (říká muž).",
+      "sk": "Dobrý deň (hovorí muž).",
+      "czph": "savat dý khrap",
+      "skph": "savat dý khrap"
+    },
+    {
+      "id": 581,
+      "th": "อายุเท่าไหร่ครับ",
+      "cz": "Kolik je vám let?",
+      "sk": "Koľko máte rokov?",
+      "czph": "á ju thao raj khrap",
+      "skph": "á ju thao raj khrap"
+    },
+    {
+      "id": 582,
+      "th": "คุณชอบสีอะไรครับ",
+      "cz": "Jakou barvu máte rádi?",
+      "sk": "Akú farbu máte radi?",
+      "czph": "khun čóp sí a raj khrap",
+      "skph": "khun čóp sí a raj khrap"
+    },
+    {
+      "id": 583,
+      "th": "ขอบคุณครับ",
+      "cz": "Děkuji (říká muž).",
+      "sk": "Ďakujem (hovorí muž).",
+      "czph": "khóp khun khrap",
+      "skph": "khóp khun khrap"
+    },
+    {
+      "id": 584,
+      "th": "ไม่เป็นไรครับ",
+      "cz": "Není zač.",
+      "sk": "Niet za čo.",
+      "czph": "maj pen raj khrap",
+      "skph": "maj pen raj khrap"
+    },
+    {
+      "id": 585,
+      "th": "ขอโทษครับ",
+      "cz": "Promiňte.",
+      "sk": "Prepáčte.",
+      "czph": "khó thót khrap",
+      "skph": "khó thót khrap"
+    },
+    {
+      "id": 586,
+      "th": "พูดภาษาไทยได้ไหมครับ",
+      "cz": "Mluvíte thajsky?",
+      "sk": "Hovoríte thajsky?",
+      "czph": "phút phá sá thaj daj maj khrap",
+      "skph": "phút phá sá thaj daj maj khrap"
+    },
+    {
+      "id": 587,
+      "th": "เข้าใจไหมครับ",
+      "cz": "Rozumíte?",
+      "sk": "Rozumiete?",
+      "czph": "khao džaj maj khrap",
+      "skph": "khao džaj maj khrap"
+    },
+    {
+      "id": 588,
+      "th": "ไม่เข้าใจครับ",
+      "cz": "Nerozumím.",
+      "sk": "Nerozumiem.",
+      "czph": "maj khao džaj khrap",
+      "skph": "maj khao džaj khrap"
+    },
+    {
+      "id": 589,
+      "th": "หิวข้าวไหมครับ",
+      "cz": "Máte hlad?",
+      "sk": "Máte hlad?",
+      "czph": "hiu kháu maj khrap",
+      "skph": "hiu kháu maj khrap"
+    },
+    {
+      "id": 590,
+      "th": "กินข้าวหรือยังครับ",
+      "cz": "Už jste jedli?",
+      "sk": "Už ste jedli?",
+      "czph": "kin kháu rú jang khrap",
+      "skph": "kin kháu rú jang khrap"
+    }
+  ]
+}

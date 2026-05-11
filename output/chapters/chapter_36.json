@@ -1,0 +1,312 @@
+{
+  "id": 36,
+  "blockId": 4,
+  "name": "Auto – exteriér a motor",
+  "orderIndex": 35,
+  "words": [
+    {
+      "id": 1055,
+      "th": "รถยนต์",
+      "cz": "auto",
+      "sk": "auto",
+      "czph": "rot jon",
+      "skph": "rot jon"
+    },
+    {
+      "id": 1056,
+      "th": "ปายทะเบียนรถ",
+      "cz": "poznávací značka",
+      "sk": "poznávacia značka",
+      "czph": "pa ? já tha bian rot",
+      "skph": "pa ? já tha bian rot"
+    },
+    {
+      "id": 1057,
+      "th": "ไฟหน้า",
+      "cz": "světla přední",
+      "sk": "světla přední",
+      "czph": "faj ná",
+      "skph": "faj ná"
+    },
+    {
+      "id": 1058,
+      "th": "ไฟเลี้ยว",
+      "cz": "světla směrová",
+      "sk": "smerové svetlá",
+      "czph": "faj lyau",
+      "skph": "faj lyau"
+    },
+    {
+      "id": 1059,
+      "th": "ไฟจอดรถ",
+      "cz": "světla parkovací",
+      "sk": "parkovacie svetlá",
+      "czph": "faj džót rot",
+      "skph": "faj džót rot"
+    },
+    {
+      "id": 1060,
+      "th": "กันชนหน้า",
+      "cz": "nárazník přední",
+      "sk": "predný nárazník",
+      "czph": "kan čon ná",
+      "skph": "kan čon ná"
+    },
+    {
+      "id": 1061,
+      "th": "ฝากระโปรงหน้า",
+      "cz": "kapota přední",
+      "sk": "predná kapota",
+      "czph": "fá kona pórng ná",
+      "skph": "fá kona pórng ná"
+    },
+    {
+      "id": 1062,
+      "th": "เสาอากาศ",
+      "cz": "anténa",
+      "sk": "anténa",
+      "czph": "sao á kát",
+      "skph": "sao á kát"
+    },
+    {
+      "id": 1063,
+      "th": "ยางรถยนต์ / ล้อรถ",
+      "cz": "pneumatika / kolo",
+      "sk": "pneumatika / kolo",
+      "czph": "jáng rot jon / ló rot",
+      "skph": "jáng rot jon / ló rot"
+    },
+    {
+      "id": 1064,
+      "th": "ล้อแม็ก",
+      "cz": "disk kola",
+      "sk": "disk kolesa",
+      "czph": "ló mek",
+      "skph": "ló mek"
+    },
+    {
+      "id": 1065,
+      "th": "ไฟเบรค",
+      "cz": "světla brzdová",
+      "sk": "brzdové svetlá",
+      "czph": "faj bérk",
+      "skph": "faj bérk"
+    },
+    {
+      "id": 1066,
+      "th": "ไฟท้าย",
+      "cz": "světla koncová",
+      "sk": "koncové svetlá",
+      "czph": "faj tháj",
+      "skph": "faj tháj"
+    },
+    {
+      "id": 1067,
+      "th": "ไฟถอยหลัง",
+      "cz": "světla couvací",
+      "sk": "cúvacie svetlá",
+      "czph": "faj thój lang",
+      "skph": "faj thój lang"
+    },
+    {
+      "id": 1068,
+      "th": "ถงั นํ้ามัน",
+      "cz": "nádrž palivová",
+      "sk": "palivová nádrž",
+      "czph": "thaga nam man",
+      "skph": "thaga nam man"
+    },
+    {
+      "id": 1069,
+      "th": "ที่เก็บของท้ายรถ",
+      "cz": "zavazadlový prostor",
+      "sk": "zavazadlový prostor",
+      "czph": "thí kep khóng tháj rot",
+      "skph": "thí kep khóng tháj rot"
+    },
+    {
+      "id": 1070,
+      "th": "สปอยเลอร์ท้าย",
+      "cz": "spoiler zadní",
+      "sk": "zadný spoiler",
+      "czph": "sa pój léó tháj",
+      "skph": "sa pój léó tháj"
+    },
+    {
+      "id": 1071,
+      "th": "ท่อไอเสีย",
+      "cz": "výfuk",
+      "sk": "výfuk",
+      "czph": "thó aj sia",
+      "skph": "thó aj sia"
+    },
+    {
+      "id": 1072,
+      "th": "รถสปอร์ต",
+      "cz": "auto sportovní",
+      "sk": "sportové auto",
+      "czph": "rot spóta",
+      "skph": "rot spóta"
+    },
+    {
+      "id": 1073,
+      "th": "รถคูเป",
+      "cz": "auto kupé",
+      "sk": "kupé auto",
+      "czph": "rot khú pé ?",
+      "skph": "rot khú pé ?"
+    },
+    {
+      "id": 1074,
+      "th": "รถแวน",
+      "cz": "auto dodávkové, van",
+      "sk": "dodávkové auto, van",
+      "czph": "rot vén",
+      "skph": "rot vén"
+    },
+    {
+      "id": 1075,
+      "th": "รถซีดาน",
+      "cz": "auto sedan",
+      "sk": "auto sedan",
+      "czph": "rot sí dán",
+      "skph": "rot sí dán"
+    },
+    {
+      "id": 1076,
+      "th": "รถสเตชั่นแวกอน",
+      "cz": "auto kombi, „stejšn“",
+      "sk": "kombi auto, „stejšn“",
+      "czph": "rot saté čan vé kón",
+      "skph": "rot saté čan vé kón"
+    },
+    {
+      "id": 1077,
+      "th": "รถเก๋ง",
+      "cz": "auto osobní",
+      "sk": "osobné auto",
+      "czph": "rot kéng",
+      "skph": "rot kéng"
+    },
+    {
+      "id": 1078,
+      "th": "รถบรรทุก",
+      "cz": "auto nákladní",
+      "sk": "nákladné auto",
+      "czph": "rot ban thuk",
+      "skph": "rot ban thuk"
+    },
+    {
+      "id": 1079,
+      "th": "รถแข่ง",
+      "cz": "auto závodní",
+      "sk": "závodné auto",
+      "czph": "rot khéng",
+      "skph": "rot khéng"
+    },
+    {
+      "id": 1080,
+      "th": "รถกระบะ",
+      "cz": "auto pick-up",
+      "sk": "pick-up auto",
+      "czph": "rot kona boa",
+      "skph": "rot kona boa"
+    },
+    {
+      "id": 1081,
+      "th": "รถยนต์",
+      "cz": "auto",
+      "sk": "auto",
+      "czph": "rot jon",
+      "skph": "rot jon"
+    },
+    {
+      "id": 1082,
+      "th": "เครื่องยนต ์",
+      "cz": "motor",
+      "sk": "motor",
+      "czph": "khérüng jon ta ",
+      "skph": "khérüng jon ta "
+    },
+    {
+      "id": 1083,
+      "th": "หม้อกรองอากาศ",
+      "cz": "filtr vzduchu",
+      "sk": "filtr vzduchu",
+      "czph": "mó króng á kát",
+      "skph": "mó króng á kát"
+    },
+    {
+      "id": 1084,
+      "th": "จานจ่าย",
+      "cz": "rozdělovač",
+      "sk": "rozdelovač",
+      "czph": "džán džáj",
+      "skph": "džán džáj"
+    },
+    {
+      "id": 1085,
+      "th": "หัวเทียน",
+      "cz": "zapalovací svíčka",
+      "sk": "zapaľovacia sviečka",
+      "czph": "húa thian",
+      "skph": "húa thian"
+    },
+    {
+      "id": 1086,
+      "th": "แบตเตอรี่",
+      "cz": "baterie",
+      "sk": "batéria",
+      "czph": "bét téó rí",
+      "skph": "bét téó rí"
+    },
+    {
+      "id": 1087,
+      "th": "คาร์บูเรเตอร์",
+      "cz": "karburátor",
+      "sk": "karburátor",
+      "czph": "khá bú ré téó",
+      "skph": "khá bú ré téó"
+    },
+    {
+      "id": 1088,
+      "th": "สายพาน",
+      "cz": "řemen (motor)",
+      "sk": "remien (motor)",
+      "czph": "sáj phán",
+      "skph": "sáj phán"
+    },
+    {
+      "id": 1089,
+      "th": "ฝาสูบ",
+      "cz": "hlava válce",
+      "sk": "hlava válce",
+      "czph": "fá súp",
+      "skph": "fá súp"
+    },
+    {
+      "id": 1090,
+      "th": "หม้อนํ้า",
+      "cz": "chladič (auta)",
+      "sk": "chladič (autá)",
+      "czph": "mó nam",
+      "skph": "mó nam"
+    },
+    {
+      "id": 1091,
+      "th": "ฝาหม้อนํ้า",
+      "cz": "víčko chladiče",
+      "sk": "kryt chladiča",
+      "czph": "fá mó nam",
+      "skph": "fá mó nam"
+    },
+    {
+      "id": 1092,
+      "th": "สายวัดนํ้ามันเครื่อง",
+      "cz": "měrka oleje",
+      "sk": "merka oleja",
+      "czph": "sáj vat nam man khérüng",
+      "skph": "sáj vat nam man khérüng"
+    }
+  ]
+}

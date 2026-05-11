@@ -1,0 +1,328 @@
+{
+  "id": 17,
+  "blockId": 2,
+  "name": "Zvierokruh a kalendár",
+  "orderIndex": 16,
+  "words": [
+    {
+      "id": 499,
+      "th": "ราศี",
+      "cz": "zvěrokruh",
+      "sk": "zverokruh",
+      "czph": "rá sí",
+      "skph": "rá sí"
+    },
+    {
+      "id": 500,
+      "th": "12 นักษตร",
+      "cz": "jména v 12-ti letém cyklu",
+      "sk": "mená v 12-ročnom cykle",
+      "czph": "12 nak stn",
+      "skph": "12 nak stn"
+    },
+    {
+      "id": 501,
+      "th": "ปฺ",
+      "cz": "rok",
+      "sk": "rok",
+      "czph": "pa?",
+      "skph": "pa?"
+    },
+    {
+      "id": 502,
+      "th": "ปฺชวด",
+      "cz": "rok krysy",
+      "sk": "rok potkana",
+      "czph": "pa? čuat",
+      "skph": "pa? čuat"
+    },
+    {
+      "id": 503,
+      "th": "ปฺฉลู",
+      "cz": "rok krávy",
+      "sk": "rok kravy",
+      "czph": "pa? čalú",
+      "skph": "pa? čalú"
+    },
+    {
+      "id": 504,
+      "th": "ปฺฃาล",
+      "cz": "rok tygra",
+      "sk": "rok tigra",
+      "czph": "pa?khán",
+      "skph": "pa?khán"
+    },
+    {
+      "id": 505,
+      "th": "ปฺเถาะ",
+      "cz": "rok králíka",
+      "sk": "rok králika",
+      "czph": "pa? thaoa",
+      "skph": "pa? thaoa"
+    },
+    {
+      "id": 506,
+      "th": "ปฺมะโรง",
+      "cz": "rok draka",
+      "sk": "rok draka",
+      "czph": "pa? ma róng",
+      "skph": "pa? ma róng"
+    },
+    {
+      "id": 507,
+      "th": "ปฺมะเส็ง",
+      "cz": "rok hada",
+      "sk": "rok hada",
+      "czph": "pa? ma seng",
+      "skph": "pa? ma seng"
+    },
+    {
+      "id": 508,
+      "th": "ปฺมะมีย",
+      "cz": "rok koně",
+      "sk": "rok koňa",
+      "czph": "pa? ma mí ja",
+      "skph": "pa? ma mí ja"
+    },
+    {
+      "id": 509,
+      "th": "ปฺมะแม",
+      "cz": "rok kozy",
+      "sk": "rok kozy",
+      "czph": "pa? ma mé",
+      "skph": "pa? ma mé"
+    },
+    {
+      "id": 510,
+      "th": "ปฺวอก",
+      "cz": "rok opice",
+      "sk": "rok opice",
+      "czph": "pa? vók",
+      "skph": "pa? vók"
+    },
+    {
+      "id": 511,
+      "th": "ปฺระกา",
+      "cz": "rok kohouta",
+      "sk": "rok kohúta",
+      "czph": "pa? ra ká",
+      "skph": "pa? ra ká"
+    },
+    {
+      "id": 512,
+      "th": "ปฺจอ",
+      "cz": "rok psa",
+      "sk": "rok psa",
+      "czph": "pa?džó",
+      "skph": "pa?džó"
+    },
+    {
+      "id": 513,
+      "th": "ปฺกุน",
+      "cz": "rok prasete",
+      "sk": "rok prasete",
+      "czph": "pa? kun",
+      "skph": "pa? kun"
+    },
+    {
+      "id": 514,
+      "th": "จักรราศี",
+      "cz": "znamení zvěrokruhu",
+      "sk": "znamenie zverokruhu",
+      "czph": "džakra rá sí",
+      "skph": "džakra rá sí"
+    },
+    {
+      "id": 515,
+      "th": "ราศีเมษ",
+      "cz": "znamení berana",
+      "sk": "znamenie barana",
+      "czph": "rá sí mé sa",
+      "skph": "rá sí mé sa"
+    },
+    {
+      "id": 516,
+      "th": "ราศีพฦษภ",
+      "cz": "znamení býka",
+      "sk": "znamenie býka",
+      "czph": "rá sí ph?tpha",
+      "skph": "rá sí ph?tpha"
+    },
+    {
+      "id": 517,
+      "th": "ราศีเมถุน",
+      "cz": "znamení blíženců",
+      "sk": "znamenie blížencov",
+      "czph": "rá sí mé thun",
+      "skph": "rá sí mé thun"
+    },
+    {
+      "id": 518,
+      "th": "ราศีกรกฎ",
+      "cz": "znamení raka",
+      "sk": "znamení raka",
+      "czph": "rá sí kon kot",
+      "skph": "rá sí kon kot"
+    },
+    {
+      "id": 519,
+      "th": "ราศีสิงห์",
+      "cz": "znamení lva",
+      "sk": "znamenie leva",
+      "czph": "rá sí sing",
+      "skph": "rá sí sing"
+    },
+    {
+      "id": 520,
+      "th": "ราศีกันย์",
+      "cz": "znamení panny",
+      "sk": "znamenie panny",
+      "czph": "rá sí kan",
+      "skph": "rá sí kan"
+    },
+    {
+      "id": 521,
+      "th": "ราศีตุลย์",
+      "cz": "znamení vah",
+      "sk": "znamenie váh",
+      "czph": "rá sí tun",
+      "skph": "rá sí tun"
+    },
+    {
+      "id": 522,
+      "th": "ราศีพิจิก",
+      "cz": "znamení štíra",
+      "sk": "znamenie škreca",
+      "czph": "rá sí phi džik",
+      "skph": "rá sí phi džik"
+    },
+    {
+      "id": 523,
+      "th": "ราศีธนู",
+      "cz": "znamení střelce",
+      "sk": "znamenie strelca",
+      "czph": "rá sí thanú",
+      "skph": "rá sí thanú"
+    },
+    {
+      "id": 524,
+      "th": "ราศีนังกร",
+      "cz": "znamení kozoroha",
+      "sk": "znamenie kozoroha",
+      "czph": "rá sí nang kon",
+      "skph": "rá sí nang kon"
+    },
+    {
+      "id": 525,
+      "th": "ราศีกุนภ์",
+      "cz": "znamení vodnáře",
+      "sk": "znamenie vodnára",
+      "czph": "rá sí kun",
+      "skph": "rá sí kun"
+    },
+    {
+      "id": 526,
+      "th": "ราศีมีน",
+      "cz": "znamení ryb",
+      "sk": "znamenie rýb",
+      "czph": "rá sí mín",
+      "skph": "rá sí mín"
+    },
+    {
+      "id": 527,
+      "th": "เดือนกันยายน",
+      "cz": "září",
+      "sk": "september",
+      "czph": "dúan kan já jon",
+      "skph": "dúan kan já jon"
+    },
+    {
+      "id": 528,
+      "th": "เดือนตุลาคม",
+      "cz": "říjen",
+      "sk": "október",
+      "czph": "dúan tu lá khom",
+      "skph": "dúan tu lá khom"
+    },
+    {
+      "id": 529,
+      "th": "เดือนพฦศจิกายน",
+      "cz": "listopad",
+      "sk": "november",
+      "czph": "dúan ph?t dži káj na",
+      "skph": "dúan ph?t dži káj na"
+    },
+    {
+      "id": 530,
+      "th": "เดือนธันวาคม",
+      "cz": "prosinec",
+      "sk": "december",
+      "czph": "dúan than vá khom",
+      "skph": "dúan than vá khom"
+    },
+    {
+      "id": 531,
+      "th": "วัน",
+      "cz": "den",
+      "sk": "deň",
+      "czph": "van",
+      "skph": "van"
+    },
+    {
+      "id": 532,
+      "th": "วันอาทิตย์",
+      "cz": "neděle",
+      "sk": "nedeľa",
+      "czph": "van á thit",
+      "skph": "van á thit"
+    },
+    {
+      "id": 533,
+      "th": "วันจันทร์",
+      "cz": "pondělí",
+      "sk": "pondelok",
+      "czph": "van džantha",
+      "skph": "van džantha"
+    },
+    {
+      "id": 534,
+      "th": "วันอังคาร",
+      "cz": "úterý",
+      "sk": "utorok",
+      "czph": "van ang khán",
+      "skph": "van ang khán"
+    },
+    {
+      "id": 535,
+      "th": "วันพุธ",
+      "cz": "středa",
+      "sk": "streda",
+      "czph": "van phut",
+      "skph": "van phut"
+    },
+    {
+      "id": 536,
+      "th": "วันพฦหัสบดี",
+      "cz": "čtvrtek",
+      "sk": "čtvrtek",
+      "czph": "van pho? hat bodý",
+      "skph": "van pho? hat bodý"
+    },
+    {
+      "id": 537,
+      "th": "วันศุกร์",
+      "cz": "pátek",
+      "sk": "piatok",
+      "czph": "van suk",
+      "skph": "van suk"
+    },
+    {
+      "id": 538,
+      "th": "วันสาร์",
+      "cz": "sobota",
+      "sk": "sobota",
+      "czph": "van sá",
+      "skph": "van sá"
+    }
+  ]
+}

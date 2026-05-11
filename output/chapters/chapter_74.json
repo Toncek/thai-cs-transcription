@@ -1,0 +1,216 @@
+{
+  "id": 74,
+  "blockId": 8,
+  "name": "Thajsko – provincie I",
+  "orderIndex": 73,
+  "words": [
+    {
+      "id": 2212,
+      "th": "จังหวัด",
+      "cz": "provincie",
+      "sk": "provincie",
+      "czph": "džang vat",
+      "skph": "džang vat"
+    },
+    {
+      "id": 2213,
+      "th": "อํานาจเจริญ",
+      "cz": "Amnat Charoen",
+      "sk": "Amnat Charoen",
+      "czph": "am ná dža džérin",
+      "skph": "am ná dža džérin"
+    },
+    {
+      "id": 2214,
+      "th": "อางทอง",
+      "cz": "Ang Thong",
+      "sk": "Ang Thong",
+      "czph": "á ga thóng",
+      "skph": "á ga thóng"
+    },
+    {
+      "id": 2215,
+      "th": "อยุธยา",
+      "cz": "Ayuthaya",
+      "sk": "Ayuthaya",
+      "czph": "ju thajá",
+      "skph": "ju thajá"
+    },
+    {
+      "id": 2216,
+      "th": "กรุงเทพ",
+      "cz": "Bangkok",
+      "sk": "Bangkok",
+      "czph": "krung thép",
+      "skph": "krung thép"
+    },
+    {
+      "id": 2217,
+      "th": "บุรีรัมย",
+      "cz": "Buriram",
+      "sk": "Buriram",
+      "czph": "bu rí ram ja",
+      "skph": "bu rí ram ja"
+    },
+    {
+      "id": 2218,
+      "th": "ฉะเชิงเทรา",
+      "cz": "Chachoengsao",
+      "sk": "Chachoengsao",
+      "czph": "ča čöng thérá",
+      "skph": "ča čöng thérá"
+    },
+    {
+      "id": 2219,
+      "th": "ชัยนาท",
+      "cz": "Chai Nat",
+      "sk": "Chai Nat",
+      "czph": "čaj nát",
+      "skph": "čaj nát"
+    },
+    {
+      "id": 2220,
+      "th": "ชัยภูมิ",
+      "cz": "Chaiyaphum",
+      "sk": "Chaiyaphum",
+      "czph": "čaj phúmi",
+      "skph": "čaj phúmi"
+    },
+    {
+      "id": 2221,
+      "th": "จันทบุรี",
+      "cz": "Chanthaburi",
+      "sk": "Chanthaburi",
+      "czph": "džan thabu rí",
+      "skph": "džan thabu rí"
+    },
+    {
+      "id": 2222,
+      "th": "เชียงใหม",
+      "cz": "Chiang Mai",
+      "sk": "Chiang Mai",
+      "czph": "čiang maj",
+      "skph": "čiang maj"
+    },
+    {
+      "id": 2223,
+      "th": "เชียงราย",
+      "cz": "Chiang Rai",
+      "sk": "Chiang Rai",
+      "czph": "čiang ráj",
+      "skph": "čiang ráj"
+    },
+    {
+      "id": 2224,
+      "th": "ชลบุริ",
+      "cz": "Chonburi",
+      "sk": "Chonburi",
+      "czph": "čon bu ri",
+      "skph": "čon bu ri"
+    },
+    {
+      "id": 2225,
+      "th": "ชุมพร",
+      "cz": "Chumphon",
+      "sk": "Chumphon",
+      "czph": "čum phon",
+      "skph": "čum phon"
+    },
+    {
+      "id": 2226,
+      "th": "กาฬสินธุ",
+      "cz": "Kalasin",
+      "sk": "Kalasin",
+      "czph": "kán sin thu",
+      "skph": "kán sin thu"
+    },
+    {
+      "id": 2227,
+      "th": "กาํ แพงเพชร",
+      "cz": "Kamphaeng Phet",
+      "sk": "Kamphaeng Phet",
+      "czph": "ká am phéng phéčn",
+      "skph": "ká am phéng phéčn"
+    },
+    {
+      "id": 2228,
+      "th": "กาญจนบุรี",
+      "cz": "Kanchanaburi",
+      "sk": "Kanchanaburi",
+      "czph": "kán džon bu rí",
+      "skph": "kán džon bu rí"
+    },
+    {
+      "id": 2229,
+      "th": "ขอนแกน",
+      "cz": "Khon Kaen",
+      "sk": "Khon Kaen",
+      "czph": "khón kén",
+      "skph": "khón kén"
+    },
+    {
+      "id": 2230,
+      "th": "กระบ ี่",
+      "cz": "Krabi",
+      "sk": "Krabi",
+      "czph": "kona bo í",
+      "skph": "kona bo í"
+    },
+    {
+      "id": 2231,
+      "th": "ลําปาง",
+      "cz": "Lampang",
+      "sk": "Lampang",
+      "czph": "lam páng",
+      "skph": "lam páng"
+    },
+    {
+      "id": 2232,
+      "th": "ลําพูน",
+      "cz": "Lamphun",
+      "sk": "Lamphun",
+      "czph": "lam phún",
+      "skph": "lam phún"
+    },
+    {
+      "id": 2233,
+      "th": "เลย",
+      "cz": "Loei",
+      "sk": "Loei",
+      "czph": "léj",
+      "skph": "léj"
+    },
+    {
+      "id": 2234,
+      "th": "ลพบุรี",
+      "cz": "Lopburi",
+      "sk": "Lopburi",
+      "czph": "lop bu rí",
+      "skph": "lop bu rí"
+    },
+    {
+      "id": 2235,
+      "th": "แมฮองสอน",
+      "cz": "Mae Hong Son",
+      "sk": "Mae Hong Son",
+      "czph": "mé hóng són",
+      "skph": "mé hóng són"
+    },
+    {
+      "id": 2236,
+      "th": "มหาสารคาม",
+      "cz": "Maha Sarakham",
+      "sk": "Maha Sarakham",
+      "czph": "mahá sán khám",
+      "skph": "mahá sán khám"
+    },
+    {
+      "id": 2237,
+      "th": "มุกดาหาร",
+      "cz": "Mukdahan",
+      "sk": "Mukdahan",
+      "czph": "muk dá hán",
+      "skph": "muk dá hán"
+    }
+  ]
+}

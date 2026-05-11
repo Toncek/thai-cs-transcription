@@ -1,0 +1,264 @@
+{
+  "id": 35,
+  "blockId": 4,
+  "name": "Auto – interiér",
+  "orderIndex": 34,
+  "words": [
+    {
+      "id": 1023,
+      "th": "รถยนต์",
+      "cz": "auto",
+      "sk": "auto",
+      "czph": "rot jon",
+      "skph": "rot jon"
+    },
+    {
+      "id": 1024,
+      "th": "ที่นั่งคนขับ",
+      "cz": "sedadlo řidiče",
+      "sk": "sedadlo vodiča",
+      "czph": "thí nang khon khap",
+      "skph": "thí nang khon khap"
+    },
+    {
+      "id": 1025,
+      "th": "ที่นั่งด้านหน้า",
+      "cz": "sedadlo přední",
+      "sk": "sedadlo přední",
+      "czph": "thí nang dán ná",
+      "skph": "thí nang dán ná"
+    },
+    {
+      "id": 1026,
+      "th": "เข็มขัดนิรภัย",
+      "cz": "pás bezpečnostní",
+      "sk": "bezpečnostný pás",
+      "czph": "khem khat nyn phaj",
+      "skph": "khem khat nyn phaj"
+    },
+    {
+      "id": 1027,
+      "th": "พวงมาลัย",
+      "cz": "volant",
+      "sk": "volant",
+      "czph": "phuang má laj",
+      "skph": "phuang má laj"
+    },
+    {
+      "id": 1028,
+      "th": "แตร",
+      "cz": "houkačka",
+      "sk": "klakson",
+      "czph": "tén",
+      "skph": "tén"
+    },
+    {
+      "id": 1029,
+      "th": "กระจกข้าง",
+      "cz": "zrcátko zpětné vnější",
+      "sk": "vonkajšie spätné zrkadlo",
+      "czph": "kona džok kháng",
+      "skph": "kona džok kháng"
+    },
+    {
+      "id": 1030,
+      "th": "ที่ปูดประตู",
+      "cz": "klika u dveří auta",
+      "sk": "rukojeť dverí auta",
+      "czph": "thí pút pona tú",
+      "skph": "thí pút pona tú"
+    },
+    {
+      "id": 1031,
+      "th": "ที่ไขกระจก",
+      "cz": "klička okna",
+      "sk": "klička okna",
+      "czph": "thí khaj kona džok",
+      "skph": "thí khaj kona džok"
+    },
+    {
+      "id": 1032,
+      "th": "ที่ล็อคประตู",
+      "cz": "zámek dveří auta",
+      "sk": "zámok dverí auta",
+      "czph": "thí lok pona tú",
+      "skph": "thí lok pona tú"
+    },
+    {
+      "id": 1033,
+      "th": "ที่วางแขน",
+      "cz": "opěrka ruky",
+      "sk": "opierka ruky",
+      "czph": "thí váng khén",
+      "skph": "thí váng khén"
+    },
+    {
+      "id": 1034,
+      "th": "ที่บังแดด",
+      "cz": "stínítko",
+      "sk": "kryt",
+      "czph": "thí bang dét",
+      "skph": "thí bang dét"
+    },
+    {
+      "id": 1035,
+      "th": "ที่ปดั นํ้ฝน",
+      "cz": "stěrač",
+      "sk": "stierač",
+      "czph": "thí pada namfna",
+      "skph": "thí pada namfna"
+    },
+    {
+      "id": 1036,
+      "th": "กระจกหน้า",
+      "cz": "sklo přední",
+      "sk": "predné sklo",
+      "czph": "kona džok ná",
+      "skph": "kona džok ná"
+    },
+    {
+      "id": 1037,
+      "th": "คอนโซลหม้า",
+      "cz": "palubní deska",
+      "sk": "palubní deska",
+      "czph": "khón són ha má",
+      "skph": "khón són ha má"
+    },
+    {
+      "id": 1038,
+      "th": "กระจกมองหลัง",
+      "cz": "zrcátko zpětné vnitřní",
+      "sk": "vnútorné spätné zrkadlo",
+      "czph": "kona džok móng lang",
+      "skph": "kona džok móng lang"
+    },
+    {
+      "id": 1039,
+      "th": "เข็มวัดความเร็ว",
+      "cz": "rychloměr, tachometr",
+      "sk": "rýchlomer, tachometer",
+      "czph": "khem vat khuaám reu",
+      "skph": "khem vat khuaám reu"
+    },
+    {
+      "id": 1040,
+      "th": "เข็มวัดระดับนํ้ามัน",
+      "cz": "palivoměr",
+      "sk": "palivomer",
+      "czph": "khem vat ra dap nam man",
+      "skph": "khem vat ra dap nam man"
+    },
+    {
+      "id": 1041,
+      "th": "เข็มวัดรอบเครื่องยนต์",
+      "cz": "otáčkoměr",
+      "sk": "otáčkomer",
+      "czph": "khem vat róp khérüng jon",
+      "skph": "khem vat róp khérüng jon"
+    },
+    {
+      "id": 1042,
+      "th": "ที่ปูดเปูดไฟเลี้ยว",
+      "cz": "přepínač směr. světel",
+      "sk": "prepínač smer. svetiel",
+      "czph": "thí pút pé dú faj lyau",
+      "skph": "thí pút pé dú faj lyau"
+    },
+    {
+      "id": 1043,
+      "th": "ช่องกุญแจสตาร์ทรถ",
+      "cz": "spínací skříňka zapal.",
+      "sk": "spínací skříňka zapal.",
+      "czph": "čóng kun džé satá tha rot",
+      "skph": "čóng kun džé satá tha rot"
+    },
+    {
+      "id": 1044,
+      "th": "กุญแจรถ",
+      "cz": "klíček zapalování",
+      "sk": "kľúčka zapálenia",
+      "czph": "kun džé rot",
+      "skph": "kun džé rot"
+    },
+    {
+      "id": 1045,
+      "th": "ช่องเก็บของหน้ารถ",
+      "cz": "odkládací schránka",
+      "sk": "úložná schránka",
+      "czph": "čóng kep khóng ná rot",
+      "skph": "čóng kep khóng ná rot"
+    },
+    {
+      "id": 1046,
+      "th": "สวิตช์พัดลมแอร์",
+      "cz": "přepínač klimatizace",
+      "sk": "prepínač klimatizácie",
+      "czph": "savit phat lom é",
+      "skph": "savit phat lom é"
+    },
+    {
+      "id": 1047,
+      "th": "เครื่องเสียงรถยนต์",
+      "cz": "autorádio (přehrávač)",
+      "sk": "autorizmus (prehrávač)",
+      "czph": "khérüng siang rot jon",
+      "skph": "khérüng siang rot jon"
+    },
+    {
+      "id": 1048,
+      "th": "คลัทช์",
+      "cz": "spojka",
+      "sk": "spojka",
+      "czph": "khlat",
+      "skph": "khlat"
+    },
+    {
+      "id": 1049,
+      "th": "เบรก",
+      "cz": "brzda",
+      "sk": "brzda",
+      "czph": "bérk",
+      "skph": "bérk"
+    },
+    {
+      "id": 1050,
+      "th": "คันเร่ง",
+      "cz": "akcelerátor, „plyn“",
+      "sk": "akcelerátor, „plyn“",
+      "czph": "khan réng",
+      "skph": "khan réng"
+    },
+    {
+      "id": 1051,
+      "th": "เบรกมือ",
+      "cz": "brzda ruční",
+      "sk": "ručná brzda",
+      "czph": "bérk mü",
+      "skph": "bérk mü"
+    },
+    {
+      "id": 1052,
+      "th": "คันเกียร์อัตโนมัต",
+      "cz": "řadící páka automat.",
+      "sk": "radičová páka automat.",
+      "czph": "khan kia at nó mat",
+      "skph": "khan kia at nó mat"
+    },
+    {
+      "id": 1053,
+      "th": "ที่เปลี่ยนเกียร์",
+      "cz": "řadící páka předlohy",
+      "sk": "radičová páka predlohy",
+      "czph": "thí pélíjn kia",
+      "skph": "thí pélíjn kia"
+    },
+    {
+      "id": 1054,
+      "th": "หัวเกียร์",
+      "cz": "hlava řadicí páky",
+      "sk": "hlava řadicí páky",
+      "czph": "húa kia",
+      "skph": "húa kia"
+    }
+  ]
+}

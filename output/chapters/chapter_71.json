@@ -1,0 +1,280 @@
+{
+  "id": 71,
+  "blockId": 8,
+  "name": "Zeměpis",
+  "orderIndex": 70,
+  "words": [
+    {
+      "id": 2112,
+      "th": "ภูมิศาสตร์",
+      "cz": "zeměpis",
+      "sk": "geografia",
+      "czph": "phúmi sátta",
+      "skph": "phúmi sátta"
+    },
+    {
+      "id": 2113,
+      "th": "แผนที่",
+      "cz": "mapa",
+      "sk": "mapa",
+      "czph": "phén thí",
+      "skph": "phén thí"
+    },
+    {
+      "id": 2114,
+      "th": "สมุดแผนที่",
+      "cz": "atlas",
+      "sk": "atlas",
+      "czph": "samut phén thí",
+      "skph": "samut phén thí"
+    },
+    {
+      "id": 2115,
+      "th": "ลูกกลม",
+      "cz": "globus",
+      "sk": "guľa",
+      "czph": "lúk klm",
+      "skph": "lúk klm"
+    },
+    {
+      "id": 2116,
+      "th": "ประเทศ",
+      "cz": "stát, země",
+      "sk": "štát, krajina",
+      "czph": "pona thét",
+      "skph": "pona thét"
+    },
+    {
+      "id": 2117,
+      "th": "เมือง",
+      "cz": "město",
+      "sk": "mesto",
+      "czph": "múang",
+      "skph": "múang"
+    },
+    {
+      "id": 2118,
+      "th": "เมืองหลวง",
+      "cz": "město, hlavní",
+      "sk": "mesto, hlavné",
+      "czph": "múang luang",
+      "skph": "múang luang"
+    },
+    {
+      "id": 2119,
+      "th": "กรุง",
+      "cz": "město, metropole",
+      "sk": "město, metropole",
+      "czph": "krung",
+      "skph": "krung"
+    },
+    {
+      "id": 2120,
+      "th": "นคร",
+      "cz": "město (samosprávní)",
+      "sk": "mesto (samosprávne)",
+      "czph": "nkhn",
+      "skph": "nkhn"
+    },
+    {
+      "id": 2121,
+      "th": "บุรี",
+      "cz": "město (velké)",
+      "sk": "mesto (veľké)",
+      "czph": "bu rí",
+      "skph": "bu rí"
+    },
+    {
+      "id": 2122,
+      "th": "หมู่บ้าน",
+      "cz": "vesnice",
+      "sk": "dedina",
+      "czph": "mú bán",
+      "skph": "mú bán"
+    },
+    {
+      "id": 2123,
+      "th": "จังหวัด",
+      "cz": "kraj, provincie",
+      "sk": "kraj, provincia",
+      "czph": "džang vat",
+      "skph": "džang vat"
+    },
+    {
+      "id": 2124,
+      "th": "อําเภอ",
+      "cz": "okres",
+      "sk": "okres",
+      "czph": "am phéó",
+      "skph": "am phéó"
+    },
+    {
+      "id": 2125,
+      "th": "เขตแดน",
+      "cz": "hranice",
+      "sk": "hranice",
+      "czph": "khét dén",
+      "skph": "khét dén"
+    },
+    {
+      "id": 2126,
+      "th": "ถนน",
+      "cz": "cesta, komunikace",
+      "sk": "cesta, komunikácia",
+      "czph": "thnn",
+      "skph": "thnn"
+    },
+    {
+      "id": 2127,
+      "th": "ทาง",
+      "cz": "cesta",
+      "sk": "cesta",
+      "czph": "tháng",
+      "skph": "tháng"
+    },
+    {
+      "id": 2128,
+      "th": "ทางด่วน",
+      "cz": "dálnice",
+      "sk": "diaľnica",
+      "czph": "tháng duan",
+      "skph": "tháng duan"
+    },
+    {
+      "id": 2129,
+      "th": "ทางหลวง",
+      "cz": "dálnice, výpadovka",
+      "sk": "diaľnica, výjazd",
+      "czph": "tháng luang",
+      "skph": "tháng luang"
+    },
+    {
+      "id": 2130,
+      "th": "ทางรถไฟ",
+      "cz": "železnice",
+      "sk": "železnice",
+      "czph": "tháng rot faj",
+      "skph": "tháng rot faj"
+    },
+    {
+      "id": 2131,
+      "th": "แม่นํ้า",
+      "cz": "řeka",
+      "sk": "rieka",
+      "czph": "mén amá",
+      "skph": "mén amá"
+    },
+    {
+      "id": 2132,
+      "th": "ลําธาร",
+      "cz": "potok",
+      "sk": "potok",
+      "czph": "lam thán",
+      "skph": "lam thán"
+    },
+    {
+      "id": 2133,
+      "th": "นํ้าตก",
+      "cz": "vodopád",
+      "sk": "vodopád",
+      "czph": "namtka",
+      "skph": "namtka"
+    },
+    {
+      "id": 2134,
+      "th": "ทะเลสาบ",
+      "cz": "jezero",
+      "sk": "jazero",
+      "czph": "tha lé sáp",
+      "skph": "tha lé sáp"
+    },
+    {
+      "id": 2135,
+      "th": "บ่อเสี้ยงปสา",
+      "cz": "rybník (chovný)",
+      "sk": "rybník (chovný)",
+      "czph": "bó siangpa sá",
+      "skph": "bó siangpa sá"
+    },
+    {
+      "id": 2136,
+      "th": "บึง",
+      "cz": "vodní nádrž (větší)",
+      "sk": "vodná nádrž (väčšia)",
+      "czph": "bung",
+      "skph": "bung"
+    },
+    {
+      "id": 2137,
+      "th": "(ภู)เขา",
+      "cz": "hora",
+      "sk": "hora",
+      "czph": "( phú ) khao",
+      "skph": "( phú ) khao"
+    },
+    {
+      "id": 2138,
+      "th": "เนิน",
+      "cz": "kopec",
+      "sk": "kopce",
+      "czph": "nön",
+      "skph": "nön"
+    },
+    {
+      "id": 2139,
+      "th": "ประเทศพม่า",
+      "cz": "Barma",
+      "sk": "Barma",
+      "czph": "pona thét phamá",
+      "skph": "pona thét phamá"
+    },
+    {
+      "id": 2140,
+      "th": "ประเทศจีน",
+      "cz": "Čína",
+      "sk": "Čína",
+      "czph": "pona thét džín",
+      "skph": "pona thét džín"
+    },
+    {
+      "id": 2141,
+      "th": "ประเทศญี่ปุ็น",
+      "cz": "Japonsko",
+      "sk": "Japonsko",
+      "czph": "pona thét jí pu na",
+      "skph": "pona thét jí pu na"
+    },
+    {
+      "id": 2142,
+      "th": "ประเทศกัมพูชา",
+      "cz": "Kambodža",
+      "sk": "Kambodža",
+      "czph": "pona thét kam phú čá",
+      "skph": "pona thét kam phú čá"
+    },
+    {
+      "id": 2143,
+      "th": "ประเทศลาว",
+      "cz": "Laos",
+      "sk": "Laos",
+      "czph": "pona thét láu",
+      "skph": "pona thét láu"
+    },
+    {
+      "id": 2144,
+      "th": "ประเทศเวียดนาม",
+      "cz": "Vietnam",
+      "sk": "Vietnam",
+      "czph": "pona thét viat nám",
+      "skph": "pona thét viat nám"
+    },
+    {
+      "id": 2145,
+      "th": "ประเทศเชค",
+      "cz": "Česko",
+      "sk": "Česko",
+      "czph": "pona thét čék",
+      "skph": "pona thét čék"
+    }
+  ]
+}

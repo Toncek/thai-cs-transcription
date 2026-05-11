@@ -1,0 +1,248 @@
+{
+  "id": 22,
+  "blockId": 3,
+  "name": "Zelenina I",
+  "orderIndex": 21,
+  "words": [
+    {
+      "id": 636,
+      "th": "ผัก",
+      "cz": "zelenina",
+      "sk": "zelenina",
+      "czph": "phak",
+      "skph": "phak"
+    },
+    {
+      "id": 637,
+      "th": "ผักกาดขาว",
+      "cz": "zelí (čínské)",
+      "sk": "kapusta (čínska)",
+      "czph": "phak kát kháu",
+      "skph": "phak kát kháu"
+    },
+    {
+      "id": 638,
+      "th": "กะหลํ่าปลี",
+      "cz": "zelí",
+      "sk": "zelí",
+      "czph": "ka hon amá pín",
+      "skph": "ka hon amá pín"
+    },
+    {
+      "id": 639,
+      "th": "ดอกกะหลํ่า",
+      "cz": "květák",
+      "sk": "kveták",
+      "czph": "dók ka hon amá",
+      "skph": "dók ka hon amá"
+    },
+    {
+      "id": 640,
+      "th": "ผักกาดหอม",
+      "cz": "hlávkový salát",
+      "sk": "hlávkový šalát",
+      "czph": "phak kát hóm",
+      "skph": "phak kát hóm"
+    },
+    {
+      "id": 641,
+      "th": "บรอคเคอลี่",
+      "cz": "brokolice",
+      "sk": "brokolica",
+      "czph": "bon akha khé ó lý",
+      "skph": "bon akha khé ó lý"
+    },
+    {
+      "id": 642,
+      "th": "ผักขม",
+      "cz": "špenát",
+      "sk": "špenát",
+      "czph": "phak khom",
+      "skph": "phak khom"
+    },
+    {
+      "id": 643,
+      "th": "คื่นฉาย",
+      "cz": "celer",
+      "sk": "celer",
+      "czph": "khún čáj",
+      "skph": "khún čáj"
+    },
+    {
+      "id": 644,
+      "th": "พักชีฝรั่ง",
+      "cz": "petržel",
+      "sk": "petržel",
+      "czph": "phak čí farang",
+      "skph": "phak čí farang"
+    },
+    {
+      "id": 645,
+      "th": "ผักชี",
+      "cz": "koriandr",
+      "sk": "koriander",
+      "czph": "phak čí",
+      "skph": "phak čí"
+    },
+    {
+      "id": 646,
+      "th": "หัวผักกาด",
+      "cz": "ředkev",
+      "sk": "reďkovka",
+      "czph": "húa phak kát",
+      "skph": "húa phak kát"
+    },
+    {
+      "id": 647,
+      "th": "หัวผักกาดหวาน",
+      "cz": "červená řepa",
+      "sk": "červená repa",
+      "czph": "húa phak kát ván",
+      "skph": "húa phak kát ván"
+    },
+    {
+      "id": 648,
+      "th": "หัวผักกาดฝรั่ง",
+      "cz": "tuřín",
+      "sk": "tuřín",
+      "czph": "húa phak kát farang",
+      "skph": "húa phak kát farang"
+    },
+    {
+      "id": 649,
+      "th": "แครอท",
+      "cz": "mrkev, karotka",
+      "sk": "mrkva, karotka",
+      "czph": "khé rót",
+      "skph": "khé rót"
+    },
+    {
+      "id": 650,
+      "th": "หวั หอมแดง",
+      "cz": "cibule (červená)",
+      "sk": "cibule (červená)",
+      "czph": "va hóm déng",
+      "skph": "va hóm déng"
+    },
+    {
+      "id": 651,
+      "th": "หัวหอมใหญ่",
+      "cz": "cibule",
+      "sk": "cibuľa",
+      "czph": "húa hóm jaj",
+      "skph": "húa hóm jaj"
+    },
+    {
+      "id": 652,
+      "th": "ต้นหอม",
+      "cz": "cibule (mladá)",
+      "sk": "cibuľa (mladá)",
+      "czph": "ton hóm",
+      "skph": "ton hóm"
+    },
+    {
+      "id": 653,
+      "th": "หน่อไม้ฝรั่ง",
+      "cz": "chřest",
+      "sk": "špargľa",
+      "czph": "nó maj farang",
+      "skph": "nó maj farang"
+    },
+    {
+      "id": 654,
+      "th": "แตงกวา",
+      "cz": "okurka",
+      "sk": "uhorka",
+      "czph": "téng káu",
+      "skph": "téng káu"
+    },
+    {
+      "id": 655,
+      "th": "ฟักทอง",
+      "cz": "dýně, tykev",
+      "sk": "tekvica, tekvica",
+      "czph": "fak thóng",
+      "skph": "fak thóng"
+    },
+    {
+      "id": 656,
+      "th": "ฟักเขียว",
+      "cz": "tykev, dýně",
+      "sk": "tykev, dýně",
+      "czph": "fak khiau",
+      "skph": "fak khiau"
+    },
+    {
+      "id": 657,
+      "th": "มะเขือม่วง",
+      "cz": "lilek",
+      "sk": "baklažán",
+      "czph": "ma khúa muang",
+      "skph": "ma khúa muang"
+    },
+    {
+      "id": 658,
+      "th": "มะเขือเทศ",
+      "cz": "rajče",
+      "sk": "paradajka",
+      "czph": "ma khúa thét",
+      "skph": "ma khúa thét"
+    },
+    {
+      "id": 659,
+      "th": "มะระ",
+      "cz": "cuketa",
+      "sk": "cuketa",
+      "czph": "ma ra",
+      "skph": "ma ra"
+    },
+    {
+      "id": 660,
+      "th": "เห็ด",
+      "cz": "houba",
+      "sk": "huba",
+      "czph": "het",
+      "skph": "het"
+    },
+    {
+      "id": 661,
+      "th": "เห็ดหอม",
+      "cz": "houba černá",
+      "sk": "čierna huba",
+      "czph": "het hóm",
+      "skph": "het hóm"
+    },
+    {
+      "id": 662,
+      "th": "เห็ดหูหนู",
+      "cz": "houba čínská",
+      "sk": "čínska huba",
+      "czph": "het hú nú",
+      "skph": "het hú nú"
+    },
+    {
+      "id": 663,
+      "th": "หน่อไม้",
+      "cz": "bambus (výhonek)",
+      "sk": "bambus (výhonok)",
+      "czph": "nó maj",
+      "skph": "nó maj"
+    },
+    {
+      "id": 664,
+      "th": "พริกหยวก",
+      "cz": "paprika",
+      "sk": "paprika",
+      "czph": "phrik juak",
+      "skph": "phrik juak"
+    },
+    {
+      "id": 665,
+      "th": "พริกหวาน",
+      "cz": "paprika zelená",
+      "sk": "zelená paprika",
+      "czph": "phrik ván",
+      "skph": "phrik ván"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": 59,
+  "blockId": 6,
+  "name": "Úrady III",
+  "orderIndex": 58,
+  "words": [
+    {
+      "id": 1733,
+      "th": "ภูมิลําเนา",
+      "cz": "bydliště (sídlo)",
+      "sk": "bydlisko (sídlo)",
+      "czph": "phúmi lam nao",
+      "skph": "phúmi lam nao"
+    },
+    {
+      "id": 1734,
+      "th": "จดทะเบียนสมรส",
+      "cz": "registrace manželství",
+      "sk": "registrácia sobáša",
+      "czph": "džot tha bian som rot",
+      "skph": "džot tha bian som rot"
+    },
+    {
+      "id": 1735,
+      "th": "ใบทะเบียนสมรส",
+      "cz": "oddací list",
+      "sk": "odvodný list",
+      "czph": "baj tha bian som rot",
+      "skph": "baj tha bian som rot"
+    },
+    {
+      "id": 1736,
+      "th": "จดทะเบียนหย่า",
+      "cz": "registrace rozvodu",
+      "sk": "registrácia rozvodu",
+      "czph": "džot tha bian já",
+      "skph": "džot tha bian já"
+    },
+    {
+      "id": 1737,
+      "th": "สูติบัตร",
+      "cz": "rodný list",
+      "sk": "rodný list",
+      "czph": "sú ty batra",
+      "skph": "sú ty batra"
+    },
+    {
+      "id": 1738,
+      "th": "แจ้งเกิด",
+      "cz": "ohlášení narození",
+      "sk": "ohlášení narození",
+      "czph": "džéng köt",
+      "skph": "džéng köt"
+    },
+    {
+      "id": 1739,
+      "th": "ใบมรณบัตร",
+      "cz": "úmrtní list",
+      "sk": "úmrtný list",
+      "czph": "baj mrn batra",
+      "skph": "baj mrn batra"
+    },
+    {
+      "id": 1740,
+      "th": "แจ้งตาย",
+      "cz": "ohlášení úmrtí",
+      "sk": "ohlásenie úmrtia",
+      "czph": "džéng táj",
+      "skph": "džéng táj"
+    },
+    {
+      "id": 1741,
+      "th": "กองตรวจคนเข้าเมือง",
+      "cz": "imigrační úřad",
+      "sk": "imigračný úrad",
+      "czph": "kóng truat khon khao múang",
+      "skph": "kóng truat khon khao múang"
+    },
+    {
+      "id": 1742,
+      "th": "ใบทะเบียนคนต่างด้าว",
+      "cz": "přihlášení k pobytu (cizinec)",
+      "sk": "přihlášení k pobytu (cizinec)",
+      "czph": "baj tha bian khon táng dáu",
+      "skph": "baj tha bian khon táng dáu"
+    },
+    {
+      "id": 1743,
+      "th": "กรมศุลกากร",
+      "cz": "celní úřad",
+      "sk": "celní úřad",
+      "czph": "krm sun ká kon",
+      "skph": "krm sun ká kon"
+    },
+    {
+      "id": 1744,
+      "th": "ภาษีศุลกากร",
+      "cz": "clo",
+      "sk": "clo",
+      "czph": "phá sí sun ká kon",
+      "skph": "phá sí sun ká kon"
+    },
+    {
+      "id": 1745,
+      "th": "เงินภาษี",
+      "cz": "daň",
+      "sk": "daň",
+      "czph": "gön phá sí",
+      "skph": "gön phá sí"
+    },
+    {
+      "id": 1746,
+      "th": "กรมสรรพากร",
+      "cz": "finanční úřad",
+      "sk": "finančný úrad",
+      "czph": "krm san phá kon",
+      "skph": "krm san phá kon"
+    },
+    {
+      "id": 1747,
+      "th": "ภาษีเงินได้",
+      "cz": "daň ze zisku (příjmu)",
+      "sk": "daň z príjmu",
+      "czph": "phá sí gön daj",
+      "skph": "phá sí gön daj"
+    },
+    {
+      "id": 1748,
+      "th": "ภาษีมูลค่าเพิ่ม",
+      "cz": "DPH",
+      "sk": "DPH",
+      "czph": "phá sí mún khá phöm",
+      "skph": "phá sí mún khá phöm"
+    },
+    {
+      "id": 1749,
+      "th": "หนังสือมอบอํานาจ",
+      "cz": "plná moc",
+      "sk": "plná moc",
+      "czph": "nang sü mó bó amá ná dža",
+      "skph": "nang sü mó bó amá ná dža"
+    },
+    {
+      "id": 1750,
+      "th": "อากรแสตมป",
+      "cz": "cenina",
+      "sk": "cenník",
+      "czph": "á kon sé tom pa ?",
+      "skph": "á kon sé tom pa ?"
+    }
+  ]
+}

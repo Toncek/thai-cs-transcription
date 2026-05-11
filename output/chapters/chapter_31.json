@@ -1,0 +1,336 @@
+{
+  "id": 31,
+  "blockId": 4,
+  "name": "Mesto",
+  "orderIndex": 30,
+  "words": [
+    {
+      "id": 872,
+      "th": "เมือง",
+      "cz": "město",
+      "sk": "mesto",
+      "czph": "múang",
+      "skph": "múang"
+    },
+    {
+      "id": 873,
+      "th": "สี่แยก",
+      "cz": "křižovatka (4 cest)",
+      "sk": "krížovatka (4 cesty)",
+      "czph": "sí jék",
+      "skph": "sí jék"
+    },
+    {
+      "id": 874,
+      "th": "ทางแยก",
+      "cz": "křižovatka (obecně)",
+      "sk": "křižovatka (obecně)",
+      "czph": "tháng jék",
+      "skph": "tháng jék"
+    },
+    {
+      "id": 875,
+      "th": "สัญญาณไฟจราจร",
+      "cz": "semafor",
+      "sk": "semafor",
+      "czph": "san ján faj džará džon",
+      "skph": "san ján faj džará džon"
+    },
+    {
+      "id": 876,
+      "th": "ถนน",
+      "cz": "silnice, ulice",
+      "sk": "cesta, ulica",
+      "czph": "thnn",
+      "skph": "thnn"
+    },
+    {
+      "id": 877,
+      "th": "ทางเดินเท้า",
+      "cz": "chodník",
+      "sk": "chodník",
+      "czph": "tháng dön thao",
+      "skph": "tháng dön thao"
+    },
+    {
+      "id": 878,
+      "th": "ทางข้าม",
+      "cz": "přechod (zebra)",
+      "sk": "prechod (zebra)",
+      "czph": "tháng khám",
+      "skph": "tháng khám"
+    },
+    {
+      "id": 879,
+      "th": "ไฟถนน",
+      "cz": "světlo pouliční",
+      "sk": "ulicové svetlo",
+      "czph": "faj thnn",
+      "skph": "faj thnn"
+    },
+    {
+      "id": 880,
+      "th": "เสาไฟฟา",
+      "cz": "sloup elektrický",
+      "sk": "sloup elektrický",
+      "czph": "sao faj fa ? á",
+      "skph": "sao faj fa ? á"
+    },
+    {
+      "id": 881,
+      "th": "ตู้โทรศัพท์สาธารณะ",
+      "cz": "telefonní budka",
+      "sk": "telefonná búdka",
+      "czph": "tú thón sap sá thán na",
+      "skph": "tú thón sap sá thán na"
+    },
+    {
+      "id": 882,
+      "th": "สะพานลอย (คนข้ม)",
+      "cz": "nadchod",
+      "sk": "nadchod",
+      "czph": "sa phán lój ( khon khom )",
+      "skph": "sa phán lój ( khon khom )"
+    },
+    {
+      "id": 883,
+      "th": "สะพานข้ามทางแยก",
+      "cz": "pochod",
+      "sk": "pochod",
+      "czph": "sa phán khám tháng jék",
+      "skph": "sa phán khám tháng jék"
+    },
+    {
+      "id": 884,
+      "th": "ห้างสรรพสินค้า",
+      "cz": "obchodní dům",
+      "sk": "obchodný dom",
+      "czph": "háng sap sin khá",
+      "skph": "háng sap sin khá"
+    },
+    {
+      "id": 885,
+      "th": "ร้านขายของ",
+      "cz": "obchod",
+      "sk": "obchod",
+      "czph": "rán kháj khóng",
+      "skph": "rán kháj khóng"
+    },
+    {
+      "id": 886,
+      "th": "ตู้โชว์",
+      "cz": "výkladní skříň",
+      "sk": "výkladní skříň",
+      "czph": "tú čó",
+      "skph": "tú čó"
+    },
+    {
+      "id": 887,
+      "th": "โรงแรม",
+      "cz": "hotel",
+      "sk": "hotel",
+      "czph": "róng rém",
+      "skph": "róng rém"
+    },
+    {
+      "id": 888,
+      "th": "โรงพยาบาล",
+      "cz": "nemocnice",
+      "sk": "nemocnica",
+      "czph": "róng phajábán",
+      "skph": "róng phajábán"
+    },
+    {
+      "id": 889,
+      "th": "ตู้จดหมาย",
+      "cz": "poštovní schránka",
+      "sk": "poštová schránka",
+      "czph": "tú džot máj",
+      "skph": "tú džot máj"
+    },
+    {
+      "id": 890,
+      "th": "อาคารสํานักงาน",
+      "cz": "úřad (budova)",
+      "sk": "úrad (budova)",
+      "czph": "á khá rot amá nak gán",
+      "skph": "á khá rot amá nak gán"
+    },
+    {
+      "id": 891,
+      "th": "ที่จอดรถ",
+      "cz": "parkoviště",
+      "sk": "parkovisko",
+      "czph": "thí džót rot",
+      "skph": "thí džót rot"
+    },
+    {
+      "id": 892,
+      "th": "ปายรถเมล์",
+      "cz": "zastávka autobusu",
+      "sk": "zastávka autobusu",
+      "czph": "pa ? já rot mé",
+      "skph": "pa ? já rot mé"
+    },
+    {
+      "id": 893,
+      "th": "ถังขยะ",
+      "cz": "odpadkový koš",
+      "sk": "odpadkový kôš",
+      "czph": "thang khaja",
+      "skph": "thang khaja"
+    },
+    {
+      "id": 894,
+      "th": "คนเดินถนน",
+      "cz": "chodec",
+      "sk": "chodec",
+      "czph": "khon dön thnn",
+      "skph": "khon dön thnn"
+    },
+    {
+      "id": 895,
+      "th": "ฝาท่อระบายนํ้า",
+      "cz": "kanál (poklop)",
+      "sk": "kanál (výmenný kryt)",
+      "czph": "fá thó ra báj nam",
+      "skph": "fá thó ra báj nam"
+    },
+    {
+      "id": 896,
+      "th": "อนุสาวรีย์",
+      "cz": "památník",
+      "sk": "památník",
+      "czph": "anu sáu rí",
+      "skph": "anu sáu rí"
+    },
+    {
+      "id": 897,
+      "th": "วงเวียน",
+      "cz": "kruhový objezd",
+      "sk": "kruhový objazd",
+      "czph": "vong vian",
+      "skph": "vong vian"
+    },
+    {
+      "id": 898,
+      "th": "รถยนต์",
+      "cz": "automobil osobní",
+      "sk": "osobné auto",
+      "czph": "rot jon",
+      "skph": "rot jon"
+    },
+    {
+      "id": 899,
+      "th": "รถแท็กซี่",
+      "cz": "taxi",
+      "sk": "taxi",
+      "czph": "rot thek sí",
+      "skph": "rot thek sí"
+    },
+    {
+      "id": 900,
+      "th": "รถตุ๊กตุ๊ก",
+      "cz": "tuk tuk",
+      "sk": "tuk tuk",
+      "czph": "rot tuk tuk",
+      "skph": "rot tuk tuk"
+    },
+    {
+      "id": 901,
+      "th": "รถมอเตอร์ไซด์",
+      "cz": "motocykl",
+      "sk": "motocykl",
+      "czph": "rot mó téó saj ",
+      "skph": "rot mó téó saj "
+    },
+    {
+      "id": 902,
+      "th": "รถเมล์",
+      "cz": "autobus městský",
+      "sk": "autobus městský",
+      "czph": "rot mé",
+      "skph": "rot mé"
+    },
+    {
+      "id": 903,
+      "th": "รถแอร์",
+      "cz": "autobus klimatizovaný",
+      "sk": "klimatizovaný autobus",
+      "czph": "rot é",
+      "skph": "rot é"
+    },
+    {
+      "id": 904,
+      "th": "รถทัวร์",
+      "cz": "autobus dálkový",
+      "sk": "diaľkový autobus",
+      "czph": "rot thúa",
+      "skph": "rot thúa"
+    },
+    {
+      "id": 905,
+      "th": "รถจักรยาน",
+      "cz": "bicykl",
+      "sk": "bicykel",
+      "czph": "rot džakra ján",
+      "skph": "rot džakra ján"
+    },
+    {
+      "id": 906,
+      "th": "รถบรรทุก",
+      "cz": "automobil nákladní",
+      "sk": "nákladné auto",
+      "czph": "rot ban thuk",
+      "skph": "rot ban thuk"
+    },
+    {
+      "id": 907,
+      "th": "รถสองแถว",
+      "cz": "minibus (pick up)",
+      "sk": "minibus (pick up)",
+      "czph": "rot sóng théu",
+      "skph": "rot sóng théu"
+    },
+    {
+      "id": 908,
+      "th": "รถพยาบาล",
+      "cz": "ambulance (auto)",
+      "sk": "ambulance (auto)",
+      "czph": "rot phajá bán",
+      "skph": "rot phajá bán"
+    },
+    {
+      "id": 909,
+      "th": "สะพาน",
+      "cz": "most",
+      "sk": "most",
+      "czph": "sa phán",
+      "skph": "sa phán"
+    },
+    {
+      "id": 910,
+      "th": "ทางด่วน",
+      "cz": "dálnice",
+      "sk": "diaľnica",
+      "czph": "tháng duan",
+      "skph": "tháng duan"
+    },
+    {
+      "id": 911,
+      "th": "ด่านเก็บค่าผานทาง",
+      "cz": "závora na výběr poplatku",
+      "sk": "závora na výber poplatku",
+      "czph": "dán kep khá phá na tháng",
+      "skph": "dán kep khá phá na tháng"
+    },
+    {
+      "id": 912,
+      "th": "รถติด",
+      "cz": "dopravní zácpa",
+      "sk": "dopravná zápcha",
+      "czph": "rot tyt",
+      "skph": "rot tyt"
+    }
+  ]
+}

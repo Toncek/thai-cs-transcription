@@ -1,0 +1,272 @@
+{
+  "id": 43,
+  "blockId": 5,
+  "name": "Kostra",
+  "orderIndex": 42,
+  "words": [
+    {
+      "id": 1264,
+      "th": "ร่างกายมนุษย์",
+      "cz": "lidské tělo",
+      "sk": "ľudské telo",
+      "czph": "ráng káj manut",
+      "skph": "ráng káj manut"
+    },
+    {
+      "id": 1265,
+      "th": "โครงกระดกู",
+      "cz": "kostra",
+      "sk": "kostra",
+      "czph": "khórng kona da kú",
+      "skph": "khórng kona da kú"
+    },
+    {
+      "id": 1266,
+      "th": "กระโหลกศีรษะ",
+      "cz": "lebka",
+      "sk": "lebka",
+      "czph": "kona hó lok sín sa",
+      "skph": "kona hó lok sín sa"
+    },
+    {
+      "id": 1267,
+      "th": "กระดูกสะบัก",
+      "cz": "lopatka",
+      "sk": "lopatka",
+      "czph": "kona dúk sa bak",
+      "skph": "kona dúk sa bak"
+    },
+    {
+      "id": 1268,
+      "th": "กระดูกไหปลาร้า",
+      "cz": "klíční kost",
+      "sk": "klíčna kost",
+      "czph": "kona dúk haj pán rá",
+      "skph": "kona dúk haj pán rá"
+    },
+    {
+      "id": 1269,
+      "th": "กระดูกหน้าอก",
+      "cz": "prsní kost",
+      "sk": "prsná kost",
+      "czph": "kona dúk ná aka",
+      "skph": "kona dúk ná aka"
+    },
+    {
+      "id": 1270,
+      "th": "กระดูกซี่โครง",
+      "cz": "žebro",
+      "sk": "žebro",
+      "czph": "kona dúk sí khórng",
+      "skph": "kona dúk sí khórng"
+    },
+    {
+      "id": 1271,
+      "th": "กระดูกสันหลัง",
+      "cz": "páteř",
+      "sk": "chrbtica",
+      "czph": "kona dúk san lang",
+      "skph": "kona dúk san lang"
+    },
+    {
+      "id": 1272,
+      "th": "กระดูกบั้นเอว",
+      "cz": "pánev",
+      "sk": "pánev",
+      "czph": "kona dúk ban éu",
+      "skph": "kona dúk ban éu"
+    },
+    {
+      "id": 1273,
+      "th": "ลูกสะบ้า",
+      "cz": "koleno (jablko)",
+      "sk": "koleno (jablko)",
+      "czph": "lúk sa bá",
+      "skph": "lúk sa bá"
+    },
+    {
+      "id": 1274,
+      "th": "ร่างกาย",
+      "cz": "tělo",
+      "sk": "telo",
+      "czph": "ráng káj",
+      "skph": "ráng káj"
+    },
+    {
+      "id": 1275,
+      "th": "เส้นผม",
+      "cz": "vlasy",
+      "sk": "vlasy",
+      "czph": "sén phom",
+      "skph": "sén phom"
+    },
+    {
+      "id": 1276,
+      "th": "ใบหน้า",
+      "cz": "obličej",
+      "sk": "tvár",
+      "czph": "baj ná",
+      "skph": "baj ná"
+    },
+    {
+      "id": 1277,
+      "th": "ปาก",
+      "cz": "ústa",
+      "sk": "ústa",
+      "czph": "pák",
+      "skph": "pák"
+    },
+    {
+      "id": 1278,
+      "th": "คาง",
+      "cz": "brada",
+      "sk": "brada",
+      "czph": "kháng",
+      "skph": "kháng"
+    },
+    {
+      "id": 1279,
+      "th": "คอ",
+      "cz": "krk",
+      "sk": "krk",
+      "czph": "khó",
+      "skph": "khó"
+    },
+    {
+      "id": 1280,
+      "th": "ลูกกระเดือก",
+      "cz": "ohryzek",
+      "sk": "ohryzek",
+      "czph": "lúk kona dúak",
+      "skph": "lúk kona dúak"
+    },
+    {
+      "id": 1281,
+      "th": "ไหล่ / บ่า",
+      "cz": "rameno",
+      "sk": "rameno",
+      "czph": "laj / bá",
+      "skph": "laj / bá"
+    },
+    {
+      "id": 1282,
+      "th": "แขน",
+      "cz": "paže (celá)",
+      "sk": "ruka (celá)",
+      "czph": "khén",
+      "skph": "khén"
+    },
+    {
+      "id": 1283,
+      "th": "ต้นแขน",
+      "cz": "paže (horní část)",
+      "sk": "paže (horní část)",
+      "czph": "ton khén",
+      "skph": "ton khén"
+    },
+    {
+      "id": 1284,
+      "th": "ขอศอก",
+      "cz": "loket",
+      "sk": "lakeť",
+      "czph": "khó sók",
+      "skph": "khó sók"
+    },
+    {
+      "id": 1285,
+      "th": "ท้องแขน",
+      "cz": "předloktí",
+      "sk": "predlaktie",
+      "czph": "thóng khén",
+      "skph": "thóng khén"
+    },
+    {
+      "id": 1286,
+      "th": "รักแร้",
+      "cz": "podpaží",
+      "sk": "podohrie",
+      "czph": "rak ré",
+      "skph": "rak ré"
+    },
+    {
+      "id": 1287,
+      "th": "หลัง",
+      "cz": "záda",
+      "sk": "chrbát",
+      "czph": "lang",
+      "skph": "lang"
+    },
+    {
+      "id": 1288,
+      "th": "หน้าอก",
+      "cz": "prsa, hruď",
+      "sk": "hrudník",
+      "czph": "ná aka",
+      "skph": "ná aka"
+    },
+    {
+      "id": 1289,
+      "th": "เอว",
+      "cz": "pas (med.)",
+      "sk": "pás (med.)",
+      "czph": "éu",
+      "skph": "éu"
+    },
+    {
+      "id": 1290,
+      "th": "ช่องท้อง",
+      "cz": "břicho",
+      "sk": "brucho",
+      "czph": "čóng thóng",
+      "skph": "čóng thóng"
+    },
+    {
+      "id": 1291,
+      "th": "ก้น",
+      "cz": "hýždě, zadek",
+      "sk": "zadok",
+      "czph": "kon",
+      "skph": "kon"
+    },
+    {
+      "id": 1292,
+      "th": "สะโพก",
+      "cz": "bok, kyčel",
+      "sk": "bok, bedro",
+      "czph": "sa phók",
+      "skph": "sa phók"
+    },
+    {
+      "id": 1293,
+      "th": "ขา",
+      "cz": "noha",
+      "sk": "noha",
+      "czph": "khá",
+      "skph": "khá"
+    },
+    {
+      "id": 1294,
+      "th": "ต้นขา",
+      "cz": "stehno",
+      "sk": "stehno",
+      "czph": "ton khá",
+      "skph": "ton khá"
+    },
+    {
+      "id": 1295,
+      "th": "หัวเข่า",
+      "cz": "koleno",
+      "sk": "koleno",
+      "czph": "húa khao",
+      "skph": "húa khao"
+    },
+    {
+      "id": 1296,
+      "th": "น่อง",
+      "cz": "lýtko",
+      "sk": "lýtko",
+      "czph": "nóng",
+      "skph": "nóng"
+    }
+  ]
+}

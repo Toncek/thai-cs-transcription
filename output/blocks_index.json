@@ -1,0 +1,460 @@
+{
+  "metadata": {
+    "version": "5.0",
+    "source": "data/train.json",
+    "total_chapters": 80,
+    "vocab_chapters": 72,
+    "practice_chapters": 8,
+    "description": "8 blokov x 10 kapitol (9 vocab + 1 practice na konci každého bloku)."
+  },
+  "blocks": [
+    {
+      "id": 1,
+      "name": "Základy jazyka",
+      "chapters": [
+        {
+          "id": 1,
+          "type": "vocab",
+          "name": "Zámená a osloveaia"
+        },
+        {
+          "id": 2,
+          "type": "vocab",
+          "name": "Čísla 0–20"
+        },
+        {
+          "id": 3,
+          "type": "vocab",
+          "name": "Základné slovesá I"
+        },
+        {
+          "id": 4,
+          "type": "vocab",
+          "name": "Základné prídavné mená I"
+        },
+        {
+          "id": 5,
+          "type": "vocab",
+          "name": "Čas a dni"
+        },
+        {
+          "id": 6,
+          "type": "vocab",
+          "name": "Rodina"
+        },
+        {
+          "id": 7,
+          "type": "vocab",
+          "name": "Farby"
+        },
+        {
+          "id": 8,
+          "type": "vocab",
+          "name": "Základné slovesá II"
+        },
+        {
+          "id": 9,
+          "type": "vocab",
+          "name": "Predložky a spojky I"
+        },
+        {
+          "id": 10,
+          "type": "practice",
+          "name": "PRAX 1 – Základná konverzácia"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Dom a bývanie",
+      "chapters": [
+        {
+          "id": 11,
+          "type": "vocab",
+          "name": "Dom a byt"
+        },
+        {
+          "id": 12,
+          "type": "vocab",
+          "name": "Vstupná hala a obývačka"
+        },
+        {
+          "id": 13,
+          "type": "vocab",
+          "name": "Kuchyňa"
+        },
+        {
+          "id": 14,
+          "type": "vocab",
+          "name": "Spálňa a kúpeľňa"
+        },
+        {
+          "id": 15,
+          "type": "vocab",
+          "name": "Upratovanie a obaly"
+        },
+        {
+          "id": 16,
+          "type": "vocab",
+          "name": "Základné prídavné mená II"
+        },
+        {
+          "id": 17,
+          "type": "vocab",
+          "name": "Zvierokruh a kalendár"
+        },
+        {
+          "id": 18,
+          "type": "vocab",
+          "name": "Príslovky I"
+        },
+        {
+          "id": 19,
+          "type": "vocab",
+          "name": "Základné slovesá III"
+        },
+        {
+          "id": 20,
+          "type": "practice",
+          "name": "PRAX 2 – Popis domova"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Jedlo a nakupovanie",
+      "chapters": [
+        {
+          "id": 21,
+          "type": "vocab",
+          "name": "Ovocie"
+        },
+        {
+          "id": 22,
+          "type": "vocab",
+          "name": "Zelenina I"
+        },
+        {
+          "id": 23,
+          "type": "vocab",
+          "name": "Zelenina II"
+        },
+        {
+          "id": 24,
+          "type": "vocab",
+          "name": "Reštaurácia I"
+        },
+        {
+          "id": 25,
+          "type": "vocab",
+          "name": "Reštaurácia II"
+        },
+        {
+          "id": 26,
+          "type": "vocab",
+          "name": "Reštaurácia III"
+        },
+        {
+          "id": 27,
+          "type": "vocab",
+          "name": "Nákupy I"
+        },
+        {
+          "id": 28,
+          "type": "vocab",
+          "name": "Nákupy II"
+        },
+        {
+          "id": 29,
+          "type": "vocab",
+          "name": "Oblečenie"
+        },
+        {
+          "id": 30,
+          "type": "practice",
+          "name": "PRAX 3 – V obchode a reštaurácii"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Mesto a pohyb",
+      "chapters": [
+        {
+          "id": 31,
+          "type": "vocab",
+          "name": "Mesto"
+        },
+        {
+          "id": 32,
+          "type": "vocab",
+          "name": "Cestovanie a železnica"
+        },
+        {
+          "id": 33,
+          "type": "vocab",
+          "name": "Letisko"
+        },
+        {
+          "id": 34,
+          "type": "vocab",
+          "name": "Prístav a miery"
+        },
+        {
+          "id": 35,
+          "type": "vocab",
+          "name": "Auto – interiér"
+        },
+        {
+          "id": 36,
+          "type": "vocab",
+          "name": "Auto – exteriér a motor"
+        },
+        {
+          "id": 37,
+          "type": "vocab",
+          "name": "Bicykel a motocykel"
+        },
+        {
+          "id": 38,
+          "type": "vocab",
+          "name": "Predložky II a príslovky II"
+        },
+        {
+          "id": 39,
+          "type": "vocab",
+          "name": "Základné slovesá IV"
+        },
+        {
+          "id": 40,
+          "type": "practice",
+          "name": "PRAX 4 – Na cestách"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Telo a zdravie",
+      "chapters": [
+        {
+          "id": 41,
+          "type": "vocab",
+          "name": "Hlava a zmysly"
+        },
+        {
+          "id": 42,
+          "type": "vocab",
+          "name": "Ruka, noha, orgány"
+        },
+        {
+          "id": 43,
+          "type": "vocab",
+          "name": "Kostra"
+        },
+        {
+          "id": 44,
+          "type": "vocab",
+          "name": "Nemocnica"
+        },
+        {
+          "id": 45,
+          "type": "vocab",
+          "name": "Choroby"
+        },
+        {
+          "id": 46,
+          "type": "vocab",
+          "name": "Stavy a príznaky"
+        },
+        {
+          "id": 47,
+          "type": "vocab",
+          "name": "U lekára"
+        },
+        {
+          "id": 48,
+          "type": "vocab",
+          "name": "Lieky"
+        },
+        {
+          "id": 49,
+          "type": "vocab",
+          "name": "Prídavné mená III"
+        },
+        {
+          "id": 50,
+          "type": "practice",
+          "name": "PRAX 5 – U lekára"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Práca a inštitúcie",
+      "chapters": [
+        {
+          "id": 51,
+          "type": "vocab",
+          "name": "Povolania I"
+        },
+        {
+          "id": 52,
+          "type": "vocab",
+          "name": "Povolania II"
+        },
+        {
+          "id": 53,
+          "type": "vocab",
+          "name": "Škola"
+        },
+        {
+          "id": 54,
+          "type": "vocab",
+          "name": "Kancelária"
+        },
+        {
+          "id": 55,
+          "type": "vocab",
+          "name": "Pošta"
+        },
+        {
+          "id": 56,
+          "type": "vocab",
+          "name": "Banka"
+        },
+        {
+          "id": 57,
+          "type": "vocab",
+          "name": "Úrady I"
+        },
+        {
+          "id": 58,
+          "type": "vocab",
+          "name": "Úrady II"
+        },
+        {
+          "id": 59,
+          "type": "vocab",
+          "name": "Úrady III"
+        },
+        {
+          "id": 60,
+          "type": "practice",
+          "name": "PRAX 6 – V práci a na úrade"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Zvieratá, príroda a voľný čas",
+      "chapters": [
+        {
+          "id": 61,
+          "type": "vocab",
+          "name": "Zvieratá – plazy a cicavce"
+        },
+        {
+          "id": 62,
+          "type": "vocab",
+          "name": "Zvieratá – hmyz"
+        },
+        {
+          "id": 63,
+          "type": "vocab",
+          "name": "Zvieratá – vtáky a cicavce"
+        },
+        {
+          "id": 64,
+          "type": "vocab",
+          "name": "Počasie"
+        },
+        {
+          "id": 65,
+          "type": "vocab",
+          "name": "Šport"
+        },
+        {
+          "id": 66,
+          "type": "vocab",
+          "name": "Hudba a zábava"
+        },
+        {
+          "id": 67,
+          "type": "vocab",
+          "name": "Koníčky"
+        },
+        {
+          "id": 68,
+          "type": "vocab",
+          "name": "Thajský kostým a výrazy"
+        },
+        {
+          "id": 69,
+          "type": "vocab",
+          "name": "Miery, váhy a obaly"
+        },
+        {
+          "id": 70,
+          "type": "practice",
+          "name": "PRAX 7 – Voľný čas"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Svet a Thajsko",
+      "chapters": [
+        {
+          "id": 71,
+          "type": "vocab",
+          "name": "Zeměpis"
+        },
+        {
+          "id": 72,
+          "type": "vocab",
+          "name": "Kontinenty a moria"
+        },
+        {
+          "id": 73,
+          "type": "vocab",
+          "name": "Hory, rieky, svetové strany"
+        },
+        {
+          "id": 74,
+          "type": "vocab",
+          "name": "Thajsko – provincie I"
+        },
+        {
+          "id": 75,
+          "type": "vocab",
+          "name": "Thajsko – provincie II"
+        },
+        {
+          "id": 76,
+          "type": "vocab",
+          "name": "Thajsko – provincie III"
+        },
+        {
+          "id": 77,
+          "type": "vocab",
+          "name": "Sviatky"
+        },
+        {
+          "id": 78,
+          "type": "vocab",
+          "name": "Náboženstvo"
+        },
+        {
+          "id": 79,
+          "type": "vocab",
+          "name": "Abeceda a čísla II"
+        },
+        {
+          "id": 80,
+          "type": "practice",
+          "name": "PRAX 8 – Záverečné opakovanie"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": 51,
+  "blockId": 6,
+  "name": "Povolania I",
+  "orderIndex": 50,
+  "words": [
+    {
+      "id": 1496,
+      "th": "อาชีพ",
+      "cz": "povolání",
+      "sk": "povolanie",
+      "czph": "á číp",
+      "skph": "á číp"
+    },
+    {
+      "id": 1497,
+      "th": "คน",
+      "cz": "člověk, osoba",
+      "sk": "človek, osoba",
+      "czph": "khon",
+      "skph": "khon"
+    },
+    {
+      "id": 1498,
+      "th": "ผู้",
+      "cz": "člověk mající profesi-ve složeninách",
+      "sk": "člověk mající profesi-ve složeninách",
+      "czph": "phú",
+      "skph": "phú"
+    },
+    {
+      "id": 1499,
+      "th": "นัก",
+      "cz": "člověk mající znalost-ve složeninách",
+      "sk": "člověk mající znalost-ve složeninách",
+      "czph": "nak",
+      "skph": "nak"
+    },
+    {
+      "id": 1500,
+      "th": "ชาว",
+      "cz": "člověk mající původ- ve složeninách",
+      "sk": "člověk mající původ- ve složeninách",
+      "czph": "čáu",
+      "skph": "čáu"
+    },
+    {
+      "id": 1501,
+      "th": "ช่าง",
+      "cz": "tvůrce, výrobce",
+      "sk": "tvorca, výrobca",
+      "czph": "čáng",
+      "skph": "čáng"
+    },
+    {
+      "id": 1502,
+      "th": "ช่างแต่งผม",
+      "cz": "kadeřník",
+      "sk": "kaderník",
+      "czph": "čáng téng phom",
+      "skph": "čáng téng phom"
+    },
+    {
+      "id": 1503,
+      "th": "ช่างตัดเสึ้อ",
+      "cz": "krejčí, švadlena",
+      "sk": "krejčí, švadlena",
+      "czph": "čáng tat sé u",
+      "skph": "čáng tat sé u"
+    },
+    {
+      "id": 1504,
+      "th": "สถาปนิก",
+      "cz": "architekt",
+      "sk": "architekt",
+      "czph": "sathá panyk",
+      "skph": "sathá panyk"
+    },
+    {
+      "id": 1505,
+      "th": "วิศวกร",
+      "cz": "inženýr (vedoucí pracovník ne titul)",
+      "sk": "inženýr (vedoucí pracovník ne titul)",
+      "czph": "vitva kon",
+      "skph": "vitva kon"
+    },
+    {
+      "id": 1506,
+      "th": "ช่างไม้",
+      "cz": "truhlář, tesař",
+      "sk": "tesár, stolár",
+      "czph": "čáng maj",
+      "skph": "čáng maj"
+    },
+    {
+      "id": 1507,
+      "th": "ช่างถ่ายรูป",
+      "cz": "fotograf (profese)",
+      "sk": "fotograf (povolanie)",
+      "czph": "čáng tháj rúp",
+      "skph": "čáng tháj rúp"
+    },
+    {
+      "id": 1508,
+      "th": "คมขายเนึ้อ",
+      "cz": "řezník",
+      "sk": "rezník",
+      "czph": "khom kháj né u",
+      "skph": "khom kháj né u"
+    },
+    {
+      "id": 1509,
+      "th": "คมขายผัก",
+      "cz": "prodavač zeleniny",
+      "sk": "prodavač zeleniny",
+      "czph": "khom kháj phak",
+      "skph": "khom kháj phak"
+    },
+    {
+      "id": 1510,
+      "th": "คมขายผลไม้",
+      "cz": "prodavač ovoce",
+      "sk": "predavač ovocia",
+      "czph": "khom kháj phon maj",
+      "skph": "khom kháj phon maj"
+    },
+    {
+      "id": 1511,
+      "th": "คมขายดอกไม้",
+      "cz": "květinář",
+      "sk": "kvetinár",
+      "czph": "khom kháj dók maj",
+      "skph": "khom kháj dók maj"
+    },
+    {
+      "id": 1512,
+      "th": "คมขายขนมปัง",
+      "cz": "pekař, prodavač pečiva",
+      "sk": "pekár, predavač pečiva",
+      "czph": "khom kháj khnm pang",
+      "skph": "khom kháj khnm pang"
+    },
+    {
+      "id": 1513,
+      "th": "คมขายปลา",
+      "cz": "prodavač ryb",
+      "sk": "predavač rýb",
+      "czph": "khom kháj pán",
+      "skph": "khom kháj pán"
+    },
+    {
+      "id": 1514,
+      "th": "นักร้อง",
+      "cz": "zpěvák",
+      "sk": "spevák",
+      "czph": "nak róng",
+      "skph": "nak róng"
+    },
+    {
+      "id": 1515,
+      "th": "นักแสดง",
+      "cz": "herec",
+      "sk": "herec",
+      "czph": "nak sédng",
+      "skph": "nak sédng"
+    },
+    {
+      "id": 1516,
+      "th": "นางแบบ/นายแบบ",
+      "cz": "model, modelka",
+      "sk": "model, modelka",
+      "czph": "náng bép / náj bép",
+      "skph": "náng bép / náj bép"
+    },
+    {
+      "id": 1517,
+      "th": "โฆษก",
+      "cz": "hlasatel",
+      "sk": "hlasateľ",
+      "czph": "khó sok",
+      "skph": "khó sok"
+    },
+    {
+      "id": 1518,
+      "th": "นักแสดงกล",
+      "cz": "kouzelník",
+      "sk": "kúzelník",
+      "czph": "nak sédng kon",
+      "skph": "nak sédng kon"
+    },
+    {
+      "id": 1519,
+      "th": "ผู้กํากับภาพยนตร์",
+      "cz": "režisér (filmový)",
+      "sk": "režisér (filmový)",
+      "czph": "phú kam kap pháp jnt",
+      "skph": "phú kam kap pháp jnt"
+    },
+    {
+      "id": 1520,
+      "th": "นักหนังสือพิมพ ์",
+      "cz": "novinář",
+      "sk": "novinár",
+      "czph": "nak nang sü phim pha ",
+      "skph": "nak nang sü phim pha "
+    }
+  ]
+}

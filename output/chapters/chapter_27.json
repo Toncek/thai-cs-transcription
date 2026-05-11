@@ -1,0 +1,216 @@
+{
+  "id": 27,
+  "blockId": 3,
+  "name": "Nákupy I",
+  "orderIndex": 26,
+  "words": [
+    {
+      "id": 775,
+      "th": "ซื้อของ",
+      "cz": "nákupy",
+      "sk": "nákupy",
+      "czph": "sü khóng",
+      "skph": "sü khóng"
+    },
+    {
+      "id": 776,
+      "th": "พนักงานขายของ",
+      "cz": "zaměstnanec obchodu",
+      "sk": "zamestnanec obchodu",
+      "czph": "phanak gán kháj khóng",
+      "skph": "phanak gán kháj khóng"
+    },
+    {
+      "id": 777,
+      "th": "แคชเชียร์",
+      "cz": "pokladní",
+      "sk": "pokladní",
+      "czph": "khé ča čia",
+      "skph": "khé ča čia"
+    },
+    {
+      "id": 778,
+      "th": "ลูกค้า",
+      "cz": "zákazník",
+      "sk": "zákazník",
+      "czph": "lúk khá",
+      "skph": "lúk khá"
+    },
+    {
+      "id": 779,
+      "th": "ถุง",
+      "cz": "taška (nákupní)",
+      "sk": "taška (nákupná)",
+      "czph": "thung",
+      "skph": "thung"
+    },
+    {
+      "id": 780,
+      "th": "ตะกร้า",
+      "cz": "košík (nákupní)",
+      "sk": "košík (nákupný)",
+      "czph": "ta kán",
+      "skph": "ta kán"
+    },
+    {
+      "id": 781,
+      "th": "รถเข็น",
+      "cz": "vozík (nákupní)",
+      "sk": "vozík (nákupný)",
+      "czph": "rot khen",
+      "skph": "rot khen"
+    },
+    {
+      "id": 782,
+      "th": "ขนมปัง",
+      "cz": "chléb",
+      "sk": "chlieb",
+      "czph": "khnm pang",
+      "skph": "khnm pang"
+    },
+    {
+      "id": 783,
+      "th": "คุ้กกี้",
+      "cz": "pečivo",
+      "sk": "pečivo",
+      "czph": "khuk kí",
+      "skph": "khuk kí"
+    },
+    {
+      "id": 784,
+      "th": "เค้ก",
+      "cz": "moučník",
+      "sk": "múčník",
+      "czph": "khék",
+      "skph": "khék"
+    },
+    {
+      "id": 785,
+      "th": "ขนมปังกรอบ",
+      "cz": "sušenky",
+      "sk": "sušienky",
+      "czph": "khnm pang króp",
+      "skph": "khnm pang króp"
+    },
+    {
+      "id": 786,
+      "th": "แฮม",
+      "cz": "šunka",
+      "sk": "šunka",
+      "czph": "hém",
+      "skph": "hém"
+    },
+    {
+      "id": 787,
+      "th": "เบคอน",
+      "cz": "slanina",
+      "sk": "slanina",
+      "czph": "bé khón",
+      "skph": "bé khón"
+    },
+    {
+      "id": 788,
+      "th": "ไส้กรอก",
+      "cz": "klobása",
+      "sk": "klobása",
+      "czph": "saj krók",
+      "skph": "saj krók"
+    },
+    {
+      "id": 789,
+      "th": "แยม",
+      "cz": "marmeláda",
+      "sk": "marmeláda",
+      "czph": "jém",
+      "skph": "jém"
+    },
+    {
+      "id": 790,
+      "th": "เนย",
+      "cz": "máslo",
+      "sk": "maslo",
+      "czph": "néj",
+      "skph": "néj"
+    },
+    {
+      "id": 791,
+      "th": "เนยแข็ง",
+      "cz": "sýr",
+      "sk": "syr",
+      "czph": "néj kheng",
+      "skph": "néj kheng"
+    },
+    {
+      "id": 792,
+      "th": "นํ้าผลไม้",
+      "cz": "džus",
+      "sk": "džús",
+      "czph": "nam phon maj",
+      "skph": "nam phon maj"
+    },
+    {
+      "id": 793,
+      "th": "นม",
+      "cz": "mléko",
+      "sk": "mlieko",
+      "czph": "nom",
+      "skph": "nom"
+    },
+    {
+      "id": 794,
+      "th": "ไอศกรีม",
+      "cz": "zmrzlina",
+      "sk": "zmrzlina",
+      "czph": "ajt krím",
+      "skph": "ajt krím"
+    },
+    {
+      "id": 795,
+      "th": "โยเกิร์ต",
+      "cz": "jogurt",
+      "sk": "jogurt",
+      "czph": "jó köta",
+      "skph": "jó köta"
+    },
+    {
+      "id": 796,
+      "th": "เต้าหู้",
+      "cz": "bean curd (?)",
+      "sk": "bean curd (?)",
+      "czph": "tao hú",
+      "skph": "tao hú"
+    },
+    {
+      "id": 797,
+      "th": "ผัก",
+      "cz": "zelenina",
+      "sk": "zelenina",
+      "czph": "phak",
+      "skph": "phak"
+    },
+    {
+      "id": 798,
+      "th": "ผลไม้",
+      "cz": "ovoce",
+      "sk": "ovocie",
+      "czph": "phon maj",
+      "skph": "phon maj"
+    },
+    {
+      "id": 799,
+      "th": "อาหารแช่แข็ง",
+      "cz": "mražené potraviny",
+      "sk": "mrazené potraviny",
+      "czph": "á hán čé kheng",
+      "skph": "á hán čé kheng"
+    },
+    {
+      "id": 800,
+      "th": "เนึ้อ",
+      "cz": "maso",
+      "sk": "mäso",
+      "czph": "né u",
+      "skph": "né u"
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "id": 54,
+  "blockId": 6,
+  "name": "Kancelária",
+  "orderIndex": 53,
+  "words": [
+    {
+      "id": 1578,
+      "th": "ที่ทํางาน",
+      "cz": "kancelář, úřad",
+      "sk": "kancelária, úrad",
+      "czph": "thí tham gán",
+      "skph": "thí tham gán"
+    },
+    {
+      "id": 1579,
+      "th": "โต๊ะ",
+      "cz": "stůl, psací stůl",
+      "sk": "stôl, písací stôl",
+      "czph": "tóa",
+      "skph": "tóa"
+    },
+    {
+      "id": 1580,
+      "th": "เก้าอี้",
+      "cz": "židle",
+      "sk": "židle",
+      "czph": "kao í",
+      "skph": "kao í"
+    },
+    {
+      "id": 1581,
+      "th": "ถังผง",
+      "cz": "odpadkový koš",
+      "sk": "odpadkový kôš",
+      "czph": "thang phong",
+      "skph": "thang phong"
+    },
+    {
+      "id": 1582,
+      "th": "โทรศัพ์",
+      "cz": "telefon",
+      "sk": "telefón",
+      "czph": "thón sa",
+      "skph": "thón sa"
+    },
+    {
+      "id": 1583,
+      "th": "ที่ใส่ดินสอ",
+      "cz": "stojan na tužky",
+      "sk": "stojan na ceruzky",
+      "czph": "thí saj dyn só",
+      "skph": "thí saj dyn só"
+    },
+    {
+      "id": 1584,
+      "th": "ลิ้นชัก",
+      "cz": "zásuvka (u stolu)",
+      "sk": "zásuvka (pri stole)",
+      "czph": "lyn čak",
+      "skph": "lyn čak"
+    },
+    {
+      "id": 1585,
+      "th": "ตู้ใส่เอกสาร",
+      "cz": "skříň na spisy",
+      "sk": "skriňa na spisy",
+      "czph": "tú saj ék sán",
+      "skph": "tú saj ék sán"
+    },
+    {
+      "id": 1586,
+      "th": "แฟม",
+      "cz": "složka",
+      "sk": "složka",
+      "czph": "fé ? ma",
+      "skph": "fé ? ma"
+    },
+    {
+      "id": 1587,
+      "th": "แฟมกล่อง",
+      "cz": "pořadač, šanon",
+      "sk": "poradca, šanon",
+      "czph": "fé ? mok lóng",
+      "skph": "fé ? mok lóng"
+    },
+    {
+      "id": 1588,
+      "th": "เทเล็กซ์",
+      "cz": "telex",
+      "sk": "telex",
+      "czph": "thé lek",
+      "skph": "thé lek"
+    },
+    {
+      "id": 1589,
+      "th": "เครื่องพิมพ์ดีด",
+      "cz": "psací stroj",
+      "sk": "písací stroj",
+      "czph": "khérüng phim dýt",
+      "skph": "khérüng phim dýt"
+    },
+    {
+      "id": 1590,
+      "th": "พนักงานพิมพ์ดีด",
+      "cz": "písař (-ka)",
+      "sk": "pisár (-ka)",
+      "czph": "phanak gán phim dýt",
+      "skph": "phanak gán phim dýt"
+    },
+    {
+      "id": 1591,
+      "th": "เอกสาร",
+      "cz": "doklad, spis, listina",
+      "sk": "dokument, spis, listina",
+      "czph": "ék sán",
+      "skph": "ék sán"
+    },
+    {
+      "id": 1592,
+      "th": "กระดาษโน้ต",
+      "cz": "poznámkový blok",
+      "sk": "poznámkový blok",
+      "czph": "kona dát nót",
+      "skph": "kona dát nót"
+    },
+    {
+      "id": 1593,
+      "th": "แฟกซ์ / โทรสาร",
+      "cz": "fax",
+      "sk": "fax",
+      "czph": "fék / thón sán",
+      "skph": "fék / thón sán"
+    },
+    {
+      "id": 1594,
+      "th": "เครื่องถ่ายเอกสาน",
+      "cz": "kopírka",
+      "sk": "kopírka",
+      "czph": "khérüng tháj ék sán",
+      "skph": "khérüng tháj ék sán"
+    },
+    {
+      "id": 1595,
+      "th": "เลขานุการ",
+      "cz": "sekretářka",
+      "sk": "sekretárka",
+      "czph": "lé khá nu kán",
+      "skph": "lé khá nu kán"
+    },
+    {
+      "id": 1596,
+      "th": "เทปใส",
+      "cz": "lepící páska",
+      "sk": "lepiaca páska",
+      "czph": "thép saj",
+      "skph": "thép saj"
+    },
+    {
+      "id": 1597,
+      "th": "หนังยาง",
+      "cz": "gumová páska",
+      "sk": "gumená páska",
+      "czph": "nang jáng",
+      "skph": "nang jáng"
+    },
+    {
+      "id": 1598,
+      "th": "แฟมนามบัตร",
+      "cz": "vizitkář",
+      "sk": "vizitkář",
+      "czph": "fé ? ma nám batra",
+      "skph": "fé ? ma nám batra"
+    },
+    {
+      "id": 1599,
+      "th": "คลิป /หนีบกระดาษ/",
+      "cz": "sponka (kancelářská)",
+      "sk": "sponka (kancelárska)",
+      "czph": "khlip / nýp kona dát /",
+      "skph": "khlip / nýp kona dát /"
+    },
+    {
+      "id": 1600,
+      "th": "ที่ย็บกระดาษ",
+      "cz": "sešívačka (kanc.)",
+      "sk": "spájkačka (kancelárska)",
+      "czph": "thí jop kona dát",
+      "skph": "thí jop kona dát"
+    },
+    {
+      "id": 1601,
+      "th": "หมุด",
+      "cz": "napínáček, připínáček",
+      "sk": "napínáčik, pripevničok",
+      "czph": "mut",
+      "skph": "mut"
+    },
+    {
+      "id": 1602,
+      "th": "ที่จาะกระดาษ",
+      "cz": "děrovačka",
+      "sk": "dierečka",
+      "czph": "thí džá a kona dát",
+      "skph": "thí džá a kona dát"
+    },
+    {
+      "id": 1603,
+      "th": "ดินสอ",
+      "cz": "tužka",
+      "sk": "ceruzka",
+      "czph": "dyn só",
+      "skph": "dyn só"
+    },
+    {
+      "id": 1604,
+      "th": "ปากกา",
+      "cz": "pero, propisovačka",
+      "sk": "pero, propisovačka",
+      "czph": "pák ká",
+      "skph": "pák ká"
+    },
+    {
+      "id": 1605,
+      "th": "ที่หลาดินสอ",
+      "cz": "ořezávátko na tužky",
+      "sk": "zostrižovač na ceruzky",
+      "czph": "thí lá dyn só",
+      "skph": "thí lá dyn só"
+    },
+    {
+      "id": 1606,
+      "th": "เครื่องคิดเลข",
+      "cz": "kalkulačka",
+      "sk": "kalkulačka",
+      "czph": "khérüng khit lék",
+      "skph": "khérüng khit lék"
+    },
+    {
+      "id": 1607,
+      "th": "ชั้น / หิ้ง หนังสือ",
+      "cz": "knihovna (skříň)",
+      "sk": "knižnica (skriňa)",
+      "czph": "čan / hing nang sü",
+      "skph": "čan / hing nang sü"
+    },
+    {
+      "id": 1608,
+      "th": "กระดาษคารบ์ อน",
+      "cz": "kopírák",
+      "sk": "kopírák",
+      "czph": "kona dát khán ana",
+      "skph": "kona dát khán ana"
+    },
+    {
+      "id": 1609,
+      "th": "สวิตช์บอร์ดโทรสัพท ์",
+      "cz": "telefonní ústředna",
+      "sk": "telefonní ústředna",
+      "czph": "savit bóda thón sap tha ",
+      "skph": "savit bóda thón sap tha "
+    },
+    {
+      "id": 1610,
+      "th": "พนักงานรับโทรสัพท ์",
+      "cz": "operátor, telefonista",
+      "sk": "operátor, telefonista",
+      "czph": "phanak gán rap thón sap tha ",
+      "skph": "phanak gán rap thón sap tha "
+    },
+    {
+      "id": 1611,
+      "th": "พนักงานต้อนรับ",
+      "cz": "recepční úředník",
+      "sk": "recepčný úradník",
+      "czph": "phanak gán tón rap",
+      "skph": "phanak gán tón rap"
+    }
+  ]
+}

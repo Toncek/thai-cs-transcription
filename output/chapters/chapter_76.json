@@ -1,0 +1,208 @@
+{
+  "id": 76,
+  "blockId": 8,
+  "name": "Thajsko – provincie III",
+  "orderIndex": 75,
+  "words": [
+    {
+      "id": 2263,
+      "th": "ระยอง",
+      "cz": "Rayong",
+      "sk": "Rayong",
+      "czph": "ra jóng",
+      "skph": "ra jóng"
+    },
+    {
+      "id": 2264,
+      "th": "ร้อยเอ็ด",
+      "cz": "Roi Et",
+      "sk": "Roi Et",
+      "czph": "rój et",
+      "skph": "rój et"
+    },
+    {
+      "id": 2265,
+      "th": "สระแกว",
+      "cz": "Sa Kaew",
+      "sk": "Sa Kaew",
+      "czph": "sona kéu",
+      "skph": "sona kéu"
+    },
+    {
+      "id": 2266,
+      "th": "สกลนคร",
+      "cz": "Sakon Nakhon",
+      "sk": "Sakon Nakhon",
+      "czph": "skn nkhn",
+      "skph": "skn nkhn"
+    },
+    {
+      "id": 2267,
+      "th": "สมุทรปราการ",
+      "cz": "Samut Prakan",
+      "sk": "Samut Prakan",
+      "czph": "samutra pán kán",
+      "skph": "samutra pán kán"
+    },
+    {
+      "id": 2268,
+      "th": "สมุทรสาคร",
+      "cz": "Samut Sakhon",
+      "sk": "Samut Sakhon",
+      "czph": "samutra sá khon",
+      "skph": "samutra sá khon"
+    },
+    {
+      "id": 2269,
+      "th": "สมุทรสงคราม",
+      "cz": "Samut Songkhram",
+      "sk": "Samut Songkhram",
+      "czph": "samutra song khrám",
+      "skph": "samutra song khrám"
+    },
+    {
+      "id": 2270,
+      "th": "สระบุร ี",
+      "cz": "Saraburi",
+      "sk": "Saraburi",
+      "czph": "sona bu ra í",
+      "skph": "sona bu ra í"
+    },
+    {
+      "id": 2271,
+      "th": "สตูล",
+      "cz": "Satun",
+      "sk": "Satun",
+      "czph": "satún",
+      "skph": "satún"
+    },
+    {
+      "id": 2272,
+      "th": "ศรีษะเกษ",
+      "cz": "Si Saket",
+      "sk": "Si Saket",
+      "czph": "sarí sa két",
+      "skph": "sarí sa két"
+    },
+    {
+      "id": 2273,
+      "th": "สิงห์บุรี",
+      "cz": "Singburi",
+      "sk": "Singburi",
+      "czph": "sing bu rí",
+      "skph": "sing bu rí"
+    },
+    {
+      "id": 2274,
+      "th": "สงขลา",
+      "cz": "Songkhla",
+      "sk": "Songkhla",
+      "czph": "song khán",
+      "skph": "song khán"
+    },
+    {
+      "id": 2275,
+      "th": "สุโขทัย",
+      "cz": "Sukothai",
+      "sk": "Sukothai",
+      "czph": "su khó thaj",
+      "skph": "su khó thaj"
+    },
+    {
+      "id": 2276,
+      "th": "สุพรรณบุร ี",
+      "cz": "Suphanburi",
+      "sk": "Suphanburi",
+      "czph": "su phan bu ra í",
+      "skph": "su phan bu ra í"
+    },
+    {
+      "id": 2277,
+      "th": "สุราษฎรธานี",
+      "cz": "Surat Thani",
+      "sk": "Surat Thani",
+      "czph": "su rát don thá ný",
+      "skph": "su rát don thá ný"
+    },
+    {
+      "id": 2278,
+      "th": "สุรินทร",
+      "cz": "Surin",
+      "sk": "Surin",
+      "czph": "su rin thon",
+      "skph": "su rin thon"
+    },
+    {
+      "id": 2279,
+      "th": "ตาก",
+      "cz": "Tak",
+      "sk": "Tak",
+      "czph": "ták",
+      "skph": "ták"
+    },
+    {
+      "id": 2280,
+      "th": "ตรัง",
+      "cz": "Trang",
+      "sk": "Trang",
+      "czph": "trang",
+      "skph": "trang"
+    },
+    {
+      "id": 2281,
+      "th": "ตราด",
+      "cz": "Trat",
+      "sk": "Trat",
+      "czph": "trát",
+      "skph": "trát"
+    },
+    {
+      "id": 2282,
+      "th": "อุบลราชธานี",
+      "cz": "Ubon Ratchathani",
+      "sk": "Ubon Ratchathani",
+      "czph": "u bon rát thá ný",
+      "skph": "u bon rát thá ný"
+    },
+    {
+      "id": 2283,
+      "th": "อุดรธานี",
+      "cz": "Udon Thani",
+      "sk": "Udon Thani",
+      "czph": "u don thá ný",
+      "skph": "u don thá ný"
+    },
+    {
+      "id": 2284,
+      "th": "อตุ รดิตถ",
+      "cz": "Utaradit",
+      "sk": "Utaradit",
+      "czph": "ó tu ra dy tot",
+      "skph": "ó tu ra dy tot"
+    },
+    {
+      "id": 2285,
+      "th": "อุทัยธานี",
+      "cz": "Uthai Thani",
+      "sk": "Uthai Thani",
+      "czph": "u thaj thá ný",
+      "skph": "u thaj thá ný"
+    },
+    {
+      "id": 2286,
+      "th": "ยะลา",
+      "cz": "Yala",
+      "sk": "Yala",
+      "czph": "ja lá",
+      "skph": "ja lá"
+    },
+    {
+      "id": 2287,
+      "th": "ยโสธร",
+      "cz": "Yasothon",
+      "sk": "Yasothon",
+      "czph": "jasó thon",
+      "skph": "jasó thon"
+    }
+  ]
+}

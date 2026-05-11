@@ -1,0 +1,232 @@
+{
+  "id": 23,
+  "blockId": 3,
+  "name": "Zelenina II",
+  "orderIndex": 22,
+  "words": [
+    {
+      "id": 666,
+      "th": "พริกชี้ฟา",
+      "cz": "paprika, feferon",
+      "sk": "paprika, feferon",
+      "czph": "phrik čí fa ? á",
+      "skph": "phrik čí fa ? á"
+    },
+    {
+      "id": 667,
+      "th": "พริกขี้หน ู",
+      "cz": "paprika chili",
+      "sk": "paprika chili",
+      "czph": "phrik khí hon ú",
+      "skph": "phrik khí hon ú"
+    },
+    {
+      "id": 668,
+      "th": "มันเทศ",
+      "cz": "batát, sladký brambor",
+      "sk": "batát, sladký zemiak",
+      "czph": "man thét",
+      "skph": "man thét"
+    },
+    {
+      "id": 669,
+      "th": "มันฝรั่ง",
+      "cz": "brambor",
+      "sk": "brambor",
+      "czph": "man farang",
+      "skph": "man farang"
+    },
+    {
+      "id": 670,
+      "th": "เผือกหอม",
+      "cz": "taro",
+      "sk": "taro",
+      "czph": "phúak hóm",
+      "skph": "phúak hóm"
+    },
+    {
+      "id": 671,
+      "th": "รากบัว",
+      "cz": "lotosový kořen",
+      "sk": "lotusový koreň",
+      "czph": "rák búa",
+      "skph": "rák búa"
+    },
+    {
+      "id": 672,
+      "th": "กุยช่าย",
+      "cz": "Allium tuberosum",
+      "sk": "Allium tuberosum",
+      "czph": "kuj čáj",
+      "skph": "kuj čáj"
+    },
+    {
+      "id": 673,
+      "th": "กระเทียม",
+      "cz": "česnek",
+      "sk": "cesnak",
+      "czph": "kona thiam",
+      "skph": "kona thiam"
+    },
+    {
+      "id": 674,
+      "th": "ถั่วงอก",
+      "cz": "sojové výhonky",
+      "sk": "sójové výhonky",
+      "czph": "thúa gók",
+      "skph": "thúa gók"
+    },
+    {
+      "id": 675,
+      "th": "ถั่วฝักยาว",
+      "cz": "fazole dlouhá",
+      "sk": "fazole dlouhá",
+      "czph": "thúa fak jáu",
+      "skph": "thúa fak jáu"
+    },
+    {
+      "id": 676,
+      "th": "ข้าวโพด",
+      "cz": "kukuřice",
+      "sk": "kukurica",
+      "czph": "kháu phót",
+      "skph": "kháu phót"
+    },
+    {
+      "id": 677,
+      "th": "ถั่วแระ",
+      "cz": "sojové boby zelené",
+      "sk": "zelené sójové bôby",
+      "czph": "thúa réa",
+      "skph": "thúa réa"
+    },
+    {
+      "id": 678,
+      "th": "ถั่วลันเตา",
+      "cz": "hrách (lusky)",
+      "sk": "hrach (strukoviny)",
+      "czph": "thúa lan tao",
+      "skph": "thúa lan tao"
+    },
+    {
+      "id": 679,
+      "th": "ถั่วขียว",
+      "cz": "fazole zelené",
+      "sk": "zelené fazule",
+      "czph": "thúa khí jou",
+      "skph": "thúa khí jou"
+    },
+    {
+      "id": 680,
+      "th": "ถั่ดํา",
+      "cz": "fazole černé",
+      "sk": "čierne fazule",
+      "czph": "thadam",
+      "skph": "thadam"
+    },
+    {
+      "id": 681,
+      "th": "ถั่เหลือง",
+      "cz": "sojové boby",
+      "sk": "sojové boby",
+      "czph": "tha lúang",
+      "skph": "tha lúang"
+    },
+    {
+      "id": 682,
+      "th": "ถั่วลิสง",
+      "cz": "arašíd",
+      "sk": "arašíd",
+      "czph": "thúa ly song",
+      "skph": "thúa ly song"
+    },
+    {
+      "id": 683,
+      "th": "มะม่วงหิมพานต์",
+      "cz": "kešu oříšek",
+      "sk": "kešu orech",
+      "czph": "ma muang him phán",
+      "skph": "ma muang him phán"
+    },
+    {
+      "id": 684,
+      "th": "เกาลัด",
+      "cz": "lístkový oříšek",
+      "sk": "lístkový orech",
+      "czph": "kao lat",
+      "skph": "kao lat"
+    },
+    {
+      "id": 685,
+      "th": "งา",
+      "cz": "sezamové semínka",
+      "sk": "sezamové semienka",
+      "czph": "gá",
+      "skph": "gá"
+    },
+    {
+      "id": 686,
+      "th": "ขิง",
+      "cz": "zázvor kořen",
+      "sk": "zázvor koreň",
+      "czph": "khing",
+      "skph": "khing"
+    },
+    {
+      "id": 687,
+      "th": "โนริ",
+      "cz": "laver (A)",
+      "sk": "laver (A)",
+      "czph": "nó ri",
+      "skph": "nó ri"
+    },
+    {
+      "id": 688,
+      "th": "วากาเมะ",
+      "cz": "mořské řasy",
+      "sk": "morské riasy",
+      "czph": "vá ká méa",
+      "skph": "vá ká méa"
+    },
+    {
+      "id": 689,
+      "th": "คอมบุ",
+      "cz": "kelp (A)",
+      "sk": "kelp (A)",
+      "czph": "khóm bu",
+      "skph": "khóm bu"
+    },
+    {
+      "id": 690,
+      "th": "เห็ดมัทสึทาเคะ",
+      "cz": "houba stromová",
+      "sk": "stromová huba",
+      "czph": "het mat su thá khéa",
+      "skph": "het mat su thá khéa"
+    },
+    {
+      "id": 691,
+      "th": "เห็ดสน",
+      "cz": "houba stromová",
+      "sk": "stromová huba",
+      "czph": "het son",
+      "skph": "het son"
+    },
+    {
+      "id": 692,
+      "th": "โกโบ",
+      "cz": "burdock root (A)",
+      "sk": "burdock koreň (A)",
+      "czph": "kó bó",
+      "skph": "kó bó"
+    },
+    {
+      "id": 693,
+      "th": "กระเจี๊ยบ",
+      "cz": "okra (A)",
+      "sk": "okra (A)",
+      "czph": "kona džiap",
+      "skph": "kona džiap"
+    }
+  ]
+}

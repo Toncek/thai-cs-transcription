@@ -1,0 +1,224 @@
+{
+  "id": 25,
+  "blockId": 3,
+  "name": "Reštaurácia II",
+  "orderIndex": 24,
+  "words": [
+    {
+      "id": 721,
+      "th": "ลูกค้า",
+      "cz": "zákazník, klient",
+      "sk": "zákazník, klient",
+      "czph": "lúk khá",
+      "skph": "lúk khá"
+    },
+    {
+      "id": 722,
+      "th": "ผ้าปูโต๊ะ",
+      "cz": "ubrus",
+      "sk": "ubrus",
+      "czph": "phá pú tóa",
+      "skph": "phá pú tóa"
+    },
+    {
+      "id": 723,
+      "th": "ไม้จิ้มฟัน",
+      "cz": "párátko",
+      "sk": "vysávač",
+      "czph": "maj džim fan",
+      "skph": "maj džim fan"
+    },
+    {
+      "id": 724,
+      "th": "ใบสั่งอาหาร",
+      "cz": "účtenka",
+      "sk": "účtenka",
+      "czph": "baj sang á hán",
+      "skph": "baj sang á hán"
+    },
+    {
+      "id": 725,
+      "th": "เบียร์ (ขวด)",
+      "cz": "pivo (lahev)",
+      "sk": "pivo (fľaša)",
+      "czph": "bia ( khuat )",
+      "skph": "bia ( khuat )"
+    },
+    {
+      "id": 726,
+      "th": "เบียร์ (กระปอง)",
+      "cz": "pivo (plechovka)",
+      "sk": "pivo (plechovka)",
+      "czph": "bia ( kona pa ? aga )",
+      "skph": "bia ( kona pa ? aga )"
+    },
+    {
+      "id": 727,
+      "th": "ภัตตาคาร",
+      "cz": "restaurace",
+      "sk": "reštaurácia",
+      "czph": "phat tá khán",
+      "skph": "phat tá khán"
+    },
+    {
+      "id": 728,
+      "th": "ภัตตาคารอาหารไทย",
+      "cz": "restaurace (thajská)",
+      "sk": "reštaurácia (thajská)",
+      "czph": "phat tá khán á hán thaj",
+      "skph": "phat tá khán á hán thaj"
+    },
+    {
+      "id": 729,
+      "th": "ภัตตาคารอาหารจีน",
+      "cz": "restaurace (čínskaá)",
+      "sk": "restaurace (čínskaá)",
+      "czph": "phat tá khán á hán džín",
+      "skph": "phat tá khán á hán džín"
+    },
+    {
+      "id": 730,
+      "th": "ร้านสุกี้",
+      "cz": "restaurace (sukijaki)",
+      "sk": "reštaurácia (sukijaki)",
+      "czph": "rán su kí",
+      "skph": "rán su kí"
+    },
+    {
+      "id": 731,
+      "th": "ภัตตาคารอาหารทะเล",
+      "cz": "restaurace (seafood)",
+      "sk": "reštaurácia (morské plody)",
+      "czph": "phat tá khán á hán tha lé",
+      "skph": "phat tá khán á hán tha lé"
+    },
+    {
+      "id": 732,
+      "th": "ร้านก๋วยเตี๋ยว",
+      "cz": "restaurace (nudlárna)",
+      "sk": "reštaurácia (nudlová)",
+      "czph": "rán kuaj tyau",
+      "skph": "rán kuaj tyau"
+    },
+    {
+      "id": 733,
+      "th": "ร้านขาวต้ม",
+      "cz": "restaurace (s vař. rýží)",
+      "sk": "reštaurácia (s var. ryžou)",
+      "czph": "rán kháu tom",
+      "skph": "rán kháu tom"
+    },
+    {
+      "id": 734,
+      "th": "ไนท์คลับ",
+      "cz": "noční klub",
+      "sk": "nočný klub",
+      "czph": "naj khlap",
+      "skph": "naj khlap"
+    },
+    {
+      "id": 735,
+      "th": "ฝา",
+      "cz": "víčko, uzávěr",
+      "sk": "víčko, uzávěr",
+      "czph": "fá",
+      "skph": "fá"
+    },
+    {
+      "id": 736,
+      "th": "เบียร์สด",
+      "cz": "pivo (točené)",
+      "sk": "pivo (čapované)",
+      "czph": "bia sot",
+      "skph": "bia sot"
+    },
+    {
+      "id": 737,
+      "th": "บาร์เทนเดอร์",
+      "cz": "barman",
+      "sk": "barman",
+      "czph": "bá thén déó",
+      "skph": "bá thén déó"
+    },
+    {
+      "id": 738,
+      "th": "เคาน์เตอร์",
+      "cz": "barový pult",
+      "sk": "barový pult",
+      "czph": "khao téó",
+      "skph": "khao téó"
+    },
+    {
+      "id": 739,
+      "th": "เก้าอี้หน้าเคาน์เตอร์",
+      "cz": "stolička (barová)",
+      "sk": "stolička (barová)",
+      "czph": "kao í ná khao téó",
+      "skph": "kao í ná khao téó"
+    },
+    {
+      "id": 740,
+      "th": "นํ้าอัดลม",
+      "cz": "soft drink",
+      "sk": "nealkoholický nápoj",
+      "czph": "nam at lom",
+      "skph": "nam at lom"
+    },
+    {
+      "id": 741,
+      "th": "นํ้าผลไม้",
+      "cz": "džus (ovocný)",
+      "sk": "džus (ovocný)",
+      "czph": "nam phon maj",
+      "skph": "nam phon maj"
+    },
+    {
+      "id": 742,
+      "th": "นํ้าโซดา",
+      "cz": "soda",
+      "sk": "sóda",
+      "czph": "nam só dá",
+      "skph": "nam só dá"
+    },
+    {
+      "id": 743,
+      "th": "เหล้าฝรั่ง",
+      "cz": "lihovina, likér",
+      "sk": "liehovina, likér",
+      "czph": "lao farang",
+      "skph": "lao farang"
+    },
+    {
+      "id": 744,
+      "th": "หลอด",
+      "cz": "brčko (na pití)",
+      "sk": "slamka (na pitie)",
+      "czph": "lót",
+      "skph": "lót"
+    },
+    {
+      "id": 745,
+      "th": "นํ้าแข็ง",
+      "cz": "led",
+      "sk": "ľad",
+      "czph": "nam kheng",
+      "skph": "nam kheng"
+    },
+    {
+      "id": 746,
+      "th": "สเต็คเนึ้อ",
+      "cz": "biftek",
+      "sk": "biftek",
+      "czph": "satek né u",
+      "skph": "satek né u"
+    },
+    {
+      "id": 747,
+      "th": "แฮมเบอร์เกอร์",
+      "cz": "hamburger",
+      "sk": "hamburger",
+      "czph": "hém béó kéó",
+      "skph": "hém béó kéó"
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "id": 33,
+  "blockId": 4,
+  "name": "Letisko",
+  "orderIndex": 32,
+  "words": [
+    {
+      "id": 960,
+      "th": "ที่สนามบิน",
+      "cz": "na letišti",
+      "sk": "na letisku",
+      "czph": "thí sanám bin",
+      "skph": "thí sanám bin"
+    },
+    {
+      "id": 961,
+      "th": "ออกเดินทาง",
+      "cz": "odlet",
+      "sk": "odlet",
+      "czph": "aok dön tháng",
+      "skph": "aok dön tháng"
+    },
+    {
+      "id": 962,
+      "th": "ถึง",
+      "cz": "přílet",
+      "sk": "přílet",
+      "czph": "thung",
+      "skph": "thung"
+    },
+    {
+      "id": 963,
+      "th": "รับผู้โดยสาร",
+      "cz": "čekat na přílet",
+      "sk": "čakať na prílet",
+      "czph": "rap phú dój sán",
+      "skph": "rap phú dój sán"
+    },
+    {
+      "id": 964,
+      "th": "ส่ง",
+      "cz": "vyprovodit",
+      "sk": "odviezť",
+      "czph": "song",
+      "skph": "song"
+    },
+    {
+      "id": 965,
+      "th": "เครื่องบิน",
+      "cz": "letadlo",
+      "sk": "lietadlo",
+      "czph": "khérüng bin",
+      "skph": "khérüng bin"
+    },
+    {
+      "id": 966,
+      "th": "เครื่องบินโดยสาร",
+      "cz": "letadlo osobní",
+      "sk": "osobné lietadlo",
+      "czph": "khérüng bin dój sán",
+      "skph": "khérüng bin dój sán"
+    },
+    {
+      "id": 967,
+      "th": "สนามบิน",
+      "cz": "letiště",
+      "sk": "letisko",
+      "czph": "sanám bin",
+      "skph": "sanám bin"
+    },
+    {
+      "id": 968,
+      "th": "ลอบบี้ขาออก",
+      "cz": "departure lobby",
+      "sk": "departure lobby",
+      "czph": "lóp bí khá aok",
+      "skph": "lóp bí khá aok"
+    },
+    {
+      "id": 969,
+      "th": "ลอบบี้ขาเข้า",
+      "cz": "arrival lobby",
+      "sk": "arrival lobby",
+      "czph": "lóp bí khá khao",
+      "skph": "lóp bí khá khao"
+    },
+    {
+      "id": 970,
+      "th": "ตารางการบิน",
+      "cz": "letový řád",
+      "sk": "letový rozpis",
+      "czph": "tá ráng kán bin",
+      "skph": "tá ráng kán bin"
+    },
+    {
+      "id": 971,
+      "th": "บิน",
+      "cz": "let, letět",
+      "sk": "let, lietať",
+      "czph": "bin",
+      "skph": "bin"
+    },
+    {
+      "id": 972,
+      "th": "สายการบิน",
+      "cz": "letecká linka",
+      "sk": "letecká linka",
+      "czph": "sáj kán bin",
+      "skph": "sáj kán bin"
+    },
+    {
+      "id": 973,
+      "th": "กราวนดํโฮสเตส",
+      "cz": "letuška",
+      "sk": "letuška",
+      "czph": "kráu nadam hót tét",
+      "skph": "kráu nadam hót tét"
+    },
+    {
+      "id": 974,
+      "th": "แอรํโฮสเตส",
+      "cz": "stevardka",
+      "sk": "stevardka",
+      "czph": "é ram hót tét",
+      "skph": "é ram hót tét"
+    },
+    {
+      "id": 975,
+      "th": "สจ๊วต",
+      "cz": "stevard",
+      "sk": "stevard",
+      "czph": "sa džuat",
+      "skph": "sa džuat"
+    },
+    {
+      "id": 976,
+      "th": "กัปตัน",
+      "cz": "pilot, kapitán",
+      "sk": "pilot, kapitán",
+      "czph": "kap tan",
+      "skph": "kap tan"
+    },
+    {
+      "id": 977,
+      "th": "ตั๋วเครื่องบิน",
+      "cz": "letenka",
+      "sk": "letenka",
+      "czph": "túa khérüng bin",
+      "skph": "túa khérüng bin"
+    },
+    {
+      "id": 978,
+      "th": "บัตรขึ้นเครื่อง",
+      "cz": "palubní lístek",
+      "sk": "palubný lístok",
+      "czph": "batra khun khérüng",
+      "skph": "batra khun khérüng"
+    },
+    {
+      "id": 979,
+      "th": "ลานบิน",
+      "cz": "přistávací dráha",
+      "sk": "pristávacia dráha",
+      "czph": "lán bin",
+      "skph": "lán bin"
+    },
+    {
+      "id": 980,
+      "th": "ร่อนลง",
+      "cz": "přistání",
+      "sk": "přistání",
+      "czph": "rón long",
+      "skph": "rón long"
+    },
+    {
+      "id": 981,
+      "th": "ร้านปลอดภาษี",
+      "cz": "duty free shop",
+      "sk": "duty free shop",
+      "czph": "rán plót phá sí",
+      "skph": "rán plót phá sí"
+    },
+    {
+      "id": 982,
+      "th": "พาสปอร์ต",
+      "cz": "pas",
+      "sk": "pas",
+      "czph": "phá spóta",
+      "skph": "phá spóta"
+    },
+    {
+      "id": 983,
+      "th": "ตรวจคนเข้าเมือง",
+      "cz": "imigrační úřad",
+      "sk": "imigračný úrad",
+      "czph": "truat khon khao múang",
+      "skph": "truat khon khao múang"
+    },
+    {
+      "id": 984,
+      "th": "เดินทางเขาประเทศ",
+      "cz": "vstup do země",
+      "sk": "vstup do krajiny",
+      "czph": "dön tháng khao pona thét",
+      "skph": "dön tháng khao pona thét"
+    },
+    {
+      "id": 985,
+      "th": "เดินทางออกนอกประเทศ",
+      "cz": "odchod ze země",
+      "sk": "odchod zo krajiny",
+      "czph": "dön tháng aok nók pona thét",
+      "skph": "dön tháng aok nók pona thét"
+    },
+    {
+      "id": 986,
+      "th": "รถบัสลีมูซีน",
+      "cz": "limousine bus",
+      "sk": "limousine bus",
+      "czph": "rot bat lý mú sín",
+      "skph": "rot bat lý mú sín"
+    },
+    {
+      "id": 987,
+      "th": "จุดหมายปลายทาง",
+      "cz": "destinace",
+      "sk": "destinace",
+      "czph": "džut máj pláj tháng",
+      "skph": "džut máj pláj tháng"
+    },
+    {
+      "id": 988,
+      "th": "ระยะเวลาที่ใช้ในการบิน",
+      "cz": "čas odletu",
+      "sk": "čas odletu",
+      "czph": "ra ja vé lá thí čaj naj kán bin",
+      "skph": "ra ja vé lá thí čaj naj kán bin"
+    },
+    {
+      "id": 989,
+      "th": "ประตูทางออก",
+      "cz": "odletový východ",
+      "sk": "odletový východ",
+      "czph": "pona tú tháng aok",
+      "skph": "pona tú tháng aok"
+    },
+    {
+      "id": 990,
+      "th": "เที่ยวบินที่",
+      "cz": "číslo letu…",
+      "sk": "číslo letu…",
+      "czph": "thiau bin thí",
+      "skph": "thiau bin thí"
+    },
+    {
+      "id": 991,
+      "th": "เสึ้อชูชีพ",
+      "cz": "záchranná vesta",
+      "sk": "záchranná vesta",
+      "czph": "sé u čú číp",
+      "skph": "sé u čú číp"
+    },
+    {
+      "id": 992,
+      "th": "บินขึ้น",
+      "cz": "odlet",
+      "sk": "odlet",
+      "czph": "bin khun",
+      "skph": "bin khun"
+    },
+    {
+      "id": 993,
+      "th": "วีซ่า",
+      "cz": "vizum",
+      "sk": "vizum",
+      "czph": "ví sá",
+      "skph": "ví sá"
+    },
+    {
+      "id": 994,
+      "th": "สุลกากร",
+      "cz": "celnice",
+      "sk": "celnica",
+      "czph": "su la ká kon",
+      "skph": "su la ká kon"
+    },
+    {
+      "id": 995,
+      "th": "ที่รับสัมภาระ",
+      "cz": "baggage claim",
+      "sk": "baggage claim",
+      "czph": "thí rap sam phá ra",
+      "skph": "thí rap sam phá ra"
+    },
+    {
+      "id": 996,
+      "th": "ตกเครื่องบิน",
+      "cz": "pád letadla",
+      "sk": "pád lietadla",
+      "czph": "tok khérüng bin",
+      "skph": "tok khérüng bin"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "id": 53,
+  "blockId": 6,
+  "name": "Škola",
+  "orderIndex": 52,
+  "words": [
+    {
+      "id": 1542,
+      "th": "โรงเรียน",
+      "cz": "škola",
+      "sk": "škola",
+      "czph": "róng rian",
+      "skph": "róng rian"
+    },
+    {
+      "id": 1543,
+      "th": "ครู",
+      "cz": "učitel",
+      "sk": "učiteľ",
+      "czph": "khún",
+      "skph": "khún"
+    },
+    {
+      "id": 1544,
+      "th": "อาจารย์",
+      "cz": "učitel, profesor",
+      "sk": "učitel, profesor",
+      "czph": "á džán",
+      "skph": "á džán"
+    },
+    {
+      "id": 1545,
+      "th": "นักเรียน",
+      "cz": "žák, student",
+      "sk": "žiak, študent",
+      "czph": "nak rian",
+      "skph": "nak rian"
+    },
+    {
+      "id": 1546,
+      "th": "นักศึกษา",
+      "cz": "student, vysokoškolák",
+      "sk": "študent, vysokoškolák",
+      "czph": "nak suk sá",
+      "skph": "nak suk sá"
+    },
+    {
+      "id": 1547,
+      "th": "ท้องเรียน",
+      "cz": "třída (ve škole)",
+      "sk": "trieda (vo škole)",
+      "czph": "thóng rian",
+      "skph": "thóng rian"
+    },
+    {
+      "id": 1548,
+      "th": "กระดานดํา",
+      "cz": "tabule (školní, černá)",
+      "sk": "tabuľa (školská, čierna)",
+      "czph": "kona dán dam",
+      "skph": "kona dán dam"
+    },
+    {
+      "id": 1549,
+      "th": "ชอล์ก",
+      "cz": "křída",
+      "sk": "krieda",
+      "czph": "čóka",
+      "skph": "čóka"
+    },
+    {
+      "id": 1550,
+      "th": "แปรงลบกระดาน",
+      "cz": "houba (na tabuli)",
+      "sk": "houba (na tabuli)",
+      "czph": "pérng lop kona dán",
+      "skph": "pérng lop kona dán"
+    },
+    {
+      "id": 1551,
+      "th": "บอร์ดประกาศ",
+      "cz": "nástěnka",
+      "sk": "nástenka",
+      "czph": "bóda pona kát",
+      "skph": "bóda pona kát"
+    },
+    {
+      "id": 1552,
+      "th": "สมุด",
+      "cz": "sešit",
+      "sk": "zošit",
+      "czph": "samut",
+      "skph": "samut"
+    },
+    {
+      "id": 1553,
+      "th": "หนังสือ",
+      "cz": "kniha",
+      "sk": "kniha",
+      "czph": "nang sü",
+      "skph": "nang sü"
+    },
+    {
+      "id": 1554,
+      "th": "ตํารา /เรียน/",
+      "cz": "učebnice",
+      "sk": "učebnica",
+      "czph": "tam rá / rian /",
+      "skph": "tam rá / rian /"
+    },
+    {
+      "id": 1555,
+      "th": "ปากกาหมึกซึน",
+      "cz": "pero (plnící)",
+      "sk": "pero (plniaci)",
+      "czph": "pák ká muk su na",
+      "skph": "pák ká muk su na"
+    },
+    {
+      "id": 1556,
+      "th": "ปากกาลูกลื่น",
+      "cz": "pero (kuličkové)",
+      "sk": "pero (kuličkové)",
+      "czph": "pák ká lúk lún",
+      "skph": "pák ká lúk lún"
+    },
+    {
+      "id": 1557,
+      "th": "นํ้าหมึก",
+      "cz": "inkoust",
+      "sk": "inkoust",
+      "czph": "nam muk",
+      "skph": "nam muk"
+    },
+    {
+      "id": 1558,
+      "th": "ดินสอ",
+      "cz": "tužka",
+      "sk": "ceruzka",
+      "czph": "dyn só",
+      "skph": "dyn só"
+    },
+    {
+      "id": 1559,
+      "th": "ปากกาดินสอ",
+      "cz": "krajon (tužka)",
+      "sk": "krajón (ceruzka)",
+      "czph": "pák ká dyn só",
+      "skph": "pák ká dyn só"
+    },
+    {
+      "id": 1560,
+      "th": "ยางลบ",
+      "cz": "guma (školní)",
+      "sk": "guma (školská)",
+      "czph": "jáng lop",
+      "skph": "jáng lop"
+    },
+    {
+      "id": 1561,
+      "th": "ไม้บรรทัด",
+      "cz": "pravítko",
+      "sk": "pravidlo",
+      "czph": "maj ban that",
+      "skph": "maj ban that"
+    },
+    {
+      "id": 1562,
+      "th": "กล่องใส่ดินสอ",
+      "cz": "penál",
+      "sk": "penál",
+      "czph": "klóng saj dyn só",
+      "skph": "klóng saj dyn só"
+    },
+    {
+      "id": 1563,
+      "th": "วงเวียน",
+      "cz": "kružítko",
+      "sk": "kružidlo",
+      "czph": "vong vian",
+      "skph": "vong vian"
+    },
+    {
+      "id": 1564,
+      "th": "ไม้ครึ่งวงกลม",
+      "cz": "úhloměr",
+      "sk": "uholomer",
+      "czph": "maj khrung vong klm",
+      "skph": "maj khrung vong klm"
+    },
+    {
+      "id": 1565,
+      "th": "สีเทียน",
+      "cz": "vosk (barevný, malíř.)",
+      "sk": "vosk (farebný, maliarsky)",
+      "czph": "sí thian",
+      "skph": "sí thian"
+    },
+    {
+      "id": 1566,
+      "th": "ดินสอสี",
+      "cz": "pastelky",
+      "sk": "pastelky",
+      "czph": "dyn só sí",
+      "skph": "dyn só sí"
+    },
+    {
+      "id": 1567,
+      "th": "สีนํ้า",
+      "cz": "barvy (vodové)",
+      "sk": "farby (vodové)",
+      "czph": "sí nam",
+      "skph": "sí nam"
+    },
+    {
+      "id": 1568,
+      "th": "พู่กัน",
+      "cz": "štětec (malířský)",
+      "sk": "štetec (maliarsky)",
+      "czph": "phú kan",
+      "skph": "phú kan"
+    },
+    {
+      "id": 1569,
+      "th": "จานสี",
+      "cz": "paleta (malířská)",
+      "sk": "paleta (maliarská)",
+      "czph": "džán sí",
+      "skph": "džán sí"
+    },
+    {
+      "id": 1570,
+      "th": "สมุดวาดเขียน",
+      "cz": "náčrtník, skicář",
+      "sk": "náčrtník, skicár",
+      "czph": "samut vát khian",
+      "skph": "samut vát khian"
+    },
+    {
+      "id": 1571,
+      "th": "เรียน",
+      "cz": "učit se",
+      "sk": "učiť sa",
+      "czph": "rian",
+      "skph": "rian"
+    },
+    {
+      "id": 1572,
+      "th": "ศึกษา",
+      "cz": "studovat, studium",
+      "sk": "studovat, studium",
+      "czph": "suk sá",
+      "skph": "suk sá"
+    },
+    {
+      "id": 1573,
+      "th": "การสอบ",
+      "cz": "zkouška",
+      "sk": "skúška",
+      "czph": "kán sóp",
+      "skph": "kán sóp"
+    },
+    {
+      "id": 1574,
+      "th": "ประกาศนียบัตร",
+      "cz": "vysvědčení",
+      "sk": "vysvedčenie",
+      "czph": "pona kát nýj batra",
+      "skph": "pona kát nýj batra"
+    },
+    {
+      "id": 1575,
+      "th": "โรงเรียนมัธยมปลาย",
+      "cz": "střední škola",
+      "sk": "stredná škola",
+      "czph": "róng rian mat jom pláj",
+      "skph": "róng rian mat jom pláj"
+    },
+    {
+      "id": 1576,
+      "th": "วิทยาลัย",
+      "cz": "kolej, fakulta",
+      "sk": "kolej, fakulta",
+      "czph": "vitjá laj",
+      "skph": "vitjá laj"
+    },
+    {
+      "id": 1577,
+      "th": "มหาวิทยาลัย",
+      "cz": "vysoká škola,universita",
+      "sk": "vysoká škola, univerzita",
+      "czph": "mahá vitjá laj",
+      "skph": "mahá vitjá laj"
+    }
+  ]
+}

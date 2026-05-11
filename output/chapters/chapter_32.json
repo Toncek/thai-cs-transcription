@@ -1,0 +1,384 @@
+{
+  "id": 32,
+  "blockId": 4,
+  "name": "Cestovanie a železnica",
+  "orderIndex": 31,
+  "words": [
+    {
+      "id": 913,
+      "th": "การท่องเที่ยว",
+      "cz": "cestování",
+      "sk": "cestovanie",
+      "czph": "kán thóng thiau",
+      "skph": "kán thóng thiau"
+    },
+    {
+      "id": 914,
+      "th": "ภูเขา",
+      "cz": "hora",
+      "sk": "hora",
+      "czph": "phú khao",
+      "skph": "phú khao"
+    },
+    {
+      "id": 915,
+      "th": "นํ้าตก",
+      "cz": "vodopád",
+      "sk": "vodopád",
+      "czph": "namtka",
+      "skph": "namtka"
+    },
+    {
+      "id": 916,
+      "th": "ป็า",
+      "cz": "les",
+      "sk": "les",
+      "czph": "pa",
+      "skph": "pa"
+    },
+    {
+      "id": 917,
+      "th": "ที่ราบสูง",
+      "cz": "plošina (náhorní)",
+      "sk": "platnica (horská)",
+      "czph": "thí ráp súng",
+      "skph": "thí ráp súng"
+    },
+    {
+      "id": 918,
+      "th": "แม่นํ้า",
+      "cz": "řeka",
+      "sk": "rieka",
+      "czph": "mén amá",
+      "skph": "mén amá"
+    },
+    {
+      "id": 919,
+      "th": "ไร่",
+      "cz": "pole",
+      "sk": "pole",
+      "czph": "raj",
+      "skph": "raj"
+    },
+    {
+      "id": 920,
+      "th": "ทุงนา",
+      "cz": "pole rýžové",
+      "sk": "ryžové pole",
+      "czph": "thu ga ná",
+      "skph": "thu ga ná"
+    },
+    {
+      "id": 921,
+      "th": "ต้นไม้",
+      "cz": "strom",
+      "sk": "strom",
+      "czph": "ton maj",
+      "skph": "ton maj"
+    },
+    {
+      "id": 922,
+      "th": "ทะเลสาบ",
+      "cz": "jezero",
+      "sk": "jazero",
+      "czph": "tha lé sáp",
+      "skph": "tha lé sáp"
+    },
+    {
+      "id": 923,
+      "th": "เขื่อน",
+      "cz": "hráz",
+      "sk": "hráz",
+      "czph": "khúan",
+      "skph": "khúan"
+    },
+    {
+      "id": 924,
+      "th": "โรงไฟฟา",
+      "cz": "elektrárna",
+      "sk": "elektráreň",
+      "czph": "róng faj fa ? á",
+      "skph": "róng faj fa ? á"
+    },
+    {
+      "id": 925,
+      "th": "ทะเล",
+      "cz": "moře",
+      "sk": "more",
+      "czph": "tha lé",
+      "skph": "tha lé"
+    },
+    {
+      "id": 926,
+      "th": "หาดทราย",
+      "cz": "pláž",
+      "sk": "pláž",
+      "czph": "hát tharáj",
+      "skph": "hát tharáj"
+    },
+    {
+      "id": 927,
+      "th": "ทราย",
+      "cz": "písek",
+      "sk": "písek",
+      "czph": "tharáj",
+      "skph": "tharáj"
+    },
+    {
+      "id": 928,
+      "th": "โขดหิน",
+      "cz": "kámen, balvan",
+      "sk": "kameň, balvan",
+      "czph": "khót hin",
+      "skph": "khót hin"
+    },
+    {
+      "id": 929,
+      "th": "เปลือกหอย",
+      "cz": "ulita ústřice",
+      "sk": "ulita ústrice",
+      "czph": "pélük hój",
+      "skph": "pélük hój"
+    },
+    {
+      "id": 930,
+      "th": "คลื่น",
+      "cz": "vlna",
+      "sk": "vlna",
+      "czph": "khlún",
+      "skph": "khlún"
+    },
+    {
+      "id": 931,
+      "th": "นํ้าทะเล",
+      "cz": "mořská voda",
+      "sk": "morská voda",
+      "czph": "nam tha lé",
+      "skph": "nam tha lé"
+    },
+    {
+      "id": 932,
+      "th": "หน้ผา",
+      "cz": "útes, skalní stěna",
+      "sk": "útes, skalná stena",
+      "czph": "hon phá",
+      "skph": "hon phá"
+    },
+    {
+      "id": 933,
+      "th": "ชุดว่ายนํ้า",
+      "cz": "plavky",
+      "sk": "plavky",
+      "czph": "čut váj nam",
+      "skph": "čut váj nam"
+    },
+    {
+      "id": 934,
+      "th": "ผ้าเช็ดตัว",
+      "cz": "ručník",
+      "sk": "ručník",
+      "czph": "phá čet túa",
+      "skph": "phá čet túa"
+    },
+    {
+      "id": 935,
+      "th": "แว่นตาว่ายนํ้า",
+      "cz": "brýle (plavecké)",
+      "sk": "okuliare (plavecké)",
+      "czph": "vén tá váj nam",
+      "skph": "vén tá váj nam"
+    },
+    {
+      "id": 936,
+      "th": "บังกาโล",
+      "cz": "bungalov",
+      "sk": "bungalov",
+      "czph": "bang ká ló",
+      "skph": "bang ká ló"
+    },
+    {
+      "id": 937,
+      "th": "โรงแรม",
+      "cz": "hotel",
+      "sk": "hotel",
+      "czph": "róng rém",
+      "skph": "róng rém"
+    },
+    {
+      "id": 938,
+      "th": "การรถไฟ",
+      "cz": "železnice",
+      "sk": "železnica",
+      "czph": "kán rot faj",
+      "skph": "kán rot faj"
+    },
+    {
+      "id": 939,
+      "th": "สถานีรถไฟ",
+      "cz": "nádraží",
+      "sk": "stanica",
+      "czph": "sathá ný rot faj",
+      "skph": "sathá ný rot faj"
+    },
+    {
+      "id": 940,
+      "th": "ที่ขายตั๋ว",
+      "cz": "pokladna (na jízdenky)",
+      "sk": "pokladna (na jízdenky)",
+      "czph": "thí kháj túa",
+      "skph": "thí kháj túa"
+    },
+    {
+      "id": 941,
+      "th": "ตารางเวลาเดินรถ",
+      "cz": "jízdní řád",
+      "sk": "jazdný poriadok",
+      "czph": "tá ráng vé lá dön rot",
+      "skph": "tá ráng vé lá dön rot"
+    },
+    {
+      "id": 942,
+      "th": "ทางเข้าชานชลา",
+      "cz": "východ (brána)",
+      "sk": "východ (brána)",
+      "czph": "tháng khao čán čalá",
+      "skph": "tháng khao čán čalá"
+    },
+    {
+      "id": 943,
+      "th": "ชานชลา",
+      "cz": "nástupiště",
+      "sk": "nástupište",
+      "czph": "čán čalá",
+      "skph": "čán čalá"
+    },
+    {
+      "id": 944,
+      "th": "รางรถไฟ",
+      "cz": "kolejnice",
+      "sk": "koľaje",
+      "czph": "ráng rot faj",
+      "skph": "ráng rot faj"
+    },
+    {
+      "id": 945,
+      "th": "รถไฟ",
+      "cz": "vlak",
+      "sk": "vlak",
+      "czph": "rot faj",
+      "skph": "rot faj"
+    },
+    {
+      "id": 946,
+      "th": "ชั้นหนึ่ง",
+      "cz": "první třída",
+      "sk": "první třída",
+      "czph": "čan nung",
+      "skph": "čan nung"
+    },
+    {
+      "id": 947,
+      "th": "ชั้นสอง",
+      "cz": "druhá třída",
+      "sk": "druhá trieda",
+      "czph": "čan sóng",
+      "skph": "čan sóng"
+    },
+    {
+      "id": 948,
+      "th": "ชั้นสาม",
+      "cz": "třetí třída",
+      "sk": "tretia trieda",
+      "czph": "čan sám",
+      "skph": "čan sám"
+    },
+    {
+      "id": 949,
+      "th": "รถด่วน",
+      "cz": "expres",
+      "sk": "expres",
+      "czph": "rot duan",
+      "skph": "rot duan"
+    },
+    {
+      "id": 950,
+      "th": "รถธรรมดา",
+      "cz": "osobní vlak",
+      "sk": "osobný vlak",
+      "czph": "rot tham dá",
+      "skph": "rot tham dá"
+    },
+    {
+      "id": 951,
+      "th": "รถนอน",
+      "cz": "spací vagón",
+      "sk": "spací vagon",
+      "czph": "rot nón",
+      "skph": "rot nón"
+    },
+    {
+      "id": 952,
+      "th": "รถเสบียง",
+      "cz": "jídelní vagón",
+      "sk": "jídelní vagón",
+      "czph": "rot sébíjng",
+      "skph": "rot sébíjng"
+    },
+    {
+      "id": 953,
+      "th": "รถสินค้า",
+      "cz": "nákladní vagón",
+      "sk": "nákladný vagon",
+      "czph": "rot sin khá",
+      "skph": "rot sin khá"
+    },
+    {
+      "id": 954,
+      "th": "ขบวนรถ",
+      "cz": "vlak",
+      "sk": "vlak",
+      "czph": "khbuan rot",
+      "skph": "khbuan rot"
+    },
+    {
+      "id": 955,
+      "th": "ตั๋ว",
+      "cz": "jízdenka",
+      "sk": "jízdenka",
+      "czph": "túa",
+      "skph": "túa"
+    },
+    {
+      "id": 956,
+      "th": "ที่นั่ง",
+      "cz": "sedadlo",
+      "sk": "sedadlo",
+      "czph": "thí nang",
+      "skph": "thí nang"
+    },
+    {
+      "id": 957,
+      "th": "ผู้โดยสาร",
+      "cz": "cestující, pasažér",
+      "sk": "cestujúci, pasažier",
+      "czph": "phú dój sán",
+      "skph": "phú dój sán"
+    },
+    {
+      "id": 958,
+      "th": "พนักงานตรวจตั๋ว",
+      "cz": "průvodčí",
+      "sk": "průvodčí",
+      "czph": "phanak gán truat túa",
+      "skph": "phanak gán truat túa"
+    },
+    {
+      "id": 959,
+      "th": "รถทัวร์",
+      "cz": "místenkový vagón",
+      "sk": "miestny vagon",
+      "czph": "rot thúa",
+      "skph": "rot thúa"
+    }
+  ]
+}

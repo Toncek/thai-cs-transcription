@@ -1,0 +1,352 @@
+{
+  "id": 64,
+  "blockId": 7,
+  "name": "Počasie",
+  "orderIndex": 63,
+  "words": [
+    {
+      "id": 2276,
+      "th": "อากาศ",
+      "cz": "počasí",
+      "sk": "počasie",
+      "czph": "ákát",
+      "skph": "ákát"
+    },
+    {
+      "id": 2277,
+      "th": "ฦดูใบไม้ผลิ",
+      "cz": "jaro",
+      "sk": "jar",
+      "czph": "rudú bajmáj phli",
+      "skph": "rudú bajmáj phli"
+    },
+    {
+      "id": 2278,
+      "th": "ฦดูร้อน",
+      "cz": "léto",
+      "sk": "léto",
+      "czph": "rudú rón",
+      "skph": "rudú rón"
+    },
+    {
+      "id": 2279,
+      "th": "ฦดูฝน",
+      "cz": "období dešťů",
+      "sk": "dážďové obdobie",
+      "czph": "rudú fon",
+      "skph": "rudú fon"
+    },
+    {
+      "id": 2280,
+      "th": "ฦดูใบไม้ร่วง",
+      "cz": "podzim",
+      "sk": "jeseň",
+      "czph": "rudú bajmáj ruang",
+      "skph": "rudú bajmáj ruang"
+    },
+    {
+      "id": 2281,
+      "th": "ฦดูหนาว",
+      "cz": "zima",
+      "sk": "zima",
+      "czph": "rudú náu",
+      "skph": "rudú náu"
+    },
+    {
+      "id": 2282,
+      "th": "มีเมฆ",
+      "cz": "oblačno",
+      "sk": "oblačno",
+      "czph": "mí mék",
+      "skph": "mí mék"
+    },
+    {
+      "id": 2283,
+      "th": "มีฝน",
+      "cz": "deštivo",
+      "sk": "daždivo",
+      "czph": "mí fon",
+      "skph": "mí fon"
+    },
+    {
+      "id": 2284,
+      "th": "ท้องฟาแจ่มใส",
+      "cz": "jasno",
+      "sk": "jasno",
+      "czph": "thóng fá džemsaj",
+      "skph": "thóng fá džemsaj"
+    },
+    {
+      "id": 2285,
+      "th": "มีลม",
+      "cz": "větrno",
+      "sk": "veterno",
+      "czph": "mí lom",
+      "skph": "mí lom"
+    },
+    {
+      "id": 2286,
+      "th": "มีหิมะ",
+      "cz": "sněžení",
+      "sk": "snehové zrážky",
+      "czph": "mí hyma",
+      "skph": "mí hyma"
+    },
+    {
+      "id": 2287,
+      "th": "ฟาร้อง",
+      "cz": "hrom, hromobití",
+      "sk": "hromy",
+      "czph": "fá róng",
+      "skph": "fá róng"
+    },
+    {
+      "id": 2288,
+      "th": "ฟาผ่า",
+      "cz": "blesk",
+      "sk": "blesk",
+      "czph": "fá phá",
+      "skph": "fá phá"
+    },
+    {
+      "id": 2289,
+      "th": "พาย ุ",
+      "cz": "bouře",
+      "sk": "búrka",
+      "czph": "pháju",
+      "skph": "pháju"
+    },
+    {
+      "id": 2290,
+      "th": "ลูกเห็บ",
+      "cz": "krupobití",
+      "sk": "krupobití",
+      "czph": "lúkhep",
+      "skph": "lúkhep"
+    },
+    {
+      "id": 2291,
+      "th": "อุณหภูนิ",
+      "cz": "teplota",
+      "sk": "teplota",
+      "czph": "unhaphúm",
+      "skph": "unhaphúm"
+    },
+    {
+      "id": 2292,
+      "th": "ความกดอากาศสูง",
+      "cz": "vysoký tlak, tlaková výše",
+      "sk": "vysoký tlak",
+      "czph": "khvám kot ákát súng",
+      "skph": "khvám kot ákát súng"
+    },
+    {
+      "id": 2293,
+      "th": "ความกดอากาศตํ่า",
+      "cz": "nízký tlak, tlaková níže",
+      "sk": "nízky tlak",
+      "czph": "khvám kot ákát tam",
+      "skph": "khvám kot ákát tam"
+    },
+    {
+      "id": 2294,
+      "th": "ความชื้น",
+      "cz": "vlhkost",
+      "sk": "vlhkosť",
+      "czph": "khvám čún",
+      "skph": "khvám čún"
+    },
+    {
+      "id": 2295,
+      "th": "อุ่น",
+      "cz": "vlažný",
+      "sk": "vlažný",
+      "czph": "un",
+      "skph": "un"
+    },
+    {
+      "id": 2296,
+      "th": "ร้อน",
+      "cz": "horký",
+      "sk": "horúci",
+      "czph": "rón",
+      "skph": "rón"
+    },
+    {
+      "id": 2297,
+      "th": "เย็น",
+      "cz": "studený, chladný",
+      "sk": "studený, chladný",
+      "czph": "jen",
+      "skph": "jen"
+    },
+    {
+      "id": 2298,
+      "th": "หนาว",
+      "cz": "zima, chlad",
+      "sk": "zima, chlad",
+      "czph": "náu",
+      "skph": "náu"
+    },
+    {
+      "id": 2299,
+      "th": "อักขระ",
+      "cz": "abeceda",
+      "sk": "abeceda",
+      "czph": "ak kcha rá",
+      "skph": "ak kcha rá"
+    },
+    {
+      "id": 2300,
+      "th": "ใ",
+      "cz": "slova s „aj“",
+      "sk": "slová s „aj“",
+      "czph": "aj máj múan",
+      "skph": "aj máj múan"
+    },
+    {
+      "id": 2301,
+      "th": "ใกล้",
+      "cz": "blízko",
+      "sk": "blízko",
+      "czph": "klaj (vyslov klesající tón)",
+      "skph": "klaj (vyslov klesající tón)"
+    },
+    {
+      "id": 2302,
+      "th": "ใคร",
+      "cz": "kdo, někdo",
+      "sk": "kto, niekto",
+      "czph": "khraj",
+      "skph": "khraj"
+    },
+    {
+      "id": 2303,
+      "th": "ใคร่",
+      "cz": "chtít, raději",
+      "sk": "chtít, raději",
+      "czph": "khraj",
+      "skph": "khraj"
+    },
+    {
+      "id": 2304,
+      "th": "ใจ",
+      "cz": "srdce, povaha, stav mysli",
+      "sk": "srdce, povaha, stav mysle",
+      "czph": "džaj",
+      "skph": "džaj"
+    },
+    {
+      "id": 2305,
+      "th": "ใช่",
+      "cz": "ano",
+      "sk": "áno",
+      "czph": "čaj",
+      "skph": "čaj"
+    },
+    {
+      "id": 2306,
+      "th": "ใช้",
+      "cz": "(po) užívat",
+      "sk": "(po) užívať",
+      "czph": "čaj",
+      "skph": "čaj"
+    },
+    {
+      "id": 2307,
+      "th": "ใด",
+      "cz": "ten, kdo, který",
+      "sk": "ten, kto, ktorý",
+      "czph": "daj",
+      "skph": "daj"
+    },
+    {
+      "id": 2308,
+      "th": "ใต้",
+      "cz": "jih",
+      "sk": "juh",
+      "czph": "táj",
+      "skph": "táj"
+    },
+    {
+      "id": 2309,
+      "th": "ใน",
+      "cz": "v, kde, kam",
+      "sk": "v, kde, kam",
+      "czph": "naj",
+      "skph": "naj"
+    },
+    {
+      "id": 2310,
+      "th": "ใบ",
+      "cz": "list",
+      "sk": "list",
+      "czph": "baj",
+      "skph": "baj"
+    },
+    {
+      "id": 2311,
+      "th": "ใบ้",
+      "cz": "němý",
+      "sk": "neúplný",
+      "czph": "baj",
+      "skph": "baj"
+    },
+    {
+      "id": 2312,
+      "th": "ใฝ็",
+      "cz": "uvažovat",
+      "sk": "uvažovať",
+      "czph": "faj",
+      "skph": "faj"
+    },
+    {
+      "id": 2313,
+      "th": "ใย",
+      "cz": "vlákno",
+      "sk": "vlákno",
+      "czph": "jaj",
+      "skph": "jaj"
+    },
+    {
+      "id": 2314,
+      "th": "ประโยคทดสอบ 1 สำหรับ Počasie",
+      "cz": "Testovací věta 1 pro Počasie",
+      "sk": "Testovacia veta 1 pre Počasie",
+      "czph": "pona jók thot sóp 1 sam rap Po časie",
+      "skph": "pona jók thot sóp 1 sam rap Po časie"
+    },
+    {
+      "id": 2315,
+      "th": "ประโยคทดสอบ 2 สำหรับ Počasie",
+      "cz": "Testovací věta 2 pro Počasie",
+      "sk": "Testovacia veta 2 pre Počasie",
+      "czph": "pona jók thot sóp 2 sam rap Po časie",
+      "skph": "pona jók thot sóp 2 sam rap Po časie"
+    },
+    {
+      "id": 2316,
+      "th": "ประโยคทดสอบ 3 สำหรับ Počasie",
+      "cz": "Testovací věta 3 pro Počasie",
+      "sk": "Testovacia veta 3 pre Počasie",
+      "czph": "pona jók thot sóp 3 sam rap Po časie",
+      "skph": "pona jók thot sóp 3 sam rap Po časie"
+    },
+    {
+      "id": 2317,
+      "th": "ประโยคทดสอบ 4 สำหรับ Počasie",
+      "cz": "Testovací věta 4 pro Počasie",
+      "sk": "Testovacia veta 4 pre Počasie",
+      "czph": "pona jók thot sóp 4 sam rap Po časie",
+      "skph": "pona jók thot sóp 4 sam rap Po časie"
+    },
+    {
+      "id": 2318,
+      "th": "ประโยคทดสอบ 5 สำหรับ Počasie",
+      "cz": "Testovací věta 5 pro Počasie",
+      "sk": "Testovacia veta 5 pre Počasie",
+      "czph": "pona jók thot sóp 5 sam rap Po časie",
+      "skph": "pona jók thot sóp 5 sam rap Po časie"
+    }
+  ]
+}

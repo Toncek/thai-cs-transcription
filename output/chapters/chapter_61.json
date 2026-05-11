@@ -1,0 +1,384 @@
+{
+  "id": 61,
+  "blockId": 7,
+  "name": "Zvieratá – plazy a cicavce",
+  "orderIndex": 60,
+  "words": [
+    {
+      "id": 2141,
+      "th": "สัตว์",
+      "cz": "zvířata",
+      "sk": "zvieratá",
+      "czph": "sat",
+      "skph": "sat"
+    },
+    {
+      "id": 2142,
+      "th": "สัตว์เลื้อยคลาน",
+      "cz": "plazi",
+      "sk": "plazy",
+      "czph": "sat luaj khlán",
+      "skph": "sat luaj khlán"
+    },
+    {
+      "id": 2143,
+      "th": "จระเข้",
+      "cz": "krokodýl",
+      "sk": "krokodýl",
+      "czph": "džarakhé",
+      "skph": "džarakhé"
+    },
+    {
+      "id": 2144,
+      "th": "เต่าบก",
+      "cz": "želva (sladkovodní)",
+      "sk": "korytnačka (sladkovodná)",
+      "czph": "tau bok",
+      "skph": "tau bok"
+    },
+    {
+      "id": 2145,
+      "th": "เต่าทะเล",
+      "cz": "želva (mořská)",
+      "sk": "korytnačka (morská)",
+      "czph": "tau thalé",
+      "skph": "tau thalé"
+    },
+    {
+      "id": 2146,
+      "th": "กระดอง",
+      "cz": "krunýř, ulita (zoo)",
+      "sk": "krunýř, ulita (zoo)",
+      "czph": "kradóng",
+      "skph": "kradóng"
+    },
+    {
+      "id": 2147,
+      "th": "ปลาไหล",
+      "cz": "úhoř",
+      "sk": "úhor",
+      "czph": "plálai",
+      "skph": "plálai"
+    },
+    {
+      "id": 2148,
+      "th": "งู",
+      "cz": "had",
+      "sk": "had",
+      "czph": "ngú",
+      "skph": "ngú"
+    },
+    {
+      "id": 2149,
+      "th": "งูเห่า",
+      "cz": "kobra",
+      "sk": "kobra",
+      "czph": "ngú háu",
+      "skph": "ngú háu"
+    },
+    {
+      "id": 2150,
+      "th": "กิ้งก่า",
+      "cz": "chameleon",
+      "sk": "chameleon",
+      "czph": "kyng ká",
+      "skph": "kyng ká"
+    },
+    {
+      "id": 2151,
+      "th": "ตะกวด",
+      "cz": "iguana",
+      "sk": "iguana",
+      "czph": "takuat",
+      "skph": "takuat"
+    },
+    {
+      "id": 2152,
+      "th": "จิ้งจก",
+      "cz": "ještěrka",
+      "sk": "jašterica",
+      "czph": "džingdžok",
+      "skph": "džingdžok"
+    },
+    {
+      "id": 2153,
+      "th": "กบ",
+      "cz": "žába",
+      "sk": "žaba",
+      "czph": "kop",
+      "skph": "kop"
+    },
+    {
+      "id": 2154,
+      "th": "ลูกอ๊อด",
+      "cz": "pulec",
+      "sk": "pulec",
+      "czph": "lúk ót",
+      "skph": "lúk ót"
+    },
+    {
+      "id": 2155,
+      "th": "สัตว์เลี้ยงลกู ด้วยนม",
+      "cz": "savci",
+      "sk": "savce",
+      "czph": "sat líjang lúk duaj nom",
+      "skph": "sat líjang lúk duaj nom"
+    },
+    {
+      "id": 2156,
+      "th": "ช้าง",
+      "cz": "slon",
+      "sk": "slon",
+      "czph": "čáng",
+      "skph": "čáng"
+    },
+    {
+      "id": 2157,
+      "th": "งวง",
+      "cz": "chobot",
+      "sk": "chobot",
+      "czph": "nguang",
+      "skph": "nguang"
+    },
+    {
+      "id": 2158,
+      "th": "งา",
+      "cz": "kel (sloní)",
+      "sk": "kel (sloní)",
+      "czph": "ngá",
+      "skph": "ngá"
+    },
+    {
+      "id": 2159,
+      "th": "ยีราฟ",
+      "cz": "žirafa",
+      "sk": "žirafa",
+      "czph": "jíráf",
+      "skph": "jíráf"
+    },
+    {
+      "id": 2160,
+      "th": "ม้าลาย",
+      "cz": "zebra",
+      "sk": "zebra",
+      "czph": "má láj",
+      "skph": "má láj"
+    },
+    {
+      "id": 2161,
+      "th": "ม้า",
+      "cz": "kůň",
+      "sk": "kôň",
+      "czph": "má",
+      "skph": "má"
+    },
+    {
+      "id": 2162,
+      "th": "ลูกม้า",
+      "cz": "hříbě",
+      "sk": "hriabe",
+      "czph": "lúk má",
+      "skph": "lúk má"
+    },
+    {
+      "id": 2163,
+      "th": "กวาง",
+      "cz": "jelen",
+      "sk": "jeleň",
+      "czph": "kváng",
+      "skph": "kváng"
+    },
+    {
+      "id": 2164,
+      "th": "อูฐ",
+      "cz": "velbloud",
+      "sk": "ťava",
+      "czph": "út",
+      "skph": "út"
+    },
+    {
+      "id": 2165,
+      "th": "จิงโจ้",
+      "cz": "klokan",
+      "sk": "klokan",
+      "czph": "džingdžó",
+      "skph": "džingdžó"
+    },
+    {
+      "id": 2166,
+      "th": "หาง",
+      "cz": "ocas",
+      "sk": "chvost",
+      "czph": "háng",
+      "skph": "háng"
+    },
+    {
+      "id": 2167,
+      "th": "ฮิบโปโปเตมัส",
+      "cz": "hroch",
+      "sk": "hroch",
+      "czph": "hyppópótémas",
+      "skph": "hyppópótémas"
+    },
+    {
+      "id": 2168,
+      "th": "วัว",
+      "cz": "kráva",
+      "sk": "krava",
+      "czph": "vua",
+      "skph": "vua"
+    },
+    {
+      "id": 2169,
+      "th": "ควาย",
+      "cz": "buvol (vodní)",
+      "sk": "býk (vodný)",
+      "czph": "khváj",
+      "skph": "khváj"
+    },
+    {
+      "id": 2170,
+      "th": "เขา",
+      "cz": "roh, rohy (zvíř.)",
+      "sk": "roh, rohy (zvier.)",
+      "czph": "khau",
+      "skph": "khau"
+    },
+    {
+      "id": 2171,
+      "th": "แกะ",
+      "cz": "ovce",
+      "sk": "ovce",
+      "czph": "ké",
+      "skph": "ké"
+    },
+    {
+      "id": 2172,
+      "th": "แพะ",
+      "cz": "koza",
+      "sk": "koza",
+      "czph": "phé",
+      "skph": "phé"
+    },
+    {
+      "id": 2173,
+      "th": "หมูป็า",
+      "cz": "divoké prase",
+      "sk": "divoké prasa",
+      "czph": "mú pá",
+      "skph": "mú pá"
+    },
+    {
+      "id": 2174,
+      "th": "หมู",
+      "cz": "prase",
+      "sk": "prasa",
+      "czph": "mú",
+      "skph": "mú"
+    },
+    {
+      "id": 2175,
+      "th": "หมี",
+      "cz": "medvěd",
+      "sk": "medveď",
+      "czph": "mí",
+      "skph": "mí"
+    },
+    {
+      "id": 2176,
+      "th": "ลิง",
+      "cz": "opice",
+      "sk": "opice",
+      "czph": "ling",
+      "skph": "ling"
+    },
+    {
+      "id": 2177,
+      "th": "สิงโต",
+      "cz": "lev",
+      "sk": "lev",
+      "czph": "singtó",
+      "skph": "singtó"
+    },
+    {
+      "id": 2178,
+      "th": "เสือ (เสือโคร่ง)",
+      "cz": "tygr",
+      "sk": "tigr",
+      "czph": "súa / súa khróng",
+      "skph": "súa / súa khróng"
+    },
+    {
+      "id": 2179,
+      "th": "เสือดาว",
+      "cz": "leopard",
+      "sk": "leopard",
+      "czph": "súa dáu",
+      "skph": "súa dáu"
+    },
+    {
+      "id": 2180,
+      "th": "แมว",
+      "cz": "kočka",
+      "sk": "mačka",
+      "czph": "maéu",
+      "skph": "maéu"
+    },
+    {
+      "id": 2181,
+      "th": "อุ้งเล็บ",
+      "cz": "dráp, spár (zvíř.)",
+      "sk": "dráp, spár (zvier.)",
+      "czph": "unglep",
+      "skph": "unglep"
+    },
+    {
+      "id": 2182,
+      "th": "แรด",
+      "cz": "nosorožec",
+      "sk": "nosorožec",
+      "czph": "rét",
+      "skph": "rét"
+    },
+    {
+      "id": 2183,
+      "th": "ประโยคทดสอบ 1 สำหรับ Zvieratá – plazy a cicavce",
+      "cz": "Testovací věta 1 pro Zvieratá – plazy a cicavce",
+      "sk": "Testovacia veta 1 pre Zvieratá – plazy a cicavce",
+      "czph": "pona jók thot sóp 1 sam rap Zvierat á ? plazy a cicavce",
+      "skph": "pona jók thot sóp 1 sam rap Zvierat á ? plazy a cicavce"
+    },
+    {
+      "id": 2184,
+      "th": "ประโยคทดสอบ 2 สำหรับ Zvieratá – plazy a cicavce",
+      "cz": "Testovací věta 2 pro Zvieratá – plazy a cicavce",
+      "sk": "Testovacia veta 2 pre Zvieratá – plazy a cicavce",
+      "czph": "pona jók thot sóp 2 sam rap Zvierat á ? plazy a cicavce",
+      "skph": "pona jók thot sóp 2 sam rap Zvierat á ? plazy a cicavce"
+    },
+    {
+      "id": 2185,
+      "th": "ประโยคทดสอบ 3 สำหรับ Zvieratá – plazy a cicavce",
+      "cz": "Testovací věta 3 pro Zvieratá – plazy a cicavce",
+      "sk": "Testovacia veta 3 pre Zvieratá – plazy a cicavce",
+      "czph": "pona jók thot sóp 3 sam rap Zvierat á ? plazy a cicavce",
+      "skph": "pona jók thot sóp 3 sam rap Zvierat á ? plazy a cicavce"
+    },
+    {
+      "id": 2186,
+      "th": "ประโยคทดสอบ 4 สำหรับ Zvieratá – plazy a cicavce",
+      "cz": "Testovací věta 4 pro Zvieratá – plazy a cicavce",
+      "sk": "Testovacia veta 4 pre Zvieratá – plazy a cicavce",
+      "czph": "pona jók thot sóp 4 sam rap Zvierat á ? plazy a cicavce",
+      "skph": "pona jók thot sóp 4 sam rap Zvierat á ? plazy a cicavce"
+    },
+    {
+      "id": 2187,
+      "th": "ประโยคทดสอบ 5 สำหรับ Zvieratá – plazy a cicavce",
+      "cz": "Testovací věta 5 pro Zvieratá – plazy a cicavce",
+      "sk": "Testovacia veta 5 pre Zvieratá – plazy a cicavce",
+      "czph": "pona jók thot sóp 5 sam rap Zvierat á ? plazy a cicavce",
+      "skph": "pona jók thot sóp 5 sam rap Zvierat á ? plazy a cicavce"
+    }
+  ]
+}

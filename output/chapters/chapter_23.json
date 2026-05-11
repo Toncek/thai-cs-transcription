@@ -1,0 +1,272 @@
+{
+  "id": 23,
+  "blockId": 3,
+  "name": "Zelenina II",
+  "orderIndex": 22,
+  "words": [
+    {
+      "id": 802,
+      "th": "พริกชี้ฟา",
+      "cz": "paprika, feferon",
+      "sk": "paprika, feferon",
+      "czph": "phryk čífá",
+      "skph": "phryk čífá"
+    },
+    {
+      "id": 803,
+      "th": "พริกขี้หน ู",
+      "cz": "paprika chili",
+      "sk": "paprika chili",
+      "czph": "phryk khý nú",
+      "skph": "phryk khý nú"
+    },
+    {
+      "id": 804,
+      "th": "มันเทศ",
+      "cz": "batát, sladký brambor",
+      "sk": "batát, sladký zemiak",
+      "czph": "man thét",
+      "skph": "man thét"
+    },
+    {
+      "id": 805,
+      "th": "มันฝรั่ง",
+      "cz": "brambor",
+      "sk": "brambor",
+      "czph": "man farang",
+      "skph": "man farang"
+    },
+    {
+      "id": 806,
+      "th": "เผือกหอม",
+      "cz": "taro",
+      "sk": "taro",
+      "czph": "phúak hóm",
+      "skph": "phúak hóm"
+    },
+    {
+      "id": 807,
+      "th": "รากบัว",
+      "cz": "lotosový kořen",
+      "sk": "lotusový koreň",
+      "czph": "rák bua",
+      "skph": "rák bua"
+    },
+    {
+      "id": 808,
+      "th": "กุยช่าย",
+      "cz": "Allium tuberosum",
+      "sk": "Allium tuberosum",
+      "czph": "kujčáj",
+      "skph": "kujčáj"
+    },
+    {
+      "id": 809,
+      "th": "กระเทียม",
+      "cz": "česnek",
+      "sk": "cesnak",
+      "czph": "krathyjam",
+      "skph": "krathyjam"
+    },
+    {
+      "id": 810,
+      "th": "ถั่วงอก",
+      "cz": "sojové výhonky",
+      "sk": "sójové výhonky",
+      "czph": "thua ngók",
+      "skph": "thua ngók"
+    },
+    {
+      "id": 811,
+      "th": "ถั่วฝักยาว",
+      "cz": "fazole dlouhá",
+      "sk": "fazole dlouhá",
+      "czph": "thua fak jáu",
+      "skph": "thua fak jáu"
+    },
+    {
+      "id": 812,
+      "th": "ข้าวโพด",
+      "cz": "kukuřice",
+      "sk": "kukurica",
+      "czph": "kháu phót",
+      "skph": "kháu phót"
+    },
+    {
+      "id": 813,
+      "th": "ถั่วแระ",
+      "cz": "sojové boby zelené",
+      "sk": "zelené sójové bôby",
+      "czph": "thua ré",
+      "skph": "thua ré"
+    },
+    {
+      "id": 814,
+      "th": "ถั่วลันเตา",
+      "cz": "hrách (lusky)",
+      "sk": "hrach (strukoviny)",
+      "czph": "thua lantau",
+      "skph": "thua lantau"
+    },
+    {
+      "id": 815,
+      "th": "ถั่วขียว",
+      "cz": "fazole zelené",
+      "sk": "zelené fazule",
+      "czph": "thua khýjao",
+      "skph": "thua khýjao"
+    },
+    {
+      "id": 816,
+      "th": "ถั่ดํา",
+      "cz": "fazole černé",
+      "sk": "čierne fazule",
+      "czph": "thua dam",
+      "skph": "thua dam"
+    },
+    {
+      "id": 817,
+      "th": "ถั่เหลือง",
+      "cz": "sojové boby",
+      "sk": "sojové boby",
+      "czph": "thua lúang",
+      "skph": "thua lúang"
+    },
+    {
+      "id": 818,
+      "th": "ถั่วลิสง",
+      "cz": "arašíd",
+      "sk": "arašíd",
+      "czph": "thua lisong",
+      "skph": "thua lisong"
+    },
+    {
+      "id": 819,
+      "th": "มะม่วงหิมพานต์",
+      "cz": "kešu oříšek",
+      "sk": "kešu orech",
+      "czph": "mamuang hymaphán",
+      "skph": "mamuang hymaphán"
+    },
+    {
+      "id": 820,
+      "th": "เกาลัด",
+      "cz": "lístkový oříšek",
+      "sk": "lístkový orech",
+      "czph": "kaulat",
+      "skph": "kaulat"
+    },
+    {
+      "id": 821,
+      "th": "งา",
+      "cz": "sezamové semínka",
+      "sk": "sezamové semienka",
+      "czph": "ngá",
+      "skph": "ngá"
+    },
+    {
+      "id": 822,
+      "th": "ขิง",
+      "cz": "zázvor kořen",
+      "sk": "zázvor koreň",
+      "czph": "khyng",
+      "skph": "khyng"
+    },
+    {
+      "id": 823,
+      "th": "โนริ",
+      "cz": "laver (A)",
+      "sk": "laver (A)",
+      "czph": "nóry",
+      "skph": "nóry"
+    },
+    {
+      "id": 824,
+      "th": "วากาเมะ",
+      "cz": "mořské řasy",
+      "sk": "morské riasy",
+      "czph": "vákáme",
+      "skph": "vákáme"
+    },
+    {
+      "id": 825,
+      "th": "คอมบุ",
+      "cz": "kelp (A)",
+      "sk": "kelp (A)",
+      "czph": "khombu",
+      "skph": "khombu"
+    },
+    {
+      "id": 826,
+      "th": "เห็ดมัทสึทาเคะ",
+      "cz": "houba stromová",
+      "sk": "stromová huba",
+      "czph": "het mathsútháke",
+      "skph": "het mathsútháke"
+    },
+    {
+      "id": 827,
+      "th": "เห็ดสน",
+      "cz": "houba stromová",
+      "sk": "stromová huba",
+      "czph": "het son",
+      "skph": "het son"
+    },
+    {
+      "id": 828,
+      "th": "โกโบ",
+      "cz": "burdock root (A)",
+      "sk": "burdock koreň (A)",
+      "czph": "kóbó",
+      "skph": "kóbó"
+    },
+    {
+      "id": 829,
+      "th": "กระเจี๊ยบ",
+      "cz": "okra (A)",
+      "sk": "okra (A)",
+      "czph": "kradžíjap",
+      "skph": "kradžíjap"
+    },
+    {
+      "id": 830,
+      "th": "ประโยคทดสอบ 1 สำหรับ Zelenina II",
+      "cz": "Testovací věta 1 pro Zelenina II",
+      "sk": "Testovacia veta 1 pre Zelenina II",
+      "czph": "pona jók thot sóp 1 sam rap Zelenina II",
+      "skph": "pona jók thot sóp 1 sam rap Zelenina II"
+    },
+    {
+      "id": 831,
+      "th": "ประโยคทดสอบ 2 สำหรับ Zelenina II",
+      "cz": "Testovací věta 2 pro Zelenina II",
+      "sk": "Testovacia veta 2 pre Zelenina II",
+      "czph": "pona jók thot sóp 2 sam rap Zelenina II",
+      "skph": "pona jók thot sóp 2 sam rap Zelenina II"
+    },
+    {
+      "id": 832,
+      "th": "ประโยคทดสอบ 3 สำหรับ Zelenina II",
+      "cz": "Testovací věta 3 pro Zelenina II",
+      "sk": "Testovacia veta 3 pre Zelenina II",
+      "czph": "pona jók thot sóp 3 sam rap Zelenina II",
+      "skph": "pona jók thot sóp 3 sam rap Zelenina II"
+    },
+    {
+      "id": 833,
+      "th": "ประโยคทดสอบ 4 สำหรับ Zelenina II",
+      "cz": "Testovací věta 4 pro Zelenina II",
+      "sk": "Testovacia veta 4 pre Zelenina II",
+      "czph": "pona jók thot sóp 4 sam rap Zelenina II",
+      "skph": "pona jók thot sóp 4 sam rap Zelenina II"
+    },
+    {
+      "id": 834,
+      "th": "ประโยคทดสอบ 5 สำหรับ Zelenina II",
+      "cz": "Testovací věta 5 pro Zelenina II",
+      "sk": "Testovacia veta 5 pre Zelenina II",
+      "czph": "pona jók thot sóp 5 sam rap Zelenina II",
+      "skph": "pona jók thot sóp 5 sam rap Zelenina II"
+    }
+  ]
+}

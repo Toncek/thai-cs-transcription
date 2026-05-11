@@ -1,0 +1,280 @@
+{
+  "id": 73,
+  "blockId": 8,
+  "name": "Hory, rieky, svetové strany",
+  "orderIndex": 72,
+  "words": [
+    {
+      "id": 2634,
+      "th": "โลก",
+      "cz": "svět",
+      "sk": "svet",
+      "czph": "lók",
+      "skph": "lók"
+    },
+    {
+      "id": 2635,
+      "th": "เทือกเขา",
+      "cz": "pohoří",
+      "sk": "pohorie",
+      "czph": "thúak khau",
+      "skph": "thúak khau"
+    },
+    {
+      "id": 2636,
+      "th": "เทือกเขาร็อคกี้",
+      "cz": "Rocky Mountains",
+      "sk": "Rocky Mountains",
+      "czph": "thúak khau rokký",
+      "skph": "thúak khau rokký"
+    },
+    {
+      "id": 2637,
+      "th": "เทือกเขาแอนดีส",
+      "cz": "Andy",
+      "sk": "Andy",
+      "czph": "thúak khau éndýs",
+      "skph": "thúak khau éndýs"
+    },
+    {
+      "id": 2638,
+      "th": "เทือกเขาแอลปส",
+      "cz": "Alpy",
+      "sk": "Alpy",
+      "czph": "thúak khau élp",
+      "skph": "thúak khau élp"
+    },
+    {
+      "id": 2639,
+      "th": "เทือกเขายูราล",
+      "cz": "Ural",
+      "sk": "Urál",
+      "czph": "thúak khau júrán",
+      "skph": "thúak khau júrán"
+    },
+    {
+      "id": 2640,
+      "th": "เทือกเขาหิมาลัย",
+      "cz": "Himaláje",
+      "sk": "Himaláje",
+      "czph": "thúak khau hymálaj",
+      "skph": "thúak khau hymálaj"
+    },
+    {
+      "id": 2641,
+      "th": "ทะเลทราย",
+      "cz": "pouštˇ",
+      "sk": "púšť",
+      "czph": "thalé sáj",
+      "skph": "thalé sáj"
+    },
+    {
+      "id": 2642,
+      "th": "ทะเลทรายชาฮาร่า",
+      "cz": "Sahara",
+      "sk": "Sahara",
+      "czph": "thalé sáj sáhárá",
+      "skph": "thalé sáj sáhárá"
+    },
+    {
+      "id": 2643,
+      "th": "ทะเลทรายรุบแอลคาลี",
+      "cz": "Rub´al Khali",
+      "sk": "Rub´al Khali",
+      "czph": "thalé sáj rúp él khálí",
+      "skph": "thalé sáj rúp él khálí"
+    },
+    {
+      "id": 2644,
+      "th": "แม่นํ้า",
+      "cz": "řeka",
+      "sk": "řeka",
+      "czph": "mé nám",
+      "skph": "mé nám"
+    },
+    {
+      "id": 2645,
+      "th": "แม่นํ้ามิสซิสซิปปฺ๊",
+      "cz": "Mississippi",
+      "sk": "Mississippi",
+      "czph": "ménám míssíssíppí",
+      "skph": "ménám míssíssíppí"
+    },
+    {
+      "id": 2646,
+      "th": "แม่นํ้าอะเมซอน",
+      "cz": "Amazonka",
+      "sk": "Amazonka",
+      "czph": "ménám ameson",
+      "skph": "ménám ameson"
+    },
+    {
+      "id": 2647,
+      "th": "แม่นํ้าดานูบ",
+      "cz": "Dunaj",
+      "sk": "Dunaj",
+      "czph": "ménám dánúp",
+      "skph": "ménám dánúp"
+    },
+    {
+      "id": 2648,
+      "th": "แม่นํ้าไนล์",
+      "cz": "Nil",
+      "sk": "Níl",
+      "czph": "ménám náj",
+      "skph": "ménám náj"
+    },
+    {
+      "id": 2649,
+      "th": "แม่นํ้าไนเจอร์",
+      "cz": "Niger",
+      "sk": "Niger",
+      "czph": "ménám najdžé",
+      "skph": "ménám najdžé"
+    },
+    {
+      "id": 2650,
+      "th": "แม่นํ้าคองโก",
+      "cz": "Kongo",
+      "sk": "Kongo",
+      "czph": "ménám khongkó",
+      "skph": "ménám khongkó"
+    },
+    {
+      "id": 2651,
+      "th": "แม่นํ้าสินธุ",
+      "cz": "Indus",
+      "sk": "Indus",
+      "czph": "ménám sinthu",
+      "skph": "ménám sinthu"
+    },
+    {
+      "id": 2652,
+      "th": "แม่นํ้าคงคา",
+      "cz": "Ganga",
+      "sk": "Ganga",
+      "czph": "ménám khongkhá",
+      "skph": "ménám khongkhá"
+    },
+    {
+      "id": 2653,
+      "th": "แม่นํ้าโขง",
+      "cz": "Mekong",
+      "sk": "Mekong",
+      "czph": "ménám khóng",
+      "skph": "ménám khóng"
+    },
+    {
+      "id": 2654,
+      "th": "แม่นํ้าเหลือง",
+      "cz": "Žlutá řeka (nebo také)",
+      "sk": "Žltá rieka (alebo aj)",
+      "czph": "ménám lúang",
+      "skph": "ménám lúang"
+    },
+    {
+      "id": 2655,
+      "th": "แม่นํ้าฮวงโห",
+      "cz": "Huang",
+      "sk": "Huang",
+      "czph": "ménám huanghó",
+      "skph": "ménám huanghó"
+    },
+    {
+      "id": 2656,
+      "th": "แม่นํ้าแยงชีเกียง",
+      "cz": "Yangtze",
+      "sk": "Yangtze",
+      "czph": "ménám jéngsíkyjang",
+      "skph": "ménám jéngsíkyjang"
+    },
+    {
+      "id": 2657,
+      "th": "แม่นํ้าจ้าพระยา",
+      "cz": "Čao pchrajá",
+      "sk": "Čao pchrajá",
+      "czph": "ménám čaophrajá",
+      "skph": "ménám čaophrajá"
+    },
+    {
+      "id": 2658,
+      "th": "ทิศ",
+      "cz": "světová strana",
+      "sk": "svetová strana",
+      "czph": "thyt",
+      "skph": "thyt"
+    },
+    {
+      "id": 2659,
+      "th": "ตะวันออก",
+      "cz": "východ",
+      "sk": "východ",
+      "czph": "tavan ók",
+      "skph": "tavan ók"
+    },
+    {
+      "id": 2660,
+      "th": "ตะวันตก",
+      "cz": "západ",
+      "sk": "západ",
+      "czph": "tavan tok",
+      "skph": "tavan tok"
+    },
+    {
+      "id": 2661,
+      "th": "เหนือ",
+      "cz": "sever",
+      "sk": "sever",
+      "czph": "núa",
+      "skph": "núa"
+    },
+    {
+      "id": 2662,
+      "th": "ใต้",
+      "cz": "jih",
+      "sk": "juh",
+      "czph": "táj",
+      "skph": "táj"
+    },
+    {
+      "id": 2663,
+      "th": "ประโยคทดสอบ 1 สำหรับ Hory, rieky, svetové strany",
+      "cz": "Testovací věta 1 pro Hory, rieky, svetové strany",
+      "sk": "Testovacia veta 1 pre Hory, rieky, svetové strany",
+      "czph": "pona jók thot sóp 1 sam rap Hory , rieky , svetov é strany",
+      "skph": "pona jók thot sóp 1 sam rap Hory , rieky , svetov é strany"
+    },
+    {
+      "id": 2664,
+      "th": "ประโยคทดสอบ 2 สำหรับ Hory, rieky, svetové strany",
+      "cz": "Testovací věta 2 pro Hory, rieky, svetové strany",
+      "sk": "Testovacia veta 2 pre Hory, rieky, svetové strany",
+      "czph": "pona jók thot sóp 2 sam rap Hory , rieky , svetov é strany",
+      "skph": "pona jók thot sóp 2 sam rap Hory , rieky , svetov é strany"
+    },
+    {
+      "id": 2665,
+      "th": "ประโยคทดสอบ 3 สำหรับ Hory, rieky, svetové strany",
+      "cz": "Testovací věta 3 pro Hory, rieky, svetové strany",
+      "sk": "Testovacia veta 3 pre Hory, rieky, svetové strany",
+      "czph": "pona jók thot sóp 3 sam rap Hory , rieky , svetov é strany",
+      "skph": "pona jók thot sóp 3 sam rap Hory , rieky , svetov é strany"
+    },
+    {
+      "id": 2666,
+      "th": "ประโยคทดสอบ 4 สำหรับ Hory, rieky, svetové strany",
+      "cz": "Testovací věta 4 pro Hory, rieky, svetové strany",
+      "sk": "Testovacia veta 4 pre Hory, rieky, svetové strany",
+      "czph": "pona jók thot sóp 4 sam rap Hory , rieky , svetov é strany",
+      "skph": "pona jók thot sóp 4 sam rap Hory , rieky , svetov é strany"
+    },
+    {
+      "id": 2667,
+      "th": "ประโยคทดสอบ 5 สำหรับ Hory, rieky, svetové strany",
+      "cz": "Testovací věta 5 pro Hory, rieky, svetové strany",
+      "sk": "Testovacia veta 5 pre Hory, rieky, svetové strany",
+      "czph": "pona jók thot sóp 5 sam rap Hory , rieky , svetov é strany",
+      "skph": "pona jók thot sóp 5 sam rap Hory , rieky , svetov é strany"
+    }
+  ]
+}

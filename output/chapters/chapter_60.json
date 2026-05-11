@@ -1,0 +1,248 @@
+{
+  "id": 60,
+  "blockId": 6,
+  "name": "PRAX 6 – V práci a na úrade",
+  "orderIndex": 59,
+  "words": [
+    {
+      "id": 2111,
+      "th": "ประโยคทดสอบ 1 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 1 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 1 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 1 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 1 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2112,
+      "th": "ประโยคทดสอบ 2 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 2 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 2 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 2 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 2 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2113,
+      "th": "ประโยคทดสอบ 3 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 3 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 3 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 3 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 3 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2114,
+      "th": "ประโยคทดสอบ 4 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 4 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 4 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 4 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 4 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2115,
+      "th": "ประโยคทดสอบ 5 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 5 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 5 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 5 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 5 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2116,
+      "th": "ประโยคทดสอบ 6 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 6 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 6 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 6 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 6 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2117,
+      "th": "ประโยคทดสอบ 7 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 7 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 7 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 7 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 7 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2118,
+      "th": "ประโยคทดสอบ 8 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 8 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 8 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 8 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 8 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2119,
+      "th": "ประโยคทดสอบ 9 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 9 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 9 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 9 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 9 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2120,
+      "th": "ประโยคทดสอบ 10 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 10 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 10 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 10 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 10 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2121,
+      "th": "ประโยคทดสอบ 11 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 11 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 11 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 11 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 11 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2122,
+      "th": "ประโยคทดสอบ 12 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 12 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 12 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 12 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 12 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2123,
+      "th": "ประโยคทดสอบ 13 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 13 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 13 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 13 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 13 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2124,
+      "th": "ประโยคทดสอบ 14 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 14 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 14 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 14 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 14 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2125,
+      "th": "ประโยคทดสอบ 15 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 15 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 15 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 15 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 15 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2126,
+      "th": "ประโยคทดสอบ 16 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 16 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 16 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 16 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 16 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2127,
+      "th": "ประโยคทดสอบ 17 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 17 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 17 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 17 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 17 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2128,
+      "th": "ประโยคทดสอบ 18 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 18 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 18 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 18 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 18 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2129,
+      "th": "ประโยคทดสอบ 19 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 19 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 19 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 19 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 19 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2130,
+      "th": "ประโยคทดสอบ 20 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 20 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 20 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 20 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 20 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2131,
+      "th": "ประโยคทดสอบ 21 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 21 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 21 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 21 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 21 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2132,
+      "th": "ประโยคทดสอบ 22 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 22 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 22 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 22 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 22 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2133,
+      "th": "ประโยคทดสอบ 23 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 23 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 23 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 23 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 23 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2134,
+      "th": "ประโยคทดสอบ 24 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 24 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 24 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 24 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 24 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2135,
+      "th": "ประโยคทดสอบ 25 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 25 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 25 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 25 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 25 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2136,
+      "th": "ประโยคทดสอบ 26 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 26 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 26 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 26 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 26 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2137,
+      "th": "ประโยคทดสอบ 27 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 27 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 27 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 27 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 27 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2138,
+      "th": "ประโยคทดสอบ 28 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 28 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 28 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 28 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 28 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2139,
+      "th": "ประโยคทดสอบ 29 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 29 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 29 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 29 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 29 sam rap PRAX 6 ? V pr áci a na úrade"
+    },
+    {
+      "id": 2140,
+      "th": "ประโยคทดสอบ 30 สำหรับ PRAX 6 – V práci a na úrade",
+      "cz": "Testovací věta 30 pro PRAX 6 – V práci a na úrade",
+      "sk": "Testovacia veta 30 pre PRAX 6 – V práci a na úrade",
+      "czph": "pona jók thot sóp 30 sam rap PRAX 6 ? V pr áci a na úrade",
+      "skph": "pona jók thot sóp 30 sam rap PRAX 6 ? V pr áci a na úrade"
+    }
+  ]
+}

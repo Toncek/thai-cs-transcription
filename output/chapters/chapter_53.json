@@ -1,0 +1,336 @@
+{
+  "id": 53,
+  "blockId": 6,
+  "name": "Škola",
+  "orderIndex": 52,
+  "words": [
+    {
+      "id": 1867,
+      "th": "โรงเรียน",
+      "cz": "škola",
+      "sk": "škola",
+      "czph": "róng rýjan",
+      "skph": "róng rýjan"
+    },
+    {
+      "id": 1868,
+      "th": "ครู",
+      "cz": "učitel",
+      "sk": "učiteľ",
+      "czph": "khrú",
+      "skph": "khrú"
+    },
+    {
+      "id": 1869,
+      "th": "อาจารย์",
+      "cz": "učitel, profesor",
+      "sk": "učitel, profesor",
+      "czph": "ádžán",
+      "skph": "ádžán"
+    },
+    {
+      "id": 1870,
+      "th": "นักเรียน",
+      "cz": "žák, student",
+      "sk": "žiak, študent",
+      "czph": "nak rýjan",
+      "skph": "nak rýjan"
+    },
+    {
+      "id": 1871,
+      "th": "นักศึกษา",
+      "cz": "student, vysokoškolák",
+      "sk": "študent, vysokoškolák",
+      "czph": "nak suksá",
+      "skph": "nak suksá"
+    },
+    {
+      "id": 1872,
+      "th": "ท้องเรียน",
+      "cz": "třída (ve škole)",
+      "sk": "trieda (vo škole)",
+      "czph": "hóng rýjan",
+      "skph": "hóng rýjan"
+    },
+    {
+      "id": 1873,
+      "th": "กระดานดํา",
+      "cz": "tabule (školní, černá)",
+      "sk": "tabuľa (školská, čierna)",
+      "czph": "kradán dam",
+      "skph": "kradán dam"
+    },
+    {
+      "id": 1874,
+      "th": "ชอล์ก",
+      "cz": "křída",
+      "sk": "krieda",
+      "czph": "čók",
+      "skph": "čók"
+    },
+    {
+      "id": 1875,
+      "th": "แปรงลบกระดาน",
+      "cz": "houba (na tabuli)",
+      "sk": "houba (na tabuli)",
+      "czph": "préng lop kradán",
+      "skph": "préng lop kradán"
+    },
+    {
+      "id": 1876,
+      "th": "บอร์ดประกาศ",
+      "cz": "nástěnka",
+      "sk": "nástenka",
+      "czph": "bót prakát",
+      "skph": "bót prakát"
+    },
+    {
+      "id": 1877,
+      "th": "สมุด",
+      "cz": "sešit",
+      "sk": "zošit",
+      "czph": "samut",
+      "skph": "samut"
+    },
+    {
+      "id": 1878,
+      "th": "หนังสือ",
+      "cz": "kniha",
+      "sk": "kniha",
+      "czph": "nangsú",
+      "skph": "nangsú"
+    },
+    {
+      "id": 1879,
+      "th": "ตํารา /เรียน/",
+      "cz": "učebnice",
+      "sk": "učebnica",
+      "czph": "tamrá (rýjan)",
+      "skph": "tamrá (rýjan)"
+    },
+    {
+      "id": 1880,
+      "th": "ปากกาหมึกซึน",
+      "cz": "pero (plnící)",
+      "sk": "pero (plniaci)",
+      "czph": "pák ká múksún",
+      "skph": "pák ká múksún"
+    },
+    {
+      "id": 1881,
+      "th": "ปากกาลูกลื่น",
+      "cz": "pero (kuličkové)",
+      "sk": "pero (kuličkové)",
+      "czph": "pák ká lúk lún",
+      "skph": "pák ká lúk lún"
+    },
+    {
+      "id": 1882,
+      "th": "นํ้าหมึก",
+      "cz": "inkoust",
+      "sk": "inkoust",
+      "czph": "nám múk",
+      "skph": "nám múk"
+    },
+    {
+      "id": 1883,
+      "th": "ดินสอ",
+      "cz": "tužka",
+      "sk": "ceruzka",
+      "czph": "dynsó",
+      "skph": "dynsó"
+    },
+    {
+      "id": 1884,
+      "th": "ปากกาดินสอ",
+      "cz": "krajon (tužka)",
+      "sk": "krajón (ceruzka)",
+      "czph": "pák ká dynsó",
+      "skph": "pák ká dynsó"
+    },
+    {
+      "id": 1885,
+      "th": "ยางลบ",
+      "cz": "guma (školní)",
+      "sk": "guma (školská)",
+      "czph": "jáng lop",
+      "skph": "jáng lop"
+    },
+    {
+      "id": 1886,
+      "th": "ไม้บรรทัด",
+      "cz": "pravítko",
+      "sk": "pravidlo",
+      "czph": "máj banthat",
+      "skph": "máj banthat"
+    },
+    {
+      "id": 1887,
+      "th": "กล่องใส่ดินสอ",
+      "cz": "penál",
+      "sk": "penál",
+      "czph": "klóng saj dynsó",
+      "skph": "klóng saj dynsó"
+    },
+    {
+      "id": 1888,
+      "th": "วงเวียน",
+      "cz": "kružítko",
+      "sk": "kružidlo",
+      "czph": "vong vijan",
+      "skph": "vong vijan"
+    },
+    {
+      "id": 1889,
+      "th": "ไม้ครึ่งวงกลม",
+      "cz": "úhloměr",
+      "sk": "uholomer",
+      "czph": "máj krúng vong klom",
+      "skph": "máj krúng vong klom"
+    },
+    {
+      "id": 1890,
+      "th": "สีเทียน",
+      "cz": "vosk (barevný, malíř.)",
+      "sk": "vosk (farebný, maliarsky)",
+      "czph": "sí týjan",
+      "skph": "sí týjan"
+    },
+    {
+      "id": 1891,
+      "th": "ดินสอสี",
+      "cz": "pastelky",
+      "sk": "pastelky",
+      "czph": "dynsó sí",
+      "skph": "dynsó sí"
+    },
+    {
+      "id": 1892,
+      "th": "สีนํ้า",
+      "cz": "barvy (vodové)",
+      "sk": "farby (vodové)",
+      "czph": "sí nám",
+      "skph": "sí nám"
+    },
+    {
+      "id": 1893,
+      "th": "พู่กัน",
+      "cz": "štětec (malířský)",
+      "sk": "štetec (maliarsky)",
+      "czph": "phú kan",
+      "skph": "phú kan"
+    },
+    {
+      "id": 1894,
+      "th": "จานสี",
+      "cz": "paleta (malířská)",
+      "sk": "paleta (maliarská)",
+      "czph": "džán sí",
+      "skph": "džán sí"
+    },
+    {
+      "id": 1895,
+      "th": "สมุดวาดเขียน",
+      "cz": "náčrtník, skicář",
+      "sk": "náčrtník, skicár",
+      "czph": "samut vát khýjan",
+      "skph": "samut vát khýjan"
+    },
+    {
+      "id": 1896,
+      "th": "เรียน",
+      "cz": "učit se",
+      "sk": "učiť sa",
+      "czph": "rýjan",
+      "skph": "rýjan"
+    },
+    {
+      "id": 1897,
+      "th": "ศึกษา",
+      "cz": "studovat, studium",
+      "sk": "studovat, studium",
+      "czph": "suk sá",
+      "skph": "suk sá"
+    },
+    {
+      "id": 1898,
+      "th": "การสอบ",
+      "cz": "zkouška",
+      "sk": "skúška",
+      "czph": "kán sóp",
+      "skph": "kán sóp"
+    },
+    {
+      "id": 1899,
+      "th": "ประกาศนียบัตร",
+      "cz": "vysvědčení",
+      "sk": "vysvedčenie",
+      "czph": "prakásanýjabat",
+      "skph": "prakásanýjabat"
+    },
+    {
+      "id": 1900,
+      "th": "โรงเรียนมัธยมปลาย",
+      "cz": "střední škola",
+      "sk": "stredná škola",
+      "czph": "róng rýjan mathajom pláj",
+      "skph": "róng rýjan mathajom pláj"
+    },
+    {
+      "id": 1901,
+      "th": "วิทยาลัย",
+      "cz": "kolej, fakulta",
+      "sk": "kolej, fakulta",
+      "czph": "vit thajálaj",
+      "skph": "vit thajálaj"
+    },
+    {
+      "id": 1902,
+      "th": "มหาวิทยาลัย",
+      "cz": "vysoká škola,universita",
+      "sk": "vysoká škola, univerzita",
+      "czph": "mahá vit thajálaj",
+      "skph": "mahá vit thajálaj"
+    },
+    {
+      "id": 1903,
+      "th": "ประโยคทดสอบ 1 สำหรับ Škola",
+      "cz": "Testovací věta 1 pro Škola",
+      "sk": "Testovacia veta 1 pre Škola",
+      "czph": "pona jók thot sóp 1 sam rap ?kola",
+      "skph": "pona jók thot sóp 1 sam rap ?kola"
+    },
+    {
+      "id": 1904,
+      "th": "ประโยคทดสอบ 2 สำหรับ Škola",
+      "cz": "Testovací věta 2 pro Škola",
+      "sk": "Testovacia veta 2 pre Škola",
+      "czph": "pona jók thot sóp 2 sam rap ?kola",
+      "skph": "pona jók thot sóp 2 sam rap ?kola"
+    },
+    {
+      "id": 1905,
+      "th": "ประโยคทดสอบ 3 สำหรับ Škola",
+      "cz": "Testovací věta 3 pro Škola",
+      "sk": "Testovacia veta 3 pre Škola",
+      "czph": "pona jók thot sóp 3 sam rap ?kola",
+      "skph": "pona jók thot sóp 3 sam rap ?kola"
+    },
+    {
+      "id": 1906,
+      "th": "ประโยคทดสอบ 4 สำหรับ Škola",
+      "cz": "Testovací věta 4 pro Škola",
+      "sk": "Testovacia veta 4 pre Škola",
+      "czph": "pona jók thot sóp 4 sam rap ?kola",
+      "skph": "pona jók thot sóp 4 sam rap ?kola"
+    },
+    {
+      "id": 1907,
+      "th": "ประโยคทดสอบ 5 สำหรับ Škola",
+      "cz": "Testovací věta 5 pro Škola",
+      "sk": "Testovacia veta 5 pre Škola",
+      "czph": "pona jók thot sóp 5 sam rap ?kola",
+      "skph": "pona jók thot sóp 5 sam rap ?kola"
+    }
+  ]
+}

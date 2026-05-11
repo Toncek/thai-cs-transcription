@@ -1,0 +1,328 @@
+{
+  "id": 77,
+  "blockId": 8,
+  "name": "Sviatky",
+  "orderIndex": 76,
+  "words": [
+    {
+      "id": 2759,
+      "th": "วันหยุด",
+      "cz": "svátek, pracovní volno",
+      "sk": "sviatok, voľno",
+      "czph": "van jut",
+      "skph": "van jut"
+    },
+    {
+      "id": 2760,
+      "th": "วันขึ้นปฺใหม่",
+      "cz": "Nový rok",
+      "sk": "Nový rok",
+      "czph": "van khun pí máj",
+      "skph": "van khun pí máj"
+    },
+    {
+      "id": 2761,
+      "th": "วันมาฆบูชา",
+      "cz": "všichni svatí",
+      "sk": "všichni svatí",
+      "czph": "van má khabúčá",
+      "skph": "van má khabúčá"
+    },
+    {
+      "id": 2762,
+      "th": "วันจักรี",
+      "cz": "den dynastie Džakrý",
+      "sk": "deň dynastie Džakrý",
+      "czph": "van džakrí",
+      "skph": "van džakrí"
+    },
+    {
+      "id": 2763,
+      "th": "วันครอบครัว",
+      "cz": "den rodiny",
+      "sk": "deň rodiny",
+      "czph": "van khróp khrúa",
+      "skph": "van khróp khrúa"
+    },
+    {
+      "id": 2764,
+      "th": "วันแรงงาน",
+      "cz": "svátek práce",
+      "sk": "sviatok práce",
+      "czph": "van réng ngán",
+      "skph": "van réng ngán"
+    },
+    {
+      "id": 2765,
+      "th": "วันฉัตรมงคล",
+      "cz": "den korunovace",
+      "sk": "deň korunovácie",
+      "czph": "van čat mong khon",
+      "skph": "van čat mong khon"
+    },
+    {
+      "id": 2766,
+      "th": "วันวิสาขบูชา",
+      "cz": "narození, osvícení a",
+      "sk": "narození, osvícení a",
+      "czph": "van visák kha búčá",
+      "skph": "van visák kha búčá"
+    },
+    {
+      "id": 2767,
+      "th": "วนั เฉลิมพระราชินิ",
+      "cz": "narozeniny královny",
+      "sk": "narozeniny královny",
+      "czph": "van čaloém phra rá činý",
+      "skph": "van čaloém phra rá činý"
+    },
+    {
+      "id": 2768,
+      "th": "วันแม่",
+      "cz": "den matky (královna)",
+      "sk": "deň matky (kráľovná)",
+      "czph": "van maé",
+      "skph": "van maé"
+    },
+    {
+      "id": 2769,
+      "th": "วันปูยะมหาราช",
+      "cz": "(výročí úmrtí krále",
+      "sk": "(výročí úmrtí krále",
+      "czph": "van pijamahárát",
+      "skph": "van pijamahárát"
+    },
+    {
+      "id": 2770,
+      "th": "วันเฉลิมพระเจ้าอยู่ทัว",
+      "cz": "narozeniny krále",
+      "sk": "narodeniny kráľa",
+      "czph": "van čaloém phradžau jú húa",
+      "skph": "van čaloém phradžau jú húa"
+    },
+    {
+      "id": 2771,
+      "th": "วันพ่อ",
+      "cz": "den otce (krále)",
+      "sk": "deň otca (kráľa)",
+      "czph": "van phó",
+      "skph": "van phó"
+    },
+    {
+      "id": 2772,
+      "th": "วันรัฐธรรมนูญ",
+      "cz": "den ústavy",
+      "sk": "deň ústavy",
+      "czph": "van rat thatham manún",
+      "skph": "van rat thatham manún"
+    },
+    {
+      "id": 2773,
+      "th": "วันสิ้นปฺ",
+      "cz": "konec roku (silvestr)",
+      "sk": "konec roku (silvestr)",
+      "czph": "van sin pí",
+      "skph": "van sin pí"
+    },
+    {
+      "id": 2774,
+      "th": "ศาสนา",
+      "cz": "náboženství",
+      "sk": "náboženstvo",
+      "czph": "sátsaná",
+      "skph": "sátsaná"
+    },
+    {
+      "id": 2775,
+      "th": "สวดมนต์",
+      "cz": "modlit se",
+      "sk": "modliť sa",
+      "czph": "súat mon",
+      "skph": "súat mon"
+    },
+    {
+      "id": 2776,
+      "th": "เชื่อ",
+      "cz": "věřit (obecně)",
+      "sk": "věřit (obecně)",
+      "czph": "čúa",
+      "skph": "čúa"
+    },
+    {
+      "id": 2777,
+      "th": "ทําบุญ",
+      "cz": "milodar (církvi)",
+      "sk": "milodar (cirkev)",
+      "czph": "tham bun",
+      "skph": "tham bun"
+    },
+    {
+      "id": 2778,
+      "th": "ตักบาตร",
+      "cz": "dar (almužna buddh. mnichovi)",
+      "sk": "dar (almužna buddh. mnichovi)",
+      "czph": "tak bát",
+      "skph": "tak bát"
+    },
+    {
+      "id": 2779,
+      "th": "ปัจจัย",
+      "cz": "dar (peněžní, církvi, mnichům)",
+      "sk": "dar (peněžní, církvi, mnichům)",
+      "czph": "pat džaj",
+      "skph": "pat džaj"
+    },
+    {
+      "id": 2780,
+      "th": "บวงสรวง",
+      "cz": "obětovat (dát dary na oltář)",
+      "sk": "obětovat (dát dary na oltář)",
+      "czph": "búang súang",
+      "skph": "búang súang"
+    },
+    {
+      "id": 2781,
+      "th": "ถวาย",
+      "cz": "obětovat (dát dary mnichům)",
+      "sk": "obětovat (dát dary mnichům)",
+      "czph": "tha váj",
+      "skph": "tha váj"
+    },
+    {
+      "id": 2782,
+      "th": "นิกายมหายาน",
+      "cz": "Mahajana (nábož.)",
+      "sk": "Mahajana (nábož.)",
+      "czph": "nykáj maháján",
+      "skph": "nykáj maháján"
+    },
+    {
+      "id": 2783,
+      "th": "นิกายหินยาน",
+      "cz": "Hinajana (nábož.)",
+      "sk": "Hinajana (nábož.)",
+      "czph": "nykáj hynaján",
+      "skph": "nykáj hynaján"
+    },
+    {
+      "id": 2784,
+      "th": "นิกายโปรแตสแตนท์",
+      "cz": "protestantství",
+      "sk": "protestantizmus",
+      "czph": "nykáj prótéstén",
+      "skph": "nykáj prótéstén"
+    },
+    {
+      "id": 2785,
+      "th": "นิกายแคธอลิก",
+      "cz": "katolicismus",
+      "sk": "katolicizmus",
+      "czph": "nykáj khéthólik",
+      "skph": "nykáj khéthólik"
+    },
+    {
+      "id": 2786,
+      "th": "ศาสนาพุทธ",
+      "cz": "buddhismus",
+      "sk": "buddhizmus",
+      "czph": "sátsaná phut",
+      "skph": "sátsaná phut"
+    },
+    {
+      "id": 2787,
+      "th": "วัด",
+      "cz": "chrám",
+      "sk": "chrám",
+      "czph": "vat",
+      "skph": "vat"
+    },
+    {
+      "id": 2788,
+      "th": "พระ",
+      "cz": "mnich",
+      "sk": "mnich",
+      "czph": "phra",
+      "skph": "phra"
+    },
+    {
+      "id": 2789,
+      "th": "ชี",
+      "cz": "mniška",
+      "sk": "mníška",
+      "czph": "čí",
+      "skph": "čí"
+    },
+    {
+      "id": 2790,
+      "th": "หิ้งพระ",
+      "cz": "oltář, svatyně",
+      "sk": "oltár, svätyňa",
+      "czph": "hyng phra",
+      "skph": "hyng phra"
+    },
+    {
+      "id": 2791,
+      "th": "เทียน",
+      "cz": "svíčka",
+      "sk": "sviečka",
+      "czph": "thýjan",
+      "skph": "thýjan"
+    },
+    {
+      "id": 2792,
+      "th": "ธูป",
+      "cz": "tyčinka (vonná)",
+      "sk": "tyčinka (voňavá)",
+      "czph": "thúp",
+      "skph": "thúp"
+    },
+    {
+      "id": 2793,
+      "th": "พระพุทธรูป",
+      "cz": "obraz Buddhy",
+      "sk": "obraz Buddhu",
+      "czph": "phra phut tha rúp",
+      "skph": "phra phut tha rúp"
+    },
+    {
+      "id": 2794,
+      "th": "ประโยคทดสอบ 1 สำหรับ Sviatky",
+      "cz": "Testovací věta 1 pro Sviatky",
+      "sk": "Testovacia veta 1 pre Sviatky",
+      "czph": "pona jók thot sóp 1 sam rap Sviatky",
+      "skph": "pona jók thot sóp 1 sam rap Sviatky"
+    },
+    {
+      "id": 2795,
+      "th": "ประโยคทดสอบ 2 สำหรับ Sviatky",
+      "cz": "Testovací věta 2 pro Sviatky",
+      "sk": "Testovacia veta 2 pre Sviatky",
+      "czph": "pona jók thot sóp 2 sam rap Sviatky",
+      "skph": "pona jók thot sóp 2 sam rap Sviatky"
+    },
+    {
+      "id": 2796,
+      "th": "ประโยคทดสอบ 3 สำหรับ Sviatky",
+      "cz": "Testovací věta 3 pro Sviatky",
+      "sk": "Testovacia veta 3 pre Sviatky",
+      "czph": "pona jók thot sóp 3 sam rap Sviatky",
+      "skph": "pona jók thot sóp 3 sam rap Sviatky"
+    },
+    {
+      "id": 2797,
+      "th": "ประโยคทดสอบ 4 สำหรับ Sviatky",
+      "cz": "Testovací věta 4 pro Sviatky",
+      "sk": "Testovacia veta 4 pre Sviatky",
+      "czph": "pona jók thot sóp 4 sam rap Sviatky",
+      "skph": "pona jók thot sóp 4 sam rap Sviatky"
+    },
+    {
+      "id": 2798,
+      "th": "ประโยคทดสอบ 5 สำหรับ Sviatky",
+      "cz": "Testovací věta 5 pro Sviatky",
+      "sk": "Testovacia veta 5 pre Sviatky",
+      "czph": "pona jók thot sóp 5 sam rap Sviatky",
+      "skph": "pona jók thot sóp 5 sam rap Sviatky"
+    }
+  ]
+}

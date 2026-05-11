@@ -1,0 +1,304 @@
+{
+  "id": 35,
+  "blockId": 4,
+  "name": "Auto – interiér",
+  "orderIndex": 34,
+  "words": [
+    {
+      "id": 1232,
+      "th": "รถยนต์",
+      "cz": "auto",
+      "sk": "auto",
+      "czph": "rot jon",
+      "skph": "rot jon"
+    },
+    {
+      "id": 1233,
+      "th": "ที่นั่งคนขับ",
+      "cz": "sedadlo řidiče",
+      "sk": "sedadlo vodiča",
+      "czph": "thý nang khon khap",
+      "skph": "thý nang khon khap"
+    },
+    {
+      "id": 1234,
+      "th": "ที่นั่งด้านหน้า",
+      "cz": "sedadlo přední",
+      "sk": "sedadlo přední",
+      "czph": "thý nang dán ná",
+      "skph": "thý nang dán ná"
+    },
+    {
+      "id": 1235,
+      "th": "เข็มขัดนิรภัย",
+      "cz": "pás bezpečnostní",
+      "sk": "bezpečnostný pás",
+      "czph": "khem khat nyraphaj",
+      "skph": "khem khat nyraphaj"
+    },
+    {
+      "id": 1236,
+      "th": "พวงมาลัย",
+      "cz": "volant",
+      "sk": "volant",
+      "czph": "phuang málaj",
+      "skph": "phuang málaj"
+    },
+    {
+      "id": 1237,
+      "th": "แตร",
+      "cz": "houkačka",
+      "sk": "klakson",
+      "czph": "tré",
+      "skph": "tré"
+    },
+    {
+      "id": 1238,
+      "th": "กระจกข้าง",
+      "cz": "zrcátko zpětné vnější",
+      "sk": "vonkajšie spätné zrkadlo",
+      "czph": "kradžok kháng",
+      "skph": "kradžok kháng"
+    },
+    {
+      "id": 1239,
+      "th": "ที่ปูดประตู",
+      "cz": "klika u dveří auta",
+      "sk": "rukojeť dverí auta",
+      "czph": "thý pét pratú",
+      "skph": "thý pét pratú"
+    },
+    {
+      "id": 1240,
+      "th": "ที่ไขกระจก",
+      "cz": "klička okna",
+      "sk": "klička okna",
+      "czph": "thý khaj kradžok",
+      "skph": "thý khaj kradžok"
+    },
+    {
+      "id": 1241,
+      "th": "ที่ล็อคประตู",
+      "cz": "zámek dveří auta",
+      "sk": "zámok dverí auta",
+      "czph": "thý lok pratú",
+      "skph": "thý lok pratú"
+    },
+    {
+      "id": 1242,
+      "th": "ที่วางแขน",
+      "cz": "opěrka ruky",
+      "sk": "opierka ruky",
+      "czph": "thý váng khén",
+      "skph": "thý váng khén"
+    },
+    {
+      "id": 1243,
+      "th": "ที่บังแดด",
+      "cz": "stínítko",
+      "sk": "kryt",
+      "czph": "thý bang dét",
+      "skph": "thý bang dét"
+    },
+    {
+      "id": 1244,
+      "th": "ที่ปดั นํ้ฝน",
+      "cz": "stěrač",
+      "sk": "stierač",
+      "czph": "thý pat nám fon",
+      "skph": "thý pat nám fon"
+    },
+    {
+      "id": 1245,
+      "th": "กระจกหน้า",
+      "cz": "sklo přední",
+      "sk": "predné sklo",
+      "czph": "kradžok ná",
+      "skph": "kradžok ná"
+    },
+    {
+      "id": 1246,
+      "th": "คอนโซลหม้า",
+      "cz": "palubní deska",
+      "sk": "palubní deska",
+      "czph": "khónsól ná",
+      "skph": "khónsól ná"
+    },
+    {
+      "id": 1247,
+      "th": "กระจกมองหลัง",
+      "cz": "zrcátko zpětné vnitřní",
+      "sk": "vnútorné spätné zrkadlo",
+      "czph": "kradžok móng lang",
+      "skph": "kradžok móng lang"
+    },
+    {
+      "id": 1248,
+      "th": "เข็มวัดความเร็ว",
+      "cz": "rychloměr, tachometr",
+      "sk": "rýchlomer, tachometer",
+      "czph": "khem vát khvám reu",
+      "skph": "khem vát khvám reu"
+    },
+    {
+      "id": 1249,
+      "th": "เข็มวัดระดับนํ้ามัน",
+      "cz": "palivoměr",
+      "sk": "palivomer",
+      "czph": "khem vát radap nám man",
+      "skph": "khem vát radap nám man"
+    },
+    {
+      "id": 1250,
+      "th": "เข็มวัดรอบเครื่องยนต์",
+      "cz": "otáčkoměr",
+      "sk": "otáčkomer",
+      "czph": "khem vát róp khrúang jon",
+      "skph": "khem vát róp khrúang jon"
+    },
+    {
+      "id": 1251,
+      "th": "ที่ปูดเปูดไฟเลี้ยว",
+      "cz": "přepínač směr. světel",
+      "sk": "prepínač smer. svetiel",
+      "czph": "thý pit pét faj lijau",
+      "skph": "thý pit pét faj lijau"
+    },
+    {
+      "id": 1252,
+      "th": "ช่องกุญแจสตาร์ทรถ",
+      "cz": "spínací skříňka zapal.",
+      "sk": "spínací skříňka zapal.",
+      "czph": "čóng kundžaé satát rot",
+      "skph": "čóng kundžaé satát rot"
+    },
+    {
+      "id": 1253,
+      "th": "กุญแจรถ",
+      "cz": "klíček zapalování",
+      "sk": "kľúčka zapálenia",
+      "czph": "kundžaé rot",
+      "skph": "kundžaé rot"
+    },
+    {
+      "id": 1254,
+      "th": "ช่องเก็บของหน้ารถ",
+      "cz": "odkládací schránka",
+      "sk": "úložná schránka",
+      "czph": "čóng kep khóng ná rot",
+      "skph": "čóng kep khóng ná rot"
+    },
+    {
+      "id": 1255,
+      "th": "สวิตช์พัดลมแอร์",
+      "cz": "přepínač klimatizace",
+      "sk": "prepínač klimatizácie",
+      "czph": "savit phatlom é",
+      "skph": "savit phatlom é"
+    },
+    {
+      "id": 1256,
+      "th": "เครื่องเสียงรถยนต์",
+      "cz": "autorádio (přehrávač)",
+      "sk": "autorizmus (prehrávač)",
+      "czph": "khrúang síjang rot jon",
+      "skph": "khrúang síjang rot jon"
+    },
+    {
+      "id": 1257,
+      "th": "คลัทช์",
+      "cz": "spojka",
+      "sk": "spojka",
+      "czph": "khlat",
+      "skph": "khlat"
+    },
+    {
+      "id": 1258,
+      "th": "เบรก",
+      "cz": "brzda",
+      "sk": "brzda",
+      "czph": "brék",
+      "skph": "brék"
+    },
+    {
+      "id": 1259,
+      "th": "คันเร่ง",
+      "cz": "akcelerátor, „plyn“",
+      "sk": "akcelerátor, „plyn“",
+      "czph": "khan reng",
+      "skph": "khan reng"
+    },
+    {
+      "id": 1260,
+      "th": "เบรกมือ",
+      "cz": "brzda ruční",
+      "sk": "ručná brzda",
+      "czph": "brék mú",
+      "skph": "brék mú"
+    },
+    {
+      "id": 1261,
+      "th": "คันเกียร์อัตโนมัต",
+      "cz": "řadící páka automat.",
+      "sk": "radičová páka automat.",
+      "czph": "khan kyja atanómat",
+      "skph": "khan kyja atanómat"
+    },
+    {
+      "id": 1262,
+      "th": "ที่เปลี่ยนเกียร์",
+      "cz": "řadící páka předlohy",
+      "sk": "radičová páka predlohy",
+      "czph": "thý plijan kyja",
+      "skph": "thý plijan kyja"
+    },
+    {
+      "id": 1263,
+      "th": "หัวเกียร์",
+      "cz": "hlava řadicí páky",
+      "sk": "hlava řadicí páky",
+      "czph": "húa kyja",
+      "skph": "húa kyja"
+    },
+    {
+      "id": 1264,
+      "th": "ประโยคทดสอบ 1 สำหรับ Auto – interiér",
+      "cz": "Testovací věta 1 pro Auto – interiér",
+      "sk": "Testovacia veta 1 pre Auto – interiér",
+      "czph": "pona jók thot sóp 1 sam rap Auto ? interi ér",
+      "skph": "pona jók thot sóp 1 sam rap Auto ? interi ér"
+    },
+    {
+      "id": 1265,
+      "th": "ประโยคทดสอบ 2 สำหรับ Auto – interiér",
+      "cz": "Testovací věta 2 pro Auto – interiér",
+      "sk": "Testovacia veta 2 pre Auto – interiér",
+      "czph": "pona jók thot sóp 2 sam rap Auto ? interi ér",
+      "skph": "pona jók thot sóp 2 sam rap Auto ? interi ér"
+    },
+    {
+      "id": 1266,
+      "th": "ประโยคทดสอบ 3 สำหรับ Auto – interiér",
+      "cz": "Testovací věta 3 pro Auto – interiér",
+      "sk": "Testovacia veta 3 pre Auto – interiér",
+      "czph": "pona jók thot sóp 3 sam rap Auto ? interi ér",
+      "skph": "pona jók thot sóp 3 sam rap Auto ? interi ér"
+    },
+    {
+      "id": 1267,
+      "th": "ประโยคทดสอบ 4 สำหรับ Auto – interiér",
+      "cz": "Testovací věta 4 pro Auto – interiér",
+      "sk": "Testovacia veta 4 pre Auto – interiér",
+      "czph": "pona jók thot sóp 4 sam rap Auto ? interi ér",
+      "skph": "pona jók thot sóp 4 sam rap Auto ? interi ér"
+    },
+    {
+      "id": 1268,
+      "th": "ประโยคทดสอบ 5 สำหรับ Auto – interiér",
+      "cz": "Testovací věta 5 pro Auto – interiér",
+      "sk": "Testovacia veta 5 pre Auto – interiér",
+      "czph": "pona jók thot sóp 5 sam rap Auto ? interi ér",
+      "skph": "pona jók thot sóp 5 sam rap Auto ? interi ér"
+    }
+  ]
+}

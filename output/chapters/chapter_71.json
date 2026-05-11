@@ -1,0 +1,320 @@
+{
+  "id": 71,
+  "blockId": 8,
+  "name": "Zeměpis",
+  "orderIndex": 70,
+  "words": [
+    {
+      "id": 2553,
+      "th": "ภูมิศาสตร์",
+      "cz": "zeměpis",
+      "sk": "geografia",
+      "czph": "phúmisásat",
+      "skph": "phúmisásat"
+    },
+    {
+      "id": 2554,
+      "th": "แผนที่",
+      "cz": "mapa",
+      "sk": "mapa",
+      "czph": "phén thý",
+      "skph": "phén thý"
+    },
+    {
+      "id": 2555,
+      "th": "สมุดแผนที่",
+      "cz": "atlas",
+      "sk": "atlas",
+      "czph": "samut phén thý",
+      "skph": "samut phén thý"
+    },
+    {
+      "id": 2556,
+      "th": "ลูกกลม",
+      "cz": "globus",
+      "sk": "guľa",
+      "czph": "lúk klom",
+      "skph": "lúk klom"
+    },
+    {
+      "id": 2557,
+      "th": "ประเทศ",
+      "cz": "stát, země",
+      "sk": "štát, krajina",
+      "czph": "prathét",
+      "skph": "prathét"
+    },
+    {
+      "id": 2558,
+      "th": "เมือง",
+      "cz": "město",
+      "sk": "mesto",
+      "czph": "múang",
+      "skph": "múang"
+    },
+    {
+      "id": 2559,
+      "th": "เมืองหลวง",
+      "cz": "město, hlavní",
+      "sk": "mesto, hlavné",
+      "czph": "múang lúang",
+      "skph": "múang lúang"
+    },
+    {
+      "id": 2560,
+      "th": "กรุง",
+      "cz": "město, metropole",
+      "sk": "město, metropole",
+      "czph": "krung",
+      "skph": "krung"
+    },
+    {
+      "id": 2561,
+      "th": "นคร",
+      "cz": "město (samosprávní)",
+      "sk": "mesto (samosprávne)",
+      "czph": "nakhon",
+      "skph": "nakhon"
+    },
+    {
+      "id": 2562,
+      "th": "บุรี",
+      "cz": "město (velké)",
+      "sk": "mesto (veľké)",
+      "czph": "burý",
+      "skph": "burý"
+    },
+    {
+      "id": 2563,
+      "th": "หมู่บ้าน",
+      "cz": "vesnice",
+      "sk": "dedina",
+      "czph": "mú bán",
+      "skph": "mú bán"
+    },
+    {
+      "id": 2564,
+      "th": "จังหวัด",
+      "cz": "kraj, provincie",
+      "sk": "kraj, provincia",
+      "czph": "džang vat",
+      "skph": "džang vat"
+    },
+    {
+      "id": 2565,
+      "th": "อําเภอ",
+      "cz": "okres",
+      "sk": "okres",
+      "czph": "amphé",
+      "skph": "amphé"
+    },
+    {
+      "id": 2566,
+      "th": "เขตแดน",
+      "cz": "hranice",
+      "sk": "hranice",
+      "czph": "khét dén",
+      "skph": "khét dén"
+    },
+    {
+      "id": 2567,
+      "th": "ถนน",
+      "cz": "cesta, komunikace",
+      "sk": "cesta, komunikácia",
+      "czph": "thanon",
+      "skph": "thanon"
+    },
+    {
+      "id": 2568,
+      "th": "ทาง",
+      "cz": "cesta",
+      "sk": "cesta",
+      "czph": "tháng",
+      "skph": "tháng"
+    },
+    {
+      "id": 2569,
+      "th": "ทางด่วน",
+      "cz": "dálnice",
+      "sk": "diaľnica",
+      "czph": "tháng duan",
+      "skph": "tháng duan"
+    },
+    {
+      "id": 2570,
+      "th": "ทางหลวง",
+      "cz": "dálnice, výpadovka",
+      "sk": "diaľnica, výjazd",
+      "czph": "tháng lúang",
+      "skph": "tháng lúang"
+    },
+    {
+      "id": 2571,
+      "th": "ทางรถไฟ",
+      "cz": "železnice",
+      "sk": "železnice",
+      "czph": "tháng rot faj",
+      "skph": "tháng rot faj"
+    },
+    {
+      "id": 2572,
+      "th": "แม่นํ้า",
+      "cz": "řeka",
+      "sk": "rieka",
+      "czph": "mé nám",
+      "skph": "mé nám"
+    },
+    {
+      "id": 2573,
+      "th": "ลําธาร",
+      "cz": "potok",
+      "sk": "potok",
+      "czph": "lam thán",
+      "skph": "lam thán"
+    },
+    {
+      "id": 2574,
+      "th": "นํ้าตก",
+      "cz": "vodopád",
+      "sk": "vodopád",
+      "czph": "nám tok",
+      "skph": "nám tok"
+    },
+    {
+      "id": 2575,
+      "th": "ทะเลสาบ",
+      "cz": "jezero",
+      "sk": "jazero",
+      "czph": "thalé sáp",
+      "skph": "thalé sáp"
+    },
+    {
+      "id": 2576,
+      "th": "บ่อเสี้ยงปสา",
+      "cz": "rybník (chovný)",
+      "sk": "rybník (chovný)",
+      "czph": "bó líjang plá",
+      "skph": "bó líjang plá"
+    },
+    {
+      "id": 2577,
+      "th": "บึง",
+      "cz": "vodní nádrž (větší)",
+      "sk": "vodná nádrž (väčšia)",
+      "czph": "bung",
+      "skph": "bung"
+    },
+    {
+      "id": 2578,
+      "th": "(ภู)เขา",
+      "cz": "hora",
+      "sk": "hora",
+      "czph": "(phú) khao",
+      "skph": "(phú) khao"
+    },
+    {
+      "id": 2579,
+      "th": "เนิน",
+      "cz": "kopec",
+      "sk": "kopce",
+      "czph": "noén",
+      "skph": "noén"
+    },
+    {
+      "id": 2580,
+      "th": "ประเทศพม่า",
+      "cz": "Barma",
+      "sk": "Barma",
+      "czph": "prathét phamá",
+      "skph": "prathét phamá"
+    },
+    {
+      "id": 2581,
+      "th": "ประเทศจีน",
+      "cz": "Čína",
+      "sk": "Čína",
+      "czph": "prathét džín",
+      "skph": "prathét džín"
+    },
+    {
+      "id": 2582,
+      "th": "ประเทศญี่ปุ็น",
+      "cz": "Japonsko",
+      "sk": "Japonsko",
+      "czph": "prathét jípun",
+      "skph": "prathét jípun"
+    },
+    {
+      "id": 2583,
+      "th": "ประเทศกัมพูชา",
+      "cz": "Kambodža",
+      "sk": "Kambodža",
+      "czph": "prathét kamphúčá",
+      "skph": "prathét kamphúčá"
+    },
+    {
+      "id": 2584,
+      "th": "ประเทศลาว",
+      "cz": "Laos",
+      "sk": "Laos",
+      "czph": "prathét láu",
+      "skph": "prathét láu"
+    },
+    {
+      "id": 2585,
+      "th": "ประเทศเวียดนาม",
+      "cz": "Vietnam",
+      "sk": "Vietnam",
+      "czph": "prathét vijetnám",
+      "skph": "prathét vijetnám"
+    },
+    {
+      "id": 2586,
+      "th": "ประเทศเชค",
+      "cz": "Česko",
+      "sk": "Česko",
+      "czph": "prathét čék",
+      "skph": "prathét čék"
+    },
+    {
+      "id": 2587,
+      "th": "ประโยคทดสอบ 1 สำหรับ Zeměpis",
+      "cz": "Testovací věta 1 pro Zeměpis",
+      "sk": "Testovacia veta 1 pre Zeměpis",
+      "czph": "pona jók thot sóp 1 sam rap Zem ěpis",
+      "skph": "pona jók thot sóp 1 sam rap Zem ěpis"
+    },
+    {
+      "id": 2588,
+      "th": "ประโยคทดสอบ 2 สำหรับ Zeměpis",
+      "cz": "Testovací věta 2 pro Zeměpis",
+      "sk": "Testovacia veta 2 pre Zeměpis",
+      "czph": "pona jók thot sóp 2 sam rap Zem ěpis",
+      "skph": "pona jók thot sóp 2 sam rap Zem ěpis"
+    },
+    {
+      "id": 2589,
+      "th": "ประโยคทดสอบ 3 สำหรับ Zeměpis",
+      "cz": "Testovací věta 3 pro Zeměpis",
+      "sk": "Testovacia veta 3 pre Zeměpis",
+      "czph": "pona jók thot sóp 3 sam rap Zem ěpis",
+      "skph": "pona jók thot sóp 3 sam rap Zem ěpis"
+    },
+    {
+      "id": 2590,
+      "th": "ประโยคทดสอบ 4 สำหรับ Zeměpis",
+      "cz": "Testovací věta 4 pro Zeměpis",
+      "sk": "Testovacia veta 4 pre Zeměpis",
+      "czph": "pona jók thot sóp 4 sam rap Zem ěpis",
+      "skph": "pona jók thot sóp 4 sam rap Zem ěpis"
+    },
+    {
+      "id": 2591,
+      "th": "ประโยคทดสอบ 5 สำหรับ Zeměpis",
+      "cz": "Testovací věta 5 pro Zeměpis",
+      "sk": "Testovacia veta 5 pre Zeměpis",
+      "czph": "pona jók thot sóp 5 sam rap Zem ěpis",
+      "skph": "pona jók thot sóp 5 sam rap Zem ěpis"
+    }
+  ]
+}

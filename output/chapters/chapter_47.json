@@ -1,0 +1,208 @@
+{
+  "id": 47,
+  "blockId": 5,
+  "name": "U lekára",
+  "orderIndex": 46,
+  "words": [
+    {
+      "id": 1696,
+      "th": "การรักษาพยาบาล",
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "czph": "kánraksá phajábán",
+      "skph": "kánraksá phajábán"
+    },
+    {
+      "id": 1697,
+      "th": "ในห้องตรวจโรค",
+      "cz": "v ordinaci",
+      "sk": "v ordinácii",
+      "czph": "naj hóng truat rók",
+      "skph": "naj hóng truat rók"
+    },
+    {
+      "id": 1698,
+      "th": "นางพยาบาล",
+      "cz": "zdravotní sestra",
+      "sk": "zdravotní sestra",
+      "czph": "náng phajábán",
+      "skph": "náng phajábán"
+    },
+    {
+      "id": 1699,
+      "th": "ผู้ป็วย / คนไข้",
+      "cz": "pacient, nemocný",
+      "sk": "pacient, chorý",
+      "czph": "phú puaj / khon khaj",
+      "skph": "phú puaj / khon khaj"
+    },
+    {
+      "id": 1700,
+      "th": "หมอ / นายแพทย์",
+      "cz": "doktor, lékař",
+      "sk": "doktor, lekár",
+      "czph": "mó / náj phét",
+      "skph": "mó / náj phét"
+    },
+    {
+      "id": 1701,
+      "th": "การเย็บแผล",
+      "cz": "sešít ránu",
+      "sk": "zašitou ranu",
+      "czph": "kán jep phlé",
+      "skph": "kán jep phlé"
+    },
+    {
+      "id": 1702,
+      "th": "บาดแผล",
+      "cz": "rána, zranění",
+      "sk": "rana, zranenie",
+      "czph": "bát phlé",
+      "skph": "bát phlé"
+    },
+    {
+      "id": 1703,
+      "th": "แอลกอฮอล์",
+      "cz": "alkohol",
+      "sk": "alkohol",
+      "czph": "élkóhó",
+      "skph": "élkóhó"
+    },
+    {
+      "id": 1704,
+      "th": "เข็มฉีดยา",
+      "cz": "injekční stříkačka",
+      "sk": "injekční stříkačka",
+      "czph": "khem čít já",
+      "skph": "khem čít já"
+    },
+    {
+      "id": 1705,
+      "th": "มีดผ่าตัด",
+      "cz": "skalpel",
+      "sk": "skalpel",
+      "czph": "mít phátat",
+      "skph": "mít phátat"
+    },
+    {
+      "id": 1706,
+      "th": "ผ้าพันแผล",
+      "cz": "obvaz",
+      "sk": "obväz",
+      "czph": "phá phan phlé",
+      "skph": "phá phan phlé"
+    },
+    {
+      "id": 1707,
+      "th": "แผ่นผ้าก็อต",
+      "cz": "gáza",
+      "sk": "gáza",
+      "czph": "phén phákót",
+      "skph": "phén phákót"
+    },
+    {
+      "id": 1708,
+      "th": "พลาสเตอร์ปูดแผล",
+      "cz": "leukoplast, náplast",
+      "sk": "leukoplast, náplasť",
+      "czph": "phlásté pit phlé",
+      "skph": "phlásté pit phlé"
+    },
+    {
+      "id": 1709,
+      "th": "ก้อนสําลี",
+      "cz": "vata (mul)",
+      "sk": "vata (mul)",
+      "czph": "kón samlí",
+      "skph": "kón samlí"
+    },
+    {
+      "id": 1710,
+      "th": "เทป",
+      "cz": "náplast, leukoplast",
+      "sk": "náplast, leukoplast",
+      "czph": "thép",
+      "skph": "thép"
+    },
+    {
+      "id": 1711,
+      "th": "หมอฟัน / ทันตแพทย์",
+      "cz": "zubař",
+      "sk": "zubár",
+      "czph": "mó fan / thantaphét",
+      "skph": "mó fan / thantaphét"
+    },
+    {
+      "id": 1712,
+      "th": "ผู้ช่วยหมอฟัน",
+      "cz": "zubní laborant",
+      "sk": "zubný laborant",
+      "czph": "phú čúaj mó fan",
+      "skph": "phú čúaj mó fan"
+    },
+    {
+      "id": 1713,
+      "th": "เก้าอี้ทําฟัน",
+      "cz": "zubařské křeslo",
+      "sk": "zubárske kreslo",
+      "czph": "kau í tham fan",
+      "skph": "kau í tham fan"
+    },
+    {
+      "id": 1714,
+      "th": "เครื่องเจาะกรอฟัน",
+      "cz": "zubní vrtačka",
+      "sk": "zubná vrtačka",
+      "czph": "khrúang džo kró fan",
+      "skph": "khrúang džo kró fan"
+    },
+    {
+      "id": 1715,
+      "th": "อ่างบ้วนปาก",
+      "cz": "miska na výplach (med.)",
+      "sk": "miska na výplach (med.)",
+      "czph": "áng buan pák",
+      "skph": "áng buan pák"
+    },
+    {
+      "id": 1716,
+      "th": "ประโยคทดสอบ 1 สำหรับ U lekára",
+      "cz": "Testovací věta 1 pro U lekára",
+      "sk": "Testovacia veta 1 pre U lekára",
+      "czph": "pona jók thot sóp 1 sam rap U lek ára",
+      "skph": "pona jók thot sóp 1 sam rap U lek ára"
+    },
+    {
+      "id": 1717,
+      "th": "ประโยคทดสอบ 2 สำหรับ U lekára",
+      "cz": "Testovací věta 2 pro U lekára",
+      "sk": "Testovacia veta 2 pre U lekára",
+      "czph": "pona jók thot sóp 2 sam rap U lek ára",
+      "skph": "pona jók thot sóp 2 sam rap U lek ára"
+    },
+    {
+      "id": 1718,
+      "th": "ประโยคทดสอบ 3 สำหรับ U lekára",
+      "cz": "Testovací věta 3 pro U lekára",
+      "sk": "Testovacia veta 3 pre U lekára",
+      "czph": "pona jók thot sóp 3 sam rap U lek ára",
+      "skph": "pona jók thot sóp 3 sam rap U lek ára"
+    },
+    {
+      "id": 1719,
+      "th": "ประโยคทดสอบ 4 สำหรับ U lekára",
+      "cz": "Testovací věta 4 pro U lekára",
+      "sk": "Testovacia veta 4 pre U lekára",
+      "czph": "pona jók thot sóp 4 sam rap U lek ára",
+      "skph": "pona jók thot sóp 4 sam rap U lek ára"
+    },
+    {
+      "id": 1720,
+      "th": "ประโยคทดสอบ 5 สำหรับ U lekára",
+      "cz": "Testovací věta 5 pro U lekára",
+      "sk": "Testovacia veta 5 pre U lekára",
+      "czph": "pona jók thot sóp 5 sam rap U lek ára",
+      "skph": "pona jók thot sóp 5 sam rap U lek ára"
+    }
+  ]
+}

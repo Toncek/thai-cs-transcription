@@ -1,0 +1,456 @@
+{
+  "id": 15,
+  "blockId": 2,
+  "name": "Upratovanie a obaly",
+  "orderIndex": 14,
+  "words": [
+    {
+      "id": 511,
+      "th": "ชําระล้าง",
+      "cz": "úklid, praní",
+      "sk": "upratovanie, pranie",
+      "czph": "čam ra láng",
+      "skph": "čam ra láng"
+    },
+    {
+      "id": 512,
+      "th": "ที่รองรีด",
+      "cz": "žehlící prkno",
+      "sk": "žehliaca doska",
+      "czph": "thý róng rýt",
+      "skph": "thý róng rýt"
+    },
+    {
+      "id": 513,
+      "th": "เครื่องซักผ้า",
+      "cz": "pračka",
+      "sk": "pračka",
+      "czph": "khrúang sak phá",
+      "skph": "khrúang sak phá"
+    },
+    {
+      "id": 514,
+      "th": "เครื่องอบผ้า",
+      "cz": "ždímačka",
+      "sk": "šťavač",
+      "czph": "khrúang op phá",
+      "skph": "khrúang op phá"
+    },
+    {
+      "id": 515,
+      "th": "ถังนํ้า",
+      "cz": "vědro, kbelík",
+      "sk": "vedro, kýbeľ",
+      "czph": "tháng nám",
+      "skph": "tháng nám"
+    },
+    {
+      "id": 516,
+      "th": "ไม้กวาด",
+      "cz": "koště, smeták",
+      "sk": "metla, zametač",
+      "czph": "máj kvát",
+      "skph": "máj kvát"
+    },
+    {
+      "id": 517,
+      "th": "ไม้ฦ๊พึ้น",
+      "cz": "mop (hadrový smeták)",
+      "sk": "mop (handrový zametač)",
+      "czph": "máj thú phún",
+      "skph": "máj thú phún"
+    },
+    {
+      "id": 518,
+      "th": "ไม้ขนไก่",
+      "cz": "smeták z peří",
+      "sk": "zametač z pier",
+      "czph": "máj khon kaj",
+      "skph": "máj khon kaj"
+    },
+    {
+      "id": 519,
+      "th": "เตารีด",
+      "cz": "žehlička",
+      "sk": "žehlička",
+      "czph": "tau rýt",
+      "skph": "tau rýt"
+    },
+    {
+      "id": 520,
+      "th": "แปรง",
+      "cz": "kartáč",
+      "sk": "kefa",
+      "czph": "préng",
+      "skph": "préng"
+    },
+    {
+      "id": 521,
+      "th": "ผ้าขี้ริ้ว",
+      "cz": "hadr (na mytí)",
+      "sk": "handra (na umývanie)",
+      "czph": "phá khý ryu",
+      "skph": "phá khý ryu"
+    },
+    {
+      "id": 522,
+      "th": "ไม้หนีบผ้า",
+      "cz": "kolík na prádlo",
+      "sk": "špendlík na prádlo",
+      "czph": "máj nýp phá",
+      "skph": "máj nýp phá"
+    },
+    {
+      "id": 523,
+      "th": "เครื่องดูดฝุ็น",
+      "cz": "vysavač",
+      "sk": "vysávač",
+      "czph": "khrúang dút fun",
+      "skph": "khrúang dút fun"
+    },
+    {
+      "id": 524,
+      "th": "ที่ตักผง",
+      "cz": "lopatka na smetí",
+      "sk": "lopatka na smetí",
+      "czph": "thý tak phong",
+      "skph": "thý tak phong"
+    },
+    {
+      "id": 525,
+      "th": "สายยาง",
+      "cz": "hadice",
+      "sk": "hadice",
+      "czph": "sáj jáng",
+      "skph": "sáj jáng"
+    },
+    {
+      "id": 526,
+      "th": "นํ้ายาฟอกขาว",
+      "cz": "bělicí prostředek",
+      "sk": "bieliaci prostriedok",
+      "czph": "nám já fók kháu",
+      "skph": "nám já fók kháu"
+    },
+    {
+      "id": 527,
+      "th": "สเปรย์อัดกลีบ",
+      "cz": "rozprašovač",
+      "sk": "rozprašovač",
+      "czph": "sapré at klíp",
+      "skph": "sapré at klíp"
+    },
+    {
+      "id": 528,
+      "th": "นํ้ายาซักแห้ง",
+      "cz": "suchý čistič (chem.)",
+      "sk": "suchý čistič (chem.)",
+      "czph": "nám já sak héng",
+      "skph": "nám já sak héng"
+    },
+    {
+      "id": 529,
+      "th": "นํ้ายาเช็ดกระจก",
+      "cz": "čistič oken (chem.)",
+      "sk": "čistič okien (chem.)",
+      "czph": "nám já čet kradžok",
+      "skph": "nám já čet kradžok"
+    },
+    {
+      "id": 530,
+      "th": "นํ้ายาปรับผ้านุ่ม",
+      "cz": "změkčovadlo (chem.)",
+      "sk": "zmierňovač (chem.)",
+      "czph": "nam já prap phá num",
+      "skph": "nam já prap phá num"
+    },
+    {
+      "id": 531,
+      "th": "ผงซักฟอก",
+      "cz": "saponát",
+      "sk": "saponát",
+      "czph": "phong sak fók",
+      "skph": "phong sak fók"
+    },
+    {
+      "id": 532,
+      "th": "แผงไฟฟา",
+      "cz": "jistič, el. hodiny",
+      "sk": "istič, el. hodiny",
+      "czph": "phéng fajfá",
+      "skph": "phéng fajfá"
+    },
+    {
+      "id": 533,
+      "th": "พ้า",
+      "cz": "prádlo",
+      "sk": "prádelá",
+      "czph": "phá",
+      "skph": "phá"
+    },
+    {
+      "id": 534,
+      "th": "ซักพ้า",
+      "cz": "prát (prádlo)",
+      "sk": "práť (prádelá)",
+      "czph": "sak phá",
+      "skph": "sak phá"
+    },
+    {
+      "id": 535,
+      "th": "แขวนพ้า",
+      "cz": "věšet prádlo",
+      "sk": "zavesiť prádelá",
+      "czph": "khvaen phá",
+      "skph": "khvaen phá"
+    },
+    {
+      "id": 536,
+      "th": "บิด",
+      "cz": "ždímat",
+      "sk": "šťaviť",
+      "czph": "bit",
+      "skph": "bit"
+    },
+    {
+      "id": 537,
+      "th": "ทําความสะอาด",
+      "cz": "uklízet",
+      "sk": "upratovať",
+      "czph": "tham khvám sa át",
+      "skph": "tham khvám sa át"
+    },
+    {
+      "id": 538,
+      "th": "คนทําความสะอาด",
+      "cz": "uklízečka",
+      "sk": "upratovačka",
+      "czph": "khon tham khvám sa át",
+      "skph": "khon tham khvám sa át"
+    },
+    {
+      "id": 539,
+      "th": "ภาชนะ",
+      "cz": "obaly",
+      "sk": "obaly",
+      "czph": "pháčana",
+      "skph": "pháčana"
+    },
+    {
+      "id": 540,
+      "th": "กล่องกระดาษ",
+      "cz": "krabice",
+      "sk": "krabice",
+      "czph": "klóng kradát",
+      "skph": "klóng kradát"
+    },
+    {
+      "id": 541,
+      "th": "ถุงกระดาษ",
+      "cz": "taška (papírová)",
+      "sk": "taška (papírová)",
+      "czph": "thung kradát",
+      "skph": "thung kradát"
+    },
+    {
+      "id": 542,
+      "th": "ถุงพลาสติก",
+      "cz": "taška (plastiková)",
+      "sk": "taška (plastová)",
+      "czph": "thung phlástyk",
+      "skph": "thung phlástyk"
+    },
+    {
+      "id": 543,
+      "th": "ขวด",
+      "cz": "láhev",
+      "sk": "fľaša",
+      "czph": "khúat",
+      "skph": "khúat"
+    },
+    {
+      "id": 544,
+      "th": "กระปอง",
+      "cz": "plechovka",
+      "sk": "plechovka",
+      "czph": "krapóng",
+      "skph": "krapóng"
+    },
+    {
+      "id": 545,
+      "th": "ถ้งยกระดาษ",
+      "cz": "kelímek (papírový)",
+      "sk": "kelímek (papierový)",
+      "czph": "thuaj kradát",
+      "skph": "thuaj kradát"
+    },
+    {
+      "id": 546,
+      "th": "กระติกนํ้าร้อน",
+      "cz": "termoska",
+      "sk": "termoska",
+      "czph": "kratyk nám rón",
+      "skph": "kratyk nám rón"
+    },
+    {
+      "id": 547,
+      "th": "แร๊ป",
+      "cz": "celofán, mikrotén",
+      "sk": "celofán, mikrotén",
+      "czph": "rép",
+      "skph": "rép"
+    },
+    {
+      "id": 548,
+      "th": "กระดาษฟอยล์",
+      "cz": "hliníková fólie",
+      "sk": "hliníková fólia",
+      "czph": "kradát fój",
+      "skph": "kradát fój"
+    },
+    {
+      "id": 549,
+      "th": "ถังขยะ",
+      "cz": "odpadkový koš",
+      "sk": "odpadkový kôš",
+      "czph": "thang khaja",
+      "skph": "thang khaja"
+    },
+    {
+      "id": 550,
+      "th": "ถังนํ้า",
+      "cz": "vědro, kbelík",
+      "sk": "vedro, kýbel",
+      "czph": "tháng nám",
+      "skph": "tháng nám"
+    },
+    {
+      "id": 551,
+      "th": "ตะกร้า",
+      "cz": "koš, košíček",
+      "sk": "kôš, košík",
+      "czph": "takrá",
+      "skph": "takrá"
+    },
+    {
+      "id": 552,
+      "th": "กล่องทิชชู",
+      "cz": "zás. na papír.ubrousky",
+      "sk": "zás. na papierové obrúsky",
+      "czph": "klóng thytčú",
+      "skph": "klóng thytčú"
+    },
+    {
+      "id": 553,
+      "th": "ลังไม้",
+      "cz": "přepravka (dřevěná)",
+      "sk": "přepravka (dřevěná)",
+      "czph": "lang máj",
+      "skph": "lang máj"
+    },
+    {
+      "id": 554,
+      "th": "ถุงช้อปปู๊ง",
+      "cz": "taška (nákupní)",
+      "sk": "taška (nákupná)",
+      "czph": "klóng čóping",
+      "skph": "klóng čóping"
+    },
+    {
+      "id": 555,
+      "th": "กระเปาเดินทาง",
+      "cz": "kufr",
+      "sk": "kufor",
+      "czph": "krapau déntháng",
+      "skph": "krapau déntháng"
+    },
+    {
+      "id": 556,
+      "th": "กระเปาสตางค์",
+      "cz": "peněženka",
+      "sk": "peňaženka",
+      "czph": "krapau satáng",
+      "skph": "krapau satáng"
+    },
+    {
+      "id": 557,
+      "th": "กระเปาเสึ้อ",
+      "cz": "kapsa (u košile)",
+      "sk": "kapsa (pri košeli)",
+      "czph": "krapau súa",
+      "skph": "krapau súa"
+    },
+    {
+      "id": 558,
+      "th": "ถ้วย",
+      "cz": "šálek, hrnek",
+      "sk": "šálka, hrnček",
+      "czph": "thuaj",
+      "skph": "thuaj"
+    },
+    {
+      "id": 559,
+      "th": "แก้ว",
+      "cz": "pohár, sklenice",
+      "sk": "pohár, sklenice",
+      "czph": "kaéu",
+      "skph": "kaéu"
+    },
+    {
+      "id": 560,
+      "th": "ชาม",
+      "cz": "miska",
+      "sk": "miska",
+      "czph": "čám",
+      "skph": "čám"
+    },
+    {
+      "id": 561,
+      "th": "จาน",
+      "cz": "talíř",
+      "sk": "tanier",
+      "czph": "džán",
+      "skph": "džán"
+    },
+    {
+      "id": 562,
+      "th": "ประโยคทดสอบ 1 สำหรับ Upratovanie a obaly",
+      "cz": "Testovací věta 1 pro Upratovanie a obaly",
+      "sk": "Testovacia veta 1 pre Upratovanie a obaly",
+      "czph": "pona jók thot sóp 1 sam rap Upratovanie a obaly",
+      "skph": "pona jók thot sóp 1 sam rap Upratovanie a obaly"
+    },
+    {
+      "id": 563,
+      "th": "ประโยคทดสอบ 2 สำหรับ Upratovanie a obaly",
+      "cz": "Testovací věta 2 pro Upratovanie a obaly",
+      "sk": "Testovacia veta 2 pre Upratovanie a obaly",
+      "czph": "pona jók thot sóp 2 sam rap Upratovanie a obaly",
+      "skph": "pona jók thot sóp 2 sam rap Upratovanie a obaly"
+    },
+    {
+      "id": 564,
+      "th": "ประโยคทดสอบ 3 สำหรับ Upratovanie a obaly",
+      "cz": "Testovací věta 3 pro Upratovanie a obaly",
+      "sk": "Testovacia veta 3 pre Upratovanie a obaly",
+      "czph": "pona jók thot sóp 3 sam rap Upratovanie a obaly",
+      "skph": "pona jók thot sóp 3 sam rap Upratovanie a obaly"
+    },
+    {
+      "id": 565,
+      "th": "ประโยคทดสอบ 4 สำหรับ Upratovanie a obaly",
+      "cz": "Testovací věta 4 pro Upratovanie a obaly",
+      "sk": "Testovacia veta 4 pre Upratovanie a obaly",
+      "czph": "pona jók thot sóp 4 sam rap Upratovanie a obaly",
+      "skph": "pona jók thot sóp 4 sam rap Upratovanie a obaly"
+    },
+    {
+      "id": 566,
+      "th": "ประโยคทดสอบ 5 สำหรับ Upratovanie a obaly",
+      "cz": "Testovací věta 5 pro Upratovanie a obaly",
+      "sk": "Testovacia veta 5 pre Upratovanie a obaly",
+      "czph": "pona jók thot sóp 5 sam rap Upratovanie a obaly",
+      "skph": "pona jók thot sóp 5 sam rap Upratovanie a obaly"
+    }
+  ]
+}

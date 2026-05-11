@@ -1,0 +1,208 @@
+{
+  "id": 19,
+  "blockId": 2,
+  "name": "Základné slovesá III",
+  "orderIndex": 18,
+  "words": [
+    {
+      "id": 662,
+      "th": "เขียน",
+      "cz": "psát (rukou)",
+      "sk": "písať (rukou)",
+      "czph": "khýjan",
+      "skph": "khýjan"
+    },
+    {
+      "id": 663,
+      "th": "วาด",
+      "cz": "kreslit, malovat",
+      "sk": "kresliť, maľovať",
+      "czph": "vát",
+      "skph": "vát"
+    },
+    {
+      "id": 664,
+      "th": "ล้าง",
+      "cz": "mýt",
+      "sk": "umývať",
+      "czph": "láng",
+      "skph": "láng"
+    },
+    {
+      "id": 665,
+      "th": "อาบนํ้า",
+      "cz": "sprchovat se",
+      "sk": "sprchovat se",
+      "czph": "áp nám",
+      "skph": "áp nám"
+    },
+    {
+      "id": 666,
+      "th": "หวี",
+      "cz": "česat se",
+      "sk": "česať sa",
+      "czph": "ví",
+      "skph": "ví"
+    },
+    {
+      "id": 667,
+      "th": "สีฟัน",
+      "cz": "čistit si zuby",
+      "sk": "čistiť si zuby",
+      "czph": "sí fan",
+      "skph": "sí fan"
+    },
+    {
+      "id": 668,
+      "th": "โกน",
+      "cz": "holit se",
+      "sk": "holiť sa",
+      "czph": "kón",
+      "skph": "kón"
+    },
+    {
+      "id": 669,
+      "th": "ตัด",
+      "cz": "stříhat, řezat, dělit",
+      "sk": "striháť, rezat, deliť",
+      "czph": "tat",
+      "skph": "tat"
+    },
+    {
+      "id": 670,
+      "th": "เย็บ",
+      "cz": "šít",
+      "sk": "šívať",
+      "czph": "jep",
+      "skph": "jep"
+    },
+    {
+      "id": 671,
+      "th": "รีด",
+      "cz": "žehlit",
+      "sk": "žehlit",
+      "czph": "rýt",
+      "skph": "rýt"
+    },
+    {
+      "id": 672,
+      "th": "กวาด",
+      "cz": "zametat",
+      "sk": "zametáť",
+      "czph": "kvát",
+      "skph": "kvát"
+    },
+    {
+      "id": 673,
+      "th": "ต้ม",
+      "cz": "vařit",
+      "sk": "variť",
+      "czph": "tom",
+      "skph": "tom"
+    },
+    {
+      "id": 674,
+      "th": "ทอด",
+      "cz": "smažit",
+      "sk": "smažiť",
+      "czph": "thót",
+      "skph": "thót"
+    },
+    {
+      "id": 675,
+      "th": "เปูด",
+      "cz": "otevřít",
+      "sk": "otvoriť",
+      "czph": "pét",
+      "skph": "pét"
+    },
+    {
+      "id": 676,
+      "th": "ปูด",
+      "cz": "zavřít",
+      "sk": "zavrieť",
+      "czph": "pit",
+      "skph": "pit"
+    },
+    {
+      "id": 677,
+      "th": "ผลัก",
+      "cz": "tlačit",
+      "sk": "tlačit",
+      "czph": "phlak",
+      "skph": "phlak"
+    },
+    {
+      "id": 678,
+      "th": "ขาย",
+      "cz": "prodávat",
+      "sk": "predávať",
+      "czph": "kháj",
+      "skph": "kháj"
+    },
+    {
+      "id": 679,
+      "th": "ซื้อ",
+      "cz": "kupovat",
+      "sk": "kúpiť",
+      "czph": "sú",
+      "skph": "sú"
+    },
+    {
+      "id": 680,
+      "th": "จ่าย",
+      "cz": "platit",
+      "sk": "platiť",
+      "czph": "džáj",
+      "skph": "džáj"
+    },
+    {
+      "id": 681,
+      "th": "จับ",
+      "cz": "chytit, uchopit",
+      "sk": "chytiť, uchopiť",
+      "czph": "džap",
+      "skph": "džap"
+    },
+    {
+      "id": 682,
+      "th": "ประโยคทดสอบ 1 สำหรับ Základné slovesá III",
+      "cz": "Testovací věta 1 pro Základné slovesá III",
+      "sk": "Testovacia veta 1 pre Základné slovesá III",
+      "czph": "pona jók thot sóp 1 sam rap Z ákladné sloves á III",
+      "skph": "pona jók thot sóp 1 sam rap Z ákladné sloves á III"
+    },
+    {
+      "id": 683,
+      "th": "ประโยคทดสอบ 2 สำหรับ Základné slovesá III",
+      "cz": "Testovací věta 2 pro Základné slovesá III",
+      "sk": "Testovacia veta 2 pre Základné slovesá III",
+      "czph": "pona jók thot sóp 2 sam rap Z ákladné sloves á III",
+      "skph": "pona jók thot sóp 2 sam rap Z ákladné sloves á III"
+    },
+    {
+      "id": 684,
+      "th": "ประโยคทดสอบ 3 สำหรับ Základné slovesá III",
+      "cz": "Testovací věta 3 pro Základné slovesá III",
+      "sk": "Testovacia veta 3 pre Základné slovesá III",
+      "czph": "pona jók thot sóp 3 sam rap Z ákladné sloves á III",
+      "skph": "pona jók thot sóp 3 sam rap Z ákladné sloves á III"
+    },
+    {
+      "id": 685,
+      "th": "ประโยคทดสอบ 4 สำหรับ Základné slovesá III",
+      "cz": "Testovací věta 4 pro Základné slovesá III",
+      "sk": "Testovacia veta 4 pre Základné slovesá III",
+      "czph": "pona jók thot sóp 4 sam rap Z ákladné sloves á III",
+      "skph": "pona jók thot sóp 4 sam rap Z ákladné sloves á III"
+    },
+    {
+      "id": 686,
+      "th": "ประโยคทดสอบ 5 สำหรับ Základné slovesá III",
+      "cz": "Testovací věta 5 pro Základné slovesá III",
+      "sk": "Testovacia veta 5 pre Základné slovesá III",
+      "czph": "pona jók thot sóp 5 sam rap Z ákladné sloves á III",
+      "skph": "pona jók thot sóp 5 sam rap Z ákladné sloves á III"
+    }
+  ]
+}

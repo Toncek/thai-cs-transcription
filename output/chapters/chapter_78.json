@@ -1,0 +1,224 @@
+{
+  "id": 78,
+  "blockId": 8,
+  "name": "Náboženstvo",
+  "orderIndex": 77,
+  "words": [
+    {
+      "id": 2799,
+      "th": "ลูกประคํา",
+      "cz": "růženec",
+      "sk": "růženec",
+      "czph": "lúk prakham",
+      "skph": "lúk prakham"
+    },
+    {
+      "id": 2800,
+      "th": "จีวร",
+      "cz": "roucho mnišské",
+      "sk": "roucho mnišské",
+      "czph": "džívón",
+      "skph": "džívón"
+    },
+    {
+      "id": 2801,
+      "th": "พระไตรปูฎก",
+      "cz": "písmo svaté (buddh.)",
+      "sk": "svaté písmo (buddh.)",
+      "czph": "phra trajpidok",
+      "skph": "phra trajpidok"
+    },
+    {
+      "id": 2802,
+      "th": "เจดีย์",
+      "cz": "pagoda",
+      "sk": "pagoda",
+      "czph": "džédý",
+      "skph": "džédý"
+    },
+    {
+      "id": 2803,
+      "th": "ตู้รับบริจาค",
+      "cz": "skřínka na dary",
+      "sk": "skrinka na dary",
+      "czph": "tú rap borydžák",
+      "skph": "tú rap borydžák"
+    },
+    {
+      "id": 2804,
+      "th": "เซียมซ ี",
+      "cz": "psaná věštba",
+      "sk": "písaná veštba",
+      "czph": "siam sí",
+      "skph": "siam sí"
+    },
+    {
+      "id": 2805,
+      "th": "พุทธศาสนิกชน",
+      "cz": "buddhista",
+      "sk": "buddhista",
+      "czph": "phut tha sátsanykakhon",
+      "skph": "phut tha sátsanykakhon"
+    },
+    {
+      "id": 2806,
+      "th": "ศาสนาชินโต",
+      "cz": "šintoismus",
+      "sk": "šintoizmus",
+      "czph": "sátsaná čintó",
+      "skph": "sátsaná čintó"
+    },
+    {
+      "id": 2807,
+      "th": "ศาลเจ้า",
+      "cz": "svatyně, oltář",
+      "sk": "svätyňa, oltár",
+      "czph": "sán džáu",
+      "skph": "sán džáu"
+    },
+    {
+      "id": 2808,
+      "th": "พระ (ชินโต)",
+      "cz": "kněz (šintoistický)",
+      "sk": "kňaz (šintoistický)",
+      "czph": "phra (čintó)",
+      "skph": "phra (čintó)"
+    },
+    {
+      "id": 2809,
+      "th": "สักการะ",
+      "cz": "modlit se ve svatyni",
+      "sk": "modliť sa vo svätyni",
+      "czph": "sak kára",
+      "skph": "sak kára"
+    },
+    {
+      "id": 2810,
+      "th": "แท่นบูชา",
+      "cz": "oltář (domácí)",
+      "sk": "oltář (domácí)",
+      "czph": "thén búčá",
+      "skph": "thén búčá"
+    },
+    {
+      "id": 2811,
+      "th": "ประตูโทริอิ",
+      "cz": "vchod do tory",
+      "sk": "vchod do torii",
+      "czph": "pratú thorý",
+      "skph": "pratú thorý"
+    },
+    {
+      "id": 2812,
+      "th": "ศาสนาครสิ ต ์",
+      "cz": "křesťanství",
+      "sk": "kresťanstvo",
+      "czph": "sátsaná kchrys",
+      "skph": "sátsaná kchrys"
+    },
+    {
+      "id": 2813,
+      "th": "โบสถ์",
+      "cz": "kostel, chrám",
+      "sk": "kostol, chrám",
+      "czph": "bót",
+      "skph": "bót"
+    },
+    {
+      "id": 2814,
+      "th": "ไม้กางเขน",
+      "cz": "kříž (nábož.)",
+      "sk": "kříž (nábož.)",
+      "czph": "máj káng khén",
+      "skph": "máj káng khén"
+    },
+    {
+      "id": 2815,
+      "th": "บาทหลวง",
+      "cz": "páter, pastor",
+      "sk": "páter, pastor",
+      "czph": "bát luang",
+      "skph": "bát luang"
+    },
+    {
+      "id": 2816,
+      "th": "พระคัมภีเก่า",
+      "cz": "Starý zákon (nábož.)",
+      "sk": "Starý zákon (nábož.)",
+      "czph": "phra khamphý káu",
+      "skph": "phra khamphý káu"
+    },
+    {
+      "id": 2817,
+      "th": "พระคัมภใหม ่",
+      "cz": "Nový zákon (nábož.)",
+      "sk": "Nový zákon (nábož.)",
+      "czph": "phra khamphý maj",
+      "skph": "phra khamphý maj"
+    },
+    {
+      "id": 2818,
+      "th": "ศาสนาอสิ ลาม",
+      "cz": "islám",
+      "sk": "islám",
+      "czph": "sátsaná itsalám",
+      "skph": "sátsaná itsalám"
+    },
+    {
+      "id": 2819,
+      "th": "คัมภีร์กุรอ่าน",
+      "cz": "Korán",
+      "sk": "Korán",
+      "czph": "khamphý itsalám",
+      "skph": "khamphý itsalám"
+    },
+    {
+      "id": 2820,
+      "th": "มัสยิด",
+      "cz": "mešita",
+      "sk": "mešita",
+      "czph": "matsajit",
+      "skph": "matsajit"
+    },
+    {
+      "id": 2821,
+      "th": "ประโยคทดสอบ 1 สำหรับ Náboženstvo",
+      "cz": "Testovací věta 1 pro Náboženstvo",
+      "sk": "Testovacia veta 1 pre Náboženstvo",
+      "czph": "pona jók thot sóp 1 sam rap N áboženstvo",
+      "skph": "pona jók thot sóp 1 sam rap N áboženstvo"
+    },
+    {
+      "id": 2822,
+      "th": "ประโยคทดสอบ 2 สำหรับ Náboženstvo",
+      "cz": "Testovací věta 2 pro Náboženstvo",
+      "sk": "Testovacia veta 2 pre Náboženstvo",
+      "czph": "pona jók thot sóp 2 sam rap N áboženstvo",
+      "skph": "pona jók thot sóp 2 sam rap N áboženstvo"
+    },
+    {
+      "id": 2823,
+      "th": "ประโยคทดสอบ 3 สำหรับ Náboženstvo",
+      "cz": "Testovací věta 3 pro Náboženstvo",
+      "sk": "Testovacia veta 3 pre Náboženstvo",
+      "czph": "pona jók thot sóp 3 sam rap N áboženstvo",
+      "skph": "pona jók thot sóp 3 sam rap N áboženstvo"
+    },
+    {
+      "id": 2824,
+      "th": "ประโยคทดสอบ 4 สำหรับ Náboženstvo",
+      "cz": "Testovací věta 4 pro Náboženstvo",
+      "sk": "Testovacia veta 4 pre Náboženstvo",
+      "czph": "pona jók thot sóp 4 sam rap N áboženstvo",
+      "skph": "pona jók thot sóp 4 sam rap N áboženstvo"
+    },
+    {
+      "id": 2825,
+      "th": "ประโยคทดสอบ 5 สำหรับ Náboženstvo",
+      "cz": "Testovací věta 5 pro Náboženstvo",
+      "sk": "Testovacia veta 5 pre Náboženstvo",
+      "czph": "pona jók thot sóp 5 sam rap N áboženstvo",
+      "skph": "pona jók thot sóp 5 sam rap N áboženstvo"
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "id": 72,
+  "blockId": 8,
+  "name": "Kontinenty a moria",
+  "orderIndex": 71,
+  "words": [
+    {
+      "id": 2592,
+      "th": "โลก",
+      "cz": "svět",
+      "sk": "svet",
+      "czph": "lók",
+      "skph": "lók"
+    },
+    {
+      "id": 2593,
+      "th": "ขั้วโลกเหนือ",
+      "cz": "severní pól",
+      "sk": "severný pól",
+      "czph": "khua lók núa",
+      "skph": "khua lók núa"
+    },
+    {
+      "id": 2594,
+      "th": "ขั้วโลกใต้",
+      "cz": "jižní pól",
+      "sk": "jižní pól",
+      "czph": "khua lók táj",
+      "skph": "khua lók táj"
+    },
+    {
+      "id": 2595,
+      "th": "เส้นศูนย์สูตร",
+      "cz": "rovník",
+      "sk": "rovník",
+      "czph": "sén sún sút",
+      "skph": "sén sún sút"
+    },
+    {
+      "id": 2596,
+      "th": "ทวีป",
+      "cz": "kontinent",
+      "sk": "kontinent",
+      "czph": "thvíp",
+      "skph": "thvíp"
+    },
+    {
+      "id": 2597,
+      "th": "ทวีปอเมริกาหนือ",
+      "cz": "Severní Amerika",
+      "sk": "Severná Amerika",
+      "czph": "thvíp améryká núa",
+      "skph": "thvíp améryká núa"
+    },
+    {
+      "id": 2598,
+      "th": "ทวีปอเมริกาใต้",
+      "cz": "Jižní Amerika",
+      "sk": "Južná Amerika",
+      "czph": "thvíp améryká táj",
+      "skph": "thvíp améryká táj"
+    },
+    {
+      "id": 2599,
+      "th": "ทวีปยุโรป",
+      "cz": "Evropa",
+      "sk": "Evropa",
+      "czph": "thvíp juróp",
+      "skph": "thvíp juróp"
+    },
+    {
+      "id": 2600,
+      "th": "ทวีปอัฟริกา",
+      "cz": "Afrika",
+      "sk": "Afrika",
+      "czph": "thvíp afryká",
+      "skph": "thvíp afryká"
+    },
+    {
+      "id": 2601,
+      "th": "ทวีปเอเชย",
+      "cz": "Asie",
+      "sk": "Ázia",
+      "czph": "thvíp ésíja",
+      "skph": "thvíp ésíja"
+    },
+    {
+      "id": 2602,
+      "th": "ทวีปออศเตรเลีย",
+      "cz": "Austrálie",
+      "sk": "Austrália",
+      "czph": "thvíp óstrélija",
+      "skph": "thvíp óstrélija"
+    },
+    {
+      "id": 2603,
+      "th": "ทวีปแอนตาร์กติกา",
+      "cz": "Antarktida",
+      "sk": "Antarktída",
+      "czph": "thvíp éntáktiká",
+      "skph": "thvíp éntáktiká"
+    },
+    {
+      "id": 2604,
+      "th": "มหาสมุทร",
+      "cz": "oceán",
+      "sk": "oceán",
+      "czph": "mahásamút",
+      "skph": "mahásamút"
+    },
+    {
+      "id": 2605,
+      "th": "มหาสมุทรแปชิฟูก",
+      "cz": "Pacifik",
+      "sk": "Pacifik",
+      "czph": "mahásamút pésifik",
+      "skph": "mahásamút pésifik"
+    },
+    {
+      "id": 2606,
+      "th": "มหาสมุทรแอตแลนติก",
+      "cz": "Atlantik",
+      "sk": "Atlantik",
+      "czph": "mahásamút étléntik",
+      "skph": "mahásamút étléntik"
+    },
+    {
+      "id": 2607,
+      "th": "มหาสมุทรอนิ เดีย",
+      "cz": "Indický oceán",
+      "sk": "Indický oceán",
+      "czph": "mahásamút indíja",
+      "skph": "mahásamút indíja"
+    },
+    {
+      "id": 2608,
+      "th": "ทะเล",
+      "cz": "moře",
+      "sk": "more",
+      "czph": "thalé",
+      "skph": "thalé"
+    },
+    {
+      "id": 2609,
+      "th": "ทะเลเมดิเตอรเรเนียน์",
+      "cz": "Středozemní moře",
+      "sk": "Středozemní moře",
+      "czph": "thalé médytérénýjan",
+      "skph": "thalé médytérénýjan"
+    },
+    {
+      "id": 2610,
+      "th": "ทะเลดํา",
+      "cz": "Černé moře",
+      "sk": "Čierne more",
+      "czph": "thalé dam",
+      "skph": "thalé dam"
+    },
+    {
+      "id": 2611,
+      "th": "ทะเลศาบแคสเปฺ๊ยน",
+      "cz": "Kaspické moře",
+      "sk": "Kaspijské more",
+      "czph": "thalésáp khéspijan",
+      "skph": "thalésáp khéspijan"
+    },
+    {
+      "id": 2612,
+      "th": "ทะเลเหือ",
+      "cz": "Severní moře",
+      "sk": "Severné more",
+      "czph": "thalé núa",
+      "skph": "thalé núa"
+    },
+    {
+      "id": 2613,
+      "th": "ทะเลแดง",
+      "cz": "Rudé moře",
+      "sk": "Červené more",
+      "czph": "thalé déng",
+      "skph": "thalé déng"
+    },
+    {
+      "id": 2614,
+      "th": "ทะเลอาหรับ",
+      "cz": "Arabské moře",
+      "sk": "Arabské more",
+      "czph": "thalé árap",
+      "skph": "thalé árap"
+    },
+    {
+      "id": 2615,
+      "th": "ทะเลทัสมัน",
+      "cz": "Tasmánské moře",
+      "sk": "Tasmánske more",
+      "czph": "thalé tasman",
+      "skph": "thalé tasman"
+    },
+    {
+      "id": 2616,
+      "th": "ทะเลจีนใต้",
+      "cz": "Jihočínské moře",
+      "sk": "Juhovýchodné more",
+      "czph": "thalé džín táj",
+      "skph": "thalé džín táj"
+    },
+    {
+      "id": 2617,
+      "th": "ทะเลจีนตะวันออก",
+      "cz": "Východočínské moře",
+      "sk": "Východočínske more",
+      "czph": "thalé džín tavan ók",
+      "skph": "thalé džín tavan ók"
+    },
+    {
+      "id": 2618,
+      "th": "ทะเลญี่ปุ็น",
+      "cz": "Japonské moře",
+      "sk": "Japonské more",
+      "czph": "thalé jípun",
+      "skph": "thalé jípun"
+    },
+    {
+      "id": 2619,
+      "th": "ทะเลโอคอตส์ก",
+      "cz": "Ochotské moře",
+      "sk": "Ochotské more",
+      "czph": "thalé ókhót",
+      "skph": "thalé ókhót"
+    },
+    {
+      "id": 2620,
+      "th": "ทะเลแบริ่ง",
+      "cz": "Beringovo moře",
+      "sk": "Beringovo moře",
+      "czph": "thalé béryng",
+      "skph": "thalé béryng"
+    },
+    {
+      "id": 2621,
+      "th": "ทะเลแคริบเบียน",
+      "cz": "Karibské moře",
+      "sk": "Karibské more",
+      "czph": "thalé khérybijan",
+      "skph": "thalé khérybijan"
+    },
+    {
+      "id": 2622,
+      "th": "อ่าว",
+      "cz": "záliv",
+      "sk": "záliv",
+      "czph": "áu",
+      "skph": "áu"
+    },
+    {
+      "id": 2623,
+      "th": "อ่าวอลาสก้า",
+      "cz": "Aljašský záliv",
+      "sk": "Aljašský záliv",
+      "czph": "áu alaská",
+      "skph": "áu alaská"
+    },
+    {
+      "id": 2624,
+      "th": "อ่าวฮัดสัน",
+      "cz": "Hudsonský záliv",
+      "sk": "Hudsonov záliv",
+      "czph": "áu hatsan",
+      "skph": "áu hatsan"
+    },
+    {
+      "id": 2625,
+      "th": "อ่าวเม็กซิโก",
+      "cz": "Mexický záliv",
+      "sk": "Mexický záliv",
+      "czph": "áu meksikó",
+      "skph": "áu meksikó"
+    },
+    {
+      "id": 2626,
+      "th": "อ่าวกีนี",
+      "cz": "Guinejský záliv",
+      "sk": "Guinejský záliv",
+      "czph": "áu kýný",
+      "skph": "áu kýný"
+    },
+    {
+      "id": 2627,
+      "th": "อ่าวเปอร์เซีย",
+      "cz": "Perský záliv",
+      "sk": "Perzský záliv",
+      "czph": "áu pésíja",
+      "skph": "áu pésíja"
+    },
+    {
+      "id": 2628,
+      "th": "อ่าวเบงกอล",
+      "cz": "Bengálský záliv",
+      "sk": "Bengálsky záliv",
+      "czph": "áu bengkól",
+      "skph": "áu bengkól"
+    },
+    {
+      "id": 2629,
+      "th": "ประโยคทดสอบ 1 สำหรับ Kontinenty a moria",
+      "cz": "Testovací věta 1 pro Kontinenty a moria",
+      "sk": "Testovacia veta 1 pre Kontinenty a moria",
+      "czph": "pona jók thot sóp 1 sam rap Kontinenty a moria",
+      "skph": "pona jók thot sóp 1 sam rap Kontinenty a moria"
+    },
+    {
+      "id": 2630,
+      "th": "ประโยคทดสอบ 2 สำหรับ Kontinenty a moria",
+      "cz": "Testovací věta 2 pro Kontinenty a moria",
+      "sk": "Testovacia veta 2 pre Kontinenty a moria",
+      "czph": "pona jók thot sóp 2 sam rap Kontinenty a moria",
+      "skph": "pona jók thot sóp 2 sam rap Kontinenty a moria"
+    },
+    {
+      "id": 2631,
+      "th": "ประโยคทดสอบ 3 สำหรับ Kontinenty a moria",
+      "cz": "Testovací věta 3 pro Kontinenty a moria",
+      "sk": "Testovacia veta 3 pre Kontinenty a moria",
+      "czph": "pona jók thot sóp 3 sam rap Kontinenty a moria",
+      "skph": "pona jók thot sóp 3 sam rap Kontinenty a moria"
+    },
+    {
+      "id": 2632,
+      "th": "ประโยคทดสอบ 4 สำหรับ Kontinenty a moria",
+      "cz": "Testovací věta 4 pro Kontinenty a moria",
+      "sk": "Testovacia veta 4 pre Kontinenty a moria",
+      "czph": "pona jók thot sóp 4 sam rap Kontinenty a moria",
+      "skph": "pona jók thot sóp 4 sam rap Kontinenty a moria"
+    },
+    {
+      "id": 2633,
+      "th": "ประโยคทดสอบ 5 สำหรับ Kontinenty a moria",
+      "cz": "Testovací věta 5 pro Kontinenty a moria",
+      "sk": "Testovacia veta 5 pre Kontinenty a moria",
+      "czph": "pona jók thot sóp 5 sam rap Kontinenty a moria",
+      "skph": "pona jók thot sóp 5 sam rap Kontinenty a moria"
+    }
+  ]
+}

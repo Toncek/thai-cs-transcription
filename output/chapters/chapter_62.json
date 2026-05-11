@@ -1,0 +1,280 @@
+{
+  "id": 62,
+  "blockId": 7,
+  "name": "Zvieratá – hmyz",
+  "orderIndex": 61,
+  "words": [
+    {
+      "id": 2188,
+      "th": "สัตว์",
+      "cz": "zvířata",
+      "sk": "zvieratá",
+      "czph": "sat",
+      "skph": "sat"
+    },
+    {
+      "id": 2189,
+      "th": "แมลง",
+      "cz": "hmyz",
+      "sk": "hmyz",
+      "czph": "maléng",
+      "skph": "maléng"
+    },
+    {
+      "id": 2190,
+      "th": "ตัวหนอนแมลง",
+      "cz": "larva",
+      "sk": "larva",
+      "czph": "tua nón maléng",
+      "skph": "tua nón maléng"
+    },
+    {
+      "id": 2191,
+      "th": "ปลอกดักแด้",
+      "cz": "kokon, zámotek",
+      "sk": "kokon, zámok",
+      "czph": "plók dak dé",
+      "skph": "plók dak dé"
+    },
+    {
+      "id": 2192,
+      "th": "ตัวบุ้ง",
+      "cz": "housenka",
+      "sk": "húsenica",
+      "czph": "tua bung",
+      "skph": "tua bung"
+    },
+    {
+      "id": 2193,
+      "th": "ตัวดักแด้",
+      "cz": "kukla",
+      "sk": "kukla",
+      "czph": "tua dak dé",
+      "skph": "tua dak dé"
+    },
+    {
+      "id": 2194,
+      "th": "ตั๊กแตน",
+      "cz": "kobylka (luční)",
+      "sk": "kobylka (lúčna)",
+      "czph": "tak katén",
+      "skph": "tak katén"
+    },
+    {
+      "id": 2195,
+      "th": "จิ้งหรีด",
+      "cz": "cvrček",
+      "sk": "cvrček",
+      "czph": "džing rýt",
+      "skph": "džing rýt"
+    },
+    {
+      "id": 2196,
+      "th": "ตั๊กแตนยักษ์",
+      "cz": "saranče",
+      "sk": "saranče",
+      "czph": "tak katén jak",
+      "skph": "tak katén jak"
+    },
+    {
+      "id": 2197,
+      "th": "ตั๊กแตนตําข้าว",
+      "cz": "mantis (zoo)",
+      "sk": "mantis (zoo)",
+      "czph": "tak katén tam khao",
+      "skph": "tak katén tam khao"
+    },
+    {
+      "id": 2198,
+      "th": "ด้วง",
+      "cz": "brouk",
+      "sk": "brouk",
+      "czph": "duang",
+      "skph": "duang"
+    },
+    {
+      "id": 2199,
+      "th": "จักจั่น",
+      "cz": "cikáda",
+      "sk": "cikáda",
+      "czph": "džak kadžan",
+      "skph": "džak kadžan"
+    },
+    {
+      "id": 2200,
+      "th": "แมลงสาบ",
+      "cz": "šváb",
+      "sk": "šváb",
+      "czph": "maléng sáp",
+      "skph": "maléng sáp"
+    },
+    {
+      "id": 2201,
+      "th": "แมลงปอ",
+      "cz": "vážka, šídlo",
+      "sk": "vážka, šídlo",
+      "czph": "maléng pó",
+      "skph": "maléng pó"
+    },
+    {
+      "id": 2202,
+      "th": "ผีเสื้อ",
+      "cz": "motýl",
+      "sk": "motýl",
+      "czph": "phý súa",
+      "skph": "phý súa"
+    },
+    {
+      "id": 2203,
+      "th": "หิ่งห้อย",
+      "cz": "světluška",
+      "sk": "svietluška",
+      "czph": "hyng hój",
+      "skph": "hyng hój"
+    },
+    {
+      "id": 2204,
+      "th": "ปลวก",
+      "cz": "termit, všekaz",
+      "sk": "termít, všekaz",
+      "czph": "pluak",
+      "skph": "pluak"
+    },
+    {
+      "id": 2205,
+      "th": "มด",
+      "cz": "mravenec",
+      "sk": "mravenec",
+      "czph": "mot",
+      "skph": "mot"
+    },
+    {
+      "id": 2206,
+      "th": "เต่าทอง",
+      "cz": "beruška (zoo)",
+      "sk": "beruška (zoo)",
+      "czph": "tau thóng",
+      "skph": "tau thóng"
+    },
+    {
+      "id": 2207,
+      "th": "ยุง",
+      "cz": "komár",
+      "sk": "komár",
+      "czph": "jung",
+      "skph": "jung"
+    },
+    {
+      "id": 2208,
+      "th": "แมงมุม",
+      "cz": "pavouk",
+      "sk": "pavouk",
+      "czph": "méng mum",
+      "skph": "méng mum"
+    },
+    {
+      "id": 2209,
+      "th": "ใยแมงมุม",
+      "cz": "pavučina",
+      "sk": "pavučina",
+      "czph": "jaj méng mum",
+      "skph": "jaj méng mum"
+    },
+    {
+      "id": 2210,
+      "th": "แมลงวัน",
+      "cz": "moucha",
+      "sk": "muška",
+      "czph": "maléng van",
+      "skph": "maléng van"
+    },
+    {
+      "id": 2211,
+      "th": "เห้บ / หมัด",
+      "cz": "blecha",
+      "sk": "blcha",
+      "czph": "hep / mat",
+      "skph": "hep / mat"
+    },
+    {
+      "id": 2212,
+      "th": "ผึ้ง",
+      "cz": "včela",
+      "sk": "včela",
+      "czph": "phung",
+      "skph": "phung"
+    },
+    {
+      "id": 2213,
+      "th": "ตัวต่อ",
+      "cz": "vosa",
+      "sk": "vos",
+      "czph": "tua tó",
+      "skph": "tua tó"
+    },
+    {
+      "id": 2214,
+      "th": "ชีปะขาว",
+      "cz": "můra",
+      "sk": "múra",
+      "czph": "čípakháu",
+      "skph": "čípakháu"
+    },
+    {
+      "id": 2215,
+      "th": "ตะขาบ",
+      "cz": "stonožka",
+      "sk": "stonožka",
+      "czph": "takháp",
+      "skph": "takháp"
+    },
+    {
+      "id": 2216,
+      "th": "แมงป็อง",
+      "cz": "štír",
+      "sk": "škorpión",
+      "czph": "méng póng",
+      "skph": "méng póng"
+    },
+    {
+      "id": 2217,
+      "th": "ประโยคทดสอบ 1 สำหรับ Zvieratá – hmyz",
+      "cz": "Testovací věta 1 pro Zvieratá – hmyz",
+      "sk": "Testovacia veta 1 pre Zvieratá – hmyz",
+      "czph": "pona jók thot sóp 1 sam rap Zvierat á ? hmyz",
+      "skph": "pona jók thot sóp 1 sam rap Zvierat á ? hmyz"
+    },
+    {
+      "id": 2218,
+      "th": "ประโยคทดสอบ 2 สำหรับ Zvieratá – hmyz",
+      "cz": "Testovací věta 2 pro Zvieratá – hmyz",
+      "sk": "Testovacia veta 2 pre Zvieratá – hmyz",
+      "czph": "pona jók thot sóp 2 sam rap Zvierat á ? hmyz",
+      "skph": "pona jók thot sóp 2 sam rap Zvierat á ? hmyz"
+    },
+    {
+      "id": 2219,
+      "th": "ประโยคทดสอบ 3 สำหรับ Zvieratá – hmyz",
+      "cz": "Testovací věta 3 pro Zvieratá – hmyz",
+      "sk": "Testovacia veta 3 pre Zvieratá – hmyz",
+      "czph": "pona jók thot sóp 3 sam rap Zvierat á ? hmyz",
+      "skph": "pona jók thot sóp 3 sam rap Zvierat á ? hmyz"
+    },
+    {
+      "id": 2220,
+      "th": "ประโยคทดสอบ 4 สำหรับ Zvieratá – hmyz",
+      "cz": "Testovací věta 4 pro Zvieratá – hmyz",
+      "sk": "Testovacia veta 4 pre Zvieratá – hmyz",
+      "czph": "pona jók thot sóp 4 sam rap Zvierat á ? hmyz",
+      "skph": "pona jók thot sóp 4 sam rap Zvierat á ? hmyz"
+    },
+    {
+      "id": 2221,
+      "th": "ประโยคทดสอบ 5 สำหรับ Zvieratá – hmyz",
+      "cz": "Testovací věta 5 pro Zvieratá – hmyz",
+      "sk": "Testovacia veta 5 pre Zvieratá – hmyz",
+      "czph": "pona jók thot sóp 5 sam rap Zvierat á ? hmyz",
+      "skph": "pona jók thot sóp 5 sam rap Zvierat á ? hmyz"
+    }
+  ]
+}

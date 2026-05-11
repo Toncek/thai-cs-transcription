@@ -1,0 +1,224 @@
+{
+  "id": 2,
+  "blockId": 1,
+  "name": "Čísla 0–20",
+  "orderIndex": 1,
+  "words": [
+    {
+      "id": 23,
+      "th": "ตัวเลข",
+      "cz": "číslice",
+      "sk": "číslice",
+      "czph": "túa lék",
+      "skph": "túa lék"
+    },
+    {
+      "id": 24,
+      "th": "ศูนย์",
+      "cz": "nula",
+      "sk": "nula",
+      "czph": "sún",
+      "skph": "sún"
+    },
+    {
+      "id": 25,
+      "th": "หนึ่ง",
+      "cz": "jedna",
+      "sk": "jedna",
+      "czph": "nung",
+      "skph": "nung"
+    },
+    {
+      "id": 26,
+      "th": "สอง",
+      "cz": "dvě",
+      "sk": "dve",
+      "czph": "sóng",
+      "skph": "sóng"
+    },
+    {
+      "id": 27,
+      "th": "สาม",
+      "cz": "tři",
+      "sk": "tri",
+      "czph": "sám",
+      "skph": "sám"
+    },
+    {
+      "id": 28,
+      "th": "สี่",
+      "cz": "čtyři",
+      "sk": "štyri",
+      "czph": "sí",
+      "skph": "sí"
+    },
+    {
+      "id": 29,
+      "th": "ห้า",
+      "cz": "pět",
+      "sk": "päť",
+      "czph": "há",
+      "skph": "há"
+    },
+    {
+      "id": 30,
+      "th": "หก",
+      "cz": "šest",
+      "sk": "šesť",
+      "czph": "hok",
+      "skph": "hok"
+    },
+    {
+      "id": 31,
+      "th": "เจ็ด",
+      "cz": "sedm",
+      "sk": "sedm",
+      "czph": "džet",
+      "skph": "džet"
+    },
+    {
+      "id": 32,
+      "th": "แปด",
+      "cz": "osm",
+      "sk": "osem",
+      "czph": "paét",
+      "skph": "paét"
+    },
+    {
+      "id": 33,
+      "th": "เก้า",
+      "cz": "devět",
+      "sk": "deväť",
+      "czph": "kau",
+      "skph": "kau"
+    },
+    {
+      "id": 34,
+      "th": "สิบ",
+      "cz": "deset",
+      "sk": "desiat",
+      "czph": "sip",
+      "skph": "sip"
+    },
+    {
+      "id": 35,
+      "th": "สิบเอ็ด",
+      "cz": "jedenáct",
+      "sk": "jedenásť",
+      "czph": "sip et",
+      "skph": "sip et"
+    },
+    {
+      "id": 36,
+      "th": "สิบสอง",
+      "cz": "dvanáct",
+      "sk": "dvanásť",
+      "czph": "sip sóng",
+      "skph": "sip sóng"
+    },
+    {
+      "id": 37,
+      "th": "สิบสาม",
+      "cz": "třináct",
+      "sk": "třináct",
+      "czph": "sip sám",
+      "skph": "sip sám"
+    },
+    {
+      "id": 38,
+      "th": "ยี่สิบ",
+      "cz": "dvacet",
+      "sk": "dvadsať",
+      "czph": "jí sip",
+      "skph": "jí sip"
+    },
+    {
+      "id": 39,
+      "th": "ยี่สิบเอ็ด",
+      "cz": "dvacet jedna",
+      "sk": "dvadsať jedna",
+      "czph": "jí sip et",
+      "skph": "jí sip et"
+    },
+    {
+      "id": 40,
+      "th": "ยี่สิบสอง",
+      "cz": "dvacet dva",
+      "sk": "dvadsať dva",
+      "czph": "jí sip sóng",
+      "skph": "jí sip sóng"
+    },
+    {
+      "id": 41,
+      "th": "สามสิบ",
+      "cz": "třicet",
+      "sk": "tridsať",
+      "czph": "sám sip",
+      "skph": "sám sip"
+    },
+    {
+      "id": 42,
+      "th": "ร้อย",
+      "cz": "sto",
+      "sk": "sto",
+      "czph": "rój",
+      "skph": "rój"
+    },
+    {
+      "id": 43,
+      "th": "ร้ยเอ็ด",
+      "cz": "stojedna",
+      "sk": "stojedna",
+      "czph": "rój ét",
+      "skph": "rój ét"
+    },
+    {
+      "id": 44,
+      "th": "สองร้อย",
+      "cz": "dvěstě",
+      "sk": "dvesto",
+      "czph": "sóng rój",
+      "skph": "sóng rój"
+    },
+    {
+      "id": 45,
+      "th": "ประโยคทดสอบ 1 สำหรับ Čísla 0–20",
+      "cz": "Testovací věta 1 pro Čísla 0–20",
+      "sk": "Testovacia veta 1 pre Čísla 0–20",
+      "czph": "pona jók thot sóp 1 sam rap ?ísla 0 ?20",
+      "skph": "pona jók thot sóp 1 sam rap ?ísla 0 ?20"
+    },
+    {
+      "id": 46,
+      "th": "ประโยคทดสอบ 2 สำหรับ Čísla 0–20",
+      "cz": "Testovací věta 2 pro Čísla 0–20",
+      "sk": "Testovacia veta 2 pre Čísla 0–20",
+      "czph": "pona jók thot sóp 2 sam rap ?ísla 0 ?20",
+      "skph": "pona jók thot sóp 2 sam rap ?ísla 0 ?20"
+    },
+    {
+      "id": 47,
+      "th": "ประโยคทดสอบ 3 สำหรับ Čísla 0–20",
+      "cz": "Testovací věta 3 pro Čísla 0–20",
+      "sk": "Testovacia veta 3 pre Čísla 0–20",
+      "czph": "pona jók thot sóp 3 sam rap ?ísla 0 ?20",
+      "skph": "pona jók thot sóp 3 sam rap ?ísla 0 ?20"
+    },
+    {
+      "id": 48,
+      "th": "ประโยคทดสอบ 4 สำหรับ Čísla 0–20",
+      "cz": "Testovací věta 4 pro Čísla 0–20",
+      "sk": "Testovacia veta 4 pre Čísla 0–20",
+      "czph": "pona jók thot sóp 4 sam rap ?ísla 0 ?20",
+      "skph": "pona jók thot sóp 4 sam rap ?ísla 0 ?20"
+    },
+    {
+      "id": 49,
+      "th": "ประโยคทดสอบ 5 สำหรับ Čísla 0–20",
+      "cz": "Testovací věta 5 pro Čísla 0–20",
+      "sk": "Testovacia veta 5 pre Čísla 0–20",
+      "czph": "pona jók thot sóp 5 sam rap ?ísla 0 ?20",
+      "skph": "pona jók thot sóp 5 sam rap ?ísla 0 ?20"
+    }
+  ]
+}

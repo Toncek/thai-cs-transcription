@@ -1,0 +1,320 @@
+{
+  "id": 54,
+  "blockId": 6,
+  "name": "Kancelária",
+  "orderIndex": 53,
+  "words": [
+    {
+      "id": 1908,
+      "th": "ที่ทํางาน",
+      "cz": "kancelář, úřad",
+      "sk": "kancelária, úrad",
+      "czph": "thý tham nán",
+      "skph": "thý tham nán"
+    },
+    {
+      "id": 1909,
+      "th": "โต๊ะ",
+      "cz": "stůl, psací stůl",
+      "sk": "stôl, písací stôl",
+      "czph": "to",
+      "skph": "to"
+    },
+    {
+      "id": 1910,
+      "th": "เก้าอี้",
+      "cz": "židle",
+      "sk": "židle",
+      "czph": "kau í",
+      "skph": "kau í"
+    },
+    {
+      "id": 1911,
+      "th": "ถังผง",
+      "cz": "odpadkový koš",
+      "sk": "odpadkový kôš",
+      "czph": "thangphong",
+      "skph": "thangphong"
+    },
+    {
+      "id": 1912,
+      "th": "โทรศัพ์",
+      "cz": "telefon",
+      "sk": "telefón",
+      "czph": "thórasap",
+      "skph": "thórasap"
+    },
+    {
+      "id": 1913,
+      "th": "ที่ใส่ดินสอ",
+      "cz": "stojan na tužky",
+      "sk": "stojan na ceruzky",
+      "czph": "thý saj dynsó",
+      "skph": "thý saj dynsó"
+    },
+    {
+      "id": 1914,
+      "th": "ลิ้นชัก",
+      "cz": "zásuvka (u stolu)",
+      "sk": "zásuvka (pri stole)",
+      "czph": "linčak",
+      "skph": "linčak"
+    },
+    {
+      "id": 1915,
+      "th": "ตู้ใส่เอกสาร",
+      "cz": "skříň na spisy",
+      "sk": "skriňa na spisy",
+      "czph": "tú saj ekasán",
+      "skph": "tú saj ekasán"
+    },
+    {
+      "id": 1916,
+      "th": "แฟม",
+      "cz": "složka",
+      "sk": "složka",
+      "czph": "fém",
+      "skph": "fém"
+    },
+    {
+      "id": 1917,
+      "th": "แฟมกล่อง",
+      "cz": "pořadač, šanon",
+      "sk": "poradca, šanon",
+      "czph": "fém klóng",
+      "skph": "fém klóng"
+    },
+    {
+      "id": 1918,
+      "th": "เทเล็กซ์",
+      "cz": "telex",
+      "sk": "telex",
+      "czph": "thélek",
+      "skph": "thélek"
+    },
+    {
+      "id": 1919,
+      "th": "เครื่องพิมพ์ดีด",
+      "cz": "psací stroj",
+      "sk": "písací stroj",
+      "czph": "khrúang phym dýt",
+      "skph": "khrúang phym dýt"
+    },
+    {
+      "id": 1920,
+      "th": "พนักงานพิมพ์ดีด",
+      "cz": "písař (-ka)",
+      "sk": "pisár (-ka)",
+      "czph": "phanak ngán phym dýt",
+      "skph": "phanak ngán phym dýt"
+    },
+    {
+      "id": 1921,
+      "th": "เอกสาร",
+      "cz": "doklad, spis, listina",
+      "sk": "dokument, spis, listina",
+      "czph": "ekasán",
+      "skph": "ekasán"
+    },
+    {
+      "id": 1922,
+      "th": "กระดาษโน้ต",
+      "cz": "poznámkový blok",
+      "sk": "poznámkový blok",
+      "czph": "kradát nót",
+      "skph": "kradát nót"
+    },
+    {
+      "id": 1923,
+      "th": "แฟกซ์ / โทรสาร",
+      "cz": "fax",
+      "sk": "fax",
+      "czph": "féks / thórasán",
+      "skph": "féks / thórasán"
+    },
+    {
+      "id": 1924,
+      "th": "เครื่องถ่ายเอกสาน",
+      "cz": "kopírka",
+      "sk": "kopírka",
+      "czph": "khrúang tháj ekasán",
+      "skph": "khrúang tháj ekasán"
+    },
+    {
+      "id": 1925,
+      "th": "เลขานุการ",
+      "cz": "sekretářka",
+      "sk": "sekretárka",
+      "czph": "lékhánukán",
+      "skph": "lékhánukán"
+    },
+    {
+      "id": 1926,
+      "th": "เทปใส",
+      "cz": "lepící páska",
+      "sk": "lepiaca páska",
+      "czph": "thépsaj",
+      "skph": "thépsaj"
+    },
+    {
+      "id": 1927,
+      "th": "หนังยาง",
+      "cz": "gumová páska",
+      "sk": "gumená páska",
+      "czph": "nang jáng",
+      "skph": "nang jáng"
+    },
+    {
+      "id": 1928,
+      "th": "แฟมนามบัตร",
+      "cz": "vizitkář",
+      "sk": "vizitkář",
+      "czph": "fém nám bat",
+      "skph": "fém nám bat"
+    },
+    {
+      "id": 1929,
+      "th": "คลิป /หนีบกระดาษ/",
+      "cz": "sponka (kancelářská)",
+      "sk": "sponka (kancelárska)",
+      "czph": "khlip (nýp kradát)",
+      "skph": "khlip (nýp kradát)"
+    },
+    {
+      "id": 1930,
+      "th": "ที่ย็บกระดาษ",
+      "cz": "sešívačka (kanc.)",
+      "sk": "spájkačka (kancelárska)",
+      "czph": "thý jep kradát",
+      "skph": "thý jep kradát"
+    },
+    {
+      "id": 1931,
+      "th": "หมุด",
+      "cz": "napínáček, připínáček",
+      "sk": "napínáčik, pripevničok",
+      "czph": "mut",
+      "skph": "mut"
+    },
+    {
+      "id": 1932,
+      "th": "ที่จาะกระดาษ",
+      "cz": "děrovačka",
+      "sk": "dierečka",
+      "czph": "thý džá kradát",
+      "skph": "thý džá kradát"
+    },
+    {
+      "id": 1933,
+      "th": "ดินสอ",
+      "cz": "tužka",
+      "sk": "ceruzka",
+      "czph": "dynsó",
+      "skph": "dynsó"
+    },
+    {
+      "id": 1934,
+      "th": "ปากกา",
+      "cz": "pero, propisovačka",
+      "sk": "pero, propisovačka",
+      "czph": "pák ká",
+      "skph": "pák ká"
+    },
+    {
+      "id": 1935,
+      "th": "ที่หลาดินสอ",
+      "cz": "ořezávátko na tužky",
+      "sk": "zostrižovač na ceruzky",
+      "czph": "thý lau dynsó",
+      "skph": "thý lau dynsó"
+    },
+    {
+      "id": 1936,
+      "th": "เครื่องคิดเลข",
+      "cz": "kalkulačka",
+      "sk": "kalkulačka",
+      "czph": "khrúang khyt lék",
+      "skph": "khrúang khyt lék"
+    },
+    {
+      "id": 1937,
+      "th": "ชั้น / หิ้ง หนังสือ",
+      "cz": "knihovna (skříň)",
+      "sk": "knižnica (skriňa)",
+      "czph": "čan / hyng nangsú",
+      "skph": "čan / hyng nangsú"
+    },
+    {
+      "id": 1938,
+      "th": "กระดาษคารบ์ อน",
+      "cz": "kopírák",
+      "sk": "kopírák",
+      "czph": "kradát khábon",
+      "skph": "kradát khábon"
+    },
+    {
+      "id": 1939,
+      "th": "สวิตช์บอร์ดโทรสัพท ์",
+      "cz": "telefonní ústředna",
+      "sk": "telefonní ústředna",
+      "czph": "savit bót thórasap",
+      "skph": "savit bót thórasap"
+    },
+    {
+      "id": 1940,
+      "th": "พนักงานรับโทรสัพท ์",
+      "cz": "operátor, telefonista",
+      "sk": "operátor, telefonista",
+      "czph": "phanak ngán rap thórasap",
+      "skph": "phanak ngán rap thórasap"
+    },
+    {
+      "id": 1941,
+      "th": "พนักงานต้อนรับ",
+      "cz": "recepční úředník",
+      "sk": "recepčný úradník",
+      "czph": "phanak ngán tónrap",
+      "skph": "phanak ngán tónrap"
+    },
+    {
+      "id": 1942,
+      "th": "ประโยคทดสอบ 1 สำหรับ Kancelária",
+      "cz": "Testovací věta 1 pro Kancelária",
+      "sk": "Testovacia veta 1 pre Kancelária",
+      "czph": "pona jók thot sóp 1 sam rap Kancel ária",
+      "skph": "pona jók thot sóp 1 sam rap Kancel ária"
+    },
+    {
+      "id": 1943,
+      "th": "ประโยคทดสอบ 2 สำหรับ Kancelária",
+      "cz": "Testovací věta 2 pro Kancelária",
+      "sk": "Testovacia veta 2 pre Kancelária",
+      "czph": "pona jók thot sóp 2 sam rap Kancel ária",
+      "skph": "pona jók thot sóp 2 sam rap Kancel ária"
+    },
+    {
+      "id": 1944,
+      "th": "ประโยคทดสอบ 3 สำหรับ Kancelária",
+      "cz": "Testovací věta 3 pro Kancelária",
+      "sk": "Testovacia veta 3 pre Kancelária",
+      "czph": "pona jók thot sóp 3 sam rap Kancel ária",
+      "skph": "pona jók thot sóp 3 sam rap Kancel ária"
+    },
+    {
+      "id": 1945,
+      "th": "ประโยคทดสอบ 4 สำหรับ Kancelária",
+      "cz": "Testovací věta 4 pro Kancelária",
+      "sk": "Testovacia veta 4 pre Kancelária",
+      "czph": "pona jók thot sóp 4 sam rap Kancel ária",
+      "skph": "pona jók thot sóp 4 sam rap Kancel ária"
+    },
+    {
+      "id": 1946,
+      "th": "ประโยคทดสอบ 5 สำหรับ Kancelária",
+      "cz": "Testovací věta 5 pro Kancelária",
+      "sk": "Testovacia veta 5 pre Kancelária",
+      "czph": "pona jók thot sóp 5 sam rap Kancel ária",
+      "skph": "pona jók thot sóp 5 sam rap Kancel ária"
+    }
+  ]
+}

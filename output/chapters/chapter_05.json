@@ -1,0 +1,288 @@
+{
+  "id": 5,
+  "blockId": 1,
+  "name": "Čas a dni",
+  "orderIndex": 4,
+  "words": [
+    {
+      "id": 100,
+      "th": "เวลา",
+      "cz": "čas",
+      "sk": "čas",
+      "czph": "velá",
+      "skph": "velá"
+    },
+    {
+      "id": 101,
+      "th": "นาฬิกา",
+      "cz": "hodiny (nky) (…hodin)",
+      "sk": "hodiny (nky) (…hodín)",
+      "czph": "náliká",
+      "skph": "náliká"
+    },
+    {
+      "id": 102,
+      "th": "ชั่วโนง",
+      "cz": "hodina",
+      "sk": "hodina",
+      "czph": "čúa móng",
+      "skph": "čúa móng"
+    },
+    {
+      "id": 103,
+      "th": "นาที",
+      "cz": "minuta",
+      "sk": "minúta",
+      "czph": "náthý",
+      "skph": "náthý"
+    },
+    {
+      "id": 104,
+      "th": "วินาที",
+      "cz": "vteřina",
+      "sk": "sekunda",
+      "czph": "vináthý",
+      "skph": "vináthý"
+    },
+    {
+      "id": 105,
+      "th": "ตีหนฃ่ง",
+      "cz": "jedna hodina",
+      "sk": "jedna hodina",
+      "czph": "tý nung",
+      "skph": "tý nung"
+    },
+    {
+      "id": 106,
+      "th": "ตีสอง",
+      "cz": "dvě hodiny",
+      "sk": "dve hodiny",
+      "czph": "tý sóng",
+      "skph": "tý sóng"
+    },
+    {
+      "id": 107,
+      "th": "ตีสาม",
+      "cz": "tři hodiny",
+      "sk": "tři hodiny",
+      "czph": "tý sám",
+      "skph": "tý sám"
+    },
+    {
+      "id": 108,
+      "th": "ตีสี",
+      "cz": "čtyři hodiny",
+      "sk": "štyri hodiny",
+      "czph": "tý sí",
+      "skph": "tý sí"
+    },
+    {
+      "id": 109,
+      "th": "ตีห้า",
+      "cz": "pět hodin",
+      "sk": "päť hodín",
+      "czph": "tý há",
+      "skph": "tý há"
+    },
+    {
+      "id": 110,
+      "th": "หกโมงเช้า",
+      "cz": "šest hodin",
+      "sk": "šesť hodín",
+      "czph": "hok móng čau",
+      "skph": "hok móng čau"
+    },
+    {
+      "id": 111,
+      "th": "เจ็ดโมงเช้า",
+      "cz": "sedm hodin",
+      "sk": "sedem hodín",
+      "czph": "džet móng čau",
+      "skph": "džet móng čau"
+    },
+    {
+      "id": 112,
+      "th": "แปดโมงเช้า",
+      "cz": "osm hodin",
+      "sk": "osem hodín",
+      "czph": "paét móng čau",
+      "skph": "paét móng čau"
+    },
+    {
+      "id": 113,
+      "th": "เก้าโมงเช้า",
+      "cz": "devět hodin",
+      "sk": "devět hodin",
+      "czph": "kau móng čau",
+      "skph": "kau móng čau"
+    },
+    {
+      "id": 114,
+      "th": "สิบโมงเช้า",
+      "cz": "deset hodin",
+      "sk": "desať hodín",
+      "czph": "sip móng čau",
+      "skph": "sip móng čau"
+    },
+    {
+      "id": 115,
+      "th": "สิบเอ็ดโมงเช้า",
+      "cz": "jedenáct hodin",
+      "sk": "jedenásť hodín",
+      "czph": "sip et móng čau",
+      "skph": "sip et móng čau"
+    },
+    {
+      "id": 116,
+      "th": "เทียง",
+      "cz": "dvanáct hod., poledne",
+      "sk": "dvanásť hod., polednie",
+      "czph": "thýjang",
+      "skph": "thýjang"
+    },
+    {
+      "id": 117,
+      "th": "บ่ายโมง",
+      "cz": "třináct hodin",
+      "sk": "trinásť hodín",
+      "czph": "báj móng",
+      "skph": "báj móng"
+    },
+    {
+      "id": 118,
+      "th": "บ่ายสองโมง",
+      "cz": "čtrnáct hodin",
+      "sk": "štrnásť hodín",
+      "czph": "báj sóng móng",
+      "skph": "báj sóng móng"
+    },
+    {
+      "id": 119,
+      "th": "บ่ายสามโนง",
+      "cz": "patnáct hodin",
+      "sk": "patnáct hodin",
+      "czph": "báj sám móng",
+      "skph": "báj sám móng"
+    },
+    {
+      "id": 120,
+      "th": "ปฏิทิน",
+      "cz": "kalendář",
+      "sk": "kalendár",
+      "czph": "patythyn",
+      "skph": "patythyn"
+    },
+    {
+      "id": 121,
+      "th": "เดือน",
+      "cz": "měsíc",
+      "sk": "mesiac",
+      "czph": "dúan",
+      "skph": "dúan"
+    },
+    {
+      "id": 122,
+      "th": "เดือนมกราคม",
+      "cz": "leden",
+      "sk": "leden",
+      "czph": "dúan makarákhom",
+      "skph": "dúan makarákhom"
+    },
+    {
+      "id": 123,
+      "th": "เดือนกุมภาพันธ์",
+      "cz": "únor",
+      "sk": "február",
+      "czph": "dúan kumpcháphan",
+      "skph": "dúan kumpcháphan"
+    },
+    {
+      "id": 124,
+      "th": "เดือนมีนาคม",
+      "cz": "březen",
+      "sk": "marec",
+      "czph": "dúan mínákhom",
+      "skph": "dúan mínákhom"
+    },
+    {
+      "id": 125,
+      "th": "เดือนเมษายน",
+      "cz": "duben",
+      "sk": "apríl",
+      "czph": "dúan mésájon",
+      "skph": "dúan mésájon"
+    },
+    {
+      "id": 126,
+      "th": "เดือนพฦษภาคม",
+      "cz": "květen",
+      "sk": "máj",
+      "czph": "dúan ph?t phá khom",
+      "skph": "dúan ph?t phá khom"
+    },
+    {
+      "id": 127,
+      "th": "เดือนมิถุนายน",
+      "cz": "červen",
+      "sk": "jún",
+      "czph": "dúan mithunájon",
+      "skph": "dúan mithunájon"
+    },
+    {
+      "id": 128,
+      "th": "เดือนกรกฎาคม",
+      "cz": "červenec",
+      "sk": "červenec",
+      "czph": "dúan karakadákhom",
+      "skph": "dúan karakadákhom"
+    },
+    {
+      "id": 129,
+      "th": "เดือนสิงหาคม",
+      "cz": "srpen",
+      "sk": "august",
+      "czph": "dúan singhákhom",
+      "skph": "dúan singhákhom"
+    },
+    {
+      "id": 130,
+      "th": "ประโยคทดสอบ 1 สำหรับ Čas a dni",
+      "cz": "Testovací věta 1 pro Čas a dni",
+      "sk": "Testovacia veta 1 pre Čas a dni",
+      "czph": "pona jók thot sóp 1 sam rap ?as a dni",
+      "skph": "pona jók thot sóp 1 sam rap ?as a dni"
+    },
+    {
+      "id": 131,
+      "th": "ประโยคทดสอบ 2 สำหรับ Čas a dni",
+      "cz": "Testovací věta 2 pro Čas a dni",
+      "sk": "Testovacia veta 2 pre Čas a dni",
+      "czph": "pona jók thot sóp 2 sam rap ?as a dni",
+      "skph": "pona jók thot sóp 2 sam rap ?as a dni"
+    },
+    {
+      "id": 132,
+      "th": "ประโยคทดสอบ 3 สำหรับ Čas a dni",
+      "cz": "Testovací věta 3 pro Čas a dni",
+      "sk": "Testovacia veta 3 pre Čas a dni",
+      "czph": "pona jók thot sóp 3 sam rap ?as a dni",
+      "skph": "pona jók thot sóp 3 sam rap ?as a dni"
+    },
+    {
+      "id": 133,
+      "th": "ประโยคทดสอบ 4 สำหรับ Čas a dni",
+      "cz": "Testovací věta 4 pro Čas a dni",
+      "sk": "Testovacia veta 4 pre Čas a dni",
+      "czph": "pona jók thot sóp 4 sam rap ?as a dni",
+      "skph": "pona jók thot sóp 4 sam rap ?as a dni"
+    },
+    {
+      "id": 134,
+      "th": "ประโยคทดสอบ 5 สำหรับ Čas a dni",
+      "cz": "Testovací věta 5 pro Čas a dni",
+      "sk": "Testovacia veta 5 pre Čas a dni",
+      "czph": "pona jók thot sóp 5 sam rap ?as a dni",
+      "skph": "pona jók thot sóp 5 sam rap ?as a dni"
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "id": 36,
+  "blockId": 4,
+  "name": "Auto – exteriér a motor",
+  "orderIndex": 35,
+  "words": [
+    {
+      "id": 1269,
+      "th": "รถยนต์",
+      "cz": "auto",
+      "sk": "auto",
+      "czph": "rot jon",
+      "skph": "rot jon"
+    },
+    {
+      "id": 1270,
+      "th": "ปายทะเบียนรถ",
+      "cz": "poznávací značka",
+      "sk": "poznávacia značka",
+      "czph": "páj thabijan rot",
+      "skph": "páj thabijan rot"
+    },
+    {
+      "id": 1271,
+      "th": "ไฟหน้า",
+      "cz": "světla přední",
+      "sk": "světla přední",
+      "czph": "faj ná",
+      "skph": "faj ná"
+    },
+    {
+      "id": 1272,
+      "th": "ไฟเลี้ยว",
+      "cz": "světla směrová",
+      "sk": "smerové svetlá",
+      "czph": "faj líjao",
+      "skph": "faj líjao"
+    },
+    {
+      "id": 1273,
+      "th": "ไฟจอดรถ",
+      "cz": "světla parkovací",
+      "sk": "parkovacie svetlá",
+      "czph": "faj džót rot",
+      "skph": "faj džót rot"
+    },
+    {
+      "id": 1274,
+      "th": "กันชนหน้า",
+      "cz": "nárazník přední",
+      "sk": "predný nárazník",
+      "czph": "kančon ná",
+      "skph": "kančon ná"
+    },
+    {
+      "id": 1275,
+      "th": "ฝากระโปรงหน้า",
+      "cz": "kapota přední",
+      "sk": "predná kapota",
+      "czph": "fá krapróng ná",
+      "skph": "fá krapróng ná"
+    },
+    {
+      "id": 1276,
+      "th": "เสาอากาศ",
+      "cz": "anténa",
+      "sk": "anténa",
+      "czph": "sau ákát",
+      "skph": "sau ákát"
+    },
+    {
+      "id": 1277,
+      "th": "ยางรถยนต์ / ล้อรถ",
+      "cz": "pneumatika / kolo",
+      "sk": "pneumatika / kolo",
+      "czph": "jáng rot jon / ló rot",
+      "skph": "jáng rot jon / ló rot"
+    },
+    {
+      "id": 1278,
+      "th": "ล้อแม็ก",
+      "cz": "disk kola",
+      "sk": "disk kolesa",
+      "czph": "ló mék",
+      "skph": "ló mék"
+    },
+    {
+      "id": 1279,
+      "th": "ไฟเบรค",
+      "cz": "světla brzdová",
+      "sk": "brzdové svetlá",
+      "czph": "faj brék",
+      "skph": "faj brék"
+    },
+    {
+      "id": 1280,
+      "th": "ไฟท้าย",
+      "cz": "světla koncová",
+      "sk": "koncové svetlá",
+      "czph": "faj tháj",
+      "skph": "faj tháj"
+    },
+    {
+      "id": 1281,
+      "th": "ไฟถอยหลัง",
+      "cz": "světla couvací",
+      "sk": "cúvacie svetlá",
+      "czph": "fai thój lang",
+      "skph": "fai thój lang"
+    },
+    {
+      "id": 1282,
+      "th": "ถงั นํ้ามัน",
+      "cz": "nádrž palivová",
+      "sk": "palivová nádrž",
+      "czph": "thang nam man",
+      "skph": "thang nam man"
+    },
+    {
+      "id": 1283,
+      "th": "ที่เก็บของท้ายรถ",
+      "cz": "zavazadlový prostor",
+      "sk": "zavazadlový prostor",
+      "czph": "thý kep khóng tháj rot",
+      "skph": "thý kep khóng tháj rot"
+    },
+    {
+      "id": 1284,
+      "th": "สปอยเลอร์ท้าย",
+      "cz": "spoiler zadní",
+      "sk": "zadný spoiler",
+      "czph": "sapójlé tháj",
+      "skph": "sapójlé tháj"
+    },
+    {
+      "id": 1285,
+      "th": "ท่อไอเสีย",
+      "cz": "výfuk",
+      "sk": "výfuk",
+      "czph": "thó aj sija",
+      "skph": "thó aj sija"
+    },
+    {
+      "id": 1286,
+      "th": "รถสปอร์ต",
+      "cz": "auto sportovní",
+      "sk": "sportové auto",
+      "czph": "rot sapót",
+      "skph": "rot sapót"
+    },
+    {
+      "id": 1287,
+      "th": "รถคูเป",
+      "cz": "auto kupé",
+      "sk": "kupé auto",
+      "czph": "rot khúpé",
+      "skph": "rot khúpé"
+    },
+    {
+      "id": 1288,
+      "th": "รถแวน",
+      "cz": "auto dodávkové, van",
+      "sk": "dodávkové auto, van",
+      "czph": "rot vén",
+      "skph": "rot vén"
+    },
+    {
+      "id": 1289,
+      "th": "รถซีดาน",
+      "cz": "auto sedan",
+      "sk": "auto sedan",
+      "czph": "rot sídán",
+      "skph": "rot sídán"
+    },
+    {
+      "id": 1290,
+      "th": "รถสเตชั่นแวกอน",
+      "cz": "auto kombi, „stejšn“",
+      "sk": "kombi auto, „stejšn“",
+      "czph": "rot satéčan vékon",
+      "skph": "rot satéčan vékon"
+    },
+    {
+      "id": 1291,
+      "th": "รถเก๋ง",
+      "cz": "auto osobní",
+      "sk": "osobné auto",
+      "czph": "rot kéng",
+      "skph": "rot kéng"
+    },
+    {
+      "id": 1292,
+      "th": "รถบรรทุก",
+      "cz": "auto nákladní",
+      "sk": "nákladné auto",
+      "czph": "rot banthuk",
+      "skph": "rot banthuk"
+    },
+    {
+      "id": 1293,
+      "th": "รถแข่ง",
+      "cz": "auto závodní",
+      "sk": "závodné auto",
+      "czph": "rot khéng",
+      "skph": "rot khéng"
+    },
+    {
+      "id": 1294,
+      "th": "รถกระบะ",
+      "cz": "auto pick-up",
+      "sk": "pick-up auto",
+      "czph": "rot kraba",
+      "skph": "rot kraba"
+    },
+    {
+      "id": 1295,
+      "th": "รถยนต์",
+      "cz": "auto",
+      "sk": "auto",
+      "czph": "rot jon",
+      "skph": "rot jon"
+    },
+    {
+      "id": 1296,
+      "th": "เครื่องยนต ์",
+      "cz": "motor",
+      "sk": "motor",
+      "czph": "khrúang jon",
+      "skph": "khrúang jon"
+    },
+    {
+      "id": 1297,
+      "th": "หม้อกรองอากาศ",
+      "cz": "filtr vzduchu",
+      "sk": "filtr vzduchu",
+      "czph": "mók róng ákát",
+      "skph": "mók róng ákát"
+    },
+    {
+      "id": 1298,
+      "th": "จานจ่าย",
+      "cz": "rozdělovač",
+      "sk": "rozdelovač",
+      "czph": "džán džáj",
+      "skph": "džán džáj"
+    },
+    {
+      "id": 1299,
+      "th": "หัวเทียน",
+      "cz": "zapalovací svíčka",
+      "sk": "zapaľovacia sviečka",
+      "czph": "húa thyjan",
+      "skph": "húa thyjan"
+    },
+    {
+      "id": 1300,
+      "th": "แบตเตอรี่",
+      "cz": "baterie",
+      "sk": "batéria",
+      "czph": "béttérý",
+      "skph": "béttérý"
+    },
+    {
+      "id": 1301,
+      "th": "คาร์บูเรเตอร์",
+      "cz": "karburátor",
+      "sk": "karburátor",
+      "czph": "khábúrété",
+      "skph": "khábúrété"
+    },
+    {
+      "id": 1302,
+      "th": "สายพาน",
+      "cz": "řemen (motor)",
+      "sk": "remien (motor)",
+      "czph": "sáj phán",
+      "skph": "sáj phán"
+    },
+    {
+      "id": 1303,
+      "th": "ฝาสูบ",
+      "cz": "hlava válce",
+      "sk": "hlava válce",
+      "czph": "fá súp",
+      "skph": "fá súp"
+    },
+    {
+      "id": 1304,
+      "th": "หม้อนํ้า",
+      "cz": "chladič (auta)",
+      "sk": "chladič (autá)",
+      "czph": "mó nám",
+      "skph": "mó nám"
+    },
+    {
+      "id": 1305,
+      "th": "ฝาหม้อนํ้า",
+      "cz": "víčko chladiče",
+      "sk": "kryt chladiča",
+      "czph": "fá mó nám",
+      "skph": "fá mó nám"
+    },
+    {
+      "id": 1306,
+      "th": "สายวัดนํ้ามันเครื่อง",
+      "cz": "měrka oleje",
+      "sk": "merka oleja",
+      "czph": "sáj vát nám man khrúang",
+      "skph": "sáj vát nám man khrúang"
+    },
+    {
+      "id": 1307,
+      "th": "ประโยคทดสอบ 1 สำหรับ Auto – exteriér a motor",
+      "cz": "Testovací věta 1 pro Auto – exteriér a motor",
+      "sk": "Testovacia veta 1 pre Auto – exteriér a motor",
+      "czph": "pona jók thot sóp 1 sam rap Auto ? exteri ér a motor",
+      "skph": "pona jók thot sóp 1 sam rap Auto ? exteri ér a motor"
+    },
+    {
+      "id": 1308,
+      "th": "ประโยคทดสอบ 2 สำหรับ Auto – exteriér a motor",
+      "cz": "Testovací věta 2 pro Auto – exteriér a motor",
+      "sk": "Testovacia veta 2 pre Auto – exteriér a motor",
+      "czph": "pona jók thot sóp 2 sam rap Auto ? exteri ér a motor",
+      "skph": "pona jók thot sóp 2 sam rap Auto ? exteri ér a motor"
+    },
+    {
+      "id": 1309,
+      "th": "ประโยคทดสอบ 3 สำหรับ Auto – exteriér a motor",
+      "cz": "Testovací věta 3 pro Auto – exteriér a motor",
+      "sk": "Testovacia veta 3 pre Auto – exteriér a motor",
+      "czph": "pona jók thot sóp 3 sam rap Auto ? exteri ér a motor",
+      "skph": "pona jók thot sóp 3 sam rap Auto ? exteri ér a motor"
+    },
+    {
+      "id": 1310,
+      "th": "ประโยคทดสอบ 4 สำหรับ Auto – exteriér a motor",
+      "cz": "Testovací věta 4 pro Auto – exteriér a motor",
+      "sk": "Testovacia veta 4 pre Auto – exteriér a motor",
+      "czph": "pona jók thot sóp 4 sam rap Auto ? exteri ér a motor",
+      "skph": "pona jók thot sóp 4 sam rap Auto ? exteri ér a motor"
+    },
+    {
+      "id": 1311,
+      "th": "ประโยคทดสอบ 5 สำหรับ Auto – exteriér a motor",
+      "cz": "Testovací věta 5 pro Auto – exteriér a motor",
+      "sk": "Testovacia veta 5 pre Auto – exteriér a motor",
+      "czph": "pona jók thot sóp 5 sam rap Auto ? exteri ér a motor",
+      "skph": "pona jók thot sóp 5 sam rap Auto ? exteri ér a motor"
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "id": 67,
+  "blockId": 7,
+  "name": "Koníčky",
+  "orderIndex": 66,
+  "words": [
+    {
+      "id": 2408,
+      "th": "งานอดิเรก",
+      "cz": "hobby, koníčky",
+      "sk": "hobby, koníčky",
+      "czph": "ngán adýrek",
+      "skph": "ngán adýrek"
+    },
+    {
+      "id": 2409,
+      "th": "สะสมแสตมป",
+      "cz": "sbírat známky (pošt.)",
+      "sk": "zbierať známky (pošt.)",
+      "czph": "sasom satém",
+      "skph": "sasom satém"
+    },
+    {
+      "id": 2410,
+      "th": "อ่านหนังสือ",
+      "cz": "číst knihu",
+      "sk": "číst knihu",
+      "czph": "án nangsú",
+      "skph": "án nangsú"
+    },
+    {
+      "id": 2411,
+      "th": "ฟังดนตรี",
+      "cz": "poslouchat hudbu",
+      "sk": "počúvať hudbu",
+      "czph": "fang dontrý",
+      "skph": "fang dontrý"
+    },
+    {
+      "id": 2412,
+      "th": "ดูภาพยนตร์",
+      "cz": "sledovat film (dívat se)",
+      "sk": "sledovať film (pozerať sa)",
+      "czph": "dú pháphajon",
+      "skph": "dú pháphajon"
+    },
+    {
+      "id": 2413,
+      "th": "ทําอาหาร",
+      "cz": "vařit",
+      "sk": "variť",
+      "czph": "tham áhán",
+      "skph": "tham áhán"
+    },
+    {
+      "id": 2414,
+      "th": "เขียนพู่กันจีน",
+      "cz": "psát (kaligraficky)",
+      "sk": "písať (kaligraficky)",
+      "czph": "khýjan phúkan džín",
+      "skph": "khýjan phúkan džín"
+    },
+    {
+      "id": 2415,
+      "th": "จัดดอกไม้",
+      "cz": "aranžovat květiny",
+      "sk": "aranžovať kvety",
+      "czph": "džat dókmáj",
+      "skph": "džat dókmáj"
+    },
+    {
+      "id": 2416,
+      "th": "กีฬาทางนํ้า",
+      "cz": "vodní sporty (dělat)",
+      "sk": "vodní sporty (dělat)",
+      "czph": "kýlá tháng nám",
+      "skph": "kýlá tháng nám"
+    },
+    {
+      "id": 2417,
+      "th": "หมากล้อม",
+      "cz": "hrát go",
+      "sk": "hrať go",
+      "czph": "mák lóm",
+      "skph": "mák lóm"
+    },
+    {
+      "id": 2418,
+      "th": "หมากรุก",
+      "cz": "hrát šachy",
+      "sk": "hrať šachy",
+      "czph": "mák ruk",
+      "skph": "mák ruk"
+    },
+    {
+      "id": 2419,
+      "th": "หมากฮอส",
+      "cz": "hrát dámu",
+      "sk": "hrať dámy",
+      "czph": "mák hót",
+      "skph": "mák hót"
+    },
+    {
+      "id": 2420,
+      "th": "ดํานํ้า",
+      "cz": "potápět se",
+      "sk": "potápať sa",
+      "czph": "dam nám",
+      "skph": "dam nám"
+    },
+    {
+      "id": 2421,
+      "th": "กระดานโต้คลื่น",
+      "cz": "surfovat",
+      "sk": "surfovať",
+      "czph": "kradán tó khlún",
+      "skph": "kradán tó khlún"
+    },
+    {
+      "id": 2422,
+      "th": "สะสมเหรียญ",
+      "cz": "sbírat mince",
+      "sk": "sbírat mince",
+      "czph": "sasom rýjan",
+      "skph": "sasom rýjan"
+    },
+    {
+      "id": 2423,
+      "th": "ดูโทรทัศน์",
+      "cz": "sledovat TV (dívat se)",
+      "sk": "sledovať TV (pozerať sa)",
+      "czph": "dú thórathat",
+      "skph": "dú thórathat"
+    },
+    {
+      "id": 2424,
+      "th": "ตกปลา",
+      "cz": "rybařit",
+      "sk": "rybárčiť",
+      "czph": "tok plá",
+      "skph": "tok plá"
+    },
+    {
+      "id": 2425,
+      "th": "ปลูกต้นไม้",
+      "cz": "zahradničit",
+      "sk": "záhradkárčiť",
+      "czph": "plúk tonmáj",
+      "skph": "plúk tonmáj"
+    },
+    {
+      "id": 2426,
+      "th": "เลี้ยงสัตว์",
+      "cz": "chovat zvířata",
+      "sk": "chovať zvieratá",
+      "czph": "líjang sat",
+      "skph": "líjang sat"
+    },
+    {
+      "id": 2427,
+      "th": "ท่องเที่ยว",
+      "cz": "cestovat",
+      "sk": "cestovať",
+      "czph": "thóng thýjau",
+      "skph": "thóng thýjau"
+    },
+    {
+      "id": 2428,
+      "th": "ถ่ายรูป",
+      "cz": "fotografovat",
+      "sk": "fotografovat",
+      "czph": "tháj rúp",
+      "skph": "tháj rúp"
+    },
+    {
+      "id": 2429,
+      "th": "สะสมของเก่า",
+      "cz": "sbírat starožitnosti",
+      "sk": "zbierať starožitnosti",
+      "czph": "sasom khong kau",
+      "skph": "sasom khong kau"
+    },
+    {
+      "id": 2430,
+      "th": "วาดรูป",
+      "cz": "kreslit",
+      "sk": "kresliť",
+      "czph": "vát rúp",
+      "skph": "vát rúp"
+    },
+    {
+      "id": 2431,
+      "th": "ขี่จักรยาน",
+      "cz": "jezdit na kole",
+      "sk": "jazdiť na bicykli",
+      "czph": "khý džakraján",
+      "skph": "khý džakraján"
+    },
+    {
+      "id": 2432,
+      "th": "ขับรถ",
+      "cz": "řídit auto (jezdit)",
+      "sk": "riadiť auto (jazdiť)",
+      "czph": "khap rot",
+      "skph": "khap rot"
+    },
+    {
+      "id": 2433,
+      "th": "กีฬา",
+      "cz": "sport",
+      "sk": "šport",
+      "czph": "kýlá",
+      "skph": "kýlá"
+    },
+    {
+      "id": 2434,
+      "th": "ประโยคทดสอบ 1 สำหรับ Koníčky",
+      "cz": "Testovací věta 1 pro Koníčky",
+      "sk": "Testovacia veta 1 pre Koníčky",
+      "czph": "pona jók thot sóp 1 sam rap Kon íčky",
+      "skph": "pona jók thot sóp 1 sam rap Kon íčky"
+    },
+    {
+      "id": 2435,
+      "th": "ประโยคทดสอบ 2 สำหรับ Koníčky",
+      "cz": "Testovací věta 2 pro Koníčky",
+      "sk": "Testovacia veta 2 pre Koníčky",
+      "czph": "pona jók thot sóp 2 sam rap Kon íčky",
+      "skph": "pona jók thot sóp 2 sam rap Kon íčky"
+    },
+    {
+      "id": 2436,
+      "th": "ประโยคทดสอบ 3 สำหรับ Koníčky",
+      "cz": "Testovací věta 3 pro Koníčky",
+      "sk": "Testovacia veta 3 pre Koníčky",
+      "czph": "pona jók thot sóp 3 sam rap Kon íčky",
+      "skph": "pona jók thot sóp 3 sam rap Kon íčky"
+    },
+    {
+      "id": 2437,
+      "th": "ประโยคทดสอบ 4 สำหรับ Koníčky",
+      "cz": "Testovací věta 4 pro Koníčky",
+      "sk": "Testovacia veta 4 pre Koníčky",
+      "czph": "pona jók thot sóp 4 sam rap Kon íčky",
+      "skph": "pona jók thot sóp 4 sam rap Kon íčky"
+    },
+    {
+      "id": 2438,
+      "th": "ประโยคทดสอบ 5 สำหรับ Koníčky",
+      "cz": "Testovací věta 5 pro Koníčky",
+      "sk": "Testovacia veta 5 pre Koníčky",
+      "czph": "pona jók thot sóp 5 sam rap Kon íčky",
+      "skph": "pona jók thot sóp 5 sam rap Kon íčky"
+    }
+  ]
+}

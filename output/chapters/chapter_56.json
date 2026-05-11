@@ -1,0 +1,312 @@
+{
+  "id": 56,
+  "blockId": 6,
+  "name": "Banka",
+  "orderIndex": 55,
+  "words": [
+    {
+      "id": 1990,
+      "th": "ธนาคาร",
+      "cz": "banka",
+      "sk": "banka",
+      "czph": "thanákhán",
+      "skph": "thanákhán"
+    },
+    {
+      "id": 1991,
+      "th": "เคาน์เตอร์ / ช่อง",
+      "cz": "přepážka, pult",
+      "sk": "prepážka, pult",
+      "czph": "kháuté, čóng",
+      "skph": "kháuté, čóng"
+    },
+    {
+      "id": 1992,
+      "th": "พนักงานธนาคาร",
+      "cz": "bankovní úředník",
+      "sk": "bankovní úředník",
+      "czph": "phanak ngán thanákhán",
+      "skph": "phanak ngán thanákhán"
+    },
+    {
+      "id": 1993,
+      "th": "สมุดฝากเงิน",
+      "cz": "vkladní knížka",
+      "sk": "vkladová knižka",
+      "czph": "samut fák ngén",
+      "skph": "samut fák ngén"
+    },
+    {
+      "id": 1994,
+      "th": "สมุดบัญชี",
+      "cz": "vkladní knížka",
+      "sk": "vkladová knižka",
+      "czph": "samut bančí",
+      "skph": "samut bančí"
+    },
+    {
+      "id": 1995,
+      "th": "ชื่อบัญชี",
+      "cz": "jméno účtu",
+      "sk": "názov účtu",
+      "czph": "čú bančí",
+      "skph": "čú bančí"
+    },
+    {
+      "id": 1996,
+      "th": "สาขา",
+      "cz": "filiálka, expozitura",
+      "sk": "pobočka, výdaj",
+      "czph": "sákhá",
+      "skph": "sákhá"
+    },
+    {
+      "id": 1997,
+      "th": "เลขที่บัญชี",
+      "cz": "číslo účtu",
+      "sk": "číslo účtu",
+      "czph": "lékthý bančí",
+      "skph": "lékthý bančí"
+    },
+    {
+      "id": 1998,
+      "th": "ที่อยู่",
+      "cz": "adresa",
+      "sk": "adresa",
+      "czph": "thý jú",
+      "skph": "thý jú"
+    },
+    {
+      "id": 1999,
+      "th": "ฝากเงิน",
+      "cz": "vklad (peněz)",
+      "sk": "vklad (peňazí)",
+      "czph": "fák ngén",
+      "skph": "fák ngén"
+    },
+    {
+      "id": 2000,
+      "th": "ถอนเงิน",
+      "cz": "výběr (peněz)",
+      "sk": "výber (peňazí)",
+      "czph": "thón ngén",
+      "skph": "thón ngén"
+    },
+    {
+      "id": 2001,
+      "th": "ยอดคงเหลือในบัญชี",
+      "cz": "zůstatek na účtu",
+      "sk": "zostatok na účte",
+      "czph": "jót khong lúa naj bančí",
+      "skph": "jót khong lúa naj bančí"
+    },
+    {
+      "id": 2002,
+      "th": "บัตรเอทีเอ็ม",
+      "cz": "kreditní karta ATM",
+      "sk": "kreditná karta ATM",
+      "czph": "bat é thý em",
+      "skph": "bat é thý em"
+    },
+    {
+      "id": 2003,
+      "th": "ตู้เอทีเอ็ม",
+      "cz": "bankomat ATM",
+      "sk": "bankomat ATM",
+      "czph": "tú é thý em",
+      "skph": "tú é thý em"
+    },
+    {
+      "id": 2004,
+      "th": "เครื่องเอทีเอ็ม",
+      "cz": "bankomat ATM",
+      "sk": "bankomat ATM",
+      "czph": "khrúang é thý em",
+      "skph": "khrúang é thý em"
+    },
+    {
+      "id": 2005,
+      "th": "บัตรเครดิต",
+      "cz": "kreditní karta",
+      "sk": "kreditná karta",
+      "czph": "bat khrédyt",
+      "skph": "bat khrédyt"
+    },
+    {
+      "id": 2006,
+      "th": "ลายเซ็น",
+      "cz": "podpis",
+      "sk": "podpis",
+      "czph": "láj sen",
+      "skph": "láj sen"
+    },
+    {
+      "id": 2007,
+      "th": "เช็ค",
+      "cz": "šek",
+      "sk": "šek",
+      "czph": "čék",
+      "skph": "čék"
+    },
+    {
+      "id": 2008,
+      "th": "ตู้นิรภัย",
+      "cz": "trezor",
+      "sk": "trezor",
+      "czph": "tú nyraphaj",
+      "skph": "tú nyraphaj"
+    },
+    {
+      "id": 2009,
+      "th": "เงินสด",
+      "cz": "hotovost, peníze",
+      "sk": "hotovosť, peniaze",
+      "czph": "ngén sot",
+      "skph": "ngén sot"
+    },
+    {
+      "id": 2010,
+      "th": "เหรียญ",
+      "cz": "mince",
+      "sk": "mince",
+      "czph": "rýjan",
+      "skph": "rýjan"
+    },
+    {
+      "id": 2011,
+      "th": "ธนบัตร / แบงก์",
+      "cz": "bankovka",
+      "sk": "bankovka",
+      "czph": "thanabat / béng",
+      "skph": "thanabat / béng"
+    },
+    {
+      "id": 2012,
+      "th": "ตั๋วแลกเงิน / ดราฟท์",
+      "cz": "bankovní směnka",
+      "sk": "banková zmenka",
+      "czph": "tualék ngén / dráf",
+      "skph": "tualék ngén / dráf"
+    },
+    {
+      "id": 2013,
+      "th": "กเู้ งิน",
+      "cz": "půjčka, úvěr (peněz)",
+      "sk": "pôžička, úver (peňazí)",
+      "czph": "kú ngén",
+      "skph": "kú ngén"
+    },
+    {
+      "id": 2014,
+      "th": "โอนเงิน",
+      "cz": "převod peněz",
+      "sk": "prevod peňazí",
+      "czph": "ón ngén",
+      "skph": "ón ngén"
+    },
+    {
+      "id": 2015,
+      "th": "ส่งเงิน",
+      "cz": "posílání peněz",
+      "sk": "posielanie peňazí",
+      "czph": "song ngén",
+      "skph": "song ngén"
+    },
+    {
+      "id": 2016,
+      "th": "คืนเงิน",
+      "cz": "splátka",
+      "sk": "splátka",
+      "czph": "khún ngén",
+      "skph": "khún ngén"
+    },
+    {
+      "id": 2017,
+      "th": "แลกเงิน",
+      "cz": "výměna peněz",
+      "sk": "výmena peňazí",
+      "czph": "lék ngén",
+      "skph": "lék ngén"
+    },
+    {
+      "id": 2018,
+      "th": "อัตราแลกเปลี่ยน",
+      "cz": "devizový kurz",
+      "sk": "devízový kurz",
+      "czph": "atrá lék plíjan",
+      "skph": "atrá lék plíjan"
+    },
+    {
+      "id": 2019,
+      "th": "เงินเยน",
+      "cz": "japonský jen",
+      "sk": "japonský jen",
+      "czph": "ngén jen",
+      "skph": "ngén jen"
+    },
+    {
+      "id": 2020,
+      "th": "เงินเหรียญสหรัฐ",
+      "cz": "US dolar",
+      "sk": "US dolár",
+      "czph": "ngén rýjan saharat",
+      "skph": "ngén rýjan saharat"
+    },
+    {
+      "id": 2021,
+      "th": "เงินบาท",
+      "cz": "thajský bát",
+      "sk": "thajský bát",
+      "czph": "ngén bát",
+      "skph": "ngén bát"
+    },
+    {
+      "id": 2022,
+      "th": "ดอกเบี้ย",
+      "cz": "úroková sazba, úrok",
+      "sk": "úroková sadzba, úrok",
+      "czph": "dók bíja",
+      "skph": "dók bíja"
+    },
+    {
+      "id": 2023,
+      "th": "ประโยคทดสอบ 1 สำหรับ Banka",
+      "cz": "Testovací věta 1 pro Banka",
+      "sk": "Testovacia veta 1 pre Banka",
+      "czph": "pona jók thot sóp 1 sam rap Banka",
+      "skph": "pona jók thot sóp 1 sam rap Banka"
+    },
+    {
+      "id": 2024,
+      "th": "ประโยคทดสอบ 2 สำหรับ Banka",
+      "cz": "Testovací věta 2 pro Banka",
+      "sk": "Testovacia veta 2 pre Banka",
+      "czph": "pona jók thot sóp 2 sam rap Banka",
+      "skph": "pona jók thot sóp 2 sam rap Banka"
+    },
+    {
+      "id": 2025,
+      "th": "ประโยคทดสอบ 3 สำหรับ Banka",
+      "cz": "Testovací věta 3 pro Banka",
+      "sk": "Testovacia veta 3 pre Banka",
+      "czph": "pona jók thot sóp 3 sam rap Banka",
+      "skph": "pona jók thot sóp 3 sam rap Banka"
+    },
+    {
+      "id": 2026,
+      "th": "ประโยคทดสอบ 4 สำหรับ Banka",
+      "cz": "Testovací věta 4 pro Banka",
+      "sk": "Testovacia veta 4 pre Banka",
+      "czph": "pona jók thot sóp 4 sam rap Banka",
+      "skph": "pona jók thot sóp 4 sam rap Banka"
+    },
+    {
+      "id": 2027,
+      "th": "ประโยคทดสอบ 5 สำหรับ Banka",
+      "cz": "Testovací věta 5 pro Banka",
+      "sk": "Testovacia veta 5 pre Banka",
+      "czph": "pona jók thot sóp 5 sam rap Banka",
+      "skph": "pona jók thot sóp 5 sam rap Banka"
+    }
+  ]
+}

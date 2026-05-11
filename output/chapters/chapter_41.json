@@ -1,0 +1,184 @@
+{
+  "id": 41,
+  "blockId": 5,
+  "name": "Hlava a zmysly",
+  "orderIndex": 40,
+  "words": [
+    {
+      "id": 1277,
+      "th": "ร่างกายมนุษย์",
+      "cz": "lidské tělo",
+      "sk": "ľudské telo",
+      "czph": "ráng káj manut",
+      "skph": "ráng káj manut"
+    },
+    {
+      "id": 1278,
+      "th": "ใบหน้า",
+      "cz": "obličej",
+      "sk": "tvár",
+      "czph": "baj ná",
+      "skph": "baj ná"
+    },
+    {
+      "id": 1279,
+      "th": "ตา",
+      "cz": "oko",
+      "sk": "oko",
+      "czph": "tá",
+      "skph": "tá"
+    },
+    {
+      "id": 1280,
+      "th": "จอน",
+      "cz": "kotlety (vlasy)",
+      "sk": "kotelky (vlasy)",
+      "czph": "džón",
+      "skph": "džón"
+    },
+    {
+      "id": 1281,
+      "th": "แสกผม",
+      "cz": "pěšinka",
+      "sk": "čelo",
+      "czph": "sék phom",
+      "skph": "sék phom"
+    },
+    {
+      "id": 1282,
+      "th": "หู",
+      "cz": "ucho",
+      "sk": "ucho",
+      "czph": "hú",
+      "skph": "hú"
+    },
+    {
+      "id": 1283,
+      "th": "จมูก",
+      "cz": "nos",
+      "sk": "nos",
+      "czph": "džamúk",
+      "skph": "džamúk"
+    },
+    {
+      "id": 1284,
+      "th": "แก้ม",
+      "cz": "tvář, líc",
+      "sk": "tvár, líca",
+      "czph": "kém",
+      "skph": "kém"
+    },
+    {
+      "id": 1285,
+      "th": "รูจมูก",
+      "cz": "nosní dírka",
+      "sk": "nosní dírka",
+      "czph": "rú džamúk",
+      "skph": "rú džamúk"
+    },
+    {
+      "id": 1286,
+      "th": "ขากรรไกร",
+      "cz": "čelist",
+      "sk": "čelist",
+      "czph": "khá kankraj",
+      "skph": "khá kankraj"
+    },
+    {
+      "id": 1287,
+      "th": "หนวด",
+      "cz": "knír",
+      "sk": "brk",
+      "czph": "nuat",
+      "skph": "nuat"
+    },
+    {
+      "id": 1288,
+      "th": "เครา",
+      "cz": "bradka",
+      "sk": "bradka",
+      "czph": "khrau",
+      "skph": "khrau"
+    },
+    {
+      "id": 1289,
+      "th": "หน้าผาก",
+      "cz": "čelo",
+      "sk": "čelo",
+      "czph": "ná phák",
+      "skph": "ná phák"
+    },
+    {
+      "id": 1290,
+      "th": "ลิ้น",
+      "cz": "jazyk",
+      "sk": "jazyk",
+      "czph": "lin",
+      "skph": "lin"
+    },
+    {
+      "id": 1291,
+      "th": "ฟัน",
+      "cz": "zub, zuby",
+      "sk": "zub, zuby",
+      "czph": "fan",
+      "skph": "fan"
+    },
+    {
+      "id": 1292,
+      "th": "ริมฝฺปาก",
+      "cz": "rty, ret",
+      "sk": "pery, ret",
+      "czph": "rym fí pák",
+      "skph": "rym fí pák"
+    },
+    {
+      "id": 1293,
+      "th": "คิ้ว",
+      "cz": "obočí",
+      "sk": "obočie",
+      "czph": "khýu",
+      "skph": "khýu"
+    },
+    {
+      "id": 1294,
+      "th": "เปลือกตา",
+      "cz": "oční víčko",
+      "sk": "očná viečko",
+      "czph": "plúak tá",
+      "skph": "plúak tá"
+    },
+    {
+      "id": 1295,
+      "th": "ขนตา",
+      "cz": "řasa (oční)",
+      "sk": "řasa (oční)",
+      "czph": "khon tá",
+      "skph": "khon tá"
+    },
+    {
+      "id": 1296,
+      "th": "ม่านตา",
+      "cz": "duhovka (oční)",
+      "sk": "duhovka (očná)",
+      "czph": "mán tá",
+      "skph": "mán tá"
+    },
+    {
+      "id": 1297,
+      "th": "ลูกตาดํา",
+      "cz": "zornice, panenka",
+      "sk": "zornica, panenka",
+      "czph": "lúk tá dam",
+      "skph": "lúk tá dam"
+    },
+    {
+      "id": 1298,
+      "th": "ลูกนัยน์ตา",
+      "cz": "oční bulva",
+      "sk": "očná guľa",
+      "czph": "lúk naj tá",
+      "skph": "lúk naj tá"
+    }
+  ]
+}

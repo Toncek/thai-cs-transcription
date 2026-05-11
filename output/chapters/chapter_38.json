@@ -1,0 +1,336 @@
+{
+  "id": 38,
+  "blockId": 4,
+  "name": "Predložky II a príslovky II",
+  "orderIndex": 37,
+  "words": [
+    {
+      "id": 1183,
+      "th": "ทําด้วย",
+      "cz": "vyrobeno z čeho",
+      "sk": "vyrobeno z čeho",
+      "czph": "tham dúaj",
+      "skph": "tham dúaj"
+    },
+    {
+      "id": 1184,
+      "th": "เพือ",
+      "cz": "aby, proto aby",
+      "sk": "aby, preto aby",
+      "czph": "phúa",
+      "skph": "phúa"
+    },
+    {
+      "id": 1185,
+      "th": "ให",
+      "cz": "aby, proto aby",
+      "sk": "aby, preto aby",
+      "czph": "haj",
+      "skph": "haj"
+    },
+    {
+      "id": 1186,
+      "th": "เพือว่า",
+      "cz": "aby, proto aby",
+      "sk": "aby, preto aby",
+      "czph": "phúa vá",
+      "skph": "phúa vá"
+    },
+    {
+      "id": 1187,
+      "th": "เพือให",
+      "cz": "aby, proto aby",
+      "sk": "aby, preto aby",
+      "czph": "phúa haj",
+      "skph": "phúa haj"
+    },
+    {
+      "id": 1188,
+      "th": "เพราะ",
+      "cz": "proto",
+      "sk": "preto",
+      "czph": "phro",
+      "skph": "phro"
+    },
+    {
+      "id": 1189,
+      "th": "เพราะฉะนั้น",
+      "cz": "proto",
+      "sk": "preto",
+      "czph": "phro ča nan",
+      "skph": "phro ča nan"
+    },
+    {
+      "id": 1190,
+      "th": "เพราะว่า",
+      "cz": "protože",
+      "sk": "pretože",
+      "czph": "phro vá",
+      "skph": "phro vá"
+    },
+    {
+      "id": 1191,
+      "th": "เป่นเพราะ",
+      "cz": "protože",
+      "sk": "pretože",
+      "czph": "pen phro",
+      "skph": "pen phro"
+    },
+    {
+      "id": 1192,
+      "th": "จึง",
+      "cz": "takže, tedy, proto tedy",
+      "sk": "takže, teda, preto teda",
+      "czph": "džung",
+      "skph": "džung"
+    },
+    {
+      "id": 1193,
+      "th": "ดังนั้น",
+      "cz": "takže, tedy, proto tedy",
+      "sk": "takže, teda, preto teda",
+      "czph": "dang nan",
+      "skph": "dang nan"
+    },
+    {
+      "id": 1194,
+      "th": "สําหรับ",
+      "cz": "pro, proč, pro co",
+      "sk": "pro, proč, pro co",
+      "czph": "samrap",
+      "skph": "samrap"
+    },
+    {
+      "id": 1195,
+      "th": "ให",
+      "cz": "pro",
+      "sk": "pre",
+      "czph": "haj",
+      "skph": "haj"
+    },
+    {
+      "id": 1196,
+      "th": "ทั้ง…ทั้ง",
+      "cz": "jak…tak",
+      "sk": "ako…tak",
+      "czph": "thang…thang",
+      "skph": "thang…thang"
+    },
+    {
+      "id": 1197,
+      "th": "แม้ว่า",
+      "cz": "i když, ačkoli",
+      "sk": "aj keď, hoci",
+      "czph": "mé vá",
+      "skph": "mé vá"
+    },
+    {
+      "id": 1198,
+      "th": "ที",
+      "cz": "do (jet do)",
+      "sk": "do (iť do)",
+      "czph": "thý",
+      "skph": "thý"
+    },
+    {
+      "id": 1199,
+      "th": "สู",
+      "cz": "(vítejte) v",
+      "sk": "(vítejte) v",
+      "czph": "sú",
+      "skph": "sú"
+    },
+    {
+      "id": 1200,
+      "th": "ทิศ",
+      "cz": "(směrem) ke",
+      "sk": "(smerom) k",
+      "czph": "thyt",
+      "skph": "thyt"
+    },
+    {
+      "id": 1201,
+      "th": "กวา",
+      "cz": "než (srovnávání)",
+      "sk": "než (porovnávanie)",
+      "czph": "kvá",
+      "skph": "kvá"
+    },
+    {
+      "id": 1202,
+      "th": "ยิ่ง … ยิ่ง",
+      "cz": "čím … tím",
+      "sk": "čím … tým",
+      "czph": "jing … jing",
+      "skph": "jing … jing"
+    },
+    {
+      "id": 1203,
+      "th": "ตรงปลาย",
+      "cz": "na konci",
+      "sk": "na konci",
+      "czph": "trong pláj",
+      "skph": "trong pláj"
+    },
+    {
+      "id": 1204,
+      "th": "ตรงกลาง",
+      "cz": "uprostřed",
+      "sk": "uprostred",
+      "czph": "trong kláng",
+      "skph": "trong kláng"
+    },
+    {
+      "id": 1205,
+      "th": "ต่อจาก",
+      "cz": "vedle (čeho)",
+      "sk": "vedľa (niečo)",
+      "czph": "tó džák",
+      "skph": "tó džák"
+    },
+    {
+      "id": 1206,
+      "th": "เยื้อง",
+      "cz": "přes (napříč)",
+      "sk": "cez (napriac)",
+      "czph": "júang",
+      "skph": "júang"
+    },
+    {
+      "id": 1207,
+      "th": "ฝั้งตรงข้าม",
+      "cz": "naproti (od)",
+      "sk": "naproti (od)",
+      "czph": "fang trong khám",
+      "skph": "fang trong khám"
+    },
+    {
+      "id": 1208,
+      "th": "รอบ",
+      "cz": "kolem, okolo",
+      "sk": "okolo, okolo",
+      "czph": "róp",
+      "skph": "róp"
+    },
+    {
+      "id": 1209,
+      "th": "ใกล้ ๆ",
+      "cz": "blízko, blizoučko",
+      "sk": "blízko, blízkoučko",
+      "czph": "klaj klaj",
+      "skph": "klaj klaj"
+    },
+    {
+      "id": 1210,
+      "th": "ไกล",
+      "cz": "daleko",
+      "sk": "ďalej",
+      "czph": "klaj",
+      "skph": "klaj"
+    },
+    {
+      "id": 1211,
+      "th": "(เมื่อ) ก่อน",
+      "cz": "před (časově)",
+      "sk": "pred (časovo)",
+      "czph": "(múa) kón",
+      "skph": "(múa) kón"
+    },
+    {
+      "id": 1212,
+      "th": "ตอนนี้",
+      "cz": "teď, v tomto okamžiku",
+      "sk": "teraz, v tomto okamihu",
+      "czph": "tón ný",
+      "skph": "tón ný"
+    },
+    {
+      "id": 1213,
+      "th": "เวลานี้",
+      "cz": "nyní, v tuto dobu",
+      "sk": "nyní, v tuto dobu",
+      "czph": "vélá ný",
+      "skph": "vélá ný"
+    },
+    {
+      "id": 1214,
+      "th": "เวลาที",
+      "cz": "v dobu kdy …, až",
+      "sk": "v dobu keď …, až",
+      "czph": "vélá thý",
+      "skph": "vélá thý"
+    },
+    {
+      "id": 1215,
+      "th": "ก่อนถึง",
+      "cz": "dříve",
+      "sk": "skôr",
+      "czph": "kón thúng",
+      "skph": "kón thúng"
+    },
+    {
+      "id": 1216,
+      "th": "เลยไป",
+      "cz": "napřed",
+      "sk": "napred",
+      "czph": "lé paj",
+      "skph": "lé paj"
+    },
+    {
+      "id": 1217,
+      "th": "หลัง (จาก)",
+      "cz": "potom",
+      "sk": "potom",
+      "czph": "lang (džák)",
+      "skph": "lang (džák)"
+    },
+    {
+      "id": 1218,
+      "th": "เสมอ",
+      "cz": "vždy",
+      "sk": "vždy",
+      "czph": "samoé",
+      "skph": "samoé"
+    },
+    {
+      "id": 1219,
+      "th": "บ่อย",
+      "cz": "často",
+      "sk": "často",
+      "czph": "bój",
+      "skph": "bój"
+    },
+    {
+      "id": 1220,
+      "th": "ปกติ",
+      "cz": "obvykle",
+      "sk": "zvyčajne",
+      "czph": "pokaty",
+      "skph": "pokaty"
+    },
+    {
+      "id": 1221,
+      "th": "ประจํา",
+      "cz": "stále (opakovaně)",
+      "sk": "stále (opakovane)",
+      "czph": "pradžam",
+      "skph": "pradžam"
+    },
+    {
+      "id": 1222,
+      "th": "บางครั้ง",
+      "cz": "někdy",
+      "sk": "niekedy",
+      "czph": "báng khrang",
+      "skph": "báng khrang"
+    },
+    {
+      "id": 1223,
+      "th": "ไม่เคย",
+      "cz": "nikdy",
+      "sk": "nikdy",
+      "czph": "maj khoéj",
+      "skph": "maj khoéj"
+    }
+  ]
+}

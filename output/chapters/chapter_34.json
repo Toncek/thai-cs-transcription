@@ -1,0 +1,216 @@
+{
+  "id": 34,
+  "blockId": 4,
+  "name": "Prístav a miery",
+  "orderIndex": 33,
+  "words": [
+    {
+      "id": 1051,
+      "th": "ที่ท่าเรือ",
+      "cz": "v přístavu",
+      "sk": "v prístave",
+      "czph": "thý thá rúa",
+      "skph": "thý thá rúa"
+    },
+    {
+      "id": 1052,
+      "th": "เรือโดยสาร",
+      "cz": "loď osobní",
+      "sk": "osobná loď",
+      "czph": "rúa dój sán",
+      "skph": "rúa dój sán"
+    },
+    {
+      "id": 1053,
+      "th": "เรือข้ามฟาก",
+      "cz": "rychlý člun (ferry)",
+      "sk": "rychlý člun (ferry)",
+      "czph": "rúa khám fák",
+      "skph": "rúa khám fák"
+    },
+    {
+      "id": 1054,
+      "th": "เรือสินค้า",
+      "cz": "loď nákladní",
+      "sk": "nákladná loď",
+      "czph": "rúa sinkhá",
+      "skph": "rúa sinkhá"
+    },
+    {
+      "id": 1055,
+      "th": "เรือจ้าง",
+      "cz": "lodní taxi",
+      "sk": "lodné taxi",
+      "czph": "rúa džáng",
+      "skph": "rúa džáng"
+    },
+    {
+      "id": 1056,
+      "th": "ท่าเรือ",
+      "cz": "přístav",
+      "sk": "prístav",
+      "czph": "thá rúa",
+      "skph": "thá rúa"
+    },
+    {
+      "id": 1057,
+      "th": "ท่าเทียบเรือ",
+      "cz": "molo",
+      "sk": "molo",
+      "czph": "thá thyjap rúa",
+      "skph": "thá thyjap rúa"
+    },
+    {
+      "id": 1058,
+      "th": "สมอเรือ",
+      "cz": "kotva",
+      "sk": "kotva",
+      "czph": "samó rúa",
+      "skph": "samó rúa"
+    },
+    {
+      "id": 1059,
+      "th": "เทียบท่า",
+      "cz": "nástupiště, můstek",
+      "sk": "nástupiště, můstek",
+      "czph": "thyjap thá",
+      "skph": "thyjap thá"
+    },
+    {
+      "id": 1060,
+      "th": "ออกเรือ",
+      "cz": "výstup z lodi",
+      "sk": "výstup z lode",
+      "czph": "ók rúa",
+      "skph": "ók rúa"
+    },
+    {
+      "id": 1061,
+      "th": "แพชูชีพ",
+      "cz": "plovací vesta",
+      "sk": "plávacia vesta",
+      "czph": "phé čúčíp",
+      "skph": "phé čúčíp"
+    },
+    {
+      "id": 1062,
+      "th": "เรือล่ม",
+      "cz": "potápějící se loď",
+      "sk": "potápačská loď",
+      "czph": "rúa lom",
+      "skph": "rúa lom"
+    },
+    {
+      "id": 1063,
+      "th": "กัปตันเรือ",
+      "cz": "kapitán lodi",
+      "sk": "kapitán lode",
+      "czph": "kaptan rúa",
+      "skph": "kaptan rúa"
+    },
+    {
+      "id": 1064,
+      "th": "ลูกเรือ",
+      "cz": "námořník",
+      "sk": "námořník",
+      "czph": "lúk krúa",
+      "skph": "lúk krúa"
+    },
+    {
+      "id": 1065,
+      "th": "ส่วนสัด",
+      "cz": "míry, rozměry",
+      "sk": "miery, rozměry",
+      "czph": "súan sat",
+      "skph": "súan sat"
+    },
+    {
+      "id": 1066,
+      "th": "วัด",
+      "cz": "měřit",
+      "sk": "merať",
+      "czph": "vat",
+      "skph": "vat"
+    },
+    {
+      "id": 1067,
+      "th": "มาตร",
+      "cz": "metr (měřidlo)",
+      "sk": "metr (měřidlo)",
+      "czph": "mát",
+      "skph": "mát"
+    },
+    {
+      "id": 1068,
+      "th": "สายวัด",
+      "cz": "metr (krejčovský)",
+      "sk": "meter (krajčírsky)",
+      "czph": "sáj vat",
+      "skph": "sáj vat"
+    },
+    {
+      "id": 1069,
+      "th": "มิลลิเมตร",
+      "cz": "milimetr",
+      "sk": "milimeter",
+      "czph": "mitlimét",
+      "skph": "mitlimét"
+    },
+    {
+      "id": 1070,
+      "th": "เซนติเมตร",
+      "cz": "centimetr",
+      "sk": "centimeter",
+      "czph": "sén ty mét",
+      "skph": "sén ty mét"
+    },
+    {
+      "id": 1071,
+      "th": "เมตร",
+      "cz": "metr (100 cm)",
+      "sk": "meter (100 cm)",
+      "czph": "mét",
+      "skph": "mét"
+    },
+    {
+      "id": 1072,
+      "th": "วา",
+      "cz": "dva metry (th.míra)",
+      "sk": "dva metry (th.míra)",
+      "czph": "vá",
+      "skph": "vá"
+    },
+    {
+      "id": 1073,
+      "th": "กิโสเมตร",
+      "cz": "kilometr",
+      "sk": "kilometer",
+      "czph": "kyló mét",
+      "skph": "kyló mét"
+    },
+    {
+      "id": 1074,
+      "th": "ตรางเมตร",
+      "cz": "metr čtvereční",
+      "sk": "meter štvorcový",
+      "czph": "tá ráng mét",
+      "skph": "tá ráng mét"
+    },
+    {
+      "id": 1075,
+      "th": "ไร่",
+      "cz": "raj (th.plošná míra)",
+      "sk": "raj (th. plošná miera)",
+      "czph": "raj",
+      "skph": "raj"
+    },
+    {
+      "id": 1076,
+      "th": "มํ้าหนัก",
+      "cz": "váha, hmotnost",
+      "sk": "váha, hmotnosť",
+      "czph": "nám nak",
+      "skph": "nám nak"
+    }
+  ]
+}

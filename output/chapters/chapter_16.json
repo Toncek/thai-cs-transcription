@@ -1,0 +1,168 @@
+{
+  "id": 16,
+  "blockId": 2,
+  "name": "Základné prídavné mená II",
+  "orderIndex": 15,
+  "words": [
+    {
+      "id": 497,
+      "th": "มืด",
+      "cz": "tmavý",
+      "sk": "tmavý",
+      "czph": "mút",
+      "skph": "mút"
+    },
+    {
+      "id": 498,
+      "th": "ไกล",
+      "cz": "daleko",
+      "sk": "ďalej",
+      "czph": "klaj",
+      "skph": "klaj"
+    },
+    {
+      "id": 499,
+      "th": "ใกล้",
+      "cz": "blízko",
+      "sk": "blízko",
+      "czph": "klaj (vyslov klesající tón)",
+      "skph": "klaj (vyslov klesající tón)"
+    },
+    {
+      "id": 500,
+      "th": "น่าสนใจ",
+      "cz": "zajímavý",
+      "sk": "zaujímavý",
+      "czph": "ná sondžaj",
+      "skph": "ná sondžaj"
+    },
+    {
+      "id": 501,
+      "th": "น่าเบื่อ",
+      "cz": "nudný",
+      "sk": "nudný",
+      "czph": "ná búa",
+      "skph": "ná búa"
+    },
+    {
+      "id": 502,
+      "th": "แข็ง",
+      "cz": "tvrdý",
+      "sk": "tvrdý",
+      "czph": "khéng",
+      "skph": "khéng"
+    },
+    {
+      "id": 503,
+      "th": "นิ่ม",
+      "cz": "měkký",
+      "sk": "mäkký",
+      "czph": "nym",
+      "skph": "nym"
+    },
+    {
+      "id": 504,
+      "th": "ดี",
+      "cz": "dobrý",
+      "sk": "dobrý",
+      "czph": "dý",
+      "skph": "dý"
+    },
+    {
+      "id": 505,
+      "th": "ไม่ดี",
+      "cz": "špatný",
+      "sk": "zlý",
+      "czph": "maj dý",
+      "skph": "maj dý"
+    },
+    {
+      "id": 506,
+      "th": "เลว",
+      "cz": "špatný",
+      "sk": "zlý",
+      "czph": "léu",
+      "skph": "léu"
+    },
+    {
+      "id": 507,
+      "th": "ร้าย",
+      "cz": "zlý",
+      "sk": "zlý",
+      "czph": "ráj",
+      "skph": "ráj"
+    },
+    {
+      "id": 508,
+      "th": "แคบ",
+      "cz": "úzký",
+      "sk": "úzký",
+      "czph": "khép",
+      "skph": "khép"
+    },
+    {
+      "id": 509,
+      "th": "กว้าง",
+      "cz": "široký",
+      "sk": "široký",
+      "czph": "kváng",
+      "skph": "kváng"
+    },
+    {
+      "id": 510,
+      "th": "อ้วน",
+      "cz": "tlustý",
+      "sk": "tučný",
+      "czph": "uan",
+      "skph": "uan"
+    },
+    {
+      "id": 511,
+      "th": "ผอม",
+      "cz": "hubený",
+      "sk": "štíhly",
+      "czph": "phóm",
+      "skph": "phóm"
+    },
+    {
+      "id": 512,
+      "th": "หนัก",
+      "cz": "těžký (váhou)",
+      "sk": "ťažký (váhou)",
+      "czph": "nak",
+      "skph": "nak"
+    },
+    {
+      "id": 513,
+      "th": "เบา",
+      "cz": "lehký (váhou)",
+      "sk": "ľahký (váhou)",
+      "czph": "bao",
+      "skph": "bao"
+    },
+    {
+      "id": 514,
+      "th": "สนุก",
+      "cz": "zábavný, příjemný",
+      "sk": "zábavný, příjemný",
+      "czph": "sanuk",
+      "skph": "sanuk"
+    },
+    {
+      "id": 515,
+      "th": "หลวม",
+      "cz": "volný",
+      "sk": "voľný",
+      "czph": "luam",
+      "skph": "luam"
+    },
+    {
+      "id": 516,
+      "th": "คับ",
+      "cz": "těsný",
+      "sk": "tesný",
+      "czph": "khap",
+      "skph": "khap"
+    }
+  ]
+}

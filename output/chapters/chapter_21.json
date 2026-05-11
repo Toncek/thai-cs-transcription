@@ -1,0 +1,368 @@
+{
+  "id": 21,
+  "blockId": 3,
+  "name": "Ovocie",
+  "orderIndex": 20,
+  "words": [
+    {
+      "id": 627,
+      "th": "ผลไม้",
+      "cz": "ovoce",
+      "sk": "ovocie",
+      "czph": "phonlamáj",
+      "skph": "phonlamáj"
+    },
+    {
+      "id": 628,
+      "th": "แอปเปู๊ล",
+      "cz": "jablko",
+      "sk": "jablko",
+      "czph": "éppen",
+      "skph": "éppen"
+    },
+    {
+      "id": 629,
+      "th": "แตงโม",
+      "cz": "meloun",
+      "sk": "meloun",
+      "czph": "téngmó",
+      "skph": "téngmó"
+    },
+    {
+      "id": 630,
+      "th": "สาลื่",
+      "cz": "hruška",
+      "sk": "hruška",
+      "czph": "sálí",
+      "skph": "sálí"
+    },
+    {
+      "id": 631,
+      "th": "ส้ม",
+      "cz": "pomeranč",
+      "sk": "pomaranč",
+      "czph": "som",
+      "skph": "som"
+    },
+    {
+      "id": 632,
+      "th": "ลูกท้อ",
+      "cz": "broskev",
+      "sk": "broskyňa",
+      "czph": "lúkthó",
+      "skph": "lúkthó"
+    },
+    {
+      "id": 633,
+      "th": "เมล็ด",
+      "cz": "pecka ovoce",
+      "sk": "jadrovina ovocia",
+      "czph": "malet",
+      "skph": "malet"
+    },
+    {
+      "id": 634,
+      "th": "องุ่น",
+      "cz": "víno (hroznové)",
+      "sk": "víno (hroznové)",
+      "czph": "angun",
+      "skph": "angun"
+    },
+    {
+      "id": 635,
+      "th": "กล้วยหอม",
+      "cz": "banán",
+      "sk": "banán",
+      "czph": "kluaj hóm",
+      "skph": "kluaj hóm"
+    },
+    {
+      "id": 636,
+      "th": "สับปะรด",
+      "cz": "ananas",
+      "sk": "ananas",
+      "czph": "sapparot",
+      "skph": "sapparot"
+    },
+    {
+      "id": 637,
+      "th": "ลูกบ๊วย",
+      "cz": "švestka",
+      "sk": "slivka",
+      "czph": "lúk buaj",
+      "skph": "lúk buaj"
+    },
+    {
+      "id": 638,
+      "th": "มะเดื่อ",
+      "cz": "fík",
+      "sk": "fig",
+      "czph": "madúa",
+      "skph": "madúa"
+    },
+    {
+      "id": 639,
+      "th": "ทับทิม",
+      "cz": "granátové jablko",
+      "sk": "granátové jablko",
+      "czph": "thapthym",
+      "skph": "thapthym"
+    },
+    {
+      "id": 640,
+      "th": "แอบปริคอต",
+      "cz": "meruňka",
+      "sk": "marhuľa",
+      "czph": "épprykhot",
+      "skph": "épprykhot"
+    },
+    {
+      "id": 641,
+      "th": "พลับ",
+      "cz": "persimmon",
+      "sk": "persimmon",
+      "czph": "phlap",
+      "skph": "phlap"
+    },
+    {
+      "id": 642,
+      "th": "แคนตาลูบ",
+      "cz": "meloun (žlutý)",
+      "sk": "melón (žltý)",
+      "czph": "khéntálúp",
+      "skph": "khéntálúp"
+    },
+    {
+      "id": 643,
+      "th": "เลมอน",
+      "cz": "citrón",
+      "sk": "citrón",
+      "czph": "lémon",
+      "skph": "lémon"
+    },
+    {
+      "id": 644,
+      "th": "มะนาว",
+      "cz": "limeta (citrus)",
+      "sk": "limetka (citrus)",
+      "czph": "manáo",
+      "skph": "manáo"
+    },
+    {
+      "id": 645,
+      "th": "เชอรี่",
+      "cz": "třešeň",
+      "sk": "čerešňa",
+      "czph": "čérý",
+      "skph": "čérý"
+    },
+    {
+      "id": 646,
+      "th": "สตรอเบอรี่",
+      "cz": "jahoda",
+      "sk": "jahoda",
+      "czph": "satróbérý",
+      "skph": "satróbérý"
+    },
+    {
+      "id": 647,
+      "th": "มะพร้าว",
+      "cz": "kokosový ořech",
+      "sk": "kokosový ořech",
+      "czph": "maphráu",
+      "skph": "maphráu"
+    },
+    {
+      "id": 648,
+      "th": "เกรฟฟรุต",
+      "cz": "grapefruit",
+      "sk": "grapefruit",
+      "czph": "krépfrut",
+      "skph": "krépfrut"
+    },
+    {
+      "id": 649,
+      "th": "ส้มโอ",
+      "cz": "pomelo",
+      "sk": "pomelo",
+      "czph": "som ó",
+      "skph": "som ó"
+    },
+    {
+      "id": 650,
+      "th": "อะโวคาโด",
+      "cz": "avokádo",
+      "sk": "avokádo",
+      "czph": "avókhádó",
+      "skph": "avókhádó"
+    },
+    {
+      "id": 651,
+      "th": "มะละกอ",
+      "cz": "papája",
+      "sk": "papája",
+      "czph": "malakó",
+      "skph": "malakó"
+    },
+    {
+      "id": 652,
+      "th": "ทุเรียน",
+      "cz": "durian",
+      "sk": "durian",
+      "czph": "thuryjan",
+      "skph": "thuryjan"
+    },
+    {
+      "id": 653,
+      "th": "มังคุด",
+      "cz": "mangosten",
+      "sk": "mangosten",
+      "czph": "mangkhut",
+      "skph": "mangkhut"
+    },
+    {
+      "id": 654,
+      "th": "เงาะ",
+      "cz": "rambutan",
+      "sk": "rambutan",
+      "czph": "ngo",
+      "skph": "ngo"
+    },
+    {
+      "id": 655,
+      "th": "ลําไย",
+      "cz": "longan",
+      "sk": "longan",
+      "czph": "lamjaj",
+      "skph": "lamjaj"
+    },
+    {
+      "id": 656,
+      "th": "ลางสาด",
+      "cz": "lansat",
+      "sk": "lansat",
+      "czph": "lángsát",
+      "skph": "lángsát"
+    },
+    {
+      "id": 657,
+      "th": "ลิ้นจี่",
+      "cz": "linčí",
+      "sk": "linčí",
+      "czph": "lindží",
+      "skph": "lindží"
+    },
+    {
+      "id": 658,
+      "th": "ละมุด",
+      "cz": "sapodilla",
+      "sk": "sapodilla",
+      "czph": "lamut",
+      "skph": "lamut"
+    },
+    {
+      "id": 659,
+      "th": "น้อยหน่า",
+      "cz": "custard apple",
+      "sk": "custard apple",
+      "czph": "nójná",
+      "skph": "nójná"
+    },
+    {
+      "id": 660,
+      "th": "ชมพู่",
+      "cz": "rose apple",
+      "sk": "rose apple",
+      "czph": "čompú",
+      "skph": "čompú"
+    },
+    {
+      "id": 661,
+      "th": "ขนุน",
+      "cz": "jack fruit",
+      "sk": "jack fruit",
+      "czph": "khanun",
+      "skph": "khanun"
+    },
+    {
+      "id": 662,
+      "th": "ลูกบัว",
+      "cz": "lotosové semeno",
+      "sk": "lotusové semeno",
+      "czph": "lúk bua",
+      "skph": "lúk bua"
+    },
+    {
+      "id": 663,
+      "th": "มะม่วง",
+      "cz": "mango",
+      "sk": "mango",
+      "czph": "mamuang",
+      "skph": "mamuang"
+    },
+    {
+      "id": 664,
+      "th": "ลูกตาล",
+      "cz": "palmyra",
+      "sk": "palmyra",
+      "czph": "lúk tán",
+      "skph": "lúk tán"
+    },
+    {
+      "id": 665,
+      "th": "สาเก",
+      "cz": "chlebovník",
+      "sk": "chlebovník",
+      "czph": "sáké",
+      "skph": "sáké"
+    },
+    {
+      "id": 666,
+      "th": "มะยม",
+      "cz": "star gooseberry",
+      "sk": "star gooseberry",
+      "czph": "majom",
+      "skph": "majom"
+    },
+    {
+      "id": 667,
+      "th": "เสาวรส",
+      "cz": "passion fruit",
+      "sk": "passion fruit",
+      "czph": "sauvarot",
+      "skph": "sauvarot"
+    },
+    {
+      "id": 668,
+      "th": "กีวี",
+      "cz": "kiwi",
+      "sk": "kiwi",
+      "czph": "kýví",
+      "skph": "kýví"
+    },
+    {
+      "id": 669,
+      "th": "ก้าน",
+      "cz": "stopka",
+      "sk": "stopka",
+      "czph": "kán",
+      "skph": "kán"
+    },
+    {
+      "id": 670,
+      "th": "เมล็ด",
+      "cz": "semeno (ovoce)",
+      "sk": "semeno (ovocie)",
+      "czph": "malet",
+      "skph": "malet"
+    },
+    {
+      "id": 671,
+      "th": "เปลือก",
+      "cz": "kůra (ovoce)",
+      "sk": "kůra (ovoce)",
+      "czph": "plúak",
+      "skph": "plúak"
+    }
+  ]
+}

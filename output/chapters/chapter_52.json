@@ -1,0 +1,176 @@
+{
+  "id": 52,
+  "blockId": 6,
+  "name": "Povolania II",
+  "orderIndex": 51,
+  "words": [
+    {
+      "id": 1611,
+      "th": "ผู้สื่อข่าว",
+      "cz": "novinář",
+      "sk": "novinár",
+      "czph": "phú sú kháu",
+      "skph": "phú sú kháu"
+    },
+    {
+      "id": 1612,
+      "th": "คนส่งหนังสื่อพิมพ ์",
+      "cz": "doručovatel novin",
+      "sk": "doručovateľ novín",
+      "czph": "khon song nangsú phym",
+      "skph": "khon song nangsú phym"
+    },
+    {
+      "id": 1613,
+      "th": "แอรํโฮสเตส",
+      "cz": "letuška",
+      "sk": "letuška",
+      "czph": "éhóstét",
+      "skph": "éhóstét"
+    },
+    {
+      "id": 1614,
+      "th": "นักบิน",
+      "cz": "pilot",
+      "sk": "pilot",
+      "czph": "nak bin",
+      "skph": "nak bin"
+    },
+    {
+      "id": 1615,
+      "th": "นักธุรกิจ",
+      "cz": "obchodník",
+      "sk": "obchodník",
+      "czph": "nak thurákyt",
+      "skph": "nak thurákyt"
+    },
+    {
+      "id": 1616,
+      "th": "นักประพันธ์",
+      "cz": "spisovatel",
+      "sk": "spisovateľ",
+      "czph": "nak praphan",
+      "skph": "nak praphan"
+    },
+    {
+      "id": 1617,
+      "th": "ทหาร",
+      "cz": "voják",
+      "sk": "voják",
+      "czph": "thahán",
+      "skph": "thahán"
+    },
+    {
+      "id": 1618,
+      "th": "ตํารวจ",
+      "cz": "policista",
+      "sk": "policajt",
+      "czph": "tamruat",
+      "skph": "tamruat"
+    },
+    {
+      "id": 1619,
+      "th": "ผู้พิพากษา",
+      "cz": "soudce",
+      "sk": "súdca",
+      "czph": "phúphypháksá",
+      "skph": "phúphypháksá"
+    },
+    {
+      "id": 1620,
+      "th": "ทนาย",
+      "cz": "advokát",
+      "sk": "advokát",
+      "czph": "thanáj",
+      "skph": "thanáj"
+    },
+    {
+      "id": 1621,
+      "th": "หมอ/ แพทย์",
+      "cz": "doktor, lékař",
+      "sk": "doktor, lekár",
+      "czph": "mó, phét",
+      "skph": "mó, phét"
+    },
+    {
+      "id": 1622,
+      "th": "นางพยาบาล",
+      "cz": "ošetřovatelka, sestra",
+      "sk": "opatrovateľka, sestra",
+      "czph": "náng phajábán",
+      "skph": "náng phajábán"
+    },
+    {
+      "id": 1623,
+      "th": "คนขับรถ",
+      "cz": "řidič",
+      "sk": "řidič",
+      "czph": "khon khap rot",
+      "skph": "khon khap rot"
+    },
+    {
+      "id": 1624,
+      "th": "หมอฟัน/ ทันตแพทย์",
+      "cz": "zubař, dentista",
+      "sk": "zubár, dentista",
+      "czph": "mó fan, than taphét",
+      "skph": "mó fan, than taphét"
+    },
+    {
+      "id": 1625,
+      "th": "เลขานุการ",
+      "cz": "sekretářka",
+      "sk": "sekretárka",
+      "czph": "lékhánukán",
+      "skph": "lékhánukán"
+    },
+    {
+      "id": 1626,
+      "th": "ครู",
+      "cz": "učitel",
+      "sk": "učiteľ",
+      "czph": "khrú",
+      "skph": "khrú"
+    },
+    {
+      "id": 1627,
+      "th": "นักเรียน",
+      "cz": "žák",
+      "sk": "žiak",
+      "czph": "nak rýjan",
+      "skph": "nak rýjan"
+    },
+    {
+      "id": 1628,
+      "th": "นักศึกษา",
+      "cz": "student",
+      "sk": "študent",
+      "czph": "nak suksá",
+      "skph": "nak suksá"
+    },
+    {
+      "id": 1629,
+      "th": "พ่อค้า/ แม่ค้า",
+      "cz": "obchodník (-nice)",
+      "sk": "obchodník (-nice)",
+      "czph": "phó khá, mé khá",
+      "skph": "phó khá, mé khá"
+    },
+    {
+      "id": 1630,
+      "th": "ชาวประมง",
+      "cz": "rybář",
+      "sk": "rybár",
+      "czph": "čáu pramong",
+      "skph": "čáu pramong"
+    },
+    {
+      "id": 1631,
+      "th": "เกษตรกร",
+      "cz": "farmář",
+      "sk": "farmár",
+      "czph": "kasét takon",
+      "skph": "kasét takon"
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "id": 13,
+  "blockId": 2,
+  "name": "Kuchyňa",
+  "orderIndex": 12,
+  "words": [
+    {
+      "id": 340,
+      "th": "ห้องครัว",
+      "cz": "kuchyně",
+      "sk": "kuchyň",
+      "czph": "hóng khrúa",
+      "skph": "hóng khrúa"
+    },
+    {
+      "id": 341,
+      "th": "เตา",
+      "cz": "sporák",
+      "sk": "sporák",
+      "czph": "tau",
+      "skph": "tau"
+    },
+    {
+      "id": 342,
+      "th": "เตาอบ",
+      "cz": "trouba (u kamen)",
+      "sk": "trouba (u kamen)",
+      "czph": "tau op",
+      "skph": "tau op"
+    },
+    {
+      "id": 343,
+      "th": "เตาปู๊ง",
+      "cz": "gril (u kamen)",
+      "sk": "gril (pri kameni)",
+      "czph": "tau ping",
+      "skph": "tau ping"
+    },
+    {
+      "id": 344,
+      "th": "ถังขยะ",
+      "cz": "odpadkový koš",
+      "sk": "odpadkový kôš",
+      "czph": "thang khaja",
+      "skph": "thang khaja"
+    },
+    {
+      "id": 345,
+      "th": "หัวแก๊ส",
+      "cz": "hořák (u sporáku)",
+      "sk": "horák (pri sporáku)",
+      "czph": "húa két",
+      "skph": "húa két"
+    },
+    {
+      "id": 346,
+      "th": "กาต้มนํ้า",
+      "cz": "konvice",
+      "sk": "konvice",
+      "czph": "ká tom nám",
+      "skph": "ká tom nám"
+    },
+    {
+      "id": 347,
+      "th": "กระทะ",
+      "cz": "pánev na pečení",
+      "sk": "panvica na pečenie",
+      "czph": "kratha",
+      "skph": "kratha"
+    },
+    {
+      "id": 348,
+      "th": "เตาไมโครเวฟ",
+      "cz": "mikrovlnná trouba",
+      "sk": "mikrovlnná trouba",
+      "czph": "tau majkhró vép",
+      "skph": "tau majkhró vép"
+    },
+    {
+      "id": 349,
+      "th": "ครก",
+      "cz": "moždíř",
+      "sk": "mlynček",
+      "czph": "khrok",
+      "skph": "khrok"
+    },
+    {
+      "id": 350,
+      "th": "สาก",
+      "cz": "dřevěný tlouk",
+      "sk": "drevený tlouč",
+      "czph": "sák",
+      "skph": "sák"
+    },
+    {
+      "id": 351,
+      "th": "หม้อหุงข้าวไฟฟา",
+      "cz": "el. hrnec na rýži",
+      "sk": "el. hrniec na ryžu",
+      "czph": "mó hung kháu fajfá",
+      "skph": "mó hung kháu fajfá"
+    },
+    {
+      "id": 352,
+      "th": "เขียง",
+      "cz": "prkénko na krájení",
+      "sk": "doska na krájanie",
+      "czph": "khyjang",
+      "skph": "khyjang"
+    },
+    {
+      "id": 353,
+      "th": "นํ้าส้มสายช ู",
+      "cz": "ocet",
+      "sk": "ocot",
+      "czph": "nám som sájčú",
+      "skph": "nám som sájčú"
+    },
+    {
+      "id": 354,
+      "th": "มํ้าปลา",
+      "cz": "rybí omáčka",
+      "sk": "rybí omáčka",
+      "czph": "nám plá",
+      "skph": "nám plá"
+    },
+    {
+      "id": 355,
+      "th": "ซีอวิ๊ ญี่ปุ็น",
+      "cz": "sojová omáčka",
+      "sk": "sójová omáčka",
+      "czph": "sí íju jípun",
+      "skph": "sí íju jípun"
+    },
+    {
+      "id": 356,
+      "th": "ซ้อส",
+      "cz": "omáčka (obecně)",
+      "sk": "omáčka (všeobecne)",
+      "czph": "sót",
+      "skph": "sót"
+    },
+    {
+      "id": 357,
+      "th": "มีด",
+      "cz": "nůž",
+      "sk": "nôž",
+      "czph": "mít",
+      "skph": "mít"
+    },
+    {
+      "id": 358,
+      "th": "เตาปู๊งขนมปัง",
+      "cz": "toustovač",
+      "sk": "toastovač",
+      "czph": "tau ping khanom pang",
+      "skph": "tau ping khanom pang"
+    },
+    {
+      "id": 359,
+      "th": "ชั้นวางของ",
+      "cz": "police",
+      "sk": "polica",
+      "czph": "čán váng khóng",
+      "skph": "čán váng khóng"
+    },
+    {
+      "id": 360,
+      "th": "ช้อน",
+      "cz": "lžíce",
+      "sk": "lžíce",
+      "czph": "čón",
+      "skph": "čón"
+    },
+    {
+      "id": 361,
+      "th": "ส้อม",
+      "cz": "vidlička",
+      "sk": "vidlička",
+      "czph": "sóm",
+      "skph": "sóm"
+    },
+    {
+      "id": 362,
+      "th": "จาน",
+      "cz": "talíř",
+      "sk": "tanier",
+      "czph": "džán",
+      "skph": "džán"
+    },
+    {
+      "id": 363,
+      "th": "ชาม",
+      "cz": "miska (jídelní)",
+      "sk": "miska (jedálenská)",
+      "czph": "čám",
+      "skph": "čám"
+    },
+    {
+      "id": 364,
+      "th": "อ่างล้าง",
+      "cz": "umyvadlo (na nádobí)",
+      "sk": "umyvadlo (na riad)",
+      "czph": "áng láng",
+      "skph": "áng láng"
+    },
+    {
+      "id": 365,
+      "th": "ตู้ใส่ถ้วยชาม",
+      "cz": "skříňka na nádobí",
+      "sk": "skriňka na riad",
+      "czph": "tú saj thuaj čám",
+      "skph": "tú saj thuaj čám"
+    },
+    {
+      "id": 366,
+      "th": "เครื่องล้างจาน",
+      "cz": "myčka na nádobí",
+      "sk": "myčka riadu",
+      "czph": "khrúang láng džán",
+      "skph": "khrúang láng džán"
+    },
+    {
+      "id": 367,
+      "th": "หม้อ",
+      "cz": "hrnec",
+      "sk": "hrniec",
+      "czph": "mó",
+      "skph": "mó"
+    },
+    {
+      "id": 368,
+      "th": "กระปอง",
+      "cz": "plechovka",
+      "sk": "plechovka",
+      "czph": "krapóng",
+      "skph": "krapóng"
+    },
+    {
+      "id": 369,
+      "th": "ที่เปูดขวด",
+      "cz": "otvírák (na lahve)",
+      "sk": "otvárač (na fľaše)",
+      "czph": "thý pét khuat",
+      "skph": "thý pét khuat"
+    },
+    {
+      "id": 370,
+      "th": "ตู้เย็น",
+      "cz": "lednička",
+      "sk": "chladnička",
+      "czph": "tú jen",
+      "skph": "tú jen"
+    },
+    {
+      "id": 371,
+      "th": "โต๊ะ",
+      "cz": "stůl",
+      "sk": "stôl",
+      "czph": "to",
+      "skph": "to"
+    },
+    {
+      "id": 372,
+      "th": "เก้าอี้",
+      "cz": "židle",
+      "sk": "židle",
+      "czph": "kau í",
+      "skph": "kau í"
+    },
+    {
+      "id": 373,
+      "th": "หม้อกาแฟ",
+      "cz": "kávovar",
+      "sk": "kávovar",
+      "czph": "mó káfé",
+      "skph": "mó káfé"
+    },
+    {
+      "id": 374,
+      "th": "ผ้าเช็ดมือ",
+      "cz": "utěrka, ubrousek",
+      "sk": "utierka, obrúsky",
+      "czph": "phá čet mú",
+      "skph": "phá čet mú"
+    },
+    {
+      "id": 375,
+      "th": "ที่ใส่ผ้าเช็ดมือ",
+      "cz": "zásobník na ubrousky",
+      "sk": "zásobník na obrúsky",
+      "czph": "thý saj phá čet mú",
+      "skph": "thý saj phá čet mú"
+    },
+    {
+      "id": 376,
+      "th": "ผลไม้",
+      "cz": "ovoce",
+      "sk": "ovocie",
+      "czph": "phonlamáj",
+      "skph": "phonlamáj"
+    },
+    {
+      "id": 377,
+      "th": "ตะกร้าใส่ผลไม้",
+      "cz": "košíček na ovoce",
+      "sk": "košík na ovocie",
+      "czph": "takrá saj phonlamáj",
+      "skph": "takrá saj phonlamáj"
+    },
+    {
+      "id": 378,
+      "th": "ถ้วย",
+      "cz": "šálek",
+      "sk": "šálek",
+      "czph": "thuaj",
+      "skph": "thuaj"
+    },
+    {
+      "id": 379,
+      "th": "เคาน์ตอร์ทําอาหาร",
+      "cz": "pult, pracovní stůl",
+      "sk": "pult, pracovný stôl",
+      "czph": "khau té tham áhán",
+      "skph": "khau té tham áhán"
+    },
+    {
+      "id": 380,
+      "th": "ที่เปูดกระปอง",
+      "cz": "otvírák na konzervy",
+      "sk": "otvárač na konzervy",
+      "czph": "thý pét krapong",
+      "skph": "thý pét krapong"
+    },
+    {
+      "id": 381,
+      "th": "ที่ควํ่าจาน",
+      "cz": "stojan na talíře",
+      "sk": "stojan na taniere",
+      "czph": "thý khvam džán",
+      "skph": "thý khvam džán"
+    },
+    {
+      "id": 382,
+      "th": "แก้ว",
+      "cz": "sklenice",
+      "sk": "sklenenka",
+      "czph": "kaéu",
+      "skph": "kaéu"
+    },
+    {
+      "id": 383,
+      "th": "เหยือก",
+      "cz": "džbán",
+      "sk": "džbán",
+      "czph": "júak",
+      "skph": "júak"
+    },
+    {
+      "id": 384,
+      "th": "โถนํ้าตาล",
+      "cz": "sklenice na cukr",
+      "sk": "sklenice na cukr",
+      "czph": "thó námtán",
+      "skph": "thó námtán"
+    },
+    {
+      "id": 385,
+      "th": "ขวดเกลือ",
+      "cz": "slánka",
+      "sk": "soľnička",
+      "czph": "khúat klúa",
+      "skph": "khúat klúa"
+    },
+    {
+      "id": 386,
+      "th": "ขวดพริกไทย",
+      "cz": "pepřenka",
+      "sk": "korenička",
+      "czph": "khúat phryk thaj",
+      "skph": "khúat phryk thaj"
+    }
+  ]
+}

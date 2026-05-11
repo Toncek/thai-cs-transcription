@@ -1,0 +1,304 @@
+{
+  "id": 42,
+  "blockId": 5,
+  "name": "Ruka, noha, orgány",
+  "orderIndex": 41,
+  "words": [
+    {
+      "id": 1299,
+      "th": "ร่างกายมนุษย์",
+      "cz": "lidské tělo",
+      "sk": "ľudské telo",
+      "czph": "ráng káj manut",
+      "skph": "ráng káj manut"
+    },
+    {
+      "id": 1300,
+      "th": "มือ, เ ทา",
+      "cz": "ruka, chodidlo",
+      "sk": "ruka, chodidlo",
+      "czph": "mú, tháu",
+      "skph": "mú, tháu"
+    },
+    {
+      "id": 1301,
+      "th": "ข้อมือ",
+      "cz": "zápěstí",
+      "sk": "zápěstí",
+      "czph": "khó mú",
+      "skph": "khó mú"
+    },
+    {
+      "id": 1302,
+      "th": "ข้อนิ้วมือ",
+      "cz": "kotník na ruce",
+      "sk": "kĺb na ruke",
+      "czph": "khó njú mú",
+      "skph": "khó njú mú"
+    },
+    {
+      "id": 1303,
+      "th": "นิ้วโปง",
+      "cz": "palec",
+      "sk": "palec",
+      "czph": "njú póng",
+      "skph": "njú póng"
+    },
+    {
+      "id": 1304,
+      "th": "นิ้วชี้",
+      "cz": "ukazovák",
+      "sk": "ukazovák",
+      "czph": "njú čí",
+      "skph": "njú čí"
+    },
+    {
+      "id": 1305,
+      "th": "นิ้วกลาง",
+      "cz": "prostředník",
+      "sk": "prostredník",
+      "czph": "njú kláng",
+      "skph": "njú kláng"
+    },
+    {
+      "id": 1306,
+      "th": "นิ้วนาง",
+      "cz": "prsteník",
+      "sk": "prsteno",
+      "czph": "njú náng",
+      "skph": "njú náng"
+    },
+    {
+      "id": 1307,
+      "th": "นิ้วก้อย",
+      "cz": "malík, malíček",
+      "sk": "malík, malíček",
+      "czph": "njú kój",
+      "skph": "njú kój"
+    },
+    {
+      "id": 1308,
+      "th": "เล็บ",
+      "cz": "nehet",
+      "sk": "nehet",
+      "czph": "lep",
+      "skph": "lep"
+    },
+    {
+      "id": 1309,
+      "th": "เล็บเท้า",
+      "cz": "nehet na noze",
+      "sk": "nehet na nohe",
+      "czph": "lep tháu",
+      "skph": "lep tháu"
+    },
+    {
+      "id": 1310,
+      "th": "นิ้วหัวแม่เท้า",
+      "cz": "palec na noze",
+      "sk": "palec na nohe",
+      "czph": "njú hua mé tháu",
+      "skph": "njú hua mé tháu"
+    },
+    {
+      "id": 1311,
+      "th": "นิ้วเท้า",
+      "cz": "prst na noze",
+      "sk": "prst na nohe",
+      "czph": "njú tháu",
+      "skph": "njú tháu"
+    },
+    {
+      "id": 1312,
+      "th": "ข้อเท้า",
+      "cz": "kotník na noze",
+      "sk": "kĺb na nohe",
+      "czph": "khó tháu",
+      "skph": "khó tháu"
+    },
+    {
+      "id": 1313,
+      "th": "ส้นเท้า",
+      "cz": "pata",
+      "sk": "pata",
+      "czph": "son tháu",
+      "skph": "son tháu"
+    },
+    {
+      "id": 1314,
+      "th": "หลังเท้า",
+      "cz": "klenba nohy",
+      "sk": "klenba nohy",
+      "czph": "lang tháu",
+      "skph": "lang tháu"
+    },
+    {
+      "id": 1315,
+      "th": "ฝ็าเท้า",
+      "cz": "chodidlo",
+      "sk": "chodidlo",
+      "czph": "fá tháu",
+      "skph": "fá tháu"
+    },
+    {
+      "id": 1316,
+      "th": "อวัยวะภายใน",
+      "cz": "vnitřní orgány",
+      "sk": "vnútorné orgány",
+      "czph": "avaj java pháj naj",
+      "skph": "avaj java pháj naj"
+    },
+    {
+      "id": 1317,
+      "th": "หัวใจ",
+      "cz": "srdce",
+      "sk": "srdce",
+      "czph": "húa džaj",
+      "skph": "húa džaj"
+    },
+    {
+      "id": 1318,
+      "th": "ปอด",
+      "cz": "plíce",
+      "sk": "plíce",
+      "czph": "pót",
+      "skph": "pót"
+    },
+    {
+      "id": 1319,
+      "th": "ตับ",
+      "cz": "játra",
+      "sk": "pečeň",
+      "czph": "tap",
+      "skph": "tap"
+    },
+    {
+      "id": 1320,
+      "th": "ไต",
+      "cz": "ledviny",
+      "sk": "obličky",
+      "czph": "taj",
+      "skph": "taj"
+    },
+    {
+      "id": 1321,
+      "th": "ตับอ่อน",
+      "cz": "slinivka",
+      "sk": "slinivka",
+      "czph": "tap ón",
+      "skph": "tap ón"
+    },
+    {
+      "id": 1322,
+      "th": "กระเพาะอาหาร",
+      "cz": "žaludek",
+      "sk": "žalúdok",
+      "czph": "krapho áhán",
+      "skph": "krapho áhán"
+    },
+    {
+      "id": 1323,
+      "th": "ลําไส้เล็ก",
+      "cz": "tenké střevo",
+      "sk": "tenké črevo",
+      "czph": "lamsaj lek",
+      "skph": "lamsaj lek"
+    },
+    {
+      "id": 1324,
+      "th": "ลําไส้ใหญ่",
+      "cz": "tlusté střevo",
+      "sk": "hrubé črevo",
+      "czph": "lamsaj jaj",
+      "skph": "lamsaj jaj"
+    },
+    {
+      "id": 1325,
+      "th": "ไส้ติ่ง",
+      "cz": "slepé střevo",
+      "sk": "slepočrevo",
+      "czph": "sajtyng",
+      "skph": "sajtyng"
+    },
+    {
+      "id": 1326,
+      "th": "หลอดไต",
+      "cz": "močovod",
+      "sk": "močovod",
+      "czph": "lót taj",
+      "skph": "lót taj"
+    },
+    {
+      "id": 1327,
+      "th": "กระเพาะปัสสาวะ",
+      "cz": "močový měchýř",
+      "sk": "močový mechúr",
+      "czph": "krapho patsavá",
+      "skph": "krapho patsavá"
+    },
+    {
+      "id": 1328,
+      "th": "หลอดเลือดแดง",
+      "cz": "tepna",
+      "sk": "tepna",
+      "czph": "lót lúat déng",
+      "skph": "lót lúat déng"
+    },
+    {
+      "id": 1329,
+      "th": "หลอดเลือดดํา",
+      "cz": "žíla",
+      "sk": "žíla",
+      "czph": "lót lúat dam",
+      "skph": "lót lúat dam"
+    },
+    {
+      "id": 1330,
+      "th": "สมอง",
+      "cz": "mozek",
+      "sk": "mozog",
+      "czph": "samóng",
+      "skph": "samóng"
+    },
+    {
+      "id": 1331,
+      "th": "ไขสันหลัง",
+      "cz": "mícha",
+      "sk": "míchanie",
+      "czph": "khajsanlang",
+      "skph": "khajsanlang"
+    },
+    {
+      "id": 1332,
+      "th": "หลอดอาหาร",
+      "cz": "jícen",
+      "sk": "jednotka",
+      "czph": "lót áhán",
+      "skph": "lót áhán"
+    },
+    {
+      "id": 1333,
+      "th": "หลอดลม",
+      "cz": "průdušnice",
+      "sk": "priedušnica",
+      "czph": "lót lom",
+      "skph": "lót lom"
+    },
+    {
+      "id": 1334,
+      "th": "กล่องเสียง",
+      "cz": "hrtan",
+      "sk": "hrtan",
+      "czph": "klóng síjang",
+      "skph": "klóng síjang"
+    },
+    {
+      "id": 1335,
+      "th": "กล้ามเนื้อ",
+      "cz": "sval",
+      "sk": "sval",
+      "czph": "klám núa",
+      "skph": "klám núa"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "id": 37,
+  "blockId": 4,
+  "name": "Bicykel a motocykel",
+  "orderIndex": 36,
+  "words": [
+    {
+      "id": 1147,
+      "th": "รถจักรยาน,มอเตอร์ไซด์",
+      "cz": "kolo, motocykl",
+      "sk": "bicykel, motocykl",
+      "czph": "rot džakkraján, mótósaj",
+      "skph": "rot džakkraján, mótósaj"
+    },
+    {
+      "id": 1148,
+      "th": "รถจักรยาน",
+      "cz": "kolo, bicykl",
+      "sk": "bicykel, bicykel",
+      "czph": "rot džak kraján",
+      "skph": "rot džak kraján"
+    },
+    {
+      "id": 1149,
+      "th": "กระดิ่ง",
+      "cz": "zvonek (kola)",
+      "sk": "zvonek (kola)",
+      "czph": "kradyng",
+      "skph": "kradyng"
+    },
+    {
+      "id": 1150,
+      "th": "สายเบรค",
+      "cz": "bovden, lanko",
+      "sk": "bovden, lanko",
+      "czph": "sáj brék",
+      "skph": "sáj brék"
+    },
+    {
+      "id": 1151,
+      "th": "กระจกนองหลัง",
+      "cz": "zrcátko (zpětné)",
+      "sk": "zrkadlo (spätné)",
+      "czph": "kradžok móng lang",
+      "skph": "kradžok móng lang"
+    },
+    {
+      "id": 1152,
+      "th": "อานรถ",
+      "cz": "sedlo, sedačka",
+      "sk": "sedlo, sedadlo",
+      "czph": "án rot",
+      "skph": "án rot"
+    },
+    {
+      "id": 1153,
+      "th": "ไฟหน้า",
+      "cz": "světlo přední",
+      "sk": "predné svetlo",
+      "czph": "faj ná",
+      "skph": "faj ná"
+    },
+    {
+      "id": 1154,
+      "th": "แฮนรถ",
+      "cz": "řídítka",
+      "sk": "riadiace rukoväte",
+      "czph": "hén rot",
+      "skph": "hén rot"
+    },
+    {
+      "id": 1155,
+      "th": "ก้านบรค",
+      "cz": "brzda",
+      "sk": "brzda",
+      "czph": "kán brék",
+      "skph": "kán brék"
+    },
+    {
+      "id": 1156,
+      "th": "บันไดรถ",
+      "cz": "pedály",
+      "sk": "pedále",
+      "czph": "bandaj rot",
+      "skph": "bandaj rot"
+    },
+    {
+      "id": 1157,
+      "th": "โซ่",
+      "cz": "řetěz",
+      "sk": "reťaz",
+      "czph": "só",
+      "skph": "só"
+    },
+    {
+      "id": 1158,
+      "th": "ล้อรถ",
+      "cz": "kolo",
+      "sk": "bicykel",
+      "czph": "ló rot",
+      "skph": "ló rot"
+    },
+    {
+      "id": 1159,
+      "th": "ซี่ล้อ",
+      "cz": "drát kola",
+      "sk": "dráty bicykla",
+      "czph": "sí ló",
+      "skph": "sí ló"
+    },
+    {
+      "id": 1160,
+      "th": "ยางรถ",
+      "cz": "pneumatika",
+      "sk": "pneumatika",
+      "czph": "jáng rot",
+      "skph": "jáng rot"
+    },
+    {
+      "id": 1161,
+      "th": "หัวสูบลม",
+      "cz": "ventilek",
+      "sk": "ventilek",
+      "czph": "húa súp lom",
+      "skph": "húa súp lom"
+    },
+    {
+      "id": 1162,
+      "th": "ไฟสะท้อนแสง",
+      "cz": "odrazové sklo",
+      "sk": "odrazové sklo",
+      "czph": "faj sathón séng",
+      "skph": "faj sathón séng"
+    },
+    {
+      "id": 1163,
+      "th": "บังโคลนหน้า",
+      "cz": "blatník přední",
+      "sk": "predný blatník",
+      "czph": "bangkhlón ná",
+      "skph": "bangkhlón ná"
+    },
+    {
+      "id": 1164,
+      "th": "คันเกียร์",
+      "cz": "řadicí páka motocyklu",
+      "sk": "prehadzovacia páka motocyklu",
+      "czph": "khan kyja",
+      "skph": "khan kyja"
+    },
+    {
+      "id": 1165,
+      "th": "เบรกมือ",
+      "cz": "brzda ruční",
+      "sk": "ručná brzda",
+      "czph": "brék mú",
+      "skph": "brék mú"
+    },
+    {
+      "id": 1166,
+      "th": "บังโคลนหลัง",
+      "cz": "blatník zadní",
+      "sk": "zadný blatník",
+      "czph": "bangkhlón lang",
+      "skph": "bangkhlón lang"
+    },
+    {
+      "id": 1167,
+      "th": "ล้อกันล้ม",
+      "cz": "pomocná kola",
+      "sk": "pomocná kola",
+      "czph": "ló kan lom",
+      "skph": "ló kan lom"
+    },
+    {
+      "id": 1168,
+      "th": "รถสามล้อ",
+      "cz": "tříkolka",
+      "sk": "trojkolka",
+      "czph": "rot sám ló",
+      "skph": "rot sám ló"
+    },
+    {
+      "id": 1169,
+      "th": "แตร",
+      "cz": "houkačka, klakson",
+      "sk": "klakson",
+      "czph": "tré",
+      "skph": "tré"
+    },
+    {
+      "id": 1170,
+      "th": "หมวกกันน๊อค",
+      "cz": "přilba motocyklová",
+      "sk": "motocyklová prilba",
+      "czph": "muak kan nok",
+      "skph": "muak kan nok"
+    },
+    {
+      "id": 1171,
+      "th": "จักรยานวิบาก",
+      "cz": "kolo horské",
+      "sk": "horský bicykel",
+      "czph": "džak kraján vibák",
+      "skph": "džak kraján vibák"
+    },
+    {
+      "id": 1172,
+      "th": "ขาตั้งรถ",
+      "cz": "stojánek motocyklu",
+      "sk": "stojan motocyklu",
+      "czph": "khá tang rot",
+      "skph": "khá tang rot"
+    },
+    {
+      "id": 1173,
+      "th": "กุญแจล๊อค",
+      "cz": "zámek",
+      "sk": "zámok",
+      "czph": "kundžaé lok",
+      "skph": "kundžaé lok"
+    },
+    {
+      "id": 1174,
+      "th": "จักรยานผู้ชาย",
+      "cz": "kolo pánské",
+      "sk": "pánsky bicykel",
+      "czph": "džak kraján phúčáj",
+      "skph": "džak kraján phúčáj"
+    },
+    {
+      "id": 1175,
+      "th": "จักรยานผู้หญิง",
+      "cz": "kolo dámské",
+      "sk": "dámsky bicykel",
+      "czph": "džak kraján phújing",
+      "skph": "džak kraján phújing"
+    },
+    {
+      "id": 1176,
+      "th": "รถจักรยานยนต์",
+      "cz": "motocykl",
+      "sk": "motocykl",
+      "czph": "rot džak kraján jon",
+      "skph": "rot džak kraján jon"
+    },
+    {
+      "id": 1177,
+      "th": "เครื่องยนต์",
+      "cz": "motor",
+      "sk": "motor",
+      "czph": "khrúang jon",
+      "skph": "khrúang jon"
+    },
+    {
+      "id": 1178,
+      "th": "ท่อไอเสีย",
+      "cz": "výfuk",
+      "sk": "výfuk",
+      "czph": "thó aj sija",
+      "skph": "thó aj sija"
+    },
+    {
+      "id": 1179,
+      "th": "คันเร่ง",
+      "cz": "akcelerátor, „plyn“",
+      "sk": "akcelerátor, „plyn“",
+      "czph": "khan reng",
+      "skph": "khan reng"
+    },
+    {
+      "id": 1180,
+      "th": "ไฟท้าย",
+      "cz": "světlo koncové",
+      "sk": "koncové svetlo",
+      "czph": "faj tháj",
+      "skph": "faj tháj"
+    },
+    {
+      "id": 1181,
+      "th": "ที่พักเท้า",
+      "cz": "stupačka",
+      "sk": "stupačka",
+      "czph": "thý phak tháu",
+      "skph": "thý phak tháu"
+    },
+    {
+      "id": 1182,
+      "th": "คันสตาร์ทรถ",
+      "cz": "startér",
+      "sk": "štartér",
+      "czph": "khan satát rot",
+      "skph": "khan satát rot"
+    }
+  ]
+}

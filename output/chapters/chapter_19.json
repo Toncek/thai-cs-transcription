@@ -1,0 +1,168 @@
+{
+  "id": 19,
+  "blockId": 2,
+  "name": "Základné slovesá III",
+  "orderIndex": 18,
+  "words": [
+    {
+      "id": 577,
+      "th": "เขียน",
+      "cz": "psát (rukou)",
+      "sk": "písať (rukou)",
+      "czph": "khýjan",
+      "skph": "khýjan"
+    },
+    {
+      "id": 578,
+      "th": "วาด",
+      "cz": "kreslit, malovat",
+      "sk": "kresliť, maľovať",
+      "czph": "vát",
+      "skph": "vát"
+    },
+    {
+      "id": 579,
+      "th": "ล้าง",
+      "cz": "mýt",
+      "sk": "umývať",
+      "czph": "láng",
+      "skph": "láng"
+    },
+    {
+      "id": 580,
+      "th": "อาบนํ้า",
+      "cz": "sprchovat se",
+      "sk": "sprchovat se",
+      "czph": "áp nám",
+      "skph": "áp nám"
+    },
+    {
+      "id": 581,
+      "th": "หวี",
+      "cz": "česat se",
+      "sk": "česať sa",
+      "czph": "ví",
+      "skph": "ví"
+    },
+    {
+      "id": 582,
+      "th": "สีฟัน",
+      "cz": "čistit si zuby",
+      "sk": "čistiť si zuby",
+      "czph": "sí fan",
+      "skph": "sí fan"
+    },
+    {
+      "id": 583,
+      "th": "โกน",
+      "cz": "holit se",
+      "sk": "holiť sa",
+      "czph": "kón",
+      "skph": "kón"
+    },
+    {
+      "id": 584,
+      "th": "ตัด",
+      "cz": "stříhat, řezat, dělit",
+      "sk": "striháť, rezat, deliť",
+      "czph": "tat",
+      "skph": "tat"
+    },
+    {
+      "id": 585,
+      "th": "เย็บ",
+      "cz": "šít",
+      "sk": "šívať",
+      "czph": "jep",
+      "skph": "jep"
+    },
+    {
+      "id": 586,
+      "th": "รีด",
+      "cz": "žehlit",
+      "sk": "žehlit",
+      "czph": "rýt",
+      "skph": "rýt"
+    },
+    {
+      "id": 587,
+      "th": "กวาด",
+      "cz": "zametat",
+      "sk": "zametáť",
+      "czph": "kvát",
+      "skph": "kvát"
+    },
+    {
+      "id": 588,
+      "th": "ต้ม",
+      "cz": "vařit",
+      "sk": "variť",
+      "czph": "tom",
+      "skph": "tom"
+    },
+    {
+      "id": 589,
+      "th": "ทอด",
+      "cz": "smažit",
+      "sk": "smažiť",
+      "czph": "thót",
+      "skph": "thót"
+    },
+    {
+      "id": 590,
+      "th": "เปูด",
+      "cz": "otevřít",
+      "sk": "otvoriť",
+      "czph": "pét",
+      "skph": "pét"
+    },
+    {
+      "id": 591,
+      "th": "ปูด",
+      "cz": "zavřít",
+      "sk": "zavrieť",
+      "czph": "pit",
+      "skph": "pit"
+    },
+    {
+      "id": 592,
+      "th": "ผลัก",
+      "cz": "tlačit",
+      "sk": "tlačit",
+      "czph": "phlak",
+      "skph": "phlak"
+    },
+    {
+      "id": 593,
+      "th": "ขาย",
+      "cz": "prodávat",
+      "sk": "predávať",
+      "czph": "kháj",
+      "skph": "kháj"
+    },
+    {
+      "id": 594,
+      "th": "ซื้อ",
+      "cz": "kupovat",
+      "sk": "kúpiť",
+      "czph": "sú",
+      "skph": "sú"
+    },
+    {
+      "id": 595,
+      "th": "จ่าย",
+      "cz": "platit",
+      "sk": "platiť",
+      "czph": "džáj",
+      "skph": "džáj"
+    },
+    {
+      "id": 596,
+      "th": "จับ",
+      "cz": "chytit, uchopit",
+      "sk": "chytiť, uchopiť",
+      "czph": "džap",
+      "skph": "džap"
+    }
+  ]
+}

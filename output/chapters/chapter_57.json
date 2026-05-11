@@ -1,0 +1,208 @@
+{
+  "id": 57,
+  "blockId": 6,
+  "name": "Úrady I",
+  "orderIndex": 56,
+  "words": [
+    {
+      "id": 1773,
+      "th": "ติดต่อสถานที่ราชการ",
+      "cz": "na úřadech",
+      "sk": "na úradoch",
+      "czph": "tyt tó sathán thý ráčakán",
+      "skph": "tyt tó sathán thý ráčakán"
+    },
+    {
+      "id": 1774,
+      "th": "ศาลากลางจังหวัด",
+      "cz": "obecní úřad",
+      "sk": "obecný úrad",
+      "czph": "sálá kláng džangvat",
+      "skph": "sálá kláng džangvat"
+    },
+    {
+      "id": 1775,
+      "th": "สํานักงานเขต",
+      "cz": "okrskový úřad",
+      "sk": "okrskový úřad",
+      "czph": "samnák ngán khét",
+      "skph": "samnák ngán khét"
+    },
+    {
+      "id": 1776,
+      "th": "ที่ว่าการอําเภอ",
+      "cz": "městský (okres.) úřad",
+      "sk": "mestský (okresný) úrad",
+      "czph": "thý vákán amphé",
+      "skph": "thý vákán amphé"
+    },
+    {
+      "id": 1777,
+      "th": "โรงพยาบาล",
+      "cz": "nemocnice",
+      "sk": "nemocnica",
+      "czph": "róng pha já bán",
+      "skph": "róng pha já bán"
+    },
+    {
+      "id": 1778,
+      "th": "รถพยาบาล",
+      "cz": "ambulance",
+      "sk": "ambulancia",
+      "czph": "rot phajábán",
+      "skph": "rot phajábán"
+    },
+    {
+      "id": 1779,
+      "th": "หมอ/แพทย์",
+      "cz": "doktor",
+      "sk": "doktor",
+      "czph": "mó / phét",
+      "skph": "mó / phét"
+    },
+    {
+      "id": 1780,
+      "th": "นางพยาบาล",
+      "cz": "ošetřovatel, sestra",
+      "sk": "ošetrovateľ, sestra",
+      "czph": "náng phajábán",
+      "skph": "náng phajábán"
+    },
+    {
+      "id": 1781,
+      "th": "บัตรตรวจโรค",
+      "cz": "lékařská zpráva",
+      "sk": "lékařská zpráva",
+      "czph": "bat truat rók",
+      "skph": "bat truat rók"
+    },
+    {
+      "id": 1782,
+      "th": "ผู้ป็วย",
+      "cz": "pacient",
+      "sk": "pacient",
+      "czph": "phú puaj",
+      "skph": "phú puaj"
+    },
+    {
+      "id": 1783,
+      "th": "เข้าโรงพยาบาล",
+      "cz": "hospitalizace",
+      "sk": "hospitalizácia",
+      "czph": "kháu róng pha já bán",
+      "skph": "kháu róng pha já bán"
+    },
+    {
+      "id": 1784,
+      "th": "ออกจากโรงพยาบาล",
+      "cz": "propuštění z nemoc.",
+      "sk": "prepustenie z nemocnice",
+      "czph": "ók džák róng pha já bán",
+      "skph": "ók džák róng pha já bán"
+    },
+    {
+      "id": 1785,
+      "th": "ห้องตรวจโรค",
+      "cz": "ordinace",
+      "sk": "ordinácia",
+      "czph": "hong truat rók",
+      "skph": "hong truat rók"
+    },
+    {
+      "id": 1786,
+      "th": "ห้องพู้ป็วย",
+      "cz": "nemocniční pokoj",
+      "sk": "nemocničná izba",
+      "czph": "hóng phú puaj",
+      "skph": "hóng phú puaj"
+    },
+    {
+      "id": 1787,
+      "th": "เยี่ยมไข้",
+      "cz": "návštěva nemocného",
+      "sk": "návštěva nemocného",
+      "czph": "jijam khaj",
+      "skph": "jijam khaj"
+    },
+    {
+      "id": 1788,
+      "th": "ฉีดยา",
+      "cz": "dát injekci",
+      "sk": "dať injekciu",
+      "czph": "čít já",
+      "skph": "čít já"
+    },
+    {
+      "id": 1789,
+      "th": "ตรวจเลือด",
+      "cz": "krevní zkouška",
+      "sk": "krvný test",
+      "czph": "truat lúat",
+      "skph": "truat lúat"
+    },
+    {
+      "id": 1790,
+      "th": "ตรวจปัสสาวะ",
+      "cz": "rozbor moči",
+      "sk": "rozbor moču",
+      "czph": "truat patsava",
+      "skph": "truat patsava"
+    },
+    {
+      "id": 1791,
+      "th": "สถานีตํารวจ",
+      "cz": "policejní stanice",
+      "sk": "policajná stanica",
+      "czph": "satháný tamruat",
+      "skph": "satháný tamruat"
+    },
+    {
+      "id": 1792,
+      "th": "ปอมตํารวจ",
+      "cz": "policejní hlásič",
+      "sk": "policajný hlásič",
+      "czph": "póm tamruat",
+      "skph": "póm tamruat"
+    },
+    {
+      "id": 1793,
+      "th": "ตํารวจ",
+      "cz": "policie",
+      "sk": "policie",
+      "czph": "tamruat",
+      "skph": "tamruat"
+    },
+    {
+      "id": 1794,
+      "th": "ตํารวจจราจร",
+      "cz": "dopravní policie",
+      "sk": "dopravná polícia",
+      "czph": "tamruat džarádžon",
+      "skph": "tamruat džarádžon"
+    },
+    {
+      "id": 1795,
+      "th": "ตํารวจท่องที่ยว",
+      "cz": "turistická policie",
+      "sk": "turistická polícia",
+      "czph": "tamruat thong thýjao",
+      "skph": "tamruat thong thýjao"
+    },
+    {
+      "id": 1796,
+      "th": "รถตํารวจสายตรวจ",
+      "cz": "policejní vůz",
+      "sk": "policajné vozidlo",
+      "czph": "rot tamruat sájtruat",
+      "skph": "rot tamruat sájtruat"
+    },
+    {
+      "id": 1797,
+      "th": "ศาล",
+      "cz": "soud",
+      "sk": "súd",
+      "czph": "sán",
+      "skph": "sán"
+    }
+  ]
+}

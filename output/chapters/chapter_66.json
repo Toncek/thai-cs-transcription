@@ -1,0 +1,376 @@
+{
+  "id": 66,
+  "blockId": 7,
+  "name": "Hudba a zábava",
+  "orderIndex": 65,
+  "words": [
+    {
+      "id": 2062,
+      "th": "เครื่องดนตรี",
+      "cz": "hudební nástroje",
+      "sk": "hudobné nástroje",
+      "czph": "khrúang dontrý",
+      "skph": "khrúang dontrý"
+    },
+    {
+      "id": 2063,
+      "th": "ระนาด",
+      "cz": "xylofon",
+      "sk": "xylofón",
+      "czph": "ranát",
+      "skph": "ranát"
+    },
+    {
+      "id": 2064,
+      "th": "ฆ้อง",
+      "cz": "gong",
+      "sk": "gong",
+      "czph": "khóng",
+      "skph": "khóng"
+    },
+    {
+      "id": 2065,
+      "th": "กลองไทย",
+      "cz": "buben (hudeb.)",
+      "sk": "bubon (hudeb.)",
+      "czph": "klóng thaj",
+      "skph": "klóng thaj"
+    },
+    {
+      "id": 2066,
+      "th": "ฉิ่ง",
+      "cz": "činely (malé)",
+      "sk": "cimbrá (malé)",
+      "czph": "čing",
+      "skph": "čing"
+    },
+    {
+      "id": 2067,
+      "th": "ซอ",
+      "cz": "housle (thajské)",
+      "sk": "husle (thajské)",
+      "czph": "só",
+      "skph": "só"
+    },
+    {
+      "id": 2068,
+      "th": "ขิม",
+      "cz": "citera",
+      "sk": "cetera",
+      "czph": "khym",
+      "skph": "khym"
+    },
+    {
+      "id": 2069,
+      "th": "จะเข้",
+      "cz": "loutna",
+      "sk": "loutna",
+      "czph": "džakhé",
+      "skph": "džakhé"
+    },
+    {
+      "id": 2070,
+      "th": "ขสุ่ย",
+      "cz": "flétna",
+      "sk": "flétna",
+      "czph": "khluj",
+      "skph": "khluj"
+    },
+    {
+      "id": 2071,
+      "th": "โกะโตะ",
+      "cz": "koto (thaj. hud. nástroj)",
+      "sk": "koto (thaj. hud. nástroj)",
+      "czph": "koto",
+      "skph": "koto"
+    },
+    {
+      "id": 2072,
+      "th": "ซามิเซง",
+      "cz": "sámiseng (thaj. hud. nás.)",
+      "sk": "sámiseng (thaj. hud. nás.)",
+      "czph": "sámiseng",
+      "skph": "sámiseng"
+    },
+    {
+      "id": 2073,
+      "th": "บิวะ",
+      "cz": "biva (thaj.hud.nástroj)",
+      "sk": "biva (thaj.hud.nástroj)",
+      "czph": "biva",
+      "skph": "biva"
+    },
+    {
+      "id": 2074,
+      "th": "เปฺยโน",
+      "cz": "klavír, piano",
+      "sk": "klavír, piano",
+      "czph": "pianó",
+      "skph": "pianó"
+    },
+    {
+      "id": 2075,
+      "th": "ไวโอลิน",
+      "cz": "housle",
+      "sk": "husle",
+      "czph": "vajólin",
+      "skph": "vajólin"
+    },
+    {
+      "id": 2076,
+      "th": "กีตาร์",
+      "cz": "kytara",
+      "sk": "kytara",
+      "czph": "kýtá",
+      "skph": "kýtá"
+    },
+    {
+      "id": 2077,
+      "th": "ทรัมเพ็ต",
+      "cz": "trubka (hud. nástroj)",
+      "sk": "trúba (hud. nástroj)",
+      "czph": "thramphet",
+      "skph": "thramphet"
+    },
+    {
+      "id": 2078,
+      "th": "แซกโซโฟน",
+      "cz": "saxofon",
+      "sk": "saxofón",
+      "czph": "séksófón",
+      "skph": "séksófón"
+    },
+    {
+      "id": 2079,
+      "th": "ออร์แกน",
+      "cz": "varhany",
+      "sk": "varhany",
+      "czph": "ókén",
+      "skph": "ókén"
+    },
+    {
+      "id": 2080,
+      "th": "หีบเพลงเป็า",
+      "cz": "harmonika (foukací)",
+      "sk": "harmonika (fúkaná)",
+      "czph": "hýp phléng pau",
+      "skph": "hýp phléng pau"
+    },
+    {
+      "id": 2081,
+      "th": "กลองซัด",
+      "cz": "tamburína, bubínek",
+      "sk": "tamburína, bubínek",
+      "czph": "klóng sat",
+      "skph": "klóng sat"
+    },
+    {
+      "id": 2082,
+      "th": "ฉาบ",
+      "cz": "činely",
+      "sk": "činely",
+      "czph": "čáp",
+      "skph": "čáp"
+    },
+    {
+      "id": 2083,
+      "th": "โรงละคร",
+      "cz": "divadlo",
+      "sk": "divadlo",
+      "czph": "róng lakhón",
+      "skph": "róng lakhón"
+    },
+    {
+      "id": 2084,
+      "th": "ตั๋ว",
+      "cz": "vstupenka",
+      "sk": "vstupenka",
+      "czph": "tua",
+      "skph": "tua"
+    },
+    {
+      "id": 2085,
+      "th": "เวที",
+      "cz": "jeviště",
+      "sk": "javisko",
+      "czph": "véthý",
+      "skph": "véthý"
+    },
+    {
+      "id": 2086,
+      "th": "ม่าน",
+      "cz": "opona",
+      "sk": "opona",
+      "czph": "mán",
+      "skph": "mán"
+    },
+    {
+      "id": 2087,
+      "th": "ผู้ชม",
+      "cz": "publikum",
+      "sk": "publikum",
+      "czph": "phú čom",
+      "skph": "phú čom"
+    },
+    {
+      "id": 2088,
+      "th": "แสงสว่าง",
+      "cz": "světlo",
+      "sk": "svetlo",
+      "czph": "séngsaváng",
+      "skph": "séngsaváng"
+    },
+    {
+      "id": 2089,
+      "th": "ไฟ",
+      "cz": "světlo (svítilna)",
+      "sk": "svetlo (baterka)",
+      "czph": "faj",
+      "skph": "faj"
+    },
+    {
+      "id": 2090,
+      "th": "ที่นั่งชม",
+      "cz": "křeslo",
+      "sk": "křeslo",
+      "czph": "thý nang čom",
+      "skph": "thý nang čom"
+    },
+    {
+      "id": 2091,
+      "th": "นักแสดง",
+      "cz": "herec",
+      "sk": "herec",
+      "czph": "nak sadéng",
+      "skph": "nak sadéng"
+    },
+    {
+      "id": 2092,
+      "th": "ดารา",
+      "cz": "herečka (hvězda)",
+      "sk": "herečka (hviezda)",
+      "czph": "dárá",
+      "skph": "dárá"
+    },
+    {
+      "id": 2093,
+      "th": "โรงหนัง",
+      "cz": "kino",
+      "sk": "kino",
+      "czph": "róng nang",
+      "skph": "róng nang"
+    },
+    {
+      "id": 2094,
+      "th": "โรงภาพยนตร ์",
+      "cz": "kino",
+      "sk": "kino",
+      "czph": "róng pháp phajon",
+      "skph": "róng pháp phajon"
+    },
+    {
+      "id": 2095,
+      "th": "ที่ขายตั๋ว",
+      "cz": "pokladna",
+      "sk": "pokladna",
+      "czph": "thý kháj tua",
+      "skph": "thý kháj tua"
+    },
+    {
+      "id": 2096,
+      "th": "จอหนัง",
+      "cz": "filmové plátno",
+      "sk": "filmové plátno",
+      "czph": "džó nang",
+      "skph": "džó nang"
+    },
+    {
+      "id": 2097,
+      "th": "ผู้กํากับ",
+      "cz": "režisér",
+      "sk": "režisér",
+      "czph": "phú kampak",
+      "skph": "phú kampak"
+    },
+    {
+      "id": 2098,
+      "th": "เครืองฉายหนัง",
+      "cz": "filmový projektor",
+      "sk": "filmový projektor",
+      "czph": "khrúang čáj nang",
+      "skph": "khrúang čáj nang"
+    },
+    {
+      "id": 2099,
+      "th": "ห้องฉายหนัง",
+      "cz": "projekční místnost",
+      "sk": "projekčná miestnosť",
+      "czph": "hóng čáj nang",
+      "skph": "hóng čáj nang"
+    },
+    {
+      "id": 2100,
+      "th": "หนัง",
+      "cz": "film (představení)",
+      "sk": "film (predstavenie)",
+      "czph": "nang",
+      "skph": "nang"
+    },
+    {
+      "id": 2101,
+      "th": "ภาพยนตร์",
+      "cz": "film (představení)",
+      "sk": "film (predstavenie)",
+      "czph": "pháp phajon",
+      "skph": "pháp phajon"
+    },
+    {
+      "id": 2102,
+      "th": "พนักงานเดินตั๋ว",
+      "cz": "uvaděč",
+      "sk": "uvádzač",
+      "czph": "phanak ngán dén tua",
+      "skph": "phanak ngán dén tua"
+    },
+    {
+      "id": 2103,
+      "th": "ฉากละคร",
+      "cz": "obraz, výjev (film.)",
+      "sk": "obraz, výjav (filmový)",
+      "czph": "čák lakhón",
+      "skph": "čák lakhón"
+    },
+    {
+      "id": 2104,
+      "th": "ฟูล์มหนัง",
+      "cz": "film (pásek)",
+      "sk": "film (pás)",
+      "czph": "fím nang",
+      "skph": "fím nang"
+    },
+    {
+      "id": 2105,
+      "th": "พระเอก",
+      "cz": "hrdina",
+      "sk": "hrdina",
+      "czph": "phra ék",
+      "skph": "phra ék"
+    },
+    {
+      "id": 2106,
+      "th": "นางเอก",
+      "cz": "hrdinka",
+      "sk": "hrdinka",
+      "czph": "náng ék",
+      "skph": "náng ék"
+    },
+    {
+      "id": 2107,
+      "th": "นักแสดงหญิง",
+      "cz": "herečka",
+      "sk": "herečka",
+      "czph": "nak sadéng jing",
+      "skph": "nak sadéng jing"
+    }
+  ]
+}

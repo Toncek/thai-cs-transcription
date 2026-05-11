@@ -1,0 +1,208 @@
+{
+  "id": 75,
+  "blockId": 8,
+  "name": "Thajsko – provincie II",
+  "orderIndex": 74,
+  "words": [
+    {
+      "id": 2238,
+      "th": "นครนายก",
+      "cz": "Nakhon Nayok",
+      "sk": "Nakhon Nayok",
+      "czph": "nakhon nájok",
+      "skph": "nakhon nájok"
+    },
+    {
+      "id": 2239,
+      "th": "นครปฐม",
+      "cz": "Nakhon Pathom",
+      "sk": "Nakhon Pathom",
+      "czph": "nakhon pathom",
+      "skph": "nakhon pathom"
+    },
+    {
+      "id": 2240,
+      "th": "นครพนม",
+      "cz": "Nakhon Phanom",
+      "sk": "Nakhon Phanom",
+      "czph": "nakhon phanom",
+      "skph": "nakhon phanom"
+    },
+    {
+      "id": 2241,
+      "th": "นครราชสีมา",
+      "cz": "Nakhon Ratchasima",
+      "sk": "Nakhon Ratchasima",
+      "czph": "nakhon ráčasímá",
+      "skph": "nakhon ráčasímá"
+    },
+    {
+      "id": 2242,
+      "th": "นครสวรรค",
+      "cz": "Nakhon Sawan",
+      "sk": "Nakhon Sawan",
+      "czph": "nakhon savan",
+      "skph": "nakhon savan"
+    },
+    {
+      "id": 2243,
+      "th": "นาน",
+      "cz": "Nan",
+      "sk": "Nan",
+      "czph": "nán",
+      "skph": "nán"
+    },
+    {
+      "id": 2244,
+      "th": "นราธิวาส",
+      "cz": "Narathiwat",
+      "sk": "Narathiwat",
+      "czph": "naráthyvát",
+      "skph": "naráthyvát"
+    },
+    {
+      "id": 2245,
+      "th": "หนองบัวลําภู",
+      "cz": "Nong Bualamphu",
+      "sk": "Nong Bualamphu",
+      "czph": "nong bualamphú",
+      "skph": "nong bualamphú"
+    },
+    {
+      "id": 2246,
+      "th": "หนองคาย",
+      "cz": "Nong Khai",
+      "sk": "Nong Khai",
+      "czph": "nong kháj",
+      "skph": "nong kháj"
+    },
+    {
+      "id": 2247,
+      "th": "นนทบุรี",
+      "cz": "Nonthaburi",
+      "sk": "Nonthaburi",
+      "czph": "nonthaburý",
+      "skph": "nonthaburý"
+    },
+    {
+      "id": 2248,
+      "th": "ปทุมธานี",
+      "cz": "Pathum Thani",
+      "sk": "Pathum Thani",
+      "czph": "pathum tháný",
+      "skph": "pathum tháný"
+    },
+    {
+      "id": 2249,
+      "th": "ปตั ตานี",
+      "cz": "Pattani",
+      "sk": "Pattani",
+      "czph": "paththáný",
+      "skph": "paththáný"
+    },
+    {
+      "id": 2250,
+      "th": "พังงา",
+      "cz": "Phang Nga",
+      "sk": "Phang Nga",
+      "czph": "phan ngá",
+      "skph": "phan ngá"
+    },
+    {
+      "id": 2251,
+      "th": "พัทลุง",
+      "cz": "Phattalung",
+      "sk": "Phattalung",
+      "czph": "phatlung",
+      "skph": "phatlung"
+    },
+    {
+      "id": 2252,
+      "th": "พะเยา",
+      "cz": "Phayao",
+      "sk": "Phayao",
+      "czph": "phajao",
+      "skph": "phajao"
+    },
+    {
+      "id": 2253,
+      "th": "เพชรบุรี",
+      "cz": "Phetburi",
+      "sk": "Phetburi",
+      "czph": "phet burý",
+      "skph": "phet burý"
+    },
+    {
+      "id": 2254,
+      "th": "เพชรบูรณ",
+      "cz": "Phetchabun",
+      "sk": "Phetchabun",
+      "czph": "phetčabún",
+      "skph": "phetčabún"
+    },
+    {
+      "id": 2255,
+      "th": "พิจิตร",
+      "cz": "Phichit",
+      "sk": "Phichit",
+      "czph": "phydžit",
+      "skph": "phydžit"
+    },
+    {
+      "id": 2256,
+      "th": "แพร",
+      "cz": "Phrae",
+      "sk": "Phrae",
+      "czph": "phrae",
+      "skph": "phrae"
+    },
+    {
+      "id": 2257,
+      "th": "ภูเก็ต",
+      "cz": "Phuket",
+      "sk": "Phuket",
+      "czph": "phúket",
+      "skph": "phúket"
+    },
+    {
+      "id": 2258,
+      "th": "พิษณุโลก",
+      "cz": "Pitsanulok",
+      "sk": "Pitsanulok",
+      "czph": "phytsanulók",
+      "skph": "phytsanulók"
+    },
+    {
+      "id": 2259,
+      "th": "ปราจีนบุรี",
+      "cz": "Prachinburi",
+      "sk": "Prachinburi",
+      "czph": "prádžínn burý",
+      "skph": "prádžínn burý"
+    },
+    {
+      "id": 2260,
+      "th": "ประจวบคีรีขนั ธ",
+      "cz": "Prachuap Khiri Khan",
+      "sk": "Prachuap Khiri Khan",
+      "czph": "prádžuap khýrý khan",
+      "skph": "prádžuap khýrý khan"
+    },
+    {
+      "id": 2261,
+      "th": "ระนอง",
+      "cz": "Ranong",
+      "sk": "Ranong",
+      "czph": "ranong",
+      "skph": "ranong"
+    },
+    {
+      "id": 2262,
+      "th": "ราชบุรี",
+      "cz": "Ratchaburi",
+      "sk": "Ratchaburi",
+      "czph": "ráča burý",
+      "skph": "ráča burý"
+    }
+  ]
+}

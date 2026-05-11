@@ -1,0 +1,208 @@
+{
+  "id": 28,
+  "blockId": 3,
+  "name": "Nákupy II",
+  "orderIndex": 27,
+  "words": [
+    {
+      "id": 801,
+      "th": "เนึ้อวัว",
+      "cz": "hovězí maso",
+      "sk": "hovädzie mäso",
+      "czph": "núa vua",
+      "skph": "núa vua"
+    },
+    {
+      "id": 802,
+      "th": "เนึ้อหมู",
+      "cz": "vepřové maso",
+      "sk": "bravčové mäso",
+      "czph": "núa mú",
+      "skph": "núa mú"
+    },
+    {
+      "id": 803,
+      "th": "เนึ้อไก่",
+      "cz": "slepičí maso",
+      "sk": "sliepčie mäso",
+      "czph": "núa kaj",
+      "skph": "núa kaj"
+    },
+    {
+      "id": 804,
+      "th": "หอย",
+      "cz": "ústřice",
+      "sk": "ústřice",
+      "czph": "hój",
+      "skph": "hój"
+    },
+    {
+      "id": 805,
+      "th": "ปลา",
+      "cz": "ryba",
+      "sk": "ryba",
+      "czph": "plá",
+      "skph": "plá"
+    },
+    {
+      "id": 806,
+      "th": "กู้ง",
+      "cz": "kreveta",
+      "sk": "kreveta",
+      "czph": "kung",
+      "skph": "kung"
+    },
+    {
+      "id": 807,
+      "th": "ปู",
+      "cz": "krab",
+      "sk": "krab",
+      "czph": "pú",
+      "skph": "pú"
+    },
+    {
+      "id": 808,
+      "th": "ไข่",
+      "cz": "vejce",
+      "sk": "vajcia",
+      "czph": "khaj",
+      "skph": "khaj"
+    },
+    {
+      "id": 809,
+      "th": "อาหารกรแปอง",
+      "cz": "konzerva",
+      "sk": "konzerva",
+      "czph": "áhán krapong",
+      "skph": "áhán krapong"
+    },
+    {
+      "id": 810,
+      "th": "เครึ่องปรุงรส",
+      "cz": "koření",
+      "sk": "koření",
+      "czph": "khrúang prung rot",
+      "skph": "khrúang prung rot"
+    },
+    {
+      "id": 811,
+      "th": "นํ้าสลัด",
+      "cz": "dresing",
+      "sk": "dresing",
+      "czph": "nám salat",
+      "skph": "nám salat"
+    },
+    {
+      "id": 812,
+      "th": "นํ้าปลา",
+      "cz": "rybí omáčka",
+      "sk": "rybia omáčka",
+      "czph": "nám plá",
+      "skph": "nám plá"
+    },
+    {
+      "id": 813,
+      "th": "ซีอิ๊ว",
+      "cz": "sojová omáčka",
+      "sk": "sójová omáčka",
+      "czph": "sí íju",
+      "skph": "sí íju"
+    },
+    {
+      "id": 814,
+      "th": "นํ้าส้มสายช ู",
+      "cz": "ocet",
+      "sk": "ocot",
+      "czph": "nám som sájčú",
+      "skph": "nám som sájčú"
+    },
+    {
+      "id": 815,
+      "th": "นํ้าตาล",
+      "cz": "cukr",
+      "sk": "cukor",
+      "czph": "nám tán",
+      "skph": "nám tán"
+    },
+    {
+      "id": 816,
+      "th": "เกลือ",
+      "cz": "sůl",
+      "sk": "sůl",
+      "czph": "klúa",
+      "skph": "klúa"
+    },
+    {
+      "id": 817,
+      "th": "พริกไทย",
+      "cz": "pepř",
+      "sk": "čierne korenie",
+      "czph": "phryk thaj",
+      "skph": "phryk thaj"
+    },
+    {
+      "id": 818,
+      "th": "ซอสมะเขือเทศ",
+      "cz": "kečup",
+      "sk": "kečup",
+      "czph": "sót makchuathét",
+      "skph": "sót makchuathét"
+    },
+    {
+      "id": 819,
+      "th": "ซอส",
+      "cz": "omáčka",
+      "sk": "omáčka",
+      "czph": "sót",
+      "skph": "sót"
+    },
+    {
+      "id": 820,
+      "th": "มายองเนส",
+      "cz": "majonéza",
+      "sk": "majonéza",
+      "czph": "májóngnét",
+      "skph": "májóngnét"
+    },
+    {
+      "id": 821,
+      "th": "น ๋ามัน",
+      "cz": "olej",
+      "sk": "olej",
+      "czph": "nám man",
+      "skph": "nám man"
+    },
+    {
+      "id": 822,
+      "th": "ใบเสร็จรับเงิน",
+      "cz": "účet, stvrzenka",
+      "sk": "účet, stvrzenka",
+      "czph": "baj set rap ngen",
+      "skph": "baj set rap ngen"
+    },
+    {
+      "id": 823,
+      "th": "บิล",
+      "cz": "účet, stvrzenka",
+      "sk": "účet, stvrzenka",
+      "czph": "bin",
+      "skph": "bin"
+    },
+    {
+      "id": 824,
+      "th": "ลดราคา",
+      "cz": "sleva",
+      "sk": "zľava",
+      "czph": "lot rákhá",
+      "skph": "lot rákhá"
+    },
+    {
+      "id": 825,
+      "th": "สินค้าราคาพเิ ศษ",
+      "cz": "speciální nabídka",
+      "sk": "špeciálna ponuka",
+      "czph": "sinkhá rákhá physét",
+      "skph": "sinkhá rákhá physét"
+    }
+  ]
+}

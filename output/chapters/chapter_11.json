@@ -1,0 +1,296 @@
+{
+  "id": 11,
+  "blockId": 2,
+  "name": "Dom a byt",
+  "orderIndex": 10,
+  "words": [
+    {
+      "id": 233,
+      "th": "บ้าน",
+      "cz": "dům",
+      "sk": "dom",
+      "czph": "bán",
+      "skph": "bán"
+    },
+    {
+      "id": 234,
+      "th": "หลังคา",
+      "cz": "střecha šikmá",
+      "sk": "šikmá strecha",
+      "czph": "lang khá",
+      "skph": "lang khá"
+    },
+    {
+      "id": 235,
+      "th": "ดาดฟา",
+      "cz": "střecha rovná",
+      "sk": "střecha rovná",
+      "czph": "dád fá",
+      "skph": "dád fá"
+    },
+    {
+      "id": 236,
+      "th": "เสาอากาศ",
+      "cz": "anténa",
+      "sk": "anténa",
+      "czph": "sau ákát",
+      "skph": "sau ákát"
+    },
+    {
+      "id": 237,
+      "th": "จานดาวเทียม",
+      "cz": "anténa satelitní",
+      "sk": "satelitná anténa",
+      "czph": "džán dáu thiam",
+      "skph": "džán dáu thiam"
+    },
+    {
+      "id": 238,
+      "th": "หน้าต่าง",
+      "cz": "okno",
+      "sk": "okno",
+      "czph": "nátáng",
+      "skph": "nátáng"
+    },
+    {
+      "id": 239,
+      "th": "ระเบียง",
+      "cz": "balkón",
+      "sk": "balkón",
+      "czph": "rabíjang",
+      "skph": "rabíjang"
+    },
+    {
+      "id": 240,
+      "th": "ประต ู",
+      "cz": "dveře",
+      "sk": "dvere",
+      "czph": "pratú",
+      "skph": "pratú"
+    },
+    {
+      "id": 241,
+      "th": "สวน",
+      "cz": "zahrada",
+      "sk": "zahrada",
+      "czph": "suan",
+      "skph": "suan"
+    },
+    {
+      "id": 242,
+      "th": "บันได",
+      "cz": "žebřík",
+      "sk": "rebrík",
+      "czph": "bandaj",
+      "skph": "bandaj"
+    },
+    {
+      "id": 243,
+      "th": "โรงรถ",
+      "cz": "garáž",
+      "sk": "garáž",
+      "czph": "róng rot",
+      "skph": "róng rot"
+    },
+    {
+      "id": 244,
+      "th": "ห้องเก็บของ",
+      "cz": "sklad, kůlna",
+      "sk": "sklad, stodola",
+      "czph": "hóng kep khong",
+      "skph": "hóng kep khong"
+    },
+    {
+      "id": 245,
+      "th": "ประตูเหล็กม้วน",
+      "cz": "roleta",
+      "sk": "roleta",
+      "czph": "pratú lek muan",
+      "skph": "pratú lek muan"
+    },
+    {
+      "id": 246,
+      "th": "สนามหญา",
+      "cz": "trávník",
+      "sk": "trávnik",
+      "czph": "sanám já",
+      "skph": "sanám já"
+    },
+    {
+      "id": 247,
+      "th": "ลาน",
+      "cz": "trávník před domem",
+      "sk": "trávník před domem",
+      "czph": "lán",
+      "skph": "lán"
+    },
+    {
+      "id": 248,
+      "th": "รั้ว",
+      "cz": "plot",
+      "sk": "plot",
+      "czph": "rúa",
+      "skph": "rúa"
+    },
+    {
+      "id": 249,
+      "th": "รั้วบ้าน",
+      "cz": "plot kolem domu",
+      "sk": "plot okolo domu",
+      "czph": "rúa bán",
+      "skph": "rúa bán"
+    },
+    {
+      "id": 250,
+      "th": "ประตูรั้ว",
+      "cz": "vrata, brána",
+      "sk": "vráta, brána",
+      "czph": "pratú rúa",
+      "skph": "pratú rúa"
+    },
+    {
+      "id": 251,
+      "th": "ออด",
+      "cz": "zvonek (domovní)",
+      "sk": "zvonček (domový)",
+      "czph": "ót",
+      "skph": "ót"
+    },
+    {
+      "id": 252,
+      "th": "ปายชื่อ",
+      "cz": "domovní deska",
+      "sk": "domová doska",
+      "czph": "páj čú",
+      "skph": "páj čú"
+    },
+    {
+      "id": 253,
+      "th": "กล่องจดหมาย",
+      "cz": "poštovní schránka",
+      "sk": "poštovní schránka",
+      "czph": "klóng džot máj",
+      "skph": "klóng džot máj"
+    },
+    {
+      "id": 254,
+      "th": "ห้อง",
+      "cz": "pokoj, místnost",
+      "sk": "izba, miestnosť",
+      "czph": "hóng",
+      "skph": "hóng"
+    },
+    {
+      "id": 255,
+      "th": "ห้องรับแขก",
+      "cz": "salón",
+      "sk": "salón",
+      "czph": "hóng rap khék",
+      "skph": "hóng rap khék"
+    },
+    {
+      "id": 256,
+      "th": "ห้องส้วม",
+      "cz": "záchod",
+      "sk": "záchod",
+      "czph": "hóng súam",
+      "skph": "hóng súam"
+    },
+    {
+      "id": 257,
+      "th": "ห้องสุขา",
+      "cz": "záchod (veřejný)",
+      "sk": "verejný záchod",
+      "czph": "hóng sukhá",
+      "skph": "hóng sukhá"
+    },
+    {
+      "id": 258,
+      "th": "ห้องนํ้",
+      "cz": "toaleta, záchod",
+      "sk": "toaleta, záchod",
+      "czph": "hóng nám",
+      "skph": "hóng nám"
+    },
+    {
+      "id": 259,
+      "th": "ห้องทานข้าว",
+      "cz": "jídelna",
+      "sk": "jedáleň",
+      "czph": "hóng thán kháu",
+      "skph": "hóng thán kháu"
+    },
+    {
+      "id": 260,
+      "th": "ห้องครัว",
+      "cz": "kuchyně",
+      "sk": "kuchyňa",
+      "czph": "hóng khrúa",
+      "skph": "hóng khrúa"
+    },
+    {
+      "id": 261,
+      "th": "ห้องเก็บของ",
+      "cz": "komora",
+      "sk": "komora",
+      "czph": "hóng kep khong",
+      "skph": "hóng kep khong"
+    },
+    {
+      "id": 262,
+      "th": "ห้องนั่งล่น",
+      "cz": "obývací pokoj",
+      "sk": "obývací pokoj",
+      "czph": "hóng nang len",
+      "skph": "hóng nang len"
+    },
+    {
+      "id": 263,
+      "th": "ห้องหนังสือ",
+      "cz": "studovna",
+      "sk": "študovňa",
+      "czph": "hóng nangsú",
+      "skph": "hóng nangsú"
+    },
+    {
+      "id": 264,
+      "th": "ห้องสมุด",
+      "cz": "knihovna (místnost)",
+      "sk": "knižnica (miestnosť)",
+      "czph": "hóng samut",
+      "skph": "hóng samut"
+    },
+    {
+      "id": 265,
+      "th": "ห้องด็ก",
+      "cz": "dětský pokoj",
+      "sk": "detská izba",
+      "czph": "hóng dek",
+      "skph": "hóng dek"
+    },
+    {
+      "id": 266,
+      "th": "ห้องนอน",
+      "cz": "ložnice",
+      "sk": "spálňa",
+      "czph": "hóng nón",
+      "skph": "hóng nón"
+    },
+    {
+      "id": 267,
+      "th": "ห้องอาบนํ้า",
+      "cz": "koupelna",
+      "sk": "kúpeľňa",
+      "czph": "hóng ápnám",
+      "skph": "hóng ápnám"
+    },
+    {
+      "id": 268,
+      "th": "ทางเดิน",
+      "cz": "chodba",
+      "sk": "chodba",
+      "czph": "tháng dén",
+      "skph": "tháng dén"
+    }
+  ]
+}

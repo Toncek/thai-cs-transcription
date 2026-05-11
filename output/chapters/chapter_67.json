@@ -1,0 +1,216 @@
+{
+  "id": 67,
+  "blockId": 7,
+  "name": "Koníčky",
+  "orderIndex": 66,
+  "words": [
+    {
+      "id": 2000,
+      "th": "งานอดิเรก",
+      "cz": "hobby, koníčky",
+      "sk": "hobby, koníčky",
+      "czph": "ngán adýrek",
+      "skph": "ngán adýrek"
+    },
+    {
+      "id": 2001,
+      "th": "สะสมแสตมป",
+      "cz": "sbírat známky (pošt.)",
+      "sk": "zbierať známky (pošt.)",
+      "czph": "sasom satém",
+      "skph": "sasom satém"
+    },
+    {
+      "id": 2002,
+      "th": "อ่านหนังสือ",
+      "cz": "číst knihu",
+      "sk": "číst knihu",
+      "czph": "án nangsú",
+      "skph": "án nangsú"
+    },
+    {
+      "id": 2003,
+      "th": "ฟังดนตรี",
+      "cz": "poslouchat hudbu",
+      "sk": "počúvať hudbu",
+      "czph": "fang dontrý",
+      "skph": "fang dontrý"
+    },
+    {
+      "id": 2004,
+      "th": "ดูภาพยนตร์",
+      "cz": "sledovat film (dívat se)",
+      "sk": "sledovať film (pozerať sa)",
+      "czph": "dú pháphajon",
+      "skph": "dú pháphajon"
+    },
+    {
+      "id": 2005,
+      "th": "ทําอาหาร",
+      "cz": "vařit",
+      "sk": "variť",
+      "czph": "tham áhán",
+      "skph": "tham áhán"
+    },
+    {
+      "id": 2006,
+      "th": "เขียนพู่กันจีน",
+      "cz": "psát (kaligraficky)",
+      "sk": "písať (kaligraficky)",
+      "czph": "khýjan phúkan džín",
+      "skph": "khýjan phúkan džín"
+    },
+    {
+      "id": 2007,
+      "th": "จัดดอกไม้",
+      "cz": "aranžovat květiny",
+      "sk": "aranžovať kvety",
+      "czph": "džat dókmáj",
+      "skph": "džat dókmáj"
+    },
+    {
+      "id": 2008,
+      "th": "กีฬาทางนํ้า",
+      "cz": "vodní sporty (dělat)",
+      "sk": "vodní sporty (dělat)",
+      "czph": "kýlá tháng nám",
+      "skph": "kýlá tháng nám"
+    },
+    {
+      "id": 2009,
+      "th": "หมากล้อม",
+      "cz": "hrát go",
+      "sk": "hrať go",
+      "czph": "mák lóm",
+      "skph": "mák lóm"
+    },
+    {
+      "id": 2010,
+      "th": "หมากรุก",
+      "cz": "hrát šachy",
+      "sk": "hrať šachy",
+      "czph": "mák ruk",
+      "skph": "mák ruk"
+    },
+    {
+      "id": 2011,
+      "th": "หมากฮอส",
+      "cz": "hrát dámu",
+      "sk": "hrať dámy",
+      "czph": "mák hót",
+      "skph": "mák hót"
+    },
+    {
+      "id": 2012,
+      "th": "ดํานํ้า",
+      "cz": "potápět se",
+      "sk": "potápať sa",
+      "czph": "dam nám",
+      "skph": "dam nám"
+    },
+    {
+      "id": 2013,
+      "th": "กระดานโต้คลื่น",
+      "cz": "surfovat",
+      "sk": "surfovať",
+      "czph": "kradán tó khlún",
+      "skph": "kradán tó khlún"
+    },
+    {
+      "id": 2014,
+      "th": "สะสมเหรียญ",
+      "cz": "sbírat mince",
+      "sk": "sbírat mince",
+      "czph": "sasom rýjan",
+      "skph": "sasom rýjan"
+    },
+    {
+      "id": 2015,
+      "th": "ดูโทรทัศน์",
+      "cz": "sledovat TV (dívat se)",
+      "sk": "sledovať TV (pozerať sa)",
+      "czph": "dú thórathat",
+      "skph": "dú thórathat"
+    },
+    {
+      "id": 2016,
+      "th": "ตกปลา",
+      "cz": "rybařit",
+      "sk": "rybárčiť",
+      "czph": "tok plá",
+      "skph": "tok plá"
+    },
+    {
+      "id": 2017,
+      "th": "ปลูกต้นไม้",
+      "cz": "zahradničit",
+      "sk": "záhradkárčiť",
+      "czph": "plúk tonmáj",
+      "skph": "plúk tonmáj"
+    },
+    {
+      "id": 2018,
+      "th": "เลี้ยงสัตว์",
+      "cz": "chovat zvířata",
+      "sk": "chovať zvieratá",
+      "czph": "líjang sat",
+      "skph": "líjang sat"
+    },
+    {
+      "id": 2019,
+      "th": "ท่องเที่ยว",
+      "cz": "cestovat",
+      "sk": "cestovať",
+      "czph": "thóng thýjau",
+      "skph": "thóng thýjau"
+    },
+    {
+      "id": 2020,
+      "th": "ถ่ายรูป",
+      "cz": "fotografovat",
+      "sk": "fotografovat",
+      "czph": "tháj rúp",
+      "skph": "tháj rúp"
+    },
+    {
+      "id": 2021,
+      "th": "สะสมของเก่า",
+      "cz": "sbírat starožitnosti",
+      "sk": "zbierať starožitnosti",
+      "czph": "sasom khong kau",
+      "skph": "sasom khong kau"
+    },
+    {
+      "id": 2022,
+      "th": "วาดรูป",
+      "cz": "kreslit",
+      "sk": "kresliť",
+      "czph": "vát rúp",
+      "skph": "vát rúp"
+    },
+    {
+      "id": 2023,
+      "th": "ขี่จักรยาน",
+      "cz": "jezdit na kole",
+      "sk": "jazdiť na bicykli",
+      "czph": "khý džakraján",
+      "skph": "khý džakraján"
+    },
+    {
+      "id": 2024,
+      "th": "ขับรถ",
+      "cz": "řídit auto (jezdit)",
+      "sk": "riadiť auto (jazdiť)",
+      "czph": "khap rot",
+      "skph": "khap rot"
+    },
+    {
+      "id": 2025,
+      "th": "กีฬา",
+      "cz": "sport",
+      "sk": "šport",
+      "czph": "kýlá",
+      "skph": "kýlá"
+    }
+  ]
+}

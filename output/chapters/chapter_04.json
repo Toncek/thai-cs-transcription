@@ -1,0 +1,176 @@
+{
+  "id": 4,
+  "blockId": 1,
+  "name": "Základné prídavné mená I",
+  "orderIndex": 3,
+  "words": [
+    {
+      "id": 63,
+      "th": "คุณศัพท์",
+      "cz": "přídavná jména",
+      "sk": "prídavné mená",
+      "czph": "khunasap",
+      "skph": "khunasap"
+    },
+    {
+      "id": 64,
+      "th": "ใหญ่",
+      "cz": "velký",
+      "sk": "veľký",
+      "czph": "jaj",
+      "skph": "jaj"
+    },
+    {
+      "id": 65,
+      "th": "เล็ก",
+      "cz": "malý",
+      "sk": "malý",
+      "czph": "lek",
+      "skph": "lek"
+    },
+    {
+      "id": 66,
+      "th": "แพง",
+      "cz": "drahý",
+      "sk": "drahý",
+      "czph": "phéng",
+      "skph": "phéng"
+    },
+    {
+      "id": 67,
+      "th": "ถูก",
+      "cz": "levný",
+      "sk": "lacný",
+      "czph": "thúk",
+      "skph": "thúk"
+    },
+    {
+      "id": 68,
+      "th": "ร้อน",
+      "cz": "horký",
+      "sk": "horúci",
+      "czph": "rón",
+      "skph": "rón"
+    },
+    {
+      "id": 69,
+      "th": "หนาว",
+      "cz": "studený",
+      "sk": "studený",
+      "czph": "náu",
+      "skph": "náu"
+    },
+    {
+      "id": 70,
+      "th": "เย็น",
+      "cz": "chladný",
+      "sk": "chladný",
+      "czph": "jen",
+      "skph": "jen"
+    },
+    {
+      "id": 71,
+      "th": "อุ่น",
+      "cz": "teplý, vlažný",
+      "sk": "teplý, vlažný",
+      "czph": "un",
+      "skph": "un"
+    },
+    {
+      "id": 72,
+      "th": "สูง",
+      "cz": "vysoký",
+      "sk": "vysoký",
+      "czph": "súng",
+      "skph": "súng"
+    },
+    {
+      "id": 73,
+      "th": "เตี้ย",
+      "cz": "nízký",
+      "sk": "nízky",
+      "czph": "tyja",
+      "skph": "tyja"
+    },
+    {
+      "id": 74,
+      "th": "ยาว",
+      "cz": "dlouhý",
+      "sk": "dlhý",
+      "czph": "jáu",
+      "skph": "jáu"
+    },
+    {
+      "id": 75,
+      "th": "สั้น",
+      "cz": "krátký",
+      "sk": "krátky",
+      "czph": "san",
+      "skph": "san"
+    },
+    {
+      "id": 76,
+      "th": "เร็ว",
+      "cz": "rychlý",
+      "sk": "rýchly",
+      "czph": "reu",
+      "skph": "reu"
+    },
+    {
+      "id": 77,
+      "th": "ช้า",
+      "cz": "pomalý",
+      "sk": "pomalý",
+      "czph": "čá",
+      "skph": "čá"
+    },
+    {
+      "id": 78,
+      "th": "ใหม่",
+      "cz": "nový",
+      "sk": "nový",
+      "czph": "maj",
+      "skph": "maj"
+    },
+    {
+      "id": 79,
+      "th": "เก่า",
+      "cz": "starý",
+      "sk": "starý",
+      "czph": "kau",
+      "skph": "kau"
+    },
+    {
+      "id": 80,
+      "th": "ง่าย",
+      "cz": "snadný",
+      "sk": "ľahký",
+      "czph": "ngáj",
+      "skph": "ngáj"
+    },
+    {
+      "id": 81,
+      "th": "ยาก",
+      "cz": "těžký, obtížný",
+      "sk": "ťažký, náročný",
+      "czph": "ják",
+      "skph": "ják"
+    },
+    {
+      "id": 82,
+      "th": "สว่าง",
+      "cz": "světlý",
+      "sk": "svetlý",
+      "czph": "saváng",
+      "skph": "saváng"
+    },
+    {
+      "id": 83,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "nýkhüprajókhtdsóp",
+      "skph": "nýkhüprajókhtdsóp"
+    }
+  ]
+}

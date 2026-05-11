@@ -1,0 +1,176 @@
+{
+  "id": 18,
+  "blockId": 2,
+  "name": "Príslovky I",
+  "orderIndex": 17,
+  "words": [
+    {
+      "id": 544,
+      "th": "กริยาวิเศษณ์",
+      "cz": "příslovce",
+      "sk": "príslovky",
+      "czph": "kryjá visét",
+      "skph": "kryjá visét"
+    },
+    {
+      "id": 545,
+      "th": "ข้างนอก",
+      "cz": "venku",
+      "sk": "vonku",
+      "czph": "kháng nók",
+      "skph": "kháng nók"
+    },
+    {
+      "id": 546,
+      "th": "ข้างใน",
+      "cz": "uvnitř",
+      "sk": "uvnitř",
+      "czph": "kháng naj",
+      "skph": "kháng naj"
+    },
+    {
+      "id": 547,
+      "th": "ข้างบน",
+      "cz": "na (nahoře)",
+      "sk": "na (hore)",
+      "czph": "kháng bon",
+      "skph": "kháng bon"
+    },
+    {
+      "id": 548,
+      "th": "ข้างใต้",
+      "cz": "pod",
+      "sk": "pod",
+      "czph": "kháng táj",
+      "skph": "kháng táj"
+    },
+    {
+      "id": 549,
+      "th": "ข้างหน้า",
+      "cz": "vpředu",
+      "sk": "vpredu",
+      "czph": "kháng ná",
+      "skph": "kháng ná"
+    },
+    {
+      "id": 550,
+      "th": "ข้างหลัง",
+      "cz": "vzadu",
+      "sk": "vzadu",
+      "czph": "kháng lang",
+      "skph": "kháng lang"
+    },
+    {
+      "id": 551,
+      "th": "ข้าง ๆ",
+      "cz": "vedle",
+      "sk": "vedľa",
+      "czph": "khang kháng",
+      "skph": "khang kháng"
+    },
+    {
+      "id": 552,
+      "th": "ข้างซ้าย",
+      "cz": "vlevo (od)",
+      "sk": "vlevo (od)",
+      "czph": "kháng sáj",
+      "skph": "kháng sáj"
+    },
+    {
+      "id": 553,
+      "th": "ข้างขวา",
+      "cz": "vpravo (od)",
+      "sk": "vpravo (od)",
+      "czph": "kháng khvá",
+      "skph": "kháng khvá"
+    },
+    {
+      "id": 554,
+      "th": "ที่มี้",
+      "cz": "zde",
+      "sk": "tu",
+      "czph": "thý ný",
+      "skph": "thý ný"
+    },
+    {
+      "id": 555,
+      "th": "ตรงนี้",
+      "cz": "právě zde, přesně",
+      "sk": "presne tu, presne",
+      "czph": "trong ný",
+      "skph": "trong ný"
+    },
+    {
+      "id": 556,
+      "th": "ที่นั่น",
+      "cz": "tam",
+      "sk": "tam",
+      "czph": "thý nan",
+      "skph": "thý nan"
+    },
+    {
+      "id": 557,
+      "th": "ที่โน่น",
+      "cz": "tamhle",
+      "sk": "tamto",
+      "czph": "thý nón",
+      "skph": "thý nón"
+    },
+    {
+      "id": 558,
+      "th": "ติดข้าง",
+      "cz": "vedle sebe, těsně",
+      "sk": "vedle sebe, těsně",
+      "czph": "tyt kháng",
+      "skph": "tyt kháng"
+    },
+    {
+      "id": 559,
+      "th": "ข้าม",
+      "cz": "přes (co, něco)",
+      "sk": "cez (čo, niečo)",
+      "czph": "khám",
+      "skph": "khám"
+    },
+    {
+      "id": 560,
+      "th": "ตรง",
+      "cz": "přímo, rovně",
+      "sk": "priamo, rovno",
+      "czph": "trong",
+      "skph": "trong"
+    },
+    {
+      "id": 561,
+      "th": "ฝั้งโน้น",
+      "cz": "na druhé straně",
+      "sk": "na druhej strane",
+      "czph": "fang nón",
+      "skph": "fang nón"
+    },
+    {
+      "id": 562,
+      "th": "ตรงมุม",
+      "cz": "na rohu",
+      "sk": "na rohu",
+      "czph": "trongmum",
+      "skph": "trongmum"
+    },
+    {
+      "id": 563,
+      "th": "ดา้ นหม้า",
+      "cz": "před",
+      "sk": "pred",
+      "czph": "dán ná",
+      "skph": "dán ná"
+    },
+    {
+      "id": 564,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "nýkhüprajókhtdsóp",
+      "skph": "nýkhüprajókhtdsóp"
+    }
+  ]
+}

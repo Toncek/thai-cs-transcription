@@ -1,0 +1,452 @@
+{
+  "blocks": [
+    {
+      "id": 1,
+      "name": "Základy jazyka",
+      "chapters": [
+        {
+          "id": 1,
+          "name": "Zámená a osloveaia",
+          "file": "chapter_01.json"
+        },
+        {
+          "id": 2,
+          "name": "Čísla 0–20",
+          "file": "chapter_02.json"
+        },
+        {
+          "id": 3,
+          "name": "Základné slovesá I",
+          "file": "chapter_03.json"
+        },
+        {
+          "id": 4,
+          "name": "Základné prídavné mená I",
+          "file": "chapter_04.json"
+        },
+        {
+          "id": 5,
+          "name": "Čas a dni",
+          "file": "chapter_05.json"
+        },
+        {
+          "id": 6,
+          "name": "Rodina",
+          "file": "chapter_06.json"
+        },
+        {
+          "id": 7,
+          "name": "Farby",
+          "file": "chapter_07.json"
+        },
+        {
+          "id": 8,
+          "name": "Základné slovesá II",
+          "file": "chapter_08.json"
+        },
+        {
+          "id": 9,
+          "name": "Predložky a spojky I",
+          "file": "chapter_09.json"
+        },
+        {
+          "id": 10,
+          "name": "PRAX 1 – Základná konverzácia",
+          "file": "chapter_10.json"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Dom a bývanie",
+      "chapters": [
+        {
+          "id": 11,
+          "name": "Dom a byt",
+          "file": "chapter_11.json"
+        },
+        {
+          "id": 12,
+          "name": "Vstupná hala a obývačka",
+          "file": "chapter_12.json"
+        },
+        {
+          "id": 13,
+          "name": "Kuchyňa",
+          "file": "chapter_13.json"
+        },
+        {
+          "id": 14,
+          "name": "Spálňa a kúpeľňa",
+          "file": "chapter_14.json"
+        },
+        {
+          "id": 15,
+          "name": "Upratovanie a obaly",
+          "file": "chapter_15.json"
+        },
+        {
+          "id": 16,
+          "name": "Základné prídavné mená II",
+          "file": "chapter_16.json"
+        },
+        {
+          "id": 17,
+          "name": "Zvierokruh a kalendár",
+          "file": "chapter_17.json"
+        },
+        {
+          "id": 18,
+          "name": "Príslovky I",
+          "file": "chapter_18.json"
+        },
+        {
+          "id": 19,
+          "name": "Základné slovesá III",
+          "file": "chapter_19.json"
+        },
+        {
+          "id": 20,
+          "name": "PRAX 2 – Popis domova",
+          "file": "chapter_20.json"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Jedlo a nakupovanie",
+      "chapters": [
+        {
+          "id": 21,
+          "name": "Ovocie",
+          "file": "chapter_21.json"
+        },
+        {
+          "id": 22,
+          "name": "Zelenina I",
+          "file": "chapter_22.json"
+        },
+        {
+          "id": 23,
+          "name": "Zelenina II",
+          "file": "chapter_23.json"
+        },
+        {
+          "id": 24,
+          "name": "Reštaurácia I",
+          "file": "chapter_24.json"
+        },
+        {
+          "id": 25,
+          "name": "Reštaurácia II",
+          "file": "chapter_25.json"
+        },
+        {
+          "id": 26,
+          "name": "Reštaurácia III",
+          "file": "chapter_26.json"
+        },
+        {
+          "id": 27,
+          "name": "Nákupy I",
+          "file": "chapter_27.json"
+        },
+        {
+          "id": 28,
+          "name": "Nákupy II",
+          "file": "chapter_28.json"
+        },
+        {
+          "id": 29,
+          "name": "Oblečenie",
+          "file": "chapter_29.json"
+        },
+        {
+          "id": 30,
+          "name": "PRAX 3 – V obchode a reštaurácii",
+          "file": "chapter_30.json"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Mesto a pohyb",
+      "chapters": [
+        {
+          "id": 31,
+          "name": "Mesto",
+          "file": "chapter_31.json"
+        },
+        {
+          "id": 32,
+          "name": "Cestovanie a železnica",
+          "file": "chapter_32.json"
+        },
+        {
+          "id": 33,
+          "name": "Letisko",
+          "file": "chapter_33.json"
+        },
+        {
+          "id": 34,
+          "name": "Prístav a miery",
+          "file": "chapter_34.json"
+        },
+        {
+          "id": 35,
+          "name": "Auto – interiér",
+          "file": "chapter_35.json"
+        },
+        {
+          "id": 36,
+          "name": "Auto – exteriér a motor",
+          "file": "chapter_36.json"
+        },
+        {
+          "id": 37,
+          "name": "Bicykel a motocykel",
+          "file": "chapter_37.json"
+        },
+        {
+          "id": 38,
+          "name": "Predložky II a príslovky II",
+          "file": "chapter_38.json"
+        },
+        {
+          "id": 39,
+          "name": "Základné slovesá IV",
+          "file": "chapter_39.json"
+        },
+        {
+          "id": 40,
+          "name": "PRAX 4 – Na cestách",
+          "file": "chapter_40.json"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Telo a zdravie",
+      "chapters": [
+        {
+          "id": 41,
+          "name": "Hlava a zmysly",
+          "file": "chapter_41.json"
+        },
+        {
+          "id": 42,
+          "name": "Ruka, noha, orgány",
+          "file": "chapter_42.json"
+        },
+        {
+          "id": 43,
+          "name": "Kostra",
+          "file": "chapter_43.json"
+        },
+        {
+          "id": 44,
+          "name": "Nemocnica",
+          "file": "chapter_44.json"
+        },
+        {
+          "id": 45,
+          "name": "Choroby",
+          "file": "chapter_45.json"
+        },
+        {
+          "id": 46,
+          "name": "Stavy a príznaky",
+          "file": "chapter_46.json"
+        },
+        {
+          "id": 47,
+          "name": "U lekára",
+          "file": "chapter_47.json"
+        },
+        {
+          "id": 48,
+          "name": "Lieky",
+          "file": "chapter_48.json"
+        },
+        {
+          "id": 49,
+          "name": "Prídavné mená III",
+          "file": "chapter_49.json"
+        },
+        {
+          "id": 50,
+          "name": "PRAX 5 – U lekára",
+          "file": "chapter_50.json"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Práca a inštitúcie",
+      "chapters": [
+        {
+          "id": 51,
+          "name": "Povolania I",
+          "file": "chapter_51.json"
+        },
+        {
+          "id": 52,
+          "name": "Povolania II",
+          "file": "chapter_52.json"
+        },
+        {
+          "id": 53,
+          "name": "Škola",
+          "file": "chapter_53.json"
+        },
+        {
+          "id": 54,
+          "name": "Kancelária",
+          "file": "chapter_54.json"
+        },
+        {
+          "id": 55,
+          "name": "Pošta",
+          "file": "chapter_55.json"
+        },
+        {
+          "id": 56,
+          "name": "Banka",
+          "file": "chapter_56.json"
+        },
+        {
+          "id": 57,
+          "name": "Úrady I",
+          "file": "chapter_57.json"
+        },
+        {
+          "id": 58,
+          "name": "Úrady II",
+          "file": "chapter_58.json"
+        },
+        {
+          "id": 59,
+          "name": "Úrady III",
+          "file": "chapter_59.json"
+        },
+        {
+          "id": 60,
+          "name": "PRAX 6 – V práci a na úrade",
+          "file": "chapter_60.json"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Zvieratá, príroda a voľný čas",
+      "chapters": [
+        {
+          "id": 61,
+          "name": "Zvieratá – plazy a cicavce",
+          "file": "chapter_61.json"
+        },
+        {
+          "id": 62,
+          "name": "Zvieratá – hmyz",
+          "file": "chapter_62.json"
+        },
+        {
+          "id": 63,
+          "name": "Zvieratá – vtáky a cicavce",
+          "file": "chapter_63.json"
+        },
+        {
+          "id": 64,
+          "name": "Počasie",
+          "file": "chapter_64.json"
+        },
+        {
+          "id": 65,
+          "name": "Šport",
+          "file": "chapter_65.json"
+        },
+        {
+          "id": 66,
+          "name": "Hudba a zábava",
+          "file": "chapter_66.json"
+        },
+        {
+          "id": 67,
+          "name": "Koníčky",
+          "file": "chapter_67.json"
+        },
+        {
+          "id": 68,
+          "name": "Thajský kostým a výrazy",
+          "file": "chapter_68.json"
+        },
+        {
+          "id": 69,
+          "name": "Miery, váhy a obaly",
+          "file": "chapter_69.json"
+        },
+        {
+          "id": 70,
+          "name": "PRAX 7 – Voľný čas",
+          "file": "chapter_70.json"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Svet a Thajsko",
+      "chapters": [
+        {
+          "id": 71,
+          "name": "Zeměpis",
+          "file": "chapter_71.json"
+        },
+        {
+          "id": 72,
+          "name": "Kontinenty a moria",
+          "file": "chapter_72.json"
+        },
+        {
+          "id": 73,
+          "name": "Hory, rieky, svetové strany",
+          "file": "chapter_73.json"
+        },
+        {
+          "id": 74,
+          "name": "Thajsko – provincie I",
+          "file": "chapter_74.json"
+        },
+        {
+          "id": 75,
+          "name": "Thajsko – provincie II",
+          "file": "chapter_75.json"
+        },
+        {
+          "id": 76,
+          "name": "Thajsko – provincie III",
+          "file": "chapter_76.json"
+        },
+        {
+          "id": 77,
+          "name": "Sviatky",
+          "file": "chapter_77.json"
+        },
+        {
+          "id": 78,
+          "name": "Náboženstvo",
+          "file": "chapter_78.json"
+        },
+        {
+          "id": 79,
+          "name": "Abeceda a čísla II",
+          "file": "chapter_79.json"
+        },
+        {
+          "id": 80,
+          "name": "PRAX 8 – Záverečné opakovanie",
+          "file": "chapter_80.json"
+        }
+      ]
+    }
+  ]
+}

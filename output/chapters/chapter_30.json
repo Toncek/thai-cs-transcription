@@ -1,0 +1,16 @@
+{
+  "id": 30,
+  "blockId": 3,
+  "name": "PRAX 3 – V obchode a reštaurácii",
+  "orderIndex": 29,
+  "words": [
+    {
+      "id": 865,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "nýkhüprajókhtdsóp",
+      "skph": "nýkhüprajókhtdsóp"
+    }
+  ]
+}

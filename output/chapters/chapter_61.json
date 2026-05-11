@@ -1,0 +1,352 @@
+{
+  "id": 61,
+  "blockId": 7,
+  "name": "Zvieratá – plazy a cicavce",
+  "orderIndex": 60,
+  "words": [
+    {
+      "id": 1751,
+      "th": "สัตว์",
+      "cz": "zvířata",
+      "sk": "zvieratá",
+      "czph": "sat",
+      "skph": "sat"
+    },
+    {
+      "id": 1752,
+      "th": "สัตว์เลื้อยคลาน",
+      "cz": "plazi",
+      "sk": "plazy",
+      "czph": "sat luaj khlán",
+      "skph": "sat luaj khlán"
+    },
+    {
+      "id": 1753,
+      "th": "จระเข้",
+      "cz": "krokodýl",
+      "sk": "krokodýl",
+      "czph": "džarakhé",
+      "skph": "džarakhé"
+    },
+    {
+      "id": 1754,
+      "th": "เต่าบก",
+      "cz": "želva (sladkovodní)",
+      "sk": "korytnačka (sladkovodná)",
+      "czph": "tau bok",
+      "skph": "tau bok"
+    },
+    {
+      "id": 1755,
+      "th": "เต่าทะเล",
+      "cz": "želva (mořská)",
+      "sk": "korytnačka (morská)",
+      "czph": "tau thalé",
+      "skph": "tau thalé"
+    },
+    {
+      "id": 1756,
+      "th": "กระดอง",
+      "cz": "krunýř, ulita (zoo)",
+      "sk": "krunýř, ulita (zoo)",
+      "czph": "kradóng",
+      "skph": "kradóng"
+    },
+    {
+      "id": 1757,
+      "th": "ปลาไหล",
+      "cz": "úhoř",
+      "sk": "úhor",
+      "czph": "plálai",
+      "skph": "plálai"
+    },
+    {
+      "id": 1758,
+      "th": "งู",
+      "cz": "had",
+      "sk": "had",
+      "czph": "ngú",
+      "skph": "ngú"
+    },
+    {
+      "id": 1759,
+      "th": "งูเห่า",
+      "cz": "kobra",
+      "sk": "kobra",
+      "czph": "ngú háu",
+      "skph": "ngú háu"
+    },
+    {
+      "id": 1760,
+      "th": "กิ้งก่า",
+      "cz": "chameleon",
+      "sk": "chameleon",
+      "czph": "kyng ká",
+      "skph": "kyng ká"
+    },
+    {
+      "id": 1761,
+      "th": "ตะกวด",
+      "cz": "iguana",
+      "sk": "iguana",
+      "czph": "takuat",
+      "skph": "takuat"
+    },
+    {
+      "id": 1762,
+      "th": "จิ้งจก",
+      "cz": "ještěrka",
+      "sk": "jašterica",
+      "czph": "džingdžok",
+      "skph": "džingdžok"
+    },
+    {
+      "id": 1763,
+      "th": "กบ",
+      "cz": "žába",
+      "sk": "žaba",
+      "czph": "kop",
+      "skph": "kop"
+    },
+    {
+      "id": 1764,
+      "th": "ลูกอ๊อด",
+      "cz": "pulec",
+      "sk": "pulec",
+      "czph": "lúk ót",
+      "skph": "lúk ót"
+    },
+    {
+      "id": 1765,
+      "th": "สัตว์เลี้ยงลกู ด้วยนม",
+      "cz": "savci",
+      "sk": "savce",
+      "czph": "sat líjang lúk duaj nom",
+      "skph": "sat líjang lúk duaj nom"
+    },
+    {
+      "id": 1766,
+      "th": "ช้าง",
+      "cz": "slon",
+      "sk": "slon",
+      "czph": "čáng",
+      "skph": "čáng"
+    },
+    {
+      "id": 1767,
+      "th": "งวง",
+      "cz": "chobot",
+      "sk": "chobot",
+      "czph": "nguang",
+      "skph": "nguang"
+    },
+    {
+      "id": 1768,
+      "th": "งา",
+      "cz": "kel (sloní)",
+      "sk": "kel (sloní)",
+      "czph": "ngá",
+      "skph": "ngá"
+    },
+    {
+      "id": 1769,
+      "th": "ยีราฟ",
+      "cz": "žirafa",
+      "sk": "žirafa",
+      "czph": "jíráf",
+      "skph": "jíráf"
+    },
+    {
+      "id": 1770,
+      "th": "ม้าลาย",
+      "cz": "zebra",
+      "sk": "zebra",
+      "czph": "má láj",
+      "skph": "má láj"
+    },
+    {
+      "id": 1771,
+      "th": "ม้า",
+      "cz": "kůň",
+      "sk": "kôň",
+      "czph": "má",
+      "skph": "má"
+    },
+    {
+      "id": 1772,
+      "th": "ลูกม้า",
+      "cz": "hříbě",
+      "sk": "hriabe",
+      "czph": "lúk má",
+      "skph": "lúk má"
+    },
+    {
+      "id": 1773,
+      "th": "กวาง",
+      "cz": "jelen",
+      "sk": "jeleň",
+      "czph": "kváng",
+      "skph": "kváng"
+    },
+    {
+      "id": 1774,
+      "th": "อูฐ",
+      "cz": "velbloud",
+      "sk": "ťava",
+      "czph": "út",
+      "skph": "út"
+    },
+    {
+      "id": 1775,
+      "th": "จิงโจ้",
+      "cz": "klokan",
+      "sk": "klokan",
+      "czph": "džingdžó",
+      "skph": "džingdžó"
+    },
+    {
+      "id": 1776,
+      "th": "หาง",
+      "cz": "ocas",
+      "sk": "chvost",
+      "czph": "háng",
+      "skph": "háng"
+    },
+    {
+      "id": 1777,
+      "th": "ฮิบโปโปเตมัส",
+      "cz": "hroch",
+      "sk": "hroch",
+      "czph": "hyppópótémas",
+      "skph": "hyppópótémas"
+    },
+    {
+      "id": 1778,
+      "th": "วัว",
+      "cz": "kráva",
+      "sk": "krava",
+      "czph": "vua",
+      "skph": "vua"
+    },
+    {
+      "id": 1779,
+      "th": "ควาย",
+      "cz": "buvol (vodní)",
+      "sk": "býk (vodný)",
+      "czph": "khváj",
+      "skph": "khváj"
+    },
+    {
+      "id": 1780,
+      "th": "เขา",
+      "cz": "roh, rohy (zvíř.)",
+      "sk": "roh, rohy (zvier.)",
+      "czph": "khau",
+      "skph": "khau"
+    },
+    {
+      "id": 1781,
+      "th": "แกะ",
+      "cz": "ovce",
+      "sk": "ovce",
+      "czph": "ké",
+      "skph": "ké"
+    },
+    {
+      "id": 1782,
+      "th": "แพะ",
+      "cz": "koza",
+      "sk": "koza",
+      "czph": "phé",
+      "skph": "phé"
+    },
+    {
+      "id": 1783,
+      "th": "หมูป็า",
+      "cz": "divoké prase",
+      "sk": "divoké prasa",
+      "czph": "mú pá",
+      "skph": "mú pá"
+    },
+    {
+      "id": 1784,
+      "th": "หมู",
+      "cz": "prase",
+      "sk": "prasa",
+      "czph": "mú",
+      "skph": "mú"
+    },
+    {
+      "id": 1785,
+      "th": "หมี",
+      "cz": "medvěd",
+      "sk": "medveď",
+      "czph": "mí",
+      "skph": "mí"
+    },
+    {
+      "id": 1786,
+      "th": "ลิง",
+      "cz": "opice",
+      "sk": "opice",
+      "czph": "ling",
+      "skph": "ling"
+    },
+    {
+      "id": 1787,
+      "th": "สิงโต",
+      "cz": "lev",
+      "sk": "lev",
+      "czph": "singtó",
+      "skph": "singtó"
+    },
+    {
+      "id": 1788,
+      "th": "เสือ (เสือโคร่ง)",
+      "cz": "tygr",
+      "sk": "tigr",
+      "czph": "súa / súa khróng",
+      "skph": "súa / súa khróng"
+    },
+    {
+      "id": 1789,
+      "th": "เสือดาว",
+      "cz": "leopard",
+      "sk": "leopard",
+      "czph": "súa dáu",
+      "skph": "súa dáu"
+    },
+    {
+      "id": 1790,
+      "th": "แมว",
+      "cz": "kočka",
+      "sk": "mačka",
+      "czph": "maéu",
+      "skph": "maéu"
+    },
+    {
+      "id": 1791,
+      "th": "อุ้งเล็บ",
+      "cz": "dráp, spár (zvíř.)",
+      "sk": "dráp, spár (zvier.)",
+      "czph": "unglep",
+      "skph": "unglep"
+    },
+    {
+      "id": 1792,
+      "th": "แรด",
+      "cz": "nosorožec",
+      "sk": "nosorožec",
+      "czph": "rét",
+      "skph": "rét"
+    },
+    {
+      "id": 1793,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "nýkhüprajókhtdsóp",
+      "skph": "nýkhüprajókhtdsóp"
+    }
+  ]
+}

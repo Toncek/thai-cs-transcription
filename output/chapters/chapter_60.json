@@ -1,0 +1,16 @@
+{
+  "id": 60,
+  "blockId": 6,
+  "name": "PRAX 6 – V práci a na úrade",
+  "orderIndex": 59,
+  "words": [
+    {
+      "id": 1750,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "nýkhüprajókhtdsóp",
+      "skph": "nýkhüprajókhtdsóp"
+    }
+  ]
+}

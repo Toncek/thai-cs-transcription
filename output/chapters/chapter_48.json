@@ -1,0 +1,152 @@
+{
+  "id": 48,
+  "blockId": 5,
+  "name": "Lieky",
+  "orderIndex": 47,
+  "words": [
+    {
+      "id": 1433,
+      "th": "การรักษาพยาบาล",
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "czph": "kánraksá phajábán",
+      "skph": "kánraksá phajábán"
+    },
+    {
+      "id": 1434,
+      "th": "เตียงคนไข้",
+      "cz": "nemocniční lůžko",
+      "sk": "nemocničné lôžko",
+      "czph": "týjang khon khaj",
+      "skph": "týjang khon khaj"
+    },
+    {
+      "id": 1435,
+      "th": "ผ้าคล้องแขน",
+      "cz": "páska, závěs (med.)",
+      "sk": "páska, závěs (med.)",
+      "czph": "phá khlóng khén",
+      "skph": "phá khlóng khén"
+    },
+    {
+      "id": 1436,
+      "th": "ไม้คํ้ายัน",
+      "cz": "berle",
+      "sk": "berle",
+      "czph": "máj kham jan",
+      "skph": "máj kham jan"
+    },
+    {
+      "id": 1437,
+      "th": "เฝัอก",
+      "cz": "sádra (med.)",
+      "sk": "sadra (med.)",
+      "czph": "fúak",
+      "skph": "fúak"
+    },
+    {
+      "id": 1438,
+      "th": "ยา",
+      "cz": "lék",
+      "sk": "liek",
+      "czph": "já",
+      "skph": "já"
+    },
+    {
+      "id": 1439,
+      "th": "ยาแก้หวัด",
+      "cz": "lék na nachlazení",
+      "sk": "liek na nachladnutie",
+      "czph": "já ké vat",
+      "skph": "já ké vat"
+    },
+    {
+      "id": 1440,
+      "th": "ยาหยอดตา",
+      "cz": "oční kapky",
+      "sk": "očné kvapky",
+      "czph": "já jót tá",
+      "skph": "já jót tá"
+    },
+    {
+      "id": 1441,
+      "th": "วิตามิน",
+      "cz": "vitamín",
+      "sk": "vitamín",
+      "czph": "vitamin",
+      "skph": "vitamin"
+    },
+    {
+      "id": 1442,
+      "th": "แคปซูล",
+      "cz": "tobolka, tableta",
+      "sk": "tabletka",
+      "czph": "khépsún",
+      "skph": "khépsún"
+    },
+    {
+      "id": 1443,
+      "th": "ยาเม็ด",
+      "cz": "tableta",
+      "sk": "tabletka",
+      "czph": "já met",
+      "skph": "já met"
+    },
+    {
+      "id": 1444,
+      "th": "ยาทา",
+      "cz": "mast (med.)",
+      "sk": "mast (med.)",
+      "czph": "já thá",
+      "skph": "já thá"
+    },
+    {
+      "id": 1445,
+      "th": "ยาปฏิชีวนะ",
+      "cz": "antibiotika",
+      "sk": "antibiotiká",
+      "czph": "já pathyčívaná",
+      "skph": "já pathyčívaná"
+    },
+    {
+      "id": 1446,
+      "th": "ยาลดไข้",
+      "cz": "lék proti horečce",
+      "sk": "liek proti horúčke",
+      "czph": "já lot khaj",
+      "skph": "já lot khaj"
+    },
+    {
+      "id": 1447,
+      "th": "ยาแก้ปวด",
+      "cz": "lék tišící bolest",
+      "sk": "lék tišící bolest",
+      "czph": "já ké puat",
+      "skph": "já ké puat"
+    },
+    {
+      "id": 1448,
+      "th": "ยาช่วยย่อย",
+      "cz": "lék na zažívání",
+      "sk": "liek na trávenie",
+      "czph": "já čúaj jój",
+      "skph": "já čúaj jój"
+    },
+    {
+      "id": 1449,
+      "th": "ยาจีน",
+      "cz": "čínská medicína (přírod.)",
+      "sk": "čínská medicína (přírod.)",
+      "czph": "já džín",
+      "skph": "já džín"
+    },
+    {
+      "id": 1450,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "nýkhüprajókhtdsóp",
+      "skph": "nýkhüprajókhtdsóp"
+    }
+  ]
+}

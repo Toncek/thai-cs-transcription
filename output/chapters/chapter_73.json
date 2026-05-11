@@ -1,0 +1,248 @@
+{
+  "id": 73,
+  "blockId": 8,
+  "name": "Hory, rieky, svetové strany",
+  "orderIndex": 72,
+  "words": [
+    {
+      "id": 2171,
+      "th": "โลก",
+      "cz": "svět",
+      "sk": "svet",
+      "czph": "lók",
+      "skph": "lók"
+    },
+    {
+      "id": 2172,
+      "th": "เทือกเขา",
+      "cz": "pohoří",
+      "sk": "pohorie",
+      "czph": "thúak khau",
+      "skph": "thúak khau"
+    },
+    {
+      "id": 2173,
+      "th": "เทือกเขาร็อคกี้",
+      "cz": "Rocky Mountains",
+      "sk": "Rocky Mountains",
+      "czph": "thúak khau rokký",
+      "skph": "thúak khau rokký"
+    },
+    {
+      "id": 2174,
+      "th": "เทือกเขาแอนดีส",
+      "cz": "Andy",
+      "sk": "Andy",
+      "czph": "thúak khau éndýs",
+      "skph": "thúak khau éndýs"
+    },
+    {
+      "id": 2175,
+      "th": "เทือกเขาแอลปส",
+      "cz": "Alpy",
+      "sk": "Alpy",
+      "czph": "thúak khau élp",
+      "skph": "thúak khau élp"
+    },
+    {
+      "id": 2176,
+      "th": "เทือกเขายูราล",
+      "cz": "Ural",
+      "sk": "Urál",
+      "czph": "thúak khau júrán",
+      "skph": "thúak khau júrán"
+    },
+    {
+      "id": 2177,
+      "th": "เทือกเขาหิมาลัย",
+      "cz": "Himaláje",
+      "sk": "Himaláje",
+      "czph": "thúak khau hymálaj",
+      "skph": "thúak khau hymálaj"
+    },
+    {
+      "id": 2178,
+      "th": "ทะเลทราย",
+      "cz": "pouštˇ",
+      "sk": "púšť",
+      "czph": "thalé sáj",
+      "skph": "thalé sáj"
+    },
+    {
+      "id": 2179,
+      "th": "ทะเลทรายชาฮาร่า",
+      "cz": "Sahara",
+      "sk": "Sahara",
+      "czph": "thalé sáj sáhárá",
+      "skph": "thalé sáj sáhárá"
+    },
+    {
+      "id": 2180,
+      "th": "ทะเลทรายรุบแอลคาลี",
+      "cz": "Rub´al Khali",
+      "sk": "Rub´al Khali",
+      "czph": "thalé sáj rúp él khálí",
+      "skph": "thalé sáj rúp él khálí"
+    },
+    {
+      "id": 2181,
+      "th": "แม่นํ้า",
+      "cz": "řeka",
+      "sk": "řeka",
+      "czph": "mé nám",
+      "skph": "mé nám"
+    },
+    {
+      "id": 2182,
+      "th": "แม่นํ้ามิสซิสซิปปฺ๊",
+      "cz": "Mississippi",
+      "sk": "Mississippi",
+      "czph": "ménám míssíssíppí",
+      "skph": "ménám míssíssíppí"
+    },
+    {
+      "id": 2183,
+      "th": "แม่นํ้าอะเมซอน",
+      "cz": "Amazonka",
+      "sk": "Amazonka",
+      "czph": "ménám ameson",
+      "skph": "ménám ameson"
+    },
+    {
+      "id": 2184,
+      "th": "แม่นํ้าดานูบ",
+      "cz": "Dunaj",
+      "sk": "Dunaj",
+      "czph": "ménám dánúp",
+      "skph": "ménám dánúp"
+    },
+    {
+      "id": 2185,
+      "th": "แม่นํ้าไนล์",
+      "cz": "Nil",
+      "sk": "Níl",
+      "czph": "ménám náj",
+      "skph": "ménám náj"
+    },
+    {
+      "id": 2186,
+      "th": "แม่นํ้าไนเจอร์",
+      "cz": "Niger",
+      "sk": "Niger",
+      "czph": "ménám najdžé",
+      "skph": "ménám najdžé"
+    },
+    {
+      "id": 2187,
+      "th": "แม่นํ้าคองโก",
+      "cz": "Kongo",
+      "sk": "Kongo",
+      "czph": "ménám khongkó",
+      "skph": "ménám khongkó"
+    },
+    {
+      "id": 2188,
+      "th": "แม่นํ้าสินธุ",
+      "cz": "Indus",
+      "sk": "Indus",
+      "czph": "ménám sinthu",
+      "skph": "ménám sinthu"
+    },
+    {
+      "id": 2189,
+      "th": "แม่นํ้าคงคา",
+      "cz": "Ganga",
+      "sk": "Ganga",
+      "czph": "ménám khongkhá",
+      "skph": "ménám khongkhá"
+    },
+    {
+      "id": 2190,
+      "th": "แม่นํ้าโขง",
+      "cz": "Mekong",
+      "sk": "Mekong",
+      "czph": "ménám khóng",
+      "skph": "ménám khóng"
+    },
+    {
+      "id": 2191,
+      "th": "แม่นํ้าเหลือง",
+      "cz": "Žlutá řeka (nebo také)",
+      "sk": "Žltá rieka (alebo aj)",
+      "czph": "ménám lúang",
+      "skph": "ménám lúang"
+    },
+    {
+      "id": 2192,
+      "th": "แม่นํ้าฮวงโห",
+      "cz": "Huang",
+      "sk": "Huang",
+      "czph": "ménám huanghó",
+      "skph": "ménám huanghó"
+    },
+    {
+      "id": 2193,
+      "th": "แม่นํ้าแยงชีเกียง",
+      "cz": "Yangtze",
+      "sk": "Yangtze",
+      "czph": "ménám jéngsíkyjang",
+      "skph": "ménám jéngsíkyjang"
+    },
+    {
+      "id": 2194,
+      "th": "แม่นํ้าจ้าพระยา",
+      "cz": "Čao pchrajá",
+      "sk": "Čao pchrajá",
+      "czph": "ménám čaophrajá",
+      "skph": "ménám čaophrajá"
+    },
+    {
+      "id": 2195,
+      "th": "ทิศ",
+      "cz": "světová strana",
+      "sk": "svetová strana",
+      "czph": "thyt",
+      "skph": "thyt"
+    },
+    {
+      "id": 2196,
+      "th": "ตะวันออก",
+      "cz": "východ",
+      "sk": "východ",
+      "czph": "tavan ók",
+      "skph": "tavan ók"
+    },
+    {
+      "id": 2197,
+      "th": "ตะวันตก",
+      "cz": "západ",
+      "sk": "západ",
+      "czph": "tavan tok",
+      "skph": "tavan tok"
+    },
+    {
+      "id": 2198,
+      "th": "เหนือ",
+      "cz": "sever",
+      "sk": "sever",
+      "czph": "núa",
+      "skph": "núa"
+    },
+    {
+      "id": 2199,
+      "th": "ใต้",
+      "cz": "jih",
+      "sk": "juh",
+      "czph": "táj",
+      "skph": "táj"
+    },
+    {
+      "id": 2200,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "nýkhüprajókhtdsóp",
+      "skph": "nýkhüprajókhtdsóp"
+    }
+  ]
+}

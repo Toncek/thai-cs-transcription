@@ -1,0 +1,344 @@
+{
+  "id": 6,
+  "blockId": 1,
+  "name": "Rodina",
+  "orderIndex": 5,
+  "words": [
+    {
+      "id": 115,
+      "th": "ครอบครัว",
+      "cz": "rodina",
+      "sk": "rodina",
+      "czph": "khrób khrúa",
+      "skph": "khrób khrúa"
+    },
+    {
+      "id": 116,
+      "th": "ปู็",
+      "cz": "dědeček (z otcovy strany)",
+      "sk": "dedko (z otcovej strany)",
+      "czph": "pú",
+      "skph": "pú"
+    },
+    {
+      "id": 117,
+      "th": "ย่า",
+      "cz": "babička (z otcovy strany)",
+      "sk": "babička (z otcovy strany)",
+      "czph": "já",
+      "skph": "já"
+    },
+    {
+      "id": 118,
+      "th": "ตา",
+      "cz": "dědeček (z matčiny strany)",
+      "sk": "dedko (z matkiny strany)",
+      "czph": "tá",
+      "skph": "tá"
+    },
+    {
+      "id": 119,
+      "th": "ยาย",
+      "cz": "babička (z matčiny strany)",
+      "sk": "babička (z matkiny strany)",
+      "czph": "jáj",
+      "skph": "jáj"
+    },
+    {
+      "id": 120,
+      "th": "ลุง",
+      "cz": "strýc (starší bratr rodičů)",
+      "sk": "strýko (starší brat rodičov)",
+      "czph": "lung",
+      "skph": "lung"
+    },
+    {
+      "id": 121,
+      "th": "ปา",
+      "cz": "teta (starší sestra rodičů)",
+      "sk": "teta (staršia sestra rodičov)",
+      "czph": "pá",
+      "skph": "pá"
+    },
+    {
+      "id": 122,
+      "th": "น้า",
+      "cz": "teta, strýc (ml.bratr nebo sestra matky)",
+      "sk": "teta, strýc (ml.bratr nebo sestra matky)",
+      "czph": "ná",
+      "skph": "ná"
+    },
+    {
+      "id": 123,
+      "th": "อา",
+      "cz": "teta, strýc (ml.bratr nebo sestra otce)",
+      "sk": "teta, strýc (ml.bratr nebo sestra otce)",
+      "czph": "á",
+      "skph": "á"
+    },
+    {
+      "id": 124,
+      "th": "พ่อ",
+      "cz": "otec",
+      "sk": "otec",
+      "czph": "phó",
+      "skph": "phó"
+    },
+    {
+      "id": 125,
+      "th": "แม่",
+      "cz": "matka",
+      "sk": "matka",
+      "czph": "mé",
+      "skph": "mé"
+    },
+    {
+      "id": 126,
+      "th": "ลูกชาย",
+      "cz": "syn",
+      "sk": "syn",
+      "czph": "lúk čáj",
+      "skph": "lúk čáj"
+    },
+    {
+      "id": 127,
+      "th": "ลูกสาว",
+      "cz": "dcera",
+      "sk": "dcéra",
+      "czph": "lúk sáu",
+      "skph": "lúk sáu"
+    },
+    {
+      "id": 128,
+      "th": "พี่ชาย",
+      "cz": "bratr (starší)",
+      "sk": "brat (starší)",
+      "czph": "phý čáj",
+      "skph": "phý čáj"
+    },
+    {
+      "id": 129,
+      "th": "พี่สาว",
+      "cz": "sestra (starší)",
+      "sk": "sestra (starší)",
+      "czph": "phý sáu",
+      "skph": "phý sáu"
+    },
+    {
+      "id": 130,
+      "th": "น้องชาย",
+      "cz": "bratr (mladší)",
+      "sk": "brat (mladší)",
+      "czph": "nóng čáj",
+      "skph": "nóng čáj"
+    },
+    {
+      "id": 131,
+      "th": "น้องสาว",
+      "cz": "sestra (mladší)",
+      "sk": "sestra (mladší)",
+      "czph": "nóng sáu",
+      "skph": "nóng sáu"
+    },
+    {
+      "id": 132,
+      "th": "ลูกพี่ ลูกน้อง",
+      "cz": "sestřenice, bratranec",
+      "sk": "sesternica, bratranec",
+      "czph": "lúk phý, lúk nóng",
+      "skph": "lúk phý, lúk nóng"
+    },
+    {
+      "id": 133,
+      "th": "หลาน",
+      "cz": "vnouče",
+      "sk": "vnuk",
+      "czph": "lán",
+      "skph": "lán"
+    },
+    {
+      "id": 134,
+      "th": "หลานชาย",
+      "cz": "synovec",
+      "sk": "synovec",
+      "czph": "lán čáj",
+      "skph": "lán čáj"
+    },
+    {
+      "id": 135,
+      "th": "หลานสาว",
+      "cz": "neteř",
+      "sk": "neteř",
+      "czph": "lán sáu",
+      "skph": "lán sáu"
+    },
+    {
+      "id": 136,
+      "th": "สาม ี",
+      "cz": "manžel",
+      "sk": "manžel",
+      "czph": "sámí",
+      "skph": "sámí"
+    },
+    {
+      "id": 137,
+      "th": "ภรรยา",
+      "cz": "manželka",
+      "sk": "manželka",
+      "czph": "phanrajá",
+      "skph": "phanrajá"
+    },
+    {
+      "id": 138,
+      "th": "เมีย",
+      "cz": "manželka",
+      "sk": "manželka",
+      "czph": "míja",
+      "skph": "míja"
+    },
+    {
+      "id": 139,
+      "th": "พ่อแม่",
+      "cz": "rodiče",
+      "sk": "rodičia",
+      "czph": "phó mé",
+      "skph": "phó mé"
+    },
+    {
+      "id": 140,
+      "th": "ลูก",
+      "cz": "dítě",
+      "sk": "dieťa",
+      "czph": "lúk",
+      "skph": "lúk"
+    },
+    {
+      "id": 141,
+      "th": "ลูกชายคนโต",
+      "cz": "syn (nejstarší)",
+      "sk": "syn (najstarší)",
+      "czph": "lúk čáj khontó",
+      "skph": "lúk čáj khontó"
+    },
+    {
+      "id": 142,
+      "th": "ลูกสาวคนรอง",
+      "cz": "dcera (druhorozená)",
+      "sk": "dcéra (druhorodená)",
+      "czph": "lúk sáu khon róng",
+      "skph": "lúk sáu khon róng"
+    },
+    {
+      "id": 143,
+      "th": "ลูกคนสุดท้อง",
+      "cz": "dítě (nejmladší)",
+      "sk": "dieťa (najmladšie)",
+      "czph": "lúk khon sut thóng",
+      "skph": "lúk khon sut thóng"
+    },
+    {
+      "id": 144,
+      "th": "ลูกสาวคนโต",
+      "cz": "dcera (nejstarší)",
+      "sk": "dcéra (najstaršia)",
+      "czph": "lúk sau khontó",
+      "skph": "lúk sau khontó"
+    },
+    {
+      "id": 145,
+      "th": "ลูกชายคนรอง",
+      "cz": "syn (druhorozený)",
+      "sk": "syn (druhorodený)",
+      "czph": "lúk čáj khon róng",
+      "skph": "lúk čáj khon róng"
+    },
+    {
+      "id": 146,
+      "th": "พ่อตา",
+      "cz": "tchán (otec manželky)",
+      "sk": "tchán (otec manželky)",
+      "czph": "phó tá",
+      "skph": "phó tá"
+    },
+    {
+      "id": 147,
+      "th": "พ่อสาม ี",
+      "cz": "tchán (otec manžela)",
+      "sk": "tchán (otec manžela)",
+      "czph": "phó sámí",
+      "skph": "phó sámí"
+    },
+    {
+      "id": 148,
+      "th": "แม่ยาย",
+      "cz": "tchyně (matka manželky)",
+      "sk": "tchyně (matka manželky)",
+      "czph": "mé jáj",
+      "skph": "mé jáj"
+    },
+    {
+      "id": 149,
+      "th": "แม่สามี",
+      "cz": "tchyně (matka manžela)",
+      "sk": "tchyně (matka manžela)",
+      "czph": "mé sámí",
+      "skph": "mé sámí"
+    },
+    {
+      "id": 150,
+      "th": "ลูกสะใภ้",
+      "cz": "švagrová",
+      "sk": "švagr (manželka ml. brata)",
+      "czph": "lúk saphaj",
+      "skph": "lúk saphaj"
+    },
+    {
+      "id": 151,
+      "th": "ลูกเขย",
+      "cz": "švagr",
+      "sk": "švagr",
+      "czph": "lúk khej",
+      "skph": "lúk khej"
+    },
+    {
+      "id": 152,
+      "th": "พี่สะใภ ้",
+      "cz": "švagrová (manželka st.bratra)",
+      "sk": "švagrová (manželka st.bratra)",
+      "czph": "phý saphaj",
+      "skph": "phý saphaj"
+    },
+    {
+      "id": 153,
+      "th": "พี่เขย",
+      "cz": "švagr (manžel st.sestry)",
+      "sk": "švagr (manžel staršej sestry)",
+      "czph": "phý khéj",
+      "skph": "phý khéj"
+    },
+    {
+      "id": 154,
+      "th": "น้องสะใภ้",
+      "cz": "švagrová(manželka ml.bratra)",
+      "sk": "švagrová (manželka mladšieho brata)",
+      "czph": "nóng saphaj",
+      "skph": "nóng saphaj"
+    },
+    {
+      "id": 155,
+      "th": "น้องเขย",
+      "cz": "švagr (manžel ml. sestry)",
+      "sk": "švagr (manžel mladšej sestry)",
+      "czph": "nóng khéj",
+      "skph": "nóng khéj"
+    },
+    {
+      "id": 156,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "nýkhüprajókhtdsóp",
+      "skph": "nýkhüprajókhtdsóp"
+    }
+  ]
+}

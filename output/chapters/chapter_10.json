@@ -1,0 +1,16 @@
+{
+  "id": 10,
+  "blockId": 1,
+  "name": "PRAX 1 – Základná konverzácia",
+  "orderIndex": 9,
+  "words": [
+    {
+      "id": 230,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "nýkhüprajókhtdsóp",
+      "skph": "nýkhüprajókhtdsóp"
+    }
+  ]
+}

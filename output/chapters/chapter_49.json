@@ -1,0 +1,272 @@
+{
+  "id": 49,
+  "blockId": 5,
+  "name": "Prídavné mená III",
+  "orderIndex": 48,
+  "words": [
+    {
+      "id": 1451,
+      "th": "เผ็ด",
+      "cz": "pálivý",
+      "sk": "pálivý",
+      "czph": "phet",
+      "skph": "phet"
+    },
+    {
+      "id": 1452,
+      "th": "เปรี้ยว",
+      "cz": "kyselý",
+      "sk": "kyselý",
+      "czph": "péríju",
+      "skph": "péríju"
+    },
+    {
+      "id": 1453,
+      "th": "หวาน",
+      "cz": "sladký",
+      "sk": "sladký",
+      "czph": "ván",
+      "skph": "ván"
+    },
+    {
+      "id": 1454,
+      "th": "เค็ม",
+      "cz": "slaný",
+      "sk": "slaný",
+      "czph": "khem",
+      "skph": "khem"
+    },
+    {
+      "id": 1455,
+      "th": "จืด",
+      "cz": "lehký, light",
+      "sk": "ľahký, light",
+      "czph": "džút",
+      "skph": "džút"
+    },
+    {
+      "id": 1456,
+      "th": "จัด",
+      "cz": "silný",
+      "sk": "silný",
+      "czph": "džat",
+      "skph": "džat"
+    },
+    {
+      "id": 1457,
+      "th": "น่ากลียด",
+      "cz": "ošklivý",
+      "sk": "škaredý",
+      "czph": "ná kín jot",
+      "skph": "ná kín jot"
+    },
+    {
+      "id": 1458,
+      "th": "สวย",
+      "cz": "hezký, krásný",
+      "sk": "pekný, krásny",
+      "czph": "suaj",
+      "skph": "suaj"
+    },
+    {
+      "id": 1459,
+      "th": "สกปรก",
+      "cz": "špinavý",
+      "sk": "špinavý",
+      "czph": "sok prk",
+      "skph": "sok prk"
+    },
+    {
+      "id": 1460,
+      "th": "สะอาด",
+      "cz": "čistý",
+      "sk": "čistý",
+      "czph": "sa át",
+      "skph": "sa át"
+    },
+    {
+      "id": 1461,
+      "th": "เงียบ",
+      "cz": "tichý, klidný",
+      "sk": "tichý, pokojný",
+      "czph": "giap",
+      "skph": "giap"
+    },
+    {
+      "id": 1462,
+      "th": "อึกทึก, จอแจ",
+      "cz": "hlučný",
+      "sk": "hlučný",
+      "czph": "uk thuk , džó džé",
+      "skph": "uk thuk , džó džé"
+    },
+    {
+      "id": 1463,
+      "th": "ชอบ",
+      "cz": "milý",
+      "sk": "milý",
+      "czph": "čóp",
+      "skph": "čóp"
+    },
+    {
+      "id": 1464,
+      "th": "เกลียด",
+      "cz": "odporný, nenáviděný",
+      "sk": "odporný, nenávidený",
+      "czph": "kélíjt",
+      "skph": "kélíjt"
+    },
+    {
+      "id": 1465,
+      "th": "เก่ง",
+      "cz": "vynikající, výborný",
+      "sk": "vynikajúci, výborný",
+      "czph": "kéng",
+      "skph": "kéng"
+    },
+    {
+      "id": 1466,
+      "th": "ไม่เก่ง",
+      "cz": "špatný (výkon)",
+      "sk": "špatný (výkon)",
+      "czph": "maj kéng",
+      "skph": "maj kéng"
+    },
+    {
+      "id": 1467,
+      "th": "เรียบ, ขรึม",
+      "cz": "hladký, rovný",
+      "sk": "hladký, rovný",
+      "czph": "riap , khrum",
+      "skph": "riap , khrum"
+    },
+    {
+      "id": 1468,
+      "th": "ฉูดฉาด",
+      "cz": "nápadný",
+      "sk": "nápadný",
+      "czph": "čút čát",
+      "skph": "čút čát"
+    },
+    {
+      "id": 1469,
+      "th": "สําคัญ",
+      "cz": "důležitý, významný",
+      "sk": "dôležitý, významný",
+      "czph": "sam khan",
+      "skph": "sam khan"
+    },
+    {
+      "id": 1470,
+      "th": "มีชื่อเสียง",
+      "cz": "slavný, proslulý",
+      "sk": "slávny, preslávny",
+      "czph": "mí čü siang",
+      "skph": "mí čü siang"
+    },
+    {
+      "id": 1471,
+      "th": "สุข",
+      "cz": "šťastný",
+      "sk": "šťastný",
+      "czph": "suk",
+      "skph": "suk"
+    },
+    {
+      "id": 1472,
+      "th": "ทุกข์",
+      "cz": "nešťastný",
+      "sk": "nešťastný",
+      "czph": "thuk",
+      "skph": "thuk"
+    },
+    {
+      "id": 1473,
+      "th": "หึงหวง",
+      "cz": "žárlivý",
+      "sk": "žiarlivý",
+      "czph": "hung vong",
+      "skph": "hung vong"
+    },
+    {
+      "id": 1474,
+      "th": "เจ้าชู้",
+      "cz": "nevěrný, záletník",
+      "sk": "neverný, zrádca",
+      "czph": "džao čú",
+      "skph": "džao čú"
+    },
+    {
+      "id": 1475,
+      "th": "โบราณ",
+      "cz": "tradiční, starobylý",
+      "sk": "tradičný, starobylý",
+      "czph": "bó rán",
+      "skph": "bó rán"
+    },
+    {
+      "id": 1476,
+      "th": "สมัย",
+      "cz": "moderní",
+      "sk": "moderný",
+      "czph": "samaj",
+      "skph": "samaj"
+    },
+    {
+      "id": 1477,
+      "th": "คม",
+      "cz": "ostrý",
+      "sk": "ostrý",
+      "czph": "khom",
+      "skph": "khom"
+    },
+    {
+      "id": 1478,
+      "th": "ทื่อ",
+      "cz": "tupý",
+      "sk": "tupý",
+      "czph": "thü",
+      "skph": "thü"
+    },
+    {
+      "id": 1479,
+      "th": "ฉลาด",
+      "cz": "chytrý",
+      "sk": "chytrý",
+      "czph": "čalát",
+      "skph": "čalát"
+    },
+    {
+      "id": 1480,
+      "th": "โง่เง่า",
+      "cz": "hloupý",
+      "sk": "hlúpy",
+      "czph": "gó gao",
+      "skph": "gó gao"
+    },
+    {
+      "id": 1481,
+      "th": "บ้า",
+      "cz": "bláznivý",
+      "sk": "bláznivý",
+      "czph": "bá",
+      "skph": "bá"
+    },
+    {
+      "id": 1482,
+      "th": "รวย",
+      "cz": "bohatý",
+      "sk": "bohatý",
+      "czph": "ruaj",
+      "skph": "ruaj"
+    },
+    {
+      "id": 1483,
+      "th": "คนจน",
+      "cz": "chudý",
+      "sk": "chudý",
+      "czph": "khon džon",
+      "skph": "khon džon"
+    }
+  ]
+}

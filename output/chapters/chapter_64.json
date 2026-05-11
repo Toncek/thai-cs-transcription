@@ -1,0 +1,312 @@
+{
+  "id": 64,
+  "blockId": 7,
+  "name": "Počasie",
+  "orderIndex": 63,
+  "words": [
+    {
+      "id": 1883,
+      "th": "อากาศ",
+      "cz": "počasí",
+      "sk": "počasie",
+      "czph": "á kát",
+      "skph": "á kát"
+    },
+    {
+      "id": 1884,
+      "th": "ฦดูใบไม้ผลิ",
+      "cz": "jaro",
+      "sk": "jar",
+      "czph": "?a dú baj maj phaly",
+      "skph": "?a dú baj maj phaly"
+    },
+    {
+      "id": 1885,
+      "th": "ฦดูร้อน",
+      "cz": "léto",
+      "sk": "léto",
+      "czph": "?a dú rón",
+      "skph": "?a dú rón"
+    },
+    {
+      "id": 1886,
+      "th": "ฦดูฝน",
+      "cz": "období dešťů",
+      "sk": "dážďové obdobie",
+      "czph": "?a dú fon",
+      "skph": "?a dú fon"
+    },
+    {
+      "id": 1887,
+      "th": "ฦดูใบไม้ร่วง",
+      "cz": "podzim",
+      "sk": "jeseň",
+      "czph": "?a dú baj maj ruang",
+      "skph": "?a dú baj maj ruang"
+    },
+    {
+      "id": 1888,
+      "th": "ฦดูหนาว",
+      "cz": "zima",
+      "sk": "zima",
+      "czph": "?a dú náu",
+      "skph": "?a dú náu"
+    },
+    {
+      "id": 1889,
+      "th": "มีเมฆ",
+      "cz": "oblačno",
+      "sk": "oblačno",
+      "czph": "mí mék",
+      "skph": "mí mék"
+    },
+    {
+      "id": 1890,
+      "th": "มีฝน",
+      "cz": "deštivo",
+      "sk": "daždivo",
+      "czph": "mí fon",
+      "skph": "mí fon"
+    },
+    {
+      "id": 1891,
+      "th": "ท้องฟาแจ่มใส",
+      "cz": "jasno",
+      "sk": "jasno",
+      "czph": "thóng fa ? á džém saj",
+      "skph": "thóng fa ? á džém saj"
+    },
+    {
+      "id": 1892,
+      "th": "มีลม",
+      "cz": "větrno",
+      "sk": "veterno",
+      "czph": "mí lom",
+      "skph": "mí lom"
+    },
+    {
+      "id": 1893,
+      "th": "มีหิมะ",
+      "cz": "sněžení",
+      "sk": "snehové zrážky",
+      "czph": "mí hi ma",
+      "skph": "mí hi ma"
+    },
+    {
+      "id": 1894,
+      "th": "ฟาร้อง",
+      "cz": "hrom, hromobití",
+      "sk": "hromy",
+      "czph": "fa ? á róng",
+      "skph": "fa ? á róng"
+    },
+    {
+      "id": 1895,
+      "th": "ฟาผ่า",
+      "cz": "blesk",
+      "sk": "blesk",
+      "czph": "fa ? á phá",
+      "skph": "fa ? á phá"
+    },
+    {
+      "id": 1896,
+      "th": "พาย ุ",
+      "cz": "bouře",
+      "sk": "búrka",
+      "czph": "pháj u",
+      "skph": "pháj u"
+    },
+    {
+      "id": 1897,
+      "th": "ลูกเห็บ",
+      "cz": "krupobití",
+      "sk": "krupobití",
+      "czph": "lúk hep",
+      "skph": "lúk hep"
+    },
+    {
+      "id": 1898,
+      "th": "อุณหภูนิ",
+      "cz": "teplota",
+      "sk": "teplota",
+      "czph": "unha phú ny",
+      "skph": "unha phú ny"
+    },
+    {
+      "id": 1899,
+      "th": "ความกดอากาศสูง",
+      "cz": "vysoký tlak, tlaková výše",
+      "sk": "vysoký tlak",
+      "czph": "khuaám kot á kát súng",
+      "skph": "khuaám kot á kát súng"
+    },
+    {
+      "id": 1900,
+      "th": "ความกดอากาศตํ่า",
+      "cz": "nízký tlak, tlaková níže",
+      "sk": "nízky tlak",
+      "czph": "khuaám kot á ká sot amá",
+      "skph": "khuaám kot á ká sot amá"
+    },
+    {
+      "id": 1901,
+      "th": "ความชื้น",
+      "cz": "vlhkost",
+      "sk": "vlhkosť",
+      "czph": "khuaám čún",
+      "skph": "khuaám čún"
+    },
+    {
+      "id": 1902,
+      "th": "อุ่น",
+      "cz": "vlažný",
+      "sk": "vlažný",
+      "czph": "un",
+      "skph": "un"
+    },
+    {
+      "id": 1903,
+      "th": "ร้อน",
+      "cz": "horký",
+      "sk": "horúci",
+      "czph": "rón",
+      "skph": "rón"
+    },
+    {
+      "id": 1904,
+      "th": "เย็น",
+      "cz": "studený, chladný",
+      "sk": "studený, chladný",
+      "czph": "jen",
+      "skph": "jen"
+    },
+    {
+      "id": 1905,
+      "th": "หนาว",
+      "cz": "zima, chlad",
+      "sk": "zima, chlad",
+      "czph": "náu",
+      "skph": "náu"
+    },
+    {
+      "id": 1906,
+      "th": "อักขระ",
+      "cz": "abeceda",
+      "sk": "abeceda",
+      "czph": "ak khona",
+      "skph": "ak khona"
+    },
+    {
+      "id": 1907,
+      "th": "ใ",
+      "cz": "slova s „aj“",
+      "sk": "slová s „aj“",
+      "czph": "aj",
+      "skph": "aj"
+    },
+    {
+      "id": 1908,
+      "th": "ใกล้",
+      "cz": "blízko",
+      "sk": "blízko",
+      "czph": "kajn",
+      "skph": "kajn"
+    },
+    {
+      "id": 1909,
+      "th": "ใคร",
+      "cz": "kdo, někdo",
+      "sk": "kto, niekto",
+      "czph": "khajn",
+      "skph": "khajn"
+    },
+    {
+      "id": 1910,
+      "th": "ใคร่",
+      "cz": "chtít, raději",
+      "sk": "chtít, raději",
+      "czph": "khajn",
+      "skph": "khajn"
+    },
+    {
+      "id": 1911,
+      "th": "ใจ",
+      "cz": "srdce, povaha, stav mysli",
+      "sk": "srdce, povaha, stav mysle",
+      "czph": "džaj",
+      "skph": "džaj"
+    },
+    {
+      "id": 1912,
+      "th": "ใช่",
+      "cz": "ano",
+      "sk": "áno",
+      "czph": "čaj",
+      "skph": "čaj"
+    },
+    {
+      "id": 1913,
+      "th": "ใช้",
+      "cz": "(po) užívat",
+      "sk": "(po) užívať",
+      "czph": "čaj",
+      "skph": "čaj"
+    },
+    {
+      "id": 1914,
+      "th": "ใด",
+      "cz": "ten, kdo, který",
+      "sk": "ten, kto, ktorý",
+      "czph": "daj",
+      "skph": "daj"
+    },
+    {
+      "id": 1915,
+      "th": "ใต้",
+      "cz": "jih",
+      "sk": "juh",
+      "czph": "taj",
+      "skph": "taj"
+    },
+    {
+      "id": 1916,
+      "th": "ใน",
+      "cz": "v, kde, kam",
+      "sk": "v, kde, kam",
+      "czph": "naj",
+      "skph": "naj"
+    },
+    {
+      "id": 1917,
+      "th": "ใบ",
+      "cz": "list",
+      "sk": "list",
+      "czph": "baj",
+      "skph": "baj"
+    },
+    {
+      "id": 1918,
+      "th": "ใบ้",
+      "cz": "němý",
+      "sk": "neúplný",
+      "czph": "baj",
+      "skph": "baj"
+    },
+    {
+      "id": 1919,
+      "th": "ใฝ็",
+      "cz": "uvažovat",
+      "sk": "uvažovať",
+      "czph": "faj",
+      "skph": "faj"
+    },
+    {
+      "id": 1920,
+      "th": "ใย",
+      "cz": "vlákno",
+      "sk": "vlákno",
+      "czph": "jaj",
+      "skph": "jaj"
+    }
+  ]
+}

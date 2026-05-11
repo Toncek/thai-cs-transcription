@@ -1,0 +1,224 @@
+{
+  "id": 24,
+  "blockId": 3,
+  "name": "Reštaurácia I",
+  "orderIndex": 23,
+  "words": [
+    {
+      "id": 694,
+      "th": "ภายในภัตตาคาร",
+      "cz": "v restauraci",
+      "sk": "v reštaurácii",
+      "czph": "pháj naj phat tá khán",
+      "skph": "pháj naj phat tá khán"
+    },
+    {
+      "id": 695,
+      "th": "รายการอาหาร",
+      "cz": "jídelní lístek",
+      "sk": "jídelní lístek",
+      "czph": "ráj kán á hán",
+      "skph": "ráj kán á hán"
+    },
+    {
+      "id": 696,
+      "th": "เมนู",
+      "cz": "menu",
+      "sk": "jedálny lístok",
+      "czph": "mé nú",
+      "skph": "mé nú"
+    },
+    {
+      "id": 697,
+      "th": "พนักงานเสิร์ฟชาย",
+      "cz": "číšník",
+      "sk": "číšnik",
+      "czph": "phanak gán söfa čáj",
+      "skph": "phanak gán söfa čáj"
+    },
+    {
+      "id": 698,
+      "th": "พนักงานเสิร์ฟหญง",
+      "cz": "číšnice",
+      "sk": "číšnica",
+      "czph": "phanak gán söfa jong",
+      "skph": "phanak gán söfa jong"
+    },
+    {
+      "id": 699,
+      "th": "ผ้ากันเป฿๊อน",
+      "cz": "zástěra",
+      "sk": "zástera",
+      "czph": "phá kan pé ?ana",
+      "skph": "phá kan pé ?ana"
+    },
+    {
+      "id": 700,
+      "th": "โต๊ะ",
+      "cz": "stůl",
+      "sk": "stôl",
+      "czph": "tóa",
+      "skph": "tóa"
+    },
+    {
+      "id": 701,
+      "th": "เก้าอี้",
+      "cz": "židle",
+      "sk": "židle",
+      "czph": "kao í",
+      "skph": "kao í"
+    },
+    {
+      "id": 702,
+      "th": "ผ้าเช็ดปาก",
+      "cz": "ubrousek",
+      "sk": "ubrus",
+      "czph": "phá čet pák",
+      "skph": "phá čet pák"
+    },
+    {
+      "id": 703,
+      "th": "ผ้าเช็ดมือ",
+      "cz": "vlhká utěrka",
+      "sk": "vlhká utierka",
+      "czph": "phá čet mü",
+      "skph": "phá čet mü"
+    },
+    {
+      "id": 704,
+      "th": "ช้อน",
+      "cz": "lžíce",
+      "sk": "lyžica",
+      "czph": "čón",
+      "skph": "čón"
+    },
+    {
+      "id": 705,
+      "th": "ส้อม",
+      "cz": "vidlička",
+      "sk": "vidlička",
+      "czph": "sóm",
+      "skph": "sóm"
+    },
+    {
+      "id": 706,
+      "th": "มีด",
+      "cz": "nůž",
+      "sk": "nôž",
+      "czph": "mít",
+      "skph": "mít"
+    },
+    {
+      "id": 707,
+      "th": "ขนมปัง",
+      "cz": "chléb",
+      "sk": "chléb",
+      "czph": "khnm pang",
+      "skph": "khnm pang"
+    },
+    {
+      "id": 708,
+      "th": "ถ้งย",
+      "cz": "šálek",
+      "sk": "šálik",
+      "czph": "thongja",
+      "skph": "thongja"
+    },
+    {
+      "id": 709,
+      "th": "จาน",
+      "cz": "talíř",
+      "sk": "tanier",
+      "czph": "džán",
+      "skph": "džán"
+    },
+    {
+      "id": 710,
+      "th": "ที่เขี่ยบุหรี่",
+      "cz": "popelník",
+      "sk": "popelník",
+      "czph": "thí khia bu rí",
+      "skph": "thí khia bu rí"
+    },
+    {
+      "id": 711,
+      "th": "ไม้ขีดไฟ",
+      "cz": "zápalky",
+      "sk": "zapaľky",
+      "czph": "maj khít faj",
+      "skph": "maj khít faj"
+    },
+    {
+      "id": 712,
+      "th": "ไฟแช็ค",
+      "cz": "zapalovač",
+      "sk": "zapaľovač",
+      "czph": "faj ček",
+      "skph": "faj ček"
+    },
+    {
+      "id": 713,
+      "th": "บุหรี่",
+      "cz": "cigarety",
+      "sk": "cigarety",
+      "czph": "bu rí",
+      "skph": "bu rí"
+    },
+    {
+      "id": 714,
+      "th": "ขวดเกลือ",
+      "cz": "slánka",
+      "sk": "soľnička",
+      "czph": "khuat kélü",
+      "skph": "khuat kélü"
+    },
+    {
+      "id": 715,
+      "th": "ขวดพริกไทย",
+      "cz": "pepřenka",
+      "sk": "čiernička",
+      "czph": "khuat phrik thaj",
+      "skph": "khuat phrik thaj"
+    },
+    {
+      "id": 716,
+      "th": "ไวน์",
+      "cz": "víno",
+      "sk": "víno",
+      "czph": "vaj",
+      "skph": "vaj"
+    },
+    {
+      "id": 717,
+      "th": "แก้งไวน์",
+      "cz": "sklenička na víno",
+      "sk": "sklenenka na víno",
+      "czph": "kéng vaj",
+      "skph": "kéng vaj"
+    },
+    {
+      "id": 718,
+      "th": "ที่เปูดไวน์",
+      "cz": "vývrtka",
+      "sk": "otvárač",
+      "czph": "thí pé dú vaj",
+      "skph": "thí pé dú vaj"
+    },
+    {
+      "id": 719,
+      "th": "วิสกื้",
+      "cz": "whisky",
+      "sk": "whisky",
+      "czph": "vi sakú",
+      "skph": "vi sakú"
+    },
+    {
+      "id": 720,
+      "th": "แขก",
+      "cz": "host",
+      "sk": "hosť",
+      "czph": "khék",
+      "skph": "khék"
+    }
+  ]
+}

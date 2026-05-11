@@ -1,0 +1,304 @@
+{
+  "id": 68,
+  "blockId": 7,
+  "name": "Thajský kostým a výrazy",
+  "orderIndex": 67,
+  "words": [
+    {
+      "id": 2026,
+      "th": "เครื่องแต่งกาย",
+      "cz": "kostým (tradiční)",
+      "sk": "kostým (tradičný)",
+      "czph": "khérüng téng káj",
+      "skph": "khérüng téng káj"
+    },
+    {
+      "id": 2027,
+      "th": "เครื่องแต่งญี่ปุ็น",
+      "cz": "kostým (japonský trad.)",
+      "sk": "kostým (japonský trad.)",
+      "czph": "khérüng téng jí pu na",
+      "skph": "khérüng téng jí pu na"
+    },
+    {
+      "id": 2028,
+      "th": "เสื้อคลุมกิโมโน",
+      "cz": "plášť pánský, kimono",
+      "sk": "plášť pánský, kimono",
+      "czph": "súa khlum ki mó nó",
+      "skph": "súa khlum ki mó nó"
+    },
+    {
+      "id": 2029,
+      "th": "กางเกงฮากามะ",
+      "cz": "kalhoty pánské (Jap.)",
+      "sk": "pánske nohavice (jap.)",
+      "czph": "káng kéng há ká ma",
+      "skph": "káng kéng há ká ma"
+    },
+    {
+      "id": 2030,
+      "th": "กิโมโน",
+      "cz": "kimono (ženské, Jap.)",
+      "sk": "kimono (ženské, jap.)",
+      "czph": "ki mó nó",
+      "skph": "ki mó nó"
+    },
+    {
+      "id": 2031,
+      "th": "ผ้าโอบิ",
+      "cz": "šerpa ke kimonu",
+      "sk": "šerpa ku kimonu",
+      "czph": "phá ó bi",
+      "skph": "phá ó bi"
+    },
+    {
+      "id": 2032,
+      "th": "สายรัดโอบิ",
+      "cz": "stuha na šerpě kimona",
+      "sk": "stuha na šerpe kimona",
+      "czph": "sáj rat ó bi",
+      "skph": "sáj rat ó bi"
+    },
+    {
+      "id": 2033,
+      "th": "เกี๊ยะ",
+      "cz": "dřeváky",
+      "sk": "drevené topánky",
+      "czph": "kia",
+      "skph": "kia"
+    },
+    {
+      "id": 2034,
+      "th": "ถุงเท้าทะบิ",
+      "cz": "ponožky (Jap.)",
+      "sk": "ponožky (Jap.)",
+      "czph": "thung thao tha bi",
+      "skph": "thung thao tha bi"
+    },
+    {
+      "id": 2035,
+      "th": "รองเท้าแตะโซริ",
+      "cz": "sandály (Jap.)",
+      "sk": "sandále (jap.)",
+      "czph": "róng thao téa só ri",
+      "skph": "róng thao téa só ri"
+    },
+    {
+      "id": 2036,
+      "th": "กิโมโนหน้าร้อน",
+      "cz": "kimono (ženské, letní)",
+      "sk": "kimono (ženské, letné)",
+      "czph": "ki mó nó ná rón",
+      "skph": "ki mó nó ná rón"
+    },
+    {
+      "id": 2037,
+      "th": "เสื้อคลุมทันเซ็น",
+      "cz": "šaty taneční (Jap.)",
+      "sk": "tanečné šaty (jap.)",
+      "czph": "súa khlum than sen",
+      "skph": "súa khlum than sen"
+    },
+    {
+      "id": 2038,
+      "th": "ชุดไทย",
+      "cz": "kostým (thajský trad.)",
+      "sk": "kostým (thajský trad.)",
+      "czph": "čut thaj",
+      "skph": "čut thaj"
+    },
+    {
+      "id": 2039,
+      "th": "เสื้อราชปะแตน",
+      "cz": "blůza mužská trad. thaj.",
+      "sk": "blůza mužská trad. thaj.",
+      "czph": "súa rát pa tén",
+      "skph": "súa rát pa tén"
+    },
+    {
+      "id": 2040,
+      "th": "ผ้าม่วง",
+      "cz": "kalhoty (k trad.th.oděvu)",
+      "sk": "nohavice (k trad.th.oděvu)",
+      "czph": "phá muang",
+      "skph": "phá muang"
+    },
+    {
+      "id": 2041,
+      "th": "ถุงท้า",
+      "cz": "ponožky",
+      "sk": "ponožky",
+      "czph": "thung thá",
+      "skph": "thung thá"
+    },
+    {
+      "id": 2042,
+      "th": "รองเท้า",
+      "cz": "boty",
+      "sk": "topánky",
+      "czph": "róng thao",
+      "skph": "róng thao"
+    },
+    {
+      "id": 2043,
+      "th": "ผ้าถุง",
+      "cz": "šaty (ženské, trad. th.)",
+      "sk": "šaty (ženské, trad. th.)",
+      "czph": "phá thung",
+      "skph": "phá thung"
+    },
+    {
+      "id": 2044,
+      "th": "เสื้อ",
+      "cz": "blůza",
+      "sk": "blúzka",
+      "czph": "súa",
+      "skph": "súa"
+    },
+    {
+      "id": 2045,
+      "th": "สไบ",
+      "cz": "sabaj (šerpa k trad.th.oděvu)",
+      "sk": "sabaj (šerpa k trad.th.oděvu)",
+      "czph": "sabaj",
+      "skph": "sabaj"
+    },
+    {
+      "id": 2046,
+      "th": "สะใภ้",
+      "cz": "přivdaná žena",
+      "sk": "príbraná žena",
+      "czph": "sa phaj",
+      "skph": "sa phaj"
+    },
+    {
+      "id": 2047,
+      "th": "ใส",
+      "cz": "čirý",
+      "sk": "čirý",
+      "czph": "saj",
+      "skph": "saj"
+    },
+    {
+      "id": 2048,
+      "th": "ใส่",
+      "cz": "dát do, vložit",
+      "sk": "dať do, vložiť",
+      "czph": "saj",
+      "skph": "saj"
+    },
+    {
+      "id": 2049,
+      "th": "ให้",
+      "cz": "dát, pro, nechat",
+      "sk": "dať, pre, nechať",
+      "czph": "haj",
+      "skph": "haj"
+    },
+    {
+      "id": 2050,
+      "th": "ใหญ่",
+      "cz": "velký",
+      "sk": "veľký",
+      "czph": "jaj",
+      "skph": "jaj"
+    },
+    {
+      "id": 2051,
+      "th": "ใหม่",
+      "cz": "nový",
+      "sk": "nový",
+      "czph": "maj",
+      "skph": "maj"
+    },
+    {
+      "id": 2052,
+      "th": "หลงใหล่",
+      "cz": "zamilovat se",
+      "sk": "zamilovat se",
+      "czph": "long laj",
+      "skph": "long laj"
+    },
+    {
+      "id": 2053,
+      "th": "ๆ",
+      "cz": "opakování slova",
+      "sk": "opakovanie slova",
+      "czph": "",
+      "skph": ""
+    },
+    {
+      "id": 2054,
+      "th": "ฯ",
+      "cz": "zkrácení slova",
+      "sk": "skrátenie slova",
+      "czph": "?",
+      "skph": "?"
+    },
+    {
+      "id": 2055,
+      "th": "ฯลฯ",
+      "cz": "a tak dále (atd.)",
+      "sk": "a tak ďalej (atď.)",
+      "czph": "?la?",
+      "skph": "?la?"
+    },
+    {
+      "id": 2056,
+      "th": "อ์",
+      "cz": "zamlčení písmena",
+      "sk": "zamlčenie písmena",
+      "czph": "",
+      "skph": ""
+    },
+    {
+      "id": 2057,
+      "th": "อ็",
+      "cz": "zkrácení dlouhé samohlásky",
+      "sk": "zkrácení dlouhé samohlásky",
+      "czph": "a",
+      "skph": "a"
+    },
+    {
+      "id": 2058,
+      "th": "วรรณยุกต์",
+      "cz": "tónové značky",
+      "sk": "tónové značky",
+      "czph": "van juk",
+      "skph": "van juk"
+    },
+    {
+      "id": 2059,
+      "th": "อ่",
+      "cz": "nízký tón",
+      "sk": "nízky tón",
+      "czph": "a",
+      "skph": "a"
+    },
+    {
+      "id": 2060,
+      "th": "อ้",
+      "cz": "klesavý tón",
+      "sk": "klesavý tón",
+      "czph": "a",
+      "skph": "a"
+    },
+    {
+      "id": 2061,
+      "th": "อ๊",
+      "cz": "vysoký tón",
+      "sk": "vysoký tón",
+      "czph": "a",
+      "skph": "a"
+    },
+    {
+      "id": 2062,
+      "th": "อ๋",
+      "cz": "stoupavý tón",
+      "sk": "stúpavý tón",
+      "czph": "a",
+      "skph": "a"
+    }
+  ]
+}

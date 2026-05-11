@@ -1,0 +1,296 @@
+{
+  "id": 46,
+  "blockId": 5,
+  "name": "Stavy a príznaky",
+  "orderIndex": 45,
+  "words": [
+    {
+      "id": 1378,
+      "th": "การรักษาพยาบาล",
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "czph": "kán raksá phajábán",
+      "skph": "kán raksá phajábán"
+    },
+    {
+      "id": 1379,
+      "th": "อาการป็วย",
+      "cz": "stavy, pocity (med.)",
+      "sk": "stavy, pocity (med.)",
+      "czph": "á kán puaj",
+      "skph": "á kán puaj"
+    },
+    {
+      "id": 1380,
+      "th": "เหนื่อย",
+      "cz": "unavený",
+      "sk": "unavený",
+      "czph": "núaj",
+      "skph": "núaj"
+    },
+    {
+      "id": 1381,
+      "th": "อ่อนเพลีย",
+      "cz": "vyčerpaný",
+      "sk": "vyčerpaný",
+      "czph": "aon phélíj",
+      "skph": "aon phélíj"
+    },
+    {
+      "id": 1382,
+      "th": "หน้าซีด",
+      "cz": "bledý",
+      "sk": "bledý",
+      "czph": "ná sít",
+      "skph": "ná sít"
+    },
+    {
+      "id": 1383,
+      "th": "ปวดหัว",
+      "cz": "bolest hlavy",
+      "sk": "bolesť hlavy",
+      "czph": "puat húa",
+      "skph": "puat húa"
+    },
+    {
+      "id": 1384,
+      "th": "ปวดท้อง",
+      "cz": "bolest břicha (žaludku)",
+      "sk": "bolesť brucha (žalúdka)",
+      "czph": "puat thóng",
+      "skph": "puat thóng"
+    },
+    {
+      "id": 1385,
+      "th": "หน้ามืด",
+      "cz": "mdloby",
+      "sk": "mdloby",
+      "czph": "ná mút",
+      "skph": "ná mút"
+    },
+    {
+      "id": 1386,
+      "th": "หูอื้อ",
+      "cz": "zvonit v uších",
+      "sk": "zvonit v uších",
+      "czph": "hú aú",
+      "skph": "hú aú"
+    },
+    {
+      "id": 1387,
+      "th": "คลื่นไส้",
+      "cz": "nevolno, mdlo",
+      "sk": "nevoľno, mdlá",
+      "czph": "khlún saj",
+      "skph": "khlún saj"
+    },
+    {
+      "id": 1388,
+      "th": "อาเจียน",
+      "cz": "zvracet",
+      "sk": "vrátiť",
+      "czph": "á džian",
+      "skph": "á džian"
+    },
+    {
+      "id": 1389,
+      "th": "อาหารไม่ย่อย",
+      "cz": "trávicí potíže",
+      "sk": "tráviace ťažkosti",
+      "czph": "á hán maj jój",
+      "skph": "á hán maj jój"
+    },
+    {
+      "id": 1390,
+      "th": "หมดสต ิ",
+      "cz": "ztratit vědomí",
+      "sk": "stratiť vedomie",
+      "czph": "mot sot i",
+      "skph": "mot sot i"
+    },
+    {
+      "id": 1391,
+      "th": "ได้สติ / ฟั๊น",
+      "cz": "probrat se z bezvědomí",
+      "sk": "prebudiť sa z bezvedomia",
+      "czph": "daj saty / fan",
+      "skph": "daj saty / fan"
+    },
+    {
+      "id": 1392,
+      "th": "อึดอัด / แน่นหน้าอก",
+      "cz": "tlak na prsou",
+      "sk": "tlak na prsou",
+      "czph": "ut at / nén ná aka",
+      "skph": "ut at / nén ná aka"
+    },
+    {
+      "id": 1393,
+      "th": "เบื่ออาหาร",
+      "cz": "nechutenství",
+      "sk": "nechutenstvo",
+      "czph": "búa á hán",
+      "skph": "búa á hán"
+    },
+    {
+      "id": 1394,
+      "th": "ท้องผูก",
+      "cz": "zácpa",
+      "sk": "zácpa",
+      "czph": "thóng phúk",
+      "skph": "thóng phúk"
+    },
+    {
+      "id": 1395,
+      "th": "ท้องร่วง",
+      "cz": "průjem",
+      "sk": "průjem",
+      "czph": "thóng ruang",
+      "skph": "thóng ruang"
+    },
+    {
+      "id": 1396,
+      "th": "หนาวสั่น",
+      "cz": "třást se, chvět",
+      "sk": "trasieť sa, chvet",
+      "czph": "náu san",
+      "skph": "náu san"
+    },
+    {
+      "id": 1397,
+      "th": "คัน",
+      "cz": "svědět",
+      "sk": "svedieť",
+      "czph": "khan",
+      "skph": "khan"
+    },
+    {
+      "id": 1398,
+      "th": "บวม",
+      "cz": "otok",
+      "sk": "opuch",
+      "czph": "buam",
+      "skph": "buam"
+    },
+    {
+      "id": 1399,
+      "th": "มีไข้",
+      "cz": "mít horečku",
+      "sk": "mať horúčku",
+      "czph": "mí khaj",
+      "skph": "mí khaj"
+    },
+    {
+      "id": 1400,
+      "th": "ไอ",
+      "cz": "kašlat, kašel",
+      "sk": "kašľať, kašeľ",
+      "czph": "aj",
+      "skph": "aj"
+    },
+    {
+      "id": 1401,
+      "th": "จาม",
+      "cz": "kýchat",
+      "sk": "kýchat",
+      "czph": "džám",
+      "skph": "džám"
+    },
+    {
+      "id": 1402,
+      "th": "สะอึก",
+      "cz": "škytat, škytavka",
+      "sk": "škriabeť, škriabanie",
+      "czph": "sa uk",
+      "skph": "sa uk"
+    },
+    {
+      "id": 1403,
+      "th": "เรอ",
+      "cz": "říhat, krkat",
+      "sk": "rieť, krkať",
+      "czph": "réó",
+      "skph": "réó"
+    },
+    {
+      "id": 1404,
+      "th": "มีเสมหะ",
+      "cz": "vykašlávat hlen",
+      "sk": "vykašľať hlien",
+      "czph": "mí sém ha",
+      "skph": "mí sém ha"
+    },
+    {
+      "id": 1405,
+      "th": "นํ้ามูก",
+      "cz": "nosní sekret („holub“)",
+      "sk": "nosný sekret („holub“)",
+      "czph": "nam múk",
+      "skph": "nam múk"
+    },
+    {
+      "id": 1406,
+      "th": "นํ้าลาย",
+      "cz": "sliny",
+      "sk": "sliny",
+      "czph": "nam láj",
+      "skph": "nam láj"
+    },
+    {
+      "id": 1407,
+      "th": "นํ้าลายไหล",
+      "cz": "slinit",
+      "sk": "slinit",
+      "czph": "nam láj laj",
+      "skph": "nam láj laj"
+    },
+    {
+      "id": 1408,
+      "th": "เหงื่อออก",
+      "cz": "potit se",
+      "sk": "pociťovať sa",
+      "czph": "gúa aok",
+      "skph": "gúa aok"
+    },
+    {
+      "id": 1409,
+      "th": "เลือดออก",
+      "cz": "krvácení",
+      "sk": "krvácanie",
+      "czph": "lúat aok",
+      "skph": "lúat aok"
+    },
+    {
+      "id": 1410,
+      "th": "เจ็บ / ปวด",
+      "cz": "bolet",
+      "sk": "bolíť",
+      "czph": "džep / puat",
+      "skph": "džep / puat"
+    },
+    {
+      "id": 1411,
+      "th": "อักเสบ",
+      "cz": "zánět, zápal",
+      "sk": "zápal",
+      "czph": "ak sép",
+      "skph": "ak sép"
+    },
+    {
+      "id": 1412,
+      "th": "ติดเชื้อ",
+      "cz": "infekce",
+      "sk": "infekcia",
+      "czph": "tyt čúa",
+      "skph": "tyt čúa"
+    },
+    {
+      "id": 1413,
+      "th": "เป่นหนอง",
+      "cz": "mít vřed",
+      "sk": "mít vřed",
+      "czph": "pén nóng",
+      "skph": "pén nóng"
+    }
+  ]
+}

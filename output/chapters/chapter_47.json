@@ -1,0 +1,168 @@
+{
+  "id": 47,
+  "blockId": 5,
+  "name": "U lekára",
+  "orderIndex": 46,
+  "words": [
+    {
+      "id": 1414,
+      "th": "การรักษาพยาบาล",
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "czph": "kán raksá phajábán",
+      "skph": "kán raksá phajábán"
+    },
+    {
+      "id": 1415,
+      "th": "ในห้องตรวจโรค",
+      "cz": "v ordinaci",
+      "sk": "v ordinácii",
+      "czph": "naj hóng truat rók",
+      "skph": "naj hóng truat rók"
+    },
+    {
+      "id": 1416,
+      "th": "นางพยาบาล",
+      "cz": "zdravotní sestra",
+      "sk": "zdravotní sestra",
+      "czph": "náng phajá bán",
+      "skph": "náng phajá bán"
+    },
+    {
+      "id": 1417,
+      "th": "ผู้ป็วย / คนไข้",
+      "cz": "pacient, nemocný",
+      "sk": "pacient, chorý",
+      "czph": "phú puaj / khon khaj",
+      "skph": "phú puaj / khon khaj"
+    },
+    {
+      "id": 1418,
+      "th": "หมอ / นายแพทย์",
+      "cz": "doktor, lékař",
+      "sk": "doktor, lekár",
+      "czph": "mó / náj phét",
+      "skph": "mó / náj phét"
+    },
+    {
+      "id": 1419,
+      "th": "การเย็บแผล",
+      "cz": "sešít ránu",
+      "sk": "zašitou ranu",
+      "czph": "kán jep phén",
+      "skph": "kán jep phén"
+    },
+    {
+      "id": 1420,
+      "th": "บาดแผล",
+      "cz": "rána, zranění",
+      "sk": "rana, zranenie",
+      "czph": "bát phén",
+      "skph": "bát phén"
+    },
+    {
+      "id": 1421,
+      "th": "แอลกอฮอล์",
+      "cz": "alkohol",
+      "sk": "alkohol",
+      "czph": "én kó hó",
+      "skph": "én kó hó"
+    },
+    {
+      "id": 1422,
+      "th": "เข็มฉีดยา",
+      "cz": "injekční stříkačka",
+      "sk": "injekční stříkačka",
+      "czph": "khem čít já",
+      "skph": "khem čít já"
+    },
+    {
+      "id": 1423,
+      "th": "มีดผ่าตัด",
+      "cz": "skalpel",
+      "sk": "skalpel",
+      "czph": "mít phá tat",
+      "skph": "mít phá tat"
+    },
+    {
+      "id": 1424,
+      "th": "ผ้าพันแผล",
+      "cz": "obvaz",
+      "sk": "obväz",
+      "czph": "phá phan phén",
+      "skph": "phá phan phén"
+    },
+    {
+      "id": 1425,
+      "th": "แผ่นผ้าก็อต",
+      "cz": "gáza",
+      "sk": "gáza",
+      "czph": "phén phá ka ata",
+      "skph": "phén phá ka ata"
+    },
+    {
+      "id": 1426,
+      "th": "พลาสเตอร์ปูดแผล",
+      "cz": "leukoplast, náplast",
+      "sk": "leukoplast, náplasť",
+      "czph": "phlát téó pút phén",
+      "skph": "phlát téó pút phén"
+    },
+    {
+      "id": 1427,
+      "th": "ก้อนสําลี",
+      "cz": "vata (mul)",
+      "sk": "vata (mul)",
+      "czph": "kón sam lý",
+      "skph": "kón sam lý"
+    },
+    {
+      "id": 1428,
+      "th": "เทป",
+      "cz": "náplast, leukoplast",
+      "sk": "náplast, leukoplast",
+      "czph": "thép",
+      "skph": "thép"
+    },
+    {
+      "id": 1429,
+      "th": "หมอฟัน / ทันตแพทย์",
+      "cz": "zubař",
+      "sk": "zubár",
+      "czph": "mó fan / thanta phét",
+      "skph": "mó fan / thanta phét"
+    },
+    {
+      "id": 1430,
+      "th": "ผู้ช่วยหมอฟัน",
+      "cz": "zubní laborant",
+      "sk": "zubný laborant",
+      "czph": "phú čuaj mó fan",
+      "skph": "phú čuaj mó fan"
+    },
+    {
+      "id": 1431,
+      "th": "เก้าอี้ทําฟัน",
+      "cz": "zubařské křeslo",
+      "sk": "zubárske kreslo",
+      "czph": "kao í tham fan",
+      "skph": "kao í tham fan"
+    },
+    {
+      "id": 1432,
+      "th": "เครื่องเจาะกรอฟัน",
+      "cz": "zubní vrtačka",
+      "sk": "zubná vrtačka",
+      "czph": "khérüng džaoa kró fan",
+      "skph": "khérüng džaoa kró fan"
+    },
+    {
+      "id": 1433,
+      "th": "อ่างบ้วนปาก",
+      "cz": "miska na výplach (med.)",
+      "sk": "miska na výplach (med.)",
+      "czph": "áng buan pák",
+      "skph": "áng buan pák"
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "id": 14,
+  "blockId": 2,
+  "name": "Spálňa a kúpeľňa",
+  "orderIndex": 13,
+  "words": [
+    {
+      "id": 369,
+      "th": "ห้องนอน",
+      "cz": "ložnice",
+      "sk": "spálňa",
+      "czph": "hóng nón",
+      "skph": "hóng nón"
+    },
+    {
+      "id": 370,
+      "th": "เตียง",
+      "cz": "postel, lůžko",
+      "sk": "posteľ, lôžko",
+      "czph": "tyang",
+      "skph": "tyang"
+    },
+    {
+      "id": 371,
+      "th": "หัวเตียง",
+      "cz": "čelo postele",
+      "sk": "čelo postele",
+      "czph": "húa tyang",
+      "skph": "húa tyang"
+    },
+    {
+      "id": 372,
+      "th": "หมอน",
+      "cz": "polštář",
+      "sk": "vankúš",
+      "czph": "món",
+      "skph": "món"
+    },
+    {
+      "id": 373,
+      "th": "ปลอกหมอน",
+      "cz": "povlak na polštář",
+      "sk": "povlak na vankúš",
+      "czph": "plók món",
+      "skph": "plók món"
+    },
+    {
+      "id": 374,
+      "th": "ผ้าปูที่นอน",
+      "cz": "prostěradlo",
+      "sk": "plachtá",
+      "czph": "phá pú thí nón",
+      "skph": "phá pú thí nón"
+    },
+    {
+      "id": 375,
+      "th": "ที่นอน",
+      "cz": "matrace",
+      "sk": "matrac",
+      "czph": "thí nón",
+      "skph": "thí nón"
+    },
+    {
+      "id": 376,
+      "th": "ผ้าห่ม",
+      "cz": "přikrývka",
+      "sk": "prikrývka",
+      "czph": "phá hom",
+      "skph": "phá hom"
+    },
+    {
+      "id": 377,
+      "th": "ผ้าคลุมเตียง",
+      "cz": "přehoz na postel",
+      "sk": "přehoz na postel",
+      "czph": "phá khlum tyang",
+      "skph": "phá khlum tyang"
+    },
+    {
+      "id": 378,
+      "th": "โต๊ะหัวเตียง",
+      "cz": "noční stolek",
+      "sk": "nočný stolík",
+      "czph": "tóa húa tyang",
+      "skph": "tóa húa tyang"
+    },
+    {
+      "id": 379,
+      "th": "นาฬิกาปลุก",
+      "cz": "budík",
+      "sk": "budík",
+      "czph": "ná ly ká pluk",
+      "skph": "ná ly ká pluk"
+    },
+    {
+      "id": 380,
+      "th": "โคมไฟตั้งโต๊ะ",
+      "cz": "lampa (stolní)",
+      "sk": "lampa (stolová)",
+      "czph": "khóm faj tang tóa",
+      "skph": "khóm faj tang tóa"
+    },
+    {
+      "id": 381,
+      "th": "ตู้เสึ้อผ้า",
+      "cz": "skříň na šaty, šatník",
+      "sk": "skriňa na šaty, šatník",
+      "czph": "tú sé u phá",
+      "skph": "tú sé u phá"
+    },
+    {
+      "id": 382,
+      "th": "แอร้",
+      "cz": "klimatizace",
+      "sk": "klimatizácia",
+      "czph": "é ra",
+      "skph": "é ra"
+    },
+    {
+      "id": 383,
+      "th": "โต๊ะ",
+      "cz": "stůl",
+      "sk": "stůl",
+      "czph": "tóa",
+      "skph": "tóa"
+    },
+    {
+      "id": 384,
+      "th": "โต๊ะเครื่องแปง",
+      "cz": "toaletní stolek",
+      "sk": "toaletný stolík",
+      "czph": "tóa khérüng pé ? ga",
+      "skph": "tóa khérüng pé ? ga"
+    },
+    {
+      "id": 385,
+      "th": "เก้าอี้โต๊ะเครื่องแปง",
+      "cz": "stolička",
+      "sk": "stolička",
+      "czph": "kao í tóa khérüng pé ? ga",
+      "skph": "kao í tóa khérüng pé ? ga"
+    },
+    {
+      "id": 386,
+      "th": "กระจก",
+      "cz": "zrcadlo",
+      "sk": "zrkadlo",
+      "czph": "kona džok",
+      "skph": "kona džok"
+    },
+    {
+      "id": 387,
+      "th": "กล่องทิชชู",
+      "cz": "krabice s papír. ubr.",
+      "sk": "krabica s papierovou úpravou",
+      "czph": "klóng thit čú",
+      "skph": "klóng thit čú"
+    },
+    {
+      "id": 388,
+      "th": "แปรง",
+      "cz": "kartáč na vlasy",
+      "sk": "kefa na vlasy",
+      "czph": "pérng",
+      "skph": "pérng"
+    },
+    {
+      "id": 389,
+      "th": "หวี",
+      "cz": "hřeben (na vlasy)",
+      "sk": "hřeben (na vlasy)",
+      "czph": "ví",
+      "skph": "ví"
+    },
+    {
+      "id": 390,
+      "th": "กล่องเครื่องเพชร",
+      "cz": "šperkovnice",
+      "sk": "klenotnica",
+      "czph": "klóng khérüng phéčn",
+      "skph": "klóng khérüng phéčn"
+    },
+    {
+      "id": 391,
+      "th": "พรม",
+      "cz": "koberec",
+      "sk": "koberec",
+      "czph": "phrm",
+      "skph": "phrm"
+    },
+    {
+      "id": 392,
+      "th": "ห้องนํ้า",
+      "cz": "koupelna",
+      "sk": "kúpeľňa",
+      "czph": "hóng nam",
+      "skph": "hóng nam"
+    },
+    {
+      "id": 393,
+      "th": "อ่างอาบนํ้า",
+      "cz": "vana",
+      "sk": "vaňa",
+      "czph": "áng á bon amá",
+      "skph": "áng á bon amá"
+    },
+    {
+      "id": 394,
+      "th": "ก๊อกปรับทางนํ้า",
+      "cz": "kohoutek (vodovodní)",
+      "sk": "kohoutek (vodovodní)",
+      "czph": "kók prap tháng nam",
+      "skph": "kók prap tháng nam"
+    },
+    {
+      "id": 395,
+      "th": "จุก",
+      "cz": "zátka, špunt",
+      "sk": "zátka, kolík",
+      "czph": "džuk",
+      "skph": "džuk"
+    },
+    {
+      "id": 396,
+      "th": "ท่อนํ้าทิ้ง",
+      "cz": "odpad (např. u vany)",
+      "sk": "odpad (napr. pri vani)",
+      "czph": "thón amá thing",
+      "skph": "thón amá thing"
+    },
+    {
+      "id": 397,
+      "th": "ฝกบัว",
+      "cz": "sprcha (hlavice,tryska)",
+      "sk": "sprcha (hlavice, tryska)",
+      "czph": "fok búa",
+      "skph": "fok búa"
+    },
+    {
+      "id": 398,
+      "th": "สปู็",
+      "cz": "mýdlo",
+      "sk": "mydlo",
+      "czph": "sa pú ",
+      "skph": "sa pú "
+    },
+    {
+      "id": 399,
+      "th": "ฟองนํ้า",
+      "cz": "houba (mycí)",
+      "sk": "hubka (čistiaca)",
+      "czph": "fóng nam",
+      "skph": "fóng nam"
+    },
+    {
+      "id": 400,
+      "th": "แปรงขัดเล็บ",
+      "cz": "kartáček (na nehty)",
+      "sk": "kartáček (na nehty)",
+      "czph": "pérng khat lep",
+      "skph": "pérng khat lep"
+    },
+    {
+      "id": 401,
+      "th": "โลชั่น",
+      "cz": "pleťová voda (lotion)",
+      "sk": "pleťová voda (lotion)",
+      "czph": "ló čan",
+      "skph": "ló čan"
+    },
+    {
+      "id": 402,
+      "th": "สบู่หลว",
+      "cz": "mýdlo (tekuté)",
+      "sk": "mydlo (tekuté)",
+      "czph": "sabú hon va",
+      "skph": "sabú hon va"
+    },
+    {
+      "id": 403,
+      "th": "ครีมนวดผม",
+      "cz": "kondicionér (na vlasy)",
+      "sk": "kondicionér (na vlasy)",
+      "czph": "khrím nuat phom",
+      "skph": "khrím nuat phom"
+    },
+    {
+      "id": 404,
+      "th": "แชมพู",
+      "cz": "šampón",
+      "sk": "šampón",
+      "czph": "čém phú",
+      "skph": "čém phú"
+    },
+    {
+      "id": 405,
+      "th": "ม่านห้องนํ้า",
+      "cz": "závěs okolo sprchy",
+      "sk": "záves okolo sprchy",
+      "czph": "mán hóng nam",
+      "skph": "mán hóng nam"
+    },
+    {
+      "id": 406,
+      "th": "ราวผ้าม่าน",
+      "cz": "tyč na závěs",
+      "sk": "tyč na závěs",
+      "czph": "ráu phá mán",
+      "skph": "ráu phá mán"
+    },
+    {
+      "id": 407,
+      "th": "กระจก",
+      "cz": "zrcadlo",
+      "sk": "zrkadlo",
+      "czph": "kona džok",
+      "skph": "kona džok"
+    },
+    {
+      "id": 408,
+      "th": "แปรงโกมหนวด",
+      "cz": "štětka na holení",
+      "sk": "štetka na holenie",
+      "czph": "pérng kó ma nuat",
+      "skph": "pérng kó ma nuat"
+    },
+    {
+      "id": 409,
+      "th": "ยาสีฟัน",
+      "cz": "pasta na zuby",
+      "sk": "zubná pasta",
+      "czph": "já sí fan",
+      "skph": "já sí fan"
+    },
+    {
+      "id": 410,
+      "th": "แปรงสีฟัน",
+      "cz": "kartáček na zuby",
+      "sk": "zubná kefka",
+      "czph": "pérng sí fan",
+      "skph": "pérng sí fan"
+    },
+    {
+      "id": 411,
+      "th": "มีดโกน",
+      "cz": "holicí strojek",
+      "sk": "holiaci strojček",
+      "czph": "mít kón",
+      "skph": "mít kón"
+    },
+    {
+      "id": 412,
+      "th": "เครื่องโกนหนวด",
+      "cz": "holicí strojek (elektr.)",
+      "sk": "holicí strojek (elektr.)",
+      "czph": "khérüng kón nuat",
+      "skph": "khérüng kón nuat"
+    },
+    {
+      "id": 413,
+      "th": "ใบมีดโกน",
+      "cz": "žiletka",
+      "sk": "holiaci stroj",
+      "czph": "baj mít kón",
+      "skph": "baj mít kón"
+    },
+    {
+      "id": 414,
+      "th": "อ่างล้างหน้า",
+      "cz": "umyvadlo (na zdi)",
+      "sk": "umyvadlo (na stene)",
+      "czph": "áng láng ná",
+      "skph": "áng láng ná"
+    },
+    {
+      "id": 415,
+      "th": "ก๊อกนํ้าร้อน",
+      "cz": "kohoutek (horká voda)",
+      "sk": "kohútik (horúca voda)",
+      "czph": "kó kon amá rón",
+      "skph": "kó kon amá rón"
+    },
+    {
+      "id": 416,
+      "th": "ก๊อกนํ้าเย็น",
+      "cz": "kohoutek (studená voda)",
+      "sk": "kohútik (studená voda)",
+      "czph": "kó kon amá jen",
+      "skph": "kó kon amá jen"
+    },
+    {
+      "id": 417,
+      "th": "แก้ว",
+      "cz": "sklenice",
+      "sk": "sklenenka",
+      "czph": "kéu",
+      "skph": "kéu"
+    },
+    {
+      "id": 418,
+      "th": "ราวแขวนผ้าช็ดตัว",
+      "cz": "věšák na ručníky",
+      "sk": "vešák na uteráky",
+      "czph": "ráu khéuan phá čot túa",
+      "skph": "ráu khéuan phá čot túa"
+    },
+    {
+      "id": 419,
+      "th": "ผ้าช็ดตัว",
+      "cz": "ručník",
+      "sk": "uterák",
+      "czph": "phá čot túa",
+      "skph": "phá čot túa"
+    },
+    {
+      "id": 420,
+      "th": "ผ้าขนหนูเช็ดหน้า",
+      "cz": "osuška",
+      "sk": "osuška",
+      "czph": "phá khon nú čet ná",
+      "skph": "phá khon nú čet ná"
+    },
+    {
+      "id": 421,
+      "th": "กระดาษชําระ",
+      "cz": "papír (toaletní)",
+      "sk": "papier (toaletný)",
+      "czph": "kona dát čam ra",
+      "skph": "kona dát čam ra"
+    },
+    {
+      "id": 422,
+      "th": "โถส้วม",
+      "cz": "mísa (záchodová)",
+      "sk": "miska (záchodová)",
+      "czph": "thó suam",
+      "skph": "thó suam"
+    },
+    {
+      "id": 423,
+      "th": "ปุ็มกดนํ้าชักโครก",
+      "cz": "splachovadlo",
+      "sk": "splachovadlo",
+      "czph": "pu makotnam čak khórk",
+      "skph": "pu makotnam čak khórk"
+    },
+    {
+      "id": 424,
+      "th": "กระบึ้อง",
+      "cz": "dlaždice, kachlík",
+      "sk": "dlažba, dlaždica",
+      "czph": "kona buóng",
+      "skph": "kona buóng"
+    },
+    {
+      "id": 425,
+      "th": "เครื่องชั่งนํ่าหนัก",
+      "cz": "váha (osobní)",
+      "sk": "váha (osobná)",
+      "czph": "khérüng čang nam nak",
+      "skph": "khérüng čang nam nak"
+    },
+    {
+      "id": 426,
+      "th": "พรมเช็ดเท้า",
+      "cz": "koupelnová rohož",
+      "sk": "kúpeľňová rohož",
+      "czph": "phrm čet thao",
+      "skph": "phrm čet thao"
+    },
+    {
+      "id": 427,
+      "th": "ตะกร้าใส่เสอึ้ ผ้า",
+      "cz": "koš (prádelní)",
+      "sk": "kôš (prádelný)",
+      "czph": "ta kán saj sé u phá",
+      "skph": "ta kán saj sé u phá"
+    }
+  ]
+}

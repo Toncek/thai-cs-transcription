@@ -1,0 +1,336 @@
+{
+  "id": 45,
+  "blockId": 5,
+  "name": "Choroby",
+  "orderIndex": 44,
+  "words": [
+    {
+      "id": 1337,
+      "th": "การรักษาพยาบาล",
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "czph": "kán raksá phajábán",
+      "skph": "kán raksá phajábán"
+    },
+    {
+      "id": 1338,
+      "th": "การเจ็บป็วย / โรค",
+      "cz": "nemoc, choroba",
+      "sk": "choroba",
+      "czph": "kán džep puaj / rók",
+      "skph": "kán džep puaj / rók"
+    },
+    {
+      "id": 1339,
+      "th": "โรคติดต่อ",
+      "cz": "přenosná nemoc",
+      "sk": "přenosná nemoc",
+      "czph": "rók tyt tó",
+      "skph": "rók tyt tó"
+    },
+    {
+      "id": 1340,
+      "th": "เชื้อโรค",
+      "cz": "bakterie",
+      "sk": "baktérie",
+      "czph": "čúa rók",
+      "skph": "čúa rók"
+    },
+    {
+      "id": 1341,
+      "th": "เชื้อรา",
+      "cz": "plíseň (med.)",
+      "sk": "pleseň (med.)",
+      "czph": "čúa rá",
+      "skph": "čúa rá"
+    },
+    {
+      "id": 1342,
+      "th": "เชื้อไวรัส",
+      "cz": "virus",
+      "sk": "vírus",
+      "czph": "čúa vaj rat",
+      "skph": "čúa vaj rat"
+    },
+    {
+      "id": 1343,
+      "th": "พิษ (มีพิษ)",
+      "cz": "jedovatý",
+      "sk": "jedovatý",
+      "czph": "phit ( mí phit )",
+      "skph": "phit ( mí phit )"
+    },
+    {
+      "id": 1344,
+      "th": "มะเร็ง",
+      "cz": "rakovina",
+      "sk": "rakovina",
+      "czph": "ma reng",
+      "skph": "ma reng"
+    },
+    {
+      "id": 1345,
+      "th": "ศพ",
+      "cz": "mrtvola",
+      "sk": "mrtvola",
+      "czph": "sop",
+      "skph": "sop"
+    },
+    {
+      "id": 1346,
+      "th": "ไข้หวัดใหญ่",
+      "cz": "chřipka",
+      "sk": "chrípka",
+      "czph": "khaj vat jaj",
+      "skph": "khaj vat jaj"
+    },
+    {
+      "id": 1347,
+      "th": "ต่อมทอลซิลอักเสบ",
+      "cz": "angína",
+      "sk": "angína",
+      "czph": "tóm thó la si la ak sép",
+      "skph": "tóm thó la si la ak sép"
+    },
+    {
+      "id": 1348,
+      "th": "ปอดอักเสบ",
+      "cz": "zápal plic",
+      "sk": "zápal pľúc",
+      "czph": "pót ak sép",
+      "skph": "pót ak sép"
+    },
+    {
+      "id": 1349,
+      "th": "ความดันโลหิตสูง",
+      "cz": "vysoký krevní tlak",
+      "sk": "vysoký krvný tlak",
+      "czph": "khuaám dan ló hit súng",
+      "skph": "khuaám dan ló hit súng"
+    },
+    {
+      "id": 1350,
+      "th": "ความดันโลหิตตํ่า",
+      "cz": "nízký krevní tlak",
+      "sk": "nízky krvný tlak",
+      "czph": "khuaám dan ló hit tam",
+      "skph": "khuaám dan ló hit tam"
+    },
+    {
+      "id": 1351,
+      "th": "หัวใจวาย",
+      "cz": "infarkt",
+      "sk": "infarkt",
+      "czph": "húa džaj váj",
+      "skph": "húa džaj váj"
+    },
+    {
+      "id": 1352,
+      "th": "โรคเบาหวาน",
+      "cz": "cukrovka",
+      "sk": "cukrovka",
+      "czph": "rók bao ván",
+      "skph": "rók bao ván"
+    },
+    {
+      "id": 1353,
+      "th": "โรคมะเร็งในเม็ดโลหิต",
+      "cz": "leukémie",
+      "sk": "leukémia",
+      "czph": "rók ma reng naj met ló hit",
+      "skph": "rók ma reng naj met ló hit"
+    },
+    {
+      "id": 1354,
+      "th": "โรคภูมิแพ้",
+      "cz": "alergie",
+      "sk": "alergia",
+      "czph": "rók phúmi phé",
+      "skph": "rók phúmi phé"
+    },
+    {
+      "id": 1355,
+      "th": "ไข้ทรพิษ",
+      "cz": "neštovice",
+      "sk": "kiahne",
+      "czph": "khaj thon phit",
+      "skph": "khaj thon phit"
+    },
+    {
+      "id": 1356,
+      "th": "โรคโปลิโอ",
+      "cz": "obrna",
+      "sk": " obrna",
+      "czph": "rók pó ly ó",
+      "skph": "rók pó ly ó"
+    },
+    {
+      "id": 1357,
+      "th": "ตาแดง",
+      "cz": "červené oči (zánět)",
+      "sk": "červené oči (zánět)",
+      "czph": "tá déng",
+      "skph": "tá déng"
+    },
+    {
+      "id": 1358,
+      "th": "ต้อกระจก",
+      "cz": "šedý zákal",
+      "sk": "šedý zákal",
+      "czph": "tó kona džok",
+      "skph": "tó kona džok"
+    },
+    {
+      "id": 1359,
+      "th": "สายตาสั้น",
+      "cz": "krátkozraký",
+      "sk": "krátkozraký",
+      "czph": "sáj tá san",
+      "skph": "sáj tá san"
+    },
+    {
+      "id": 1360,
+      "th": "สายตายาว",
+      "cz": "dalekozraký",
+      "sk": "ďalekozraký",
+      "czph": "sáj tá jáu",
+      "skph": "sáj tá jáu"
+    },
+    {
+      "id": 1361,
+      "th": "หูตอนกลางอักเสบ",
+      "cz": "zánět středního ucha",
+      "sk": "zápal stredného ucha",
+      "czph": "hú tón kláng ak sép",
+      "skph": "hú tón kláng ak sép"
+    },
+    {
+      "id": 1362,
+      "th": "หูตึง",
+      "cz": "sedět si na uších",
+      "sk": "sedieť si na ušiach",
+      "czph": "hú tung",
+      "skph": "hú tung"
+    },
+    {
+      "id": 1363,
+      "th": "กระเพาะปัสสาวะอักเสบ",
+      "cz": "zánět moč. měchýře",
+      "sk": "zápal moč. mechúra",
+      "czph": "kona phaoa pat sá va ak sép",
+      "skph": "kona phaoa pat sá va ak sép"
+    },
+    {
+      "id": 1364,
+      "th": "ริดสีดวงทวาร",
+      "cz": "hemeroidy",
+      "sk": "hemoroidy",
+      "czph": "rit sí duang thaván",
+      "skph": "rit sí duang thaván"
+    },
+    {
+      "id": 1365,
+      "th": "กามโรค",
+      "cz": "pohlavní nemoc",
+      "sk": "pohlavná choroba",
+      "czph": "kám rók",
+      "skph": "kám rók"
+    },
+    {
+      "id": 1366,
+      "th": "โรคซิฟูลิส",
+      "cz": "syfilis",
+      "sk": "syfilis",
+      "czph": "rók si fú ly sa",
+      "skph": "rók si fú ly sa"
+    },
+    {
+      "id": 1367,
+      "th": "ฟันผุ",
+      "cz": "zkažené zuby",
+      "sk": "poškodené zuby",
+      "czph": "fan phu",
+      "skph": "fan phu"
+    },
+    {
+      "id": 1368,
+      "th": "ฟันปลอม",
+      "cz": "falešné zuby",
+      "sk": "falešné zuby",
+      "czph": "fan plóm",
+      "skph": "fan plóm"
+    },
+    {
+      "id": 1369,
+      "th": "รํามะนาด",
+      "cz": "zánět okostnice",
+      "sk": "zápal okostnice",
+      "czph": "ram ma nát",
+      "skph": "ram ma nát"
+    },
+    {
+      "id": 1370,
+      "th": "โรคประสาท",
+      "cz": "neuróza",
+      "sk": "neuróza",
+      "czph": "rók pona sát",
+      "skph": "rók pona sát"
+    },
+    {
+      "id": 1371,
+      "th": "โรคพิษสุราเรื้อรัง",
+      "cz": "alkoholismus",
+      "sk": "alkoholizmus",
+      "czph": "rók phit su rá rúa rang",
+      "skph": "rók phit su rá rúa rang"
+    },
+    {
+      "id": 1372,
+      "th": "ความเครียด",
+      "cz": "stres",
+      "sk": "stres",
+      "czph": "khuaám khéríjt",
+      "skph": "khuaám khéríjt"
+    },
+    {
+      "id": 1373,
+      "th": "ตั้งครรภ์ / มีท้อง",
+      "cz": "těhotná",
+      "sk": "tehotná",
+      "czph": "tang kha / mí thóng",
+      "skph": "tang kha / mí thóng"
+    },
+    {
+      "id": 1374,
+      "th": "คลอด",
+      "cz": "porodit, porod",
+      "sk": "porodit, porod",
+      "czph": "khlót",
+      "skph": "khlót"
+    },
+    {
+      "id": 1375,
+      "th": "แท้ง",
+      "cz": "potratit, potrat",
+      "sk": "potratiť, potrat",
+      "czph": "théng",
+      "skph": "théng"
+    },
+    {
+      "id": 1376,
+      "th": "ประจําเดือน",
+      "cz": "menstruace",
+      "sk": "menštruácia",
+      "czph": "pona džam dúan",
+      "skph": "pona džam dúan"
+    },
+    {
+      "id": 1377,
+      "th": "การคุมกําเนิด",
+      "cz": "antikoncepce",
+      "sk": "antikoncepcia",
+      "czph": "kán khu mok amá nöt",
+      "skph": "kán khu mok amá nöt"
+    }
+  ]
+}

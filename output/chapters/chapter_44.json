@@ -1,0 +1,328 @@
+{
+  "id": 44,
+  "blockId": 5,
+  "name": "Nemocnica",
+  "orderIndex": 43,
+  "words": [
+    {
+      "id": 1297,
+      "th": "การรักษาพยาบาล",
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "czph": "kán raksá phajábán",
+      "skph": "kán raksá phajábán"
+    },
+    {
+      "id": 1298,
+      "th": "โรงพยาบาล",
+      "cz": "nemocnice",
+      "sk": "nemocnica",
+      "czph": "róng phajábán",
+      "skph": "róng phajábán"
+    },
+    {
+      "id": 1299,
+      "th": "แผนกตา",
+      "cz": "oční (oddělení)",
+      "sk": "oční (oddělení)",
+      "czph": "phénk tá",
+      "skph": "phénk tá"
+    },
+    {
+      "id": 1300,
+      "th": "แผนกศัลยกรรม",
+      "cz": "chirurgie",
+      "sk": "chirurgia",
+      "czph": "phénk sanja kam",
+      "skph": "phénk sanja kam"
+    },
+    {
+      "id": 1301,
+      "th": "แผนกอายุรกรรม",
+      "cz": "vnitřní lék.(interna)",
+      "sk": "vnútorná lek. (interná)",
+      "czph": "phénk á jun kam",
+      "skph": "phénk á jun kam"
+    },
+    {
+      "id": 1302,
+      "th": "แผนกสูตินารีเวช",
+      "cz": "porodnictví a gynekol.",
+      "sk": "porodníctvo a gynekológia",
+      "czph": "phénk sú ty ná rí vét",
+      "skph": "phénk sú ty ná rí vét"
+    },
+    {
+      "id": 1303,
+      "th": "แผนกทันตกรรม",
+      "cz": "zubní (oddělení)",
+      "sk": "zubné (oddelenie)",
+      "czph": "phénk thanta kam",
+      "skph": "phénk thanta kam"
+    },
+    {
+      "id": 1304,
+      "th": "แผนกโรคผิวหนัง",
+      "cz": "kožní (oddělení)",
+      "sk": "kožné (oddelenie)",
+      "czph": "phénk rók phiu nang",
+      "skph": "phénk rók phiu nang"
+    },
+    {
+      "id": 1305,
+      "th": "แผนกเด็ก",
+      "cz": "dětské (oddělení)",
+      "sk": "dětské (oddělení)",
+      "czph": "phénk dek",
+      "skph": "phénk dek"
+    },
+    {
+      "id": 1306,
+      "th": "แผนกศัลยกรรมตกแต่ง",
+      "cz": "plastická chirurgie",
+      "sk": "plastická chirurgia",
+      "czph": "phénk sanja kam tok téng",
+      "skph": "phénk sanja kam tok téng"
+    },
+    {
+      "id": 1307,
+      "th": "แผนกหู คอ จมูก",
+      "cz": "ušní, krční, nosní",
+      "sk": "ušné, krčné, nosné",
+      "czph": "phénk hú khó džamúk",
+      "skph": "phénk hú khó džamúk"
+    },
+    {
+      "id": 1308,
+      "th": "แผนกโรคทางเดินปัสสาวะ",
+      "cz": "urologie",
+      "sk": "urológia",
+      "czph": "phénk rók tháng dön pat sá va",
+      "skph": "phénk rók tháng dön pat sá va"
+    },
+    {
+      "id": 1309,
+      "th": "แผนกประสาทวิทยา",
+      "cz": "neurologie",
+      "sk": "neurológia",
+      "czph": "phénk pona sát vitjá",
+      "skph": "phénk pona sát vitjá"
+    },
+    {
+      "id": 1310,
+      "th": "การผ่าตัด",
+      "cz": "operace",
+      "sk": "operácia",
+      "czph": "kán phá tat",
+      "skph": "kán phá tat"
+    },
+    {
+      "id": 1311,
+      "th": "ห้องตรวจโรค",
+      "cz": "vyšetřovna",
+      "sk": "vyšetřovna",
+      "czph": "hóng truat rók",
+      "skph": "hóng truat rók"
+    },
+    {
+      "id": 1312,
+      "th": "คลีนิค",
+      "cz": "klinika",
+      "sk": "klinika",
+      "czph": "khín nyk",
+      "skph": "khín nyk"
+    },
+    {
+      "id": 1313,
+      "th": "การประกันสขุ ภาพ",
+      "cz": "zdravotní pojištění",
+      "sk": "zdravotné poistenie",
+      "czph": "kán pona kan sa khu pháp",
+      "skph": "kán pona kan sa khu pháp"
+    },
+    {
+      "id": 1314,
+      "th": "การรักษาพยาบาล",
+      "cz": "nemocniční léčba",
+      "sk": "nemocničná liečba",
+      "czph": "kán raksá phajábán",
+      "skph": "kán raksá phajábán"
+    },
+    {
+      "id": 1315,
+      "th": "ป็วย/ไม่สบาย",
+      "cz": "nemocný",
+      "sk": "chorý",
+      "czph": "puaj / maj sabáj",
+      "skph": "puaj / maj sabáj"
+    },
+    {
+      "id": 1316,
+      "th": "หายป็วย",
+      "cz": "uzdravit",
+      "sk": "vyliečiť",
+      "czph": "háj puaj",
+      "skph": "háj puaj"
+    },
+    {
+      "id": 1317,
+      "th": "การตรวจสุขภาพ",
+      "cz": "zdravotní vyšetření",
+      "sk": "zdravotní vyšetření",
+      "czph": "kán truat suk pháp",
+      "skph": "kán truat suk pháp"
+    },
+    {
+      "id": 1318,
+      "th": "การตรวจวินิจฉัย",
+      "cz": "diagnóza",
+      "sk": "diagnóza",
+      "czph": "kán truat vi nyt čaj",
+      "skph": "kán truat vi nyt čaj"
+    },
+    {
+      "id": 1319,
+      "th": "การรักษา",
+      "cz": "léčba, kůra",
+      "sk": "liečba, kôra",
+      "czph": "kán rak sá",
+      "skph": "kán rak sá"
+    },
+    {
+      "id": 1320,
+      "th": "เครื่องฟังหัวใจ",
+      "cz": "stetoskop",
+      "sk": "stetoskop",
+      "czph": "khérüng fang húa džaj",
+      "skph": "khérüng fang húa džaj"
+    },
+    {
+      "id": 1321,
+      "th": "ปรอทวัดไข้",
+      "cz": "teploměr (lékařský)",
+      "sk": "teplomer (lekársky)",
+      "czph": "prót vat khaj",
+      "skph": "prót vat khaj"
+    },
+    {
+      "id": 1322,
+      "th": "การฉีดยา",
+      "cz": "injekce",
+      "sk": "injekcia",
+      "czph": "kán čít já",
+      "skph": "kán čít já"
+    },
+    {
+      "id": 1323,
+      "th": "การให้ยาทางเส้นโลหิต",
+      "cz": "infůze",
+      "sk": "infúzia",
+      "czph": "kán haj já tháng sén ló hit",
+      "skph": "kán haj já tháng sén ló hit"
+    },
+    {
+      "id": 1324,
+      "th": "การให้โลหิต/เลือด",
+      "cz": "transfůze krve",
+      "sk": "transfúzia krvi",
+      "czph": "kán haj ló hit / lúat",
+      "skph": "kán haj ló hit / lúat"
+    },
+    {
+      "id": 1325,
+      "th": "การฆ่าเชื้อ",
+      "cz": "dezinfekce, sterilizace",
+      "sk": "dezinfekcia, sterilizácia",
+      "czph": "kán khá čúa",
+      "skph": "kán khá čúa"
+    },
+    {
+      "id": 1326,
+      "th": "โลหิต/เลือด",
+      "cz": "krev",
+      "sk": "krv",
+      "czph": "ló hit / lúat",
+      "skph": "ló hit / lúat"
+    },
+    {
+      "id": 1327,
+      "th": "กรุ๊ปเลือด",
+      "cz": "krevní skupina",
+      "sk": "krvná skupina",
+      "czph": "krup lúat",
+      "skph": "krup lúat"
+    },
+    {
+      "id": 1328,
+      "th": "ความดันโลหิต",
+      "cz": "krevní tlak",
+      "sk": "krevní tlak",
+      "czph": "khuaám dan ló hit",
+      "skph": "khuaám dan ló hit"
+    },
+    {
+      "id": 1329,
+      "th": "รถพยาบาล",
+      "cz": "sanitka",
+      "sk": "sanitka",
+      "czph": "rot phajá bán",
+      "skph": "rot phajá bán"
+    },
+    {
+      "id": 1330,
+      "th": "เวลาเยี่ยมไข้",
+      "cz": "návštěvní hodiny",
+      "sk": "návštevné hodiny",
+      "czph": "vé lá jiam khaj",
+      "skph": "vé lá jiam khaj"
+    },
+    {
+      "id": 1331,
+      "th": "การเยี่ยมไข ้",
+      "cz": "návštěva nemocného",
+      "sk": "návšteva chorého",
+      "czph": "kán jiam khaj ",
+      "skph": "kán jiam khaj "
+    },
+    {
+      "id": 1332,
+      "th": "ห้องคนไข้",
+      "cz": "nemocniční pokoj",
+      "sk": "nemocničná izba",
+      "czph": "hóng khon khaj",
+      "skph": "hóng khon khaj"
+    },
+    {
+      "id": 1333,
+      "th": "เก้าอี้เข็นคนไข้",
+      "cz": "kolečkové křeslo",
+      "sk": "kolesové kreslo",
+      "czph": "kao í khen khon khaj",
+      "skph": "kao í khen khon khaj"
+    },
+    {
+      "id": 1334,
+      "th": "ปัสสาวะ",
+      "cz": "moč",
+      "sk": "moč",
+      "czph": "pat sá va",
+      "skph": "pat sá va"
+    },
+    {
+      "id": 1335,
+      "th": "อุจจาระ",
+      "cz": "výkaly, výměšky",
+      "sk": "výkaly, výkaly",
+      "czph": "ut džá ra",
+      "skph": "ut džá ra"
+    },
+    {
+      "id": 1336,
+      "th": "ฟูล์มเอ็กซเรย์",
+      "cz": "rentgenový snímek",
+      "sk": "röntgenový snímok",
+      "czph": "fúma eksa ré",
+      "skph": "fúma eksa ré"
+    }
+  ]
+}

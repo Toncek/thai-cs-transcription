@@ -1,0 +1,184 @@
+{
+  "id": 78,
+  "blockId": 8,
+  "name": "Náboženstvo",
+  "orderIndex": 77,
+  "words": [
+    {
+      "id": 2323,
+      "th": "ลูกประคํา",
+      "cz": "růženec",
+      "sk": "růženec",
+      "czph": "lúk pona kham",
+      "skph": "lúk pona kham"
+    },
+    {
+      "id": 2324,
+      "th": "จีวร",
+      "cz": "roucho mnišské",
+      "sk": "roucho mnišské",
+      "czph": "dží von",
+      "skph": "dží von"
+    },
+    {
+      "id": 2325,
+      "th": "พระไตรปูฎก",
+      "cz": "písmo svaté (buddh.)",
+      "sk": "svaté písmo (buddh.)",
+      "czph": "phona tajn pú dok",
+      "skph": "phona tajn pú dok"
+    },
+    {
+      "id": 2326,
+      "th": "เจดีย์",
+      "cz": "pagoda",
+      "sk": "pagoda",
+      "czph": "džé dý",
+      "skph": "džé dý"
+    },
+    {
+      "id": 2327,
+      "th": "ตู้รับบริจาค",
+      "cz": "skřínka na dary",
+      "sk": "skrinka na dary",
+      "czph": "tú rap bori džák",
+      "skph": "tú rap bori džák"
+    },
+    {
+      "id": 2328,
+      "th": "เซียมซ ี",
+      "cz": "psaná věštba",
+      "sk": "písaná veštba",
+      "czph": "siam sa í",
+      "skph": "siam sa í"
+    },
+    {
+      "id": 2329,
+      "th": "พุทธศาสนิกชน",
+      "cz": "buddhista",
+      "sk": "buddhista",
+      "czph": "phuttha sát nyk čon",
+      "skph": "phuttha sát nyk čon"
+    },
+    {
+      "id": 2330,
+      "th": "ศาสนาชินโต",
+      "cz": "šintoismus",
+      "sk": "šintoizmus",
+      "czph": "sá saná čin tó",
+      "skph": "sá saná čin tó"
+    },
+    {
+      "id": 2331,
+      "th": "ศาลเจ้า",
+      "cz": "svatyně, oltář",
+      "sk": "svätyňa, oltár",
+      "czph": "sán džao",
+      "skph": "sán džao"
+    },
+    {
+      "id": 2332,
+      "th": "พระ (ชินโต)",
+      "cz": "kněz (šintoistický)",
+      "sk": "kňaz (šintoistický)",
+      "czph": "phona ( čin tó )",
+      "skph": "phona ( čin tó )"
+    },
+    {
+      "id": 2333,
+      "th": "สักการะ",
+      "cz": "modlit se ve svatyni",
+      "sk": "modliť sa vo svätyni",
+      "czph": "sak ká ra",
+      "skph": "sak ká ra"
+    },
+    {
+      "id": 2334,
+      "th": "แท่นบูชา",
+      "cz": "oltář (domácí)",
+      "sk": "oltář (domácí)",
+      "czph": "thén bú čá",
+      "skph": "thén bú čá"
+    },
+    {
+      "id": 2335,
+      "th": "ประตูโทริอิ",
+      "cz": "vchod do tory",
+      "sk": "vchod do torii",
+      "czph": "pona tú thó ri i",
+      "skph": "pona tú thó ri i"
+    },
+    {
+      "id": 2336,
+      "th": "ศาสนาครสิ ต ์",
+      "cz": "křesťanství",
+      "sk": "kresťanstvo",
+      "czph": "sá saná khon si ta ",
+      "skph": "sá saná khon si ta "
+    },
+    {
+      "id": 2337,
+      "th": "โบสถ์",
+      "cz": "kostel, chrám",
+      "sk": "kostol, chrám",
+      "czph": "bót",
+      "skph": "bót"
+    },
+    {
+      "id": 2338,
+      "th": "ไม้กางเขน",
+      "cz": "kříž (nábož.)",
+      "sk": "kříž (nábož.)",
+      "czph": "maj káng khén",
+      "skph": "maj káng khén"
+    },
+    {
+      "id": 2339,
+      "th": "บาทหลวง",
+      "cz": "páter, pastor",
+      "sk": "páter, pastor",
+      "czph": "bát luang",
+      "skph": "bát luang"
+    },
+    {
+      "id": 2340,
+      "th": "พระคัมภีเก่า",
+      "cz": "Starý zákon (nábož.)",
+      "sk": "Starý zákon (nábož.)",
+      "czph": "phona kham phí kao",
+      "skph": "phona kham phí kao"
+    },
+    {
+      "id": 2341,
+      "th": "พระคัมภใหม ่",
+      "cz": "Nový zákon (nábož.)",
+      "sk": "Nový zákon (nábož.)",
+      "czph": "phona kham phamaj ",
+      "skph": "phona kham phamaj "
+    },
+    {
+      "id": 2342,
+      "th": "ศาสนาอสิ ลาม",
+      "cz": "islám",
+      "sk": "islám",
+      "czph": "sá saná ó si lám",
+      "skph": "sá saná ó si lám"
+    },
+    {
+      "id": 2343,
+      "th": "คัมภีร์กุรอ่าน",
+      "cz": "Korán",
+      "sk": "Korán",
+      "czph": "kham phí ku ra án",
+      "skph": "kham phí ku ra án"
+    },
+    {
+      "id": 2344,
+      "th": "มัสยิด",
+      "cz": "mešita",
+      "sk": "mešita",
+      "czph": "mat jit",
+      "skph": "mat jit"
+    }
+  ]
+}

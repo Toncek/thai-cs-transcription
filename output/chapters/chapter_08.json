@@ -1,0 +1,168 @@
+{
+  "id": 8,
+  "blockId": 1,
+  "name": "Základné slovesá II",
+  "orderIndex": 7,
+  "words": [
+    {
+      "id": 181,
+      "th": "นอนหลับ",
+      "cz": "spát",
+      "sk": "spát",
+      "czph": "nón lap",
+      "skph": "nón lap"
+    },
+    {
+      "id": 182,
+      "th": "ตื่น (นอน)",
+      "cz": "probudit se",
+      "sk": "prebudiť sa",
+      "czph": "tún ( nón )",
+      "skph": "tún ( nón )"
+    },
+    {
+      "id": 183,
+      "th": "ดื่ม",
+      "cz": "pít",
+      "sk": "piť",
+      "czph": "dúm",
+      "skph": "dúm"
+    },
+    {
+      "id": 184,
+      "th": "กิน / ทาน",
+      "cz": "jíst",
+      "sk": "jesť",
+      "czph": "kin / thán",
+      "skph": "kin / thán"
+    },
+    {
+      "id": 185,
+      "th": "ชิม",
+      "cz": "ochutnat",
+      "sk": "ochutnať",
+      "czph": "čim",
+      "skph": "čim"
+    },
+    {
+      "id": 186,
+      "th": "เลีย",
+      "cz": "lízat",
+      "sk": "lízť",
+      "czph": "lya",
+      "skph": "lya"
+    },
+    {
+      "id": 187,
+      "th": "ดู",
+      "cz": "vidět, dívat se",
+      "sk": "vidieť, dívať sa",
+      "czph": "dú",
+      "skph": "dú"
+    },
+    {
+      "id": 188,
+      "th": "ยิน, ได้ยิน",
+      "cz": "slyšet",
+      "sk": "počúvať",
+      "czph": "jin , daj jin",
+      "skph": "jin , daj jin"
+    },
+    {
+      "id": 189,
+      "th": "ฟัง",
+      "cz": "poslouchat",
+      "sk": "počúvať",
+      "czph": "fang",
+      "skph": "fang"
+    },
+    {
+      "id": 190,
+      "th": "พูด",
+      "cz": "mluvit, povídat",
+      "sk": "hovoriť, rozprávať",
+      "czph": "phút",
+      "skph": "phút"
+    },
+    {
+      "id": 191,
+      "th": "บอก",
+      "cz": "říkat",
+      "sk": "hovoriť",
+      "czph": "bók",
+      "skph": "bók"
+    },
+    {
+      "id": 192,
+      "th": "ถาม",
+      "cz": "ptát se",
+      "sk": "ptát se",
+      "czph": "thám",
+      "skph": "thám"
+    },
+    {
+      "id": 193,
+      "th": "ตอบ",
+      "cz": "odpovídat",
+      "sk": "odpovedať",
+      "czph": "tóp",
+      "skph": "tóp"
+    },
+    {
+      "id": 194,
+      "th": "ยิ้ม",
+      "cz": "smát se, usmívat",
+      "sk": "smiať sa, usmievať",
+      "czph": "jim",
+      "skph": "jim"
+    },
+    {
+      "id": 195,
+      "th": "หัวเราะ",
+      "cz": "smát se hlasitě",
+      "sk": "smiať sa hlasno",
+      "czph": "húa raoa",
+      "skph": "húa raoa"
+    },
+    {
+      "id": 196,
+      "th": "ร้องไห้",
+      "cz": "plakat",
+      "sk": "plakať",
+      "czph": "róng haj",
+      "skph": "róng haj"
+    },
+    {
+      "id": 197,
+      "th": "หลงใหล",
+      "cz": "milovat",
+      "sk": "milovať",
+      "czph": "long laj",
+      "skph": "long laj"
+    },
+    {
+      "id": 198,
+      "th": "เต้น (รํา)",
+      "cz": "tančit",
+      "sk": "tančit",
+      "czph": "tén ( ram )",
+      "skph": "tén ( ram )"
+    },
+    {
+      "id": 199,
+      "th": "ร้องเพลง",
+      "cz": "zpívat",
+      "sk": "spievať",
+      "czph": "róng phélng",
+      "skph": "róng phélng"
+    },
+    {
+      "id": 200,
+      "th": "อ่าน",
+      "cz": "číst",
+      "sk": "čítať",
+      "czph": "án",
+      "skph": "án"
+    }
+  ]
+}

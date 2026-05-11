@@ -1,0 +1,432 @@
+{
+  "id": 12,
+  "blockId": 2,
+  "name": "Vstupná hala a obývačka",
+  "orderIndex": 11,
+  "words": [
+    {
+      "id": 269,
+      "th": "ห้องโถง",
+      "cz": "vstupní hala",
+      "sk": "vstupná hala",
+      "czph": "hóng thóng",
+      "skph": "hóng thóng"
+    },
+    {
+      "id": 270,
+      "th": "ประต ู",
+      "cz": "dveře",
+      "sk": "dvere",
+      "czph": "pona ta ú",
+      "skph": "pona ta ú"
+    },
+    {
+      "id": 271,
+      "th": "กลอน",
+      "cz": "zástrčka",
+      "sk": "zástrčka",
+      "czph": "klón",
+      "skph": "klón"
+    },
+    {
+      "id": 272,
+      "th": "แม่กุญแง",
+      "cz": "zámek (na klíč)",
+      "sk": "zámok (na kľúč)",
+      "czph": "mé ku ja gé",
+      "skph": "mé ku ja gé"
+    },
+    {
+      "id": 273,
+      "th": "ล็อค",
+      "cz": "zámek (visací)",
+      "sk": "visací zámok",
+      "czph": "lok",
+      "skph": "lok"
+    },
+    {
+      "id": 274,
+      "th": "ลูกบิด",
+      "cz": "klika (kulovitá u dveří)",
+      "sk": "klinka (guľatá pri dverách)",
+      "czph": "lúk bit",
+      "skph": "lúk bit"
+    },
+    {
+      "id": 275,
+      "th": "บานพับ",
+      "cz": "závěs (u dveří)",
+      "sk": "záves (pri dverách)",
+      "czph": "bán phap",
+      "skph": "bán phap"
+    },
+    {
+      "id": 276,
+      "th": "กุญแจ",
+      "cz": "klíč",
+      "sk": "kľúč",
+      "czph": "kun džé",
+      "skph": "kun džé"
+    },
+    {
+      "id": 277,
+      "th": "สวิตช์ไฟ",
+      "cz": "vypínač",
+      "sk": "vypínač",
+      "czph": "savit faj",
+      "skph": "savit faj"
+    },
+    {
+      "id": 278,
+      "th": "ตะขอแขวนเ อ",
+      "cz": "věšák",
+      "sk": "vesták",
+      "czph": "ta khó khéuan é ó",
+      "skph": "ta khó khéuan é ó"
+    },
+    {
+      "id": 279,
+      "th": "ดวงไฟ",
+      "cz": "světlo (lampa)",
+      "sk": "svetlo (lampa)",
+      "czph": "duang faj",
+      "skph": "duang faj"
+    },
+    {
+      "id": 280,
+      "th": "รูปภาพ",
+      "cz": "obraz",
+      "sk": "obraz",
+      "czph": "rúp pháp",
+      "skph": "rúp pháp"
+    },
+    {
+      "id": 281,
+      "th": "บันได",
+      "cz": "schodiště",
+      "sk": "schodisko",
+      "czph": "ban daj",
+      "skph": "ban daj"
+    },
+    {
+      "id": 282,
+      "th": "ราวบันได",
+      "cz": "zábradlí",
+      "sk": "zábradlie",
+      "czph": "ráu ban daj",
+      "skph": "ráu ban daj"
+    },
+    {
+      "id": 283,
+      "th": "ขั้นบันได",
+      "cz": "schod, stupeň",
+      "sk": "schod, stupeň",
+      "czph": "khan ban daj",
+      "skph": "khan ban daj"
+    },
+    {
+      "id": 284,
+      "th": "ชั้นล่าง",
+      "cz": "dolní patro, přízemí",
+      "sk": "dolné poschodie, prízemie",
+      "czph": "čan láng",
+      "skph": "čan láng"
+    },
+    {
+      "id": 285,
+      "th": "ชั้นบน",
+      "cz": "horní patro",
+      "sk": "horné poschodie",
+      "czph": "čan bon",
+      "skph": "čan bon"
+    },
+    {
+      "id": 286,
+      "th": "พื้นห้อง",
+      "cz": "podlaha",
+      "sk": "podlaha",
+      "czph": "phún hóng",
+      "skph": "phún hóng"
+    },
+    {
+      "id": 287,
+      "th": "พรมเช๊ดเท้า",
+      "cz": "rohožka",
+      "sk": "rohožka",
+      "czph": "phrm čét thao",
+      "skph": "phrm čét thao"
+    },
+    {
+      "id": 288,
+      "th": "พรมห้อง",
+      "cz": "koberec",
+      "sk": "koberec",
+      "czph": "phrm hóng",
+      "skph": "phrm hóng"
+    },
+    {
+      "id": 289,
+      "th": "โทรศัพท์",
+      "cz": "telefon",
+      "sk": "telefon",
+      "czph": "thón sap",
+      "skph": "thón sap"
+    },
+    {
+      "id": 290,
+      "th": "โทรศัพท์มือถือ",
+      "cz": "telefon (mobilní)",
+      "sk": "telefón (mobilný)",
+      "czph": "thón sap mü thü",
+      "skph": "thón sap mü thü"
+    },
+    {
+      "id": 291,
+      "th": "ทูโทรศัพท์",
+      "cz": "záznamník (telefonní)",
+      "sk": "záznamník (telefonný)",
+      "czph": "thú thón sap",
+      "skph": "thú thón sap"
+    },
+    {
+      "id": 292,
+      "th": "สายโทรศัพท์",
+      "cz": "šňůra (telefonní)",
+      "sk": "šnúra (telefonná)",
+      "czph": "sáj thón sap",
+      "skph": "sáj thón sap"
+    },
+    {
+      "id": 293,
+      "th": "สมุดโทรศัพท์",
+      "cz": "telefonní seznam",
+      "sk": "telefonný zoznam",
+      "czph": "samut thón sap",
+      "skph": "samut thón sap"
+    },
+    {
+      "id": 294,
+      "th": "ห้องน่งั ลน่",
+      "cz": "obývací pokoj",
+      "sk": "obývačka",
+      "czph": "hóng naga lana",
+      "skph": "hóng naga lana"
+    },
+    {
+      "id": 295,
+      "th": "เพดาน",
+      "cz": "strop",
+      "sk": "strop",
+      "czph": "phé dán",
+      "skph": "phé dán"
+    },
+    {
+      "id": 296,
+      "th": "ฝาผนัง",
+      "cz": "stěna",
+      "sk": "stena",
+      "czph": "fá phanang",
+      "skph": "fá phanang"
+    },
+    {
+      "id": 297,
+      "th": "ม่าน",
+      "cz": "záclona",
+      "sk": "záclona",
+      "czph": "mán",
+      "skph": "mán"
+    },
+    {
+      "id": 298,
+      "th": "พรม",
+      "cz": "koberec",
+      "sk": "koberec",
+      "czph": "phrm",
+      "skph": "phrm"
+    },
+    {
+      "id": 299,
+      "th": "ชั้นหนังสือ",
+      "cz": "knihovna (skříň)",
+      "sk": "knižnica (skrinka)",
+      "czph": "čan nang sü",
+      "skph": "čan nang sü"
+    },
+    {
+      "id": 300,
+      "th": "ที่วางนิตยสาร",
+      "cz": "stojan na časopisy",
+      "sk": "stojan na časopisy",
+      "czph": "thí váng nytja sán",
+      "skph": "thí váng nytja sán"
+    },
+    {
+      "id": 301,
+      "th": "นิตยสาร",
+      "cz": "časopis",
+      "sk": "časopis",
+      "czph": "nytja sán",
+      "skph": "nytja sán"
+    },
+    {
+      "id": 302,
+      "th": "โซฟา",
+      "cz": "pohovka, sofa",
+      "sk": "pohovka, sofa",
+      "czph": "só fá",
+      "skph": "só fá"
+    },
+    {
+      "id": 303,
+      "th": "หมอนอิง",
+      "cz": "polštář, poduška",
+      "sk": "vankúš, vankúšik",
+      "czph": "món ing",
+      "skph": "món ing"
+    },
+    {
+      "id": 304,
+      "th": "รูปภาพ",
+      "cz": "obraz",
+      "sk": "obraz",
+      "czph": "rúp pháp",
+      "skph": "rúp pháp"
+    },
+    {
+      "id": 305,
+      "th": "เก้าอี้เท้าแขน",
+      "cz": "křeslo s opěradly",
+      "sk": "stolička s opierkou",
+      "czph": "kao í thao khén",
+      "skph": "kao í thao khén"
+    },
+    {
+      "id": 306,
+      "th": "หนังสือพิมพ ์",
+      "cz": "noviny",
+      "sk": "noviny",
+      "czph": "nang sü phim pha ",
+      "skph": "nang sü phim pha "
+    },
+    {
+      "id": 307,
+      "th": "ที่เขี่ยบุหรี่",
+      "cz": "popelník",
+      "sk": "popelník",
+      "czph": "thí khia bu rí",
+      "skph": "thí khia bu rí"
+    },
+    {
+      "id": 308,
+      "th": "ชั้น",
+      "cz": "police",
+      "sk": "polica",
+      "czph": "čan",
+      "skph": "čan"
+    },
+    {
+      "id": 309,
+      "th": "ชั้นวางของ",
+      "cz": "skříň s policemi",
+      "sk": "skriňa s policami",
+      "czph": "čan váng khóng",
+      "skph": "čan váng khóng"
+    },
+    {
+      "id": 310,
+      "th": "โทรทัศน์",
+      "cz": "televize (přístroj)",
+      "sk": "televize (přístroj)",
+      "czph": "thón that",
+      "skph": "thón that"
+    },
+    {
+      "id": 311,
+      "th": "วีดีโอ",
+      "cz": "video (obecně)",
+      "sk": "video (všeobecne)",
+      "czph": "ví dý ó",
+      "skph": "ví dý ó"
+    },
+    {
+      "id": 312,
+      "th": "เครื่องเล่นวีดีโอ",
+      "cz": "videopřehrávač",
+      "sk": "videoprehrávač",
+      "czph": "khérüng lén ví dý ó",
+      "skph": "khérüng lén ví dý ó"
+    },
+    {
+      "id": 313,
+      "th": "สเตอริโอ",
+      "cz": "stereo",
+      "sk": "stereo",
+      "czph": "saté ari ó",
+      "skph": "saté ari ó"
+    },
+    {
+      "id": 314,
+      "th": "เครื่องขยายเสียง",
+      "cz": "zesilovač",
+      "sk": "zosilňovač",
+      "czph": "khérüng khajáj siang",
+      "skph": "khérüng khajáj siang"
+    },
+    {
+      "id": 315,
+      "th": "เครื่องเล่นเทป",
+      "cz": "magnetofon, tape deck",
+      "sk": "magnetofon, tape deck",
+      "czph": "khérüng lén thép",
+      "skph": "khérüng lén thép"
+    },
+    {
+      "id": 316,
+      "th": "เครื่องเล่นซีดี",
+      "cz": "CD přehrávač",
+      "sk": "CD prehrávač",
+      "czph": "khérüng lén sí dý",
+      "skph": "khérüng lén sí dý"
+    },
+    {
+      "id": 317,
+      "th": "ลําโพง",
+      "cz": "reproduktor",
+      "sk": "reproduktor",
+      "czph": "lam phóng",
+      "skph": "lam phóng"
+    },
+    {
+      "id": 318,
+      "th": "เก้าอี้",
+      "cz": "židle",
+      "sk": "stolička",
+      "czph": "kao í",
+      "skph": "kao í"
+    },
+    {
+      "id": 319,
+      "th": "โต๊ะ",
+      "cz": "stůl",
+      "sk": "stôl",
+      "czph": "tóa",
+      "skph": "tóa"
+    },
+    {
+      "id": 320,
+      "th": "วิทยุเทป",
+      "cz": "radiomagnetofon",
+      "sk": "radiomagnetofón",
+      "czph": "vit ju thép",
+      "skph": "vit ju thép"
+    },
+    {
+      "id": 321,
+      "th": "โคมไฟตั้งโต๊ะ",
+      "cz": "lampa (stolní)",
+      "sk": "lampa (stolní)",
+      "czph": "khóm faj tang tóa",
+      "skph": "khóm faj tang tóa"
+    }
+  ]
+}

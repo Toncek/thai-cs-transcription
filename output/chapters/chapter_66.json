@@ -1,0 +1,376 @@
+{
+  "id": 66,
+  "blockId": 7,
+  "name": "Hudba a zábava",
+  "orderIndex": 65,
+  "words": [
+    {
+      "id": 1954,
+      "th": "เครื่องดนตรี",
+      "cz": "hudební nástroje",
+      "sk": "hudobné nástroje",
+      "czph": "khérüng don týn",
+      "skph": "khérüng don týn"
+    },
+    {
+      "id": 1955,
+      "th": "ระนาด",
+      "cz": "xylofon",
+      "sk": "xylofón",
+      "czph": "ra nát",
+      "skph": "ra nát"
+    },
+    {
+      "id": 1956,
+      "th": "ฆ้อง",
+      "cz": "gong",
+      "sk": "gong",
+      "czph": "khóng",
+      "skph": "khóng"
+    },
+    {
+      "id": 1957,
+      "th": "กลองไทย",
+      "cz": "buben (hudeb.)",
+      "sk": "bubon (hudeb.)",
+      "czph": "klóng thaj",
+      "skph": "klóng thaj"
+    },
+    {
+      "id": 1958,
+      "th": "ฉิ่ง",
+      "cz": "činely (malé)",
+      "sk": "cimbrá (malé)",
+      "czph": "čing",
+      "skph": "čing"
+    },
+    {
+      "id": 1959,
+      "th": "ซอ",
+      "cz": "housle (thajské)",
+      "sk": "husle (thajské)",
+      "czph": "só",
+      "skph": "só"
+    },
+    {
+      "id": 1960,
+      "th": "ขิม",
+      "cz": "citera",
+      "sk": "cetera",
+      "czph": "khim",
+      "skph": "khim"
+    },
+    {
+      "id": 1961,
+      "th": "จะเข้",
+      "cz": "loutna",
+      "sk": "loutna",
+      "czph": "dža khé",
+      "skph": "dža khé"
+    },
+    {
+      "id": 1962,
+      "th": "ขสุ่ย",
+      "cz": "flétna",
+      "sk": "flétna",
+      "czph": "kha suj",
+      "skph": "kha suj"
+    },
+    {
+      "id": 1963,
+      "th": "โกะโตะ",
+      "cz": "koto (thaj. hud. nástroj)",
+      "sk": "koto (thaj. hud. nástroj)",
+      "czph": "kóa to",
+      "skph": "kóa to"
+    },
+    {
+      "id": 1964,
+      "th": "ซามิเซง",
+      "cz": "sámiseng (thaj. hud. nás.)",
+      "sk": "sámiseng (thaj. hud. nás.)",
+      "czph": "sá mi sé ga",
+      "skph": "sá mi sé ga"
+    },
+    {
+      "id": 1965,
+      "th": "บิวะ",
+      "cz": "biva (thaj.hud.nástroj)",
+      "sk": "biva (thaj.hud.nástroj)",
+      "czph": "bi va",
+      "skph": "bi va"
+    },
+    {
+      "id": 1966,
+      "th": "เปฺยโน",
+      "cz": "klavír, piano",
+      "sk": "klavír, piano",
+      "czph": "pé ?ja nó",
+      "skph": "pé ?ja nó"
+    },
+    {
+      "id": 1967,
+      "th": "ไวโอลิน",
+      "cz": "housle",
+      "sk": "husle",
+      "czph": "vaj ó lyn",
+      "skph": "vaj ó lyn"
+    },
+    {
+      "id": 1968,
+      "th": "กีตาร์",
+      "cz": "kytara",
+      "sk": "kytara",
+      "czph": "kí tá",
+      "skph": "kí tá"
+    },
+    {
+      "id": 1969,
+      "th": "ทรัมเพ็ต",
+      "cz": "trubka (hud. nástroj)",
+      "sk": "trúba (hud. nástroj)",
+      "czph": "tha ram phet",
+      "skph": "tha ram phet"
+    },
+    {
+      "id": 1970,
+      "th": "แซกโซโฟน",
+      "cz": "saxofon",
+      "sk": "saxofón",
+      "czph": "sék só fón",
+      "skph": "sék só fón"
+    },
+    {
+      "id": 1971,
+      "th": "ออร์แกน",
+      "cz": "varhany",
+      "sk": "varhany",
+      "czph": "a kén",
+      "skph": "a kén"
+    },
+    {
+      "id": 1972,
+      "th": "หีบเพลงเป็า",
+      "cz": "harmonika (foukací)",
+      "sk": "harmonika (fúkaná)",
+      "czph": "híp phélng pé á",
+      "skph": "híp phélng pé á"
+    },
+    {
+      "id": 1973,
+      "th": "กลองซัด",
+      "cz": "tamburína, bubínek",
+      "sk": "tamburína, bubínek",
+      "czph": "klóng sat",
+      "skph": "klóng sat"
+    },
+    {
+      "id": 1974,
+      "th": "ฉาบ",
+      "cz": "činely",
+      "sk": "činely",
+      "czph": "čáp",
+      "skph": "čáp"
+    },
+    {
+      "id": 1975,
+      "th": "โรงละคร",
+      "cz": "divadlo",
+      "sk": "divadlo",
+      "czph": "róng la khon",
+      "skph": "róng la khon"
+    },
+    {
+      "id": 1976,
+      "th": "ตั๋ว",
+      "cz": "vstupenka",
+      "sk": "vstupenka",
+      "czph": "túa",
+      "skph": "túa"
+    },
+    {
+      "id": 1977,
+      "th": "เวที",
+      "cz": "jeviště",
+      "sk": "javisko",
+      "czph": "vé thí",
+      "skph": "vé thí"
+    },
+    {
+      "id": 1978,
+      "th": "ม่าน",
+      "cz": "opona",
+      "sk": "opona",
+      "czph": "mán",
+      "skph": "mán"
+    },
+    {
+      "id": 1979,
+      "th": "ผู้ชม",
+      "cz": "publikum",
+      "sk": "publikum",
+      "czph": "phú čom",
+      "skph": "phú čom"
+    },
+    {
+      "id": 1980,
+      "th": "แสงสว่าง",
+      "cz": "světlo",
+      "sk": "svetlo",
+      "czph": "séng saváng",
+      "skph": "séng saváng"
+    },
+    {
+      "id": 1981,
+      "th": "ไฟ",
+      "cz": "světlo (svítilna)",
+      "sk": "svetlo (baterka)",
+      "czph": "faj",
+      "skph": "faj"
+    },
+    {
+      "id": 1982,
+      "th": "ที่นั่งชม",
+      "cz": "křeslo",
+      "sk": "křeslo",
+      "czph": "thí nang čom",
+      "skph": "thí nang čom"
+    },
+    {
+      "id": 1983,
+      "th": "นักแสดง",
+      "cz": "herec",
+      "sk": "herec",
+      "czph": "nak sédng",
+      "skph": "nak sédng"
+    },
+    {
+      "id": 1984,
+      "th": "ดารา",
+      "cz": "herečka (hvězda)",
+      "sk": "herečka (hviezda)",
+      "czph": "dá rá",
+      "skph": "dá rá"
+    },
+    {
+      "id": 1985,
+      "th": "โรงหนัง",
+      "cz": "kino",
+      "sk": "kino",
+      "czph": "róng nang",
+      "skph": "róng nang"
+    },
+    {
+      "id": 1986,
+      "th": "โรงภาพยนตร ์",
+      "cz": "kino",
+      "sk": "kino",
+      "czph": "róng pháp jon ton ",
+      "skph": "róng pháp jon ton "
+    },
+    {
+      "id": 1987,
+      "th": "ที่ขายตั๋ว",
+      "cz": "pokladna",
+      "sk": "pokladna",
+      "czph": "thí kháj túa",
+      "skph": "thí kháj túa"
+    },
+    {
+      "id": 1988,
+      "th": "จอหนัง",
+      "cz": "filmové plátno",
+      "sk": "filmové plátno",
+      "czph": "džó nang",
+      "skph": "džó nang"
+    },
+    {
+      "id": 1989,
+      "th": "ผู้กํากับ",
+      "cz": "režisér",
+      "sk": "režisér",
+      "czph": "phú kam kap",
+      "skph": "phú kam kap"
+    },
+    {
+      "id": 1990,
+      "th": "เครืองฉายหนัง",
+      "cz": "filmový projektor",
+      "sk": "filmový projektor",
+      "czph": "khérü ga čáj nang",
+      "skph": "khérü ga čáj nang"
+    },
+    {
+      "id": 1991,
+      "th": "ห้องฉายหนัง",
+      "cz": "projekční místnost",
+      "sk": "projekčná miestnosť",
+      "czph": "hóng čáj nang",
+      "skph": "hóng čáj nang"
+    },
+    {
+      "id": 1992,
+      "th": "หนัง",
+      "cz": "film (představení)",
+      "sk": "film (predstavenie)",
+      "czph": "nang",
+      "skph": "nang"
+    },
+    {
+      "id": 1993,
+      "th": "ภาพยนตร์",
+      "cz": "film (představení)",
+      "sk": "film (predstavenie)",
+      "czph": "pháp jnt",
+      "skph": "pháp jnt"
+    },
+    {
+      "id": 1994,
+      "th": "พนักงานเดินตั๋ว",
+      "cz": "uvaděč",
+      "sk": "uvádzač",
+      "czph": "phanak gán dön túa",
+      "skph": "phanak gán dön túa"
+    },
+    {
+      "id": 1995,
+      "th": "ฉากละคร",
+      "cz": "obraz, výjev (film.)",
+      "sk": "obraz, výjav (filmový)",
+      "czph": "čák la khon",
+      "skph": "čák la khon"
+    },
+    {
+      "id": 1996,
+      "th": "ฟูล์มหนัง",
+      "cz": "film (pásek)",
+      "sk": "film (pás)",
+      "czph": "fúma nang",
+      "skph": "fúma nang"
+    },
+    {
+      "id": 1997,
+      "th": "พระเอก",
+      "cz": "hrdina",
+      "sk": "hrdina",
+      "czph": "phona ék",
+      "skph": "phona ék"
+    },
+    {
+      "id": 1998,
+      "th": "นางเอก",
+      "cz": "hrdinka",
+      "sk": "hrdinka",
+      "czph": "náng ék",
+      "skph": "náng ék"
+    },
+    {
+      "id": 1999,
+      "th": "นักแสดงหญิง",
+      "cz": "herečka",
+      "sk": "herečka",
+      "czph": "nak sédng jing",
+      "skph": "nak sédng jing"
+    }
+  ]
+}

@@ -1,0 +1,528 @@
+{
+  "id": 79,
+  "blockId": 8,
+  "name": "Abeceda a čísla II",
+  "orderIndex": 78,
+  "words": [
+    {
+      "id": 2345,
+      "th": "อักขระ",
+      "cz": "abeceda",
+      "sk": "abeceda",
+      "czph": "ak khona",
+      "skph": "ak khona"
+    },
+    {
+      "id": 2346,
+      "th": "อักษร",
+      "cz": "souhlásky",
+      "sk": "súhlásky",
+      "czph": "ak son",
+      "skph": "ak son"
+    },
+    {
+      "id": 2347,
+      "th": "ก ไก่",
+      "cz": "kó kaj",
+      "sk": "kó kaj",
+      "czph": "ka kaj",
+      "skph": "ka kaj"
+    },
+    {
+      "id": 2348,
+      "th": "ข ไข่",
+      "cz": "khó khaj",
+      "sk": "khó khaj",
+      "czph": "kha khaj",
+      "skph": "kha khaj"
+    },
+    {
+      "id": 2349,
+      "th": "ฃ ฃวด",
+      "cz": "khó khúat",
+      "sk": "khó khúat",
+      "czph": "kha khuat",
+      "skph": "kha khuat"
+    },
+    {
+      "id": 2350,
+      "th": "ค ควาย",
+      "cz": "khó khváj",
+      "sk": "khó khváj",
+      "czph": "kha khuaáj",
+      "skph": "kha khuaáj"
+    },
+    {
+      "id": 2351,
+      "th": "ฅ ฅน",
+      "cz": "khó khon",
+      "sk": "khó khon",
+      "czph": "kha khon",
+      "skph": "kha khon"
+    },
+    {
+      "id": 2352,
+      "th": "ฆ ระฆัง",
+      "cz": "khó rakhang",
+      "sk": "khó rakhang",
+      "czph": "kha ra khang",
+      "skph": "kha ra khang"
+    },
+    {
+      "id": 2353,
+      "th": "ง งู",
+      "cz": "ngó ngú",
+      "sk": "ngó ngú",
+      "czph": "ga gú",
+      "skph": "ga gú"
+    },
+    {
+      "id": 2354,
+      "th": "จ จาน",
+      "cz": "džó džán",
+      "sk": "džó džán",
+      "czph": "dža džán",
+      "skph": "dža džán"
+    },
+    {
+      "id": 2355,
+      "th": "ฉ ฉิ่ง",
+      "cz": "čó čing",
+      "sk": "čó čing",
+      "czph": "ča čing",
+      "skph": "ča čing"
+    },
+    {
+      "id": 2356,
+      "th": "ช ช้าง",
+      "cz": "čó čáng",
+      "sk": "čó čáng",
+      "czph": "ča čáng",
+      "skph": "ča čáng"
+    },
+    {
+      "id": 2357,
+      "th": "ซ โซ่",
+      "cz": "só só",
+      "sk": "só só",
+      "czph": "sa só",
+      "skph": "sa só"
+    },
+    {
+      "id": 2358,
+      "th": "ฌ กะเฌอ",
+      "cz": "čó kačé",
+      "sk": "čó kačé",
+      "czph": "ča ka čéó",
+      "skph": "ča ka čéó"
+    },
+    {
+      "id": 2359,
+      "th": "ญ หญิง",
+      "cz": "jó jing",
+      "sk": "jó jing",
+      "czph": "ja jing",
+      "skph": "ja jing"
+    },
+    {
+      "id": 2360,
+      "th": "ฎ ชฎา",
+      "cz": "dó čadá",
+      "sk": "dó čadá",
+      "czph": "da čadá",
+      "skph": "da čadá"
+    },
+    {
+      "id": 2361,
+      "th": "ฏ ปฏัก (ประตัก)",
+      "cz": "tó patak",
+      "sk": "tó patak",
+      "czph": "ta patak ( pona tak )",
+      "skph": "ta patak ( pona tak )"
+    },
+    {
+      "id": 2362,
+      "th": "ฐ ฐาน",
+      "cz": "tó thán",
+      "sk": "tó thán",
+      "czph": "tha thán",
+      "skph": "tha thán"
+    },
+    {
+      "id": 2363,
+      "th": "ฑ มณโฑ",
+      "cz": "thó monthó",
+      "sk": "thó monthó",
+      "czph": "tha mon thó",
+      "skph": "tha mon thó"
+    },
+    {
+      "id": 2364,
+      "th": "ฒ ผู้เฒ่า",
+      "cz": "thó phú thau",
+      "sk": "thó phú thau",
+      "czph": "tha phú thao",
+      "skph": "tha phú thao"
+    },
+    {
+      "id": 2365,
+      "th": "ณ เณร",
+      "cz": "nó nén",
+      "sk": "nó nén",
+      "czph": "na nén",
+      "skph": "na nén"
+    },
+    {
+      "id": 2366,
+      "th": "ด เด็ก",
+      "cz": "dó dek",
+      "sk": "dó dek",
+      "czph": "da dek",
+      "skph": "da dek"
+    },
+    {
+      "id": 2367,
+      "th": "ต เต่า",
+      "cz": "tó tau",
+      "sk": "tó tau",
+      "czph": "ta tao",
+      "skph": "ta tao"
+    },
+    {
+      "id": 2368,
+      "th": "ถ ถุง",
+      "cz": "thó thung",
+      "sk": "thó thung",
+      "czph": "tha thung",
+      "skph": "tha thung"
+    },
+    {
+      "id": 2369,
+      "th": "ท ทหาร",
+      "cz": "thó thahán",
+      "sk": "thó thahán",
+      "czph": "tha thahán",
+      "skph": "tha thahán"
+    },
+    {
+      "id": 2370,
+      "th": "ธ ธง",
+      "cz": "thó thong",
+      "sk": "thó thong",
+      "czph": "tha thong",
+      "skph": "tha thong"
+    },
+    {
+      "id": 2371,
+      "th": "น หนู",
+      "cz": "nó nú",
+      "sk": "nó nú",
+      "czph": "na nú",
+      "skph": "na nú"
+    },
+    {
+      "id": 2372,
+      "th": "บ ใบไม้",
+      "cz": "bó baj maj",
+      "sk": "bó baj maj",
+      "czph": "bo baj maj",
+      "skph": "bo baj maj"
+    },
+    {
+      "id": 2373,
+      "th": "ป ปลา",
+      "cz": "pó plá",
+      "sk": "pó plá",
+      "czph": "pa pán",
+      "skph": "pa pán"
+    },
+    {
+      "id": 2374,
+      "th": "ผ ผึ้ง",
+      "cz": "phó phung",
+      "sk": "phó phung",
+      "czph": "pha phung",
+      "skph": "pha phung"
+    },
+    {
+      "id": 2375,
+      "th": "ฝ ฝา",
+      "cz": "fó fá",
+      "sk": "fó fá",
+      "czph": "fa fá",
+      "skph": "fa fá"
+    },
+    {
+      "id": 2376,
+      "th": "พ พาน",
+      "cz": "phó phán",
+      "sk": "phó phán",
+      "czph": "pha phán",
+      "skph": "pha phán"
+    },
+    {
+      "id": 2377,
+      "th": "ฟ ฟัน",
+      "cz": "fó fan",
+      "sk": "fó fan",
+      "czph": "fa fan",
+      "skph": "fa fan"
+    },
+    {
+      "id": 2378,
+      "th": "ภ สําเเถา",
+      "cz": "phó samphau",
+      "sk": "phó samphau",
+      "czph": "pha samé thao",
+      "skph": "pha samé thao"
+    },
+    {
+      "id": 2379,
+      "th": "ม ม้า",
+      "cz": "mó má",
+      "sk": "mó má",
+      "czph": "ma má",
+      "skph": "ma má"
+    },
+    {
+      "id": 2380,
+      "th": "ย ยักษ์",
+      "cz": "jó jak",
+      "sk": "jó jak",
+      "czph": "ja jak",
+      "skph": "ja jak"
+    },
+    {
+      "id": 2381,
+      "th": "ร เรือ",
+      "cz": "ró rúa",
+      "sk": "ró rúa",
+      "czph": "ra rúa",
+      "skph": "ra rúa"
+    },
+    {
+      "id": 2382,
+      "th": "ล ลิง",
+      "cz": "ló ling",
+      "sk": "ló ling",
+      "czph": "la lyng",
+      "skph": "la lyng"
+    },
+    {
+      "id": 2383,
+      "th": "ว แหวน",
+      "cz": "vó vén",
+      "sk": "vó vén",
+      "czph": "va vén",
+      "skph": "va vén"
+    },
+    {
+      "id": 2384,
+      "th": "ศ ศาลา",
+      "cz": "só sálá",
+      "sk": "só sálá",
+      "czph": "sa sá lá",
+      "skph": "sa sá lá"
+    },
+    {
+      "id": 2385,
+      "th": "ษ ฤษี",
+      "cz": "só rúsí",
+      "sk": "só rúsí",
+      "czph": "sa risí",
+      "skph": "sa risí"
+    },
+    {
+      "id": 2386,
+      "th": "ส เสือ",
+      "cz": "só súa",
+      "sk": "só súa",
+      "czph": "sa súa",
+      "skph": "sa súa"
+    },
+    {
+      "id": 2387,
+      "th": "ห หีบ",
+      "cz": "hó hýb",
+      "sk": "hó hýb",
+      "czph": "ha híp",
+      "skph": "ha híp"
+    },
+    {
+      "id": 2388,
+      "th": "ฬ จฬา",
+      "cz": "ló džulá",
+      "sk": "ló džulá",
+      "czph": "la dža lá",
+      "skph": "la dža lá"
+    },
+    {
+      "id": 2389,
+      "th": "อ อ่าง",
+      "cz": "ó áng",
+      "sk": "ó áng",
+      "czph": "ó áng",
+      "skph": "ó áng"
+    },
+    {
+      "id": 2390,
+      "th": "ฮ นกฮุก",
+      "cz": "hó nok húk",
+      "sk": "hó nok húk",
+      "czph": "ha nok huk",
+      "skph": "ha nok huk"
+    },
+    {
+      "id": 2391,
+      "th": "สวมร้อย",
+      "cz": "třista",
+      "sk": "tristo",
+      "czph": "suam rój",
+      "skph": "suam rój"
+    },
+    {
+      "id": 2392,
+      "th": "พัน",
+      "cz": "tisíc",
+      "sk": "tisíc",
+      "czph": "phan",
+      "skph": "phan"
+    },
+    {
+      "id": 2393,
+      "th": "หมื่น",
+      "cz": "deset tisíc",
+      "sk": "desiat tisíc",
+      "czph": "mún",
+      "skph": "mún"
+    },
+    {
+      "id": 2394,
+      "th": "แสน",
+      "cz": "sto tisíc",
+      "sk": "sto tisíc",
+      "czph": "sén",
+      "skph": "sén"
+    },
+    {
+      "id": 2395,
+      "th": "ล้าน",
+      "cz": "milion",
+      "sk": "milión",
+      "czph": "lán",
+      "skph": "lán"
+    },
+    {
+      "id": 2396,
+      "th": "ครึ่ง",
+      "cz": "půl",
+      "sk": "polovica",
+      "czph": "khrung",
+      "skph": "khrung"
+    },
+    {
+      "id": 2397,
+      "th": "เศษหนึ่งส่วนสอง",
+      "cz": "polovina (mat.)",
+      "sk": "polovica (mat.)",
+      "czph": "sét nung suan sóng",
+      "skph": "sét nung suan sóng"
+    },
+    {
+      "id": 2398,
+      "th": "ศูนย์จุดห้า",
+      "cz": "nula celá pět (0,5)",
+      "sk": "nula celá päť (0,5)",
+      "czph": "sún džut há",
+      "skph": "sún džut há"
+    },
+    {
+      "id": 2399,
+      "th": "คูณ",
+      "cz": "násobit (mat.)",
+      "sk": "násobiť (mat.)",
+      "czph": "khún",
+      "skph": "khún"
+    },
+    {
+      "id": 2400,
+      "th": "สองเท่า",
+      "cz": "dva krát (2x)",
+      "sk": "dva krát (2x)",
+      "czph": "sóng thao",
+      "skph": "sóng thao"
+    },
+    {
+      "id": 2401,
+      "th": "เท่ากับ",
+      "cz": "rovná se (=)",
+      "sk": "rovná sa (=)",
+      "czph": "thao kap",
+      "skph": "thao kap"
+    },
+    {
+      "id": 2402,
+      "th": "สามทับส ี่",
+      "cz": "tři lomeno čtyřmi",
+      "sk": "tri delené štyrmi",
+      "czph": "sám thap sa í",
+      "skph": "sám thap sa í"
+    },
+    {
+      "id": 2403,
+      "th": "เสษสามส่วนสี่",
+      "cz": "třičtvrtiny",
+      "sk": "tri štvrtiny",
+      "czph": "sé sa sám suan sí",
+      "skph": "sé sa sám suan sí"
+    },
+    {
+      "id": 2404,
+      "th": "หาร",
+      "cz": "dělit (celek)",
+      "sk": "delenie (celý)",
+      "czph": "hán",
+      "skph": "hán"
+    },
+    {
+      "id": 2405,
+      "th": "บวก",
+      "cz": "plus (mat.)",
+      "sk": "plus (mat.)",
+      "czph": "buak",
+      "skph": "buak"
+    },
+    {
+      "id": 2406,
+      "th": "หมายถึง",
+      "cz": "plus (znaménko +)",
+      "sk": "plus (znaménko +)",
+      "czph": "máj thung",
+      "skph": "máj thung"
+    },
+    {
+      "id": 2407,
+      "th": "ลบ",
+      "cz": "minus (mat.)",
+      "sk": "mínus (mat.)",
+      "czph": "lop",
+      "skph": "lop"
+    },
+    {
+      "id": 2408,
+      "th": "ผลบวก",
+      "cz": "součet (mat)",
+      "sk": "súčet (mat)",
+      "czph": "phon buak",
+      "skph": "phon buak"
+    },
+    {
+      "id": 2409,
+      "th": "ผลต่าง",
+      "cz": "rozdíl (mat.)",
+      "sk": "rozdiel (mat.)",
+      "czph": "phon táng",
+      "skph": "phon táng"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": 28,
+  "blockId": 3,
+  "name": "Nákupy II",
+  "orderIndex": 27,
+  "words": [
+    {
+      "id": 801,
+      "th": "เนึ้อวัว",
+      "cz": "hovězí maso",
+      "sk": "hovädzie mäso",
+      "czph": "né u vúa",
+      "skph": "né u vúa"
+    },
+    {
+      "id": 802,
+      "th": "เนึ้อหมู",
+      "cz": "vepřové maso",
+      "sk": "bravčové mäso",
+      "czph": "né u mú",
+      "skph": "né u mú"
+    },
+    {
+      "id": 803,
+      "th": "เนึ้อไก่",
+      "cz": "slepičí maso",
+      "sk": "sliepčie mäso",
+      "czph": "né u kaj",
+      "skph": "né u kaj"
+    },
+    {
+      "id": 804,
+      "th": "หอย",
+      "cz": "ústřice",
+      "sk": "ústřice",
+      "czph": "hój",
+      "skph": "hój"
+    },
+    {
+      "id": 805,
+      "th": "ปลา",
+      "cz": "ryba",
+      "sk": "ryba",
+      "czph": "pán",
+      "skph": "pán"
+    },
+    {
+      "id": 806,
+      "th": "กู้ง",
+      "cz": "kreveta",
+      "sk": "kreveta",
+      "czph": "kú ga",
+      "skph": "kú ga"
+    },
+    {
+      "id": 807,
+      "th": "ปู",
+      "cz": "krab",
+      "sk": "krab",
+      "czph": "pú",
+      "skph": "pú"
+    },
+    {
+      "id": 808,
+      "th": "ไข่",
+      "cz": "vejce",
+      "sk": "vajcia",
+      "czph": "khaj",
+      "skph": "khaj"
+    },
+    {
+      "id": 809,
+      "th": "อาหารกรแปอง",
+      "cz": "konzerva",
+      "sk": "konzerva",
+      "czph": "á hán kon pé ? aga",
+      "skph": "á hán kon pé ? aga"
+    },
+    {
+      "id": 810,
+      "th": "เครึ่องปรุงรส",
+      "cz": "koření",
+      "sk": "koření",
+      "czph": "khé ruóng prung rot",
+      "skph": "khé ruóng prung rot"
+    },
+    {
+      "id": 811,
+      "th": "นํ้าสลัด",
+      "cz": "dresing",
+      "sk": "dresing",
+      "czph": "nam salat",
+      "skph": "nam salat"
+    },
+    {
+      "id": 812,
+      "th": "นํ้าปลา",
+      "cz": "rybí omáčka",
+      "sk": "rybia omáčka",
+      "czph": "nam pán",
+      "skph": "nam pán"
+    },
+    {
+      "id": 813,
+      "th": "ซีอิ๊ว",
+      "cz": "sojová omáčka",
+      "sk": "sójová omáčka",
+      "czph": "sí iu",
+      "skph": "sí iu"
+    },
+    {
+      "id": 814,
+      "th": "นํ้าส้มสายช ู",
+      "cz": "ocet",
+      "sk": "ocot",
+      "czph": "nam som sáj ča ú",
+      "skph": "nam som sáj ča ú"
+    },
+    {
+      "id": 815,
+      "th": "นํ้าตาล",
+      "cz": "cukr",
+      "sk": "cukor",
+      "czph": "nam tán",
+      "skph": "nam tán"
+    },
+    {
+      "id": 816,
+      "th": "เกลือ",
+      "cz": "sůl",
+      "sk": "sůl",
+      "czph": "kélü",
+      "skph": "kélü"
+    },
+    {
+      "id": 817,
+      "th": "พริกไทย",
+      "cz": "pepř",
+      "sk": "čierne korenie",
+      "czph": "phrik thaj",
+      "skph": "phrik thaj"
+    },
+    {
+      "id": 818,
+      "th": "ซอสมะเขือเทศ",
+      "cz": "kečup",
+      "sk": "kečup",
+      "czph": "sót ma khúa thét",
+      "skph": "sót ma khúa thét"
+    },
+    {
+      "id": 819,
+      "th": "ซอส",
+      "cz": "omáčka",
+      "sk": "omáčka",
+      "czph": "sót",
+      "skph": "sót"
+    },
+    {
+      "id": 820,
+      "th": "มายองเนส",
+      "cz": "majonéza",
+      "sk": "majonéza",
+      "czph": "má jóng nét",
+      "skph": "má jóng nét"
+    },
+    {
+      "id": 821,
+      "th": "น ๋ามัน",
+      "cz": "olej",
+      "sk": "olej",
+      "czph": "na á man",
+      "skph": "na á man"
+    },
+    {
+      "id": 822,
+      "th": "ใบเสร็จรับเงิน",
+      "cz": "účet, stvrzenka",
+      "sk": "účet, stvrzenka",
+      "czph": "baj sérot rap gön",
+      "skph": "baj sérot rap gön"
+    },
+    {
+      "id": 823,
+      "th": "บิล",
+      "cz": "účet, stvrzenka",
+      "sk": "účet, stvrzenka",
+      "czph": "bin",
+      "skph": "bin"
+    },
+    {
+      "id": 824,
+      "th": "ลดราคา",
+      "cz": "sleva",
+      "sk": "zľava",
+      "czph": "lot rá khá",
+      "skph": "lot rá khá"
+    },
+    {
+      "id": 825,
+      "th": "สินค้าราคาพเิ ศษ",
+      "cz": "speciální nabídka",
+      "sk": "špeciálna ponuka",
+      "czph": "sin khá rá khá phaö sot",
+      "skph": "sin khá rá khá phaö sot"
+    }
+  ]
+}

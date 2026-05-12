@@ -76,13 +76,25 @@ class MockOpenAI:
         pass
 
     def generate_sentences(self, count, chapter_name, word_list, history_str):
-        # Dummy sentences generation based on some input words if possible
         sentences = []
+        # Exclude multi-word sentences to prevent nested mock generation
+        words = [w.strip() for w in word_list.split(",") if w.strip() and w.strip() != "žiadne" and " " not in w.strip()]
+
         for i in range(count):
+            if words:
+                chosen_word = random.choice(words)
+                th_sentence = f"ผมชอบ {chosen_word} มากครับ"
+                cz_sentence = f"Mám velmi rád {chosen_word}."
+                sk_sentence = f"Mám veľmi rád {chosen_word}."
+            else:
+                th_sentence = "ผมสบายดีครับ"
+                cz_sentence = "Mám se dobře (říká muž)."
+                sk_sentence = "Mám sa dobre (hovorí muž)."
+
             sentences.append({
-                "th": f"ประโยคทดสอบ {i+1} สำหรับ {chapter_name}",
-                "sk": f"Testovacia veta {i+1} pre {chapter_name}",
-                "cz": f"Testovací věta {i+1} pro {chapter_name}"
+                "th": th_sentence,
+                "sk": sk_sentence,
+                "cz": cz_sentence
             })
         return {"sentences": sentences}
 

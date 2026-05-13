@@ -1,0 +1,16 @@
+{
+  "id": 70,
+  "blockId": 7,
+  "name": "PRAX 7 – Voľný čas",
+  "orderIndex": 69,
+  "words": [
+    {
+      "id": 2097,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "ný khü pona jók thot sóp",
+      "skph": "ný khü pona jók thot sóp"
+    }
+  ]
+}

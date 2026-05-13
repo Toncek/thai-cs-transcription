@@ -1,0 +1,176 @@
+{
+  "id": 3,
+  "blockId": 1,
+  "name": "Základné slovesá I",
+  "orderIndex": 2,
+  "words": [
+    {
+      "id": 42,
+      "th": "กริยา",
+      "cz": "slovesa",
+      "sk": "slovesa",
+      "czph": "kryjá",
+      "skph": "kryjá"
+    },
+    {
+      "id": 43,
+      "th": "เป่น",
+      "cz": "být (něčím, někým)",
+      "sk": "byť (niečím, niekým)",
+      "czph": "pen",
+      "skph": "pen"
+    },
+    {
+      "id": 44,
+      "th": "อยู่",
+      "cz": "být (někde)",
+      "sk": "být (někde)",
+      "czph": "jú",
+      "skph": "jú"
+    },
+    {
+      "id": 45,
+      "th": "มี",
+      "cz": "mít, vlastnit",
+      "sk": "mať, vlastniť",
+      "czph": "mí",
+      "skph": "mí"
+    },
+    {
+      "id": 46,
+      "th": "ชอบ / รัก",
+      "cz": "mít rád, líbit se",
+      "sk": "mať rád, páčiť sa",
+      "czph": "čób, rak",
+      "skph": "čób, rak"
+    },
+    {
+      "id": 47,
+      "th": "อยาก",
+      "cz": "chtít",
+      "sk": "chcieť",
+      "czph": "ják",
+      "skph": "ják"
+    },
+    {
+      "id": 48,
+      "th": "ขอ",
+      "cz": "potřebovat",
+      "sk": "potrebovať",
+      "czph": "khó",
+      "skph": "khó"
+    },
+    {
+      "id": 49,
+      "th": "ทํา (งาน)",
+      "cz": "dělat, pracovat",
+      "sk": "robiť, pracovať",
+      "czph": "tham (ngán)",
+      "skph": "tham (ngán)"
+    },
+    {
+      "id": 50,
+      "th": "รู้จัก",
+      "cz": "vědět, znát",
+      "sk": "vědět, znát",
+      "czph": "rú (džak)",
+      "skph": "rú (džak)"
+    },
+    {
+      "id": 51,
+      "th": "คิด",
+      "cz": "myslet",
+      "sk": "myslieť",
+      "czph": "khyd",
+      "skph": "khyd"
+    },
+    {
+      "id": 52,
+      "th": "หา",
+      "cz": "hledat",
+      "sk": "hľadať",
+      "czph": "há",
+      "skph": "há"
+    },
+    {
+      "id": 53,
+      "th": "ไป",
+      "cz": "jít, jet",
+      "sk": "ísť, jazdiť",
+      "czph": "paj",
+      "skph": "paj"
+    },
+    {
+      "id": 54,
+      "th": "เดิน (ไป)",
+      "cz": "jít, chodit",
+      "sk": "ísť, chodiť",
+      "czph": "doén (paj)",
+      "skph": "doén (paj)"
+    },
+    {
+      "id": 55,
+      "th": "มา",
+      "cz": "přijít, přicházet",
+      "sk": "prísť, prichádzať",
+      "czph": "má",
+      "skph": "má"
+    },
+    {
+      "id": 56,
+      "th": "บิน",
+      "cz": "letět",
+      "sk": "letět",
+      "czph": "bin",
+      "skph": "bin"
+    },
+    {
+      "id": 57,
+      "th": "ขับรถ",
+      "cz": "řídit (auto)",
+      "sk": "riadiť (auto)",
+      "czph": "khap rot",
+      "skph": "khap rot"
+    },
+    {
+      "id": 58,
+      "th": "ยืน",
+      "cz": "stát",
+      "sk": "stáť",
+      "czph": "jún",
+      "skph": "jún"
+    },
+    {
+      "id": 59,
+      "th": "นั่ง",
+      "cz": "sedět",
+      "sk": "sedieť",
+      "czph": "nang",
+      "skph": "nang"
+    },
+    {
+      "id": 60,
+      "th": "วิ่ง",
+      "cz": "běžet",
+      "sk": "bežať",
+      "czph": "ving",
+      "skph": "ving"
+    },
+    {
+      "id": 61,
+      "th": "นอน",
+      "cz": "ležet",
+      "sk": "ležať",
+      "czph": "nón",
+      "skph": "nón"
+    },
+    {
+      "id": 62,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "ný khü pona jók thot sóp",
+      "skph": "ný khü pona jók thot sóp"
+    }
+  ]
+}

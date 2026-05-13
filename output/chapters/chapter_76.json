@@ -1,0 +1,216 @@
+{
+  "id": 76,
+  "blockId": 8,
+  "name": "Thajsko – provincie III",
+  "orderIndex": 75,
+  "words": [
+    {
+      "id": 2254,
+      "th": "ระยอง",
+      "cz": "Rayong",
+      "sk": "Rayong",
+      "czph": "rajong",
+      "skph": "rajong"
+    },
+    {
+      "id": 2255,
+      "th": "ร้อยเอ็ด",
+      "cz": "Roi Et",
+      "sk": "Roi Et",
+      "czph": "rój ét",
+      "skph": "rój ét"
+    },
+    {
+      "id": 2256,
+      "th": "สระแกว",
+      "cz": "Sa Kaew",
+      "sk": "Sa Kaew",
+      "czph": "sa kéo",
+      "skph": "sa kéo"
+    },
+    {
+      "id": 2257,
+      "th": "สกลนคร",
+      "cz": "Sakon Nakhon",
+      "sk": "Sakon Nakhon",
+      "czph": "sakon nakhon",
+      "skph": "sakon nakhon"
+    },
+    {
+      "id": 2258,
+      "th": "สมุทรปราการ",
+      "cz": "Samut Prakan",
+      "sk": "Samut Prakan",
+      "czph": "samut prákán",
+      "skph": "samut prákán"
+    },
+    {
+      "id": 2259,
+      "th": "สมุทรสาคร",
+      "cz": "Samut Sakhon",
+      "sk": "Samut Sakhon",
+      "czph": "samut sákhon",
+      "skph": "samut sákhon"
+    },
+    {
+      "id": 2260,
+      "th": "สมุทรสงคราม",
+      "cz": "Samut Songkhram",
+      "sk": "Samut Songkhram",
+      "czph": "samut songkhrám",
+      "skph": "samut songkhrám"
+    },
+    {
+      "id": 2261,
+      "th": "สระบุร ี",
+      "cz": "Saraburi",
+      "sk": "Saraburi",
+      "czph": "sara burý",
+      "skph": "sara burý"
+    },
+    {
+      "id": 2262,
+      "th": "สตูล",
+      "cz": "Satun",
+      "sk": "Satun",
+      "czph": "satún",
+      "skph": "satún"
+    },
+    {
+      "id": 2263,
+      "th": "ศรีษะเกษ",
+      "cz": "Si Saket",
+      "sk": "Si Saket",
+      "czph": "sí saket",
+      "skph": "sí saket"
+    },
+    {
+      "id": 2264,
+      "th": "สิงห์บุรี",
+      "cz": "Singburi",
+      "sk": "Singburi",
+      "czph": "sing burý",
+      "skph": "sing burý"
+    },
+    {
+      "id": 2265,
+      "th": "สงขลา",
+      "cz": "Songkhla",
+      "sk": "Songkhla",
+      "czph": "songhlá",
+      "skph": "songhlá"
+    },
+    {
+      "id": 2266,
+      "th": "สุโขทัย",
+      "cz": "Sukothai",
+      "sk": "Sukothai",
+      "czph": "sukhóthaj",
+      "skph": "sukhóthaj"
+    },
+    {
+      "id": 2267,
+      "th": "สุพรรณบุร ี",
+      "cz": "Suphanburi",
+      "sk": "Suphanburi",
+      "czph": "suphan burý",
+      "skph": "suphan burý"
+    },
+    {
+      "id": 2268,
+      "th": "สุราษฎรธานี",
+      "cz": "Surat Thani",
+      "sk": "Surat Thani",
+      "czph": "surát thaný",
+      "skph": "surát thaný"
+    },
+    {
+      "id": 2269,
+      "th": "สุรินทร",
+      "cz": "Surin",
+      "sk": "Surin",
+      "czph": "suryn",
+      "skph": "suryn"
+    },
+    {
+      "id": 2270,
+      "th": "ตาก",
+      "cz": "Tak",
+      "sk": "Tak",
+      "czph": "ták",
+      "skph": "ták"
+    },
+    {
+      "id": 2271,
+      "th": "ตรัง",
+      "cz": "Trang",
+      "sk": "Trang",
+      "czph": "trang",
+      "skph": "trang"
+    },
+    {
+      "id": 2272,
+      "th": "ตราด",
+      "cz": "Trat",
+      "sk": "Trat",
+      "czph": "trát",
+      "skph": "trát"
+    },
+    {
+      "id": 2273,
+      "th": "อุบลราชธานี",
+      "cz": "Ubon Ratchathani",
+      "sk": "Ubon Ratchathani",
+      "czph": "ubon ráčatháný",
+      "skph": "ubon ráčatháný"
+    },
+    {
+      "id": 2274,
+      "th": "อุดรธานี",
+      "cz": "Udon Thani",
+      "sk": "Udon Thani",
+      "czph": "udon tháný",
+      "skph": "udon tháný"
+    },
+    {
+      "id": 2275,
+      "th": "อตุ รดิตถ",
+      "cz": "Utaradit",
+      "sk": "Utaradit",
+      "czph": "utaradyt",
+      "skph": "utaradyt"
+    },
+    {
+      "id": 2276,
+      "th": "อุทัยธานี",
+      "cz": "Uthai Thani",
+      "sk": "Uthai Thani",
+      "czph": "uthaj tháný",
+      "skph": "uthaj tháný"
+    },
+    {
+      "id": 2277,
+      "th": "ยะลา",
+      "cz": "Yala",
+      "sk": "Yala",
+      "czph": "jalá",
+      "skph": "jalá"
+    },
+    {
+      "id": 2278,
+      "th": "ยโสธร",
+      "cz": "Yasothon",
+      "sk": "Yasothon",
+      "czph": "jasóthon",
+      "skph": "jasóthon"
+    },
+    {
+      "id": 2279,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "ný khü pona jók thot sóp",
+      "skph": "ný khü pona jók thot sóp"
+    }
+  ]
+}

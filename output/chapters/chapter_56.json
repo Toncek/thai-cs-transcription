@@ -1,0 +1,280 @@
+{
+  "id": 56,
+  "blockId": 6,
+  "name": "Banka",
+  "orderIndex": 55,
+  "words": [
+    {
+      "id": 1645,
+      "th": "ธนาคาร",
+      "cz": "banka",
+      "sk": "banka",
+      "czph": "thanákhán",
+      "skph": "thanákhán"
+    },
+    {
+      "id": 1646,
+      "th": "เคาน์เตอร์ / ช่อง",
+      "cz": "přepážka, pult",
+      "sk": "prepážka, pult",
+      "czph": "kháuté, čóng",
+      "skph": "kháuté, čóng"
+    },
+    {
+      "id": 1647,
+      "th": "พนักงานธนาคาร",
+      "cz": "bankovní úředník",
+      "sk": "bankovní úředník",
+      "czph": "phanak ngán thanákhán",
+      "skph": "phanak ngán thanákhán"
+    },
+    {
+      "id": 1648,
+      "th": "สมุดฝากเงิน",
+      "cz": "vkladní knížka",
+      "sk": "vkladová knižka",
+      "czph": "samut fák ngén",
+      "skph": "samut fák ngén"
+    },
+    {
+      "id": 1649,
+      "th": "สมุดบัญชี",
+      "cz": "vkladní knížka",
+      "sk": "vkladová knižka",
+      "czph": "samut bančí",
+      "skph": "samut bančí"
+    },
+    {
+      "id": 1650,
+      "th": "ชื่อบัญชี",
+      "cz": "jméno účtu",
+      "sk": "názov účtu",
+      "czph": "čú bančí",
+      "skph": "čú bančí"
+    },
+    {
+      "id": 1651,
+      "th": "สาขา",
+      "cz": "filiálka, expozitura",
+      "sk": "pobočka, výdaj",
+      "czph": "sákhá",
+      "skph": "sákhá"
+    },
+    {
+      "id": 1652,
+      "th": "เลขที่บัญชี",
+      "cz": "číslo účtu",
+      "sk": "číslo účtu",
+      "czph": "lékthý bančí",
+      "skph": "lékthý bančí"
+    },
+    {
+      "id": 1653,
+      "th": "ที่อยู่",
+      "cz": "adresa",
+      "sk": "adresa",
+      "czph": "thý jú",
+      "skph": "thý jú"
+    },
+    {
+      "id": 1654,
+      "th": "ฝากเงิน",
+      "cz": "vklad (peněz)",
+      "sk": "vklad (peňazí)",
+      "czph": "fák ngén",
+      "skph": "fák ngén"
+    },
+    {
+      "id": 1655,
+      "th": "ถอนเงิน",
+      "cz": "výběr (peněz)",
+      "sk": "výber (peňazí)",
+      "czph": "thón ngén",
+      "skph": "thón ngén"
+    },
+    {
+      "id": 1656,
+      "th": "ยอดคงเหลือในบัญชี",
+      "cz": "zůstatek na účtu",
+      "sk": "zostatok na účte",
+      "czph": "jót khong lúa naj bančí",
+      "skph": "jót khong lúa naj bančí"
+    },
+    {
+      "id": 1657,
+      "th": "บัตรเอทีเอ็ม",
+      "cz": "kreditní karta ATM",
+      "sk": "kreditná karta ATM",
+      "czph": "bat é thý em",
+      "skph": "bat é thý em"
+    },
+    {
+      "id": 1658,
+      "th": "ตู้เอทีเอ็ม",
+      "cz": "bankomat ATM",
+      "sk": "bankomat ATM",
+      "czph": "tú é thý em",
+      "skph": "tú é thý em"
+    },
+    {
+      "id": 1659,
+      "th": "เครื่องเอทีเอ็ม",
+      "cz": "bankomat ATM",
+      "sk": "bankomat ATM",
+      "czph": "khrúang é thý em",
+      "skph": "khrúang é thý em"
+    },
+    {
+      "id": 1660,
+      "th": "บัตรเครดิต",
+      "cz": "kreditní karta",
+      "sk": "kreditná karta",
+      "czph": "bat khrédyt",
+      "skph": "bat khrédyt"
+    },
+    {
+      "id": 1661,
+      "th": "ลายเซ็น",
+      "cz": "podpis",
+      "sk": "podpis",
+      "czph": "láj sen",
+      "skph": "láj sen"
+    },
+    {
+      "id": 1662,
+      "th": "เช็ค",
+      "cz": "šek",
+      "sk": "šek",
+      "czph": "čék",
+      "skph": "čék"
+    },
+    {
+      "id": 1663,
+      "th": "ตู้นิรภัย",
+      "cz": "trezor",
+      "sk": "trezor",
+      "czph": "tú nyraphaj",
+      "skph": "tú nyraphaj"
+    },
+    {
+      "id": 1664,
+      "th": "เงินสด",
+      "cz": "hotovost, peníze",
+      "sk": "hotovosť, peniaze",
+      "czph": "ngén sot",
+      "skph": "ngén sot"
+    },
+    {
+      "id": 1665,
+      "th": "เหรียญ",
+      "cz": "mince",
+      "sk": "mince",
+      "czph": "rýjan",
+      "skph": "rýjan"
+    },
+    {
+      "id": 1666,
+      "th": "ธนบัตร / แบงก์",
+      "cz": "bankovka",
+      "sk": "bankovka",
+      "czph": "thanabat / béng",
+      "skph": "thanabat / béng"
+    },
+    {
+      "id": 1667,
+      "th": "ตั๋วแลกเงิน / ดราฟท์",
+      "cz": "bankovní směnka",
+      "sk": "banková zmenka",
+      "czph": "tualék ngén / dráf",
+      "skph": "tualék ngén / dráf"
+    },
+    {
+      "id": 1668,
+      "th": "กเู้ งิน",
+      "cz": "půjčka, úvěr (peněz)",
+      "sk": "pôžička, úver (peňazí)",
+      "czph": "kú ngén",
+      "skph": "kú ngén"
+    },
+    {
+      "id": 1669,
+      "th": "โอนเงิน",
+      "cz": "převod peněz",
+      "sk": "prevod peňazí",
+      "czph": "ón ngén",
+      "skph": "ón ngén"
+    },
+    {
+      "id": 1670,
+      "th": "ส่งเงิน",
+      "cz": "posílání peněz",
+      "sk": "posielanie peňazí",
+      "czph": "song ngén",
+      "skph": "song ngén"
+    },
+    {
+      "id": 1671,
+      "th": "คืนเงิน",
+      "cz": "splátka",
+      "sk": "splátka",
+      "czph": "khún ngén",
+      "skph": "khún ngén"
+    },
+    {
+      "id": 1672,
+      "th": "แลกเงิน",
+      "cz": "výměna peněz",
+      "sk": "výmena peňazí",
+      "czph": "lék ngén",
+      "skph": "lék ngén"
+    },
+    {
+      "id": 1673,
+      "th": "อัตราแลกเปลี่ยน",
+      "cz": "devizový kurz",
+      "sk": "devízový kurz",
+      "czph": "atrá lék plíjan",
+      "skph": "atrá lék plíjan"
+    },
+    {
+      "id": 1674,
+      "th": "เงินเยน",
+      "cz": "japonský jen",
+      "sk": "japonský jen",
+      "czph": "ngén jen",
+      "skph": "ngén jen"
+    },
+    {
+      "id": 1675,
+      "th": "เงินเหรียญสหรัฐ",
+      "cz": "US dolar",
+      "sk": "US dolár",
+      "czph": "ngén rýjan saharat",
+      "skph": "ngén rýjan saharat"
+    },
+    {
+      "id": 1676,
+      "th": "เงินบาท",
+      "cz": "thajský bát",
+      "sk": "thajský bát",
+      "czph": "ngén bát",
+      "skph": "ngén bát"
+    },
+    {
+      "id": 1677,
+      "th": "ดอกเบี้ย",
+      "cz": "úroková sazba, úrok",
+      "sk": "úroková sadzba, úrok",
+      "czph": "dók bíja",
+      "skph": "dók bíja"
+    },
+    {
+      "id": 1678,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "ný khü pona jók thot sóp",
+      "skph": "ný khü pona jók thot sóp"
+    }
+  ]
+}

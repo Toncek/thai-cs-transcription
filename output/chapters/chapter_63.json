@@ -1,0 +1,408 @@
+{
+  "id": 63,
+  "blockId": 7,
+  "name": "Zvieratá – vtáky a cicavce",
+  "orderIndex": 62,
+  "words": [
+    {
+      "id": 1824,
+      "th": "สัตว์",
+      "cz": "zvířata",
+      "sk": "zvieratá",
+      "czph": "sat",
+      "skph": "sat"
+    },
+    {
+      "id": 1825,
+      "th": "สัตว์ปฺก",
+      "cz": "ptáci",
+      "sk": "vtáky",
+      "czph": "sat pik",
+      "skph": "sat pik"
+    },
+    {
+      "id": 1826,
+      "th": "นกอินทรี",
+      "cz": "orel",
+      "sk": "orel",
+      "czph": "nok insí",
+      "skph": "nok insí"
+    },
+    {
+      "id": 1827,
+      "th": "อุ้งเล็บ",
+      "cz": "dráp, pařát",
+      "sk": "dráp, pařát",
+      "czph": "unglep",
+      "skph": "unglep"
+    },
+    {
+      "id": 1828,
+      "th": "จะงอยปาก",
+      "cz": "zobák",
+      "sk": "zobák",
+      "czph": "džangój pák",
+      "skph": "džangój pák"
+    },
+    {
+      "id": 1829,
+      "th": "ปฺก",
+      "cz": "křídlo",
+      "sk": "krídlo",
+      "czph": "pík",
+      "skph": "pík"
+    },
+    {
+      "id": 1830,
+      "th": "นกกระจอกเทศ",
+      "cz": "pštros",
+      "sk": "pštros",
+      "czph": "nok kradžók thét",
+      "skph": "nok kradžók thét"
+    },
+    {
+      "id": 1831,
+      "th": "เหยี่ยว",
+      "cz": "jestřáb",
+      "sk": "jastrab",
+      "czph": "íjau",
+      "skph": "íjau"
+    },
+    {
+      "id": 1832,
+      "th": "นกฮูก",
+      "cz": "sova",
+      "sk": "sova",
+      "czph": "nok húk",
+      "skph": "nok húk"
+    },
+    {
+      "id": 1833,
+      "th": "นกฟลามิงโก้",
+      "cz": "plameňák",
+      "sk": "plameniak",
+      "czph": "nok flámingkó",
+      "skph": "nok flámingkó"
+    },
+    {
+      "id": 1834,
+      "th": "พังผืดเท้า",
+      "cz": "plovací blány",
+      "sk": "plávacie blany",
+      "czph": "phangphút tháu",
+      "skph": "phangphút tháu"
+    },
+    {
+      "id": 1835,
+      "th": "นกยูง",
+      "cz": "páv",
+      "sk": "páv",
+      "czph": "nok júng",
+      "skph": "nok júng"
+    },
+    {
+      "id": 1836,
+      "th": "หงอน",
+      "cz": "hřebínek, chochol",
+      "sk": "hrebienok, chochol",
+      "czph": "ngón",
+      "skph": "ngón"
+    },
+    {
+      "id": 1837,
+      "th": "นกแร้ง",
+      "cz": "sup, kondor",
+      "sk": "sup, kondor",
+      "czph": "nok réng",
+      "skph": "nok réng"
+    },
+    {
+      "id": 1838,
+      "th": "นกเพนกวิน",
+      "cz": "tučňák",
+      "sk": "tučňák",
+      "czph": "nok phenkvin",
+      "skph": "nok phenkvin"
+    },
+    {
+      "id": 1839,
+      "th": "ไก่ฟา",
+      "cz": "bažant",
+      "sk": "bažant",
+      "czph": "kaj fá",
+      "skph": "kaj fá"
+    },
+    {
+      "id": 1840,
+      "th": "ไก่งวง",
+      "cz": "krocan",
+      "sk": "krocan",
+      "czph": "kaj nguang",
+      "skph": "kaj nguang"
+    },
+    {
+      "id": 1841,
+      "th": "หงส์",
+      "cz": "labuť",
+      "sk": "labuť",
+      "czph": "hong",
+      "skph": "hong"
+    },
+    {
+      "id": 1842,
+      "th": "นกคีรีบูน",
+      "cz": "kanárek",
+      "sk": "kanárek",
+      "czph": "nok khýrýbún",
+      "skph": "nok khýrýbún"
+    },
+    {
+      "id": 1843,
+      "th": "นกแก้ว",
+      "cz": "papoušek",
+      "sk": "papagáj",
+      "czph": "nok kaéu",
+      "skph": "nok kaéu"
+    },
+    {
+      "id": 1844,
+      "th": "สัตว์เลี้ยงลกู ด้วยนม",
+      "cz": "savci",
+      "sk": "savce",
+      "czph": "sat líjang lúk duaj nom",
+      "skph": "sat líjang lúk duaj nom"
+    },
+    {
+      "id": 1845,
+      "th": "หมาป็า",
+      "cz": "vlk",
+      "sk": "vlk",
+      "czph": "má pá",
+      "skph": "má pá"
+    },
+    {
+      "id": 1846,
+      "th": "หมาจิ้งจอก",
+      "cz": "liška",
+      "sk": "líška",
+      "czph": "má džingdžók",
+      "skph": "má džingdžók"
+    },
+    {
+      "id": 1847,
+      "th": "สุนัข / หมา",
+      "cz": "pes",
+      "sk": "pes",
+      "czph": "sunak / má",
+      "skph": "sunak / má"
+    },
+    {
+      "id": 1848,
+      "th": "ลูกสุนัข",
+      "cz": "štěně",
+      "sk": " šteňä",
+      "czph": "lúk sunak",
+      "skph": "lúk sunak"
+    },
+    {
+      "id": 1849,
+      "th": "หนู",
+      "cz": "myš, krysa",
+      "sk": "myš, potkan",
+      "czph": "nú",
+      "skph": "nú"
+    },
+    {
+      "id": 1850,
+      "th": "กระรอก",
+      "cz": "veverka",
+      "sk": "veverka",
+      "czph": "krarók",
+      "skph": "krarók"
+    },
+    {
+      "id": 1851,
+      "th": "กระต่าย",
+      "cz": "králík",
+      "sk": "králik",
+      "czph": "kratáj",
+      "skph": "kratáj"
+    },
+    {
+      "id": 1852,
+      "th": "ค้างคาว",
+      "cz": "netopýr",
+      "sk": "netopier",
+      "czph": "kháng kháu",
+      "skph": "kháng kháu"
+    },
+    {
+      "id": 1853,
+      "th": "ปลาโลมา",
+      "cz": "delfín",
+      "sk": "delfín",
+      "czph": "plá lómá",
+      "skph": "plá lómá"
+    },
+    {
+      "id": 1854,
+      "th": "ปลาวาฬ",
+      "cz": "velryba",
+      "sk": "velryba",
+      "czph": "plá ván",
+      "skph": "plá ván"
+    },
+    {
+      "id": 1855,
+      "th": "ครีบ",
+      "cz": "ploutev",
+      "sk": "plutva",
+      "czph": "khrýp",
+      "skph": "khrýp"
+    },
+    {
+      "id": 1856,
+      "th": "แมวนํ้า",
+      "cz": "tuleň",
+      "sk": "tuleň",
+      "czph": "maéu nám",
+      "skph": "maéu nám"
+    },
+    {
+      "id": 1857,
+      "th": "นาก",
+      "cz": "vydra",
+      "sk": "vydra",
+      "czph": "nák",
+      "skph": "nák"
+    },
+    {
+      "id": 1858,
+      "th": "นกหงส์หยก",
+      "cz": "parakeet",
+      "sk": "parakeet",
+      "czph": "nok hongjok",
+      "skph": "nok hongjok"
+    },
+    {
+      "id": 1859,
+      "th": "นกกระจอก",
+      "cz": "vrabec",
+      "sk": "vrabec",
+      "czph": "nok kradžók",
+      "skph": "nok kradžók"
+    },
+    {
+      "id": 1860,
+      "th": "รังนก",
+      "cz": "hnízdo",
+      "sk": "hniezdo",
+      "czph": "rang nok",
+      "skph": "rang nok"
+    },
+    {
+      "id": 1861,
+      "th": "นกนางแอ่น",
+      "cz": "vlaštovka",
+      "sk": "vlaštovka",
+      "czph": "nok nángén",
+      "skph": "nok nángén"
+    },
+    {
+      "id": 1862,
+      "th": "นกพิราบ",
+      "cz": "holub",
+      "sk": "holub",
+      "czph": "nok phyráp",
+      "skph": "nok phyráp"
+    },
+    {
+      "id": 1863,
+      "th": "ห่าน",
+      "cz": "husa",
+      "sk": "hus",
+      "czph": "hán",
+      "skph": "hán"
+    },
+    {
+      "id": 1864,
+      "th": "นกนางนวล",
+      "cz": "racek",
+      "sk": "racek",
+      "czph": "nok nángnuan",
+      "skph": "nok nángnuan"
+    },
+    {
+      "id": 1865,
+      "th": "เป่ด",
+      "cz": "kachna",
+      "sk": "kačica",
+      "czph": "pet",
+      "skph": "pet"
+    },
+    {
+      "id": 1866,
+      "th": "นกกระสา",
+      "cz": "čáp",
+      "sk": "čap",
+      "czph": "nok krasá",
+      "skph": "nok krasá"
+    },
+    {
+      "id": 1867,
+      "th": "นกกระเรียน",
+      "cz": "jeřáb (zoo)",
+      "sk": "žerav (zoo)",
+      "czph": "nok kraryjan",
+      "skph": "nok kraryjan"
+    },
+    {
+      "id": 1868,
+      "th": "กา",
+      "cz": "vrána",
+      "sk": "vrána",
+      "czph": "ká",
+      "skph": "ká"
+    },
+    {
+      "id": 1869,
+      "th": "ไก่",
+      "cz": "kuře, slepice",
+      "sk": "kurča, sliepka",
+      "czph": "kaj",
+      "skph": "kaj"
+    },
+    {
+      "id": 1870,
+      "th": "ไข่",
+      "cz": "vejce",
+      "sk": "vejce",
+      "czph": "khaj",
+      "skph": "khaj"
+    },
+    {
+      "id": 1871,
+      "th": "นกหัวขวาน",
+      "cz": "datel",
+      "sk": "datel",
+      "czph": "nok hua khwán",
+      "skph": "nok hua khwán"
+    },
+    {
+      "id": 1872,
+      "th": "นกเป่ดนํ้า",
+      "cz": "kachna divoká",
+      "sk": "divoká kačica",
+      "czph": "nok pet nám",
+      "skph": "nok pet nám"
+    },
+    {
+      "id": 1873,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "ný khü pona jók thot sóp",
+      "skph": "ný khü pona jók thot sóp"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": 1,
+  "blockId": 1,
+  "name": "Zámená a osloveaia",
+  "orderIndex": 0,
+  "words": [
+    {
+      "id": 1,
+      "th": "สรรพนาม",
+      "cz": "zájména",
+      "sk": "zámená",
+      "czph": "sap phanám",
+      "skph": "sap phanám"
+    },
+    {
+      "id": 2,
+      "th": "ผม",
+      "cz": "já, (muž)",
+      "sk": "ja, (muž)",
+      "czph": "phom",
+      "skph": "phom"
+    },
+    {
+      "id": 3,
+      "th": "ฉัน",
+      "cz": "já, (žena)",
+      "sk": "ja, (žena)",
+      "czph": "čan",
+      "skph": "čan"
+    },
+    {
+      "id": 4,
+      "th": "ดิฉัน",
+      "cz": "já, (žena)",
+      "sk": "ja, (žena)",
+      "czph": "dy čan",
+      "skph": "dy čan"
+    },
+    {
+      "id": 5,
+      "th": "คุณ",
+      "cz": "ty (tykání i vykání)",
+      "sk": "ty (tykanie i vykání)",
+      "czph": "khun",
+      "skph": "khun"
+    },
+    {
+      "id": 6,
+      "th": "เธอ",
+      "cz": "ty,(intimně)",
+      "sk": "ty,(intímne)",
+      "czph": "thé",
+      "skph": "thé"
+    },
+    {
+      "id": 7,
+      "th": "ท่าน",
+      "cz": "vykání, s respektem",
+      "sk": "vykání, s úctou",
+      "czph": "thán",
+      "skph": "thán"
+    },
+    {
+      "id": 8,
+      "th": "เขา",
+      "cz": "on, ona",
+      "sk": "on, ona",
+      "czph": "khau",
+      "skph": "khau"
+    },
+    {
+      "id": 9,
+      "th": "เขาผู้ชาย",
+      "cz": "on",
+      "sk": "on",
+      "czph": "khao phú čáj",
+      "skph": "khao phú čáj"
+    },
+    {
+      "id": 10,
+      "th": "เขาผู้หญิง",
+      "cz": "ona",
+      "sk": "ona",
+      "czph": "khao phú jing",
+      "skph": "khao phú jing"
+    },
+    {
+      "id": 11,
+      "th": "ท่าน",
+      "cz": "on, oni, (s respektem)",
+      "sk": "on, oni, (s úctou)",
+      "czph": "thán",
+      "skph": "thán"
+    },
+    {
+      "id": 12,
+      "th": "มัน",
+      "cz": "ono, to",
+      "sk": "ono, to",
+      "czph": "man",
+      "skph": "man"
+    },
+    {
+      "id": 13,
+      "th": "เรา",
+      "cz": "my",
+      "sk": "my",
+      "czph": "rao",
+      "skph": "rao"
+    },
+    {
+      "id": 14,
+      "th": "ผวกเรา",
+      "cz": "my (více osob)",
+      "sk": "my (viac osôb)",
+      "czph": "phúak rao",
+      "skph": "phúak rao"
+    },
+    {
+      "id": 15,
+      "th": "คุณ",
+      "cz": "vy",
+      "sk": "vy",
+      "czph": "khun",
+      "skph": "khun"
+    },
+    {
+      "id": 16,
+      "th": "ผวกคุณ",
+      "cz": "vy (více osob)",
+      "sk": "vy (viac osôb)",
+      "czph": "phúak khun",
+      "skph": "phúak khun"
+    },
+    {
+      "id": 17,
+      "th": "ผวกเขา",
+      "cz": "oni",
+      "sk": "oni",
+      "czph": "phúak khao",
+      "skph": "phúak khao"
+    },
+    {
+      "id": 18,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "ný khü pona jók thot sóp",
+      "skph": "ný khü pona jók thot sóp"
+    }
+  ]
+}

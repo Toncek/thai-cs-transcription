@@ -1,0 +1,256 @@
+{
+  "id": 7,
+  "blockId": 1,
+  "name": "Farby",
+  "orderIndex": 6,
+  "words": [
+    {
+      "id": 157,
+      "th": "สี",
+      "cz": "barvy",
+      "sk": "farby",
+      "czph": "sí",
+      "skph": "sí"
+    },
+    {
+      "id": 158,
+      "th": "สีขาว",
+      "cz": "bílý",
+      "sk": "biely",
+      "czph": "sí kháu",
+      "skph": "sí kháu"
+    },
+    {
+      "id": 159,
+      "th": "สีเหลือง",
+      "cz": "žlutý",
+      "sk": "žltý",
+      "czph": "sí lúang",
+      "skph": "sí lúang"
+    },
+    {
+      "id": 160,
+      "th": "สีกากี",
+      "cz": "béžový",
+      "sk": "béžový",
+      "czph": "sí káký",
+      "skph": "sí káký"
+    },
+    {
+      "id": 161,
+      "th": "สีส้ม",
+      "cz": "oranžový, pomeranč.",
+      "sk": "oranžový, pomarančový",
+      "czph": "sí som",
+      "skph": "sí som"
+    },
+    {
+      "id": 162,
+      "th": "สีชมพ ู",
+      "cz": "růžový",
+      "sk": "ružový",
+      "czph": "sí čomphú",
+      "skph": "sí čomphú"
+    },
+    {
+      "id": 163,
+      "th": "สีแดง",
+      "cz": "červený",
+      "sk": "červený",
+      "czph": "sí déng",
+      "skph": "sí déng"
+    },
+    {
+      "id": 164,
+      "th": "สีม่วง",
+      "cz": "fialový, purpurový",
+      "sk": "fialový, purpurový",
+      "czph": "sí muang",
+      "skph": "sí muang"
+    },
+    {
+      "id": 165,
+      "th": "สีนํ้า",
+      "cz": "modrý, světle",
+      "sk": "modrý, svetlý",
+      "czph": "sí nám",
+      "skph": "sí nám"
+    },
+    {
+      "id": 166,
+      "th": "สีฟา",
+      "cz": "modrý",
+      "sk": "modrý",
+      "czph": "sí fá",
+      "skph": "sí fá"
+    },
+    {
+      "id": 167,
+      "th": "สีนํ้าเงิน",
+      "cz": "modrý, tmavě",
+      "sk": "modrý, tmavý",
+      "czph": "sí nám ngoén",
+      "skph": "sí nám ngoén"
+    },
+    {
+      "id": 168,
+      "th": "สีเขียว",
+      "cz": "zelený",
+      "sk": "zelený",
+      "czph": "sí khýjau",
+      "skph": "sí khýjau"
+    },
+    {
+      "id": 169,
+      "th": "สีนํ้าตาล",
+      "cz": "hnědý",
+      "sk": "hnedý",
+      "czph": "sí nám tán",
+      "skph": "sí nám tán"
+    },
+    {
+      "id": 170,
+      "th": "สีเทา",
+      "cz": "šedý",
+      "sk": "šedý",
+      "czph": "sí thau",
+      "skph": "sí thau"
+    },
+    {
+      "id": 171,
+      "th": "สีดํา",
+      "cz": "černý",
+      "sk": "čierny",
+      "czph": "sí dam",
+      "skph": "sí dam"
+    },
+    {
+      "id": 172,
+      "th": "มืด",
+      "cz": "tmavý",
+      "sk": "tmavý",
+      "czph": "mút",
+      "skph": "mút"
+    },
+    {
+      "id": 173,
+      "th": "สีเข้ม",
+      "cz": "tmavší barva (odstín)",
+      "sk": "tmavší farba (odtieň)",
+      "czph": "sí khém",
+      "skph": "sí khém"
+    },
+    {
+      "id": 174,
+      "th": "สีอ่อน",
+      "cz": "světlý (barva)",
+      "sk": "svetlá (farba)",
+      "czph": "sí ón",
+      "skph": "sí ón"
+    },
+    {
+      "id": 175,
+      "th": "เขียวอ่อน",
+      "cz": "světlezelený",
+      "sk": "svetlozelený",
+      "czph": "khiau aon",
+      "skph": "khiau aon"
+    },
+    {
+      "id": 176,
+      "th": "เขียวขจี",
+      "cz": "zelený, sytě, čerstvě",
+      "sk": "zelený, sýty, čerstvý",
+      "czph": "khýjau khadží",
+      "skph": "khýjau khadží"
+    },
+    {
+      "id": 177,
+      "th": "สีรุ้ง",
+      "cz": "barevné spektrum",
+      "sk": "barevné spektrum",
+      "czph": "sí rung",
+      "skph": "sí rung"
+    },
+    {
+      "id": 178,
+      "th": "หลายสี",
+      "cz": "barevný",
+      "sk": "farebný",
+      "czph": "láj sí",
+      "skph": "láj sí"
+    },
+    {
+      "id": 179,
+      "th": "ไม่มีส ี",
+      "cz": "bezbarvý",
+      "sk": "bezfarebný",
+      "czph": "maj mí sí",
+      "skph": "maj mí sí"
+    },
+    {
+      "id": 180,
+      "th": "ทาสี",
+      "cz": "natírat",
+      "sk": "maľovať",
+      "czph": "thá sí",
+      "skph": "thá sí"
+    },
+    {
+      "id": 181,
+      "th": "ช่างทาสี",
+      "cz": "natěrač",
+      "sk": "natěrač",
+      "czph": "čáng thá sí",
+      "skph": "čáng thá sí"
+    },
+    {
+      "id": 182,
+      "th": "วาด",
+      "cz": "malovat, kreslit",
+      "sk": "maľovať, kresliť",
+      "czph": "vát",
+      "skph": "vát"
+    },
+    {
+      "id": 183,
+      "th": "ระบายส ี",
+      "cz": "malovat barvou",
+      "sk": "maľovať farbou",
+      "czph": "rabáj sí",
+      "skph": "rabáj sí"
+    },
+    {
+      "id": 184,
+      "th": "นักวาดรูป",
+      "cz": "malíř (umělec)",
+      "sk": "maliar (umelec)",
+      "czph": "nak vát rúp",
+      "skph": "nak vát rúp"
+    },
+    {
+      "id": 185,
+      "th": "พู่กัน",
+      "cz": "štětec",
+      "sk": "štetec",
+      "czph": "phú kan",
+      "skph": "phú kan"
+    },
+    {
+      "id": 186,
+      "th": "ฉีด",
+      "cz": "stříkat",
+      "sk": "striekať",
+      "czph": "čít",
+      "skph": "čít"
+    },
+    {
+      "id": 187,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "ný khü pona jók thot sóp",
+      "skph": "ný khü pona jók thot sóp"
+    }
+  ]
+}

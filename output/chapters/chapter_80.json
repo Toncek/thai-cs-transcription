@@ -1,0 +1,16 @@
+{
+  "id": 80,
+  "blockId": 8,
+  "name": "PRAX 8 – Záverečné opakovanie",
+  "orderIndex": 79,
+  "words": [
+    {
+      "id": 2405,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "ný khü pona jók thot sóp",
+      "skph": "ný khü pona jók thot sóp"
+    }
+  ]
+}

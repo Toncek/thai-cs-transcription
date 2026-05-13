@@ -1,0 +1,312 @@
+{
+  "id": 69,
+  "blockId": 7,
+  "name": "Miery, váhy a obaly",
+  "orderIndex": 68,
+  "words": [
+    {
+      "id": 2059,
+      "th": "มิลลิกรัม",
+      "cz": "miligram",
+      "sk": "miligram",
+      "czph": "mit li kram",
+      "skph": "mit li kram"
+    },
+    {
+      "id": 2060,
+      "th": "กรัม",
+      "cz": "gram",
+      "sk": "gram",
+      "czph": "kram",
+      "skph": "kram"
+    },
+    {
+      "id": 2061,
+      "th": "กิโล",
+      "cz": "kilogram",
+      "sk": "kilogram",
+      "czph": "kyló",
+      "skph": "kyló"
+    },
+    {
+      "id": 2062,
+      "th": "ตัน",
+      "cz": "tuna",
+      "sk": "tona",
+      "czph": "tan",
+      "skph": "tan"
+    },
+    {
+      "id": 2063,
+      "th": "ชั่งมํ้าหนัก",
+      "cz": "vážit (na váze)",
+      "sk": "vážiť (na váhe)",
+      "czph": "čáng nám nak",
+      "skph": "čáng nám nak"
+    },
+    {
+      "id": 2064,
+      "th": "เครื่องชั่ง",
+      "cz": "váha (zařízení)",
+      "sk": "váha (zariadenie)",
+      "czph": "khrúang čang",
+      "skph": "khrúang čang"
+    },
+    {
+      "id": 2065,
+      "th": "ปริมาตร",
+      "cz": "objem, obsah",
+      "sk": "objem, obsah",
+      "czph": "parymát",
+      "skph": "parymát"
+    },
+    {
+      "id": 2066,
+      "th": "มิลลิลิตร",
+      "cz": "mililitr",
+      "sk": "mililiter",
+      "czph": "mit li lit",
+      "skph": "mit li lit"
+    },
+    {
+      "id": 2067,
+      "th": "เซนติลิตร",
+      "cz": "centilitr",
+      "sk": "centiliter",
+      "czph": "sán ty lit",
+      "skph": "sán ty lit"
+    },
+    {
+      "id": 2068,
+      "th": "ลิตร",
+      "cz": "litr",
+      "sk": "liter",
+      "czph": "lit",
+      "skph": "lit"
+    },
+    {
+      "id": 2069,
+      "th": "ซีซ ี",
+      "cz": "centimetr kubický (zkr.)",
+      "sk": "centimetr kubický (zkr.)",
+      "czph": "sí sí",
+      "skph": "sí sí"
+    },
+    {
+      "id": 2070,
+      "th": "คิว",
+      "cz": "metr kubický",
+      "sk": "meter kubický",
+      "czph": "khjú",
+      "skph": "khjú"
+    },
+    {
+      "id": 2071,
+      "th": "ความดัน",
+      "cz": "tlak",
+      "sk": "tlak",
+      "czph": "khvám dan",
+      "skph": "khvám dan"
+    },
+    {
+      "id": 2072,
+      "th": "มิลลิบาร์",
+      "cz": "milibar (jednotka tlaku)",
+      "sk": "milibar (jednotka tlaku)",
+      "czph": "mit li bá",
+      "skph": "mit li bá"
+    },
+    {
+      "id": 2073,
+      "th": "ภาชนะ",
+      "cz": "obaly",
+      "sk": "obaly",
+      "czph": "pháčana",
+      "skph": "pháčana"
+    },
+    {
+      "id": 2074,
+      "th": "กล่องกระดาษ",
+      "cz": "krabice",
+      "sk": "krabice",
+      "czph": "klóng kradát",
+      "skph": "klóng kradát"
+    },
+    {
+      "id": 2075,
+      "th": "ถุงกระดาษ",
+      "cz": "taška (papírová)",
+      "sk": "taška (papírová)",
+      "czph": "thung kradát",
+      "skph": "thung kradát"
+    },
+    {
+      "id": 2076,
+      "th": "ถุงพลาสติก",
+      "cz": "taška (plastiková)",
+      "sk": "taška (plastová)",
+      "czph": "thung phlástyk",
+      "skph": "thung phlástyk"
+    },
+    {
+      "id": 2077,
+      "th": "ขวด",
+      "cz": "láhev",
+      "sk": "fľaša",
+      "czph": "khúat",
+      "skph": "khúat"
+    },
+    {
+      "id": 2078,
+      "th": "กระปอง",
+      "cz": "plechovka",
+      "sk": "plechovka",
+      "czph": "krapóng",
+      "skph": "krapóng"
+    },
+    {
+      "id": 2079,
+      "th": "ถ้งยกระดาษ",
+      "cz": "kelímek (papírový)",
+      "sk": "kelímek (papierový)",
+      "czph": "thuaj kradát",
+      "skph": "thuaj kradát"
+    },
+    {
+      "id": 2080,
+      "th": "กระติกนํ้าร้อน",
+      "cz": "termoska",
+      "sk": "termoska",
+      "czph": "kratyk nám rón",
+      "skph": "kratyk nám rón"
+    },
+    {
+      "id": 2081,
+      "th": "แร๊ป",
+      "cz": "celofán, mikrotén",
+      "sk": "celofán, mikrotén",
+      "czph": "rép",
+      "skph": "rép"
+    },
+    {
+      "id": 2082,
+      "th": "กระดาษฟอยล์",
+      "cz": "hliníková fólie",
+      "sk": "hliníková fólia",
+      "czph": "kradát fój",
+      "skph": "kradát fój"
+    },
+    {
+      "id": 2083,
+      "th": "ถังขยะ",
+      "cz": "odpadkový koš",
+      "sk": "odpadkový kôš",
+      "czph": "thang khaja",
+      "skph": "thang khaja"
+    },
+    {
+      "id": 2084,
+      "th": "ถังนํ้า",
+      "cz": "vědro, kbelík",
+      "sk": "vedro, kýbel",
+      "czph": "tháng nám",
+      "skph": "tháng nám"
+    },
+    {
+      "id": 2085,
+      "th": "ตะกร้า",
+      "cz": "koš, košíček",
+      "sk": "kôš, košík",
+      "czph": "takrá",
+      "skph": "takrá"
+    },
+    {
+      "id": 2086,
+      "th": "กล่องทิชชู",
+      "cz": "zás. na papír.ubrousky",
+      "sk": "zás. na papierové obrúsky",
+      "czph": "klóng thytčú",
+      "skph": "klóng thytčú"
+    },
+    {
+      "id": 2087,
+      "th": "ลังไม้",
+      "cz": "přepravka (dřevěná)",
+      "sk": "přepravka (dřevěná)",
+      "czph": "lang máj",
+      "skph": "lang máj"
+    },
+    {
+      "id": 2088,
+      "th": "ถุงช้อปปู๊ง",
+      "cz": "taška (nákupní)",
+      "sk": "taška (nákupná)",
+      "czph": "klóng čóping",
+      "skph": "klóng čóping"
+    },
+    {
+      "id": 2089,
+      "th": "กระเปาเดินทาง",
+      "cz": "kufr",
+      "sk": "kufor",
+      "czph": "krapau déntháng",
+      "skph": "krapau déntháng"
+    },
+    {
+      "id": 2090,
+      "th": "กระเปาสตางค์",
+      "cz": "peněženka",
+      "sk": "peňaženka",
+      "czph": "krapau satáng",
+      "skph": "krapau satáng"
+    },
+    {
+      "id": 2091,
+      "th": "กระเปาเสึ้อ",
+      "cz": "kapsa (u košile)",
+      "sk": "kapsa (pri košeli)",
+      "czph": "krapau súa",
+      "skph": "krapau súa"
+    },
+    {
+      "id": 2092,
+      "th": "ถ้วย",
+      "cz": "šálek, hrnek",
+      "sk": "šálka, hrnček",
+      "czph": "thuaj",
+      "skph": "thuaj"
+    },
+    {
+      "id": 2093,
+      "th": "แก้ว",
+      "cz": "pohár, sklenice",
+      "sk": "pohár, sklenice",
+      "czph": "kaéu",
+      "skph": "kaéu"
+    },
+    {
+      "id": 2094,
+      "th": "ชาม",
+      "cz": "miska",
+      "sk": "miska",
+      "czph": "čám",
+      "skph": "čám"
+    },
+    {
+      "id": 2095,
+      "th": "จาน",
+      "cz": "talíř",
+      "sk": "tanier",
+      "czph": "džán",
+      "skph": "džán"
+    },
+    {
+      "id": 2096,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "ný khü pona jók thot sóp",
+      "skph": "ný khü pona jók thot sóp"
+    }
+  ]
+}

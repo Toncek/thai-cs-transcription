@@ -1,0 +1,224 @@
+{
+  "id": 74,
+  "blockId": 8,
+  "name": "Thajsko – provincie I",
+  "orderIndex": 73,
+  "words": [
+    {
+      "id": 2201,
+      "th": "จังหวัด",
+      "cz": "provincie",
+      "sk": "provincie",
+      "czph": "džang vat",
+      "skph": "džang vat"
+    },
+    {
+      "id": 2202,
+      "th": "อํานาจเจริญ",
+      "cz": "Amnat Charoen",
+      "sk": "Amnat Charoen",
+      "czph": "amnát džarén",
+      "skph": "amnát džarén"
+    },
+    {
+      "id": 2203,
+      "th": "อางทอง",
+      "cz": "Ang Thong",
+      "sk": "Ang Thong",
+      "czph": "áng thong",
+      "skph": "áng thong"
+    },
+    {
+      "id": 2204,
+      "th": "อยุธยา",
+      "cz": "Ayuthaya",
+      "sk": "Ayuthaya",
+      "czph": "ajuthajá",
+      "skph": "ajuthajá"
+    },
+    {
+      "id": 2205,
+      "th": "กรุงเทพ",
+      "cz": "Bangkok",
+      "sk": "Bangkok",
+      "czph": "krung thép",
+      "skph": "krung thép"
+    },
+    {
+      "id": 2206,
+      "th": "บุรีรัมย",
+      "cz": "Buriram",
+      "sk": "Buriram",
+      "czph": "burý ram",
+      "skph": "burý ram"
+    },
+    {
+      "id": 2207,
+      "th": "ฉะเชิงเทรา",
+      "cz": "Chachoengsao",
+      "sk": "Chachoengsao",
+      "czph": "čačengsao",
+      "skph": "čačengsao"
+    },
+    {
+      "id": 2208,
+      "th": "ชัยนาท",
+      "cz": "Chai Nat",
+      "sk": "Chai Nat",
+      "czph": "čaj nát",
+      "skph": "čaj nát"
+    },
+    {
+      "id": 2209,
+      "th": "ชัยภูมิ",
+      "cz": "Chaiyaphum",
+      "sk": "Chaiyaphum",
+      "czph": "čajaphúmi",
+      "skph": "čajaphúmi"
+    },
+    {
+      "id": 2210,
+      "th": "จันทบุรี",
+      "cz": "Chanthaburi",
+      "sk": "Chanthaburi",
+      "czph": "džantha burý",
+      "skph": "džantha burý"
+    },
+    {
+      "id": 2211,
+      "th": "เชียงใหม",
+      "cz": "Chiang Mai",
+      "sk": "Chiang Mai",
+      "czph": "čiang maj",
+      "skph": "čiang maj"
+    },
+    {
+      "id": 2212,
+      "th": "เชียงราย",
+      "cz": "Chiang Rai",
+      "sk": "Chiang Rai",
+      "czph": "čiang ráj",
+      "skph": "čiang ráj"
+    },
+    {
+      "id": 2213,
+      "th": "ชลบุริ",
+      "cz": "Chonburi",
+      "sk": "Chonburi",
+      "czph": "čon burý",
+      "skph": "čon burý"
+    },
+    {
+      "id": 2214,
+      "th": "ชุมพร",
+      "cz": "Chumphon",
+      "sk": "Chumphon",
+      "czph": "čum phon",
+      "skph": "čum phon"
+    },
+    {
+      "id": 2215,
+      "th": "กาฬสินธุ",
+      "cz": "Kalasin",
+      "sk": "Kalasin",
+      "czph": "kálasinthu",
+      "skph": "kálasinthu"
+    },
+    {
+      "id": 2216,
+      "th": "กาํ แพงเพชร",
+      "cz": "Kamphaeng Phet",
+      "sk": "Kamphaeng Phet",
+      "czph": "kamphéng phét",
+      "skph": "kamphéng phét"
+    },
+    {
+      "id": 2217,
+      "th": "กาญจนบุรี",
+      "cz": "Kanchanaburi",
+      "sk": "Kanchanaburi",
+      "czph": "kándžana burý",
+      "skph": "kándžana burý"
+    },
+    {
+      "id": 2218,
+      "th": "ขอนแกน",
+      "cz": "Khon Kaen",
+      "sk": "Khon Kaen",
+      "czph": "khon kén",
+      "skph": "khon kén"
+    },
+    {
+      "id": 2219,
+      "th": "กระบ ี่",
+      "cz": "Krabi",
+      "sk": "Krabi",
+      "czph": "krabí",
+      "skph": "krabí"
+    },
+    {
+      "id": 2220,
+      "th": "ลําปาง",
+      "cz": "Lampang",
+      "sk": "Lampang",
+      "czph": "lampáng",
+      "skph": "lampáng"
+    },
+    {
+      "id": 2221,
+      "th": "ลําพูน",
+      "cz": "Lamphun",
+      "sk": "Lamphun",
+      "czph": "lamphún",
+      "skph": "lamphún"
+    },
+    {
+      "id": 2222,
+      "th": "เลย",
+      "cz": "Loei",
+      "sk": "Loei",
+      "czph": "loéj",
+      "skph": "loéj"
+    },
+    {
+      "id": 2223,
+      "th": "ลพบุรี",
+      "cz": "Lopburi",
+      "sk": "Lopburi",
+      "czph": "lop burý",
+      "skph": "lop burý"
+    },
+    {
+      "id": 2224,
+      "th": "แมฮองสอน",
+      "cz": "Mae Hong Son",
+      "sk": "Mae Hong Son",
+      "czph": "mé hong son",
+      "skph": "mé hong son"
+    },
+    {
+      "id": 2225,
+      "th": "มหาสารคาม",
+      "cz": "Maha Sarakham",
+      "sk": "Maha Sarakham",
+      "czph": "mahá sárakhán",
+      "skph": "mahá sárakhán"
+    },
+    {
+      "id": 2226,
+      "th": "มุกดาหาร",
+      "cz": "Mukdahan",
+      "sk": "Mukdahan",
+      "czph": "mukdáhán",
+      "skph": "mukdáhán"
+    },
+    {
+      "id": 2227,
+      "th": "นี่คือประโยคทดสอบ",
+      "cz": "Toto je testovací věta.",
+      "sk": "Toto je testovacia veta.",
+      "czph": "ný khü pona jók thot sóp",
+      "skph": "ný khü pona jók thot sóp"
+    }
+  ]
+}

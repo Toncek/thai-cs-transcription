@@ -1,0 +1,269 @@
+{
+  "chapter_id": 46,
+  "title_cz": "Stavy a príznaky",
+  "title_sk": "Stavy a príznaky",
+  "title_th": "Stavy a príznaky",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "การรักษาพยาบาล",
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "czph": "kánraksá phajábán"
+    },
+    {
+      "th": "อาการป็วย",
+      "cz": "stavy, pocity (med.)",
+      "sk": "stavy, pocity (med.)",
+      "czph": "ákán puaj"
+    },
+    {
+      "th": "เหนื่อย",
+      "cz": "unavený",
+      "sk": "unavený",
+      "czph": "núaj"
+    },
+    {
+      "th": "อ่อนเพลีย",
+      "cz": "vyčerpaný",
+      "sk": "vyčerpaný",
+      "czph": "ón plíja"
+    },
+    {
+      "th": "หน้าซีด",
+      "cz": "bledý",
+      "sk": "bledý",
+      "czph": "ná sít"
+    },
+    {
+      "th": "ปวดหัว",
+      "cz": "bolest hlavy",
+      "sk": "bolesť hlavy",
+      "czph": "puat hua"
+    },
+    {
+      "th": "ปวดท้อง",
+      "cz": "bolest břicha (žaludku)",
+      "sk": "bolesť brucha (žalúdka)",
+      "czph": "puat thóng"
+    },
+    {
+      "th": "หน้ามืด",
+      "cz": "mdloby",
+      "sk": "mdloby",
+      "czph": "ná mút"
+    },
+    {
+      "th": "หูอื้อ",
+      "cz": "zvonit v uších",
+      "sk": "zvonit v uších",
+      "czph": "hú ú"
+    },
+    {
+      "th": "คลื่นไส้",
+      "cz": "nevolno, mdlo",
+      "sk": "nevoľno, mdlá",
+      "czph": "khlún saj"
+    },
+    {
+      "th": "อาเจียน",
+      "cz": "zvracet",
+      "sk": "vrátiť",
+      "czph": "ádžijan"
+    },
+    {
+      "th": "อาหารไม่ย่อย",
+      "cz": "trávicí potíže",
+      "sk": "tráviace ťažkosti",
+      "czph": "áhán maj jój"
+    },
+    {
+      "th": "หมดสต ิ",
+      "cz": "ztratit vědomí",
+      "sk": "stratiť vedomie",
+      "czph": "mot saty"
+    },
+    {
+      "th": "ได้สติ / ฟั๊น",
+      "cz": "probrat se z bezvědomí",
+      "sk": "prebudiť sa z bezvedomia",
+      "czph": "dáj saty / fún"
+    },
+    {
+      "th": "อึดอัด / แน่นหน้าอก",
+      "cz": "tlak na prsou",
+      "sk": "tlak na prsou",
+      "czph": "út at / nén náok"
+    },
+    {
+      "th": "เบื่ออาหาร",
+      "cz": "nechutenství",
+      "sk": "nechutenstvo",
+      "czph": "búa áhán"
+    },
+    {
+      "th": "ท้องผูก",
+      "cz": "zácpa",
+      "sk": "zácpa",
+      "czph": "thóng phúk"
+    },
+    {
+      "th": "ท้องร่วง",
+      "cz": "průjem",
+      "sk": "průjem",
+      "czph": "thóng ruang"
+    },
+    {
+      "th": "หนาวสั่น",
+      "cz": "třást se, chvět",
+      "sk": "trasieť sa, chvet",
+      "czph": "náu san"
+    },
+    {
+      "th": "คัน",
+      "cz": "svědět",
+      "sk": "svedieť",
+      "czph": "khan"
+    },
+    {
+      "th": "บวม",
+      "cz": "otok",
+      "sk": "opuch",
+      "czph": "buam"
+    },
+    {
+      "th": "มีไข้",
+      "cz": "mít horečku",
+      "sk": "mať horúčku",
+      "czph": "mí khaj"
+    },
+    {
+      "th": "ไอ",
+      "cz": "kašlat, kašel",
+      "sk": "kašľať, kašeľ",
+      "czph": "aj"
+    },
+    {
+      "th": "จาม",
+      "cz": "kýchat",
+      "sk": "kýchat",
+      "czph": "džám"
+    },
+    {
+      "th": "สะอึก",
+      "cz": "škytat, škytavka",
+      "sk": "škriabeť, škriabanie",
+      "czph": "saúk"
+    },
+    {
+      "th": "เรอ",
+      "cz": "říhat, krkat",
+      "sk": "rieť, krkať",
+      "czph": "ré"
+    },
+    {
+      "th": "มีเสมหะ",
+      "cz": "vykašlávat hlen",
+      "sk": "vykašľať hlien",
+      "czph": "mí sémha"
+    },
+    {
+      "th": "นํ้ามูก",
+      "cz": "nosní sekret („holub“)",
+      "sk": "nosný sekret („holub“)",
+      "czph": "nám múk"
+    },
+    {
+      "th": "นํ้าลาย",
+      "cz": "sliny",
+      "sk": "sliny",
+      "czph": "nám láj"
+    },
+    {
+      "th": "นํ้าลายไหล",
+      "cz": "slinit",
+      "sk": "slinit",
+      "czph": "nám láj laj"
+    },
+    {
+      "th": "เหงื่อออก",
+      "cz": "potit se",
+      "sk": "pociťovať sa",
+      "czph": "ngúa ók"
+    },
+    {
+      "th": "เลือดออก",
+      "cz": "krvácení",
+      "sk": "krvácanie",
+      "czph": "lúat ók"
+    },
+    {
+      "th": "เจ็บ / ปวด",
+      "cz": "bolet",
+      "sk": "bolíť",
+      "czph": "džep / puat"
+    },
+    {
+      "th": "อักเสบ",
+      "cz": "zánět, zápal",
+      "sk": "zápal",
+      "czph": "aksép"
+    },
+    {
+      "th": "ติดเชื้อ",
+      "cz": "infekce",
+      "sk": "infekcia",
+      "czph": "tytčúa"
+    },
+    {
+      "th": "เป่นหนอง",
+      "cz": "mít vřed",
+      "sk": "mít vřed",
+      "czph": "pen nóng"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "หนังสือ เล่ม นี้ สนุก มาก",
+      "cz": "Tato kniha je velmi zábavná.",
+      "sk": "Táto kniha je veľmi zábavná.",
+      "czph": "nangsú lém ný sanuk mák"
+    },
+    {
+      "th": "ฉัน อยาก ซื้อ ของฝาก",
+      "cz": "Chci si koupit suvenýry.",
+      "sk": "Chcem si kúpiť suveníry.",
+      "czph": "čan ják sú khóng fák"
+    },
+    {
+      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
+      "cz": "Tohle jídlo je trochu moc pálivé.",
+      "sk": "Toto jedlo je trochu príliš pikantné.",
+      "czph": "á hán džán ný phet paj nój"
+    },
+    {
+      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
+      "cz": "Je tady blízko restaurace?",
+      "sk": "Je tu blízko reštaurácia?",
+      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+    },
+    {
+      "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
+      "cz": "Můžete mi prosím otevřít dveře?",
+      "sk": "Môžete mi prosím otvoriť dvere?",
+      "czph": "čuaj pöt pona tú haj nój khrap"
+    },
+    {
+      "th": "รถไฟ จะ ออก กี่ โมง",
+      "cz": "V kolik hodin odjíždí vlak?",
+      "sk": "O koľkej odchádza vlak?",
+      "czph": "rot faj dža aok kí móng"
+    },
+    {
+      "th": "คุณ จะ ไป ไหน ครับ",
+      "cz": "Kam jdete?",
+      "sk": "Kam idete?",
+      "czph": "khun dža paj naj khrap"
+    }
+  ]
+}

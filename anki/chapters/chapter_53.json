@@ -1,0 +1,269 @@
+{
+  "chapter_id": 53,
+  "title_cz": "Škola",
+  "title_sk": "Škola",
+  "title_th": "Škola",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "โรงเรียน",
+      "cz": "škola",
+      "sk": "škola",
+      "czph": "róng rýjan"
+    },
+    {
+      "th": "ครู",
+      "cz": "učitel",
+      "sk": "učiteľ",
+      "czph": "khrú"
+    },
+    {
+      "th": "อาจารย์",
+      "cz": "učitel, profesor",
+      "sk": "učitel, profesor",
+      "czph": "ádžán"
+    },
+    {
+      "th": "นักเรียน",
+      "cz": "žák, student",
+      "sk": "žiak, študent",
+      "czph": "nak rýjan"
+    },
+    {
+      "th": "นักศึกษา",
+      "cz": "student, vysokoškolák",
+      "sk": "študent, vysokoškolák",
+      "czph": "nak suksá"
+    },
+    {
+      "th": "ท้องเรียน",
+      "cz": "třída (ve škole)",
+      "sk": "trieda (vo škole)",
+      "czph": "hóng rýjan"
+    },
+    {
+      "th": "กระดานดํา",
+      "cz": "tabule (školní, černá)",
+      "sk": "tabuľa (školská, čierna)",
+      "czph": "kradán dam"
+    },
+    {
+      "th": "ชอล์ก",
+      "cz": "křída",
+      "sk": "krieda",
+      "czph": "čók"
+    },
+    {
+      "th": "แปรงลบกระดาน",
+      "cz": "houba (na tabuli)",
+      "sk": "houba (na tabuli)",
+      "czph": "préng lop kradán"
+    },
+    {
+      "th": "บอร์ดประกาศ",
+      "cz": "nástěnka",
+      "sk": "nástenka",
+      "czph": "bót prakát"
+    },
+    {
+      "th": "สมุด",
+      "cz": "sešit",
+      "sk": "zošit",
+      "czph": "samut"
+    },
+    {
+      "th": "หนังสือ",
+      "cz": "kniha",
+      "sk": "kniha",
+      "czph": "nangsú"
+    },
+    {
+      "th": "ตํารา /เรียน/",
+      "cz": "učebnice",
+      "sk": "učebnica",
+      "czph": "tamrá (rýjan)"
+    },
+    {
+      "th": "ปากกาหมึกซึน",
+      "cz": "pero (plnící)",
+      "sk": "pero (plniaci)",
+      "czph": "pák ká múksún"
+    },
+    {
+      "th": "ปากกาลูกลื่น",
+      "cz": "pero (kuličkové)",
+      "sk": "pero (kuličkové)",
+      "czph": "pák ká lúk lún"
+    },
+    {
+      "th": "นํ้าหมึก",
+      "cz": "inkoust",
+      "sk": "inkoust",
+      "czph": "nám múk"
+    },
+    {
+      "th": "ดินสอ",
+      "cz": "tužka",
+      "sk": "ceruzka",
+      "czph": "dynsó"
+    },
+    {
+      "th": "ปากกาดินสอ",
+      "cz": "krajon (tužka)",
+      "sk": "krajón (ceruzka)",
+      "czph": "pák ká dynsó"
+    },
+    {
+      "th": "ยางลบ",
+      "cz": "guma (školní)",
+      "sk": "guma (školská)",
+      "czph": "jáng lop"
+    },
+    {
+      "th": "ไม้บรรทัด",
+      "cz": "pravítko",
+      "sk": "pravidlo",
+      "czph": "máj banthat"
+    },
+    {
+      "th": "กล่องใส่ดินสอ",
+      "cz": "penál",
+      "sk": "penál",
+      "czph": "klóng saj dynsó"
+    },
+    {
+      "th": "วงเวียน",
+      "cz": "kružítko",
+      "sk": "kružidlo",
+      "czph": "vong vijan"
+    },
+    {
+      "th": "ไม้ครึ่งวงกลม",
+      "cz": "úhloměr",
+      "sk": "uholomer",
+      "czph": "máj krúng vong klom"
+    },
+    {
+      "th": "สีเทียน",
+      "cz": "vosk (barevný, malíř.)",
+      "sk": "vosk (farebný, maliarsky)",
+      "czph": "sí týjan"
+    },
+    {
+      "th": "ดินสอสี",
+      "cz": "pastelky",
+      "sk": "pastelky",
+      "czph": "dynsó sí"
+    },
+    {
+      "th": "สีนํ้า",
+      "cz": "barvy (vodové)",
+      "sk": "farby (vodové)",
+      "czph": "sí nám"
+    },
+    {
+      "th": "พู่กัน",
+      "cz": "štětec (malířský)",
+      "sk": "štetec (maliarsky)",
+      "czph": "phú kan"
+    },
+    {
+      "th": "จานสี",
+      "cz": "paleta (malířská)",
+      "sk": "paleta (maliarská)",
+      "czph": "džán sí"
+    },
+    {
+      "th": "สมุดวาดเขียน",
+      "cz": "náčrtník, skicář",
+      "sk": "náčrtník, skicár",
+      "czph": "samut vát khýjan"
+    },
+    {
+      "th": "เรียน",
+      "cz": "učit se",
+      "sk": "učiť sa",
+      "czph": "rýjan"
+    },
+    {
+      "th": "ศึกษา",
+      "cz": "studovat, studium",
+      "sk": "studovat, studium",
+      "czph": "suk sá"
+    },
+    {
+      "th": "การสอบ",
+      "cz": "zkouška",
+      "sk": "skúška",
+      "czph": "kán sóp"
+    },
+    {
+      "th": "ประกาศนียบัตร",
+      "cz": "vysvědčení",
+      "sk": "vysvedčenie",
+      "czph": "prakásanýjabat"
+    },
+    {
+      "th": "โรงเรียนมัธยมปลาย",
+      "cz": "střední škola",
+      "sk": "stredná škola",
+      "czph": "róng rýjan mathajom pláj"
+    },
+    {
+      "th": "วิทยาลัย",
+      "cz": "kolej, fakulta",
+      "sk": "kolej, fakulta",
+      "czph": "vit thajálaj"
+    },
+    {
+      "th": "มหาวิทยาลัย",
+      "cz": "vysoká škola,universita",
+      "sk": "vysoká škola, univerzita",
+      "czph": "mahá vit thajálaj"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "พรุ่งนี้ เจอ กัน นะ",
+      "cz": "Uvidíme se zítra.",
+      "sk": "Uvidíme sa zajtra.",
+      "czph": "phrung ný džéó kan na"
+    },
+    {
+      "th": "หนังสือ เล่ม นี้ สนุก มาก",
+      "cz": "Tato kniha je velmi zábavná.",
+      "sk": "Táto kniha je veľmi zábavná.",
+      "czph": "nangsú lém ný sanuk mák"
+    },
+    {
+      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
+      "cz": "Je tady blízko restaurace?",
+      "sk": "Je tu blízko reštaurácia?",
+      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+    },
+    {
+      "th": "เขา ทำงาน ที่ โรงพยาบาล",
+      "cz": "On pracuje v nemocnici.",
+      "sk": "On pracuje v nemocnici.",
+      "czph": "khau tham gán thí róng pha já bán"
+    },
+    {
+      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
+      "cz": "Prosím, jednu horkou kávu.",
+      "sk": "Prosím, jednu horúcu kávu.",
+      "czph": "khó ká fé rón nung kaéu khrap"
+    },
+    {
+      "th": "ฉัน รู้สึก ไม่ สบาย",
+      "cz": "Necítím se dobře.",
+      "sk": "Necítim sa dobre.",
+      "czph": "čan rú suk maj sabáj"
+    },
+    {
+      "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
+      "cz": "Kudy se jde na toaletu?",
+      "sk": "Kadiaľ sa ide na toaletu?",
+      "czph": "hóng nam jú tháng naj kha"
+    }
+  ]
+}

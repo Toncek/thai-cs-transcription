@@ -1,0 +1,443 @@
+{
+  "chapter_id": 79,
+  "title_cz": "Abeceda a čísla II",
+  "title_sk": "Abeceda a čísla II",
+  "title_th": "Abeceda a čísla II",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "อักขระ",
+      "cz": "abeceda",
+      "sk": "abeceda",
+      "czph": "ak kcha rá"
+    },
+    {
+      "th": "อักษร",
+      "cz": "souhlásky",
+      "sk": "súhlásky",
+      "czph": "ak son"
+    },
+    {
+      "th": "ก ไก่",
+      "cz": "kó kaj",
+      "sk": "kó kaj",
+      "czph": "kuře"
+    },
+    {
+      "th": "ข ไข่",
+      "cz": "khó khaj",
+      "sk": "khó khaj",
+      "czph": "vejce"
+    },
+    {
+      "th": "ฃ ฃวด",
+      "cz": "khó khúat",
+      "sk": "khó khúat",
+      "czph": "lahev (neužívá se)"
+    },
+    {
+      "th": "ค ควาย",
+      "cz": "khó khváj",
+      "sk": "khó khváj",
+      "czph": "bůvol"
+    },
+    {
+      "th": "ฅ ฅน",
+      "cz": "khó khon",
+      "sk": "khó khon",
+      "czph": "osoba (neužívá se)"
+    },
+    {
+      "th": "ฆ ระฆัง",
+      "cz": "khó rakhang",
+      "sk": "khó rakhang",
+      "czph": "zvon"
+    },
+    {
+      "th": "ง งู",
+      "cz": "ngó ngú",
+      "sk": "ngó ngú",
+      "czph": "had"
+    },
+    {
+      "th": "จ จาน",
+      "cz": "džó džán",
+      "sk": "džó džán",
+      "czph": "talíř"
+    },
+    {
+      "th": "ฉ ฉิ่ง",
+      "cz": "čó čing",
+      "sk": "čó čing",
+      "czph": "činel, zvonky"
+    },
+    {
+      "th": "ช ช้าง",
+      "cz": "čó čáng",
+      "sk": "čó čáng",
+      "czph": "slon"
+    },
+    {
+      "th": "ซ โซ่",
+      "cz": "só só",
+      "sk": "só só",
+      "czph": "řetěz"
+    },
+    {
+      "th": "ฌ กะเฌอ",
+      "cz": "čó kačé",
+      "sk": "čó kačé",
+      "czph": "strom, rostlina"
+    },
+    {
+      "th": "ญ หญิง",
+      "cz": "jó jing",
+      "sk": "jó jing",
+      "czph": "žena"
+    },
+    {
+      "th": "ฎ ชฎา",
+      "cz": "dó čadá",
+      "sk": "dó čadá",
+      "czph": "koruna tanečnic"
+    },
+    {
+      "th": "ฏ ปฏัก (ประตัก)",
+      "cz": "tó patak",
+      "sk": "tó patak",
+      "czph": "kopí, bodec"
+    },
+    {
+      "th": "ฐ ฐาน",
+      "cz": "tó thán",
+      "sk": "tó thán",
+      "czph": "podstavec, základ"
+    },
+    {
+      "th": "ฑ มณโฑ",
+      "cz": "thó monthó",
+      "sk": "thó monthó",
+      "czph": "monthó (bájná postava)"
+    },
+    {
+      "th": "ฒ ผู้เฒ่า",
+      "cz": "thó phú thau",
+      "sk": "thó phú thau",
+      "czph": "starý muž, vážená osoba"
+    },
+    {
+      "th": "ณ เณร",
+      "cz": "nó nén",
+      "sk": "nó nén",
+      "czph": "novic"
+    },
+    {
+      "th": "ด เด็ก",
+      "cz": "dó dek",
+      "sk": "dó dek",
+      "czph": "dítě"
+    },
+    {
+      "th": "ต เต่า",
+      "cz": "tó tau",
+      "sk": "tó tau",
+      "czph": "želva"
+    },
+    {
+      "th": "ถ ถุง",
+      "cz": "thó thung",
+      "sk": "thó thung",
+      "czph": "pytel"
+    },
+    {
+      "th": "ท ทหาร",
+      "cz": "thó thahán",
+      "sk": "thó thahán",
+      "czph": "voják"
+    },
+    {
+      "th": "ธ ธง",
+      "cz": "thó thong",
+      "sk": "thó thong",
+      "czph": "vlajka"
+    },
+    {
+      "th": "น หนู",
+      "cz": "nó nú",
+      "sk": "nó nú",
+      "czph": "myš"
+    },
+    {
+      "th": "บ ใบไม้",
+      "cz": "bó baj maj",
+      "sk": "bó baj maj",
+      "czph": "list"
+    },
+    {
+      "th": "ป ปลา",
+      "cz": "pó plá",
+      "sk": "pó plá",
+      "czph": "ryba"
+    },
+    {
+      "th": "ผ ผึ้ง",
+      "cz": "phó phung",
+      "sk": "phó phung",
+      "czph": "včela"
+    },
+    {
+      "th": "ฝ ฝา",
+      "cz": "fó fá",
+      "sk": "fó fá",
+      "czph": "víko"
+    },
+    {
+      "th": "พ พาน",
+      "cz": "phó phán",
+      "sk": "phó phán",
+      "czph": "miska, tác"
+    },
+    {
+      "th": "ฟ ฟัน",
+      "cz": "fó fan",
+      "sk": "fó fan",
+      "czph": "zuby"
+    },
+    {
+      "th": "ภ สําเเถา",
+      "cz": "phó samphau",
+      "sk": "phó samphau",
+      "czph": "džunka"
+    },
+    {
+      "th": "ม ม้า",
+      "cz": "mó má",
+      "sk": "mó má",
+      "czph": "kůň"
+    },
+    {
+      "th": "ย ยักษ์",
+      "cz": "jó jak",
+      "sk": "jó jak",
+      "czph": "obr"
+    },
+    {
+      "th": "ร เรือ",
+      "cz": "ró rúa",
+      "sk": "ró rúa",
+      "czph": "loď"
+    },
+    {
+      "th": "ล ลิง",
+      "cz": "ló ling",
+      "sk": "ló ling",
+      "czph": "opice"
+    },
+    {
+      "th": "ว แหวน",
+      "cz": "vó vén",
+      "sk": "vó vén",
+      "czph": "prsten"
+    },
+    {
+      "th": "ศ ศาลา",
+      "cz": "só sálá",
+      "sk": "só sálá",
+      "czph": "sálá (přístřeší)"
+    },
+    {
+      "th": "ษ ฤษี",
+      "cz": "só rúsí",
+      "sk": "só rúsí",
+      "czph": "poustevník"
+    },
+    {
+      "th": "ส เสือ",
+      "cz": "só súa",
+      "sk": "só súa",
+      "czph": "tygr"
+    },
+    {
+      "th": "ห หีบ",
+      "cz": "hó hýb",
+      "sk": "hó hýb",
+      "czph": "krabice"
+    },
+    {
+      "th": "ฬ จฬา",
+      "cz": "ló džulá",
+      "sk": "ló džulá",
+      "czph": "drak - hvězda"
+    },
+    {
+      "th": "อ อ่าง",
+      "cz": "ó áng",
+      "sk": "ó áng",
+      "czph": "umyvadlo"
+    },
+    {
+      "th": "ฮ นกฮุก",
+      "cz": "hó nok húk",
+      "sk": "hó nok húk",
+      "czph": "sova"
+    },
+    {
+      "th": "สวมร้อย",
+      "cz": "třista",
+      "sk": "tristo",
+      "czph": "sám rój"
+    },
+    {
+      "th": "พัน",
+      "cz": "tisíc",
+      "sk": "tisíc",
+      "czph": "phan"
+    },
+    {
+      "th": "หมื่น",
+      "cz": "deset tisíc",
+      "sk": "desiat tisíc",
+      "czph": "mún"
+    },
+    {
+      "th": "แสน",
+      "cz": "sto tisíc",
+      "sk": "sto tisíc",
+      "czph": "saén"
+    },
+    {
+      "th": "ล้าน",
+      "cz": "milion",
+      "sk": "milión",
+      "czph": "lán"
+    },
+    {
+      "th": "ครึ่ง",
+      "cz": "půl",
+      "sk": "polovica",
+      "czph": "khrúng"
+    },
+    {
+      "th": "เศษหนึ่งส่วนสอง",
+      "cz": "polovina (mat.)",
+      "sk": "polovica (mat.)",
+      "czph": "sét nung súan sóng"
+    },
+    {
+      "th": "ศูนย์จุดห้า",
+      "cz": "nula celá pět (0,5)",
+      "sk": "nula celá päť (0,5)",
+      "czph": "sún džut há"
+    },
+    {
+      "th": "คูณ",
+      "cz": "násobit (mat.)",
+      "sk": "násobiť (mat.)",
+      "czph": "khún"
+    },
+    {
+      "th": "สองเท่า",
+      "cz": "dva krát (2x)",
+      "sk": "dva krát (2x)",
+      "czph": "sóng thau"
+    },
+    {
+      "th": "เท่ากับ",
+      "cz": "rovná se (=)",
+      "sk": "rovná sa (=)",
+      "czph": "tháu kap"
+    },
+    {
+      "th": "สามทับส ี่",
+      "cz": "tři lomeno čtyřmi",
+      "sk": "tri delené štyrmi",
+      "czph": "sám thab sí"
+    },
+    {
+      "th": "เสษสามส่วนสี่",
+      "cz": "třičtvrtiny",
+      "sk": "tri štvrtiny",
+      "czph": "sét sám súan sí"
+    },
+    {
+      "th": "หาร",
+      "cz": "dělit (celek)",
+      "sk": "delenie (celý)",
+      "czph": "hán"
+    },
+    {
+      "th": "บวก",
+      "cz": "plus (mat.)",
+      "sk": "plus (mat.)",
+      "czph": "búak"
+    },
+    {
+      "th": "หมายถึง",
+      "cz": "plus (znaménko +)",
+      "sk": "plus (znaménko +)",
+      "czph": "máj thung"
+    },
+    {
+      "th": "ลบ",
+      "cz": "minus (mat.)",
+      "sk": "mínus (mat.)",
+      "czph": "lob"
+    },
+    {
+      "th": "ผลบวก",
+      "cz": "součet (mat)",
+      "sk": "súčet (mat)",
+      "czph": "phon búak"
+    },
+    {
+      "th": "ผลต่าง",
+      "cz": "rozdíl (mat.)",
+      "sk": "rozdiel (mat.)",
+      "czph": "phon lob"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
+      "cz": "Prosím, jednu horkou kávu.",
+      "sk": "Prosím, jednu horúcu kávu.",
+      "czph": "khó ká fé rón nung kaéu khrap"
+    },
+    {
+      "th": "แมว ตัว นี้ น่ารัก มาก",
+      "cz": "Tato kočka je velmi roztomilá.",
+      "sk": "Táto mačka je veľmi roztomilá.",
+      "czph": "maéu túa ný ná rak mák"
+    },
+    {
+      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
+      "cz": "Je tady blízko restaurace?",
+      "sk": "Je tu blízko reštaurácia?",
+      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+    },
+    {
+      "th": "หนังสือ เล่ม นี้ สนุก มาก",
+      "cz": "Tato kniha je velmi zábavná.",
+      "sk": "Táto kniha je veľmi zábavná.",
+      "czph": "nangsú lém ný sanuk mák"
+    },
+    {
+      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
+      "cz": "Tohle jídlo je trochu moc pálivé.",
+      "sk": "Toto jedlo je trochu príliš pikantné.",
+      "czph": "á hán džán ný phet paj nój"
+    },
+    {
+      "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
+      "cz": "Kudy se jde na toaletu?",
+      "sk": "Kadiaľ sa ide na toaletu?",
+      "czph": "hóng nam jú tháng naj kha"
+    },
+    {
+      "th": "คุณ จะ ไป ไหน ครับ",
+      "cz": "Kam jdete?",
+      "sk": "Kam idete?",
+      "czph": "khun dža paj naj khrap"
+    }
+  ]
+}

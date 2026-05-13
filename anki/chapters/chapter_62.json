@@ -1,0 +1,227 @@
+{
+  "chapter_id": 62,
+  "title_cz": "Zvieratá – hmyz",
+  "title_sk": "Zvieratá – hmyz",
+  "title_th": "Zvieratá – hmyz",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "สัตว์",
+      "cz": "zvířata",
+      "sk": "zvieratá",
+      "czph": "sat"
+    },
+    {
+      "th": "แมลง",
+      "cz": "hmyz",
+      "sk": "hmyz",
+      "czph": "maléng"
+    },
+    {
+      "th": "ตัวหนอนแมลง",
+      "cz": "larva",
+      "sk": "larva",
+      "czph": "tua nón maléng"
+    },
+    {
+      "th": "ปลอกดักแด้",
+      "cz": "kokon, zámotek",
+      "sk": "kokon, zámok",
+      "czph": "plók dak dé"
+    },
+    {
+      "th": "ตัวบุ้ง",
+      "cz": "housenka",
+      "sk": "húsenica",
+      "czph": "tua bung"
+    },
+    {
+      "th": "ตัวดักแด้",
+      "cz": "kukla",
+      "sk": "kukla",
+      "czph": "tua dak dé"
+    },
+    {
+      "th": "ตั๊กแตน",
+      "cz": "kobylka (luční)",
+      "sk": "kobylka (lúčna)",
+      "czph": "tak katén"
+    },
+    {
+      "th": "จิ้งหรีด",
+      "cz": "cvrček",
+      "sk": "cvrček",
+      "czph": "džing rýt"
+    },
+    {
+      "th": "ตั๊กแตนยักษ์",
+      "cz": "saranče",
+      "sk": "saranče",
+      "czph": "tak katén jak"
+    },
+    {
+      "th": "ตั๊กแตนตําข้าว",
+      "cz": "mantis (zoo)",
+      "sk": "mantis (zoo)",
+      "czph": "tak katén tam khao"
+    },
+    {
+      "th": "ด้วง",
+      "cz": "brouk",
+      "sk": "brouk",
+      "czph": "duang"
+    },
+    {
+      "th": "จักจั่น",
+      "cz": "cikáda",
+      "sk": "cikáda",
+      "czph": "džak kadžan"
+    },
+    {
+      "th": "แมลงสาบ",
+      "cz": "šváb",
+      "sk": "šváb",
+      "czph": "maléng sáp"
+    },
+    {
+      "th": "แมลงปอ",
+      "cz": "vážka, šídlo",
+      "sk": "vážka, šídlo",
+      "czph": "maléng pó"
+    },
+    {
+      "th": "ผีเสื้อ",
+      "cz": "motýl",
+      "sk": "motýl",
+      "czph": "phý súa"
+    },
+    {
+      "th": "หิ่งห้อย",
+      "cz": "světluška",
+      "sk": "svietluška",
+      "czph": "hyng hój"
+    },
+    {
+      "th": "ปลวก",
+      "cz": "termit, všekaz",
+      "sk": "termít, všekaz",
+      "czph": "pluak"
+    },
+    {
+      "th": "มด",
+      "cz": "mravenec",
+      "sk": "mravenec",
+      "czph": "mot"
+    },
+    {
+      "th": "เต่าทอง",
+      "cz": "beruška (zoo)",
+      "sk": "beruška (zoo)",
+      "czph": "tau thóng"
+    },
+    {
+      "th": "ยุง",
+      "cz": "komár",
+      "sk": "komár",
+      "czph": "jung"
+    },
+    {
+      "th": "แมงมุม",
+      "cz": "pavouk",
+      "sk": "pavouk",
+      "czph": "méng mum"
+    },
+    {
+      "th": "ใยแมงมุม",
+      "cz": "pavučina",
+      "sk": "pavučina",
+      "czph": "jaj méng mum"
+    },
+    {
+      "th": "แมลงวัน",
+      "cz": "moucha",
+      "sk": "muška",
+      "czph": "maléng van"
+    },
+    {
+      "th": "เห้บ / หมัด",
+      "cz": "blecha",
+      "sk": "blcha",
+      "czph": "hep / mat"
+    },
+    {
+      "th": "ผึ้ง",
+      "cz": "včela",
+      "sk": "včela",
+      "czph": "phung"
+    },
+    {
+      "th": "ตัวต่อ",
+      "cz": "vosa",
+      "sk": "vos",
+      "czph": "tua tó"
+    },
+    {
+      "th": "ชีปะขาว",
+      "cz": "můra",
+      "sk": "múra",
+      "czph": "čípakháu"
+    },
+    {
+      "th": "ตะขาบ",
+      "cz": "stonožka",
+      "sk": "stonožka",
+      "czph": "takháp"
+    },
+    {
+      "th": "แมงป็อง",
+      "cz": "štír",
+      "sk": "škorpión",
+      "czph": "méng póng"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
+      "cz": "Je tady blízko restaurace?",
+      "sk": "Je tu blízko reštaurácia?",
+      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+    },
+    {
+      "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
+      "cz": "Můžete mi prosím otevřít dveře?",
+      "sk": "Môžete mi prosím otvoriť dvere?",
+      "czph": "čuaj pöt pona tú haj nój khrap"
+    },
+    {
+      "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
+      "cz": "On se učí anglicky.",
+      "sk": "On sa učí po anglicky.",
+      "czph": "khau kam lang rýjan phá sá ang karidt"
+    },
+    {
+      "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
+      "cz": "Kudy se jde na toaletu?",
+      "sk": "Kadiaľ sa ide na toaletu?",
+      "czph": "hóng nam jú tháng naj kha"
+    },
+    {
+      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
+      "cz": "Nerozumím thajsky.",
+      "sk": "Nerozumiem po thajsky.",
+      "czph": "čan maj khao džaj phá sá thaj kha"
+    },
+    {
+      "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
+      "cz": "Kolik stojí tahle košile?",
+      "sk": "Koľko stojí táto košeľa?",
+      "czph": "súa túa ný rá khá thao raj kha"
+    },
+    {
+      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
+      "cz": "Rád jím thajské jídlo.",
+      "sk": "Rád jem thajské jedlo.",
+      "czph": "čan čóp kin á hán thaj khrap"
+    }
+  ]
+}

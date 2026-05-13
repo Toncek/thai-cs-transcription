@@ -1,0 +1,179 @@
+{
+  "chapter_id": 52,
+  "title_cz": "Povolania II",
+  "title_sk": "Povolania II",
+  "title_th": "Povolania II",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ผู้สื่อข่าว",
+      "cz": "novinář",
+      "sk": "novinár",
+      "czph": "phú sú kháu"
+    },
+    {
+      "th": "คนส่งหนังสื่อพิมพ ์",
+      "cz": "doručovatel novin",
+      "sk": "doručovateľ novín",
+      "czph": "khon song nangsú phym"
+    },
+    {
+      "th": "แอรํโฮสเตส",
+      "cz": "letuška",
+      "sk": "letuška",
+      "czph": "éhóstét"
+    },
+    {
+      "th": "นักบิน",
+      "cz": "pilot",
+      "sk": "pilot",
+      "czph": "nak bin"
+    },
+    {
+      "th": "นักธุรกิจ",
+      "cz": "obchodník",
+      "sk": "obchodník",
+      "czph": "nak thurákyt"
+    },
+    {
+      "th": "นักประพันธ์",
+      "cz": "spisovatel",
+      "sk": "spisovateľ",
+      "czph": "nak praphan"
+    },
+    {
+      "th": "ทหาร",
+      "cz": "voják",
+      "sk": "voják",
+      "czph": "thahán"
+    },
+    {
+      "th": "ตํารวจ",
+      "cz": "policista",
+      "sk": "policajt",
+      "czph": "tamruat"
+    },
+    {
+      "th": "ผู้พิพากษา",
+      "cz": "soudce",
+      "sk": "súdca",
+      "czph": "phúphypháksá"
+    },
+    {
+      "th": "ทนาย",
+      "cz": "advokát",
+      "sk": "advokát",
+      "czph": "thanáj"
+    },
+    {
+      "th": "หมอ/ แพทย์",
+      "cz": "doktor, lékař",
+      "sk": "doktor, lekár",
+      "czph": "mó, phét"
+    },
+    {
+      "th": "นางพยาบาล",
+      "cz": "ošetřovatelka, sestra",
+      "sk": "opatrovateľka, sestra",
+      "czph": "náng phajábán"
+    },
+    {
+      "th": "คนขับรถ",
+      "cz": "řidič",
+      "sk": "řidič",
+      "czph": "khon khap rot"
+    },
+    {
+      "th": "หมอฟัน/ ทันตแพทย์",
+      "cz": "zubař, dentista",
+      "sk": "zubár, dentista",
+      "czph": "mó fan, than taphét"
+    },
+    {
+      "th": "เลขานุการ",
+      "cz": "sekretářka",
+      "sk": "sekretárka",
+      "czph": "lékhánukán"
+    },
+    {
+      "th": "ครู",
+      "cz": "učitel",
+      "sk": "učiteľ",
+      "czph": "khrú"
+    },
+    {
+      "th": "นักเรียน",
+      "cz": "žák",
+      "sk": "žiak",
+      "czph": "nak rýjan"
+    },
+    {
+      "th": "นักศึกษา",
+      "cz": "student",
+      "sk": "študent",
+      "czph": "nak suksá"
+    },
+    {
+      "th": "พ่อค้า/ แม่ค้า",
+      "cz": "obchodník (-nice)",
+      "sk": "obchodník (-nice)",
+      "czph": "phó khá, mé khá"
+    },
+    {
+      "th": "ชาวประมง",
+      "cz": "rybář",
+      "sk": "rybár",
+      "czph": "čáu pramong"
+    },
+    {
+      "th": "เกษตรกร",
+      "cz": "farmář",
+      "sk": "farmár",
+      "czph": "kasét takon"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
+      "cz": "Kudy se jde na toaletu?",
+      "sk": "Kadiaľ sa ide na toaletu?",
+      "czph": "hóng nam jú tháng naj kha"
+    },
+    {
+      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
+      "cz": "Tohle jídlo je trochu moc pálivé.",
+      "sk": "Toto jedlo je trochu príliš pikantné.",
+      "czph": "á hán džán ný phet paj nój"
+    },
+    {
+      "th": "พรุ่งนี้ เจอ กัน นะ",
+      "cz": "Uvidíme se zítra.",
+      "sk": "Uvidíme sa zajtra.",
+      "czph": "phrung ný džéó kan na"
+    },
+    {
+      "th": "ฉัน รู้สึก ไม่ สบาย",
+      "cz": "Necítím se dobře.",
+      "sk": "Necítim sa dobre.",
+      "czph": "čan rú suk maj sabáj"
+    },
+    {
+      "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
+      "cz": "On se učí anglicky.",
+      "sk": "On sa učí po anglicky.",
+      "czph": "khau kam lang rýjan phá sá ang karidt"
+    },
+    {
+      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
+      "cz": "Prosím, jednu horkou kávu.",
+      "sk": "Prosím, jednu horúcu kávu.",
+      "czph": "khó ká fé rón nung kaéu khrap"
+    },
+    {
+      "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
+      "cz": "Kolik stojí tahle košile?",
+      "sk": "Koľko stojí táto košeľa?",
+      "czph": "súa túa ný rá khá thao raj kha"
+    }
+  ]
+}

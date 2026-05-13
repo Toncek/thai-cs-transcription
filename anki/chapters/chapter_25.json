@@ -1,0 +1,215 @@
+{
+  "chapter_id": 25,
+  "title_cz": "Reštaurácia II",
+  "title_sk": "Reštaurácia II",
+  "title_th": "Reštaurácia II",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ลูกค้า",
+      "cz": "zákazník, klient",
+      "sk": "zákazník, klient",
+      "czph": "lúk khá"
+    },
+    {
+      "th": "ผ้าปูโต๊ะ",
+      "cz": "ubrus",
+      "sk": "ubrus",
+      "czph": "phá pú to"
+    },
+    {
+      "th": "ไม้จิ้มฟัน",
+      "cz": "párátko",
+      "sk": "vysávač",
+      "czph": "máj džim fan"
+    },
+    {
+      "th": "ใบสั่งอาหาร",
+      "cz": "účtenka",
+      "sk": "účtenka",
+      "czph": "baj sang áhán"
+    },
+    {
+      "th": "เบียร์ (ขวด)",
+      "cz": "pivo (lahev)",
+      "sk": "pivo (fľaša)",
+      "czph": "bija (khúat)"
+    },
+    {
+      "th": "เบียร์ (กระปอง)",
+      "cz": "pivo (plechovka)",
+      "sk": "pivo (plechovka)",
+      "czph": "bija (krapong)"
+    },
+    {
+      "th": "ภัตตาคาร",
+      "cz": "restaurace",
+      "sk": "reštaurácia",
+      "czph": "phat thákhán"
+    },
+    {
+      "th": "ภัตตาคารอาหารไทย",
+      "cz": "restaurace (thajská)",
+      "sk": "reštaurácia (thajská)",
+      "czph": "phat thákhán áhán thaj"
+    },
+    {
+      "th": "ภัตตาคารอาหารจีน",
+      "cz": "restaurace (čínskaá)",
+      "sk": "restaurace (čínskaá)",
+      "czph": "phat thákhán áhán džín"
+    },
+    {
+      "th": "ร้านสุกี้",
+      "cz": "restaurace (sukijaki)",
+      "sk": "reštaurácia (sukijaki)",
+      "czph": "rán suký"
+    },
+    {
+      "th": "ภัตตาคารอาหารทะเล",
+      "cz": "restaurace (seafood)",
+      "sk": "reštaurácia (morské plody)",
+      "czph": "phat thákhán áhán thalé"
+    },
+    {
+      "th": "ร้านก๋วยเตี๋ยว",
+      "cz": "restaurace (nudlárna)",
+      "sk": "reštaurácia (nudlová)",
+      "czph": "rán kuajtyjao"
+    },
+    {
+      "th": "ร้านขาวต้ม",
+      "cz": "restaurace (s vař. rýží)",
+      "sk": "reštaurácia (s var. ryžou)",
+      "czph": "rán kháo tom"
+    },
+    {
+      "th": "ไนท์คลับ",
+      "cz": "noční klub",
+      "sk": "nočný klub",
+      "czph": "naj khlab"
+    },
+    {
+      "th": "ฝา",
+      "cz": "víčko, uzávěr",
+      "sk": "víčko, uzávěr",
+      "czph": "fá"
+    },
+    {
+      "th": "เบียร์สด",
+      "cz": "pivo (točené)",
+      "sk": "pivo (čapované)",
+      "czph": "bija sot"
+    },
+    {
+      "th": "บาร์เทนเดอร์",
+      "cz": "barman",
+      "sk": "barman",
+      "czph": "báthendé"
+    },
+    {
+      "th": "เคาน์เตอร์",
+      "cz": "barový pult",
+      "sk": "barový pult",
+      "czph": "kháu té"
+    },
+    {
+      "th": "เก้าอี้หน้าเคาน์เตอร์",
+      "cz": "stolička (barová)",
+      "sk": "stolička (barová)",
+      "czph": "kau í ná kháu té"
+    },
+    {
+      "th": "นํ้าอัดลม",
+      "cz": "soft drink",
+      "sk": "nealkoholický nápoj",
+      "czph": "nám atlom"
+    },
+    {
+      "th": "นํ้าผลไม้",
+      "cz": "džus (ovocný)",
+      "sk": "džus (ovocný)",
+      "czph": "nám phonlamáj"
+    },
+    {
+      "th": "นํ้าโซดา",
+      "cz": "soda",
+      "sk": "sóda",
+      "czph": "nam sódá"
+    },
+    {
+      "th": "เหล้าฝรั่ง",
+      "cz": "lihovina, likér",
+      "sk": "liehovina, likér",
+      "czph": "lao farang"
+    },
+    {
+      "th": "หลอด",
+      "cz": "brčko (na pití)",
+      "sk": "slamka (na pitie)",
+      "czph": "lót"
+    },
+    {
+      "th": "นํ้าแข็ง",
+      "cz": "led",
+      "sk": "ľad",
+      "czph": "nám kheng"
+    },
+    {
+      "th": "สเต็คเนึ้อ",
+      "cz": "biftek",
+      "sk": "biftek",
+      "czph": "saték núa"
+    },
+    {
+      "th": "แฮมเบอร์เกอร์",
+      "cz": "hamburger",
+      "sk": "hamburger",
+      "czph": "hémbéké"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "หนังสือ เล่ม นี้ สนุก มาก",
+      "cz": "Tato kniha je velmi zábavná.",
+      "sk": "Táto kniha je veľmi zábavná.",
+      "czph": "nangsú lém ný sanuk mák"
+    },
+    {
+      "th": "ไป เที่ยว ทะเล กัน เถอะ",
+      "cz": "Pojďme k moři.",
+      "sk": "Poďme k moru.",
+      "czph": "paj thiau thalé kan théóa"
+    },
+    {
+      "th": "คุณ จะ ไป ไหน ครับ",
+      "cz": "Kam jdete?",
+      "sk": "Kam idete?",
+      "czph": "khun dža paj naj khrap"
+    },
+    {
+      "th": "ฉัน อยาก ซื้อ ของฝาก",
+      "cz": "Chci si koupit suvenýry.",
+      "sk": "Chcem si kúpiť suveníry.",
+      "czph": "čan ják sú khóng fák"
+    },
+    {
+      "th": "อากาศ หนาว มาก วัน นี้",
+      "cz": "Dnes je velmi chladno.",
+      "sk": "Dnes je veľmi chladno.",
+      "czph": "ákát náu mák van ný"
+    },
+    {
+      "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
+      "cz": "Včera jsme šli do kina.",
+      "sk": "Včera sme išli do kina.",
+      "czph": "phuak rao paj dú nang múa ván ný"
+    },
+    {
+      "th": "พรุ่งนี้ เจอ กัน นะ",
+      "cz": "Uvidíme se zítra.",
+      "sk": "Uvidíme sa zajtra.",
+      "czph": "phrung ný džéó kan na"
+    }
+  ]
+}

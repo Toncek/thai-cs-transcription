@@ -1,0 +1,161 @@
+{
+  "chapter_id": 59,
+  "title_cz": "Úrady III",
+  "title_sk": "Úrady III",
+  "title_th": "Úrady III",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ภูมิลําเนา",
+      "cz": "bydliště (sídlo)",
+      "sk": "bydlisko (sídlo)",
+      "czph": "phúmlamnau"
+    },
+    {
+      "th": "จดทะเบียนสมรส",
+      "cz": "registrace manželství",
+      "sk": "registrácia sobáša",
+      "czph": "džot thabíjan somrot"
+    },
+    {
+      "th": "ใบทะเบียนสมรส",
+      "cz": "oddací list",
+      "sk": "odvodný list",
+      "czph": "baj thabíjan somrot"
+    },
+    {
+      "th": "จดทะเบียนหย่า",
+      "cz": "registrace rozvodu",
+      "sk": "registrácia rozvodu",
+      "czph": "džot thabíjan já"
+    },
+    {
+      "th": "สูติบัตร",
+      "cz": "rodný list",
+      "sk": "rodný list",
+      "czph": "súty bat"
+    },
+    {
+      "th": "แจ้งเกิด",
+      "cz": "ohlášení narození",
+      "sk": "ohlášení narození",
+      "czph": "džéng két"
+    },
+    {
+      "th": "ใบมรณบัตร",
+      "cz": "úmrtní list",
+      "sk": "úmrtný list",
+      "czph": "baj morana bát"
+    },
+    {
+      "th": "แจ้งตาย",
+      "cz": "ohlášení úmrtí",
+      "sk": "ohlásenie úmrtia",
+      "czph": "džéng táj"
+    },
+    {
+      "th": "กองตรวจคนเข้าเมือง",
+      "cz": "imigrační úřad",
+      "sk": "imigračný úrad",
+      "czph": "kóng truat khon kháu múang"
+    },
+    {
+      "th": "ใบทะเบียนคนต่างด้าว",
+      "cz": "přihlášení k pobytu (cizinec)",
+      "sk": "přihlášení k pobytu (cizinec)",
+      "czph": "baj thabíjan khon táng dáu"
+    },
+    {
+      "th": "กรมศุลกากร",
+      "cz": "celní úřad",
+      "sk": "celní úřad",
+      "czph": "krom sunlakákon"
+    },
+    {
+      "th": "ภาษีศุลกากร",
+      "cz": "clo",
+      "sk": "clo",
+      "czph": "phásí sunlakákon"
+    },
+    {
+      "th": "เงินภาษี",
+      "cz": "daň",
+      "sk": "daň",
+      "czph": "ngén phásí"
+    },
+    {
+      "th": "กรมสรรพากร",
+      "cz": "finanční úřad",
+      "sk": "finančný úrad",
+      "czph": "krom sanphákón"
+    },
+    {
+      "th": "ภาษีเงินได้",
+      "cz": "daň ze zisku (příjmu)",
+      "sk": "daň z príjmu",
+      "czph": "phásí ngén dáj"
+    },
+    {
+      "th": "ภาษีมูลค่าเพิ่ม",
+      "cz": "DPH",
+      "sk": "DPH",
+      "czph": "phásí múnlakháphém"
+    },
+    {
+      "th": "หนังสือมอบอํานาจ",
+      "cz": "plná moc",
+      "sk": "plná moc",
+      "czph": "nangsú móp amnát"
+    },
+    {
+      "th": "อากรแสตมป",
+      "cz": "cenina",
+      "sk": "cenník",
+      "czph": "ákon satém"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "หนังสือ เล่ม นี้ สนุก มาก",
+      "cz": "Tato kniha je velmi zábavná.",
+      "sk": "Táto kniha je veľmi zábavná.",
+      "czph": "nangsú lém ný sanuk mák"
+    },
+    {
+      "th": "ไป เที่ยว ทะเล กัน เถอะ",
+      "cz": "Pojďme k moři.",
+      "sk": "Poďme k moru.",
+      "czph": "paj thiau thalé kan théóa"
+    },
+    {
+      "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
+      "cz": "On se učí anglicky.",
+      "sk": "On sa učí po anglicky.",
+      "czph": "khau kam lang rýjan phá sá ang karidt"
+    },
+    {
+      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
+      "cz": "Tohle jídlo je trochu moc pálivé.",
+      "sk": "Toto jedlo je trochu príliš pikantné.",
+      "czph": "á hán džán ný phet paj nój"
+    },
+    {
+      "th": "แมว ตัว นี้ น่ารัก มาก",
+      "cz": "Tato kočka je velmi roztomilá.",
+      "sk": "Táto mačka je veľmi roztomilá.",
+      "czph": "maéu túa ný ná rak mák"
+    },
+    {
+      "th": "พรุ่งนี้ เจอ กัน นะ",
+      "cz": "Uvidíme se zítra.",
+      "sk": "Uvidíme sa zajtra.",
+      "czph": "phrung ný džéó kan na"
+    },
+    {
+      "th": "บ้าน ของ เขา ใหญ่ มาก",
+      "cz": "Jeho dům je velmi velký.",
+      "sk": "Jeho dom je veľmi veľký.",
+      "czph": "bán khóng khau jaj mák"
+    }
+  ]
+}

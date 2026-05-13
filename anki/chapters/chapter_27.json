@@ -1,0 +1,209 @@
+{
+  "chapter_id": 27,
+  "title_cz": "Nákupy I",
+  "title_sk": "Nákupy I",
+  "title_th": "Nákupy I",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ซื้อของ",
+      "cz": "nákupy",
+      "sk": "nákupy",
+      "czph": "sú khóng"
+    },
+    {
+      "th": "พนักงานขายของ",
+      "cz": "zaměstnanec obchodu",
+      "sk": "zamestnanec obchodu",
+      "czph": "phanak ngán kháj khóng"
+    },
+    {
+      "th": "แคชเชียร์",
+      "cz": "pokladní",
+      "sk": "pokladní",
+      "czph": "khétčíja"
+    },
+    {
+      "th": "ลูกค้า",
+      "cz": "zákazník",
+      "sk": "zákazník",
+      "czph": "lúk khá"
+    },
+    {
+      "th": "ถุง",
+      "cz": "taška (nákupní)",
+      "sk": "taška (nákupná)",
+      "czph": "thung"
+    },
+    {
+      "th": "ตะกร้า",
+      "cz": "košík (nákupní)",
+      "sk": "košík (nákupný)",
+      "czph": "takrá"
+    },
+    {
+      "th": "รถเข็น",
+      "cz": "vozík (nákupní)",
+      "sk": "vozík (nákupný)",
+      "czph": "rot khen"
+    },
+    {
+      "th": "ขนมปัง",
+      "cz": "chléb",
+      "sk": "chlieb",
+      "czph": "khanom pang"
+    },
+    {
+      "th": "คุ้กกี้",
+      "cz": "pečivo",
+      "sk": "pečivo",
+      "czph": "khuk ký"
+    },
+    {
+      "th": "เค้ก",
+      "cz": "moučník",
+      "sk": "múčník",
+      "czph": "khék"
+    },
+    {
+      "th": "ขนมปังกรอบ",
+      "cz": "sušenky",
+      "sk": "sušienky",
+      "czph": "khanom pang króp"
+    },
+    {
+      "th": "แฮม",
+      "cz": "šunka",
+      "sk": "šunka",
+      "czph": "hém"
+    },
+    {
+      "th": "เบคอน",
+      "cz": "slanina",
+      "sk": "slanina",
+      "czph": "békhón"
+    },
+    {
+      "th": "ไส้กรอก",
+      "cz": "klobása",
+      "sk": "klobása",
+      "czph": "sajkrók"
+    },
+    {
+      "th": "แยม",
+      "cz": "marmeláda",
+      "sk": "marmeláda",
+      "czph": "jém"
+    },
+    {
+      "th": "เนย",
+      "cz": "máslo",
+      "sk": "maslo",
+      "czph": "néj"
+    },
+    {
+      "th": "เนยแข็ง",
+      "cz": "sýr",
+      "sk": "syr",
+      "czph": "néj khéng"
+    },
+    {
+      "th": "นํ้าผลไม้",
+      "cz": "džus",
+      "sk": "džús",
+      "czph": "nám phonlamáj"
+    },
+    {
+      "th": "นม",
+      "cz": "mléko",
+      "sk": "mlieko",
+      "czph": "nom"
+    },
+    {
+      "th": "ไอศกรีม",
+      "cz": "zmrzlina",
+      "sk": "zmrzlina",
+      "czph": "ajskrým"
+    },
+    {
+      "th": "โยเกิร์ต",
+      "cz": "jogurt",
+      "sk": "jogurt",
+      "czph": "jókét"
+    },
+    {
+      "th": "เต้าหู้",
+      "cz": "bean curd (?)",
+      "sk": "bean curd (?)",
+      "czph": "táu hú"
+    },
+    {
+      "th": "ผัก",
+      "cz": "zelenina",
+      "sk": "zelenina",
+      "czph": "phak"
+    },
+    {
+      "th": "ผลไม้",
+      "cz": "ovoce",
+      "sk": "ovocie",
+      "czph": "phonlamáj"
+    },
+    {
+      "th": "อาหารแช่แข็ง",
+      "cz": "mražené potraviny",
+      "sk": "mrazené potraviny",
+      "czph": "áhán čí kheng"
+    },
+    {
+      "th": "เนึ้อ",
+      "cz": "maso",
+      "sk": "mäso",
+      "czph": "núa"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "พรุ่งนี้ เจอ กัน นะ",
+      "cz": "Uvidíme se zítra.",
+      "sk": "Uvidíme sa zajtra.",
+      "czph": "phrung ný džéó kan na"
+    },
+    {
+      "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
+      "cz": "Kudy se jde na toaletu?",
+      "sk": "Kadiaľ sa ide na toaletu?",
+      "czph": "hóng nam jú tháng naj kha"
+    },
+    {
+      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
+      "cz": "Je tady blízko restaurace?",
+      "sk": "Je tu blízko reštaurácia?",
+      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+    },
+    {
+      "th": "แมว ตัว นี้ น่ารัก มาก",
+      "cz": "Tato kočka je velmi roztomilá.",
+      "sk": "Táto mačka je veľmi roztomilá.",
+      "czph": "maéu túa ný ná rak mák"
+    },
+    {
+      "th": "รถไฟ จะ ออก กี่ โมง",
+      "cz": "V kolik hodin odjíždí vlak?",
+      "sk": "O koľkej odchádza vlak?",
+      "czph": "rot faj dža aok kí móng"
+    },
+    {
+      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
+      "cz": "Nerozumím thajsky.",
+      "sk": "Nerozumiem po thajsky.",
+      "czph": "čan maj khao džaj phá sá thaj kha"
+    },
+    {
+      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
+      "cz": "Tohle jídlo je trochu moc pálivé.",
+      "sk": "Toto jedlo je trochu príliš pikantné.",
+      "czph": "á hán džán ný phet paj nój"
+    }
+  ]
+}

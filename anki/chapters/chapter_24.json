@@ -1,0 +1,215 @@
+{
+  "chapter_id": 24,
+  "title_cz": "Reštaurácia I",
+  "title_sk": "Reštaurácia I",
+  "title_th": "Reštaurácia I",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ภายในภัตตาคาร",
+      "cz": "v restauraci",
+      "sk": "v reštaurácii",
+      "czph": "paj naj phat thákhán"
+    },
+    {
+      "th": "รายการอาหาร",
+      "cz": "jídelní lístek",
+      "sk": "jídelní lístek",
+      "czph": "rájkán áhán"
+    },
+    {
+      "th": "เมนู",
+      "cz": "menu",
+      "sk": "jedálny lístok",
+      "czph": "ménú"
+    },
+    {
+      "th": "พนักงานเสิร์ฟชาย",
+      "cz": "číšník",
+      "sk": "číšnik",
+      "czph": "phanak ngán sép čáj"
+    },
+    {
+      "th": "พนักงานเสิร์ฟหญง",
+      "cz": "číšnice",
+      "sk": "číšnica",
+      "czph": "phanak ngán sép jing"
+    },
+    {
+      "th": "ผ้ากันเป฿๊อน",
+      "cz": "zástěra",
+      "sk": "zástera",
+      "czph": "phá kan phúan"
+    },
+    {
+      "th": "โต๊ะ",
+      "cz": "stůl",
+      "sk": "stôl",
+      "czph": "to"
+    },
+    {
+      "th": "เก้าอี้",
+      "cz": "židle",
+      "sk": "židle",
+      "czph": "kau í"
+    },
+    {
+      "th": "ผ้าเช็ดปาก",
+      "cz": "ubrousek",
+      "sk": "ubrus",
+      "czph": "phá čet pák"
+    },
+    {
+      "th": "ผ้าเช็ดมือ",
+      "cz": "vlhká utěrka",
+      "sk": "vlhká utierka",
+      "czph": "phá čet mú"
+    },
+    {
+      "th": "ช้อน",
+      "cz": "lžíce",
+      "sk": "lyžica",
+      "czph": "čón"
+    },
+    {
+      "th": "ส้อม",
+      "cz": "vidlička",
+      "sk": "vidlička",
+      "czph": "sóm"
+    },
+    {
+      "th": "มีด",
+      "cz": "nůž",
+      "sk": "nôž",
+      "czph": "mít"
+    },
+    {
+      "th": "ขนมปัง",
+      "cz": "chléb",
+      "sk": "chléb",
+      "czph": "khanom pang"
+    },
+    {
+      "th": "ถ้งย",
+      "cz": "šálek",
+      "sk": "šálik",
+      "czph": "thuaj"
+    },
+    {
+      "th": "จาน",
+      "cz": "talíř",
+      "sk": "tanier",
+      "czph": "džán"
+    },
+    {
+      "th": "ที่เขี่ยบุหรี่",
+      "cz": "popelník",
+      "sk": "popelník",
+      "czph": "thý khyja burý"
+    },
+    {
+      "th": "ไม้ขีดไฟ",
+      "cz": "zápalky",
+      "sk": "zapaľky",
+      "czph": "máj kchýt faj"
+    },
+    {
+      "th": "ไฟแช็ค",
+      "cz": "zapalovač",
+      "sk": "zapaľovač",
+      "czph": "fajčék"
+    },
+    {
+      "th": "บุหรี่",
+      "cz": "cigarety",
+      "sk": "cigarety",
+      "czph": "burý"
+    },
+    {
+      "th": "ขวดเกลือ",
+      "cz": "slánka",
+      "sk": "soľnička",
+      "czph": "khúat klúa"
+    },
+    {
+      "th": "ขวดพริกไทย",
+      "cz": "pepřenka",
+      "sk": "čiernička",
+      "czph": "khúat phryk thaj"
+    },
+    {
+      "th": "ไวน์",
+      "cz": "víno",
+      "sk": "víno",
+      "czph": "váj"
+    },
+    {
+      "th": "แก้งไวน์",
+      "cz": "sklenička na víno",
+      "sk": "sklenenka na víno",
+      "czph": "kéu váj"
+    },
+    {
+      "th": "ที่เปูดไวน์",
+      "cz": "vývrtka",
+      "sk": "otvárač",
+      "czph": "thý pét váj"
+    },
+    {
+      "th": "วิสกื้",
+      "cz": "whisky",
+      "sk": "whisky",
+      "czph": "vitsaký"
+    },
+    {
+      "th": "แขก",
+      "cz": "host",
+      "sk": "hosť",
+      "czph": "khék"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "พรุ่งนี้ เจอ กัน นะ",
+      "cz": "Uvidíme se zítra.",
+      "sk": "Uvidíme sa zajtra.",
+      "czph": "phrung ný džéó kan na"
+    },
+    {
+      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
+      "cz": "Prosím, jednu horkou kávu.",
+      "sk": "Prosím, jednu horúcu kávu.",
+      "czph": "khó ká fé rón nung kaéu khrap"
+    },
+    {
+      "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
+      "cz": "Můžete mi prosím otevřít dveře?",
+      "sk": "Môžete mi prosím otvoriť dvere?",
+      "czph": "čuaj pöt pona tú haj nój khrap"
+    },
+    {
+      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
+      "cz": "Rád jím thajské jídlo.",
+      "sk": "Rád jem thajské jedlo.",
+      "czph": "čan čóp kin á hán thaj khrap"
+    },
+    {
+      "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
+      "cz": "Máte rádi čaj nebo kávu?",
+      "sk": "Máte radi čaj alebo kávu?",
+      "czph": "khun čóp dúm čá rú ká fé"
+    },
+    {
+      "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
+      "cz": "Včera jsme šli do kina.",
+      "sk": "Včera sme išli do kina.",
+      "czph": "phuak rao paj dú nang múa ván ný"
+    },
+    {
+      "th": "ฉัน รู้สึก ไม่ สบาย",
+      "cz": "Necítím se dobře.",
+      "sk": "Necítim sa dobre.",
+      "czph": "čan rú suk maj sabáj"
+    }
+  ]
+}

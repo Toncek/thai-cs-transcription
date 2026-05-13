@@ -1,0 +1,185 @@
+{
+  "chapter_id": 78,
+  "title_cz": "Náboženstvo",
+  "title_sk": "Náboženstvo",
+  "title_th": "Náboženstvo",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ลูกประคํา",
+      "cz": "růženec",
+      "sk": "růženec",
+      "czph": "lúk prakham"
+    },
+    {
+      "th": "จีวร",
+      "cz": "roucho mnišské",
+      "sk": "roucho mnišské",
+      "czph": "džívón"
+    },
+    {
+      "th": "พระไตรปูฎก",
+      "cz": "písmo svaté (buddh.)",
+      "sk": "svaté písmo (buddh.)",
+      "czph": "phra trajpidok"
+    },
+    {
+      "th": "เจดีย์",
+      "cz": "pagoda",
+      "sk": "pagoda",
+      "czph": "džédý"
+    },
+    {
+      "th": "ตู้รับบริจาค",
+      "cz": "skřínka na dary",
+      "sk": "skrinka na dary",
+      "czph": "tú rap borydžák"
+    },
+    {
+      "th": "เซียมซ ี",
+      "cz": "psaná věštba",
+      "sk": "písaná veštba",
+      "czph": "siam sí"
+    },
+    {
+      "th": "พุทธศาสนิกชน",
+      "cz": "buddhista",
+      "sk": "buddhista",
+      "czph": "phut tha sátsanykakhon"
+    },
+    {
+      "th": "ศาสนาชินโต",
+      "cz": "šintoismus",
+      "sk": "šintoizmus",
+      "czph": "sátsaná čintó"
+    },
+    {
+      "th": "ศาลเจ้า",
+      "cz": "svatyně, oltář",
+      "sk": "svätyňa, oltár",
+      "czph": "sán džáu"
+    },
+    {
+      "th": "พระ (ชินโต)",
+      "cz": "kněz (šintoistický)",
+      "sk": "kňaz (šintoistický)",
+      "czph": "phra (čintó)"
+    },
+    {
+      "th": "สักการะ",
+      "cz": "modlit se ve svatyni",
+      "sk": "modliť sa vo svätyni",
+      "czph": "sak kára"
+    },
+    {
+      "th": "แท่นบูชา",
+      "cz": "oltář (domácí)",
+      "sk": "oltář (domácí)",
+      "czph": "thén búčá"
+    },
+    {
+      "th": "ประตูโทริอิ",
+      "cz": "vchod do tory",
+      "sk": "vchod do torii",
+      "czph": "pratú thorý"
+    },
+    {
+      "th": "ศาสนาครสิ ต ์",
+      "cz": "křesťanství",
+      "sk": "kresťanstvo",
+      "czph": "sátsaná kchrys"
+    },
+    {
+      "th": "โบสถ์",
+      "cz": "kostel, chrám",
+      "sk": "kostol, chrám",
+      "czph": "bót"
+    },
+    {
+      "th": "ไม้กางเขน",
+      "cz": "kříž (nábož.)",
+      "sk": "kříž (nábož.)",
+      "czph": "máj káng khén"
+    },
+    {
+      "th": "บาทหลวง",
+      "cz": "páter, pastor",
+      "sk": "páter, pastor",
+      "czph": "bát luang"
+    },
+    {
+      "th": "พระคัมภีเก่า",
+      "cz": "Starý zákon (nábož.)",
+      "sk": "Starý zákon (nábož.)",
+      "czph": "phra khamphý káu"
+    },
+    {
+      "th": "พระคัมภใหม ่",
+      "cz": "Nový zákon (nábož.)",
+      "sk": "Nový zákon (nábož.)",
+      "czph": "phra khamphý maj"
+    },
+    {
+      "th": "ศาสนาอสิ ลาม",
+      "cz": "islám",
+      "sk": "islám",
+      "czph": "sátsaná itsalám"
+    },
+    {
+      "th": "คัมภีร์กุรอ่าน",
+      "cz": "Korán",
+      "sk": "Korán",
+      "czph": "khamphý itsalám"
+    },
+    {
+      "th": "มัสยิด",
+      "cz": "mešita",
+      "sk": "mešita",
+      "czph": "matsajit"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
+      "cz": "Můžete to prosím zopakovat?",
+      "sk": "Môžete to prosím zopakovať?",
+      "czph": "čuaj phút ík khrang daj maj khrap"
+    },
+    {
+      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
+      "cz": "Tohle jídlo je trochu moc pálivé.",
+      "sk": "Toto jedlo je trochu príliš pikantné.",
+      "czph": "á hán džán ný phet paj nój"
+    },
+    {
+      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
+      "cz": "Rád jím thajské jídlo.",
+      "sk": "Rád jem thajské jedlo.",
+      "czph": "čan čóp kin á hán thaj khrap"
+    },
+    {
+      "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
+      "cz": "On se učí anglicky.",
+      "sk": "On sa učí po anglicky.",
+      "czph": "khau kam lang rýjan phá sá ang karidt"
+    },
+    {
+      "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
+      "cz": "Můžete mi prosím otevřít dveře?",
+      "sk": "Môžete mi prosím otvoriť dvere?",
+      "czph": "čuaj pöt pona tú haj nój khrap"
+    },
+    {
+      "th": "ไป เที่ยว ทะเล กัน เถอะ",
+      "cz": "Pojďme k moři.",
+      "sk": "Poďme k moru.",
+      "czph": "paj thiau thalé kan théóa"
+    },
+    {
+      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
+      "cz": "Prosím, jednu horkou kávu.",
+      "sk": "Prosím, jednu horúcu kávu.",
+      "czph": "khó ká fé rón nung kaéu khrap"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "chapter_id": 26,
+  "title_cz": "Reštaurácia III",
+  "title_sk": "Reštaurácia III",
+  "title_th": "Reštaurácia III",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "สปาเกตตี้",
+      "cz": "špagety",
+      "sk": "špagety",
+      "czph": "sapáket tý"
+    },
+    {
+      "th": "สตูเนึ้อ",
+      "cz": "biftek dušený",
+      "sk": "biftek dusený",
+      "czph": "satú núa"
+    },
+    {
+      "th": "ไข่เจียว",
+      "cz": "omeleta",
+      "sk": "omeleta",
+      "czph": "khaj džijao"
+    },
+    {
+      "th": "สลัด",
+      "cz": "salát",
+      "sk": "šalát",
+      "czph": "salat"
+    },
+    {
+      "th": "ข้าวแกงกะหรี่",
+      "cz": "rýže s duš.mas. na kari (Jap)",
+      "sk": "ryža s duš. mäsom na kari (Jap)",
+      "czph": "kháo kéng karý"
+    },
+    {
+      "th": "หอยนางรนชุบแปงทอด",
+      "cz": "smažené ústřice",
+      "sk": "smažené ústřice",
+      "czph": "hój náng rom čup péng thót"
+    },
+    {
+      "th": "ไก่ทอด",
+      "cz": "smažené kuře",
+      "sk": "vyprážané kura",
+      "czph": "kaj thót"
+    },
+    {
+      "th": "ร้านกาแพ",
+      "cz": "kavárna",
+      "sk": "kaviareň",
+      "czph": "rán káfé"
+    },
+    {
+      "th": "เบียร์การ์เดน",
+      "cz": "pivní zahrada",
+      "sk": "pivná záhrada",
+      "czph": "bija káden"
+    },
+    {
+      "th": "สวนอาหาร",
+      "cz": "zahradní restaurace",
+      "sk": "záhradná reštaurácia",
+      "czph": "suan áhán"
+    },
+    {
+      "th": "โรงอาหาร",
+      "cz": "jídelna",
+      "sk": "jedáleň",
+      "czph": "róng áhán"
+    },
+    {
+      "th": "อาหารเช้า",
+      "cz": "snídaně",
+      "sk": "raňajky",
+      "czph": "áhán čáo"
+    },
+    {
+      "th": "อาหารกลางวัน",
+      "cz": "oběd",
+      "sk": "obed",
+      "czph": "áhán kláng van"
+    },
+    {
+      "th": "อาหารว่าง",
+      "cz": "přesnídávka",
+      "sk": "preobedová desiata",
+      "czph": "áhán váng"
+    },
+    {
+      "th": "อาหารเย็น",
+      "cz": "večeře",
+      "sk": "večera",
+      "czph": "áhán jen"
+    },
+    {
+      "th": "อาหารแช่แข็ง",
+      "cz": "jídlo mražené",
+      "sk": "jídlo mražené",
+      "czph": "áhán čí kheng"
+    },
+    {
+      "th": "อาหารกระปอ ง",
+      "cz": "jídlo konzervované",
+      "sk": "konzervované jedlo",
+      "czph": "áhán krapong"
+    },
+    {
+      "th": "อาหารแห้ง",
+      "cz": "jídlo sušené",
+      "sk": "sušené jedlo",
+      "czph": "áhán héng"
+    },
+    {
+      "th": "อาหารญี่ปุ็น",
+      "cz": "jídlo japonské",
+      "sk": "japonské jedlo",
+      "czph": "áhán jípun"
+    },
+    {
+      "th": "อาหารจีน",
+      "cz": "jídlo čínské",
+      "sk": "čínske jedlo",
+      "czph": "áhán džín"
+    },
+    {
+      "th": "อาหารฝรั่ง",
+      "cz": "jídlo evropské",
+      "sk": "európske jedlo",
+      "czph": "áhán faranf"
+    },
+    {
+      "th": "อาหารมังสวิรัติ",
+      "cz": "jídlo vegetariánské",
+      "sk": "jídlo vegetariánské",
+      "czph": "áhán mangsavírát"
+    },
+    {
+      "th": "โปรตีน",
+      "cz": "bílkovina",
+      "sk": "bielkovina",
+      "czph": "prótýn"
+    },
+    {
+      "th": "ไขมัน",
+      "cz": "tuk",
+      "sk": "tuk",
+      "czph": "khaj man"
+    },
+    {
+      "th": "แปง",
+      "cz": "škrob",
+      "sk": "škrob",
+      "czph": "péng"
+    },
+    {
+      "th": "ไวตามิน",
+      "cz": "vitamín",
+      "sk": "vitamín",
+      "czph": "vajtámin"
+    },
+    {
+      "th": "แคลเซี่ยม",
+      "cz": "vápník",
+      "sk": "vápnik",
+      "czph": "khélsíjam"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ไป เที่ยว ทะเล กัน เถอะ",
+      "cz": "Pojďme k moři.",
+      "sk": "Poďme k moru.",
+      "czph": "paj thiau thalé kan théóa"
+    },
+    {
+      "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
+      "cz": "Můžete mi prosím otevřít dveře?",
+      "sk": "Môžete mi prosím otvoriť dvere?",
+      "czph": "čuaj pöt pona tú haj nój khrap"
+    },
+    {
+      "th": "บ้าน ของ เขา ใหญ่ มาก",
+      "cz": "Jeho dům je velmi velký.",
+      "sk": "Jeho dom je veľmi veľký.",
+      "czph": "bán khóng khau jaj mák"
+    },
+    {
+      "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
+      "cz": "Můžete to prosím zopakovat?",
+      "sk": "Môžete to prosím zopakovať?",
+      "czph": "čuaj phút ík khrang daj maj khrap"
+    },
+    {
+      "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
+      "cz": "Máte rádi čaj nebo kávu?",
+      "sk": "Máte radi čaj alebo kávu?",
+      "czph": "khun čóp dúm čá rú ká fé"
+    },
+    {
+      "th": "คุณ ชื่อ อะไร คะ",
+      "cz": "Jak se jmenujete?",
+      "sk": "Ako sa voláte?",
+      "czph": "khun čü a raj kha"
+    },
+    {
+      "th": "อากาศ หนาว มาก วัน นี้",
+      "cz": "Dnes je velmi chladno.",
+      "sk": "Dnes je veľmi chladno.",
+      "czph": "ákát náu mák van ný"
+    }
+  ]
+}

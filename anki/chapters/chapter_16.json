@@ -1,191 +1,173 @@
 {
   "chapter_id": 16,
-  "title_cz": "Město a místa",
-  "title_sk": "Mesto a miesta",
-  "title_th": "เมืองและสถานที่",
-  "level": "mírně pokročilý",
+  "title_cz": "Základné prídavné mená II",
+  "title_sk": "Základné prídavné mená II",
+  "title_th": "Základné prídavné mená II",
+  "level": "začátečník",
   "words": [
     {
-      "th": "เมือง",
-      "cz": "město",
-      "sk": "mesto",
-      "czph": "múang"
+      "th": "มืด",
+      "cz": "tmavý",
+      "sk": "tmavý",
+      "czph": "mút"
     },
     {
-      "th": "สถานที่",
-      "cz": "místo",
-      "sk": "miesto",
-      "czph": "sathán thí"
-    },
-    {
-      "th": "โรงเรียน",
-      "cz": "škola",
-      "sk": "škola",
-      "czph": "róng rýjan"
-    },
-    {
-      "th": "มหาวิทยาลัย",
-      "cz": "univerzita",
-      "sk": "univerzita",
-      "czph": "mahá vit thajálaj"
-    },
-    {
-      "th": "โรงพยาบาล",
-      "cz": "nemocnice",
-      "sk": "nemocnica",
-      "czph": "róng pha já bán"
-    },
-    {
-      "th": "วัด",
-      "cz": "chrám",
-      "sk": "chrám",
-      "czph": "vat"
-    },
-    {
-      "th": "ธนาคาร",
-      "cz": "banka",
-      "sk": "banka",
-      "czph": "thanákhán"
-    },
-    {
-      "th": "ที่ทำการไปรษณีย์",
-      "cz": "pošta",
-      "sk": "pošta",
-      "czph": "thí tham kán pajn saný"
-    },
-    {
-      "th": "สวนสาธารณะ",
-      "cz": "park",
-      "sk": "park",
-      "czph": "suan sá thán na"
-    },
-    {
-      "th": "โรงแรม",
-      "cz": "hotel",
-      "sk": "hotel",
-      "czph": "róng rém"
-    },
-    {
-      "th": "ห้างสรรพสินค้า",
-      "cz": "obchodní dům",
-      "sk": "obchodný dom",
-      "czph": "hángsapphasin khá"
-    },
-    {
-      "th": "ซุปเปอร์มาร์เก็ต",
-      "cz": "supermarket",
-      "sk": "supermarket",
-      "czph": "sup péó má ket"
-    },
-    {
-      "th": "สถานีตำรวจ",
-      "cz": "policejní stanice",
-      "sk": "policajná stanica",
-      "czph": "sathá ný tam ruat"
-    },
-    {
-      "th": "ป้ายรถเมล์",
-      "cz": "autobusová zastávka",
-      "sk": "autobusová zastávka",
-      "czph": "páj rot mé"
-    },
-    {
-      "th": "หมู่บ้าน",
-      "cz": "vesnice",
-      "sk": "dedina",
-      "czph": "mú bán"
-    },
-    {
-      "th": "อยู่",
-      "cz": "nacházet se, být",
-      "sk": "nachádzať sa, byť",
-      "czph": "jú"
-    },
-    {
-      "th": "ที่",
-      "cz": "v, na (předložka)",
-      "sk": "v, na (predložka)",
-      "czph": "thí"
-    },
-    {
-      "th": "ตรงข้าม",
-      "cz": "naproti",
-      "sk": "naproti",
-      "czph": "trong khám"
-    },
-    {
-      "th": "ข้างๆ",
-      "cz": "vedle",
-      "sk": "vedľa",
-      "czph": "kháng kháng"
+      "th": "ไกล",
+      "cz": "daleko",
+      "sk": "ďalej",
+      "czph": "klaj"
     },
     {
       "th": "ใกล้",
       "cz": "blízko",
       "sk": "blízko",
       "czph": "klaj (vyslov klesající tón)"
+    },
+    {
+      "th": "น่าสนใจ",
+      "cz": "zajímavý",
+      "sk": "zaujímavý",
+      "czph": "ná sondžaj"
+    },
+    {
+      "th": "น่าเบื่อ",
+      "cz": "nudný",
+      "sk": "nudný",
+      "czph": "ná búa"
+    },
+    {
+      "th": "แข็ง",
+      "cz": "tvrdý",
+      "sk": "tvrdý",
+      "czph": "khéng"
+    },
+    {
+      "th": "นิ่ม",
+      "cz": "měkký",
+      "sk": "mäkký",
+      "czph": "nym"
+    },
+    {
+      "th": "ดี",
+      "cz": "dobrý",
+      "sk": "dobrý",
+      "czph": "dý"
+    },
+    {
+      "th": "ไม่ดี",
+      "cz": "špatný",
+      "sk": "zlý",
+      "czph": "maj dý"
+    },
+    {
+      "th": "เลว",
+      "cz": "špatný",
+      "sk": "zlý",
+      "czph": "léu"
+    },
+    {
+      "th": "ร้าย",
+      "cz": "zlý",
+      "sk": "zlý",
+      "czph": "ráj"
+    },
+    {
+      "th": "แคบ",
+      "cz": "úzký",
+      "sk": "úzký",
+      "czph": "khép"
+    },
+    {
+      "th": "กว้าง",
+      "cz": "široký",
+      "sk": "široký",
+      "czph": "kváng"
+    },
+    {
+      "th": "อ้วน",
+      "cz": "tlustý",
+      "sk": "tučný",
+      "czph": "uan"
+    },
+    {
+      "th": "ผอม",
+      "cz": "hubený",
+      "sk": "štíhly",
+      "czph": "phóm"
+    },
+    {
+      "th": "หนัก",
+      "cz": "těžký (váhou)",
+      "sk": "ťažký (váhou)",
+      "czph": "nak"
+    },
+    {
+      "th": "เบา",
+      "cz": "lehký (váhou)",
+      "sk": "ľahký (váhou)",
+      "czph": "bao"
+    },
+    {
+      "th": "สนุก",
+      "cz": "zábavný, příjemný",
+      "sk": "zábavný, příjemný",
+      "czph": "sanuk"
+    },
+    {
+      "th": "หลวม",
+      "cz": "volný",
+      "sk": "voľný",
+      "czph": "luam"
+    },
+    {
+      "th": "คับ",
+      "cz": "těsný",
+      "sk": "tesný",
+      "czph": "khap"
     }
   ],
   "sentences": [
     {
-      "th": "โรงเรียนอยู่ไหน",
-      "cz": "Kde je škola?",
-      "sk": "Kde je škola?",
-      "czph": "róng rýjan jú naj"
+      "th": "ฉัน รู้สึก ไม่ สบาย",
+      "cz": "Necítím se dobře.",
+      "sk": "Necítim sa dobre.",
+      "czph": "čan rú suk maj sabáj"
     },
     {
-      "th": "วัดอยู่ใกล้ธนาคาร",
-      "cz": "Chrám je blízko banky.",
-      "sk": "Chrám je blízko banky.",
-      "czph": "vat jú klaj (vyslov klesající tón) thanákhán"
+      "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
+      "cz": "Kudy se jde na toaletu?",
+      "sk": "Kadiaľ sa ide na toaletu?",
+      "czph": "hóng nam jú tháng naj kha"
     },
     {
-      "th": "ผมไปมหาวิทยาลัย",
-      "cz": "Jdu na univerzitu.",
-      "sk": "Idem na univerzitu.",
-      "czph": "phom paj mahá vit thajálaj"
+      "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
+      "cz": "Kolik stojí tahle košile?",
+      "sk": "Koľko stojí táto košeľa?",
+      "czph": "súa túa ný rá khá thao raj kha"
     },
     {
-      "th": "ห้างสรรพสินค้าใหญ่มาก",
-      "cz": "Obchodní dům je velmi velký.",
-      "sk": "Obchodný dom je veľmi veľký.",
-      "czph": "hángsapphasin khá jaj mák"
+      "th": "เขา ทำงาน ที่ โรงพยาบาล",
+      "cz": "On pracuje v nemocnici.",
+      "sk": "On pracuje v nemocnici.",
+      "czph": "khau tham gán thí róng pha já bán"
     },
     {
-      "th": "ป้ายรถเมล์อยู่ตรงข้าม",
-      "cz": "Autobusová zastávka je naproti.",
-      "sk": "Autobusová zastávka je naproti.",
-      "czph": "páj rot mé jú trong khám"
+      "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
+      "cz": "On se učí anglicky.",
+      "sk": "On sa učí po anglicky.",
+      "czph": "khau kam lang rýjan phá sá ang karidt"
     },
     {
-      "th": "เขาพักที่โรงแรม",
-      "cz": "On bydlí v hotelu.",
-      "sk": "On býva v hoteli.",
-      "czph": "khau phak thí róng rém"
+      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
+      "cz": "Tohle jídlo je trochu moc pálivé.",
+      "sk": "Toto jedlo je trochu príliš pikantné.",
+      "czph": "á hán džán ný phet paj nój"
     },
     {
-      "th": "สวนสาธารณะสวย",
-      "cz": "Park je krásný.",
-      "sk": "Park je krásny.",
-      "czph": "suan sá thán na suaj"
-    },
-    {
-      "th": "ไปสถานีตำรวจ",
-      "cz": "Jít na policejní stanici.",
-      "sk": "Ísť na policajnú stanicu.",
-      "czph": "paj sathá ný tam ruat"
-    },
-    {
-      "th": "ที่ทำการไปรษณีย์อยู่ข้างๆ",
-      "cz": "Pošta je vedle.",
-      "sk": "Pošta je vedľa.",
-      "czph": "thí tham kán pajn saný jú kháng kháng"
-    },
-    {
-      "th": "ซื้อของที่ซุปเปอร์มาร์เก็ต",
-      "cz": "Nakupovat v supermarketu.",
-      "sk": "Nakupovať v supermarkete.",
-      "czph": "sú khóng thí sup péó má ket"
+      "th": "พรุ่งนี้ เจอ กัน นะ",
+      "cz": "Uvidíme se zítra.",
+      "sk": "Uvidíme sa zajtra.",
+      "czph": "phrung ný džéó kan na"
     }
   ]
 }

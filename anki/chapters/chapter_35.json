@@ -1,0 +1,245 @@
+{
+  "chapter_id": 35,
+  "title_cz": "Auto – interiér",
+  "title_sk": "Auto – interiér",
+  "title_th": "Auto – interiér",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "รถยนต์",
+      "cz": "auto",
+      "sk": "auto",
+      "czph": "rot jon"
+    },
+    {
+      "th": "ที่นั่งคนขับ",
+      "cz": "sedadlo řidiče",
+      "sk": "sedadlo vodiča",
+      "czph": "thý nang khon khap"
+    },
+    {
+      "th": "ที่นั่งด้านหน้า",
+      "cz": "sedadlo přední",
+      "sk": "sedadlo přední",
+      "czph": "thý nang dán ná"
+    },
+    {
+      "th": "เข็มขัดนิรภัย",
+      "cz": "pás bezpečnostní",
+      "sk": "bezpečnostný pás",
+      "czph": "khem khat nyraphaj"
+    },
+    {
+      "th": "พวงมาลัย",
+      "cz": "volant",
+      "sk": "volant",
+      "czph": "phuang málaj"
+    },
+    {
+      "th": "แตร",
+      "cz": "houkačka",
+      "sk": "klakson",
+      "czph": "tré"
+    },
+    {
+      "th": "กระจกข้าง",
+      "cz": "zrcátko zpětné vnější",
+      "sk": "vonkajšie spätné zrkadlo",
+      "czph": "kradžok kháng"
+    },
+    {
+      "th": "ที่ปูดประตู",
+      "cz": "klika u dveří auta",
+      "sk": "rukojeť dverí auta",
+      "czph": "thý pét pratú"
+    },
+    {
+      "th": "ที่ไขกระจก",
+      "cz": "klička okna",
+      "sk": "klička okna",
+      "czph": "thý khaj kradžok"
+    },
+    {
+      "th": "ที่ล็อคประตู",
+      "cz": "zámek dveří auta",
+      "sk": "zámok dverí auta",
+      "czph": "thý lok pratú"
+    },
+    {
+      "th": "ที่วางแขน",
+      "cz": "opěrka ruky",
+      "sk": "opierka ruky",
+      "czph": "thý váng khén"
+    },
+    {
+      "th": "ที่บังแดด",
+      "cz": "stínítko",
+      "sk": "kryt",
+      "czph": "thý bang dét"
+    },
+    {
+      "th": "ที่ปดั นํ้ฝน",
+      "cz": "stěrač",
+      "sk": "stierač",
+      "czph": "thý pat nám fon"
+    },
+    {
+      "th": "กระจกหน้า",
+      "cz": "sklo přední",
+      "sk": "predné sklo",
+      "czph": "kradžok ná"
+    },
+    {
+      "th": "คอนโซลหม้า",
+      "cz": "palubní deska",
+      "sk": "palubní deska",
+      "czph": "khónsól ná"
+    },
+    {
+      "th": "กระจกมองหลัง",
+      "cz": "zrcátko zpětné vnitřní",
+      "sk": "vnútorné spätné zrkadlo",
+      "czph": "kradžok móng lang"
+    },
+    {
+      "th": "เข็มวัดความเร็ว",
+      "cz": "rychloměr, tachometr",
+      "sk": "rýchlomer, tachometer",
+      "czph": "khem vát khvám reu"
+    },
+    {
+      "th": "เข็มวัดระดับนํ้ามัน",
+      "cz": "palivoměr",
+      "sk": "palivomer",
+      "czph": "khem vát radap nám man"
+    },
+    {
+      "th": "เข็มวัดรอบเครื่องยนต์",
+      "cz": "otáčkoměr",
+      "sk": "otáčkomer",
+      "czph": "khem vát róp khrúang jon"
+    },
+    {
+      "th": "ที่ปูดเปูดไฟเลี้ยว",
+      "cz": "přepínač směr. světel",
+      "sk": "prepínač smer. svetiel",
+      "czph": "thý pit pét faj lijau"
+    },
+    {
+      "th": "ช่องกุญแจสตาร์ทรถ",
+      "cz": "spínací skříňka zapal.",
+      "sk": "spínací skříňka zapal.",
+      "czph": "čóng kundžaé satát rot"
+    },
+    {
+      "th": "กุญแจรถ",
+      "cz": "klíček zapalování",
+      "sk": "kľúčka zapálenia",
+      "czph": "kundžaé rot"
+    },
+    {
+      "th": "ช่องเก็บของหน้ารถ",
+      "cz": "odkládací schránka",
+      "sk": "úložná schránka",
+      "czph": "čóng kep khóng ná rot"
+    },
+    {
+      "th": "สวิตช์พัดลมแอร์",
+      "cz": "přepínač klimatizace",
+      "sk": "prepínač klimatizácie",
+      "czph": "savit phatlom é"
+    },
+    {
+      "th": "เครื่องเสียงรถยนต์",
+      "cz": "autorádio (přehrávač)",
+      "sk": "autorizmus (prehrávač)",
+      "czph": "khrúang síjang rot jon"
+    },
+    {
+      "th": "คลัทช์",
+      "cz": "spojka",
+      "sk": "spojka",
+      "czph": "khlat"
+    },
+    {
+      "th": "เบรก",
+      "cz": "brzda",
+      "sk": "brzda",
+      "czph": "brék"
+    },
+    {
+      "th": "คันเร่ง",
+      "cz": "akcelerátor, „plyn“",
+      "sk": "akcelerátor, „plyn“",
+      "czph": "khan reng"
+    },
+    {
+      "th": "เบรกมือ",
+      "cz": "brzda ruční",
+      "sk": "ručná brzda",
+      "czph": "brék mú"
+    },
+    {
+      "th": "คันเกียร์อัตโนมัต",
+      "cz": "řadící páka automat.",
+      "sk": "radičová páka automat.",
+      "czph": "khan kyja atanómat"
+    },
+    {
+      "th": "ที่เปลี่ยนเกียร์",
+      "cz": "řadící páka předlohy",
+      "sk": "radičová páka predlohy",
+      "czph": "thý plijan kyja"
+    },
+    {
+      "th": "หัวเกียร์",
+      "cz": "hlava řadicí páky",
+      "sk": "hlava řadicí páky",
+      "czph": "húa kyja"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "วัน นี้ อากาศ ดี มาก",
+      "cz": "Dnes je velmi hezké počasí.",
+      "sk": "Dnes je veľmi pekné počasie.",
+      "czph": "van ný ákát dý mák"
+    },
+    {
+      "th": "ไป เที่ยว ทะเล กัน เถอะ",
+      "cz": "Pojďme k moři.",
+      "sk": "Poďme k moru.",
+      "czph": "paj thiau thalé kan théóa"
+    },
+    {
+      "th": "เขา ทำงาน ที่ โรงพยาบาล",
+      "cz": "On pracuje v nemocnici.",
+      "sk": "On pracuje v nemocnici.",
+      "czph": "khau tham gán thí róng pha já bán"
+    },
+    {
+      "th": "หนังสือ เล่ม นี้ สนุก มาก",
+      "cz": "Tato kniha je velmi zábavná.",
+      "sk": "Táto kniha je veľmi zábavná.",
+      "czph": "nangsú lém ný sanuk mák"
+    },
+    {
+      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
+      "cz": "Nerozumím thajsky.",
+      "sk": "Nerozumiem po thajsky.",
+      "czph": "čan maj khao džaj phá sá thaj kha"
+    },
+    {
+      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
+      "cz": "Tohle jídlo je trochu moc pálivé.",
+      "sk": "Toto jedlo je trochu príliš pikantné.",
+      "czph": "á hán džán ný phet paj nój"
+    },
+    {
+      "th": "คุณ จะ ไป ไหน ครับ",
+      "cz": "Kam jdete?",
+      "sk": "Kam idete?",
+      "czph": "khun dža paj naj khrap"
+    }
+  ]
+}

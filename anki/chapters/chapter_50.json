@@ -1,0 +1,190 @@
+{
+  "chapter_id": 50,
+  "title_cz": "PRAX 5 – U lekára",
+  "title_sk": "PRAX 5 – U lekára",
+  "title_th": "PRAX 5 – U lekára",
+  "level": "začátečník",
+  "words": [],
+  "sentences": [
+    {
+      "th": "สบาย ดี ไหม คะ",
+      "cz": "Jak se máte?",
+      "sk": "Ako sa máte?",
+      "czph": "sabáj dý maj kha"
+    },
+    {
+      "th": "ขอโทษ ครับ",
+      "cz": "Promiňte.",
+      "sk": "Prepáčte.",
+      "czph": "khó thót khrap"
+    },
+    {
+      "th": "ขอ ให้ เดินทาง ปลอดภัย นะ",
+      "cz": "Šťastnou cestu.",
+      "sk": "Šťastnú cestu.",
+      "czph": "khó haj dön tháng plót phaj na"
+    },
+    {
+      "th": "พูด ช้า ๆ หน่อย ได้ ไหม ครับ",
+      "cz": "Můžete mluvit pomaleji?",
+      "sk": "Môžete hovoriť pomalšie?",
+      "czph": "phút čá čá nój daj maj khrap"
+    },
+    {
+      "th": "เช็คบิล ด้วย ครับ",
+      "cz": "Účet, prosím.",
+      "sk": "Účet, prosím.",
+      "czph": "čék bin dúaj khrap"
+    },
+    {
+      "th": "คุณ มา จาก ไหน ครับ",
+      "cz": "Odkud jste?",
+      "sk": "Odkiaľ ste?",
+      "czph": "khun má džák naj khrap"
+    },
+    {
+      "th": "ห้องน้ำ อยู่ ที่ไหน ครับ",
+      "cz": "Kde je toaleta?",
+      "sk": "Kde je toaleta?",
+      "czph": "hóng nam jú thí naj khrap"
+    },
+    {
+      "th": "ฉัน ชอบ สี ฟ้า",
+      "cz": "Mám rád/a modrou barvu.",
+      "sk": "Mám rád/a modrú farbu.",
+      "czph": "čan čóp sí fá"
+    },
+    {
+      "th": "หิว ข้าว แล้ว",
+      "cz": "Mám hlad.",
+      "sk": "Mám hlad.",
+      "czph": "hiu kháu léu"
+    },
+    {
+      "th": "ราคา เท่าไหร่ คะ",
+      "cz": "Kolik to stojí?",
+      "sk": "Koľko to stojí?",
+      "czph": "rá khá thao raj kha"
+    },
+    {
+      "th": "ขอ ให้ เดินทาง ปลอดภัย นะ",
+      "cz": "Šťastnou cestu.",
+      "sk": "Šťastnú cestu.",
+      "czph": "khó haj dön tháng plót phaj na"
+    },
+    {
+      "th": "ฉัน ไม่ เข้าใจ ค่ะ",
+      "cz": "Nerozumím.",
+      "sk": "Nerozumiem.",
+      "czph": "čan maj khao džaj kha"
+    },
+    {
+      "th": "ไป โรงพยาบาล กัน",
+      "cz": "Pojďme do nemocnice.",
+      "sk": "Poďme do nemocnice.",
+      "czph": "paj róng pha já bán kan"
+    },
+    {
+      "th": "ขอ ให้ เดินทาง ปลอดภัย นะ",
+      "cz": "Šťastnou cestu.",
+      "sk": "Šťastnú cestu.",
+      "czph": "khó haj dön tháng plót phaj na"
+    },
+    {
+      "th": "ยินดี ที่ ได้ รู้จัก ครับ",
+      "cz": "Rád vás poznávám.",
+      "sk": "Rád vás spoznávam.",
+      "czph": "jin dý thí daj rú (džak) khrap"
+    },
+    {
+      "th": "ตอน นี้ กี่ โมง แล้ว คะ",
+      "cz": "Kolik je hodin?",
+      "sk": "Koľko je hodín?",
+      "czph": "tón ný kí móng léu kha"
+    },
+    {
+      "th": "วันนี้ เป็น วัน จันทร์",
+      "cz": "Dnes je pondělí.",
+      "sk": "Dnes je pondelok.",
+      "czph": "van ný pen van džan"
+    },
+    {
+      "th": "เขา อายุ ยี่สิบ ปี",
+      "cz": "Je mu dvacet let.",
+      "sk": "Má dvadsať rokov.",
+      "czph": "khau á ju jí sip pí"
+    },
+    {
+      "th": "เช็คบิล ด้วย ครับ",
+      "cz": "Účet, prosím.",
+      "sk": "Účet, prosím.",
+      "czph": "čék bin dúaj khrap"
+    },
+    {
+      "th": "ฉัน มา จาก สาธารณรัฐเช็ก",
+      "cz": "Jsem z České republiky.",
+      "sk": "Som z Českej republiky.",
+      "czph": "čan má džák sá thánna rat ček"
+    },
+    {
+      "th": "ไป เที่ยว กัน เถอะ",
+      "cz": "Pojďme na výlet.",
+      "sk": "Poďme na výlet.",
+      "czph": "paj thiau kan théóa"
+    },
+    {
+      "th": "สวัสดี ครับ",
+      "cz": "Dobrý den.",
+      "sk": "Dobrý deň.",
+      "czph": "savat dý khrap"
+    },
+    {
+      "th": "ฉัน รัก คุณ",
+      "cz": "Miluji tě.",
+      "sk": "Milujem ťa.",
+      "czph": "čan rak khun"
+    },
+    {
+      "th": "หิว ข้าว แล้ว",
+      "cz": "Mám hlad.",
+      "sk": "Mám hlad.",
+      "czph": "hiu kháu léu"
+    },
+    {
+      "th": "เจ็บ ตรง นี้ ครับ",
+      "cz": "Tady to bolí.",
+      "sk": "Tu to bolí.",
+      "czph": "džep trong ný khrap"
+    },
+    {
+      "th": "อากาศ ร้อน มาก",
+      "cz": "Je velmi horko.",
+      "sk": "Je veľmi teplo.",
+      "czph": "ákát rón mák"
+    },
+    {
+      "th": "วันนี้ เป็น วัน จันทร์",
+      "cz": "Dnes je pondělí.",
+      "sk": "Dnes je pondelok.",
+      "czph": "van ný pen van džan"
+    },
+    {
+      "th": "ตอน นี้ กี่ โมง แล้ว คะ",
+      "cz": "Kolik je hodin?",
+      "sk": "Koľko je hodín?",
+      "czph": "tón ný kí móng léu kha"
+    },
+    {
+      "th": "ฉัน มา จาก สาธารณรัฐเช็ก",
+      "cz": "Jsem z České republiky.",
+      "sk": "Som z Českej republiky.",
+      "czph": "čan má džák sá thánna rat ček"
+    },
+    {
+      "th": "อาหาร อร่อย มาก",
+      "cz": "Jídlo je velmi chutné.",
+      "sk": "Jedlo je veľmi chutné.",
+      "czph": "á hán arój mák"
+    }
+  ]
+}

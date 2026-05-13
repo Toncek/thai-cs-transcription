@@ -1,0 +1,275 @@
+{
+  "chapter_id": 69,
+  "title_cz": "Miery, váhy a obaly",
+  "title_sk": "Miery, váhy a obaly",
+  "title_th": "Miery, váhy a obaly",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "มิลลิกรัม",
+      "cz": "miligram",
+      "sk": "miligram",
+      "czph": "mit li kram"
+    },
+    {
+      "th": "กรัม",
+      "cz": "gram",
+      "sk": "gram",
+      "czph": "kram"
+    },
+    {
+      "th": "กิโล",
+      "cz": "kilogram",
+      "sk": "kilogram",
+      "czph": "kyló"
+    },
+    {
+      "th": "ตัน",
+      "cz": "tuna",
+      "sk": "tona",
+      "czph": "tan"
+    },
+    {
+      "th": "ชั่งมํ้าหนัก",
+      "cz": "vážit (na váze)",
+      "sk": "vážiť (na váhe)",
+      "czph": "čáng nám nak"
+    },
+    {
+      "th": "เครื่องชั่ง",
+      "cz": "váha (zařízení)",
+      "sk": "váha (zariadenie)",
+      "czph": "khrúang čang"
+    },
+    {
+      "th": "ปริมาตร",
+      "cz": "objem, obsah",
+      "sk": "objem, obsah",
+      "czph": "parymát"
+    },
+    {
+      "th": "มิลลิลิตร",
+      "cz": "mililitr",
+      "sk": "mililiter",
+      "czph": "mit li lit"
+    },
+    {
+      "th": "เซนติลิตร",
+      "cz": "centilitr",
+      "sk": "centiliter",
+      "czph": "sán ty lit"
+    },
+    {
+      "th": "ลิตร",
+      "cz": "litr",
+      "sk": "liter",
+      "czph": "lit"
+    },
+    {
+      "th": "ซีซ ี",
+      "cz": "centimetr kubický (zkr.)",
+      "sk": "centimetr kubický (zkr.)",
+      "czph": "sí sí"
+    },
+    {
+      "th": "คิว",
+      "cz": "metr kubický",
+      "sk": "meter kubický",
+      "czph": "khjú"
+    },
+    {
+      "th": "ความดัน",
+      "cz": "tlak",
+      "sk": "tlak",
+      "czph": "khvám dan"
+    },
+    {
+      "th": "มิลลิบาร์",
+      "cz": "milibar (jednotka tlaku)",
+      "sk": "milibar (jednotka tlaku)",
+      "czph": "mit li bá"
+    },
+    {
+      "th": "ภาชนะ",
+      "cz": "obaly",
+      "sk": "obaly",
+      "czph": "pháčana"
+    },
+    {
+      "th": "กล่องกระดาษ",
+      "cz": "krabice",
+      "sk": "krabice",
+      "czph": "klóng kradát"
+    },
+    {
+      "th": "ถุงกระดาษ",
+      "cz": "taška (papírová)",
+      "sk": "taška (papírová)",
+      "czph": "thung kradát"
+    },
+    {
+      "th": "ถุงพลาสติก",
+      "cz": "taška (plastiková)",
+      "sk": "taška (plastová)",
+      "czph": "thung phlástyk"
+    },
+    {
+      "th": "ขวด",
+      "cz": "láhev",
+      "sk": "fľaša",
+      "czph": "khúat"
+    },
+    {
+      "th": "กระปอง",
+      "cz": "plechovka",
+      "sk": "plechovka",
+      "czph": "krapóng"
+    },
+    {
+      "th": "ถ้งยกระดาษ",
+      "cz": "kelímek (papírový)",
+      "sk": "kelímek (papierový)",
+      "czph": "thuaj kradát"
+    },
+    {
+      "th": "กระติกนํ้าร้อน",
+      "cz": "termoska",
+      "sk": "termoska",
+      "czph": "kratyk nám rón"
+    },
+    {
+      "th": "แร๊ป",
+      "cz": "celofán, mikrotén",
+      "sk": "celofán, mikrotén",
+      "czph": "rép"
+    },
+    {
+      "th": "กระดาษฟอยล์",
+      "cz": "hliníková fólie",
+      "sk": "hliníková fólia",
+      "czph": "kradát fój"
+    },
+    {
+      "th": "ถังขยะ",
+      "cz": "odpadkový koš",
+      "sk": "odpadkový kôš",
+      "czph": "thang khaja"
+    },
+    {
+      "th": "ถังนํ้า",
+      "cz": "vědro, kbelík",
+      "sk": "vedro, kýbel",
+      "czph": "tháng nám"
+    },
+    {
+      "th": "ตะกร้า",
+      "cz": "koš, košíček",
+      "sk": "kôš, košík",
+      "czph": "takrá"
+    },
+    {
+      "th": "กล่องทิชชู",
+      "cz": "zás. na papír.ubrousky",
+      "sk": "zás. na papierové obrúsky",
+      "czph": "klóng thytčú"
+    },
+    {
+      "th": "ลังไม้",
+      "cz": "přepravka (dřevěná)",
+      "sk": "přepravka (dřevěná)",
+      "czph": "lang máj"
+    },
+    {
+      "th": "ถุงช้อปปู๊ง",
+      "cz": "taška (nákupní)",
+      "sk": "taška (nákupná)",
+      "czph": "klóng čóping"
+    },
+    {
+      "th": "กระเปาเดินทาง",
+      "cz": "kufr",
+      "sk": "kufor",
+      "czph": "krapau déntháng"
+    },
+    {
+      "th": "กระเปาสตางค์",
+      "cz": "peněženka",
+      "sk": "peňaženka",
+      "czph": "krapau satáng"
+    },
+    {
+      "th": "กระเปาเสึ้อ",
+      "cz": "kapsa (u košile)",
+      "sk": "kapsa (pri košeli)",
+      "czph": "krapau súa"
+    },
+    {
+      "th": "ถ้วย",
+      "cz": "šálek, hrnek",
+      "sk": "šálka, hrnček",
+      "czph": "thuaj"
+    },
+    {
+      "th": "แก้ว",
+      "cz": "pohár, sklenice",
+      "sk": "pohár, sklenice",
+      "czph": "kaéu"
+    },
+    {
+      "th": "ชาม",
+      "cz": "miska",
+      "sk": "miska",
+      "czph": "čám"
+    },
+    {
+      "th": "จาน",
+      "cz": "talíř",
+      "sk": "tanier",
+      "czph": "džán"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
+      "cz": "Je tady blízko restaurace?",
+      "sk": "Je tu blízko reštaurácia?",
+      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+    },
+    {
+      "th": "คุณ ชื่อ อะไร คะ",
+      "cz": "Jak se jmenujete?",
+      "sk": "Ako sa voláte?",
+      "czph": "khun čü a raj kha"
+    },
+    {
+      "th": "คุณ จะ ไป ไหน ครับ",
+      "cz": "Kam jdete?",
+      "sk": "Kam idete?",
+      "czph": "khun dža paj naj khrap"
+    },
+    {
+      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
+      "cz": "Prosím, jednu horkou kávu.",
+      "sk": "Prosím, jednu horúcu kávu.",
+      "czph": "khó ká fé rón nung kaéu khrap"
+    },
+    {
+      "th": "พรุ่งนี้ เจอ กัน นะ",
+      "cz": "Uvidíme se zítra.",
+      "sk": "Uvidíme sa zajtra.",
+      "czph": "phrung ný džéó kan na"
+    },
+    {
+      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
+      "cz": "Tohle jídlo je trochu moc pálivé.",
+      "sk": "Toto jedlo je trochu príliš pikantné.",
+      "czph": "á hán džán ný phet paj nój"
+    },
+    {
+      "th": "เขา ทำงาน ที่ โรงพยาบาล",
+      "cz": "On pracuje v nemocnici.",
+      "sk": "On pracuje v nemocnici.",
+      "czph": "khau tham gán thí róng pha já bán"
+    }
+  ]
+}

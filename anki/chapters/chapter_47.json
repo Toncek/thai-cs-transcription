@@ -1,0 +1,173 @@
+{
+  "chapter_id": 47,
+  "title_cz": "U lekára",
+  "title_sk": "U lekára",
+  "title_th": "U lekára",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "การรักษาพยาบาล",
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "czph": "kánraksá phajábán"
+    },
+    {
+      "th": "ในห้องตรวจโรค",
+      "cz": "v ordinaci",
+      "sk": "v ordinácii",
+      "czph": "naj hóng truat rók"
+    },
+    {
+      "th": "นางพยาบาล",
+      "cz": "zdravotní sestra",
+      "sk": "zdravotní sestra",
+      "czph": "náng phajábán"
+    },
+    {
+      "th": "ผู้ป็วย / คนไข้",
+      "cz": "pacient, nemocný",
+      "sk": "pacient, chorý",
+      "czph": "phú puaj / khon khaj"
+    },
+    {
+      "th": "หมอ / นายแพทย์",
+      "cz": "doktor, lékař",
+      "sk": "doktor, lekár",
+      "czph": "mó / náj phét"
+    },
+    {
+      "th": "การเย็บแผล",
+      "cz": "sešít ránu",
+      "sk": "zašitou ranu",
+      "czph": "kán jep phlé"
+    },
+    {
+      "th": "บาดแผล",
+      "cz": "rána, zranění",
+      "sk": "rana, zranenie",
+      "czph": "bát phlé"
+    },
+    {
+      "th": "แอลกอฮอล์",
+      "cz": "alkohol",
+      "sk": "alkohol",
+      "czph": "élkóhó"
+    },
+    {
+      "th": "เข็มฉีดยา",
+      "cz": "injekční stříkačka",
+      "sk": "injekční stříkačka",
+      "czph": "khem čít já"
+    },
+    {
+      "th": "มีดผ่าตัด",
+      "cz": "skalpel",
+      "sk": "skalpel",
+      "czph": "mít phátat"
+    },
+    {
+      "th": "ผ้าพันแผล",
+      "cz": "obvaz",
+      "sk": "obväz",
+      "czph": "phá phan phlé"
+    },
+    {
+      "th": "แผ่นผ้าก็อต",
+      "cz": "gáza",
+      "sk": "gáza",
+      "czph": "phén phákót"
+    },
+    {
+      "th": "พลาสเตอร์ปูดแผล",
+      "cz": "leukoplast, náplast",
+      "sk": "leukoplast, náplasť",
+      "czph": "phlásté pit phlé"
+    },
+    {
+      "th": "ก้อนสําลี",
+      "cz": "vata (mul)",
+      "sk": "vata (mul)",
+      "czph": "kón samlí"
+    },
+    {
+      "th": "เทป",
+      "cz": "náplast, leukoplast",
+      "sk": "náplast, leukoplast",
+      "czph": "thép"
+    },
+    {
+      "th": "หมอฟัน / ทันตแพทย์",
+      "cz": "zubař",
+      "sk": "zubár",
+      "czph": "mó fan / thantaphét"
+    },
+    {
+      "th": "ผู้ช่วยหมอฟัน",
+      "cz": "zubní laborant",
+      "sk": "zubný laborant",
+      "czph": "phú čúaj mó fan"
+    },
+    {
+      "th": "เก้าอี้ทําฟัน",
+      "cz": "zubařské křeslo",
+      "sk": "zubárske kreslo",
+      "czph": "kau í tham fan"
+    },
+    {
+      "th": "เครื่องเจาะกรอฟัน",
+      "cz": "zubní vrtačka",
+      "sk": "zubná vrtačka",
+      "czph": "khrúang džo kró fan"
+    },
+    {
+      "th": "อ่างบ้วนปาก",
+      "cz": "miska na výplach (med.)",
+      "sk": "miska na výplach (med.)",
+      "czph": "áng buan pák"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
+      "cz": "Můžete to prosím zopakovat?",
+      "sk": "Môžete to prosím zopakovať?",
+      "czph": "čuaj phút ík khrang daj maj khrap"
+    },
+    {
+      "th": "เขา ทำงาน ที่ โรงพยาบาล",
+      "cz": "On pracuje v nemocnici.",
+      "sk": "On pracuje v nemocnici.",
+      "czph": "khau tham gán thí róng pha já bán"
+    },
+    {
+      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
+      "cz": "Prosím, jednu horkou kávu.",
+      "sk": "Prosím, jednu horúcu kávu.",
+      "czph": "khó ká fé rón nung kaéu khrap"
+    },
+    {
+      "th": "ฉัน รู้สึก ไม่ สบาย",
+      "cz": "Necítím se dobře.",
+      "sk": "Necítim sa dobre.",
+      "czph": "čan rú suk maj sabáj"
+    },
+    {
+      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
+      "cz": "Je tady blízko restaurace?",
+      "sk": "Je tu blízko reštaurácia?",
+      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+    },
+    {
+      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
+      "cz": "Nerozumím thajsky.",
+      "sk": "Nerozumiem po thajsky.",
+      "czph": "čan maj khao džaj phá sá thaj kha"
+    },
+    {
+      "th": "หนังสือ เล่ม นี้ สนุก มาก",
+      "cz": "Tato kniha je velmi zábavná.",
+      "sk": "Táto kniha je veľmi zábavná.",
+      "czph": "nangsú lém ný sanuk mák"
+    }
+  ]
+}

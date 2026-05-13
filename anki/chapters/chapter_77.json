@@ -1,0 +1,263 @@
+{
+  "chapter_id": 77,
+  "title_cz": "Sviatky",
+  "title_sk": "Sviatky",
+  "title_th": "Sviatky",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "วันหยุด",
+      "cz": "svátek, pracovní volno",
+      "sk": "sviatok, voľno",
+      "czph": "van jut"
+    },
+    {
+      "th": "วันขึ้นปฺใหม่",
+      "cz": "Nový rok",
+      "sk": "Nový rok",
+      "czph": "van khun pí máj"
+    },
+    {
+      "th": "วันมาฆบูชา",
+      "cz": "všichni svatí",
+      "sk": "všichni svatí",
+      "czph": "van má khabúčá"
+    },
+    {
+      "th": "วันจักรี",
+      "cz": "den dynastie Džakrý",
+      "sk": "deň dynastie Džakrý",
+      "czph": "van džakrí"
+    },
+    {
+      "th": "วันครอบครัว",
+      "cz": "den rodiny",
+      "sk": "deň rodiny",
+      "czph": "van khróp khrúa"
+    },
+    {
+      "th": "วันแรงงาน",
+      "cz": "svátek práce",
+      "sk": "sviatok práce",
+      "czph": "van réng ngán"
+    },
+    {
+      "th": "วันฉัตรมงคล",
+      "cz": "den korunovace",
+      "sk": "deň korunovácie",
+      "czph": "van čat mong khon"
+    },
+    {
+      "th": "วันวิสาขบูชา",
+      "cz": "narození, osvícení a",
+      "sk": "narození, osvícení a",
+      "czph": "van visák kha búčá"
+    },
+    {
+      "th": "วนั เฉลิมพระราชินิ",
+      "cz": "narozeniny královny",
+      "sk": "narozeniny královny",
+      "czph": "van čaloém phra rá činý"
+    },
+    {
+      "th": "วันแม่",
+      "cz": "den matky (královna)",
+      "sk": "deň matky (kráľovná)",
+      "czph": "van maé"
+    },
+    {
+      "th": "วันปูยะมหาราช",
+      "cz": "(výročí úmrtí krále",
+      "sk": "(výročí úmrtí krále",
+      "czph": "van pijamahárát"
+    },
+    {
+      "th": "วันเฉลิมพระเจ้าอยู่ทัว",
+      "cz": "narozeniny krále",
+      "sk": "narodeniny kráľa",
+      "czph": "van čaloém phradžau jú húa"
+    },
+    {
+      "th": "วันพ่อ",
+      "cz": "den otce (krále)",
+      "sk": "deň otca (kráľa)",
+      "czph": "van phó"
+    },
+    {
+      "th": "วันรัฐธรรมนูญ",
+      "cz": "den ústavy",
+      "sk": "deň ústavy",
+      "czph": "van rat thatham manún"
+    },
+    {
+      "th": "วันสิ้นปฺ",
+      "cz": "konec roku (silvestr)",
+      "sk": "konec roku (silvestr)",
+      "czph": "van sin pí"
+    },
+    {
+      "th": "ศาสนา",
+      "cz": "náboženství",
+      "sk": "náboženstvo",
+      "czph": "sátsaná"
+    },
+    {
+      "th": "สวดมนต์",
+      "cz": "modlit se",
+      "sk": "modliť sa",
+      "czph": "súat mon"
+    },
+    {
+      "th": "เชื่อ",
+      "cz": "věřit (obecně)",
+      "sk": "věřit (obecně)",
+      "czph": "čúa"
+    },
+    {
+      "th": "ทําบุญ",
+      "cz": "milodar (církvi)",
+      "sk": "milodar (cirkev)",
+      "czph": "tham bun"
+    },
+    {
+      "th": "ตักบาตร",
+      "cz": "dar (almužna buddh. mnichovi)",
+      "sk": "dar (almužna buddh. mnichovi)",
+      "czph": "tak bát"
+    },
+    {
+      "th": "ปัจจัย",
+      "cz": "dar (peněžní, církvi, mnichům)",
+      "sk": "dar (peněžní, církvi, mnichům)",
+      "czph": "pat džaj"
+    },
+    {
+      "th": "บวงสรวง",
+      "cz": "obětovat (dát dary na oltář)",
+      "sk": "obětovat (dát dary na oltář)",
+      "czph": "búang súang"
+    },
+    {
+      "th": "ถวาย",
+      "cz": "obětovat (dát dary mnichům)",
+      "sk": "obětovat (dát dary mnichům)",
+      "czph": "tha váj"
+    },
+    {
+      "th": "นิกายมหายาน",
+      "cz": "Mahajana (nábož.)",
+      "sk": "Mahajana (nábož.)",
+      "czph": "nykáj maháján"
+    },
+    {
+      "th": "นิกายหินยาน",
+      "cz": "Hinajana (nábož.)",
+      "sk": "Hinajana (nábož.)",
+      "czph": "nykáj hynaján"
+    },
+    {
+      "th": "นิกายโปรแตสแตนท์",
+      "cz": "protestantství",
+      "sk": "protestantizmus",
+      "czph": "nykáj prótéstén"
+    },
+    {
+      "th": "นิกายแคธอลิก",
+      "cz": "katolicismus",
+      "sk": "katolicizmus",
+      "czph": "nykáj khéthólik"
+    },
+    {
+      "th": "ศาสนาพุทธ",
+      "cz": "buddhismus",
+      "sk": "buddhizmus",
+      "czph": "sátsaná phut"
+    },
+    {
+      "th": "วัด",
+      "cz": "chrám",
+      "sk": "chrám",
+      "czph": "vat"
+    },
+    {
+      "th": "พระ",
+      "cz": "mnich",
+      "sk": "mnich",
+      "czph": "phra"
+    },
+    {
+      "th": "ชี",
+      "cz": "mniška",
+      "sk": "mníška",
+      "czph": "čí"
+    },
+    {
+      "th": "หิ้งพระ",
+      "cz": "oltář, svatyně",
+      "sk": "oltár, svätyňa",
+      "czph": "hyng phra"
+    },
+    {
+      "th": "เทียน",
+      "cz": "svíčka",
+      "sk": "sviečka",
+      "czph": "thýjan"
+    },
+    {
+      "th": "ธูป",
+      "cz": "tyčinka (vonná)",
+      "sk": "tyčinka (voňavá)",
+      "czph": "thúp"
+    },
+    {
+      "th": "พระพุทธรูป",
+      "cz": "obraz Buddhy",
+      "sk": "obraz Buddhu",
+      "czph": "phra phut tha rúp"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "แมว ตัว นี้ น่ารัก มาก",
+      "cz": "Tato kočka je velmi roztomilá.",
+      "sk": "Táto mačka je veľmi roztomilá.",
+      "czph": "maéu túa ný ná rak mák"
+    },
+    {
+      "th": "บ้าน ของ เขา ใหญ่ มาก",
+      "cz": "Jeho dům je velmi velký.",
+      "sk": "Jeho dom je veľmi veľký.",
+      "czph": "bán khóng khau jaj mák"
+    },
+    {
+      "th": "พรุ่งนี้ เจอ กัน นะ",
+      "cz": "Uvidíme se zítra.",
+      "sk": "Uvidíme sa zajtra.",
+      "czph": "phrung ný džéó kan na"
+    },
+    {
+      "th": "เขา ทำงาน ที่ โรงพยาบาล",
+      "cz": "On pracuje v nemocnici.",
+      "sk": "On pracuje v nemocnici.",
+      "czph": "khau tham gán thí róng pha já bán"
+    },
+    {
+      "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
+      "cz": "Kudy se jde na toaletu?",
+      "sk": "Kadiaľ sa ide na toaletu?",
+      "czph": "hóng nam jú tháng naj kha"
+    },
+    {
+      "th": "วัน นี้ อากาศ ดี มาก",
+      "cz": "Dnes je velmi hezké počasí.",
+      "sk": "Dnes je veľmi pekné počasie.",
+      "czph": "van ný ákát dý mák"
+    },
+    {
+      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
+      "cz": "Tohle jídlo je trochu moc pálivé.",
+      "sk": "Toto jedlo je trochu príliš pikantné.",
+      "czph": "á hán džán ný phet paj nój"
+    }
+  ]
+}

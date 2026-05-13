@@ -1,0 +1,203 @@
+{
+  "chapter_id": 58,
+  "title_cz": "Úrady II",
+  "title_sk": "Úrady II",
+  "title_th": "Úrady II",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ทนาย",
+      "cz": "advokát",
+      "sk": "advokát",
+      "czph": "thanáj"
+    },
+    {
+      "th": "คนร้าย",
+      "cz": "zločinec",
+      "sk": "zločinec",
+      "czph": "khon ráj"
+    },
+    {
+      "th": "การปล้น",
+      "cz": "loupež",
+      "sk": "lupičstvo",
+      "czph": "kánplon"
+    },
+    {
+      "th": "ขโมย",
+      "cz": "zloděj/krádež",
+      "sk": "zlodej/krádež",
+      "czph": "khamój"
+    },
+    {
+      "th": "ล้วงกระเปา",
+      "cz": "kapesní krádež",
+      "sk": "kapesná krádež",
+      "czph": "luang krapau"
+    },
+    {
+      "th": "ฆ่า",
+      "cz": "zabít",
+      "sk": "zabiť",
+      "czph": "khá"
+    },
+    {
+      "th": "ฆาตกรรม",
+      "cz": "vražda",
+      "sk": "vražda",
+      "czph": "khát takam"
+    },
+    {
+      "th": "แจ้งความ",
+      "cz": "policejní protokol",
+      "sk": "policajný protokol",
+      "czph": "džéng khvám"
+    },
+    {
+      "th": "ใบขับข ี่",
+      "cz": "řidičský průkaz",
+      "sk": "riaditeľský preukaz",
+      "czph": "baj khap khý"
+    },
+    {
+      "th": "ค่าปรับ",
+      "cz": "pokuta",
+      "sk": "pokuta",
+      "czph": "kháprap"
+    },
+    {
+      "th": "จับกุม",
+      "cz": "uvěznit",
+      "sk": "uväzniť",
+      "czph": "džap kum"
+    },
+    {
+      "th": "อุบัติเหตุ",
+      "cz": "nehoda",
+      "sk": "nehoda",
+      "czph": "ubat tyhét"
+    },
+    {
+      "th": "รถชนกัน",
+      "cz": "srážka vozidel",
+      "sk": "srážka vozidel",
+      "czph": "rot čon kan"
+    },
+    {
+      "th": "คุก / ห้องขัง",
+      "cz": "vězení",
+      "sk": "väzenie",
+      "czph": "khuk / hong khang"
+    },
+    {
+      "th": "สถานีตํารวจดับเพลิง",
+      "cz": "požární stanice",
+      "sk": "požiarná stanica",
+      "czph": "satháný tamruat dap phloéng"
+    },
+    {
+      "th": "ไฟไหม้ / เพลิงไหม้",
+      "cz": "požár",
+      "sk": "požiarný",
+      "czph": "fajmaj / phloéngmaj"
+    },
+    {
+      "th": "รถดับเพลิง",
+      "cz": "požární vozidlo",
+      "sk": "požiarné vozidlo",
+      "czph": "rot dap phloéng"
+    },
+    {
+      "th": "ติดต่อสถานที่ราชการ",
+      "cz": "v úřadech",
+      "sk": "v úradoch",
+      "czph": "tyt tó sathán thý ráčakán"
+    },
+    {
+      "th": "เครื่องดับเพลิง",
+      "cz": "hasicí přístroj",
+      "sk": "hasičský prístroj",
+      "czph": "khrúang dap phloéng"
+    },
+    {
+      "th": "คนดับเพลิง",
+      "cz": "hasič",
+      "sk": "hasič",
+      "czph": "khon dap phloéng"
+    },
+    {
+      "th": "ไหม้ / เผา",
+      "cz": "hořet",
+      "sk": "horieť",
+      "czph": "maj / phau"
+    },
+    {
+      "th": "ที่ว่าการอําเภอ",
+      "cz": "okresní úřad",
+      "sk": "okresný úrad",
+      "czph": "thý vákán amphé"
+    },
+    {
+      "th": "สําเนาทะเบียนบ้าน",
+      "cz": "přihlášení k pobytu",
+      "sk": "prihlásenie k pobytu",
+      "czph": "samnáu thabíjan bán"
+    },
+    {
+      "th": "บัตรประชาชน",
+      "cz": "občanský průkaz",
+      "sk": "občiansky preukaz",
+      "czph": "bat pračáčon"
+    },
+    {
+      "th": "ที่อยู่ปัจจุบัน",
+      "cz": "trvalý pobyt",
+      "sk": "trvalý pobyt",
+      "czph": "thý jú pátču ban"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน รู้สึก ไม่ สบาย",
+      "cz": "Necítím se dobře.",
+      "sk": "Necítim sa dobre.",
+      "czph": "čan rú suk maj sabáj"
+    },
+    {
+      "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
+      "cz": "Máte rádi čaj nebo kávu?",
+      "sk": "Máte radi čaj alebo kávu?",
+      "czph": "khun čóp dúm čá rú ká fé"
+    },
+    {
+      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
+      "cz": "Rád jím thajské jídlo.",
+      "sk": "Rád jem thajské jedlo.",
+      "czph": "čan čóp kin á hán thaj khrap"
+    },
+    {
+      "th": "แมว ตัว นี้ น่ารัก มาก",
+      "cz": "Tato kočka je velmi roztomilá.",
+      "sk": "Táto mačka je veľmi roztomilá.",
+      "czph": "maéu túa ný ná rak mák"
+    },
+    {
+      "th": "วัน นี้ อากาศ ดี มาก",
+      "cz": "Dnes je velmi hezké počasí.",
+      "sk": "Dnes je veľmi pekné počasie.",
+      "czph": "van ný ákát dý mák"
+    },
+    {
+      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
+      "cz": "Prosím, jednu horkou kávu.",
+      "sk": "Prosím, jednu horúcu kávu.",
+      "czph": "khó ká fé rón nung kaéu khrap"
+    },
+    {
+      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
+      "cz": "Je tady blízko restaurace?",
+      "sk": "Je tu blízko reštaurácia?",
+      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+    }
+  ]
+}

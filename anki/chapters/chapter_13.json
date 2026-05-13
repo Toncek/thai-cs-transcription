@@ -1,10 +1,226 @@
 {
   "chapter_id": 13,
-  "title_cz": "Ovoce a zelenina",
-  "title_sk": "Ovocie a zelenina",
-  "title_th": "ผลไม้และผัก",
-  "level": "pokročilý začátečník",
+  "title_cz": "Kuchyňa",
+  "title_sk": "Kuchyňa",
+  "title_th": "Kuchyňa",
+  "level": "začátečník",
   "words": [
+    {
+      "th": "ห้องครัว",
+      "cz": "kuchyně",
+      "sk": "kuchyň",
+      "czph": "hóng khrúa"
+    },
+    {
+      "th": "เตา",
+      "cz": "sporák",
+      "sk": "sporák",
+      "czph": "tau"
+    },
+    {
+      "th": "เตาอบ",
+      "cz": "trouba (u kamen)",
+      "sk": "trouba (u kamen)",
+      "czph": "tau op"
+    },
+    {
+      "th": "เตาปู๊ง",
+      "cz": "gril (u kamen)",
+      "sk": "gril (pri kameni)",
+      "czph": "tau ping"
+    },
+    {
+      "th": "ถังขยะ",
+      "cz": "odpadkový koš",
+      "sk": "odpadkový kôš",
+      "czph": "thang khaja"
+    },
+    {
+      "th": "หัวแก๊ส",
+      "cz": "hořák (u sporáku)",
+      "sk": "horák (pri sporáku)",
+      "czph": "húa két"
+    },
+    {
+      "th": "กาต้มนํ้า",
+      "cz": "konvice",
+      "sk": "konvice",
+      "czph": "ká tom nám"
+    },
+    {
+      "th": "กระทะ",
+      "cz": "pánev na pečení",
+      "sk": "panvica na pečenie",
+      "czph": "kratha"
+    },
+    {
+      "th": "เตาไมโครเวฟ",
+      "cz": "mikrovlnná trouba",
+      "sk": "mikrovlnná trouba",
+      "czph": "tau majkhró vép"
+    },
+    {
+      "th": "ครก",
+      "cz": "moždíř",
+      "sk": "mlynček",
+      "czph": "khrok"
+    },
+    {
+      "th": "สาก",
+      "cz": "dřevěný tlouk",
+      "sk": "drevený tlouč",
+      "czph": "sák"
+    },
+    {
+      "th": "หม้อหุงข้าวไฟฟา",
+      "cz": "el. hrnec na rýži",
+      "sk": "el. hrniec na ryžu",
+      "czph": "mó hung kháu fajfá"
+    },
+    {
+      "th": "เขียง",
+      "cz": "prkénko na krájení",
+      "sk": "doska na krájanie",
+      "czph": "khyjang"
+    },
+    {
+      "th": "นํ้าส้มสายช ู",
+      "cz": "ocet",
+      "sk": "ocot",
+      "czph": "nám som sájčú"
+    },
+    {
+      "th": "มํ้าปลา",
+      "cz": "rybí omáčka",
+      "sk": "rybí omáčka",
+      "czph": "nám plá"
+    },
+    {
+      "th": "ซีอวิ๊ ญี่ปุ็น",
+      "cz": "sojová omáčka",
+      "sk": "sójová omáčka",
+      "czph": "sí íju jípun"
+    },
+    {
+      "th": "ซ้อส",
+      "cz": "omáčka (obecně)",
+      "sk": "omáčka (všeobecne)",
+      "czph": "sót"
+    },
+    {
+      "th": "มีด",
+      "cz": "nůž",
+      "sk": "nôž",
+      "czph": "mít"
+    },
+    {
+      "th": "เตาปู๊งขนมปัง",
+      "cz": "toustovač",
+      "sk": "toastovač",
+      "czph": "tau ping khanom pang"
+    },
+    {
+      "th": "ชั้นวางของ",
+      "cz": "police",
+      "sk": "polica",
+      "czph": "čán váng khóng"
+    },
+    {
+      "th": "ช้อน",
+      "cz": "lžíce",
+      "sk": "lžíce",
+      "czph": "čón"
+    },
+    {
+      "th": "ส้อม",
+      "cz": "vidlička",
+      "sk": "vidlička",
+      "czph": "sóm"
+    },
+    {
+      "th": "จาน",
+      "cz": "talíř",
+      "sk": "tanier",
+      "czph": "džán"
+    },
+    {
+      "th": "ชาม",
+      "cz": "miska (jídelní)",
+      "sk": "miska (jedálenská)",
+      "czph": "čám"
+    },
+    {
+      "th": "อ่างล้าง",
+      "cz": "umyvadlo (na nádobí)",
+      "sk": "umyvadlo (na riad)",
+      "czph": "áng láng"
+    },
+    {
+      "th": "ตู้ใส่ถ้วยชาม",
+      "cz": "skříňka na nádobí",
+      "sk": "skriňka na riad",
+      "czph": "tú saj thuaj čám"
+    },
+    {
+      "th": "เครื่องล้างจาน",
+      "cz": "myčka na nádobí",
+      "sk": "myčka riadu",
+      "czph": "khrúang láng džán"
+    },
+    {
+      "th": "หม้อ",
+      "cz": "hrnec",
+      "sk": "hrniec",
+      "czph": "mó"
+    },
+    {
+      "th": "กระปอง",
+      "cz": "plechovka",
+      "sk": "plechovka",
+      "czph": "krapóng"
+    },
+    {
+      "th": "ที่เปูดขวด",
+      "cz": "otvírák (na lahve)",
+      "sk": "otvárač (na fľaše)",
+      "czph": "thý pét khuat"
+    },
+    {
+      "th": "ตู้เย็น",
+      "cz": "lednička",
+      "sk": "chladnička",
+      "czph": "tú jen"
+    },
+    {
+      "th": "โต๊ะ",
+      "cz": "stůl",
+      "sk": "stôl",
+      "czph": "to"
+    },
+    {
+      "th": "เก้าอี้",
+      "cz": "židle",
+      "sk": "židle",
+      "czph": "kau í"
+    },
+    {
+      "th": "หม้อกาแฟ",
+      "cz": "kávovar",
+      "sk": "kávovar",
+      "czph": "mó káfé"
+    },
+    {
+      "th": "ผ้าเช็ดมือ",
+      "cz": "utěrka, ubrousek",
+      "sk": "utierka, obrúsky",
+      "czph": "phá čet mú"
+    },
+    {
+      "th": "ที่ใส่ผ้าเช็ดมือ",
+      "cz": "zásobník na ubrousky",
+      "sk": "zásobník na obrúsky",
+      "czph": "thý saj phá čet mú"
+    },
     {
       "th": "ผลไม้",
       "cz": "ovoce",
@@ -12,180 +228,108 @@
       "czph": "phonlamáj"
     },
     {
-      "th": "กล้วย",
-      "cz": "banán",
-      "sk": "banán",
-      "czph": "kluaj"
+      "th": "ตะกร้าใส่ผลไม้",
+      "cz": "košíček na ovoce",
+      "sk": "košík na ovocie",
+      "czph": "takrá saj phonlamáj"
     },
     {
-      "th": "มะม่วง",
-      "cz": "mango",
-      "sk": "mango",
-      "czph": "mamuang"
+      "th": "ถ้วย",
+      "cz": "šálek",
+      "sk": "šálek",
+      "czph": "thuaj"
     },
     {
-      "th": "แอปเปิ้ล",
-      "cz": "jablko",
-      "sk": "jablko",
-      "czph": "ép pön"
+      "th": "เคาน์ตอร์ทําอาหาร",
+      "cz": "pult, pracovní stůl",
+      "sk": "pult, pracovný stôl",
+      "czph": "khau té tham áhán"
     },
     {
-      "th": "ส้ม",
-      "cz": "pomeranč",
-      "sk": "pomaranč",
-      "czph": "som"
+      "th": "ที่เปูดกระปอง",
+      "cz": "otvírák na konzervy",
+      "sk": "otvárač na konzervy",
+      "czph": "thý pét krapong"
     },
     {
-      "th": "แตงโม",
-      "cz": "meloun",
-      "sk": "melón",
-      "czph": "téngmó"
+      "th": "ที่ควํ่าจาน",
+      "cz": "stojan na talíře",
+      "sk": "stojan na taniere",
+      "czph": "thý khvam džán"
     },
     {
-      "th": "สับปะรด",
-      "cz": "ananas",
-      "sk": "ananás",
-      "czph": "sapparot"
+      "th": "แก้ว",
+      "cz": "sklenice",
+      "sk": "sklenenka",
+      "czph": "kaéu"
     },
     {
-      "th": "ผัก",
-      "cz": "zelenina",
-      "sk": "zelenina",
-      "czph": "phak"
+      "th": "เหยือก",
+      "cz": "džbán",
+      "sk": "džbán",
+      "czph": "júak"
     },
     {
-      "th": "แครอท",
-      "cz": "mrkev",
-      "sk": "mrkva",
-      "czph": "khérót"
+      "th": "โถนํ้าตาล",
+      "cz": "sklenice na cukr",
+      "sk": "sklenice na cukr",
+      "czph": "thó námtán"
     },
     {
-      "th": "มะเขือเทศ",
-      "cz": "rajče",
-      "sk": "paradajka",
-      "czph": "makhúa thét"
+      "th": "ขวดเกลือ",
+      "cz": "slánka",
+      "sk": "soľnička",
+      "czph": "khúat klúa"
     },
     {
-      "th": "หอมหัวใหญ่",
-      "cz": "cibule",
-      "sk": "cibuľa",
-      "czph": "hóm húa jaj"
-    },
-    {
-      "th": "กระเทียม",
-      "cz": "česnek",
-      "sk": "cesnak",
-      "czph": "krathyjam"
-    },
-    {
-      "th": "มันฝรั่ง",
-      "cz": "brambor",
-      "sk": "zemiak",
-      "czph": "man farang"
-    },
-    {
-      "th": "แตงกวา",
-      "cz": "okurka",
-      "sk": "uhorka",
-      "czph": "téngkvá"
-    },
-    {
-      "th": "เห็ด",
-      "cz": "houba",
-      "sk": "huba",
-      "czph": "het"
-    },
-    {
-      "th": "สด",
-      "cz": "čerstvý",
-      "sk": "čerstvý",
-      "czph": "sot"
-    },
-    {
-      "th": "โล",
-      "cz": "kilo (hovorově)",
-      "sk": "kilo (hovorovo)",
-      "czph": "ló"
-    },
-    {
-      "th": "ลูก",
-      "cz": "klasifikátor (pro ovoce)",
-      "sk": "klasifikátor (pre ovocie)",
-      "czph": "lúk"
-    },
-    {
-      "th": "หวี",
-      "cz": "klasifikátor (trsy banánů)",
-      "sk": "klasifikátor (trsy banánov)",
-      "czph": "ví"
-    },
-    {
-      "th": "อร่อย",
-      "cz": "chutný",
-      "sk": "chutný",
-      "czph": "arój"
+      "th": "ขวดพริกไทย",
+      "cz": "pepřenka",
+      "sk": "korenička",
+      "czph": "khúat phryk thaj"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันชอบกล้วย",
-      "cz": "Mám rád banán.",
-      "sk": "Mám rád banán.",
-      "czph": "čan čóp kluaj"
+      "th": "คุณ จะ ไป ไหน ครับ",
+      "cz": "Kam jdete?",
+      "sk": "Kam idete?",
+      "czph": "khun dža paj naj khrap"
     },
     {
-      "th": "มะม่วงอร่อยมาก",
-      "cz": "Mango je velmi chutné.",
-      "sk": "Mango je veľmi chutné.",
-      "czph": "mamuang arój mák"
+      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
+      "cz": "Rád jím thajské jídlo.",
+      "sk": "Rád jem thajské jedlo.",
+      "czph": "čan čóp kin á hán thaj khrap"
     },
     {
-      "th": "ซื้อส้มสองโล",
-      "cz": "Koupit dvě kila pomerančů.",
-      "sk": "Kúpiť dve kilá pomarančov.",
-      "czph": "sú som sóng ló"
+      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
+      "cz": "Je tady blízko restaurace?",
+      "sk": "Je tu blízko reštaurácia?",
+      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
     },
     {
-      "th": "แตงโมลูกใหญ่",
-      "cz": "Velký meloun.",
-      "sk": "Veľký melón.",
-      "czph": "téngmó lúk jaj"
+      "th": "อากาศ หนาว มาก วัน นี้",
+      "cz": "Dnes je velmi chladno.",
+      "sk": "Dnes je veľmi chladno.",
+      "czph": "ákát náu mák van ný"
     },
     {
-      "th": "สับปะรดเปรี้ยว",
-      "cz": "Ananas je kyselý.",
-      "sk": "Ananás je kyslý.",
-      "czph": "sapparot pryjao"
+      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
+      "cz": "Prosím, jednu horkou kávu.",
+      "sk": "Prosím, jednu horúcu kávu.",
+      "czph": "khó ká fé rón nung kaéu khrap"
     },
     {
-      "th": "แครอทและมะเขือเทศ",
-      "cz": "Mrkev a rajče.",
-      "sk": "Mrkva a paradajka.",
-      "czph": "khérót le makhúa thét"
+      "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
+      "cz": "On se učí anglicky.",
+      "sk": "On sa učí po anglicky.",
+      "czph": "khau kam lang rýjan phá sá ang karidt"
     },
     {
-      "th": "ผักสดดีไหม",
-      "cz": "Je ta zelenina čerstvá?",
-      "sk": "Je tá zelenina čerstvá?",
-      "czph": "phak sot dý maj"
-    },
-    {
-      "th": "ไม่กินกระเทียมครับ",
-      "cz": "Nejím česnek.",
-      "sk": "Nejem cesnak.",
-      "czph": "maj kin krathyjam khrap"
-    },
-    {
-      "th": "หอมหัวใหญ่ราคาเท่าไหร่",
-      "cz": "Kolik stojí cibule?",
-      "sk": "Koľko stojí cibuľa?",
-      "czph": "hóm húa jaj rá khá thao raj"
-    },
-    {
-      "th": "มันฝรั่งอยู่ไหน",
-      "cz": "Kde jsou brambory?",
-      "sk": "Kde sú zemiaky?",
-      "czph": "man farang jú naj"
+      "th": "แมว ตัว นี้ น่ารัก มาก",
+      "cz": "Tato kočka je velmi roztomilá.",
+      "sk": "Táto mačka je veľmi roztomilá.",
+      "czph": "maéu túa ný ná rak mák"
     }
   ]
 }

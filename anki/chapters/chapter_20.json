@@ -1,191 +1,190 @@
 {
   "chapter_id": 20,
-  "title_cz": "Praxe 4: Ve městě",
-  "title_sk": "Prax 4: V meste",
-  "title_th": "ฝึกหัด 4: ในเมือง",
-  "level": "mírně pokročilý",
-  "words": [
-    {
-      "th": "เมือง",
-      "cz": "město",
-      "sk": "mesto",
-      "czph": "múang"
-    },
-    {
-      "th": "โรงเรียน",
-      "cz": "škola",
-      "sk": "škola",
-      "czph": "róng rýjan"
-    },
-    {
-      "th": "โรงแรม",
-      "cz": "hotel",
-      "sk": "hotel",
-      "czph": "róng rém"
-    },
-    {
-      "th": "สถานีรถไฟ",
-      "cz": "vlakové nádraží",
-      "sk": "vlaková stanica",
-      "czph": "satháný rot faj"
-    },
-    {
-      "th": "ตั๋ว",
-      "cz": "jízdenka",
-      "sk": "lístok",
-      "czph": "tua"
-    },
-    {
-      "th": "แผนที่",
-      "cz": "mapa",
-      "sk": "mapa",
-      "czph": "phén thý"
-    },
-    {
-      "th": "ใน",
-      "cz": "v, uvnitř",
-      "sk": "v, vnútri",
-      "czph": "naj"
-    },
-    {
-      "th": "นอก",
-      "cz": "ven, venku",
-      "sk": "von, vonku",
-      "czph": "nók"
-    },
-    {
-      "th": "ไซส์",
-      "cz": "velikost",
-      "sk": "veľkosť",
-      "czph": "saj"
-    },
-    {
-      "th": "ลอง",
-      "cz": "zkusit",
-      "sk": "skúsiť",
-      "czph": "lóng"
-    },
-    {
-      "th": "เสมอ",
-      "cz": "vždy",
-      "sk": "vždy",
-      "czph": "samoé"
-    },
-    {
-      "th": "ไม่เคย",
-      "cz": "nikdy",
-      "sk": "nikdy",
-      "czph": "maj khoéj"
-    },
-    {
-      "th": "ด้วยกัน",
-      "cz": "spolu",
-      "sk": "spolu",
-      "czph": "dúaj kan"
-    },
-    {
-      "th": "จ่าย",
-      "cz": "platit",
-      "sk": "platiť",
-      "czph": "džáj"
-    },
-    {
-      "th": "เงินสด",
-      "cz": "hotovost",
-      "sk": "hotovosť",
-      "czph": "ngén sot"
-    },
-    {
-      "th": "บัตรเครดิต",
-      "cz": "kreditní karta",
-      "sk": "kreditná karta",
-      "czph": "bat khrédyt"
-    },
-    {
-      "th": "ออก",
-      "cz": "odjet",
-      "sk": "odísť",
-      "czph": "aok"
-    },
-    {
-      "th": "ถึง",
-      "cz": "dorazit",
-      "sk": "doraziť",
-      "czph": "thúng"
-    },
-    {
-      "th": "ช้า",
-      "cz": "pozdě",
-      "sk": "neskoro",
-      "czph": "čá"
-    },
-    {
-      "th": "เร็ว",
-      "cz": "rychle",
-      "sk": "rýchlo",
-      "czph": "reu"
-    }
-  ],
+  "title_cz": "PRAX 2 – Popis domova",
+  "title_sk": "PRAX 2 – Popis domova",
+  "title_th": "PRAX 2 – Popis domova",
+  "level": "začátečník",
+  "words": [],
   "sentences": [
     {
-      "th": "เมืองนี้ใหญ่มาก",
-      "cz": "Toto město je velmi velké.",
-      "sk": "Toto mesto je veľmi veľké.",
-      "czph": "múang ný jaj mák"
+      "th": "ไป เที่ยว กัน เถอะ",
+      "cz": "Pojďme na výlet.",
+      "sk": "Poďme na výlet.",
+      "czph": "paj thiau kan théóa"
     },
     {
-      "th": "โรงแรมอยู่ใกล้สถานีรถไฟ",
-      "cz": "Hotel je blízko vlakového nádraží.",
-      "sk": "Hotel je blízko vlakovej stanice.",
-      "czph": "róng rém jú klaj (vyslov klesající tón) satháný rot faj"
+      "th": "ลด ราคา ได้ ไหม ครับ",
+      "cz": "Můžete mi dát slevu?",
+      "sk": "Môžete mi dať zľavu?",
+      "czph": "lot rákhá daj maj khrap"
     },
     {
-      "th": "ขอซื้อตั๋วครับ",
-      "cz": "Rád bych koupil jízdenku.",
-      "sk": "Rád by som kúpil lístok.",
-      "czph": "khó sú tua khrap"
+      "th": "เอา อัน นี้ ครับ",
+      "cz": "Vezmu si tohle.",
+      "sk": "Vezmem si toto.",
+      "czph": "ao an ný khrap"
     },
     {
-      "th": "จ่ายด้วยบัตรเครดิต",
-      "cz": "Platit kreditní kartou.",
-      "sk": "Platiť kreditnou kartou.",
-      "czph": "džáj dúaj bat khrédyt"
+      "th": "ไม่ เป็น ไร ค่ะ",
+      "cz": "To nic, v pořádku.",
+      "sk": "To nič, v poriadku.",
+      "czph": "maj pen raj kha"
     },
     {
-      "th": "ขอลองไซส์ใหญ่",
-      "cz": "Mohu zkusit větší velikost?",
-      "sk": "Môžem skúsiť väčšiu veľkosť?",
-      "czph": "khó lóng saj jaj"
+      "th": "หิว ข้าว แล้ว",
+      "cz": "Mám hlad.",
+      "sk": "Mám hlad.",
+      "czph": "hiu kháu léu"
     },
     {
-      "th": "ฉันไม่เคยไปเมืองนี้",
-      "cz": "Nikdy jsem v tomto městě nebyla.",
-      "sk": "Nikdy som v tomto meste nebola.",
-      "czph": "čan maj khoéj paj múang ný"
+      "th": "รถไฟ ออก กี่ โมง",
+      "cz": "V kolik hodin odjíždí vlak?",
+      "sk": "O koľkej odchádza vlak?",
+      "czph": "rot faj aok kí móng"
     },
     {
-      "th": "เราเดินทางด้วยกัน",
-      "cz": "Cestujeme spolu.",
-      "sk": "Cestujeme spolu.",
-      "czph": "rao dön tháng dúaj kan"
+      "th": "อากาศ ร้อน มาก",
+      "cz": "Je velmi horko.",
+      "sk": "Je veľmi teplo.",
+      "czph": "ákát rón mák"
     },
     {
-      "th": "รถไฟออกเร็ว",
-      "cz": "Vlak odjíždí rychle.",
-      "sk": "Vlak odchádza rýchlo.",
-      "czph": "rot faj aok reu"
+      "th": "ขอโทษ ครับ",
+      "cz": "Promiňte.",
+      "sk": "Prepáčte.",
+      "czph": "khó thót khrap"
     },
     {
-      "th": "แผนที่อยู่ในกระเป๋า",
-      "cz": "Mapa je v tašce.",
-      "sk": "Mapa je v taške.",
-      "czph": "phén thý jú naj kona pao"
+      "th": "เช็คบิล ด้วย ครับ",
+      "cz": "Účet, prosím.",
+      "sk": "Účet, prosím.",
+      "czph": "čék bin dúaj khrap"
     },
     {
-      "th": "รถไฟถึงช้า",
-      "cz": "Vlak přijel pozdě.",
-      "sk": "Vlak prišiel neskoro.",
-      "czph": "rot faj thúng čá"
+      "th": "ยินดี ที่ ได้ รู้จัก ครับ",
+      "cz": "Rád vás poznávám.",
+      "sk": "Rád vás spoznávam.",
+      "czph": "jin dý thí daj rú (džak) khrap"
+    },
+    {
+      "th": "ขอโทษ ครับ",
+      "cz": "Promiňte.",
+      "sk": "Prepáčte.",
+      "czph": "khó thót khrap"
+    },
+    {
+      "th": "ฉัน ชอบ สี ฟ้า",
+      "cz": "Mám rád/a modrou barvu.",
+      "sk": "Mám rád/a modrú farbu.",
+      "czph": "čan čóp sí fá"
+    },
+    {
+      "th": "ฉัน ไม่ เข้าใจ ค่ะ",
+      "cz": "Nerozumím.",
+      "sk": "Nerozumiem.",
+      "czph": "čan maj khao džaj kha"
+    },
+    {
+      "th": "ฉัน ชอบ ประเทศ ไทย",
+      "cz": "Mám rád/a Thajsko.",
+      "sk": "Mám rád/a Thajsko.",
+      "czph": "čan čóp prathét thaj"
+    },
+    {
+      "th": "อาหาร อร่อย มาก",
+      "cz": "Jídlo je velmi chutné.",
+      "sk": "Jedlo je veľmi chutné.",
+      "czph": "á hán arój mák"
+    },
+    {
+      "th": "สวัสดี ครับ",
+      "cz": "Dobrý den.",
+      "sk": "Dobrý deň.",
+      "czph": "savat dý khrap"
+    },
+    {
+      "th": "ช่วย ด้วย",
+      "cz": "Pomoc!",
+      "sk": "Pomoc!",
+      "czph": "čuaj dúaj"
+    },
+    {
+      "th": "สบาย ดี ไหม คะ",
+      "cz": "Jak se máte?",
+      "sk": "Ako sa máte?",
+      "czph": "sabáj dý maj kha"
+    },
+    {
+      "th": "ฉัน ชอบ สี ฟ้า",
+      "cz": "Mám rád/a modrou barvu.",
+      "sk": "Mám rád/a modrú farbu.",
+      "czph": "čan čóp sí fá"
+    },
+    {
+      "th": "สวัสดี ครับ",
+      "cz": "Dobrý den.",
+      "sk": "Dobrý deň.",
+      "czph": "savat dý khrap"
+    },
+    {
+      "th": "ยินดี ที่ ได้ รู้จัก ครับ",
+      "cz": "Rád vás poznávám.",
+      "sk": "Rád vás spoznávam.",
+      "czph": "jin dý thí daj rú (džak) khrap"
+    },
+    {
+      "th": "เจ็บ ตรง นี้ ครับ",
+      "cz": "Tady to bolí.",
+      "sk": "Tu to bolí.",
+      "czph": "džep trong ný khrap"
+    },
+    {
+      "th": "คุณ มา จาก ไหน ครับ",
+      "cz": "Odkud jste?",
+      "sk": "Odkiaľ ste?",
+      "czph": "khun má džák naj khrap"
+    },
+    {
+      "th": "ผม ชื่อ สมชาย ครับ",
+      "cz": "Jmenuji se Somchai.",
+      "sk": "Volám sa Somchai.",
+      "czph": "phom čü som čáj khrap"
+    },
+    {
+      "th": "สบาย ดี ไหม คะ",
+      "cz": "Jak se máte?",
+      "sk": "Ako sa máte?",
+      "czph": "sabáj dý maj kha"
+    },
+    {
+      "th": "อากาศ ร้อน มาก",
+      "cz": "Je velmi horko.",
+      "sk": "Je veľmi teplo.",
+      "czph": "ákát rón mák"
+    },
+    {
+      "th": "ผม ชื่อ สมชาย ครับ",
+      "cz": "Jmenuji se Somchai.",
+      "sk": "Volám sa Somchai.",
+      "czph": "phom čü som čáj khrap"
+    },
+    {
+      "th": "ไม่ เป็น ไร ค่ะ",
+      "cz": "To nic, v pořádku.",
+      "sk": "To nič, v poriadku.",
+      "czph": "maj pen raj kha"
+    },
+    {
+      "th": "ช่วย ด้วย",
+      "cz": "Pomoc!",
+      "sk": "Pomoc!",
+      "czph": "čuaj dúaj"
+    },
+    {
+      "th": "ขอโทษ ครับ",
+      "cz": "Promiňte.",
+      "sk": "Prepáčte.",
+      "czph": "khó thót khrap"
     }
   ]
 }

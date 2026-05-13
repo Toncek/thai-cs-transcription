@@ -1,191 +1,299 @@
 {
   "chapter_id": 6,
-  "title_cz": "Čas a dny",
-  "title_sk": "Čas a dni",
-  "title_th": "เวลาและวัน",
-  "level": "mírně pokročilý",
+  "title_cz": "Rodina",
+  "title_sk": "Rodina",
+  "title_th": "Rodina",
+  "level": "začátečník",
   "words": [
     {
-      "th": "เวลา",
-      "cz": "čas",
-      "sk": "čas",
-      "czph": "velá"
+      "th": "ครอบครัว",
+      "cz": "rodina",
+      "sk": "rodina",
+      "czph": "khrób khrúa"
     },
     {
-      "th": "วัน",
-      "cz": "den",
-      "sk": "deň",
-      "czph": "van"
+      "th": "ปู็",
+      "cz": "dědeček (z otcovy strany)",
+      "sk": "dedko (z otcovej strany)",
+      "czph": "pú"
     },
     {
-      "th": "เดือน",
-      "cz": "měsíc",
-      "sk": "mesiac",
-      "czph": "dúan"
+      "th": "ย่า",
+      "cz": "babička (z otcovy strany)",
+      "sk": "babička (z otcovy strany)",
+      "czph": "já"
     },
     {
-      "th": "วันนี้",
-      "cz": "dnes",
-      "sk": "dnes",
-      "czph": "van ný"
+      "th": "ตา",
+      "cz": "dědeček (z matčiny strany)",
+      "sk": "dedko (z matkiny strany)",
+      "czph": "tá"
     },
     {
-      "th": "พรุ่งนี้",
-      "cz": "zítra",
-      "sk": "zajtra",
-      "czph": "phrung ný"
+      "th": "ยาย",
+      "cz": "babička (z matčiny strany)",
+      "sk": "babička (z matkiny strany)",
+      "czph": "jáj"
     },
     {
-      "th": "เมื่อวาน",
-      "cz": "včera",
-      "sk": "včera",
-      "czph": "múa ván"
+      "th": "ลุง",
+      "cz": "strýc (starší bratr rodičů)",
+      "sk": "strýko (starší brat rodičov)",
+      "czph": "lung"
     },
     {
-      "th": "เช้า",
-      "cz": "ráno",
-      "sk": "ráno",
-      "czph": "čao"
+      "th": "ปา",
+      "cz": "teta (starší sestra rodičů)",
+      "sk": "teta (staršia sestra rodičov)",
+      "czph": "pá"
     },
     {
-      "th": "บ่าย",
-      "cz": "odpoledne",
-      "sk": "poobedie",
-      "czph": "báj"
+      "th": "น้า",
+      "cz": "teta, strýc (ml.bratr nebo sestra matky)",
+      "sk": "teta, strýc (ml.bratr nebo sestra matky)",
+      "czph": "ná"
     },
     {
-      "th": "เย็น",
-      "cz": "večer",
-      "sk": "večer",
-      "czph": "jen"
+      "th": "อา",
+      "cz": "teta, strýc (ml.bratr nebo sestra otce)",
+      "sk": "teta, strýc (ml.bratr nebo sestra otce)",
+      "czph": "á"
     },
     {
-      "th": "คืน",
-      "cz": "noc",
-      "sk": "noc",
-      "czph": "khún"
+      "th": "พ่อ",
+      "cz": "otec",
+      "sk": "otec",
+      "czph": "phó"
     },
     {
-      "th": "วันจันทร์",
-      "cz": "pondělí",
-      "sk": "pondelok",
-      "czph": "van džan"
+      "th": "แม่",
+      "cz": "matka",
+      "sk": "matka",
+      "czph": "mé"
     },
     {
-      "th": "วันอังคาร",
-      "cz": "úterý",
-      "sk": "utorok",
-      "czph": "van anghán"
+      "th": "ลูกชาย",
+      "cz": "syn",
+      "sk": "syn",
+      "czph": "lúk čáj"
     },
     {
-      "th": "วันพุธ",
-      "cz": "středa",
-      "sk": "streda",
-      "czph": "van phut"
+      "th": "ลูกสาว",
+      "cz": "dcera",
+      "sk": "dcéra",
+      "czph": "lúk sáu"
     },
     {
-      "th": "วันพฤหัสบดี",
-      "cz": "čtvrtek",
-      "sk": "štvrtok",
-      "czph": "van phin hat bodý"
+      "th": "พี่ชาย",
+      "cz": "bratr (starší)",
+      "sk": "brat (starší)",
+      "czph": "phý čáj"
     },
     {
-      "th": "วันศุกร์",
-      "cz": "pátek",
-      "sk": "piatok",
-      "czph": "van suk"
+      "th": "พี่สาว",
+      "cz": "sestra (starší)",
+      "sk": "sestra (starší)",
+      "czph": "phý sáu"
     },
     {
-      "th": "วันเสาร์",
-      "cz": "sobota",
-      "sk": "sobota",
-      "czph": "van sao"
+      "th": "น้องชาย",
+      "cz": "bratr (mladší)",
+      "sk": "brat (mladší)",
+      "czph": "nóng čáj"
     },
     {
-      "th": "วันอาทิตย์",
-      "cz": "neděle",
-      "sk": "nedeľa",
-      "czph": "van áthyt"
+      "th": "น้องสาว",
+      "cz": "sestra (mladší)",
+      "sk": "sestra (mladší)",
+      "czph": "nóng sáu"
     },
     {
-      "th": "ชั่วโมง",
-      "cz": "hodina",
-      "sk": "hodina",
-      "czph": "čúa móng"
+      "th": "ลูกพี่ ลูกน้อง",
+      "cz": "sestřenice, bratranec",
+      "sk": "sesternica, bratranec",
+      "czph": "lúk phý, lúk nóng"
     },
     {
-      "th": "นาที",
-      "cz": "minuta",
-      "sk": "minúta",
-      "czph": "náthý"
+      "th": "หลาน",
+      "cz": "vnouče",
+      "sk": "vnuk",
+      "czph": "lán"
     },
     {
-      "th": "ตอนนี้",
-      "cz": "teď",
-      "sk": "teraz",
-      "czph": "tón ný"
+      "th": "หลานชาย",
+      "cz": "synovec",
+      "sk": "synovec",
+      "czph": "lán čáj"
+    },
+    {
+      "th": "หลานสาว",
+      "cz": "neteř",
+      "sk": "neteř",
+      "czph": "lán sáu"
+    },
+    {
+      "th": "สาม ี",
+      "cz": "manžel",
+      "sk": "manžel",
+      "czph": "sámí"
+    },
+    {
+      "th": "ภรรยา",
+      "cz": "manželka",
+      "sk": "manželka",
+      "czph": "phanrajá"
+    },
+    {
+      "th": "เมีย",
+      "cz": "manželka",
+      "sk": "manželka",
+      "czph": "míja"
+    },
+    {
+      "th": "พ่อแม่",
+      "cz": "rodiče",
+      "sk": "rodičia",
+      "czph": "phó mé"
+    },
+    {
+      "th": "ลูก",
+      "cz": "dítě",
+      "sk": "dieťa",
+      "czph": "lúk"
+    },
+    {
+      "th": "ลูกชายคนโต",
+      "cz": "syn (nejstarší)",
+      "sk": "syn (najstarší)",
+      "czph": "lúk čáj khontó"
+    },
+    {
+      "th": "ลูกสาวคนรอง",
+      "cz": "dcera (druhorozená)",
+      "sk": "dcéra (druhorodená)",
+      "czph": "lúk sáu khon róng"
+    },
+    {
+      "th": "ลูกคนสุดท้อง",
+      "cz": "dítě (nejmladší)",
+      "sk": "dieťa (najmladšie)",
+      "czph": "lúk khon sut thóng"
+    },
+    {
+      "th": "ลูกสาวคนโต",
+      "cz": "dcera (nejstarší)",
+      "sk": "dcéra (najstaršia)",
+      "czph": "lúk sau khontó"
+    },
+    {
+      "th": "ลูกชายคนรอง",
+      "cz": "syn (druhorozený)",
+      "sk": "syn (druhorodený)",
+      "czph": "lúk čáj khon róng"
+    },
+    {
+      "th": "พ่อตา",
+      "cz": "tchán (otec manželky)",
+      "sk": "tchán (otec manželky)",
+      "czph": "phó tá"
+    },
+    {
+      "th": "พ่อสาม ี",
+      "cz": "tchán (otec manžela)",
+      "sk": "tchán (otec manžela)",
+      "czph": "phó sámí"
+    },
+    {
+      "th": "แม่ยาย",
+      "cz": "tchyně (matka manželky)",
+      "sk": "tchyně (matka manželky)",
+      "czph": "mé jáj"
+    },
+    {
+      "th": "แม่สามี",
+      "cz": "tchyně (matka manžela)",
+      "sk": "tchyně (matka manžela)",
+      "czph": "mé sámí"
+    },
+    {
+      "th": "ลูกสะใภ้",
+      "cz": "švagrová",
+      "sk": "švagr (manželka ml. brata)",
+      "czph": "lúk saphaj"
+    },
+    {
+      "th": "ลูกเขย",
+      "cz": "švagr",
+      "sk": "švagr",
+      "czph": "lúk khej"
+    },
+    {
+      "th": "พี่สะใภ ้",
+      "cz": "švagrová (manželka st.bratra)",
+      "sk": "švagrová (manželka st.bratra)",
+      "czph": "phý saphaj"
+    },
+    {
+      "th": "พี่เขย",
+      "cz": "švagr (manžel st.sestry)",
+      "sk": "švagr (manžel staršej sestry)",
+      "czph": "phý khéj"
+    },
+    {
+      "th": "น้องสะใภ้",
+      "cz": "švagrová(manželka ml.bratra)",
+      "sk": "švagrová (manželka mladšieho brata)",
+      "czph": "nóng saphaj"
+    },
+    {
+      "th": "น้องเขย",
+      "cz": "švagr (manžel ml. sestry)",
+      "sk": "švagr (manžel mladšej sestry)",
+      "czph": "nóng khéj"
     }
   ],
   "sentences": [
     {
-      "th": "วันนี้วันจันทร์",
-      "cz": "Dnes je pondělí.",
-      "sk": "Dnes je pondelok.",
-      "czph": "van ný van džan"
+      "th": "ไป เที่ยว ทะเล กัน เถอะ",
+      "cz": "Pojďme k moři.",
+      "sk": "Poďme k moru.",
+      "czph": "paj thiau thalé kan théóa"
     },
     {
-      "th": "พรุ่งนี้วันอังคาร",
-      "cz": "Zítra je úterý.",
-      "sk": "Zajtra je utorok.",
-      "czph": "phrung ný van anghán"
+      "th": "ฉัน รู้สึก ไม่ สบาย",
+      "cz": "Necítím se dobře.",
+      "sk": "Necítim sa dobre.",
+      "czph": "čan rú suk maj sabáj"
     },
     {
-      "th": "ตอนเช้า",
-      "cz": "Ráno.",
-      "sk": "Ráno.",
-      "czph": "tón čao"
+      "th": "รถไฟ จะ ออก กี่ โมง",
+      "cz": "V kolik hodin odjíždí vlak?",
+      "sk": "O koľkej odchádza vlak?",
+      "czph": "rot faj dža aok kí móng"
     },
     {
-      "th": "เจอกันตอนบ่าย",
-      "cz": "Uvidíme se odpoledne.",
-      "sk": "Uvidíme sa poobede.",
-      "czph": "džéó kan tón báj"
+      "th": "คุณ จะ ไป ไหน ครับ",
+      "cz": "Kam jdete?",
+      "sk": "Kam idete?",
+      "czph": "khun dža paj naj khrap"
     },
     {
-      "th": "เมื่อวานสนุกมาก",
-      "cz": "Včera to byla zábava.",
-      "sk": "Včera to bola zábava.",
-      "czph": "múa ván sanuk mák"
+      "th": "ฉัน อยาก ซื้อ ของฝาก",
+      "cz": "Chci si koupit suvenýry.",
+      "sk": "Chcem si kúpiť suveníry.",
+      "czph": "čan ják sú khóng fák"
     },
     {
-      "th": "ตอนนี้เวลาเท่าไหร่",
-      "cz": "Kolik je teď hodin?",
-      "sk": "Koľko je teraz hodín?",
-      "czph": "tón ný velá thao raj"
+      "th": "หนังสือ เล่ม นี้ สนุก มาก",
+      "cz": "Tato kniha je velmi zábavná.",
+      "sk": "Táto kniha je veľmi zábavná.",
+      "czph": "nangsú lém ný sanuk mák"
     },
     {
-      "th": "สามชั่วโมง",
-      "cz": "Tři hodiny.",
-      "sk": "Tri hodiny.",
-      "czph": "sám čúa móng"
-    },
-    {
-      "th": "เจอกันวันศุกร์",
-      "cz": "Uvidíme se v pátek.",
-      "sk": "Uvidíme sa v piatok.",
-      "czph": "džéó kan van suk"
-    },
-    {
-      "th": "ตอนเย็นกินข้าว",
-      "cz": "Večer jím jídlo.",
-      "sk": "Večer jem jedlo.",
-      "czph": "tón jen kin kháu"
-    },
-    {
-      "th": "เดือนนี้",
-      "cz": "Tento měsíc.",
-      "sk": "Tento mesiac.",
-      "czph": "dúan ný"
+      "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
+      "cz": "Můžete to prosím zopakovat?",
+      "sk": "Môžete to prosím zopakovať?",
+      "czph": "čuaj phút ík khrang daj maj khrap"
     }
   ]
 }

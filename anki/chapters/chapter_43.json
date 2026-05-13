@@ -1,0 +1,251 @@
+{
+  "chapter_id": 43,
+  "title_cz": "Kostra",
+  "title_sk": "Kostra",
+  "title_th": "Kostra",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ร่างกายมนุษย์",
+      "cz": "lidské tělo",
+      "sk": "ľudské telo",
+      "czph": "ráng káj manut"
+    },
+    {
+      "th": "โครงกระดกู",
+      "cz": "kostra",
+      "sk": "kostra",
+      "czph": "khrong kradúk"
+    },
+    {
+      "th": "กระโหลกศีรษะ",
+      "cz": "lebka",
+      "sk": "lebka",
+      "czph": "kralók sísa"
+    },
+    {
+      "th": "กระดูกสะบัก",
+      "cz": "lopatka",
+      "sk": "lopatka",
+      "czph": "kradúk sabak"
+    },
+    {
+      "th": "กระดูกไหปลาร้า",
+      "cz": "klíční kost",
+      "sk": "klíčna kost",
+      "czph": "kradúk hajplárá"
+    },
+    {
+      "th": "กระดูกหน้าอก",
+      "cz": "prsní kost",
+      "sk": "prsná kost",
+      "czph": "kradúk náok"
+    },
+    {
+      "th": "กระดูกซี่โครง",
+      "cz": "žebro",
+      "sk": "žebro",
+      "czph": "kradúk síkhróng"
+    },
+    {
+      "th": "กระดูกสันหลัง",
+      "cz": "páteř",
+      "sk": "chrbtica",
+      "czph": "kradúk sanlang"
+    },
+    {
+      "th": "กระดูกบั้นเอว",
+      "cz": "pánev",
+      "sk": "pánev",
+      "czph": "kradúk ban éu"
+    },
+    {
+      "th": "ลูกสะบ้า",
+      "cz": "koleno (jablko)",
+      "sk": "koleno (jablko)",
+      "czph": "lúk sabá"
+    },
+    {
+      "th": "ร่างกาย",
+      "cz": "tělo",
+      "sk": "telo",
+      "czph": "ráng káj"
+    },
+    {
+      "th": "เส้นผม",
+      "cz": "vlasy",
+      "sk": "vlasy",
+      "czph": "sen phom"
+    },
+    {
+      "th": "ใบหน้า",
+      "cz": "obličej",
+      "sk": "tvár",
+      "czph": "baj ná"
+    },
+    {
+      "th": "ปาก",
+      "cz": "ústa",
+      "sk": "ústa",
+      "czph": "pák"
+    },
+    {
+      "th": "คาง",
+      "cz": "brada",
+      "sk": "brada",
+      "czph": "kháng"
+    },
+    {
+      "th": "คอ",
+      "cz": "krk",
+      "sk": "krk",
+      "czph": "khó"
+    },
+    {
+      "th": "ลูกกระเดือก",
+      "cz": "ohryzek",
+      "sk": "ohryzek",
+      "czph": "lúk kradúak"
+    },
+    {
+      "th": "ไหล่ / บ่า",
+      "cz": "rameno",
+      "sk": "rameno",
+      "czph": "laj / bá"
+    },
+    {
+      "th": "แขน",
+      "cz": "paže (celá)",
+      "sk": "ruka (celá)",
+      "czph": "khén"
+    },
+    {
+      "th": "ต้นแขน",
+      "cz": "paže (horní část)",
+      "sk": "paže (horní část)",
+      "czph": "ton khén"
+    },
+    {
+      "th": "ขอศอก",
+      "cz": "loket",
+      "sk": "lakeť",
+      "czph": "khósók"
+    },
+    {
+      "th": "ท้องแขน",
+      "cz": "předloktí",
+      "sk": "predlaktie",
+      "czph": "thóng khén"
+    },
+    {
+      "th": "รักแร้",
+      "cz": "podpaží",
+      "sk": "podohrie",
+      "czph": "rakré"
+    },
+    {
+      "th": "หลัง",
+      "cz": "záda",
+      "sk": "chrbát",
+      "czph": "lang"
+    },
+    {
+      "th": "หน้าอก",
+      "cz": "prsa, hruď",
+      "sk": "hrudník",
+      "czph": "náok"
+    },
+    {
+      "th": "เอว",
+      "cz": "pas (med.)",
+      "sk": "pás (med.)",
+      "czph": "éu"
+    },
+    {
+      "th": "ช่องท้อง",
+      "cz": "břicho",
+      "sk": "brucho",
+      "czph": "čóng thóng"
+    },
+    {
+      "th": "ก้น",
+      "cz": "hýždě, zadek",
+      "sk": "zadok",
+      "czph": "kon"
+    },
+    {
+      "th": "สะโพก",
+      "cz": "bok, kyčel",
+      "sk": "bok, bedro",
+      "czph": "saphók"
+    },
+    {
+      "th": "ขา",
+      "cz": "noha",
+      "sk": "noha",
+      "czph": "khá"
+    },
+    {
+      "th": "ต้นขา",
+      "cz": "stehno",
+      "sk": "stehno",
+      "czph": "ton khá"
+    },
+    {
+      "th": "หัวเข่า",
+      "cz": "koleno",
+      "sk": "koleno",
+      "czph": "húa khau"
+    },
+    {
+      "th": "น่อง",
+      "cz": "lýtko",
+      "sk": "lýtko",
+      "czph": "nóng"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน รู้สึก ไม่ สบาย",
+      "cz": "Necítím se dobře.",
+      "sk": "Necítim sa dobre.",
+      "czph": "čan rú suk maj sabáj"
+    },
+    {
+      "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
+      "cz": "Můžete mi prosím otevřít dveře?",
+      "sk": "Môžete mi prosím otvoriť dvere?",
+      "czph": "čuaj pöt pona tú haj nój khrap"
+    },
+    {
+      "th": "รถไฟ จะ ออก กี่ โมง",
+      "cz": "V kolik hodin odjíždí vlak?",
+      "sk": "O koľkej odchádza vlak?",
+      "czph": "rot faj dža aok kí móng"
+    },
+    {
+      "th": "เขา ทำงาน ที่ โรงพยาบาล",
+      "cz": "On pracuje v nemocnici.",
+      "sk": "On pracuje v nemocnici.",
+      "czph": "khau tham gán thí róng pha já bán"
+    },
+    {
+      "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
+      "cz": "Můžete to prosím zopakovat?",
+      "sk": "Môžete to prosím zopakovať?",
+      "czph": "čuaj phút ík khrang daj maj khrap"
+    },
+    {
+      "th": "แมว ตัว นี้ น่ารัก มาก",
+      "cz": "Tato kočka je velmi roztomilá.",
+      "sk": "Táto mačka je veľmi roztomilá.",
+      "czph": "maéu túa ný ná rak mák"
+    },
+    {
+      "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
+      "cz": "Včera jsme šli do kina.",
+      "sk": "Včera sme išli do kina.",
+      "czph": "phuak rao paj dú nang múa ván ný"
+    }
+  ]
+}

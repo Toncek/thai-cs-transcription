@@ -1,0 +1,203 @@
+{
+  "chapter_id": 28,
+  "title_cz": "Nákupy II",
+  "title_sk": "Nákupy II",
+  "title_th": "Nákupy II",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "เนึ้อวัว",
+      "cz": "hovězí maso",
+      "sk": "hovädzie mäso",
+      "czph": "núa vua"
+    },
+    {
+      "th": "เนึ้อหมู",
+      "cz": "vepřové maso",
+      "sk": "bravčové mäso",
+      "czph": "núa mú"
+    },
+    {
+      "th": "เนึ้อไก่",
+      "cz": "slepičí maso",
+      "sk": "sliepčie mäso",
+      "czph": "núa kaj"
+    },
+    {
+      "th": "หอย",
+      "cz": "ústřice",
+      "sk": "ústřice",
+      "czph": "hój"
+    },
+    {
+      "th": "ปลา",
+      "cz": "ryba",
+      "sk": "ryba",
+      "czph": "plá"
+    },
+    {
+      "th": "กู้ง",
+      "cz": "kreveta",
+      "sk": "kreveta",
+      "czph": "kung"
+    },
+    {
+      "th": "ปู",
+      "cz": "krab",
+      "sk": "krab",
+      "czph": "pú"
+    },
+    {
+      "th": "ไข่",
+      "cz": "vejce",
+      "sk": "vajcia",
+      "czph": "khaj"
+    },
+    {
+      "th": "อาหารกรแปอง",
+      "cz": "konzerva",
+      "sk": "konzerva",
+      "czph": "áhán krapong"
+    },
+    {
+      "th": "เครึ่องปรุงรส",
+      "cz": "koření",
+      "sk": "koření",
+      "czph": "khrúang prung rot"
+    },
+    {
+      "th": "นํ้าสลัด",
+      "cz": "dresing",
+      "sk": "dresing",
+      "czph": "nám salat"
+    },
+    {
+      "th": "นํ้าปลา",
+      "cz": "rybí omáčka",
+      "sk": "rybia omáčka",
+      "czph": "nám plá"
+    },
+    {
+      "th": "ซีอิ๊ว",
+      "cz": "sojová omáčka",
+      "sk": "sójová omáčka",
+      "czph": "sí íju"
+    },
+    {
+      "th": "นํ้าส้มสายช ู",
+      "cz": "ocet",
+      "sk": "ocot",
+      "czph": "nám som sájčú"
+    },
+    {
+      "th": "นํ้าตาล",
+      "cz": "cukr",
+      "sk": "cukor",
+      "czph": "nám tán"
+    },
+    {
+      "th": "เกลือ",
+      "cz": "sůl",
+      "sk": "sůl",
+      "czph": "klúa"
+    },
+    {
+      "th": "พริกไทย",
+      "cz": "pepř",
+      "sk": "čierne korenie",
+      "czph": "phryk thaj"
+    },
+    {
+      "th": "ซอสมะเขือเทศ",
+      "cz": "kečup",
+      "sk": "kečup",
+      "czph": "sót makchuathét"
+    },
+    {
+      "th": "ซอส",
+      "cz": "omáčka",
+      "sk": "omáčka",
+      "czph": "sót"
+    },
+    {
+      "th": "มายองเนส",
+      "cz": "majonéza",
+      "sk": "majonéza",
+      "czph": "májóngnét"
+    },
+    {
+      "th": "น ๋ามัน",
+      "cz": "olej",
+      "sk": "olej",
+      "czph": "nám man"
+    },
+    {
+      "th": "ใบเสร็จรับเงิน",
+      "cz": "účet, stvrzenka",
+      "sk": "účet, stvrzenka",
+      "czph": "baj set rap ngen"
+    },
+    {
+      "th": "บิล",
+      "cz": "účet, stvrzenka",
+      "sk": "účet, stvrzenka",
+      "czph": "bin"
+    },
+    {
+      "th": "ลดราคา",
+      "cz": "sleva",
+      "sk": "zľava",
+      "czph": "lot rákhá"
+    },
+    {
+      "th": "สินค้าราคาพเิ ศษ",
+      "cz": "speciální nabídka",
+      "sk": "špeciálna ponuka",
+      "czph": "sinkhá rákhá physét"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "พรุ่งนี้ เจอ กัน นะ",
+      "cz": "Uvidíme se zítra.",
+      "sk": "Uvidíme sa zajtra.",
+      "czph": "phrung ný džéó kan na"
+    },
+    {
+      "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
+      "cz": "Můžete mi prosím otevřít dveře?",
+      "sk": "Môžete mi prosím otvoriť dvere?",
+      "czph": "čuaj pöt pona tú haj nój khrap"
+    },
+    {
+      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
+      "cz": "Nerozumím thajsky.",
+      "sk": "Nerozumiem po thajsky.",
+      "czph": "čan maj khao džaj phá sá thaj kha"
+    },
+    {
+      "th": "ฉัน รู้สึก ไม่ สบาย",
+      "cz": "Necítím se dobře.",
+      "sk": "Necítim sa dobre.",
+      "czph": "čan rú suk maj sabáj"
+    },
+    {
+      "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
+      "cz": "On se učí anglicky.",
+      "sk": "On sa učí po anglicky.",
+      "czph": "khau kam lang rýjan phá sá ang karidt"
+    },
+    {
+      "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
+      "cz": "Kudy se jde na toaletu?",
+      "sk": "Kadiaľ sa ide na toaletu?",
+      "czph": "hóng nam jú tháng naj kha"
+    },
+    {
+      "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
+      "cz": "Máte rádi čaj nebo kávu?",
+      "sk": "Máte radi čaj alebo kávu?",
+      "czph": "khun čóp dúm čá rú ká fé"
+    }
+  ]
+}

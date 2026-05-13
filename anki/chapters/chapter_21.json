@@ -1,0 +1,323 @@
+{
+  "chapter_id": 21,
+  "title_cz": "Ovocie",
+  "title_sk": "Ovocie",
+  "title_th": "Ovocie",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ผลไม้",
+      "cz": "ovoce",
+      "sk": "ovocie",
+      "czph": "phonlamáj"
+    },
+    {
+      "th": "แอปเปู๊ล",
+      "cz": "jablko",
+      "sk": "jablko",
+      "czph": "éppen"
+    },
+    {
+      "th": "แตงโม",
+      "cz": "meloun",
+      "sk": "meloun",
+      "czph": "téngmó"
+    },
+    {
+      "th": "สาลื่",
+      "cz": "hruška",
+      "sk": "hruška",
+      "czph": "sálí"
+    },
+    {
+      "th": "ส้ม",
+      "cz": "pomeranč",
+      "sk": "pomaranč",
+      "czph": "som"
+    },
+    {
+      "th": "ลูกท้อ",
+      "cz": "broskev",
+      "sk": "broskyňa",
+      "czph": "lúkthó"
+    },
+    {
+      "th": "เมล็ด",
+      "cz": "pecka ovoce",
+      "sk": "jadrovina ovocia",
+      "czph": "malet"
+    },
+    {
+      "th": "องุ่น",
+      "cz": "víno (hroznové)",
+      "sk": "víno (hroznové)",
+      "czph": "angun"
+    },
+    {
+      "th": "กล้วยหอม",
+      "cz": "banán",
+      "sk": "banán",
+      "czph": "kluaj hóm"
+    },
+    {
+      "th": "สับปะรด",
+      "cz": "ananas",
+      "sk": "ananas",
+      "czph": "sapparot"
+    },
+    {
+      "th": "ลูกบ๊วย",
+      "cz": "švestka",
+      "sk": "slivka",
+      "czph": "lúk buaj"
+    },
+    {
+      "th": "มะเดื่อ",
+      "cz": "fík",
+      "sk": "fig",
+      "czph": "madúa"
+    },
+    {
+      "th": "ทับทิม",
+      "cz": "granátové jablko",
+      "sk": "granátové jablko",
+      "czph": "thapthym"
+    },
+    {
+      "th": "แอบปริคอต",
+      "cz": "meruňka",
+      "sk": "marhuľa",
+      "czph": "épprykhot"
+    },
+    {
+      "th": "พลับ",
+      "cz": "persimmon",
+      "sk": "persimmon",
+      "czph": "phlap"
+    },
+    {
+      "th": "แคนตาลูบ",
+      "cz": "meloun (žlutý)",
+      "sk": "melón (žltý)",
+      "czph": "khéntálúp"
+    },
+    {
+      "th": "เลมอน",
+      "cz": "citrón",
+      "sk": "citrón",
+      "czph": "lémon"
+    },
+    {
+      "th": "มะนาว",
+      "cz": "limeta (citrus)",
+      "sk": "limetka (citrus)",
+      "czph": "manáo"
+    },
+    {
+      "th": "เชอรี่",
+      "cz": "třešeň",
+      "sk": "čerešňa",
+      "czph": "čérý"
+    },
+    {
+      "th": "สตรอเบอรี่",
+      "cz": "jahoda",
+      "sk": "jahoda",
+      "czph": "satróbérý"
+    },
+    {
+      "th": "มะพร้าว",
+      "cz": "kokosový ořech",
+      "sk": "kokosový ořech",
+      "czph": "maphráu"
+    },
+    {
+      "th": "เกรฟฟรุต",
+      "cz": "grapefruit",
+      "sk": "grapefruit",
+      "czph": "krépfrut"
+    },
+    {
+      "th": "ส้มโอ",
+      "cz": "pomelo",
+      "sk": "pomelo",
+      "czph": "som ó"
+    },
+    {
+      "th": "อะโวคาโด",
+      "cz": "avokádo",
+      "sk": "avokádo",
+      "czph": "avókhádó"
+    },
+    {
+      "th": "มะละกอ",
+      "cz": "papája",
+      "sk": "papája",
+      "czph": "malakó"
+    },
+    {
+      "th": "ทุเรียน",
+      "cz": "durian",
+      "sk": "durian",
+      "czph": "thuryjan"
+    },
+    {
+      "th": "มังคุด",
+      "cz": "mangosten",
+      "sk": "mangosten",
+      "czph": "mangkhut"
+    },
+    {
+      "th": "เงาะ",
+      "cz": "rambutan",
+      "sk": "rambutan",
+      "czph": "ngo"
+    },
+    {
+      "th": "ลําไย",
+      "cz": "longan",
+      "sk": "longan",
+      "czph": "lamjaj"
+    },
+    {
+      "th": "ลางสาด",
+      "cz": "lansat",
+      "sk": "lansat",
+      "czph": "lángsát"
+    },
+    {
+      "th": "ลิ้นจี่",
+      "cz": "linčí",
+      "sk": "linčí",
+      "czph": "lindží"
+    },
+    {
+      "th": "ละมุด",
+      "cz": "sapodilla",
+      "sk": "sapodilla",
+      "czph": "lamut"
+    },
+    {
+      "th": "น้อยหน่า",
+      "cz": "custard apple",
+      "sk": "custard apple",
+      "czph": "nójná"
+    },
+    {
+      "th": "ชมพู่",
+      "cz": "rose apple",
+      "sk": "rose apple",
+      "czph": "čompú"
+    },
+    {
+      "th": "ขนุน",
+      "cz": "jack fruit",
+      "sk": "jack fruit",
+      "czph": "khanun"
+    },
+    {
+      "th": "ลูกบัว",
+      "cz": "lotosové semeno",
+      "sk": "lotusové semeno",
+      "czph": "lúk bua"
+    },
+    {
+      "th": "มะม่วง",
+      "cz": "mango",
+      "sk": "mango",
+      "czph": "mamuang"
+    },
+    {
+      "th": "ลูกตาล",
+      "cz": "palmyra",
+      "sk": "palmyra",
+      "czph": "lúk tán"
+    },
+    {
+      "th": "สาเก",
+      "cz": "chlebovník",
+      "sk": "chlebovník",
+      "czph": "sáké"
+    },
+    {
+      "th": "มะยม",
+      "cz": "star gooseberry",
+      "sk": "star gooseberry",
+      "czph": "majom"
+    },
+    {
+      "th": "เสาวรส",
+      "cz": "passion fruit",
+      "sk": "passion fruit",
+      "czph": "sauvarot"
+    },
+    {
+      "th": "กีวี",
+      "cz": "kiwi",
+      "sk": "kiwi",
+      "czph": "kýví"
+    },
+    {
+      "th": "ก้าน",
+      "cz": "stopka",
+      "sk": "stopka",
+      "czph": "kán"
+    },
+    {
+      "th": "เมล็ด",
+      "cz": "semeno (ovoce)",
+      "sk": "semeno (ovocie)",
+      "czph": "malet"
+    },
+    {
+      "th": "เปลือก",
+      "cz": "kůra (ovoce)",
+      "sk": "kůra (ovoce)",
+      "czph": "plúak"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ไป เที่ยว ทะเล กัน เถอะ",
+      "cz": "Pojďme k moři.",
+      "sk": "Poďme k moru.",
+      "czph": "paj thiau thalé kan théóa"
+    },
+    {
+      "th": "แมว ตัว นี้ น่ารัก มาก",
+      "cz": "Tato kočka je velmi roztomilá.",
+      "sk": "Táto mačka je veľmi roztomilá.",
+      "czph": "maéu túa ný ná rak mák"
+    },
+    {
+      "th": "หนังสือ เล่ม นี้ สนุก มาก",
+      "cz": "Tato kniha je velmi zábavná.",
+      "sk": "Táto kniha je veľmi zábavná.",
+      "czph": "nangsú lém ný sanuk mák"
+    },
+    {
+      "th": "พรุ่งนี้ เจอ กัน นะ",
+      "cz": "Uvidíme se zítra.",
+      "sk": "Uvidíme sa zajtra.",
+      "czph": "phrung ný džéó kan na"
+    },
+    {
+      "th": "อากาศ หนาว มาก วัน นี้",
+      "cz": "Dnes je velmi chladno.",
+      "sk": "Dnes je veľmi chladno.",
+      "czph": "ákát náu mák van ný"
+    },
+    {
+      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
+      "cz": "Je tady blízko restaurace?",
+      "sk": "Je tu blízko reštaurácia?",
+      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+    },
+    {
+      "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
+      "cz": "Včera jsme šli do kina.",
+      "sk": "Včera sme išli do kina.",
+      "czph": "phuak rao paj dú nang múa ván ný"
+    }
+  ]
+}

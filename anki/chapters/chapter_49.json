@@ -1,0 +1,251 @@
+{
+  "chapter_id": 49,
+  "title_cz": "Prídavné mená III",
+  "title_sk": "Prídavné mená III",
+  "title_th": "Prídavné mená III",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "เผ็ด",
+      "cz": "pálivý",
+      "sk": "pálivý",
+      "czph": "phet"
+    },
+    {
+      "th": "เปรี้ยว",
+      "cz": "kyselý",
+      "sk": "kyselý",
+      "czph": "pryjao"
+    },
+    {
+      "th": "หวาน",
+      "cz": "sladký",
+      "sk": "sladký",
+      "czph": "ván"
+    },
+    {
+      "th": "เค็ม",
+      "cz": "slaný",
+      "sk": "slaný",
+      "czph": "khem"
+    },
+    {
+      "th": "จืด",
+      "cz": "lehký, light",
+      "sk": "ľahký, light",
+      "czph": "džút"
+    },
+    {
+      "th": "จัด",
+      "cz": "silný",
+      "sk": "silný",
+      "czph": "džat"
+    },
+    {
+      "th": "น่ากลียด",
+      "cz": "ošklivý",
+      "sk": "škaredý",
+      "czph": "ná klijat"
+    },
+    {
+      "th": "สวย",
+      "cz": "hezký, krásný",
+      "sk": "pekný, krásny",
+      "czph": "suaj"
+    },
+    {
+      "th": "สกปรก",
+      "cz": "špinavý",
+      "sk": "špinavý",
+      "czph": "sok kaprok"
+    },
+    {
+      "th": "สะอาด",
+      "cz": "čistý",
+      "sk": "čistý",
+      "czph": "sa át"
+    },
+    {
+      "th": "เงียบ",
+      "cz": "tichý, klidný",
+      "sk": "tichý, pokojný",
+      "czph": "ngyjap"
+    },
+    {
+      "th": "อึกทึก, จอแจ",
+      "cz": "hlučný",
+      "sk": "hlučný",
+      "czph": "úk kathúk, džódžé"
+    },
+    {
+      "th": "ชอบ",
+      "cz": "milý",
+      "sk": "milý",
+      "czph": "čóp"
+    },
+    {
+      "th": "เกลียด",
+      "cz": "odporný, nenáviděný",
+      "sk": "odporný, nenávidený",
+      "czph": "klijat"
+    },
+    {
+      "th": "เก่ง",
+      "cz": "vynikající, výborný",
+      "sk": "vynikajúci, výborný",
+      "czph": "kéng"
+    },
+    {
+      "th": "ไม่เก่ง",
+      "cz": "špatný (výkon)",
+      "sk": "špatný (výkon)",
+      "czph": "maj kéng"
+    },
+    {
+      "th": "เรียบ, ขรึม",
+      "cz": "hladký, rovný",
+      "sk": "hladký, rovný",
+      "czph": "rýjap, khrúm"
+    },
+    {
+      "th": "ฉูดฉาด",
+      "cz": "nápadný",
+      "sk": "nápadný",
+      "czph": "čút čát"
+    },
+    {
+      "th": "สําคัญ",
+      "cz": "důležitý, významný",
+      "sk": "dôležitý, významný",
+      "czph": "samkhan"
+    },
+    {
+      "th": "มีชื่อเสียง",
+      "cz": "slavný, proslulý",
+      "sk": "slávny, preslávny",
+      "czph": "mí čú sijang"
+    },
+    {
+      "th": "สุข",
+      "cz": "šťastný",
+      "sk": "šťastný",
+      "czph": "suk"
+    },
+    {
+      "th": "ทุกข์",
+      "cz": "nešťastný",
+      "sk": "nešťastný",
+      "czph": "thuk"
+    },
+    {
+      "th": "หึงหวง",
+      "cz": "žárlivý",
+      "sk": "žiarlivý",
+      "czph": "hung húang"
+    },
+    {
+      "th": "เจ้าชู้",
+      "cz": "nevěrný, záletník",
+      "sk": "neverný, zrádca",
+      "czph": "džau čú"
+    },
+    {
+      "th": "โบราณ",
+      "cz": "tradiční, starobylý",
+      "sk": "tradičný, starobylý",
+      "czph": "bó rán"
+    },
+    {
+      "th": "สมัย",
+      "cz": "moderní",
+      "sk": "moderný",
+      "czph": "sa maj"
+    },
+    {
+      "th": "คม",
+      "cz": "ostrý",
+      "sk": "ostrý",
+      "czph": "khom"
+    },
+    {
+      "th": "ทื่อ",
+      "cz": "tupý",
+      "sk": "tupý",
+      "czph": "thú"
+    },
+    {
+      "th": "ฉลาด",
+      "cz": "chytrý",
+      "sk": "chytrý",
+      "czph": "čalád"
+    },
+    {
+      "th": "โง่เง่า",
+      "cz": "hloupý",
+      "sk": "hlúpy",
+      "czph": "ngó ngau"
+    },
+    {
+      "th": "บ้า",
+      "cz": "bláznivý",
+      "sk": "bláznivý",
+      "czph": "bá"
+    },
+    {
+      "th": "รวย",
+      "cz": "bohatý",
+      "sk": "bohatý",
+      "czph": "rúaj"
+    },
+    {
+      "th": "คนจน",
+      "cz": "chudý",
+      "sk": "chudý",
+      "czph": "khon džon"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
+      "cz": "Rád jím thajské jídlo.",
+      "sk": "Rád jem thajské jedlo.",
+      "czph": "čan čóp kin á hán thaj khrap"
+    },
+    {
+      "th": "ฉัน อยาก ซื้อ ของฝาก",
+      "cz": "Chci si koupit suvenýry.",
+      "sk": "Chcem si kúpiť suveníry.",
+      "czph": "čan ják sú khóng fák"
+    },
+    {
+      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
+      "cz": "Tohle jídlo je trochu moc pálivé.",
+      "sk": "Toto jedlo je trochu príliš pikantné.",
+      "czph": "á hán džán ný phet paj nój"
+    },
+    {
+      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
+      "cz": "Je tady blízko restaurace?",
+      "sk": "Je tu blízko reštaurácia?",
+      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+    },
+    {
+      "th": "ฉัน รู้สึก ไม่ สบาย",
+      "cz": "Necítím se dobře.",
+      "sk": "Necítim sa dobre.",
+      "czph": "čan rú suk maj sabáj"
+    },
+    {
+      "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
+      "cz": "Kolik stojí tahle košile?",
+      "sk": "Koľko stojí táto košeľa?",
+      "czph": "súa túa ný rá khá thao raj kha"
+    },
+    {
+      "th": "แมว ตัว นี้ น่ารัก มาก",
+      "cz": "Tato kočka je velmi roztomilá.",
+      "sk": "Táto mačka je veľmi roztomilá.",
+      "czph": "maéu túa ný ná rak mák"
+    }
+  ]
+}

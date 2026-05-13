@@ -1,0 +1,209 @@
+{
+  "chapter_id": 74,
+  "title_cz": "Thajsko – provincie I",
+  "title_sk": "Thajsko – provincie I",
+  "title_th": "Thajsko – provincie I",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "จังหวัด",
+      "cz": "provincie",
+      "sk": "provincie",
+      "czph": "džang vat"
+    },
+    {
+      "th": "อํานาจเจริญ",
+      "cz": "Amnat Charoen",
+      "sk": "Amnat Charoen",
+      "czph": "amnát džarén"
+    },
+    {
+      "th": "อางทอง",
+      "cz": "Ang Thong",
+      "sk": "Ang Thong",
+      "czph": "áng thong"
+    },
+    {
+      "th": "อยุธยา",
+      "cz": "Ayuthaya",
+      "sk": "Ayuthaya",
+      "czph": "ajuthajá"
+    },
+    {
+      "th": "กรุงเทพ",
+      "cz": "Bangkok",
+      "sk": "Bangkok",
+      "czph": "krung thép"
+    },
+    {
+      "th": "บุรีรัมย",
+      "cz": "Buriram",
+      "sk": "Buriram",
+      "czph": "burý ram"
+    },
+    {
+      "th": "ฉะเชิงเทรา",
+      "cz": "Chachoengsao",
+      "sk": "Chachoengsao",
+      "czph": "čačengsao"
+    },
+    {
+      "th": "ชัยนาท",
+      "cz": "Chai Nat",
+      "sk": "Chai Nat",
+      "czph": "čaj nát"
+    },
+    {
+      "th": "ชัยภูมิ",
+      "cz": "Chaiyaphum",
+      "sk": "Chaiyaphum",
+      "czph": "čajaphúmi"
+    },
+    {
+      "th": "จันทบุรี",
+      "cz": "Chanthaburi",
+      "sk": "Chanthaburi",
+      "czph": "džantha burý"
+    },
+    {
+      "th": "เชียงใหม",
+      "cz": "Chiang Mai",
+      "sk": "Chiang Mai",
+      "czph": "čiang maj"
+    },
+    {
+      "th": "เชียงราย",
+      "cz": "Chiang Rai",
+      "sk": "Chiang Rai",
+      "czph": "čiang ráj"
+    },
+    {
+      "th": "ชลบุริ",
+      "cz": "Chonburi",
+      "sk": "Chonburi",
+      "czph": "čon burý"
+    },
+    {
+      "th": "ชุมพร",
+      "cz": "Chumphon",
+      "sk": "Chumphon",
+      "czph": "čum phon"
+    },
+    {
+      "th": "กาฬสินธุ",
+      "cz": "Kalasin",
+      "sk": "Kalasin",
+      "czph": "kálasinthu"
+    },
+    {
+      "th": "กาํ แพงเพชร",
+      "cz": "Kamphaeng Phet",
+      "sk": "Kamphaeng Phet",
+      "czph": "kamphéng phét"
+    },
+    {
+      "th": "กาญจนบุรี",
+      "cz": "Kanchanaburi",
+      "sk": "Kanchanaburi",
+      "czph": "kándžana burý"
+    },
+    {
+      "th": "ขอนแกน",
+      "cz": "Khon Kaen",
+      "sk": "Khon Kaen",
+      "czph": "khon kén"
+    },
+    {
+      "th": "กระบ ี่",
+      "cz": "Krabi",
+      "sk": "Krabi",
+      "czph": "krabí"
+    },
+    {
+      "th": "ลําปาง",
+      "cz": "Lampang",
+      "sk": "Lampang",
+      "czph": "lampáng"
+    },
+    {
+      "th": "ลําพูน",
+      "cz": "Lamphun",
+      "sk": "Lamphun",
+      "czph": "lamphún"
+    },
+    {
+      "th": "เลย",
+      "cz": "Loei",
+      "sk": "Loei",
+      "czph": "loéj"
+    },
+    {
+      "th": "ลพบุรี",
+      "cz": "Lopburi",
+      "sk": "Lopburi",
+      "czph": "lop burý"
+    },
+    {
+      "th": "แมฮองสอน",
+      "cz": "Mae Hong Son",
+      "sk": "Mae Hong Son",
+      "czph": "mé hong son"
+    },
+    {
+      "th": "มหาสารคาม",
+      "cz": "Maha Sarakham",
+      "sk": "Maha Sarakham",
+      "czph": "mahá sárakhán"
+    },
+    {
+      "th": "มุกดาหาร",
+      "cz": "Mukdahan",
+      "sk": "Mukdahan",
+      "czph": "mukdáhán"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "คุณ ชื่อ อะไร คะ",
+      "cz": "Jak se jmenujete?",
+      "sk": "Ako sa voláte?",
+      "czph": "khun čü a raj kha"
+    },
+    {
+      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
+      "cz": "Prosím, jednu horkou kávu.",
+      "sk": "Prosím, jednu horúcu kávu.",
+      "czph": "khó ká fé rón nung kaéu khrap"
+    },
+    {
+      "th": "ฉัน รู้สึก ไม่ สบาย",
+      "cz": "Necítím se dobře.",
+      "sk": "Necítim sa dobre.",
+      "czph": "čan rú suk maj sabáj"
+    },
+    {
+      "th": "ไป เที่ยว ทะเล กัน เถอะ",
+      "cz": "Pojďme k moři.",
+      "sk": "Poďme k moru.",
+      "czph": "paj thiau thalé kan théóa"
+    },
+    {
+      "th": "วัน นี้ อากาศ ดี มาก",
+      "cz": "Dnes je velmi hezké počasí.",
+      "sk": "Dnes je veľmi pekné počasie.",
+      "czph": "van ný ákát dý mák"
+    },
+    {
+      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
+      "cz": "Rád jím thajské jídlo.",
+      "sk": "Rád jem thajské jedlo.",
+      "czph": "čan čóp kin á hán thaj khrap"
+    },
+    {
+      "th": "แมว ตัว นี้ น่ารัก มาก",
+      "cz": "Tato kočka je velmi roztomilá.",
+      "sk": "Táto mačka je veľmi roztomilá.",
+      "czph": "maéu túa ný ná rak mák"
+    }
+  ]
+}

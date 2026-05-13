@@ -1,0 +1,203 @@
+{
+  "chapter_id": 57,
+  "title_cz": "Úrady I",
+  "title_sk": "Úrady I",
+  "title_th": "Úrady I",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ติดต่อสถานที่ราชการ",
+      "cz": "na úřadech",
+      "sk": "na úradoch",
+      "czph": "tyt tó sathán thý ráčakán"
+    },
+    {
+      "th": "ศาลากลางจังหวัด",
+      "cz": "obecní úřad",
+      "sk": "obecný úrad",
+      "czph": "sálá kláng džangvat"
+    },
+    {
+      "th": "สํานักงานเขต",
+      "cz": "okrskový úřad",
+      "sk": "okrskový úřad",
+      "czph": "samnák ngán khét"
+    },
+    {
+      "th": "ที่ว่าการอําเภอ",
+      "cz": "městský (okres.) úřad",
+      "sk": "mestský (okresný) úrad",
+      "czph": "thý vákán amphé"
+    },
+    {
+      "th": "โรงพยาบาล",
+      "cz": "nemocnice",
+      "sk": "nemocnica",
+      "czph": "róng pha já bán"
+    },
+    {
+      "th": "รถพยาบาล",
+      "cz": "ambulance",
+      "sk": "ambulancia",
+      "czph": "rot phajábán"
+    },
+    {
+      "th": "หมอ/แพทย์",
+      "cz": "doktor",
+      "sk": "doktor",
+      "czph": "mó / phét"
+    },
+    {
+      "th": "นางพยาบาล",
+      "cz": "ošetřovatel, sestra",
+      "sk": "ošetrovateľ, sestra",
+      "czph": "náng phajábán"
+    },
+    {
+      "th": "บัตรตรวจโรค",
+      "cz": "lékařská zpráva",
+      "sk": "lékařská zpráva",
+      "czph": "bat truat rók"
+    },
+    {
+      "th": "ผู้ป็วย",
+      "cz": "pacient",
+      "sk": "pacient",
+      "czph": "phú puaj"
+    },
+    {
+      "th": "เข้าโรงพยาบาล",
+      "cz": "hospitalizace",
+      "sk": "hospitalizácia",
+      "czph": "kháu róng pha já bán"
+    },
+    {
+      "th": "ออกจากโรงพยาบาล",
+      "cz": "propuštění z nemoc.",
+      "sk": "prepustenie z nemocnice",
+      "czph": "ók džák róng pha já bán"
+    },
+    {
+      "th": "ห้องตรวจโรค",
+      "cz": "ordinace",
+      "sk": "ordinácia",
+      "czph": "hong truat rók"
+    },
+    {
+      "th": "ห้องพู้ป็วย",
+      "cz": "nemocniční pokoj",
+      "sk": "nemocničná izba",
+      "czph": "hóng phú puaj"
+    },
+    {
+      "th": "เยี่ยมไข้",
+      "cz": "návštěva nemocného",
+      "sk": "návštěva nemocného",
+      "czph": "jijam khaj"
+    },
+    {
+      "th": "ฉีดยา",
+      "cz": "dát injekci",
+      "sk": "dať injekciu",
+      "czph": "čít já"
+    },
+    {
+      "th": "ตรวจเลือด",
+      "cz": "krevní zkouška",
+      "sk": "krvný test",
+      "czph": "truat lúat"
+    },
+    {
+      "th": "ตรวจปัสสาวะ",
+      "cz": "rozbor moči",
+      "sk": "rozbor moču",
+      "czph": "truat patsava"
+    },
+    {
+      "th": "สถานีตํารวจ",
+      "cz": "policejní stanice",
+      "sk": "policajná stanica",
+      "czph": "satháný tamruat"
+    },
+    {
+      "th": "ปอมตํารวจ",
+      "cz": "policejní hlásič",
+      "sk": "policajný hlásič",
+      "czph": "póm tamruat"
+    },
+    {
+      "th": "ตํารวจ",
+      "cz": "policie",
+      "sk": "policie",
+      "czph": "tamruat"
+    },
+    {
+      "th": "ตํารวจจราจร",
+      "cz": "dopravní policie",
+      "sk": "dopravná polícia",
+      "czph": "tamruat džarádžon"
+    },
+    {
+      "th": "ตํารวจท่องที่ยว",
+      "cz": "turistická policie",
+      "sk": "turistická polícia",
+      "czph": "tamruat thong thýjao"
+    },
+    {
+      "th": "รถตํารวจสายตรวจ",
+      "cz": "policejní vůz",
+      "sk": "policajné vozidlo",
+      "czph": "rot tamruat sájtruat"
+    },
+    {
+      "th": "ศาล",
+      "cz": "soud",
+      "sk": "súd",
+      "czph": "sán"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "บ้าน ของ เขา ใหญ่ มาก",
+      "cz": "Jeho dům je velmi velký.",
+      "sk": "Jeho dom je veľmi veľký.",
+      "czph": "bán khóng khau jaj mák"
+    },
+    {
+      "th": "ฉัน รู้สึก ไม่ สบาย",
+      "cz": "Necítím se dobře.",
+      "sk": "Necítim sa dobre.",
+      "czph": "čan rú suk maj sabáj"
+    },
+    {
+      "th": "ไป เที่ยว ทะเล กัน เถอะ",
+      "cz": "Pojďme k moři.",
+      "sk": "Poďme k moru.",
+      "czph": "paj thiau thalé kan théóa"
+    },
+    {
+      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
+      "cz": "Nerozumím thajsky.",
+      "sk": "Nerozumiem po thajsky.",
+      "czph": "čan maj khao džaj phá sá thaj kha"
+    },
+    {
+      "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
+      "cz": "Včera jsme šli do kina.",
+      "sk": "Včera sme išli do kina.",
+      "czph": "phuak rao paj dú nang múa ván ný"
+    },
+    {
+      "th": "ฉัน อยาก ซื้อ ของฝาก",
+      "cz": "Chci si koupit suvenýry.",
+      "sk": "Chcem si kúpiť suveníry.",
+      "czph": "čan ják sú khóng fák"
+    },
+    {
+      "th": "หนังสือ เล่ม นี้ สนุก มาก",
+      "cz": "Tato kniha je velmi zábavná.",
+      "sk": "Táto kniha je veľmi zábavná.",
+      "czph": "nangsú lém ný sanuk mák"
+    }
+  ]
+}

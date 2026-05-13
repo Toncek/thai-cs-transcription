@@ -1,0 +1,293 @@
+{
+  "chapter_id": 44,
+  "title_cz": "Nemocnica",
+  "title_sk": "Nemocnica",
+  "title_th": "Nemocnica",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "การรักษาพยาบาล",
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "czph": "kánraksá phajábán"
+    },
+    {
+      "th": "โรงพยาบาล",
+      "cz": "nemocnice",
+      "sk": "nemocnica",
+      "czph": "róng pha já bán"
+    },
+    {
+      "th": "แผนกตา",
+      "cz": "oční (oddělení)",
+      "sk": "oční (oddělení)",
+      "czph": "phanék tá"
+    },
+    {
+      "th": "แผนกศัลยกรรม",
+      "cz": "chirurgie",
+      "sk": "chirurgia",
+      "czph": "phanék sanjakam"
+    },
+    {
+      "th": "แผนกอายุรกรรม",
+      "cz": "vnitřní lék.(interna)",
+      "sk": "vnútorná lek. (interná)",
+      "czph": "phanék ájurakam"
+    },
+    {
+      "th": "แผนกสูตินารีเวช",
+      "cz": "porodnictví a gynekol.",
+      "sk": "porodníctvo a gynekológia",
+      "czph": "phanék sútynárývét"
+    },
+    {
+      "th": "แผนกทันตกรรม",
+      "cz": "zubní (oddělení)",
+      "sk": "zubné (oddelenie)",
+      "czph": "phanék thantakam"
+    },
+    {
+      "th": "แผนกโรคผิวหนัง",
+      "cz": "kožní (oddělení)",
+      "sk": "kožné (oddelenie)",
+      "czph": "phanék rók phjú nang"
+    },
+    {
+      "th": "แผนกเด็ก",
+      "cz": "dětské (oddělení)",
+      "sk": "dětské (oddělení)",
+      "czph": "phanék dek"
+    },
+    {
+      "th": "แผนกศัลยกรรมตกแต่ง",
+      "cz": "plastická chirurgie",
+      "sk": "plastická chirurgia",
+      "czph": "phanék sanjakam tokténg"
+    },
+    {
+      "th": "แผนกหู คอ จมูก",
+      "cz": "ušní, krční, nosní",
+      "sk": "ušné, krčné, nosné",
+      "czph": "phanék hú, khó, džamúk"
+    },
+    {
+      "th": "แผนกโรคทางเดินปัสสาวะ",
+      "cz": "urologie",
+      "sk": "urológia",
+      "czph": "phanék rókthángdén patsáva"
+    },
+    {
+      "th": "แผนกประสาทวิทยา",
+      "cz": "neurologie",
+      "sk": "neurológia",
+      "czph": "phanék prasát vythajá"
+    },
+    {
+      "th": "การผ่าตัด",
+      "cz": "operace",
+      "sk": "operácia",
+      "czph": "kánphátat"
+    },
+    {
+      "th": "ห้องตรวจโรค",
+      "cz": "vyšetřovna",
+      "sk": "vyšetřovna",
+      "czph": "hong truat rók"
+    },
+    {
+      "th": "คลีนิค",
+      "cz": "klinika",
+      "sk": "klinika",
+      "czph": "khlínyk"
+    },
+    {
+      "th": "การประกันสขุ ภาพ",
+      "cz": "zdravotní pojištění",
+      "sk": "zdravotné poistenie",
+      "czph": "kánprakan sukhapháp"
+    },
+    {
+      "th": "การรักษาพยาบาล",
+      "cz": "nemocniční léčba",
+      "sk": "nemocničná liečba",
+      "czph": "kánraksá phajábán"
+    },
+    {
+      "th": "ป็วย/ไม่สบาย",
+      "cz": "nemocný",
+      "sk": "chorý",
+      "czph": "puaj / majsabáj"
+    },
+    {
+      "th": "หายป็วย",
+      "cz": "uzdravit",
+      "sk": "vyliečiť",
+      "czph": "háj puaj"
+    },
+    {
+      "th": "การตรวจสุขภาพ",
+      "cz": "zdravotní vyšetření",
+      "sk": "zdravotní vyšetření",
+      "czph": "kán trúat sukhapháp"
+    },
+    {
+      "th": "การตรวจวินิจฉัย",
+      "cz": "diagnóza",
+      "sk": "diagnóza",
+      "czph": "kán trúat vynytčaj"
+    },
+    {
+      "th": "การรักษา",
+      "cz": "léčba, kůra",
+      "sk": "liečba, kôra",
+      "czph": "kán raksá"
+    },
+    {
+      "th": "เครื่องฟังหัวใจ",
+      "cz": "stetoskop",
+      "sk": "stetoskop",
+      "czph": "khrúang fang huadžaj"
+    },
+    {
+      "th": "ปรอทวัดไข้",
+      "cz": "teploměr (lékařský)",
+      "sk": "teplomer (lekársky)",
+      "czph": "parót vát khaj"
+    },
+    {
+      "th": "การฉีดยา",
+      "cz": "injekce",
+      "sk": "injekcia",
+      "czph": "kán čít já"
+    },
+    {
+      "th": "การให้ยาทางเส้นโลหิต",
+      "cz": "infůze",
+      "sk": "infúzia",
+      "czph": "kán háj já tháng sen lóhyt"
+    },
+    {
+      "th": "การให้โลหิต/เลือด",
+      "cz": "transfůze krve",
+      "sk": "transfúzia krvi",
+      "czph": "kán háj lóhyt / lúat"
+    },
+    {
+      "th": "การฆ่าเชื้อ",
+      "cz": "dezinfekce, sterilizace",
+      "sk": "dezinfekcia, sterilizácia",
+      "czph": "kán khá čúa"
+    },
+    {
+      "th": "โลหิต/เลือด",
+      "cz": "krev",
+      "sk": "krv",
+      "czph": "lóhyt, lúat"
+    },
+    {
+      "th": "กรุ๊ปเลือด",
+      "cz": "krevní skupina",
+      "sk": "krvná skupina",
+      "czph": "krúp lúat"
+    },
+    {
+      "th": "ความดันโลหิต",
+      "cz": "krevní tlak",
+      "sk": "krevní tlak",
+      "czph": "khvámdan lóhyt"
+    },
+    {
+      "th": "รถพยาบาล",
+      "cz": "sanitka",
+      "sk": "sanitka",
+      "czph": "rot phajábán"
+    },
+    {
+      "th": "เวลาเยี่ยมไข้",
+      "cz": "návštěvní hodiny",
+      "sk": "návštevné hodiny",
+      "czph": "vélá jíjam khaj"
+    },
+    {
+      "th": "การเยี่ยมไข ้",
+      "cz": "návštěva nemocného",
+      "sk": "návšteva chorého",
+      "czph": "kán jíjam khaj"
+    },
+    {
+      "th": "ห้องคนไข้",
+      "cz": "nemocniční pokoj",
+      "sk": "nemocničná izba",
+      "czph": "hóng khon khaj"
+    },
+    {
+      "th": "เก้าอี้เข็นคนไข้",
+      "cz": "kolečkové křeslo",
+      "sk": "kolesové kreslo",
+      "czph": "kauí khen khon khaj"
+    },
+    {
+      "th": "ปัสสาวะ",
+      "cz": "moč",
+      "sk": "moč",
+      "czph": "patsavá"
+    },
+    {
+      "th": "อุจจาระ",
+      "cz": "výkaly, výměšky",
+      "sk": "výkaly, výkaly",
+      "czph": "utdžára"
+    },
+    {
+      "th": "ฟูล์มเอ็กซเรย์",
+      "cz": "rentgenový snímek",
+      "sk": "röntgenový snímok",
+      "czph": "fím eksaré"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
+      "cz": "Kolik stojí tahle košile?",
+      "sk": "Koľko stojí táto košeľa?",
+      "czph": "súa túa ný rá khá thao raj kha"
+    },
+    {
+      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
+      "cz": "Tohle jídlo je trochu moc pálivé.",
+      "sk": "Toto jedlo je trochu príliš pikantné.",
+      "czph": "á hán džán ný phet paj nój"
+    },
+    {
+      "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
+      "cz": "Můžete mi prosím otevřít dveře?",
+      "sk": "Môžete mi prosím otvoriť dvere?",
+      "czph": "čuaj pöt pona tú haj nój khrap"
+    },
+    {
+      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
+      "cz": "Rád jím thajské jídlo.",
+      "sk": "Rád jem thajské jedlo.",
+      "czph": "čan čóp kin á hán thaj khrap"
+    },
+    {
+      "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
+      "cz": "Můžete to prosím zopakovat?",
+      "sk": "Môžete to prosím zopakovať?",
+      "czph": "čuaj phút ík khrang daj maj khrap"
+    },
+    {
+      "th": "ฉัน อยาก ซื้อ ของฝาก",
+      "cz": "Chci si koupit suvenýry.",
+      "sk": "Chcem si kúpiť suveníry.",
+      "czph": "čan ják sú khóng fák"
+    },
+    {
+      "th": "คุณ ชื่อ อะไร คะ",
+      "cz": "Jak se jmenujete?",
+      "sk": "Ako sa voláte?",
+      "czph": "khun čü a raj kha"
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "chapter_id": 54,
+  "title_cz": "Kancelária",
+  "title_sk": "Kancelária",
+  "title_th": "Kancelária",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ที่ทํางาน",
+      "cz": "kancelář, úřad",
+      "sk": "kancelária, úrad",
+      "czph": "thý tham nán"
+    },
+    {
+      "th": "โต๊ะ",
+      "cz": "stůl, psací stůl",
+      "sk": "stôl, písací stôl",
+      "czph": "to"
+    },
+    {
+      "th": "เก้าอี้",
+      "cz": "židle",
+      "sk": "židle",
+      "czph": "kau í"
+    },
+    {
+      "th": "ถังผง",
+      "cz": "odpadkový koš",
+      "sk": "odpadkový kôš",
+      "czph": "thangphong"
+    },
+    {
+      "th": "โทรศัพ์",
+      "cz": "telefon",
+      "sk": "telefón",
+      "czph": "thórasap"
+    },
+    {
+      "th": "ที่ใส่ดินสอ",
+      "cz": "stojan na tužky",
+      "sk": "stojan na ceruzky",
+      "czph": "thý saj dynsó"
+    },
+    {
+      "th": "ลิ้นชัก",
+      "cz": "zásuvka (u stolu)",
+      "sk": "zásuvka (pri stole)",
+      "czph": "linčak"
+    },
+    {
+      "th": "ตู้ใส่เอกสาร",
+      "cz": "skříň na spisy",
+      "sk": "skriňa na spisy",
+      "czph": "tú saj ekasán"
+    },
+    {
+      "th": "แฟม",
+      "cz": "složka",
+      "sk": "složka",
+      "czph": "fém"
+    },
+    {
+      "th": "แฟมกล่อง",
+      "cz": "pořadač, šanon",
+      "sk": "poradca, šanon",
+      "czph": "fém klóng"
+    },
+    {
+      "th": "เทเล็กซ์",
+      "cz": "telex",
+      "sk": "telex",
+      "czph": "thélek"
+    },
+    {
+      "th": "เครื่องพิมพ์ดีด",
+      "cz": "psací stroj",
+      "sk": "písací stroj",
+      "czph": "khrúang phym dýt"
+    },
+    {
+      "th": "พนักงานพิมพ์ดีด",
+      "cz": "písař (-ka)",
+      "sk": "pisár (-ka)",
+      "czph": "phanak ngán phym dýt"
+    },
+    {
+      "th": "เอกสาร",
+      "cz": "doklad, spis, listina",
+      "sk": "dokument, spis, listina",
+      "czph": "ekasán"
+    },
+    {
+      "th": "กระดาษโน้ต",
+      "cz": "poznámkový blok",
+      "sk": "poznámkový blok",
+      "czph": "kradát nót"
+    },
+    {
+      "th": "แฟกซ์ / โทรสาร",
+      "cz": "fax",
+      "sk": "fax",
+      "czph": "féks / thórasán"
+    },
+    {
+      "th": "เครื่องถ่ายเอกสาน",
+      "cz": "kopírka",
+      "sk": "kopírka",
+      "czph": "khrúang tháj ekasán"
+    },
+    {
+      "th": "เลขานุการ",
+      "cz": "sekretářka",
+      "sk": "sekretárka",
+      "czph": "lékhánukán"
+    },
+    {
+      "th": "เทปใส",
+      "cz": "lepící páska",
+      "sk": "lepiaca páska",
+      "czph": "thépsaj"
+    },
+    {
+      "th": "หนังยาง",
+      "cz": "gumová páska",
+      "sk": "gumená páska",
+      "czph": "nang jáng"
+    },
+    {
+      "th": "แฟมนามบัตร",
+      "cz": "vizitkář",
+      "sk": "vizitkář",
+      "czph": "fém nám bat"
+    },
+    {
+      "th": "คลิป /หนีบกระดาษ/",
+      "cz": "sponka (kancelářská)",
+      "sk": "sponka (kancelárska)",
+      "czph": "khlip (nýp kradát)"
+    },
+    {
+      "th": "ที่ย็บกระดาษ",
+      "cz": "sešívačka (kanc.)",
+      "sk": "spájkačka (kancelárska)",
+      "czph": "thý jep kradát"
+    },
+    {
+      "th": "หมุด",
+      "cz": "napínáček, připínáček",
+      "sk": "napínáčik, pripevničok",
+      "czph": "mut"
+    },
+    {
+      "th": "ที่จาะกระดาษ",
+      "cz": "děrovačka",
+      "sk": "dierečka",
+      "czph": "thý džá kradát"
+    },
+    {
+      "th": "ดินสอ",
+      "cz": "tužka",
+      "sk": "ceruzka",
+      "czph": "dynsó"
+    },
+    {
+      "th": "ปากกา",
+      "cz": "pero, propisovačka",
+      "sk": "pero, propisovačka",
+      "czph": "pák ká"
+    },
+    {
+      "th": "ที่หลาดินสอ",
+      "cz": "ořezávátko na tužky",
+      "sk": "zostrižovač na ceruzky",
+      "czph": "thý lau dynsó"
+    },
+    {
+      "th": "เครื่องคิดเลข",
+      "cz": "kalkulačka",
+      "sk": "kalkulačka",
+      "czph": "khrúang khyt lék"
+    },
+    {
+      "th": "ชั้น / หิ้ง หนังสือ",
+      "cz": "knihovna (skříň)",
+      "sk": "knižnica (skriňa)",
+      "czph": "čan / hyng nangsú"
+    },
+    {
+      "th": "กระดาษคารบ์ อน",
+      "cz": "kopírák",
+      "sk": "kopírák",
+      "czph": "kradát khábon"
+    },
+    {
+      "th": "สวิตช์บอร์ดโทรสัพท ์",
+      "cz": "telefonní ústředna",
+      "sk": "telefonní ústředna",
+      "czph": "savit bót thórasap"
+    },
+    {
+      "th": "พนักงานรับโทรสัพท ์",
+      "cz": "operátor, telefonista",
+      "sk": "operátor, telefonista",
+      "czph": "phanak ngán rap thórasap"
+    },
+    {
+      "th": "พนักงานต้อนรับ",
+      "cz": "recepční úředník",
+      "sk": "recepčný úradník",
+      "czph": "phanak ngán tónrap"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
+      "cz": "Prosím, jednu horkou kávu.",
+      "sk": "Prosím, jednu horúcu kávu.",
+      "czph": "khó ká fé rón nung kaéu khrap"
+    },
+    {
+      "th": "พรุ่งนี้ เจอ กัน นะ",
+      "cz": "Uvidíme se zítra.",
+      "sk": "Uvidíme sa zajtra.",
+      "czph": "phrung ný džéó kan na"
+    },
+    {
+      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
+      "cz": "Je tady blízko restaurace?",
+      "sk": "Je tu blízko reštaurácia?",
+      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+    },
+    {
+      "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
+      "cz": "Můžete to prosím zopakovat?",
+      "sk": "Môžete to prosím zopakovať?",
+      "czph": "čuaj phút ík khrang daj maj khrap"
+    },
+    {
+      "th": "คุณ จะ ไป ไหน ครับ",
+      "cz": "Kam jdete?",
+      "sk": "Kam idete?",
+      "czph": "khun dža paj naj khrap"
+    },
+    {
+      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
+      "cz": "Nerozumím thajsky.",
+      "sk": "Nerozumiem po thajsky.",
+      "czph": "čan maj khao džaj phá sá thaj kha"
+    },
+    {
+      "th": "วัน นี้ อากาศ ดี มาก",
+      "cz": "Dnes je velmi hezké počasí.",
+      "sk": "Dnes je veľmi pekné počasie.",
+      "czph": "van ný ákát dý mák"
+    }
+  ]
+}

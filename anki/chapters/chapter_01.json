@@ -1,117 +1,81 @@
 {
   "chapter_id": 1,
-  "title_cz": "Pozdravy",
-  "title_sk": "Pozdravy",
-  "title_th": "การทักทาย",
+  "title_cz": "Zámená a osloveaia",
+  "title_sk": "Zámená a osloveaia",
+  "title_th": "Zámená a osloveaia",
   "level": "začátečník",
   "words": [
     {
-      "th": "สวัสดี",
-      "cz": "dobrý den",
-      "sk": "dobrý deň",
-      "czph": "savat dý"
-    },
-    {
-      "th": "ครับ",
-      "cz": "ano / částice (muži)",
-      "sk": "áno / častica (muži)",
-      "czph": "khrap"
-    },
-    {
-      "th": "ค่ะ",
-      "cz": "ano / částice (ženy)",
-      "sk": "áno / častica (ženy)",
-      "czph": "kha"
-    },
-    {
-      "th": "ขอบคุณ",
-      "cz": "děkuji",
-      "sk": "ďakujem",
-      "czph": "khóp khun"
-    },
-    {
-      "th": "ขอโทษ",
-      "cz": "promiňte",
-      "sk": "prepáčte",
-      "czph": "khó thót"
-    },
-    {
-      "th": "ไม่เป็นไร",
-      "cz": "to nic, není zač",
-      "sk": "to nič, niet za čo",
-      "czph": "maj pen raj"
-    },
-    {
-      "th": "ลาก่อน",
-      "cz": "na shledanou",
-      "sk": "dovidenia",
-      "czph": "lá kón"
-    },
-    {
-      "th": "สบายดีไหม",
-      "cz": "jak se máte?",
-      "sk": "ako sa máte?",
-      "czph": "sabáj dý maj"
-    },
-    {
-      "th": "สบายดี",
-      "cz": "mám se dobře",
-      "sk": "mám sa dobre",
-      "czph": "sabáj dý"
-    },
-    {
-      "th": "ยินดีที่ได้รู้จัก",
-      "cz": "těší mě",
-      "sk": "teší ma",
-      "czph": "jin dý thí daj rú (džak)"
-    },
-    {
-      "th": "ใช่",
-      "cz": "ano",
-      "sk": "áno",
-      "czph": "čaj"
-    },
-    {
-      "th": "ไม่ใช่",
-      "cz": "ne",
-      "sk": "nie",
-      "czph": "maj čaj"
-    },
-    {
-      "th": "พบกันใหม่",
-      "cz": "na viděnou",
-      "sk": "do videnia",
-      "czph": "phop kan maj"
-    },
-    {
-      "th": "โชคดี",
-      "cz": "hodně štěstí",
-      "sk": "veľa šťastia",
-      "czph": "čó khadý"
-    },
-    {
-      "th": "ฉัน",
-      "cz": "já (ženy)",
-      "sk": "ja (ženy)",
-      "czph": "čan"
+      "th": "สรรพนาม",
+      "cz": "zájména",
+      "sk": "zámená",
+      "czph": "sap phanám"
     },
     {
       "th": "ผม",
-      "cz": "já (muži)",
-      "sk": "ja (muži)",
+      "cz": "já, (muž)",
+      "sk": "ja, (muž)",
       "czph": "phom"
     },
     {
+      "th": "ฉัน",
+      "cz": "já, (žena)",
+      "sk": "ja, (žena)",
+      "czph": "čan"
+    },
+    {
+      "th": "ดิฉัน",
+      "cz": "já, (žena)",
+      "sk": "ja, (žena)",
+      "czph": "dy čan"
+    },
+    {
       "th": "คุณ",
-      "cz": "vy / ty",
-      "sk": "vy / ty",
+      "cz": "ty (tykání i vykání)",
+      "sk": "ty (tykanie i vykání)",
       "czph": "khun"
     },
     {
+      "th": "เธอ",
+      "cz": "ty,(intimně)",
+      "sk": "ty,(intímne)",
+      "czph": "thé"
+    },
+    {
+      "th": "ท่าน",
+      "cz": "vykání, s respektem",
+      "sk": "vykání, s úctou",
+      "czph": "thán"
+    },
+    {
       "th": "เขา",
-      "cz": "on / ona",
-      "sk": "on / ona",
+      "cz": "on, ona",
+      "sk": "on, ona",
       "czph": "khau"
+    },
+    {
+      "th": "เขาผู้ชาย",
+      "cz": "on",
+      "sk": "on",
+      "czph": "khao phú čáj"
+    },
+    {
+      "th": "เขาผู้หญิง",
+      "cz": "ona",
+      "sk": "ona",
+      "czph": "khao phú jing"
+    },
+    {
+      "th": "ท่าน",
+      "cz": "on, oni, (s respektem)",
+      "sk": "on, oni, (s úctou)",
+      "czph": "thán"
+    },
+    {
+      "th": "มัน",
+      "cz": "ono, to",
+      "sk": "ono, to",
+      "czph": "man"
     },
     {
       "th": "เรา",
@@ -120,72 +84,72 @@
       "czph": "rao"
     },
     {
-      "th": "พบ",
-      "cz": "potkat",
-      "sk": "stretnúť",
-      "czph": "phop"
+      "th": "ผวกเรา",
+      "cz": "my (více osob)",
+      "sk": "my (viac osôb)",
+      "czph": "phúak rao"
+    },
+    {
+      "th": "คุณ",
+      "cz": "vy",
+      "sk": "vy",
+      "czph": "khun"
+    },
+    {
+      "th": "ผวกคุณ",
+      "cz": "vy (více osob)",
+      "sk": "vy (viac osôb)",
+      "czph": "phúak khun"
+    },
+    {
+      "th": "ผวกเขา",
+      "cz": "oni",
+      "sk": "oni",
+      "czph": "phúak khao"
     }
   ],
   "sentences": [
     {
-      "th": "สวัสดีครับ",
-      "cz": "Dobrý den (říká muž).",
-      "sk": "Dobrý deň (hovorí muž).",
-      "czph": "savat dý khrap"
+      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
+      "cz": "Nerozumím thajsky.",
+      "sk": "Nerozumiem po thajsky.",
+      "czph": "čan maj khao džaj phá sá thaj kha"
     },
     {
-      "th": "สวัสดีค่ะ",
-      "cz": "Dobrý den (říká žena).",
-      "sk": "Dobrý deň (hovorí žena).",
-      "czph": "savat dý kha"
+      "th": "คุณ จะ ไป ไหน ครับ",
+      "cz": "Kam jdete?",
+      "sk": "Kam idete?",
+      "czph": "khun dža paj naj khrap"
     },
     {
-      "th": "ขอบคุณครับ",
-      "cz": "Děkuji (říká muž).",
-      "sk": "Ďakujem (hovorí muž).",
-      "czph": "khóp khun khrap"
+      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
+      "cz": "Je tady blízko restaurace?",
+      "sk": "Je tu blízko reštaurácia?",
+      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
     },
     {
-      "th": "สบายดีไหมครับ",
-      "cz": "Jak se máte?",
-      "sk": "Ako sa máte?",
-      "czph": "sabáj dý maj khrap"
+      "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
+      "cz": "Můžete mi prosím otevřít dveře?",
+      "sk": "Môžete mi prosím otvoriť dvere?",
+      "czph": "čuaj pöt pona tú haj nój khrap"
     },
     {
-      "th": "ฉันสบายดีค่ะ",
-      "cz": "Mám se dobře (říká žena).",
-      "sk": "Mám sa dobre (hovorí žena).",
-      "czph": "čan sabáj dý kha"
+      "th": "พรุ่งนี้ เจอ กัน นะ",
+      "cz": "Uvidíme se zítra.",
+      "sk": "Uvidíme sa zajtra.",
+      "czph": "phrung ný džéó kan na"
     },
     {
-      "th": "ผมสบายดีครับ",
-      "cz": "Mám se dobře (říká muž).",
-      "sk": "Mám sa dobre (hovorí muž).",
-      "czph": "phom sabáj dý khrap"
+      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
+      "cz": "Tohle jídlo je trochu moc pálivé.",
+      "sk": "Toto jedlo je trochu príliš pikantné.",
+      "czph": "á hán džán ný phet paj nój"
     },
     {
-      "th": "ยินดีที่ได้รู้จักครับ",
-      "cz": "Těší mě.",
-      "sk": "Teší ma.",
-      "czph": "jin dý thí daj rú (džak) khrap"
-    },
-    {
-      "th": "ขอโทษค่ะ",
-      "cz": "Promiňte (říká žena).",
-      "sk": "Prepáčte (hovorí žena).",
-      "czph": "khó thót kha"
-    },
-    {
-      "th": "ไม่เป็นไรครับ",
-      "cz": "To nic (říká muž).",
-      "sk": "To nič (hovorí muž).",
-      "czph": "maj pen raj khrap"
-    },
-    {
-      "th": "พบกันใหม่ค่ะ",
-      "cz": "Na viděnou.",
-      "sk": "Do videnia.",
-      "czph": "phop kan maj kha"
+      "th": "รถไฟ จะ ออก กี่ โมง",
+      "cz": "V kolik hodin odjíždí vlak?",
+      "sk": "O koľkej odchádza vlak?",
+      "czph": "rot faj dža aok kí móng"
     }
   ]
 }

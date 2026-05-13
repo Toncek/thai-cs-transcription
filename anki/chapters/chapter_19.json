@@ -1,191 +1,173 @@
 {
   "chapter_id": 19,
-  "title_cz": "Předložky a příslovce",
-  "title_sk": "Predložky a príslovky",
-  "title_th": "คำบุพบทและคำวิเศษณ์",
-  "level": "mírně pokročilý",
+  "title_cz": "Základné slovesá III",
+  "title_sk": "Základné slovesá III",
+  "title_th": "Základné slovesá III",
+  "level": "začátečník",
   "words": [
     {
-      "th": "ใน",
-      "cz": "v, uvnitř",
-      "sk": "v, vnútri",
-      "czph": "naj"
+      "th": "เขียน",
+      "cz": "psát (rukou)",
+      "sk": "písať (rukou)",
+      "czph": "khýjan"
     },
     {
-      "th": "นอก",
-      "cz": "ven, venku",
-      "sk": "von, vonku",
-      "czph": "nók"
+      "th": "วาด",
+      "cz": "kreslit, malovat",
+      "sk": "kresliť, maľovať",
+      "czph": "vát"
     },
     {
-      "th": "บน",
-      "cz": "na (povrchu)",
-      "sk": "na (povrchu)",
-      "czph": "bon"
+      "th": "ล้าง",
+      "cz": "mýt",
+      "sk": "umývať",
+      "czph": "láng"
     },
     {
-      "th": "ใต้",
-      "cz": "pod",
-      "sk": "pod",
-      "czph": "táj"
+      "th": "อาบนํ้า",
+      "cz": "sprchovat se",
+      "sk": "sprchovat se",
+      "czph": "áp nám"
     },
     {
-      "th": "หน้า",
-      "cz": "před",
-      "sk": "pred",
-      "czph": "ná"
+      "th": "หวี",
+      "cz": "česat se",
+      "sk": "česať sa",
+      "czph": "ví"
     },
     {
-      "th": "หลัง",
-      "cz": "za",
-      "sk": "za",
-      "czph": "lang"
+      "th": "สีฟัน",
+      "cz": "čistit si zuby",
+      "sk": "čistiť si zuby",
+      "czph": "sí fan"
     },
     {
-      "th": "ข้าง",
-      "cz": "vedle",
-      "sk": "vedľa",
-      "czph": "kháng"
-    },
-    {
-      "th": "ระหว่าง",
-      "cz": "mezi",
-      "sk": "medzi",
-      "czph": "ra váng"
-    },
-    {
-      "th": "เสมอ",
-      "cz": "vždy",
-      "sk": "vždy",
-      "czph": "samoé"
-    },
-    {
-      "th": "บ่อยๆ",
-      "cz": "často",
-      "sk": "často",
-      "czph": "bój bój"
-    },
-    {
-      "th": "บางครั้ง",
-      "cz": "někdy",
-      "sk": "niekedy",
-      "czph": "báng khrang"
-    },
-    {
-      "th": "ไม่เคย",
-      "cz": "nikdy",
-      "sk": "nikdy",
-      "czph": "maj khoéj"
-    },
-    {
-      "th": "ด้วยกัน",
-      "cz": "spolu",
-      "sk": "spolu",
-      "czph": "dúaj kan"
-    },
-    {
-      "th": "คนเดียว",
-      "cz": "sám",
-      "sk": "sám",
-      "czph": "khon dyau"
-    },
-    {
-      "th": "ก่อน",
-      "cz": "dříve, před (časem)",
-      "sk": "skôr, pred (časom)",
+      "th": "โกน",
+      "cz": "holit se",
+      "sk": "holiť sa",
       "czph": "kón"
     },
     {
-      "th": "หลัง",
-      "cz": "poté, po (čase)",
-      "sk": "potom, po (čase)",
-      "czph": "lang"
+      "th": "ตัด",
+      "cz": "stříhat, řezat, dělit",
+      "sk": "striháť, rezat, deliť",
+      "czph": "tat"
     },
     {
-      "th": "ตอนนี้",
-      "cz": "teď",
-      "sk": "teraz",
-      "czph": "tón ný"
+      "th": "เย็บ",
+      "cz": "šít",
+      "sk": "šívať",
+      "czph": "jep"
     },
     {
-      "th": "เดี๋ยวนี้",
-      "cz": "hned teď",
-      "sk": "hneď teraz",
-      "czph": "dyau ný"
+      "th": "รีด",
+      "cz": "žehlit",
+      "sk": "žehlit",
+      "czph": "rýt"
     },
     {
-      "th": "แล้ว",
-      "cz": "už",
-      "sk": "už",
-      "czph": "léu"
+      "th": "กวาด",
+      "cz": "zametat",
+      "sk": "zametáť",
+      "czph": "kvát"
     },
     {
-      "th": "ยัง",
-      "cz": "ještě",
-      "sk": "ešte",
-      "czph": "jang"
+      "th": "ต้ม",
+      "cz": "vařit",
+      "sk": "variť",
+      "czph": "tom"
+    },
+    {
+      "th": "ทอด",
+      "cz": "smažit",
+      "sk": "smažiť",
+      "czph": "thót"
+    },
+    {
+      "th": "เปูด",
+      "cz": "otevřít",
+      "sk": "otvoriť",
+      "czph": "pét"
+    },
+    {
+      "th": "ปูด",
+      "cz": "zavřít",
+      "sk": "zavrieť",
+      "czph": "pit"
+    },
+    {
+      "th": "ผลัก",
+      "cz": "tlačit",
+      "sk": "tlačit",
+      "czph": "phlak"
+    },
+    {
+      "th": "ขาย",
+      "cz": "prodávat",
+      "sk": "predávať",
+      "czph": "kháj"
+    },
+    {
+      "th": "ซื้อ",
+      "cz": "kupovat",
+      "sk": "kúpiť",
+      "czph": "sú"
+    },
+    {
+      "th": "จ่าย",
+      "cz": "platit",
+      "sk": "platiť",
+      "czph": "džáj"
+    },
+    {
+      "th": "จับ",
+      "cz": "chytit, uchopit",
+      "sk": "chytiť, uchopiť",
+      "czph": "džap"
     }
   ],
   "sentences": [
     {
-      "th": "แมวอยู่ใต้โต๊ะ",
-      "cz": "Kočka je pod stolem.",
-      "sk": "Mačka je pod stolom.",
-      "czph": "maéu jú táj to"
+      "th": "คุณพูดภาษาไทยได้ไหมครับ",
+      "cz": "Mluvíte thajsky?",
+      "sk": "Hovoríte po thajsky?",
+      "czph": "khun phút phá sá thaj daj maj khrap"
     },
     {
-      "th": "หมาอยู่หน้าบ้าน",
-      "cz": "Pes je před domem.",
-      "sk": "Pes je pred domom.",
-      "czph": "má jú ná bán"
+      "th": "อาหารไทยอร่อยมากครับ",
+      "cz": "Thajské jídlo je velmi chutné.",
+      "sk": "Thajské jedlo je veľmi chutné.",
+      "czph": "á hán thaj arój mák khrap"
     },
     {
-      "th": "ผมไปบ่อยๆ",
-      "cz": "Chodím tam často.",
-      "sk": "Chodím tam často.",
-      "czph": "phom paj bój bój"
+      "th": "ห้องน้ำอยู่ที่ไหนคะ",
+      "cz": "Kde je toaleta?",
+      "sk": "Kde je toaleta?",
+      "czph": "hóng nam jú thí naj kha"
     },
     {
-      "th": "ฉันไม่เคยไป",
-      "cz": "Nikdy jsem tam nebyla.",
-      "sk": "Nikdy som tam nebola.",
-      "czph": "čan maj khoéj paj"
+      "th": "อันนี้ราคาเท่าไหร่ครับ",
+      "cz": "Kolik to stojí?",
+      "sk": "Koľko to stojí?",
+      "czph": "an ný rá khá thao raj khrap"
     },
     {
-      "th": "เราไปด้วยกัน",
-      "cz": "Půjdeme spolu.",
-      "sk": "Pôjdeme spolu.",
-      "czph": "rao paj dúaj kan"
+      "th": "ฉันอยากไปเที่ยวเมืองไทยค่ะ",
+      "cz": "Chci cestovat do Thajska.",
+      "sk": "Chcem cestovať do Thajska.",
+      "czph": "čan ják paj thiau múang thaj kha"
     },
     {
-      "th": "เขาอยู่คนเดียว",
-      "cz": "On je sám.",
-      "sk": "On je sám.",
-      "czph": "khau jú khon dyau"
+      "th": "ยินดีที่ได้รู้จักครับ",
+      "cz": "Rád vás poznávám.",
+      "sk": "Rád vás spoznávam.",
+      "czph": "jin dý thí daj rú (džak) khrap"
     },
     {
-      "th": "กินข้าวก่อน",
-      "cz": "Sněz jídlo nejdříve.",
-      "sk": "Zjedz jedlo najskôr.",
-      "czph": "kin kháu kón"
-    },
-    {
-      "th": "ยังไม่ได้กิน",
-      "cz": "Ještě jsem nejedl.",
-      "sk": "Ešte som nejedol.",
-      "czph": "jang maj daj kin"
-    },
-    {
-      "th": "ไปเดี๋ยวนี้",
-      "cz": "Jdi hned teď.",
-      "sk": "Choď hneď teraz.",
-      "czph": "paj dyau ný"
-    },
-    {
-      "th": "เขานอนแล้ว",
-      "cz": "On už spí.",
-      "sk": "On už spí.",
-      "czph": "khau nón léu"
+      "th": "เขาเป็นคนใจดีมากค่ะ",
+      "cz": "Je velmi hodný.",
+      "sk": "Je veľmi milý.",
+      "czph": "khau pen khon džaj dý mák kha"
     }
   ]
 }

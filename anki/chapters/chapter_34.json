@@ -1,0 +1,209 @@
+{
+  "chapter_id": 34,
+  "title_cz": "Prístav a miery",
+  "title_sk": "Prístav a miery",
+  "title_th": "Prístav a miery",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ที่ท่าเรือ",
+      "cz": "v přístavu",
+      "sk": "v prístave",
+      "czph": "thý thá rúa"
+    },
+    {
+      "th": "เรือโดยสาร",
+      "cz": "loď osobní",
+      "sk": "osobná loď",
+      "czph": "rúa dój sán"
+    },
+    {
+      "th": "เรือข้ามฟาก",
+      "cz": "rychlý člun (ferry)",
+      "sk": "rychlý člun (ferry)",
+      "czph": "rúa khám fák"
+    },
+    {
+      "th": "เรือสินค้า",
+      "cz": "loď nákladní",
+      "sk": "nákladná loď",
+      "czph": "rúa sinkhá"
+    },
+    {
+      "th": "เรือจ้าง",
+      "cz": "lodní taxi",
+      "sk": "lodné taxi",
+      "czph": "rúa džáng"
+    },
+    {
+      "th": "ท่าเรือ",
+      "cz": "přístav",
+      "sk": "prístav",
+      "czph": "thá rúa"
+    },
+    {
+      "th": "ท่าเทียบเรือ",
+      "cz": "molo",
+      "sk": "molo",
+      "czph": "thá thyjap rúa"
+    },
+    {
+      "th": "สมอเรือ",
+      "cz": "kotva",
+      "sk": "kotva",
+      "czph": "samó rúa"
+    },
+    {
+      "th": "เทียบท่า",
+      "cz": "nástupiště, můstek",
+      "sk": "nástupiště, můstek",
+      "czph": "thyjap thá"
+    },
+    {
+      "th": "ออกเรือ",
+      "cz": "výstup z lodi",
+      "sk": "výstup z lode",
+      "czph": "ók rúa"
+    },
+    {
+      "th": "แพชูชีพ",
+      "cz": "plovací vesta",
+      "sk": "plávacia vesta",
+      "czph": "phé čúčíp"
+    },
+    {
+      "th": "เรือล่ม",
+      "cz": "potápějící se loď",
+      "sk": "potápačská loď",
+      "czph": "rúa lom"
+    },
+    {
+      "th": "กัปตันเรือ",
+      "cz": "kapitán lodi",
+      "sk": "kapitán lode",
+      "czph": "kaptan rúa"
+    },
+    {
+      "th": "ลูกเรือ",
+      "cz": "námořník",
+      "sk": "námořník",
+      "czph": "lúk krúa"
+    },
+    {
+      "th": "ส่วนสัด",
+      "cz": "míry, rozměry",
+      "sk": "miery, rozměry",
+      "czph": "súan sat"
+    },
+    {
+      "th": "วัด",
+      "cz": "měřit",
+      "sk": "merať",
+      "czph": "vat"
+    },
+    {
+      "th": "มาตร",
+      "cz": "metr (měřidlo)",
+      "sk": "metr (měřidlo)",
+      "czph": "mát"
+    },
+    {
+      "th": "สายวัด",
+      "cz": "metr (krejčovský)",
+      "sk": "meter (krajčírsky)",
+      "czph": "sáj vat"
+    },
+    {
+      "th": "มิลลิเมตร",
+      "cz": "milimetr",
+      "sk": "milimeter",
+      "czph": "mitlimét"
+    },
+    {
+      "th": "เซนติเมตร",
+      "cz": "centimetr",
+      "sk": "centimeter",
+      "czph": "sén ty mét"
+    },
+    {
+      "th": "เมตร",
+      "cz": "metr (100 cm)",
+      "sk": "meter (100 cm)",
+      "czph": "mét"
+    },
+    {
+      "th": "วา",
+      "cz": "dva metry (th.míra)",
+      "sk": "dva metry (th.míra)",
+      "czph": "vá"
+    },
+    {
+      "th": "กิโสเมตร",
+      "cz": "kilometr",
+      "sk": "kilometer",
+      "czph": "kyló mét"
+    },
+    {
+      "th": "ตรางเมตร",
+      "cz": "metr čtvereční",
+      "sk": "meter štvorcový",
+      "czph": "tá ráng mét"
+    },
+    {
+      "th": "ไร่",
+      "cz": "raj (th.plošná míra)",
+      "sk": "raj (th. plošná miera)",
+      "czph": "raj"
+    },
+    {
+      "th": "มํ้าหนัก",
+      "cz": "váha, hmotnost",
+      "sk": "váha, hmotnosť",
+      "czph": "nám nak"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ผมขอเมนูหน่อยครับ",
+      "cz": "Mohu dostat jídelní lístek?",
+      "sk": "Môžem dostať jedálny lístok?",
+      "czph": "phom khó ménú nój khrap"
+    },
+    {
+      "th": "เช็คบิลด้วยค่ะ",
+      "cz": "Účet, prosím.",
+      "sk": "Účet, prosím.",
+      "czph": "čék bin dúaj kha"
+    },
+    {
+      "th": "เผ็ดนิดหน่อยครับ",
+      "cz": "Trochu pálivé.",
+      "sk": "Trochu pikantné.",
+      "czph": "phet nyt nój khrap"
+    },
+    {
+      "th": "ไม่ใส่ผักชีนะคะ",
+      "cz": "Bez koriandru, prosím.",
+      "sk": "Bez koriandra, prosím.",
+      "czph": "maj saj phak čí na kha"
+    },
+    {
+      "th": "ขับรถดีๆ นะครับ",
+      "cz": "Řiďte opatrně.",
+      "sk": "Jazdite opatrne.",
+      "czph": "khap rot dý dý na khrap"
+    },
+    {
+      "th": "ขอให้โชคดีค่ะ",
+      "cz": "Hodně štěstí.",
+      "sk": "Veľa šťastia.",
+      "czph": "khó haj čó khadý kha"
+    },
+    {
+      "th": "ฉันไม่ชอบกินเผ็ด",
+      "cz": "Nemám ráda pálivé jídlo.",
+      "sk": "Nemám rada pikantné jedlo.",
+      "czph": "čan maj čóp kin phet"
+    }
+  ]
+}

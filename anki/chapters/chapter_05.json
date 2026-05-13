@@ -1,191 +1,233 @@
 {
   "chapter_id": 5,
-  "title_cz": "Jídlo a pití",
-  "title_sk": "Jedlo a pitie",
-  "title_th": "อาหารและเครื่องดื่ม",
-  "level": "mírně pokročilý",
+  "title_cz": "Čas a dni",
+  "title_sk": "Čas a dni",
+  "title_th": "Čas a dni",
+  "level": "začátečník",
   "words": [
     {
-      "th": "อาหาร",
-      "cz": "jídlo",
-      "sk": "jedlo",
-      "czph": "á hán"
+      "th": "เวลา",
+      "cz": "čas",
+      "sk": "čas",
+      "czph": "velá"
     },
     {
-      "th": "น้ำ",
-      "cz": "voda",
-      "sk": "voda",
-      "czph": "nam"
+      "th": "นาฬิกา",
+      "cz": "hodiny (nky) (…hodin)",
+      "sk": "hodiny (nky) (…hodín)",
+      "czph": "náliká"
     },
     {
-      "th": "ข้าว",
-      "cz": "rýže",
-      "sk": "ryža",
-      "czph": "kháu"
+      "th": "ชั่วโนง",
+      "cz": "hodina",
+      "sk": "hodina",
+      "czph": "čúa móng"
     },
     {
-      "th": "กิน",
-      "cz": "jíst",
-      "sk": "jesť",
-      "czph": "kin"
+      "th": "นาที",
+      "cz": "minuta",
+      "sk": "minúta",
+      "czph": "náthý"
     },
     {
-      "th": "ดื่ม",
-      "cz": "pít",
-      "sk": "piť",
-      "czph": "dúm"
+      "th": "วินาที",
+      "cz": "vteřina",
+      "sk": "sekunda",
+      "czph": "vináthý"
     },
     {
-      "th": "อร่อย",
-      "cz": "chutný",
-      "sk": "chutný",
-      "czph": "arój"
+      "th": "ตีหนฃ่ง",
+      "cz": "jedna hodina",
+      "sk": "jedna hodina",
+      "czph": "tý nung"
     },
     {
-      "th": "เผ็ด",
-      "cz": "pálivý",
-      "sk": "pikantný",
-      "czph": "phet"
+      "th": "ตีสอง",
+      "cz": "dvě hodiny",
+      "sk": "dve hodiny",
+      "czph": "tý sóng"
     },
     {
-      "th": "หวาน",
-      "cz": "sladký",
-      "sk": "sladký",
-      "czph": "ván"
+      "th": "ตีสาม",
+      "cz": "tři hodiny",
+      "sk": "tři hodiny",
+      "czph": "tý sám"
     },
     {
-      "th": "เค็ม",
-      "cz": "slaný",
-      "sk": "slaný",
-      "czph": "khem"
+      "th": "ตีสี",
+      "cz": "čtyři hodiny",
+      "sk": "štyri hodiny",
+      "czph": "tý sí"
     },
     {
-      "th": "เปรี้ยว",
-      "cz": "kyselý",
-      "sk": "kyslý",
-      "czph": "pryjao"
+      "th": "ตีห้า",
+      "cz": "pět hodin",
+      "sk": "päť hodín",
+      "czph": "tý há"
     },
     {
-      "th": "หมู",
-      "cz": "vepřové",
-      "sk": "bravčové",
-      "czph": "mú"
+      "th": "หกโมงเช้า",
+      "cz": "šest hodin",
+      "sk": "šesť hodín",
+      "czph": "hok móng čau"
     },
     {
-      "th": "ไก่",
-      "cz": "kuřecí",
-      "sk": "kuracie",
-      "czph": "kaj"
+      "th": "เจ็ดโมงเช้า",
+      "cz": "sedm hodin",
+      "sk": "sedem hodín",
+      "czph": "džet móng čau"
     },
     {
-      "th": "ปลา",
-      "cz": "ryba",
-      "sk": "ryba",
-      "czph": "plá"
+      "th": "แปดโมงเช้า",
+      "cz": "osm hodin",
+      "sk": "osem hodín",
+      "czph": "paét móng čau"
     },
     {
-      "th": "ผัก",
-      "cz": "zelenina",
-      "sk": "zelenina",
-      "czph": "phak"
+      "th": "เก้าโมงเช้า",
+      "cz": "devět hodin",
+      "sk": "devět hodin",
+      "czph": "kau móng čau"
     },
     {
-      "th": "ผลไม้",
-      "cz": "ovoce",
-      "sk": "ovocie",
-      "czph": "phonlamáj"
+      "th": "สิบโมงเช้า",
+      "cz": "deset hodin",
+      "sk": "desať hodín",
+      "czph": "sip móng čau"
     },
     {
-      "th": "กาแฟ",
-      "cz": "káva",
-      "sk": "káva",
-      "czph": "ká fé"
+      "th": "สิบเอ็ดโมงเช้า",
+      "cz": "jedenáct hodin",
+      "sk": "jedenásť hodín",
+      "czph": "sip et móng čau"
     },
     {
-      "th": "ชา",
-      "cz": "čaj",
-      "sk": "čaj",
-      "czph": "čá"
+      "th": "เทียง",
+      "cz": "dvanáct hod., poledne",
+      "sk": "dvanásť hod., polednie",
+      "czph": "thýjang"
     },
     {
-      "th": "หิว",
-      "cz": "mít hlad",
-      "sk": "byť hladný",
-      "czph": "hiu"
+      "th": "บ่ายโมง",
+      "cz": "třináct hodin",
+      "sk": "trinásť hodín",
+      "czph": "báj móng"
     },
     {
-      "th": "อิ่ม",
-      "cz": "být sytý",
-      "sk": "byť sýty",
-      "czph": "im"
+      "th": "บ่ายสองโมง",
+      "cz": "čtrnáct hodin",
+      "sk": "štrnásť hodín",
+      "czph": "báj sóng móng"
     },
     {
-      "th": "ร้านอาหาร",
-      "cz": "restaurace",
-      "sk": "reštaurácia",
-      "czph": "rán á hán"
+      "th": "บ่ายสามโนง",
+      "cz": "patnáct hodin",
+      "sk": "patnáct hodin",
+      "czph": "báj sám móng"
+    },
+    {
+      "th": "ปฏิทิน",
+      "cz": "kalendář",
+      "sk": "kalendár",
+      "czph": "patythyn"
+    },
+    {
+      "th": "เดือน",
+      "cz": "měsíc",
+      "sk": "mesiac",
+      "czph": "dúan"
+    },
+    {
+      "th": "เดือนมกราคม",
+      "cz": "leden",
+      "sk": "leden",
+      "czph": "dúan makarákhom"
+    },
+    {
+      "th": "เดือนกุมภาพันธ์",
+      "cz": "únor",
+      "sk": "február",
+      "czph": "dúan kumpcháphan"
+    },
+    {
+      "th": "เดือนมีนาคม",
+      "cz": "březen",
+      "sk": "marec",
+      "czph": "dúan mínákhom"
+    },
+    {
+      "th": "เดือนเมษายน",
+      "cz": "duben",
+      "sk": "apríl",
+      "czph": "dúan mésájon"
+    },
+    {
+      "th": "เดือนพฦษภาคม",
+      "cz": "květen",
+      "sk": "máj",
+      "czph": "dúan ph?t phá khom"
+    },
+    {
+      "th": "เดือนมิถุนายน",
+      "cz": "červen",
+      "sk": "jún",
+      "czph": "dúan mithunájon"
+    },
+    {
+      "th": "เดือนกรกฎาคม",
+      "cz": "červenec",
+      "sk": "červenec",
+      "czph": "dúan karakadákhom"
+    },
+    {
+      "th": "เดือนสิงหาคม",
+      "cz": "srpen",
+      "sk": "august",
+      "czph": "dúan singhákhom"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันหิวข้าว",
-      "cz": "Mám hlad.",
-      "sk": "Som hladný.",
-      "czph": "čan hiu kháu"
+      "th": "ขอโทษครับ ผมไม่เข้าใจ",
+      "cz": "Promiňte, nerozumím.",
+      "sk": "Prepáčte, nerozumiem.",
+      "czph": "khó thót khrap phom maj khao džaj"
     },
     {
-      "th": "อาหารอร่อยมาก",
-      "cz": "Jídlo je velmi chutné.",
-      "sk": "Jedlo je veľmi chutné.",
-      "czph": "á hán arój mák"
+      "th": "ขอบคุณมากค่ะ",
+      "cz": "Moc děkuji.",
+      "sk": "Veľmi pekne ďakujem.",
+      "czph": "khóp khun mák kha"
     },
     {
-      "th": "ผมไม่กินเผ็ด",
-      "cz": "Nejím pálivé.",
-      "sk": "Nejem pikantné.",
-      "czph": "phom maj kin phet"
+      "th": "คุณพูดภาษาไทยได้ไหมครับ",
+      "cz": "Mluvíte thajsky?",
+      "sk": "Hovoríte po thajsky?",
+      "czph": "khun phút phá sá thaj daj maj khrap"
     },
     {
-      "th": "ขอน้ำครับ",
-      "cz": "Prosím vodu.",
-      "sk": "Prosím vodu.",
-      "czph": "khó nam khrap"
+      "th": "อาหารไทยอร่อยมากครับ",
+      "cz": "Thajské jídlo je velmi chutné.",
+      "sk": "Thajské jedlo je veľmi chutné.",
+      "czph": "á hán thaj arój mák khrap"
     },
     {
-      "th": "ฉันชอบผลไม้",
-      "cz": "Mám ráda ovoce.",
-      "sk": "Mám rada ovocie.",
-      "czph": "čan čóp phonlamáj"
+      "th": "ห้องน้ำอยู่ที่ไหนคะ",
+      "cz": "Kde je toaleta?",
+      "sk": "Kde je toaleta?",
+      "czph": "hóng nam jú thí naj kha"
     },
     {
-      "th": "กาแฟร้อน",
-      "cz": "Horká káva.",
-      "sk": "Horúca káva.",
-      "czph": "ká fé rón"
+      "th": "อันนี้ราคาเท่าไหร่ครับ",
+      "cz": "Kolik to stojí?",
+      "sk": "Koľko to stojí?",
+      "czph": "an ný rá khá thao raj khrap"
     },
     {
-      "th": "กินข้าวกับไก่",
-      "cz": "Jíst rýži s kuřecím.",
-      "sk": "Jesť ryžu s kuracím.",
-      "czph": "kin kháu kap kaj"
-    },
-    {
-      "th": "ปลาอร่อยไหม",
-      "cz": "Je ryba dobrá?",
-      "sk": "Je ryba dobrá?",
-      "czph": "plá arój maj"
-    },
-    {
-      "th": "ผมอิ่มแล้ว",
-      "cz": "Jsem plný.",
-      "sk": "Som plný.",
-      "czph": "phom im léu"
-    },
-    {
-      "th": "ไปร้านอาหาร",
-      "cz": "Jít do restaurace.",
-      "sk": "Ísť do reštaurácie.",
-      "czph": "paj rán á hán"
+      "th": "ฉันอยากไปเที่ยวเมืองไทยค่ะ",
+      "cz": "Chci cestovat do Thajska.",
+      "sk": "Chcem cestovať do Thajska.",
+      "czph": "čan ják paj thiau múang thaj kha"
     }
   ]
 }

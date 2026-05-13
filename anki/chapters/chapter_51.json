@@ -1,0 +1,203 @@
+{
+  "chapter_id": 51,
+  "title_cz": "Povolania I",
+  "title_sk": "Povolania I",
+  "title_th": "Povolania I",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "อาชีพ",
+      "cz": "povolání",
+      "sk": "povolanie",
+      "czph": "áčíp"
+    },
+    {
+      "th": "คน",
+      "cz": "člověk, osoba",
+      "sk": "človek, osoba",
+      "czph": "khon"
+    },
+    {
+      "th": "ผู้",
+      "cz": "člověk mající profesi-ve složeninách",
+      "sk": "člověk mající profesi-ve složeninách",
+      "czph": "phú"
+    },
+    {
+      "th": "นัก",
+      "cz": "člověk mající znalost-ve složeninách",
+      "sk": "člověk mající znalost-ve složeninách",
+      "czph": "nak"
+    },
+    {
+      "th": "ชาว",
+      "cz": "člověk mající původ- ve složeninách",
+      "sk": "člověk mající původ- ve složeninách",
+      "czph": "čáu"
+    },
+    {
+      "th": "ช่าง",
+      "cz": "tvůrce, výrobce",
+      "sk": "tvorca, výrobca",
+      "czph": "čáng"
+    },
+    {
+      "th": "ช่างแต่งผม",
+      "cz": "kadeřník",
+      "sk": "kaderník",
+      "czph": "čáng téng phom"
+    },
+    {
+      "th": "ช่างตัดเสึ้อ",
+      "cz": "krejčí, švadlena",
+      "sk": "krejčí, švadlena",
+      "czph": "čáng tat súa"
+    },
+    {
+      "th": "สถาปนิก",
+      "cz": "architekt",
+      "sk": "architekt",
+      "czph": "satháphanyk"
+    },
+    {
+      "th": "วิศวกร",
+      "cz": "inženýr (vedoucí pracovník ne titul)",
+      "sk": "inženýr (vedoucí pracovník ne titul)",
+      "czph": "vitsavakón"
+    },
+    {
+      "th": "ช่างไม้",
+      "cz": "truhlář, tesař",
+      "sk": "tesár, stolár",
+      "czph": "čáng máj"
+    },
+    {
+      "th": "ช่างถ่ายรูป",
+      "cz": "fotograf (profese)",
+      "sk": "fotograf (povolanie)",
+      "czph": "čáng tháj rúp"
+    },
+    {
+      "th": "คมขายเนึ้อ",
+      "cz": "řezník",
+      "sk": "rezník",
+      "czph": "khon kháj núa"
+    },
+    {
+      "th": "คมขายผัก",
+      "cz": "prodavač zeleniny",
+      "sk": "prodavač zeleniny",
+      "czph": "khon kháj phak"
+    },
+    {
+      "th": "คมขายผลไม้",
+      "cz": "prodavač ovoce",
+      "sk": "predavač ovocia",
+      "czph": "khon kháj phonlamáj"
+    },
+    {
+      "th": "คมขายดอกไม้",
+      "cz": "květinář",
+      "sk": "kvetinár",
+      "czph": "khon kháj dok máj"
+    },
+    {
+      "th": "คมขายขนมปัง",
+      "cz": "pekař, prodavač pečiva",
+      "sk": "pekár, predavač pečiva",
+      "czph": "khon kháj khanom pang"
+    },
+    {
+      "th": "คมขายปลา",
+      "cz": "prodavač ryb",
+      "sk": "predavač rýb",
+      "czph": "khon khaj plá"
+    },
+    {
+      "th": "นักร้อง",
+      "cz": "zpěvák",
+      "sk": "spevák",
+      "czph": "nak róng"
+    },
+    {
+      "th": "นักแสดง",
+      "cz": "herec",
+      "sk": "herec",
+      "czph": "nak sadéng"
+    },
+    {
+      "th": "นางแบบ/นายแบบ",
+      "cz": "model, modelka",
+      "sk": "model, modelka",
+      "czph": "nángbér, nájbér"
+    },
+    {
+      "th": "โฆษก",
+      "cz": "hlasatel",
+      "sk": "hlasateľ",
+      "czph": "khósok"
+    },
+    {
+      "th": "นักแสดงกล",
+      "cz": "kouzelník",
+      "sk": "kúzelník",
+      "czph": "nak sadéng kon"
+    },
+    {
+      "th": "ผู้กํากับภาพยนตร์",
+      "cz": "režisér (filmový)",
+      "sk": "režisér (filmový)",
+      "czph": "phú kamkap pháphajon"
+    },
+    {
+      "th": "นักหนังสือพิมพ ์",
+      "cz": "novinář",
+      "sk": "novinár",
+      "czph": "nak nangsú phym"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "คุณพูดภาษาไทยได้ไหมครับ",
+      "cz": "Mluvíte thajsky?",
+      "sk": "Hovoríte po thajsky?",
+      "czph": "khun phút phá sá thaj daj maj khrap"
+    },
+    {
+      "th": "อาหารไทยอร่อยมากครับ",
+      "cz": "Thajské jídlo je velmi chutné.",
+      "sk": "Thajské jedlo je veľmi chutné.",
+      "czph": "á hán thaj arój mák khrap"
+    },
+    {
+      "th": "ห้องน้ำอยู่ที่ไหนคะ",
+      "cz": "Kde je toaleta?",
+      "sk": "Kde je toaleta?",
+      "czph": "hóng nam jú thí naj kha"
+    },
+    {
+      "th": "อันนี้ราคาเท่าไหร่ครับ",
+      "cz": "Kolik to stojí?",
+      "sk": "Koľko to stojí?",
+      "czph": "an ný rá khá thao raj khrap"
+    },
+    {
+      "th": "ฉันอยากไปเที่ยวเมืองไทยค่ะ",
+      "cz": "Chci cestovat do Thajska.",
+      "sk": "Chcem cestovať do Thajska.",
+      "czph": "čan ják paj thiau múang thaj kha"
+    },
+    {
+      "th": "ยินดีที่ได้รู้จักครับ",
+      "cz": "Rád vás poznávám.",
+      "sk": "Rád vás spoznávam.",
+      "czph": "jin dý thí daj rú (džak) khrap"
+    },
+    {
+      "th": "เขาเป็นคนใจดีมากค่ะ",
+      "cz": "Je velmi hodný.",
+      "sk": "Je veľmi milý.",
+      "czph": "khau pen khon džaj dý mák kha"
+    }
+  ]
+}

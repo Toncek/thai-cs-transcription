@@ -1,0 +1,233 @@
+{
+  "chapter_id": 22,
+  "title_cz": "Zelenina I",
+  "title_sk": "Zelenina I",
+  "title_th": "Zelenina I",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ผัก",
+      "cz": "zelenina",
+      "sk": "zelenina",
+      "czph": "phak"
+    },
+    {
+      "th": "ผักกาดขาว",
+      "cz": "zelí (čínské)",
+      "sk": "kapusta (čínska)",
+      "czph": "phak kát kháu"
+    },
+    {
+      "th": "กะหลํ่าปลี",
+      "cz": "zelí",
+      "sk": "zelí",
+      "czph": "kalamplí"
+    },
+    {
+      "th": "ดอกกะหลํ่า",
+      "cz": "květák",
+      "sk": "kveták",
+      "czph": "dók kalam"
+    },
+    {
+      "th": "ผักกาดหอม",
+      "cz": "hlávkový salát",
+      "sk": "hlávkový šalát",
+      "czph": "phak kát hóm"
+    },
+    {
+      "th": "บรอคเคอลี่",
+      "cz": "brokolice",
+      "sk": "brokolica",
+      "czph": "brók khélí"
+    },
+    {
+      "th": "ผักขม",
+      "cz": "špenát",
+      "sk": "špenát",
+      "czph": "phak khom"
+    },
+    {
+      "th": "คื่นฉาย",
+      "cz": "celer",
+      "sk": "celer",
+      "czph": "khúnčáj"
+    },
+    {
+      "th": "พักชีฝรั่ง",
+      "cz": "petržel",
+      "sk": "petržel",
+      "czph": "phak čí farang"
+    },
+    {
+      "th": "ผักชี",
+      "cz": "koriandr",
+      "sk": "koriander",
+      "czph": "phak čí"
+    },
+    {
+      "th": "หัวผักกาด",
+      "cz": "ředkev",
+      "sk": "reďkovka",
+      "czph": "húa phak kát"
+    },
+    {
+      "th": "หัวผักกาดหวาน",
+      "cz": "červená řepa",
+      "sk": "červená repa",
+      "czph": "húa phak kát ván"
+    },
+    {
+      "th": "หัวผักกาดฝรั่ง",
+      "cz": "tuřín",
+      "sk": "tuřín",
+      "czph": "húa phak kát farang"
+    },
+    {
+      "th": "แครอท",
+      "cz": "mrkev, karotka",
+      "sk": "mrkva, karotka",
+      "czph": "khérót"
+    },
+    {
+      "th": "หวั หอมแดง",
+      "cz": "cibule (červená)",
+      "sk": "cibule (červená)",
+      "czph": "húa hóm déng"
+    },
+    {
+      "th": "หัวหอมใหญ่",
+      "cz": "cibule",
+      "sk": "cibuľa",
+      "czph": "húa hóm jaj"
+    },
+    {
+      "th": "ต้นหอม",
+      "cz": "cibule (mladá)",
+      "sk": "cibuľa (mladá)",
+      "czph": "ton hóm"
+    },
+    {
+      "th": "หน่อไม้ฝรั่ง",
+      "cz": "chřest",
+      "sk": "špargľa",
+      "czph": "nó maj farang"
+    },
+    {
+      "th": "แตงกวา",
+      "cz": "okurka",
+      "sk": "uhorka",
+      "czph": "téngkvá"
+    },
+    {
+      "th": "ฟักทอง",
+      "cz": "dýně, tykev",
+      "sk": "tekvica, tekvica",
+      "czph": "fak thóng"
+    },
+    {
+      "th": "ฟักเขียว",
+      "cz": "tykev, dýně",
+      "sk": "tykev, dýně",
+      "czph": "fak khýjao"
+    },
+    {
+      "th": "มะเขือม่วง",
+      "cz": "lilek",
+      "sk": "baklažán",
+      "czph": "makhúa muang"
+    },
+    {
+      "th": "มะเขือเทศ",
+      "cz": "rajče",
+      "sk": "paradajka",
+      "czph": "makhúa thét"
+    },
+    {
+      "th": "มะระ",
+      "cz": "cuketa",
+      "sk": "cuketa",
+      "czph": "mara"
+    },
+    {
+      "th": "เห็ด",
+      "cz": "houba",
+      "sk": "huba",
+      "czph": "het"
+    },
+    {
+      "th": "เห็ดหอม",
+      "cz": "houba černá",
+      "sk": "čierna huba",
+      "czph": "het hóm"
+    },
+    {
+      "th": "เห็ดหูหนู",
+      "cz": "houba čínská",
+      "sk": "čínska huba",
+      "czph": "het húnú"
+    },
+    {
+      "th": "หน่อไม้",
+      "cz": "bambus (výhonek)",
+      "sk": "bambus (výhonok)",
+      "czph": "nómaj"
+    },
+    {
+      "th": "พริกหยวก",
+      "cz": "paprika",
+      "sk": "paprika",
+      "czph": "phryk juak"
+    },
+    {
+      "th": "พริกหวาน",
+      "cz": "paprika zelená",
+      "sk": "zelená paprika",
+      "czph": "phryk ván"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "นี่เพื่อนของผมครับ",
+      "cz": "To je můj kamarád.",
+      "sk": "To je môj kamarát.",
+      "czph": "ný phúan khóng phom khrap"
+    },
+    {
+      "th": "ช่วยพูดช้าๆ หน่อยค่ะ",
+      "cz": "Mluvte pomaleji, prosím.",
+      "sk": "Hovorte pomalšie, prosím.",
+      "czph": "čuaj phút čá čá nój kha"
+    },
+    {
+      "th": "เข้าใจแล้วครับ",
+      "cz": "Už rozumím.",
+      "sk": "Už rozumiem.",
+      "czph": "khao džaj léu khrap"
+    },
+    {
+      "th": "เขาอายุเท่าไหร่คะ",
+      "cz": "Kolik mu je let?",
+      "sk": "Koľko má rokov?",
+      "czph": "khau á ju thao raj kha"
+    },
+    {
+      "th": "ฉันหิวมากเลย",
+      "cz": "Mám velký hlad.",
+      "sk": "Mám veľký hlad.",
+      "czph": "čan hiu mák loéj"
+    },
+    {
+      "th": "อยากดื่มน้ำเย็นๆ",
+      "cz": "Chci pít studenou vodu.",
+      "sk": "Chcem piť studenú vodu.",
+      "czph": "ják dúm nam jen jen"
+    },
+    {
+      "th": "สวัสดีครับ สบายดีไหมครับ",
+      "cz": "Dobrý den, jak se máte?",
+      "sk": "Dobrý deň, ako sa máte?",
+      "czph": "savat dý khrap sabáj dý maj khrap"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "chapter_id": 67,
+  "title_cz": "Koníčky",
+  "title_sk": "Koníčky",
+  "title_th": "Koníčky",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "งานอดิเรก",
+      "cz": "hobby, koníčky",
+      "sk": "hobby, koníčky",
+      "czph": "ngán adýrek"
+    },
+    {
+      "th": "สะสมแสตมป",
+      "cz": "sbírat známky (pošt.)",
+      "sk": "zbierať známky (pošt.)",
+      "czph": "sasom satém"
+    },
+    {
+      "th": "อ่านหนังสือ",
+      "cz": "číst knihu",
+      "sk": "číst knihu",
+      "czph": "án nangsú"
+    },
+    {
+      "th": "ฟังดนตรี",
+      "cz": "poslouchat hudbu",
+      "sk": "počúvať hudbu",
+      "czph": "fang dontrý"
+    },
+    {
+      "th": "ดูภาพยนตร์",
+      "cz": "sledovat film (dívat se)",
+      "sk": "sledovať film (pozerať sa)",
+      "czph": "dú pháphajon"
+    },
+    {
+      "th": "ทําอาหาร",
+      "cz": "vařit",
+      "sk": "variť",
+      "czph": "tham áhán"
+    },
+    {
+      "th": "เขียนพู่กันจีน",
+      "cz": "psát (kaligraficky)",
+      "sk": "písať (kaligraficky)",
+      "czph": "khýjan phúkan džín"
+    },
+    {
+      "th": "จัดดอกไม้",
+      "cz": "aranžovat květiny",
+      "sk": "aranžovať kvety",
+      "czph": "džat dókmáj"
+    },
+    {
+      "th": "กีฬาทางนํ้า",
+      "cz": "vodní sporty (dělat)",
+      "sk": "vodní sporty (dělat)",
+      "czph": "kýlá tháng nám"
+    },
+    {
+      "th": "หมากล้อม",
+      "cz": "hrát go",
+      "sk": "hrať go",
+      "czph": "mák lóm"
+    },
+    {
+      "th": "หมากรุก",
+      "cz": "hrát šachy",
+      "sk": "hrať šachy",
+      "czph": "mák ruk"
+    },
+    {
+      "th": "หมากฮอส",
+      "cz": "hrát dámu",
+      "sk": "hrať dámy",
+      "czph": "mák hót"
+    },
+    {
+      "th": "ดํานํ้า",
+      "cz": "potápět se",
+      "sk": "potápať sa",
+      "czph": "dam nám"
+    },
+    {
+      "th": "กระดานโต้คลื่น",
+      "cz": "surfovat",
+      "sk": "surfovať",
+      "czph": "kradán tó khlún"
+    },
+    {
+      "th": "สะสมเหรียญ",
+      "cz": "sbírat mince",
+      "sk": "sbírat mince",
+      "czph": "sasom rýjan"
+    },
+    {
+      "th": "ดูโทรทัศน์",
+      "cz": "sledovat TV (dívat se)",
+      "sk": "sledovať TV (pozerať sa)",
+      "czph": "dú thórathat"
+    },
+    {
+      "th": "ตกปลา",
+      "cz": "rybařit",
+      "sk": "rybárčiť",
+      "czph": "tok plá"
+    },
+    {
+      "th": "ปลูกต้นไม้",
+      "cz": "zahradničit",
+      "sk": "záhradkárčiť",
+      "czph": "plúk tonmáj"
+    },
+    {
+      "th": "เลี้ยงสัตว์",
+      "cz": "chovat zvířata",
+      "sk": "chovať zvieratá",
+      "czph": "líjang sat"
+    },
+    {
+      "th": "ท่องเที่ยว",
+      "cz": "cestovat",
+      "sk": "cestovať",
+      "czph": "thóng thýjau"
+    },
+    {
+      "th": "ถ่ายรูป",
+      "cz": "fotografovat",
+      "sk": "fotografovat",
+      "czph": "tháj rúp"
+    },
+    {
+      "th": "สะสมของเก่า",
+      "cz": "sbírat starožitnosti",
+      "sk": "zbierať starožitnosti",
+      "czph": "sasom khong kau"
+    },
+    {
+      "th": "วาดรูป",
+      "cz": "kreslit",
+      "sk": "kresliť",
+      "czph": "vát rúp"
+    },
+    {
+      "th": "ขี่จักรยาน",
+      "cz": "jezdit na kole",
+      "sk": "jazdiť na bicykli",
+      "czph": "khý džakraján"
+    },
+    {
+      "th": "ขับรถ",
+      "cz": "řídit auto (jezdit)",
+      "sk": "riadiť auto (jazdiť)",
+      "czph": "khap rot"
+    },
+    {
+      "th": "กีฬา",
+      "cz": "sport",
+      "sk": "šport",
+      "czph": "kýlá"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "คุณทำงานอะไรครับ",
+      "cz": "Jaké je vaše povolání?",
+      "sk": "Aké je vaše povolanie?",
+      "czph": "khun tham gán a raj khrap"
+    },
+    {
+      "th": "ฉันเป็นนักเรียนค่ะ",
+      "cz": "Jsem studentka.",
+      "sk": "Som študentka.",
+      "czph": "čan pen nak rýjan kha"
+    },
+    {
+      "th": "บ้านของคุณอยู่ที่ไหนครับ",
+      "cz": "Kde bydlíte?",
+      "sk": "Kde bývate?",
+      "czph": "bán khóng khun jú thí naj khrap"
+    },
+    {
+      "th": "มาที่นี่บ่อยไหมคะ",
+      "cz": "Chodíte sem často?",
+      "sk": "Chodíte sem často?",
+      "czph": "má thí ný bój maj kha"
+    },
+    {
+      "th": "ฉันมีพี่น้องสองคน",
+      "cz": "Mám dva sourozence.",
+      "sk": "Mám dvoch súrodencov.",
+      "czph": "čan mí phí nóng sóng khon"
+    },
+    {
+      "th": "นี่เพื่อนของผมครับ",
+      "cz": "To je můj kamarád.",
+      "sk": "To je môj kamarát.",
+      "czph": "ný phúan khóng phom khrap"
+    },
+    {
+      "th": "ช่วยพูดช้าๆ หน่อยค่ะ",
+      "cz": "Mluvte pomaleji, prosím.",
+      "sk": "Hovorte pomalšie, prosím.",
+      "czph": "čuaj phút čá čá nój kha"
+    }
+  ]
+}

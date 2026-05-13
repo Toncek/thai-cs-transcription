@@ -1,0 +1,155 @@
+{
+  "chapter_id": 48,
+  "title_cz": "Lieky",
+  "title_sk": "Lieky",
+  "title_th": "Lieky",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "การรักษาพยาบาล",
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "czph": "kánraksá phajábán"
+    },
+    {
+      "th": "เตียงคนไข้",
+      "cz": "nemocniční lůžko",
+      "sk": "nemocničné lôžko",
+      "czph": "týjang khon khaj"
+    },
+    {
+      "th": "ผ้าคล้องแขน",
+      "cz": "páska, závěs (med.)",
+      "sk": "páska, závěs (med.)",
+      "czph": "phá khlóng khén"
+    },
+    {
+      "th": "ไม้คํ้ายัน",
+      "cz": "berle",
+      "sk": "berle",
+      "czph": "máj kham jan"
+    },
+    {
+      "th": "เฝัอก",
+      "cz": "sádra (med.)",
+      "sk": "sadra (med.)",
+      "czph": "fúak"
+    },
+    {
+      "th": "ยา",
+      "cz": "lék",
+      "sk": "liek",
+      "czph": "já"
+    },
+    {
+      "th": "ยาแก้หวัด",
+      "cz": "lék na nachlazení",
+      "sk": "liek na nachladnutie",
+      "czph": "já ké vat"
+    },
+    {
+      "th": "ยาหยอดตา",
+      "cz": "oční kapky",
+      "sk": "očné kvapky",
+      "czph": "já jót tá"
+    },
+    {
+      "th": "วิตามิน",
+      "cz": "vitamín",
+      "sk": "vitamín",
+      "czph": "vitamin"
+    },
+    {
+      "th": "แคปซูล",
+      "cz": "tobolka, tableta",
+      "sk": "tabletka",
+      "czph": "khépsún"
+    },
+    {
+      "th": "ยาเม็ด",
+      "cz": "tableta",
+      "sk": "tabletka",
+      "czph": "já met"
+    },
+    {
+      "th": "ยาทา",
+      "cz": "mast (med.)",
+      "sk": "mast (med.)",
+      "czph": "já thá"
+    },
+    {
+      "th": "ยาปฏิชีวนะ",
+      "cz": "antibiotika",
+      "sk": "antibiotiká",
+      "czph": "já pathyčívaná"
+    },
+    {
+      "th": "ยาลดไข้",
+      "cz": "lék proti horečce",
+      "sk": "liek proti horúčke",
+      "czph": "já lot khaj"
+    },
+    {
+      "th": "ยาแก้ปวด",
+      "cz": "lék tišící bolest",
+      "sk": "lék tišící bolest",
+      "czph": "já ké puat"
+    },
+    {
+      "th": "ยาช่วยย่อย",
+      "cz": "lék na zažívání",
+      "sk": "liek na trávenie",
+      "czph": "já čúaj jój"
+    },
+    {
+      "th": "ยาจีน",
+      "cz": "čínská medicína (přírod.)",
+      "sk": "čínská medicína (přírod.)",
+      "czph": "já džín"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "เผ็ดนิดหน่อยครับ",
+      "cz": "Trochu pálivé.",
+      "sk": "Trochu pikantné.",
+      "czph": "phet nyt nój khrap"
+    },
+    {
+      "th": "ไม่ใส่ผักชีนะคะ",
+      "cz": "Bez koriandru, prosím.",
+      "sk": "Bez koriandra, prosím.",
+      "czph": "maj saj phak čí na kha"
+    },
+    {
+      "th": "ขับรถดีๆ นะครับ",
+      "cz": "Řiďte opatrně.",
+      "sk": "Jazdite opatrne.",
+      "czph": "khap rot dý dý na khrap"
+    },
+    {
+      "th": "ขอให้โชคดีค่ะ",
+      "cz": "Hodně štěstí.",
+      "sk": "Veľa šťastia.",
+      "czph": "khó haj čó khadý kha"
+    },
+    {
+      "th": "ฉันไม่ชอบกินเผ็ด",
+      "cz": "Nemám ráda pálivé jídlo.",
+      "sk": "Nemám rada pikantné jedlo.",
+      "czph": "čan maj čóp kin phet"
+    },
+    {
+      "th": "คุณทำงานอะไรครับ",
+      "cz": "Jaké je vaše povolání?",
+      "sk": "Aké je vaše povolanie?",
+      "czph": "khun tham gán a raj khrap"
+    },
+    {
+      "th": "ฉันเป็นนักเรียนค่ะ",
+      "cz": "Jsem studentka.",
+      "sk": "Som študentka.",
+      "czph": "čan pen nak rýjan kha"
+    }
+  ]
+}

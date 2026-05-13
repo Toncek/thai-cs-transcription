@@ -1,0 +1,203 @@
+{
+  "chapter_id": 76,
+  "title_cz": "Thajsko – provincie III",
+  "title_sk": "Thajsko – provincie III",
+  "title_th": "Thajsko – provincie III",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ระยอง",
+      "cz": "Rayong",
+      "sk": "Rayong",
+      "czph": "rajong"
+    },
+    {
+      "th": "ร้อยเอ็ด",
+      "cz": "Roi Et",
+      "sk": "Roi Et",
+      "czph": "rój ét"
+    },
+    {
+      "th": "สระแกว",
+      "cz": "Sa Kaew",
+      "sk": "Sa Kaew",
+      "czph": "sa kéo"
+    },
+    {
+      "th": "สกลนคร",
+      "cz": "Sakon Nakhon",
+      "sk": "Sakon Nakhon",
+      "czph": "sakon nakhon"
+    },
+    {
+      "th": "สมุทรปราการ",
+      "cz": "Samut Prakan",
+      "sk": "Samut Prakan",
+      "czph": "samut prákán"
+    },
+    {
+      "th": "สมุทรสาคร",
+      "cz": "Samut Sakhon",
+      "sk": "Samut Sakhon",
+      "czph": "samut sákhon"
+    },
+    {
+      "th": "สมุทรสงคราม",
+      "cz": "Samut Songkhram",
+      "sk": "Samut Songkhram",
+      "czph": "samut songkhrám"
+    },
+    {
+      "th": "สระบุร ี",
+      "cz": "Saraburi",
+      "sk": "Saraburi",
+      "czph": "sara burý"
+    },
+    {
+      "th": "สตูล",
+      "cz": "Satun",
+      "sk": "Satun",
+      "czph": "satún"
+    },
+    {
+      "th": "ศรีษะเกษ",
+      "cz": "Si Saket",
+      "sk": "Si Saket",
+      "czph": "sí saket"
+    },
+    {
+      "th": "สิงห์บุรี",
+      "cz": "Singburi",
+      "sk": "Singburi",
+      "czph": "sing burý"
+    },
+    {
+      "th": "สงขลา",
+      "cz": "Songkhla",
+      "sk": "Songkhla",
+      "czph": "songhlá"
+    },
+    {
+      "th": "สุโขทัย",
+      "cz": "Sukothai",
+      "sk": "Sukothai",
+      "czph": "sukhóthaj"
+    },
+    {
+      "th": "สุพรรณบุร ี",
+      "cz": "Suphanburi",
+      "sk": "Suphanburi",
+      "czph": "suphan burý"
+    },
+    {
+      "th": "สุราษฎรธานี",
+      "cz": "Surat Thani",
+      "sk": "Surat Thani",
+      "czph": "surát thaný"
+    },
+    {
+      "th": "สุรินทร",
+      "cz": "Surin",
+      "sk": "Surin",
+      "czph": "suryn"
+    },
+    {
+      "th": "ตาก",
+      "cz": "Tak",
+      "sk": "Tak",
+      "czph": "ták"
+    },
+    {
+      "th": "ตรัง",
+      "cz": "Trang",
+      "sk": "Trang",
+      "czph": "trang"
+    },
+    {
+      "th": "ตราด",
+      "cz": "Trat",
+      "sk": "Trat",
+      "czph": "trát"
+    },
+    {
+      "th": "อุบลราชธานี",
+      "cz": "Ubon Ratchathani",
+      "sk": "Ubon Ratchathani",
+      "czph": "ubon ráčatháný"
+    },
+    {
+      "th": "อุดรธานี",
+      "cz": "Udon Thani",
+      "sk": "Udon Thani",
+      "czph": "udon tháný"
+    },
+    {
+      "th": "อตุ รดิตถ",
+      "cz": "Utaradit",
+      "sk": "Utaradit",
+      "czph": "utaradyt"
+    },
+    {
+      "th": "อุทัยธานี",
+      "cz": "Uthai Thani",
+      "sk": "Uthai Thani",
+      "czph": "uthaj tháný"
+    },
+    {
+      "th": "ยะลา",
+      "cz": "Yala",
+      "sk": "Yala",
+      "czph": "jalá"
+    },
+    {
+      "th": "ยโสธร",
+      "cz": "Yasothon",
+      "sk": "Yasothon",
+      "czph": "jasóthon"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันไม่ชอบกินเผ็ด",
+      "cz": "Nemám ráda pálivé jídlo.",
+      "sk": "Nemám rada pikantné jedlo.",
+      "czph": "čan maj čóp kin phet"
+    },
+    {
+      "th": "คุณทำงานอะไรครับ",
+      "cz": "Jaké je vaše povolání?",
+      "sk": "Aké je vaše povolanie?",
+      "czph": "khun tham gán a raj khrap"
+    },
+    {
+      "th": "ฉันเป็นนักเรียนค่ะ",
+      "cz": "Jsem studentka.",
+      "sk": "Som študentka.",
+      "czph": "čan pen nak rýjan kha"
+    },
+    {
+      "th": "บ้านของคุณอยู่ที่ไหนครับ",
+      "cz": "Kde bydlíte?",
+      "sk": "Kde bývate?",
+      "czph": "bán khóng khun jú thí naj khrap"
+    },
+    {
+      "th": "มาที่นี่บ่อยไหมคะ",
+      "cz": "Chodíte sem často?",
+      "sk": "Chodíte sem často?",
+      "czph": "má thí ný bój maj kha"
+    },
+    {
+      "th": "ฉันมีพี่น้องสองคน",
+      "cz": "Mám dva sourozence.",
+      "sk": "Mám dvoch súrodencov.",
+      "czph": "čan mí phí nóng sóng khon"
+    },
+    {
+      "th": "นี่เพื่อนของผมครับ",
+      "cz": "To je můj kamarád.",
+      "sk": "To je môj kamarát.",
+      "czph": "ný phúan khóng phom khrap"
+    }
+  ]
+}

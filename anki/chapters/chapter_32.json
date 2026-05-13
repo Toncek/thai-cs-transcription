@@ -1,0 +1,335 @@
+{
+  "chapter_id": 32,
+  "title_cz": "Cestovanie a železnica",
+  "title_sk": "Cestovanie a železnica",
+  "title_th": "Cestovanie a železnica",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "การท่องเที่ยว",
+      "cz": "cestování",
+      "sk": "cestovanie",
+      "czph": "kán thóng thýjau"
+    },
+    {
+      "th": "ภูเขา",
+      "cz": "hora",
+      "sk": "hora",
+      "czph": "phúkhao"
+    },
+    {
+      "th": "นํ้าตก",
+      "cz": "vodopád",
+      "sk": "vodopád",
+      "czph": "nám tok"
+    },
+    {
+      "th": "ป็า",
+      "cz": "les",
+      "sk": "les",
+      "czph": "pá"
+    },
+    {
+      "th": "ที่ราบสูง",
+      "cz": "plošina (náhorní)",
+      "sk": "platnica (horská)",
+      "czph": "thý ráp súng"
+    },
+    {
+      "th": "แม่นํ้า",
+      "cz": "řeka",
+      "sk": "rieka",
+      "czph": "mé nám"
+    },
+    {
+      "th": "ไร่",
+      "cz": "pole",
+      "sk": "pole",
+      "czph": "raj"
+    },
+    {
+      "th": "ทุงนา",
+      "cz": "pole rýžové",
+      "sk": "ryžové pole",
+      "czph": "thung ná"
+    },
+    {
+      "th": "ต้นไม้",
+      "cz": "strom",
+      "sk": "strom",
+      "czph": "ton máj"
+    },
+    {
+      "th": "ทะเลสาบ",
+      "cz": "jezero",
+      "sk": "jazero",
+      "czph": "thalé sáp"
+    },
+    {
+      "th": "เขื่อน",
+      "cz": "hráz",
+      "sk": "hráz",
+      "czph": "khúan"
+    },
+    {
+      "th": "โรงไฟฟา",
+      "cz": "elektrárna",
+      "sk": "elektráreň",
+      "czph": "róng faj fá"
+    },
+    {
+      "th": "ทะเล",
+      "cz": "moře",
+      "sk": "more",
+      "czph": "thalé"
+    },
+    {
+      "th": "หาดทราย",
+      "cz": "pláž",
+      "sk": "pláž",
+      "czph": "hát sáj"
+    },
+    {
+      "th": "ทราย",
+      "cz": "písek",
+      "sk": "písek",
+      "czph": "sáj"
+    },
+    {
+      "th": "โขดหิน",
+      "cz": "kámen, balvan",
+      "sk": "kameň, balvan",
+      "czph": "khót hyn"
+    },
+    {
+      "th": "เปลือกหอย",
+      "cz": "ulita ústřice",
+      "sk": "ulita ústrice",
+      "czph": "plúak hój"
+    },
+    {
+      "th": "คลื่น",
+      "cz": "vlna",
+      "sk": "vlna",
+      "czph": "khlún"
+    },
+    {
+      "th": "นํ้าทะเล",
+      "cz": "mořská voda",
+      "sk": "morská voda",
+      "czph": "nám thalé"
+    },
+    {
+      "th": "หน้ผา",
+      "cz": "útes, skalní stěna",
+      "sk": "útes, skalná stena",
+      "czph": "ná phá"
+    },
+    {
+      "th": "ชุดว่ายนํ้า",
+      "cz": "plavky",
+      "sk": "plavky",
+      "czph": "čut váj nám"
+    },
+    {
+      "th": "ผ้าเช็ดตัว",
+      "cz": "ručník",
+      "sk": "ručník",
+      "czph": "phá čet tua"
+    },
+    {
+      "th": "แว่นตาว่ายนํ้า",
+      "cz": "brýle (plavecké)",
+      "sk": "okuliare (plavecké)",
+      "czph": "véntá váj nám"
+    },
+    {
+      "th": "บังกาโล",
+      "cz": "bungalov",
+      "sk": "bungalov",
+      "czph": "bangkáló"
+    },
+    {
+      "th": "โรงแรม",
+      "cz": "hotel",
+      "sk": "hotel",
+      "czph": "róng rém"
+    },
+    {
+      "th": "การรถไฟ",
+      "cz": "železnice",
+      "sk": "železnica",
+      "czph": "kán rot faj"
+    },
+    {
+      "th": "สถานีรถไฟ",
+      "cz": "nádraží",
+      "sk": "stanica",
+      "czph": "satháný rot faj"
+    },
+    {
+      "th": "ที่ขายตั๋ว",
+      "cz": "pokladna (na jízdenky)",
+      "sk": "pokladna (na jízdenky)",
+      "czph": "thý kháj tua"
+    },
+    {
+      "th": "ตารางเวลาเดินรถ",
+      "cz": "jízdní řád",
+      "sk": "jazdný poriadok",
+      "czph": "táráng vélá dén rot"
+    },
+    {
+      "th": "ทางเข้าชานชลา",
+      "cz": "východ (brána)",
+      "sk": "východ (brána)",
+      "czph": "tháng khao čánčalá"
+    },
+    {
+      "th": "ชานชลา",
+      "cz": "nástupiště",
+      "sk": "nástupište",
+      "czph": "čánčalá"
+    },
+    {
+      "th": "รางรถไฟ",
+      "cz": "kolejnice",
+      "sk": "koľaje",
+      "czph": "ráng rot faj"
+    },
+    {
+      "th": "รถไฟ",
+      "cz": "vlak",
+      "sk": "vlak",
+      "czph": "rot faj"
+    },
+    {
+      "th": "ชั้นหนึ่ง",
+      "cz": "první třída",
+      "sk": "první třída",
+      "czph": "čan núng"
+    },
+    {
+      "th": "ชั้นสอง",
+      "cz": "druhá třída",
+      "sk": "druhá trieda",
+      "czph": "čan sóng"
+    },
+    {
+      "th": "ชั้นสาม",
+      "cz": "třetí třída",
+      "sk": "tretia trieda",
+      "czph": "čan sám"
+    },
+    {
+      "th": "รถด่วน",
+      "cz": "expres",
+      "sk": "expres",
+      "czph": "rot duan"
+    },
+    {
+      "th": "รถธรรมดา",
+      "cz": "osobní vlak",
+      "sk": "osobný vlak",
+      "czph": "rot tham madá"
+    },
+    {
+      "th": "รถนอน",
+      "cz": "spací vagón",
+      "sk": "spací vagon",
+      "czph": "rot nón"
+    },
+    {
+      "th": "รถเสบียง",
+      "cz": "jídelní vagón",
+      "sk": "jídelní vagón",
+      "czph": "rot sabijang"
+    },
+    {
+      "th": "รถสินค้า",
+      "cz": "nákladní vagón",
+      "sk": "nákladný vagon",
+      "czph": "rot sinkhá"
+    },
+    {
+      "th": "ขบวนรถ",
+      "cz": "vlak",
+      "sk": "vlak",
+      "czph": "khabuan rot"
+    },
+    {
+      "th": "ตั๋ว",
+      "cz": "jízdenka",
+      "sk": "jízdenka",
+      "czph": "tua"
+    },
+    {
+      "th": "ที่นั่ง",
+      "cz": "sedadlo",
+      "sk": "sedadlo",
+      "czph": "thý nang"
+    },
+    {
+      "th": "ผู้โดยสาร",
+      "cz": "cestující, pasažér",
+      "sk": "cestujúci, pasažier",
+      "czph": "phú dój sán"
+    },
+    {
+      "th": "พนักงานตรวจตั๋ว",
+      "cz": "průvodčí",
+      "sk": "průvodčí",
+      "czph": "phanak ngán truat tua"
+    },
+    {
+      "th": "รถทัวร์",
+      "cz": "místenkový vagón",
+      "sk": "miestny vagon",
+      "czph": "rot thua"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "สวัสดีครับ สบายดีไหมครับ",
+      "cz": "Dobrý den, jak se máte?",
+      "sk": "Dobrý deň, ako sa máte?",
+      "czph": "savat dý khrap sabáj dý maj khrap"
+    },
+    {
+      "th": "ผมชอบเรียนภาษาไทยครับ",
+      "cz": "Rád se učím thajsky.",
+      "sk": "Rád sa učím thajsky.",
+      "czph": "phom čóp rýjan phá sá thaj khrap"
+    },
+    {
+      "th": "นี่คืออะไรคะ",
+      "cz": "Co je tohle?",
+      "sk": "Čo je toto?",
+      "czph": "ný khü a raj kha"
+    },
+    {
+      "th": "ขอโทษครับ ผมไม่เข้าใจ",
+      "cz": "Promiňte, nerozumím.",
+      "sk": "Prepáčte, nerozumiem.",
+      "czph": "khó thót khrap phom maj khao džaj"
+    },
+    {
+      "th": "ขอบคุณมากค่ะ",
+      "cz": "Moc děkuji.",
+      "sk": "Veľmi pekne ďakujem.",
+      "czph": "khóp khun mák kha"
+    },
+    {
+      "th": "คุณพูดภาษาไทยได้ไหมครับ",
+      "cz": "Mluvíte thajsky?",
+      "sk": "Hovoríte po thajsky?",
+      "czph": "khun phút phá sá thaj daj maj khrap"
+    },
+    {
+      "th": "อาหารไทยอร่อยมากครับ",
+      "cz": "Thajské jídlo je velmi chutné.",
+      "sk": "Thajské jedlo je veľmi chutné.",
+      "czph": "á hán thaj arój mák khrap"
+    }
+  ]
+}

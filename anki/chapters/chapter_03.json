@@ -1,191 +1,173 @@
 {
   "chapter_id": 3,
-  "title_cz": "Barvy",
-  "title_sk": "Farby",
-  "title_th": "สี",
+  "title_cz": "Základné slovesá I",
+  "title_sk": "Základné slovesá I",
+  "title_th": "Základné slovesá I",
   "level": "začátečník",
   "words": [
     {
-      "th": "สี",
-      "cz": "barva",
-      "sk": "farba",
-      "czph": "sí"
+      "th": "กริยา",
+      "cz": "slovesa",
+      "sk": "slovesa",
+      "czph": "kryjá"
     },
     {
-      "th": "สีแดง",
-      "cz": "červená",
-      "sk": "červená",
-      "czph": "sí déng"
+      "th": "เป่น",
+      "cz": "být (něčím, někým)",
+      "sk": "byť (niečím, niekým)",
+      "czph": "pen"
     },
     {
-      "th": "สีน้ำเงิน",
-      "cz": "modrá",
-      "sk": "modrá",
-      "czph": "sí nam gön"
+      "th": "อยู่",
+      "cz": "být (někde)",
+      "sk": "být (někde)",
+      "czph": "jú"
     },
     {
-      "th": "สีเขียว",
-      "cz": "zelená",
-      "sk": "zelená",
-      "czph": "sí khýjau"
+      "th": "มี",
+      "cz": "mít, vlastnit",
+      "sk": "mať, vlastniť",
+      "czph": "mí"
     },
     {
-      "th": "สีเหลือง",
-      "cz": "žlutá",
-      "sk": "žltá",
-      "czph": "sí lúang"
+      "th": "ชอบ / รัก",
+      "cz": "mít rád, líbit se",
+      "sk": "mať rád, páčiť sa",
+      "czph": "čób, rak"
     },
     {
-      "th": "สีดำ",
-      "cz": "černá",
-      "sk": "čierna",
-      "czph": "sí dam"
+      "th": "อยาก",
+      "cz": "chtít",
+      "sk": "chcieť",
+      "czph": "ják"
     },
     {
-      "th": "สีขาว",
-      "cz": "bílá",
-      "sk": "biela",
-      "czph": "sí kháu"
+      "th": "ขอ",
+      "cz": "potřebovat",
+      "sk": "potrebovať",
+      "czph": "khó"
     },
     {
-      "th": "สีส้ม",
-      "cz": "oranžová",
-      "sk": "oranžová",
-      "czph": "sí som"
+      "th": "ทํา (งาน)",
+      "cz": "dělat, pracovat",
+      "sk": "robiť, pracovať",
+      "czph": "tham (ngán)"
     },
     {
-      "th": "สีชมพู",
-      "cz": "růžová",
-      "sk": "ružová",
-      "czph": "sí čom phú"
+      "th": "รู้จัก",
+      "cz": "vědět, znát",
+      "sk": "vědět, znát",
+      "czph": "rú (džak)"
     },
     {
-      "th": "สีม่วง",
-      "cz": "fialová",
-      "sk": "fialová",
-      "czph": "sí muang"
+      "th": "คิด",
+      "cz": "myslet",
+      "sk": "myslieť",
+      "czph": "khyd"
     },
     {
-      "th": "สีน้ำตาล",
-      "cz": "hnědá",
-      "sk": "hnedá",
-      "czph": "sí nam tán"
+      "th": "หา",
+      "cz": "hledat",
+      "sk": "hľadať",
+      "czph": "há"
     },
     {
-      "th": "สีเทา",
-      "cz": "šedá",
-      "sk": "sivá",
-      "czph": "sí thau"
+      "th": "ไป",
+      "cz": "jít, jet",
+      "sk": "ísť, jazdiť",
+      "czph": "paj"
     },
     {
-      "th": "สีฟ้า",
-      "cz": "světle modrá",
-      "sk": "svetlomodrá",
-      "czph": "sí fá"
+      "th": "เดิน (ไป)",
+      "cz": "jít, chodit",
+      "sk": "ísť, chodiť",
+      "czph": "doén (paj)"
     },
     {
-      "th": "ชอบ",
-      "cz": "líbit se",
-      "sk": "páčiť sa",
-      "czph": "čóp"
+      "th": "มา",
+      "cz": "přijít, přicházet",
+      "sk": "prísť, prichádzať",
+      "czph": "má"
     },
     {
-      "th": "อะไร",
-      "cz": "co / jaký",
-      "sk": "čo / aký",
-      "czph": "a raj"
+      "th": "บิน",
+      "cz": "letět",
+      "sk": "letět",
+      "czph": "bin"
     },
     {
-      "th": "อ่อน",
-      "cz": "světlý",
-      "sk": "svetlý",
-      "czph": "aon"
+      "th": "ขับรถ",
+      "cz": "řídit (auto)",
+      "sk": "riadiť (auto)",
+      "czph": "khap rot"
     },
     {
-      "th": "เข้ม",
-      "cz": "tmavý",
-      "sk": "tmavý",
-      "czph": "khém"
+      "th": "ยืน",
+      "cz": "stát",
+      "sk": "stáť",
+      "czph": "jún"
     },
     {
-      "th": "สวย",
-      "cz": "krásný",
-      "sk": "krásny",
-      "czph": "suaj"
+      "th": "นั่ง",
+      "cz": "sedět",
+      "sk": "sedieť",
+      "czph": "nang"
     },
     {
-      "th": "มาก",
-      "cz": "velmi",
-      "sk": "veľmi",
-      "czph": "mák"
+      "th": "วิ่ง",
+      "cz": "běžet",
+      "sk": "bežať",
+      "czph": "ving"
     },
     {
-      "th": "เสื้อ",
-      "cz": "košile / tričko",
-      "sk": "košeľa / tričko",
-      "czph": "súa"
+      "th": "นอน",
+      "cz": "ležet",
+      "sk": "ležať",
+      "czph": "nón"
     }
   ],
   "sentences": [
     {
-      "th": "คุณชอบสีอะไรครับ",
-      "cz": "Jakou barvu máte rádi?",
-      "sk": "Akú farbu máte radi?",
-      "czph": "khun čóp sí a raj khrap"
+      "th": "คุณทำงานอะไรครับ",
+      "cz": "Jaké je vaše povolání?",
+      "sk": "Aké je vaše povolanie?",
+      "czph": "khun tham gán a raj khrap"
     },
     {
-      "th": "ฉันชอบสีแดงค่ะ",
-      "cz": "Mám ráda červenou.",
-      "sk": "Mám rada červenú.",
-      "czph": "čan čóp sí déng kha"
+      "th": "ฉันเป็นนักเรียนค่ะ",
+      "cz": "Jsem studentka.",
+      "sk": "Som študentka.",
+      "czph": "čan pen nak rýjan kha"
     },
     {
-      "th": "เขาชอบสีน้ำเงิน",
-      "cz": "On má rád modrou.",
-      "sk": "On má rád modrú.",
-      "czph": "khau čóp sí nam gön"
+      "th": "บ้านของคุณอยู่ที่ไหนครับ",
+      "cz": "Kde bydlíte?",
+      "sk": "Kde bývate?",
+      "czph": "bán khóng khun jú thí naj khrap"
     },
     {
-      "th": "เสื้อสีขาว",
-      "cz": "Bílá košile.",
-      "sk": "Biela košeľa.",
-      "czph": "súa sí kháu"
+      "th": "มาที่นี่บ่อยไหมคะ",
+      "cz": "Chodíte sem často?",
+      "sk": "Chodíte sem často?",
+      "czph": "má thí ný bój maj kha"
     },
     {
-      "th": "สีดำสวยมาก",
-      "cz": "Černá je velmi krásná.",
-      "sk": "Čierna je veľmi krásna.",
-      "czph": "sí dam suaj mák"
+      "th": "ฉันมีพี่น้องสองคน",
+      "cz": "Mám dva sourozence.",
+      "sk": "Mám dvoch súrodencov.",
+      "czph": "čan mí phí nóng sóng khon"
     },
     {
-      "th": "ผมชอบสีเขียว",
-      "cz": "Mám rád zelenou.",
-      "sk": "Mám rád zelenú.",
-      "czph": "phom čóp sí khýjau"
+      "th": "นี่เพื่อนของผมครับ",
+      "cz": "To je můj kamarád.",
+      "sk": "To je môj kamarát.",
+      "czph": "ný phúan khóng phom khrap"
     },
     {
-      "th": "เสื้อสีเหลือง",
-      "cz": "Žluté tričko.",
-      "sk": "Žlté tričko.",
-      "czph": "súa sí lúang"
-    },
-    {
-      "th": "สีชมพูสวยค่ะ",
-      "cz": "Růžová je hezká.",
-      "sk": "Ružová je pekná.",
-      "czph": "sí čom phú suaj kha"
-    },
-    {
-      "th": "สีส้มอ่อน",
-      "cz": "Světle oranžová.",
-      "sk": "Svetlo oranžová.",
-      "czph": "sí som aon"
-    },
-    {
-      "th": "สีเทาเข้ม",
-      "cz": "Tmavě šedá.",
-      "sk": "Tmavosivá.",
-      "czph": "sí thau khém"
+      "th": "ช่วยพูดช้าๆ หน่อยค่ะ",
+      "cz": "Mluvte pomaleji, prosím.",
+      "sk": "Hovorte pomalšie, prosím.",
+      "czph": "čuaj phút čá čá nój kha"
     }
   ]
 }

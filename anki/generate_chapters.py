@@ -3,8 +3,8 @@ import os
 import json
 import datetime
 
-# Add parent directory to path so we can import src.transcriber
-sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+# Add parent directory to path so we can import src.transcriber securely
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 from src.transcriber import transcribe, load_rules
 from anki.chapters_definitions import CHAPTERS

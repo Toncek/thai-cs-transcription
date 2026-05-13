@@ -1,0 +1,299 @@
+{
+  "chapter_id": 31,
+  "title_cz": "Mesto",
+  "title_sk": "Mesto",
+  "title_th": "Mesto",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "เมือง",
+      "cz": "město",
+      "sk": "mesto",
+      "czph": "múang"
+    },
+    {
+      "th": "สี่แยก",
+      "cz": "křižovatka (4 cest)",
+      "sk": "krížovatka (4 cesty)",
+      "czph": "sí jék"
+    },
+    {
+      "th": "ทางแยก",
+      "cz": "křižovatka (obecně)",
+      "sk": "křižovatka (obecně)",
+      "czph": "tháng jék"
+    },
+    {
+      "th": "สัญญาณไฟจราจร",
+      "cz": "semafor",
+      "sk": "semafor",
+      "czph": "sanján faj džarádžon"
+    },
+    {
+      "th": "ถนน",
+      "cz": "silnice, ulice",
+      "sk": "cesta, ulica",
+      "czph": "thanon"
+    },
+    {
+      "th": "ทางเดินเท้า",
+      "cz": "chodník",
+      "sk": "chodník",
+      "czph": "tháng dén tháu"
+    },
+    {
+      "th": "ทางข้าม",
+      "cz": "přechod (zebra)",
+      "sk": "prechod (zebra)",
+      "czph": "tháng khám"
+    },
+    {
+      "th": "ไฟถนน",
+      "cz": "světlo pouliční",
+      "sk": "ulicové svetlo",
+      "czph": "faj thanon"
+    },
+    {
+      "th": "เสาไฟฟา",
+      "cz": "sloup elektrický",
+      "sk": "sloup elektrický",
+      "czph": "sau faj fá"
+    },
+    {
+      "th": "ตู้โทรศัพท์สาธารณะ",
+      "cz": "telefonní budka",
+      "sk": "telefonná búdka",
+      "czph": "tú thórasap sáthárana"
+    },
+    {
+      "th": "สะพานลอย (คนข้ม)",
+      "cz": "nadchod",
+      "sk": "nadchod",
+      "czph": "saphán lój (khon khám)"
+    },
+    {
+      "th": "สะพานข้ามทางแยก",
+      "cz": "pochod",
+      "sk": "pochod",
+      "czph": "saphán khám tháng jék"
+    },
+    {
+      "th": "ห้างสรรพสินค้า",
+      "cz": "obchodní dům",
+      "sk": "obchodný dom",
+      "czph": "hángsapphasin khá"
+    },
+    {
+      "th": "ร้านขายของ",
+      "cz": "obchod",
+      "sk": "obchod",
+      "czph": "rán kháj khóng"
+    },
+    {
+      "th": "ตู้โชว์",
+      "cz": "výkladní skříň",
+      "sk": "výkladní skříň",
+      "czph": "tú čó"
+    },
+    {
+      "th": "โรงแรม",
+      "cz": "hotel",
+      "sk": "hotel",
+      "czph": "róng rém"
+    },
+    {
+      "th": "โรงพยาบาล",
+      "cz": "nemocnice",
+      "sk": "nemocnica",
+      "czph": "róng pha já bán"
+    },
+    {
+      "th": "ตู้จดหมาย",
+      "cz": "poštovní schránka",
+      "sk": "poštová schránka",
+      "czph": "tú džotmáj"
+    },
+    {
+      "th": "อาคารสํานักงาน",
+      "cz": "úřad (budova)",
+      "sk": "úrad (budova)",
+      "czph": "ákhán samnak ngán"
+    },
+    {
+      "th": "ที่จอดรถ",
+      "cz": "parkoviště",
+      "sk": "parkovisko",
+      "czph": "thý džót rot"
+    },
+    {
+      "th": "ปายรถเมล์",
+      "cz": "zastávka autobusu",
+      "sk": "zastávka autobusu",
+      "czph": "páj rot mé"
+    },
+    {
+      "th": "ถังขยะ",
+      "cz": "odpadkový koš",
+      "sk": "odpadkový kôš",
+      "czph": "thang khaja"
+    },
+    {
+      "th": "คนเดินถนน",
+      "cz": "chodec",
+      "sk": "chodec",
+      "czph": "khon dén thanon"
+    },
+    {
+      "th": "ฝาท่อระบายนํ้า",
+      "cz": "kanál (poklop)",
+      "sk": "kanál (výmenný kryt)",
+      "czph": "fá thó rabájnám"
+    },
+    {
+      "th": "อนุสาวรีย์",
+      "cz": "památník",
+      "sk": "památník",
+      "czph": "anusávarý"
+    },
+    {
+      "th": "วงเวียน",
+      "cz": "kruhový objezd",
+      "sk": "kruhový objazd",
+      "czph": "vong vijan"
+    },
+    {
+      "th": "รถยนต์",
+      "cz": "automobil osobní",
+      "sk": "osobné auto",
+      "czph": "rot jon"
+    },
+    {
+      "th": "รถแท็กซี่",
+      "cz": "taxi",
+      "sk": "taxi",
+      "czph": "rot théksí"
+    },
+    {
+      "th": "รถตุ๊กตุ๊ก",
+      "cz": "tuk tuk",
+      "sk": "tuk tuk",
+      "czph": "rot tuktuk"
+    },
+    {
+      "th": "รถมอเตอร์ไซด์",
+      "cz": "motocykl",
+      "sk": "motocykl",
+      "czph": "rot mótésaj"
+    },
+    {
+      "th": "รถเมล์",
+      "cz": "autobus městský",
+      "sk": "autobus městský",
+      "czph": "rot mé"
+    },
+    {
+      "th": "รถแอร์",
+      "cz": "autobus klimatizovaný",
+      "sk": "klimatizovaný autobus",
+      "czph": "rot é"
+    },
+    {
+      "th": "รถทัวร์",
+      "cz": "autobus dálkový",
+      "sk": "diaľkový autobus",
+      "czph": "rot thua"
+    },
+    {
+      "th": "รถจักรยาน",
+      "cz": "bicykl",
+      "sk": "bicykel",
+      "czph": "rot džak kraján"
+    },
+    {
+      "th": "รถบรรทุก",
+      "cz": "automobil nákladní",
+      "sk": "nákladné auto",
+      "czph": "rot banthuk"
+    },
+    {
+      "th": "รถสองแถว",
+      "cz": "minibus (pick up)",
+      "sk": "minibus (pick up)",
+      "czph": "rot sóng théo"
+    },
+    {
+      "th": "รถพยาบาล",
+      "cz": "ambulance (auto)",
+      "sk": "ambulance (auto)",
+      "czph": "rot phajábán"
+    },
+    {
+      "th": "สะพาน",
+      "cz": "most",
+      "sk": "most",
+      "czph": "saphán"
+    },
+    {
+      "th": "ทางด่วน",
+      "cz": "dálnice",
+      "sk": "diaľnica",
+      "czph": "tháng duan"
+    },
+    {
+      "th": "ด่านเก็บค่าผานทาง",
+      "cz": "závora na výběr poplatku",
+      "sk": "závora na výber poplatku",
+      "czph": "dán kep khá phántháng"
+    },
+    {
+      "th": "รถติด",
+      "cz": "dopravní zácpa",
+      "sk": "dopravná zápcha",
+      "czph": "rot tyt"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันมีพี่น้องสองคน",
+      "cz": "Mám dva sourozence.",
+      "sk": "Mám dvoch súrodencov.",
+      "czph": "čan mí phí nóng sóng khon"
+    },
+    {
+      "th": "นี่เพื่อนของผมครับ",
+      "cz": "To je můj kamarád.",
+      "sk": "To je môj kamarát.",
+      "czph": "ný phúan khóng phom khrap"
+    },
+    {
+      "th": "ช่วยพูดช้าๆ หน่อยค่ะ",
+      "cz": "Mluvte pomaleji, prosím.",
+      "sk": "Hovorte pomalšie, prosím.",
+      "czph": "čuaj phút čá čá nój kha"
+    },
+    {
+      "th": "เข้าใจแล้วครับ",
+      "cz": "Už rozumím.",
+      "sk": "Už rozumiem.",
+      "czph": "khao džaj léu khrap"
+    },
+    {
+      "th": "เขาอายุเท่าไหร่คะ",
+      "cz": "Kolik mu je let?",
+      "sk": "Koľko má rokov?",
+      "czph": "khau á ju thao raj kha"
+    },
+    {
+      "th": "ฉันหิวมากเลย",
+      "cz": "Mám velký hlad.",
+      "sk": "Mám veľký hlad.",
+      "czph": "čan hiu mák loéj"
+    },
+    {
+      "th": "อยากดื่มน้ำเย็นๆ",
+      "cz": "Chci pít studenou vodu.",
+      "sk": "Chcem piť studenú vodu.",
+      "czph": "ják dúm nam jen jen"
+    }
+  ]
+}

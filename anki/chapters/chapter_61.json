@@ -1,0 +1,305 @@
+{
+  "chapter_id": 61,
+  "title_cz": "Zvieratá – plazy a cicavce",
+  "title_sk": "Zvieratá – plazy a cicavce",
+  "title_th": "Zvieratá – plazy a cicavce",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "สัตว์",
+      "cz": "zvířata",
+      "sk": "zvieratá",
+      "czph": "sat"
+    },
+    {
+      "th": "สัตว์เลื้อยคลาน",
+      "cz": "plazi",
+      "sk": "plazy",
+      "czph": "sat luaj khlán"
+    },
+    {
+      "th": "จระเข้",
+      "cz": "krokodýl",
+      "sk": "krokodýl",
+      "czph": "džarakhé"
+    },
+    {
+      "th": "เต่าบก",
+      "cz": "želva (sladkovodní)",
+      "sk": "korytnačka (sladkovodná)",
+      "czph": "tau bok"
+    },
+    {
+      "th": "เต่าทะเล",
+      "cz": "želva (mořská)",
+      "sk": "korytnačka (morská)",
+      "czph": "tau thalé"
+    },
+    {
+      "th": "กระดอง",
+      "cz": "krunýř, ulita (zoo)",
+      "sk": "krunýř, ulita (zoo)",
+      "czph": "kradóng"
+    },
+    {
+      "th": "ปลาไหล",
+      "cz": "úhoř",
+      "sk": "úhor",
+      "czph": "plálai"
+    },
+    {
+      "th": "งู",
+      "cz": "had",
+      "sk": "had",
+      "czph": "ngú"
+    },
+    {
+      "th": "งูเห่า",
+      "cz": "kobra",
+      "sk": "kobra",
+      "czph": "ngú háu"
+    },
+    {
+      "th": "กิ้งก่า",
+      "cz": "chameleon",
+      "sk": "chameleon",
+      "czph": "kyng ká"
+    },
+    {
+      "th": "ตะกวด",
+      "cz": "iguana",
+      "sk": "iguana",
+      "czph": "takuat"
+    },
+    {
+      "th": "จิ้งจก",
+      "cz": "ještěrka",
+      "sk": "jašterica",
+      "czph": "džingdžok"
+    },
+    {
+      "th": "กบ",
+      "cz": "žába",
+      "sk": "žaba",
+      "czph": "kop"
+    },
+    {
+      "th": "ลูกอ๊อด",
+      "cz": "pulec",
+      "sk": "pulec",
+      "czph": "lúk ót"
+    },
+    {
+      "th": "สัตว์เลี้ยงลกู ด้วยนม",
+      "cz": "savci",
+      "sk": "savce",
+      "czph": "sat líjang lúk duaj nom"
+    },
+    {
+      "th": "ช้าง",
+      "cz": "slon",
+      "sk": "slon",
+      "czph": "čáng"
+    },
+    {
+      "th": "งวง",
+      "cz": "chobot",
+      "sk": "chobot",
+      "czph": "nguang"
+    },
+    {
+      "th": "งา",
+      "cz": "kel (sloní)",
+      "sk": "kel (sloní)",
+      "czph": "ngá"
+    },
+    {
+      "th": "ยีราฟ",
+      "cz": "žirafa",
+      "sk": "žirafa",
+      "czph": "jíráf"
+    },
+    {
+      "th": "ม้าลาย",
+      "cz": "zebra",
+      "sk": "zebra",
+      "czph": "má láj"
+    },
+    {
+      "th": "ม้า",
+      "cz": "kůň",
+      "sk": "kôň",
+      "czph": "má"
+    },
+    {
+      "th": "ลูกม้า",
+      "cz": "hříbě",
+      "sk": "hriabe",
+      "czph": "lúk má"
+    },
+    {
+      "th": "กวาง",
+      "cz": "jelen",
+      "sk": "jeleň",
+      "czph": "kváng"
+    },
+    {
+      "th": "อูฐ",
+      "cz": "velbloud",
+      "sk": "ťava",
+      "czph": "út"
+    },
+    {
+      "th": "จิงโจ้",
+      "cz": "klokan",
+      "sk": "klokan",
+      "czph": "džingdžó"
+    },
+    {
+      "th": "หาง",
+      "cz": "ocas",
+      "sk": "chvost",
+      "czph": "háng"
+    },
+    {
+      "th": "ฮิบโปโปเตมัส",
+      "cz": "hroch",
+      "sk": "hroch",
+      "czph": "hyppópótémas"
+    },
+    {
+      "th": "วัว",
+      "cz": "kráva",
+      "sk": "krava",
+      "czph": "vua"
+    },
+    {
+      "th": "ควาย",
+      "cz": "buvol (vodní)",
+      "sk": "býk (vodný)",
+      "czph": "khváj"
+    },
+    {
+      "th": "เขา",
+      "cz": "roh, rohy (zvíř.)",
+      "sk": "roh, rohy (zvier.)",
+      "czph": "khau"
+    },
+    {
+      "th": "แกะ",
+      "cz": "ovce",
+      "sk": "ovce",
+      "czph": "ké"
+    },
+    {
+      "th": "แพะ",
+      "cz": "koza",
+      "sk": "koza",
+      "czph": "phé"
+    },
+    {
+      "th": "หมูป็า",
+      "cz": "divoké prase",
+      "sk": "divoké prasa",
+      "czph": "mú pá"
+    },
+    {
+      "th": "หมู",
+      "cz": "prase",
+      "sk": "prasa",
+      "czph": "mú"
+    },
+    {
+      "th": "หมี",
+      "cz": "medvěd",
+      "sk": "medveď",
+      "czph": "mí"
+    },
+    {
+      "th": "ลิง",
+      "cz": "opice",
+      "sk": "opice",
+      "czph": "ling"
+    },
+    {
+      "th": "สิงโต",
+      "cz": "lev",
+      "sk": "lev",
+      "czph": "singtó"
+    },
+    {
+      "th": "เสือ (เสือโคร่ง)",
+      "cz": "tygr",
+      "sk": "tigr",
+      "czph": "súa / súa khróng"
+    },
+    {
+      "th": "เสือดาว",
+      "cz": "leopard",
+      "sk": "leopard",
+      "czph": "súa dáu"
+    },
+    {
+      "th": "แมว",
+      "cz": "kočka",
+      "sk": "mačka",
+      "czph": "maéu"
+    },
+    {
+      "th": "อุ้งเล็บ",
+      "cz": "dráp, spár (zvíř.)",
+      "sk": "dráp, spár (zvier.)",
+      "czph": "unglep"
+    },
+    {
+      "th": "แรด",
+      "cz": "nosorožec",
+      "sk": "nosorožec",
+      "czph": "rét"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "เขาเป็นคนใจดีมากค่ะ",
+      "cz": "Je velmi hodný.",
+      "sk": "Je veľmi milý.",
+      "czph": "khau pen khon džaj dý mák kha"
+    },
+    {
+      "th": "วันนี้อากาศดีจังเลยครับ",
+      "cz": "Dnes je skvělé počasí.",
+      "sk": "Dnes je skvelé počasie.",
+      "czph": "van ný ákát dý džang loéj khrap"
+    },
+    {
+      "th": "แล้วพบกันใหม่นะคะ",
+      "cz": "Na viděnou příště.",
+      "sk": "Do videnia nabudúce.",
+      "czph": "léu phop kan maj na kha"
+    },
+    {
+      "th": "ผมขอเมนูหน่อยครับ",
+      "cz": "Mohu dostat jídelní lístek?",
+      "sk": "Môžem dostať jedálny lístok?",
+      "czph": "phom khó ménú nój khrap"
+    },
+    {
+      "th": "เช็คบิลด้วยค่ะ",
+      "cz": "Účet, prosím.",
+      "sk": "Účet, prosím.",
+      "czph": "čék bin dúaj kha"
+    },
+    {
+      "th": "เผ็ดนิดหน่อยครับ",
+      "cz": "Trochu pálivé.",
+      "sk": "Trochu pikantné.",
+      "czph": "phet nyt nój khrap"
+    },
+    {
+      "th": "ไม่ใส่ผักชีนะคะ",
+      "cz": "Bez koriandru, prosím.",
+      "sk": "Bez koriandra, prosím.",
+      "czph": "maj saj phak čí na kha"
+    }
+  ]
+}

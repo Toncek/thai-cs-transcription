@@ -1,191 +1,407 @@
 {
   "chapter_id": 14,
-  "title_cz": "V restauraci",
-  "title_sk": "V reštaurácii",
-  "title_th": "ในร้านอาหาร",
-  "level": "mírně pokročilý",
+  "title_cz": "Spálňa a kúpeľňa",
+  "title_sk": "Spálňa a kúpeľňa",
+  "title_th": "Spálňa a kúpeľňa",
+  "level": "začátečník",
   "words": [
     {
-      "th": "ร้านอาหาร",
-      "cz": "restaurace",
-      "sk": "reštaurácia",
-      "czph": "rán á hán"
+      "th": "ห้องนอน",
+      "cz": "ložnice",
+      "sk": "spálňa",
+      "czph": "hóng nón"
     },
     {
-      "th": "สั่ง",
-      "cz": "objednat",
-      "sk": "objednať",
-      "czph": "sang"
+      "th": "เตียง",
+      "cz": "postel, lůžko",
+      "sk": "posteľ, lôžko",
+      "czph": "týjang"
     },
     {
-      "th": "เมนู",
-      "cz": "jídelní lístek",
-      "sk": "jedálny lístok",
-      "czph": "ménú"
+      "th": "หัวเตียง",
+      "cz": "čelo postele",
+      "sk": "čelo postele",
+      "czph": "húa týjang"
     },
     {
-      "th": "ขอ",
-      "cz": "prosit o (dejte mi)",
-      "sk": "prosiť o (dajte mi)",
-      "czph": "khó"
+      "th": "หมอน",
+      "cz": "polštář",
+      "sk": "vankúš",
+      "czph": "món"
     },
     {
-      "th": "เช็คบิล",
-      "cz": "účet (zaplatit)",
-      "sk": "účet (zaplatiť)",
-      "czph": "čék bin"
+      "th": "ปลอกหมอน",
+      "cz": "povlak na polštář",
+      "sk": "povlak na vankúš",
+      "czph": "plók món"
     },
     {
-      "th": "เอา",
-      "cz": "vzít (chci)",
-      "sk": "vziať (chcem)",
-      "czph": "ao"
+      "th": "ผ้าปูที่นอน",
+      "cz": "prostěradlo",
+      "sk": "plachtá",
+      "czph": "phá phú thýnón"
     },
     {
-      "th": "ไม่เอา",
-      "cz": "nechci",
-      "sk": "nechcem",
-      "czph": "maj ao"
+      "th": "ที่นอน",
+      "cz": "matrace",
+      "sk": "matrac",
+      "czph": "thý nón"
     },
     {
-      "th": "เผ็ด",
-      "cz": "pálivé",
-      "sk": "pikantné",
-      "czph": "phet"
+      "th": "ผ้าห่ม",
+      "cz": "přikrývka",
+      "sk": "prikrývka",
+      "czph": "phá hom"
     },
     {
-      "th": "ไม่เผ็ด",
-      "cz": "nepálivé",
-      "sk": "nepikantné",
-      "czph": "maj phet"
+      "th": "ผ้าคลุมเตียง",
+      "cz": "přehoz na postel",
+      "sk": "přehoz na postel",
+      "czph": "phá khlum týjang"
     },
     {
-      "th": "ใส่",
-      "cz": "dát do, přidat",
-      "sk": "dať do, pridať",
-      "czph": "saj"
+      "th": "โต๊ะหัวเตียง",
+      "cz": "noční stolek",
+      "sk": "nočný stolík",
+      "czph": "to hua týjang"
     },
     {
-      "th": "จาน",
-      "cz": "talíř (jako porce)",
-      "sk": "tanier (ako porcia)",
-      "czph": "džán"
+      "th": "นาฬิกาปลุก",
+      "cz": "budík",
+      "sk": "budík",
+      "czph": "náliká pluk"
     },
     {
-      "th": "แก้ว",
-      "cz": "sklenice",
-      "sk": "pohár",
-      "czph": "kaéu"
+      "th": "โคมไฟตั้งโต๊ะ",
+      "cz": "lampa (stolní)",
+      "sk": "lampa (stolová)",
+      "czph": "khóm faj tang to"
     },
     {
-      "th": "ขวด",
-      "cz": "láhev",
-      "sk": "fľaša",
-      "czph": "khúat"
+      "th": "ตู้เสึ้อผ้า",
+      "cz": "skříň na šaty, šatník",
+      "sk": "skriňa na šaty, šatník",
+      "czph": "tú súa phá"
     },
     {
-      "th": "พนักงาน",
-      "cz": "zaměstnanec / obsluha",
-      "sk": "zamestnanec / obsluha",
-      "czph": "phanak gán"
-    },
-    {
-      "th": "รอ",
-      "cz": "čekat",
-      "sk": "čkať",
-      "czph": "ró"
+      "th": "แอร้",
+      "cz": "klimatizace",
+      "sk": "klimatizácia",
+      "czph": "é"
     },
     {
       "th": "โต๊ะ",
       "cz": "stůl",
-      "sk": "stôl",
+      "sk": "stůl",
       "czph": "to"
     },
     {
-      "th": "ว่าง",
-      "cz": "volný",
-      "sk": "voľný",
-      "czph": "váng"
+      "th": "โต๊ะเครื่องแปง",
+      "cz": "toaletní stolek",
+      "sk": "toaletný stolík",
+      "czph": "to khrúang péng"
     },
     {
-      "th": "น้ำแข็ง",
-      "cz": "led",
-      "sk": "ľad",
-      "czph": "nam khéng"
+      "th": "เก้าอี้โต๊ะเครื่องแปง",
+      "cz": "stolička",
+      "sk": "stolička",
+      "czph": "kau í to khrúang péng"
     },
     {
-      "th": "ทั้งหมด",
-      "cz": "všechno, celkem",
-      "sk": "všetko, celkom",
-      "czph": "thang mot"
+      "th": "กระจก",
+      "cz": "zrcadlo",
+      "sk": "zrkadlo",
+      "czph": "kradžok"
     },
     {
-      "th": "เพิ่ม",
-      "cz": "přidat (víc)",
-      "sk": "pridať (viac)",
-      "czph": "phöm"
+      "th": "กล่องทิชชู",
+      "cz": "krabice s papír. ubr.",
+      "sk": "krabica s papierovou úpravou",
+      "czph": "klóng thytčú"
+    },
+    {
+      "th": "แปรง",
+      "cz": "kartáč na vlasy",
+      "sk": "kefa na vlasy",
+      "czph": "préng"
+    },
+    {
+      "th": "หวี",
+      "cz": "hřeben (na vlasy)",
+      "sk": "hřeben (na vlasy)",
+      "czph": "ví"
+    },
+    {
+      "th": "กล่องเครื่องเพชร",
+      "cz": "šperkovnice",
+      "sk": "klenotnica",
+      "czph": "klóng khrúang phét"
+    },
+    {
+      "th": "พรม",
+      "cz": "koberec",
+      "sk": "koberec",
+      "czph": "phrom"
+    },
+    {
+      "th": "ห้องนํ้า",
+      "cz": "koupelna",
+      "sk": "kúpeľňa",
+      "czph": "hóng nám"
+    },
+    {
+      "th": "อ่างอาบนํ้า",
+      "cz": "vana",
+      "sk": "vaňa",
+      "czph": "áng ápnám"
+    },
+    {
+      "th": "ก๊อกปรับทางนํ้า",
+      "cz": "kohoutek (vodovodní)",
+      "sk": "kohoutek (vodovodní)",
+      "czph": "kók phrap thang nám"
+    },
+    {
+      "th": "จุก",
+      "cz": "zátka, špunt",
+      "sk": "zátka, kolík",
+      "czph": "džuk"
+    },
+    {
+      "th": "ท่อนํ้าทิ้ง",
+      "cz": "odpad (např. u vany)",
+      "sk": "odpad (napr. pri vani)",
+      "czph": "thó nám thyg"
+    },
+    {
+      "th": "ฝกบัว",
+      "cz": "sprcha (hlavice,tryska)",
+      "sk": "sprcha (hlavice, tryska)",
+      "czph": "fak bua"
+    },
+    {
+      "th": "สปู็",
+      "cz": "mýdlo",
+      "sk": "mydlo",
+      "czph": "sabú"
+    },
+    {
+      "th": "ฟองนํ้า",
+      "cz": "houba (mycí)",
+      "sk": "hubka (čistiaca)",
+      "czph": "fóng nám"
+    },
+    {
+      "th": "แปรงขัดเล็บ",
+      "cz": "kartáček (na nehty)",
+      "sk": "kartáček (na nehty)",
+      "czph": "préng khat lep"
+    },
+    {
+      "th": "โลชั่น",
+      "cz": "pleťová voda (lotion)",
+      "sk": "pleťová voda (lotion)",
+      "czph": "lóčan"
+    },
+    {
+      "th": "สบู่หลว",
+      "cz": "mýdlo (tekuté)",
+      "sk": "mydlo (tekuté)",
+      "czph": "sabú léu"
+    },
+    {
+      "th": "ครีมนวดผม",
+      "cz": "kondicionér (na vlasy)",
+      "sk": "kondicionér (na vlasy)",
+      "czph": "khrým nuat phom"
+    },
+    {
+      "th": "แชมพู",
+      "cz": "šampón",
+      "sk": "šampón",
+      "czph": "čemphú"
+    },
+    {
+      "th": "ม่านห้องนํ้า",
+      "cz": "závěs okolo sprchy",
+      "sk": "záves okolo sprchy",
+      "czph": "mán hóng nám"
+    },
+    {
+      "th": "ราวผ้าม่าน",
+      "cz": "tyč na závěs",
+      "sk": "tyč na závěs",
+      "czph": "ráu phá mán"
+    },
+    {
+      "th": "กระจก",
+      "cz": "zrcadlo",
+      "sk": "zrkadlo",
+      "czph": "kradžok"
+    },
+    {
+      "th": "แปรงโกมหนวด",
+      "cz": "štětka na holení",
+      "sk": "štetka na holenie",
+      "czph": "préng kón nuat"
+    },
+    {
+      "th": "ยาสีฟัน",
+      "cz": "pasta na zuby",
+      "sk": "zubná pasta",
+      "czph": "já sí fan"
+    },
+    {
+      "th": "แปรงสีฟัน",
+      "cz": "kartáček na zuby",
+      "sk": "zubná kefka",
+      "czph": "préng sí fan"
+    },
+    {
+      "th": "มีดโกน",
+      "cz": "holicí strojek",
+      "sk": "holiaci strojček",
+      "czph": "mít kón"
+    },
+    {
+      "th": "เครื่องโกนหนวด",
+      "cz": "holicí strojek (elektr.)",
+      "sk": "holicí strojek (elektr.)",
+      "czph": "khrúang kón nuat"
+    },
+    {
+      "th": "ใบมีดโกน",
+      "cz": "žiletka",
+      "sk": "holiaci stroj",
+      "czph": "baj mít kón"
+    },
+    {
+      "th": "อ่างล้างหน้า",
+      "cz": "umyvadlo (na zdi)",
+      "sk": "umyvadlo (na stene)",
+      "czph": "áng láng ná"
+    },
+    {
+      "th": "ก๊อกนํ้าร้อน",
+      "cz": "kohoutek (horká voda)",
+      "sk": "kohútik (horúca voda)",
+      "czph": "kót nám rón"
+    },
+    {
+      "th": "ก๊อกนํ้าเย็น",
+      "cz": "kohoutek (studená voda)",
+      "sk": "kohútik (studená voda)",
+      "czph": "kót nám jen"
+    },
+    {
+      "th": "แก้ว",
+      "cz": "sklenice",
+      "sk": "sklenenka",
+      "czph": "kaéu"
+    },
+    {
+      "th": "ราวแขวนผ้าช็ดตัว",
+      "cz": "věšák na ručníky",
+      "sk": "vešák na uteráky",
+      "czph": "ráu khvén phá čet tua"
+    },
+    {
+      "th": "ผ้าช็ดตัว",
+      "cz": "ručník",
+      "sk": "uterák",
+      "czph": "phá čet tua"
+    },
+    {
+      "th": "ผ้าขนหนูเช็ดหน้า",
+      "cz": "osuška",
+      "sk": "osuška",
+      "czph": "phá khon nú čet ná"
+    },
+    {
+      "th": "กระดาษชําระ",
+      "cz": "papír (toaletní)",
+      "sk": "papier (toaletný)",
+      "czph": "kradát čam rá"
+    },
+    {
+      "th": "โถส้วม",
+      "cz": "mísa (záchodová)",
+      "sk": "miska (záchodová)",
+      "czph": "thó suam"
+    },
+    {
+      "th": "ปุ็มกดนํ้าชักโครก",
+      "cz": "splachovadlo",
+      "sk": "splachovadlo",
+      "czph": "pum kot nám čak khrók"
+    },
+    {
+      "th": "กระบึ้อง",
+      "cz": "dlaždice, kachlík",
+      "sk": "dlažba, dlaždica",
+      "czph": "krabúang"
+    },
+    {
+      "th": "เครื่องชั่งนํ่าหนัก",
+      "cz": "váha (osobní)",
+      "sk": "váha (osobná)",
+      "czph": "khrúang čang nám nak"
+    },
+    {
+      "th": "พรมเช็ดเท้า",
+      "cz": "koupelnová rohož",
+      "sk": "kúpeľňová rohož",
+      "czph": "phrom četháu"
+    },
+    {
+      "th": "ตะกร้าใส่เสอึ้ ผ้า",
+      "cz": "koš (prádelní)",
+      "sk": "kôš (prádelný)",
+      "czph": "takrá saj súa phá"
     }
   ],
   "sentences": [
     {
-      "th": "ขอเมนูครับ",
-      "cz": "Prosím, jídelní lístek.",
-      "sk": "Prosím si jedálny lístok.",
-      "czph": "khó ménú khrap"
+      "th": "นี่คืออะไรคะ",
+      "cz": "Co je tohle?",
+      "sk": "Čo je toto?",
+      "czph": "ný khü a raj kha"
     },
     {
-      "th": "ผมเอาข้าวผัด",
-      "cz": "Dám si smaženou rýži.",
-      "sk": "Dám si vyprážanú ryžu.",
-      "czph": "phom ao kháu phat"
+      "th": "ขอโทษครับ ผมไม่เข้าใจ",
+      "cz": "Promiňte, nerozumím.",
+      "sk": "Prepáčte, nerozumiem.",
+      "czph": "khó thót khrap phom maj khao džaj"
     },
     {
-      "th": "ขอไม่เผ็ดนะคะ",
-      "cz": "Prosím nepálivé.",
-      "sk": "Prosím nepikantné.",
-      "czph": "khó maj phet na kha"
+      "th": "ขอบคุณมากค่ะ",
+      "cz": "Moc děkuji.",
+      "sk": "Veľmi pekne ďakujem.",
+      "czph": "khóp khun mák kha"
     },
     {
-      "th": "ไม่เอาผักครับ",
-      "cz": "Nechci zeleninu.",
-      "sk": "Nechcem zeleninu.",
-      "czph": "maj ao phak khrap"
+      "th": "คุณพูดภาษาไทยได้ไหมครับ",
+      "cz": "Mluvíte thajsky?",
+      "sk": "Hovoríte po thajsky?",
+      "czph": "khun phút phá sá thaj daj maj khrap"
     },
     {
-      "th": "ใส่น้ำแข็งไหม",
-      "cz": "Dáte si s ledem?",
-      "sk": "Dáte si s ľadom?",
-      "czph": "saj nam khéng maj"
+      "th": "อาหารไทยอร่อยมากครับ",
+      "cz": "Thajské jídlo je velmi chutné.",
+      "sk": "Thajské jedlo je veľmi chutné.",
+      "czph": "á hán thaj arój mák khrap"
     },
     {
-      "th": "ขอน้ำหนึ่งขวด",
-      "cz": "Prosím jednu láhev vody.",
-      "sk": "Prosím jednu fľašu vody.",
-      "czph": "khó nam nung khúat"
+      "th": "ห้องน้ำอยู่ที่ไหนคะ",
+      "cz": "Kde je toaleta?",
+      "sk": "Kde je toaleta?",
+      "czph": "hóng nam jú thí naj kha"
     },
     {
-      "th": "รอสักครู่ครับ",
-      "cz": "Počkejte chvíli, prosím.",
-      "sk": "Počkajte chvíľu, prosím.",
-      "czph": "ró sak khún khrap"
-    },
-    {
-      "th": "เช็คบิลด้วยค่ะ",
-      "cz": "Účet, prosím.",
-      "sk": "Účet, prosím.",
-      "czph": "čék bin dúaj kha"
-    },
-    {
-      "th": "ทั้งหมดเท่าไหร่",
-      "cz": "Kolik to je celkem?",
-      "sk": "Koľko to je celkom?",
-      "czph": "thang mot thao raj"
-    },
-    {
-      "th": "โต๊ะว่างไหม",
-      "cz": "Je ten stůl volný?",
-      "sk": "Je ten stôl voľný?",
-      "czph": "to váng maj"
+      "th": "อันนี้ราคาเท่าไหร่ครับ",
+      "cz": "Kolik to stojí?",
+      "sk": "Koľko to stojí?",
+      "czph": "an ný rá khá thao raj khrap"
     }
   ]
 }

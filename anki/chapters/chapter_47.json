@@ -1,0 +1,173 @@
+{
+  "chapter_id": 47,
+  "title_cz": "U lekára",
+  "title_sk": "U lekára",
+  "title_th": "U lekára",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "การรักษาพยาบาล",
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "czph": "kánraksá phajábán"
+    },
+    {
+      "th": "ในห้องตรวจโรค",
+      "cz": "v ordinaci",
+      "sk": "v ordinácii",
+      "czph": "naj hóng truat rók"
+    },
+    {
+      "th": "นางพยาบาล",
+      "cz": "zdravotní sestra",
+      "sk": "zdravotní sestra",
+      "czph": "náng phajábán"
+    },
+    {
+      "th": "ผู้ป็วย / คนไข้",
+      "cz": "pacient, nemocný",
+      "sk": "pacient, chorý",
+      "czph": "phú puaj / khon khaj"
+    },
+    {
+      "th": "หมอ / นายแพทย์",
+      "cz": "doktor, lékař",
+      "sk": "doktor, lekár",
+      "czph": "mó / náj phét"
+    },
+    {
+      "th": "การเย็บแผล",
+      "cz": "sešít ránu",
+      "sk": "zašitou ranu",
+      "czph": "kán jep phlé"
+    },
+    {
+      "th": "บาดแผล",
+      "cz": "rána, zranění",
+      "sk": "rana, zranenie",
+      "czph": "bát phlé"
+    },
+    {
+      "th": "แอลกอฮอล์",
+      "cz": "alkohol",
+      "sk": "alkohol",
+      "czph": "élkóhó"
+    },
+    {
+      "th": "เข็มฉีดยา",
+      "cz": "injekční stříkačka",
+      "sk": "injekční stříkačka",
+      "czph": "khem čít já"
+    },
+    {
+      "th": "มีดผ่าตัด",
+      "cz": "skalpel",
+      "sk": "skalpel",
+      "czph": "mít phátat"
+    },
+    {
+      "th": "ผ้าพันแผล",
+      "cz": "obvaz",
+      "sk": "obväz",
+      "czph": "phá phan phlé"
+    },
+    {
+      "th": "แผ่นผ้าก็อต",
+      "cz": "gáza",
+      "sk": "gáza",
+      "czph": "phén phákót"
+    },
+    {
+      "th": "พลาสเตอร์ปูดแผล",
+      "cz": "leukoplast, náplast",
+      "sk": "leukoplast, náplasť",
+      "czph": "phlásté pit phlé"
+    },
+    {
+      "th": "ก้อนสําลี",
+      "cz": "vata (mul)",
+      "sk": "vata (mul)",
+      "czph": "kón samlí"
+    },
+    {
+      "th": "เทป",
+      "cz": "náplast, leukoplast",
+      "sk": "náplast, leukoplast",
+      "czph": "thép"
+    },
+    {
+      "th": "หมอฟัน / ทันตแพทย์",
+      "cz": "zubař",
+      "sk": "zubár",
+      "czph": "mó fan / thantaphét"
+    },
+    {
+      "th": "ผู้ช่วยหมอฟัน",
+      "cz": "zubní laborant",
+      "sk": "zubný laborant",
+      "czph": "phú čúaj mó fan"
+    },
+    {
+      "th": "เก้าอี้ทําฟัน",
+      "cz": "zubařské křeslo",
+      "sk": "zubárske kreslo",
+      "czph": "kau í tham fan"
+    },
+    {
+      "th": "เครื่องเจาะกรอฟัน",
+      "cz": "zubní vrtačka",
+      "sk": "zubná vrtačka",
+      "czph": "khrúang džo kró fan"
+    },
+    {
+      "th": "อ่างบ้วนปาก",
+      "cz": "miska na výplach (med.)",
+      "sk": "miska na výplach (med.)",
+      "czph": "áng buan pák"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันอยากไปเที่ยวเมืองไทยค่ะ",
+      "cz": "Chci cestovat do Thajska.",
+      "sk": "Chcem cestovať do Thajska.",
+      "czph": "čan ják paj thiau múang thaj kha"
+    },
+    {
+      "th": "ยินดีที่ได้รู้จักครับ",
+      "cz": "Rád vás poznávám.",
+      "sk": "Rád vás spoznávam.",
+      "czph": "jin dý thí daj rú (džak) khrap"
+    },
+    {
+      "th": "เขาเป็นคนใจดีมากค่ะ",
+      "cz": "Je velmi hodný.",
+      "sk": "Je veľmi milý.",
+      "czph": "khau pen khon džaj dý mák kha"
+    },
+    {
+      "th": "วันนี้อากาศดีจังเลยครับ",
+      "cz": "Dnes je skvělé počasí.",
+      "sk": "Dnes je skvelé počasie.",
+      "czph": "van ný ákát dý džang loéj khrap"
+    },
+    {
+      "th": "แล้วพบกันใหม่นะคะ",
+      "cz": "Na viděnou příště.",
+      "sk": "Do videnia nabudúce.",
+      "czph": "léu phop kan maj na kha"
+    },
+    {
+      "th": "ผมขอเมนูหน่อยครับ",
+      "cz": "Mohu dostat jídelní lístek?",
+      "sk": "Môžem dostať jedálny lístok?",
+      "czph": "phom khó ménú nój khrap"
+    },
+    {
+      "th": "เช็คบิลด้วยค่ะ",
+      "cz": "Účet, prosím.",
+      "sk": "Účet, prosím.",
+      "czph": "čék bin dúaj kha"
+    }
+  ]
+}

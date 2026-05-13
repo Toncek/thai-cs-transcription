@@ -1,191 +1,293 @@
 {
   "chapter_id": 17,
-  "title_cz": "Nakupování II",
-  "title_sk": "Nakupovanie II",
-  "title_th": "การช้อปปิ้ง II",
-  "level": "mírně pokročilý",
+  "title_cz": "Zvierokruh a kalendár",
+  "title_sk": "Zvierokruh a kalendár",
+  "title_th": "Zvierokruh a kalendár",
+  "level": "začátečník",
   "words": [
     {
-      "th": "ไซส์",
-      "cz": "velikost",
-      "sk": "veľkosť",
-      "czph": "saj"
+      "th": "ราศี",
+      "cz": "zvěrokruh",
+      "sk": "zverokruh",
+      "czph": "rásí"
     },
     {
-      "th": "ใหญ่",
-      "cz": "velký",
-      "sk": "veľký",
-      "czph": "jaj"
+      "th": "12 นักษตร",
+      "cz": "jména v 12-ti letém cyklu",
+      "sk": "mená v 12-ročnom cykle",
+      "czph": "sip sóng naksat"
     },
     {
-      "th": "เล็ก",
-      "cz": "malý",
-      "sk": "malý",
-      "czph": "lek"
+      "th": "ปฺ",
+      "cz": "rok",
+      "sk": "rok",
+      "czph": "pí"
     },
     {
-      "th": "พอดี",
-      "cz": "akorát (padnoucí)",
-      "sk": "akurát (padnúce)",
-      "czph": "phó dý"
+      "th": "ปฺชวด",
+      "cz": "rok krysy",
+      "sk": "rok potkana",
+      "czph": "pí čuat"
     },
     {
-      "th": "ลอง",
-      "cz": "zkusit",
-      "sk": "skúsiť",
-      "czph": "lóng"
+      "th": "ปฺฉลู",
+      "cz": "rok krávy",
+      "sk": "rok kravy",
+      "czph": "pí čalú"
     },
     {
-      "th": "สี",
-      "cz": "barva",
-      "sk": "farba",
-      "czph": "sí"
+      "th": "ปฺฃาล",
+      "cz": "rok tygra",
+      "sk": "rok tigra",
+      "czph": "pí khán"
     },
     {
-      "th": "แบบ",
-      "cz": "styl, typ",
-      "sk": "štýl, typ",
-      "czph": "bép"
+      "th": "ปฺเถาะ",
+      "cz": "rok králíka",
+      "sk": "rok králika",
+      "czph": "pí tho"
     },
     {
-      "th": "ร้านเสื้อผ้า",
-      "cz": "obchod s oblečením",
-      "sk": "obchod s oblečením",
-      "czph": "rán súa phá"
+      "th": "ปฺมะโรง",
+      "cz": "rok draka",
+      "sk": "rok draka",
+      "czph": "pí maróng"
     },
     {
-      "th": "แพงไป",
-      "cz": "příliš drahé",
-      "sk": "príliš drahé",
-      "czph": "phéng paj"
+      "th": "ปฺมะเส็ง",
+      "cz": "rok hada",
+      "sk": "rok hada",
+      "czph": "pí maseng"
     },
     {
-      "th": "ลดหน่อย",
-      "cz": "zlevnit trochu",
-      "sk": "zľaviť trochu",
-      "czph": "lot nój"
+      "th": "ปฺมะมีย",
+      "cz": "rok koně",
+      "sk": "rok koňa",
+      "czph": "pí mamíja"
     },
     {
-      "th": "จ่าย",
-      "cz": "platit",
-      "sk": "platiť",
-      "czph": "džáj"
+      "th": "ปฺมะแม",
+      "cz": "rok kozy",
+      "sk": "rok kozy",
+      "czph": "pí mamaé"
     },
     {
-      "th": "เงินสด",
-      "cz": "hotovost",
-      "sk": "hotovosť",
-      "czph": "ngén sot"
+      "th": "ปฺวอก",
+      "cz": "rok opice",
+      "sk": "rok opice",
+      "czph": "pí vók"
     },
     {
-      "th": "บัตรเครดิต",
-      "cz": "kreditní karta",
-      "sk": "kreditná karta",
-      "czph": "bat khrédyt"
+      "th": "ปฺระกา",
+      "cz": "rok kohouta",
+      "sk": "rok kohúta",
+      "czph": "pí raká"
     },
     {
-      "th": "รับ",
-      "cz": "přijímat",
-      "sk": "prijímať",
-      "czph": "rap"
+      "th": "ปฺจอ",
+      "cz": "rok psa",
+      "sk": "rok psa",
+      "czph": "pí džó"
     },
     {
-      "th": "สลิป",
-      "cz": "účtenka",
-      "sk": "účtenka",
-      "czph": "sa lyp"
+      "th": "ปฺกุน",
+      "cz": "rok prasete",
+      "sk": "rok prasete",
+      "czph": "pí kun"
     },
     {
-      "th": "กี่",
-      "cz": "kolik (před klasifikátorem)",
-      "sk": "koľko (pred klasifikátorom)",
-      "czph": "kí"
+      "th": "จักรราศี",
+      "cz": "znamení zvěrokruhu",
+      "sk": "znamenie zverokruhu",
+      "czph": "džaka rásí"
     },
     {
-      "th": "ชิ้น",
-      "cz": "kus (klasifikátor)",
-      "sk": "kus (klasifikátor)",
-      "czph": "čin"
+      "th": "ราศีเมษ",
+      "cz": "znamení berana",
+      "sk": "znamenie barana",
+      "czph": "rásí mét"
     },
     {
-      "th": "กระเป๋าสตางค์",
-      "cz": "peněženka",
-      "sk": "peňaženka",
-      "czph": "kona pao satáng"
+      "th": "ราศีพฦษภ",
+      "cz": "znamení býka",
+      "sk": "znamenie býka",
+      "czph": "rásí phrút sop"
     },
     {
-      "th": "คืน",
-      "cz": "vrátit",
-      "sk": "vrátiť",
-      "czph": "khún"
+      "th": "ราศีเมถุน",
+      "cz": "znamení blíženců",
+      "sk": "znamenie blížencov",
+      "czph": "rásí méthun"
     },
     {
-      "th": "เปลี่ยน",
-      "cz": "vyměnit",
-      "sk": "vymeniť",
-      "czph": "pélíjn"
+      "th": "ราศีกรกฎ",
+      "cz": "znamení raka",
+      "sk": "znamení raka",
+      "czph": "rásí kórakot"
+    },
+    {
+      "th": "ราศีสิงห์",
+      "cz": "znamení lva",
+      "sk": "znamenie leva",
+      "czph": "rásí sing"
+    },
+    {
+      "th": "ราศีกันย์",
+      "cz": "znamení panny",
+      "sk": "znamenie panny",
+      "czph": "rásí kan"
+    },
+    {
+      "th": "ราศีตุลย์",
+      "cz": "znamení vah",
+      "sk": "znamenie váh",
+      "czph": "rásí tun"
+    },
+    {
+      "th": "ราศีพิจิก",
+      "cz": "znamení štíra",
+      "sk": "znamenie škreca",
+      "czph": "rásí phydžik"
+    },
+    {
+      "th": "ราศีธนู",
+      "cz": "znamení střelce",
+      "sk": "znamenie strelca",
+      "czph": "rásí thanú"
+    },
+    {
+      "th": "ราศีนังกร",
+      "cz": "znamení kozoroha",
+      "sk": "znamenie kozoroha",
+      "czph": "rásí nang kon"
+    },
+    {
+      "th": "ราศีกุนภ์",
+      "cz": "znamení vodnáře",
+      "sk": "znamenie vodnára",
+      "czph": "rásí kum"
+    },
+    {
+      "th": "ราศีมีน",
+      "cz": "znamení ryb",
+      "sk": "znamenie rýb",
+      "czph": "rásí mín"
+    },
+    {
+      "th": "เดือนกันยายน",
+      "cz": "září",
+      "sk": "september",
+      "czph": "dúan kanjájon"
+    },
+    {
+      "th": "เดือนตุลาคม",
+      "cz": "říjen",
+      "sk": "október",
+      "czph": "dúan tulákhom"
+    },
+    {
+      "th": "เดือนพฦศจิกายน",
+      "cz": "listopad",
+      "sk": "november",
+      "czph": "dúan phrutsadžikájon"
+    },
+    {
+      "th": "เดือนธันวาคม",
+      "cz": "prosinec",
+      "sk": "december",
+      "czph": "dúan thanvákhom"
+    },
+    {
+      "th": "วัน",
+      "cz": "den",
+      "sk": "deň",
+      "czph": "van"
+    },
+    {
+      "th": "วันอาทิตย์",
+      "cz": "neděle",
+      "sk": "nedeľa",
+      "czph": "van áthyt"
+    },
+    {
+      "th": "วันจันทร์",
+      "cz": "pondělí",
+      "sk": "pondelok",
+      "czph": "van džan"
+    },
+    {
+      "th": "วันอังคาร",
+      "cz": "úterý",
+      "sk": "utorok",
+      "czph": "van anghán"
+    },
+    {
+      "th": "วันพุธ",
+      "cz": "středa",
+      "sk": "streda",
+      "czph": "van phut"
+    },
+    {
+      "th": "วันพฦหัสบดี",
+      "cz": "čtvrtek",
+      "sk": "čtvrtek",
+      "czph": "van pharuhat sabodý"
+    },
+    {
+      "th": "วันศุกร์",
+      "cz": "pátek",
+      "sk": "piatok",
+      "czph": "van suk"
+    },
+    {
+      "th": "วันสาร์",
+      "cz": "sobota",
+      "sk": "sobota",
+      "czph": "van sao"
     }
   ],
   "sentences": [
     {
-      "th": "ขอลองได้ไหมครับ",
-      "cz": "Mohu si to vyzkoušet?",
-      "sk": "Môžem si to vyskúšať?",
-      "czph": "khó lóng daj maj khrap"
+      "th": "บ้านของคุณอยู่ที่ไหนครับ",
+      "cz": "Kde bydlíte?",
+      "sk": "Kde bývate?",
+      "czph": "bán khóng khun jú thí naj khrap"
     },
     {
-      "th": "ไซส์เล็กเกินไป",
-      "cz": "Velikost je příliš malá.",
-      "sk": "Veľkosť je príliš malá.",
-      "czph": "saj lek kön paj"
+      "th": "มาที่นี่บ่อยไหมคะ",
+      "cz": "Chodíte sem často?",
+      "sk": "Chodíte sem často?",
+      "czph": "má thí ný bój maj kha"
     },
     {
-      "th": "มีไซส์ใหญ่ไหม",
-      "cz": "Máte velkou velikost?",
-      "sk": "Máte veľkú veľkosť?",
-      "czph": "mí saj jaj maj"
+      "th": "ฉันมีพี่น้องสองคน",
+      "cz": "Mám dva sourozence.",
+      "sk": "Mám dvoch súrodencov.",
+      "czph": "čan mí phí nóng sóng khon"
     },
     {
-      "th": "แพงไป ลดหน่อยได้ไหม",
-      "cz": "Je to moc drahé. Můžete trochu zlevnit?",
-      "sk": "Je to moc drahé. Môžete trochu zľaviť?",
-      "czph": "phéng paj lot nój daj maj"
+      "th": "นี่เพื่อนของผมครับ",
+      "cz": "To je můj kamarád.",
+      "sk": "To je môj kamarát.",
+      "czph": "ný phúan khóng phom khrap"
     },
     {
-      "th": "จ่ายเงินสดครับ",
-      "cz": "Zaplatím v hotovosti.",
-      "sk": "Zaplatím v hotovosti.",
-      "czph": "džáj ngén sot khrap"
+      "th": "ช่วยพูดช้าๆ หน่อยค่ะ",
+      "cz": "Mluvte pomaleji, prosím.",
+      "sk": "Hovorte pomalšie, prosím.",
+      "czph": "čuaj phút čá čá nój kha"
     },
     {
-      "th": "รับบัตรเครดิตไหม",
-      "cz": "Přijímáte kreditní karty?",
-      "sk": "Prijímate kreditné karty?",
-      "czph": "rap bat khrédyt maj"
+      "th": "เข้าใจแล้วครับ",
+      "cz": "Už rozumím.",
+      "sk": "Už rozumiem.",
+      "czph": "khao džaj léu khrap"
     },
     {
-      "th": "เสื้อนี้พอดี",
-      "cz": "Toto tričko mi padne.",
-      "sk": "Toto tričko mi sedí.",
-      "czph": "súa ný phó dý"
-    },
-    {
-      "th": "คุณอยากได้กี่ชิ้น",
-      "cz": "Kolik kusů chcete?",
-      "sk": "Koľko kusov chcete?",
-      "czph": "khun ják daj kí čin"
-    },
-    {
-      "th": "ขอสลิปด้วยค่ะ",
-      "cz": "Účtenku, prosím.",
-      "sk": "Účtenku, prosím.",
-      "czph": "khó sa lyp dúaj kha"
-    },
-    {
-      "th": "ฉันอยากเปลี่ยนสี",
-      "cz": "Chci vyměnit barvu.",
-      "sk": "Chcem vymeniť farbu.",
-      "czph": "čan ják pélíjn sí"
+      "th": "เขาอายุเท่าไหร่คะ",
+      "cz": "Kolik mu je let?",
+      "sk": "Koľko má rokov?",
+      "czph": "khau á ju thao raj kha"
     }
   ]
 }

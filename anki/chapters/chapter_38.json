@@ -1,0 +1,299 @@
+{
+  "chapter_id": 38,
+  "title_cz": "Predložky II a príslovky II",
+  "title_sk": "Predložky II a príslovky II",
+  "title_th": "Predložky II a príslovky II",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ทําด้วย",
+      "cz": "vyrobeno z čeho",
+      "sk": "vyrobeno z čeho",
+      "czph": "tham dúaj"
+    },
+    {
+      "th": "เพือ",
+      "cz": "aby, proto aby",
+      "sk": "aby, preto aby",
+      "czph": "phúa"
+    },
+    {
+      "th": "ให",
+      "cz": "aby, proto aby",
+      "sk": "aby, preto aby",
+      "czph": "haj"
+    },
+    {
+      "th": "เพือว่า",
+      "cz": "aby, proto aby",
+      "sk": "aby, preto aby",
+      "czph": "phúa vá"
+    },
+    {
+      "th": "เพือให",
+      "cz": "aby, proto aby",
+      "sk": "aby, preto aby",
+      "czph": "phúa haj"
+    },
+    {
+      "th": "เพราะ",
+      "cz": "proto",
+      "sk": "preto",
+      "czph": "phro"
+    },
+    {
+      "th": "เพราะฉะนั้น",
+      "cz": "proto",
+      "sk": "preto",
+      "czph": "phro ča nan"
+    },
+    {
+      "th": "เพราะว่า",
+      "cz": "protože",
+      "sk": "pretože",
+      "czph": "phro vá"
+    },
+    {
+      "th": "เป่นเพราะ",
+      "cz": "protože",
+      "sk": "pretože",
+      "czph": "pen phro"
+    },
+    {
+      "th": "จึง",
+      "cz": "takže, tedy, proto tedy",
+      "sk": "takže, teda, preto teda",
+      "czph": "džung"
+    },
+    {
+      "th": "ดังนั้น",
+      "cz": "takže, tedy, proto tedy",
+      "sk": "takže, teda, preto teda",
+      "czph": "dang nan"
+    },
+    {
+      "th": "สําหรับ",
+      "cz": "pro, proč, pro co",
+      "sk": "pro, proč, pro co",
+      "czph": "samrap"
+    },
+    {
+      "th": "ให",
+      "cz": "pro",
+      "sk": "pre",
+      "czph": "haj"
+    },
+    {
+      "th": "ทั้ง…ทั้ง",
+      "cz": "jak…tak",
+      "sk": "ako…tak",
+      "czph": "thang…thang"
+    },
+    {
+      "th": "แม้ว่า",
+      "cz": "i když, ačkoli",
+      "sk": "aj keď, hoci",
+      "czph": "mé vá"
+    },
+    {
+      "th": "ที",
+      "cz": "do (jet do)",
+      "sk": "do (iť do)",
+      "czph": "thý"
+    },
+    {
+      "th": "สู",
+      "cz": "(vítejte) v",
+      "sk": "(vítejte) v",
+      "czph": "sú"
+    },
+    {
+      "th": "ทิศ",
+      "cz": "(směrem) ke",
+      "sk": "(smerom) k",
+      "czph": "thyt"
+    },
+    {
+      "th": "กวา",
+      "cz": "než (srovnávání)",
+      "sk": "než (porovnávanie)",
+      "czph": "kvá"
+    },
+    {
+      "th": "ยิ่ง … ยิ่ง",
+      "cz": "čím … tím",
+      "sk": "čím … tým",
+      "czph": "jing … jing"
+    },
+    {
+      "th": "ตรงปลาย",
+      "cz": "na konci",
+      "sk": "na konci",
+      "czph": "trong pláj"
+    },
+    {
+      "th": "ตรงกลาง",
+      "cz": "uprostřed",
+      "sk": "uprostred",
+      "czph": "trong kláng"
+    },
+    {
+      "th": "ต่อจาก",
+      "cz": "vedle (čeho)",
+      "sk": "vedľa (niečo)",
+      "czph": "tó džák"
+    },
+    {
+      "th": "เยื้อง",
+      "cz": "přes (napříč)",
+      "sk": "cez (napriac)",
+      "czph": "júang"
+    },
+    {
+      "th": "ฝั้งตรงข้าม",
+      "cz": "naproti (od)",
+      "sk": "naproti (od)",
+      "czph": "fang trong khám"
+    },
+    {
+      "th": "รอบ",
+      "cz": "kolem, okolo",
+      "sk": "okolo, okolo",
+      "czph": "róp"
+    },
+    {
+      "th": "ใกล้ ๆ",
+      "cz": "blízko, blizoučko",
+      "sk": "blízko, blízkoučko",
+      "czph": "klaj klaj"
+    },
+    {
+      "th": "ไกล",
+      "cz": "daleko",
+      "sk": "ďalej",
+      "czph": "klaj"
+    },
+    {
+      "th": "(เมื่อ) ก่อน",
+      "cz": "před (časově)",
+      "sk": "pred (časovo)",
+      "czph": "(múa) kón"
+    },
+    {
+      "th": "ตอนนี้",
+      "cz": "teď, v tomto okamžiku",
+      "sk": "teraz, v tomto okamihu",
+      "czph": "tón ný"
+    },
+    {
+      "th": "เวลานี้",
+      "cz": "nyní, v tuto dobu",
+      "sk": "nyní, v tuto dobu",
+      "czph": "vélá ný"
+    },
+    {
+      "th": "เวลาที",
+      "cz": "v dobu kdy …, až",
+      "sk": "v dobu keď …, až",
+      "czph": "vélá thý"
+    },
+    {
+      "th": "ก่อนถึง",
+      "cz": "dříve",
+      "sk": "skôr",
+      "czph": "kón thúng"
+    },
+    {
+      "th": "เลยไป",
+      "cz": "napřed",
+      "sk": "napred",
+      "czph": "lé paj"
+    },
+    {
+      "th": "หลัง (จาก)",
+      "cz": "potom",
+      "sk": "potom",
+      "czph": "lang (džák)"
+    },
+    {
+      "th": "เสมอ",
+      "cz": "vždy",
+      "sk": "vždy",
+      "czph": "samoé"
+    },
+    {
+      "th": "บ่อย",
+      "cz": "často",
+      "sk": "často",
+      "czph": "bój"
+    },
+    {
+      "th": "ปกติ",
+      "cz": "obvykle",
+      "sk": "zvyčajne",
+      "czph": "pokaty"
+    },
+    {
+      "th": "ประจํา",
+      "cz": "stále (opakovaně)",
+      "sk": "stále (opakovane)",
+      "czph": "pradžam"
+    },
+    {
+      "th": "บางครั้ง",
+      "cz": "někdy",
+      "sk": "niekedy",
+      "czph": "báng khrang"
+    },
+    {
+      "th": "ไม่เคย",
+      "cz": "nikdy",
+      "sk": "nikdy",
+      "czph": "maj khoéj"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า ทําด้วย สำคัญ มาก",
+      "cz": "Myslím, že vyrobeno z čeho je velmi důležité.",
+      "sk": "Myslím, že vyrobeno z čeho je veľmi dôležité.",
+      "czph": "čan khyd vá tham dúaj sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ เพือ ไหม ครับ",
+      "cz": "Máte rád aby, proto aby?",
+      "sk": "Máte radi aby, preto aby?",
+      "czph": "khun čóp phúa maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง ให",
+      "cz": "Mluvíme o aby, proto aby.",
+      "sk": "Hovoríme o aby, preto aby.",
+      "czph": "rao kam lang phút thúng haj"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง เพือว่า",
+      "cz": "On o aby, proto aby moc neví.",
+      "sk": "On o aby, preto aby veľmi nevie.",
+      "czph": "khau maj khój rú rúang phúa vá"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า เพือให",
+      "cz": "Dnes se budeme učit slovo aby, proto aby.",
+      "sk": "Dnes sa budeme učiť slovo aby, preto aby.",
+      "czph": "van ný rao dža rýjan kham vá phúa haj"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง เพราะ",
+      "cz": "Učitel vysvětluje téma proto.",
+      "sk": "Učiteľ vysvetľuje tému preto.",
+      "czph": "khrú athi báj rúang phro"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า เพราะฉะนั้น",
+      "cz": "V této lekci je slovo proto.",
+      "sk": "V tejto lekcii je slovo preto.",
+      "czph": "naj bot rýjan ný mí kham vá phro ča nan"
+    }
+  ]
+}

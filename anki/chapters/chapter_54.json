@@ -1,0 +1,257 @@
+{
+  "chapter_id": 54,
+  "title_cz": "Kancelária",
+  "title_sk": "Kancelária",
+  "title_th": "Kancelária",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ที่ทํางาน",
+      "cz": "kancelář, úřad",
+      "sk": "kancelária, úrad",
+      "czph": "thý tham nán"
+    },
+    {
+      "th": "โต๊ะ",
+      "cz": "stůl, psací stůl",
+      "sk": "stôl, písací stôl",
+      "czph": "to"
+    },
+    {
+      "th": "เก้าอี้",
+      "cz": "židle",
+      "sk": "židle",
+      "czph": "kau í"
+    },
+    {
+      "th": "ถังผง",
+      "cz": "odpadkový koš",
+      "sk": "odpadkový kôš",
+      "czph": "thangphong"
+    },
+    {
+      "th": "โทรศัพ์",
+      "cz": "telefon",
+      "sk": "telefón",
+      "czph": "thórasap"
+    },
+    {
+      "th": "ที่ใส่ดินสอ",
+      "cz": "stojan na tužky",
+      "sk": "stojan na ceruzky",
+      "czph": "thý saj dynsó"
+    },
+    {
+      "th": "ลิ้นชัก",
+      "cz": "zásuvka (u stolu)",
+      "sk": "zásuvka (pri stole)",
+      "czph": "linčak"
+    },
+    {
+      "th": "ตู้ใส่เอกสาร",
+      "cz": "skříň na spisy",
+      "sk": "skriňa na spisy",
+      "czph": "tú saj ekasán"
+    },
+    {
+      "th": "แฟม",
+      "cz": "složka",
+      "sk": "složka",
+      "czph": "fém"
+    },
+    {
+      "th": "แฟมกล่อง",
+      "cz": "pořadač, šanon",
+      "sk": "poradca, šanon",
+      "czph": "fém klóng"
+    },
+    {
+      "th": "เทเล็กซ์",
+      "cz": "telex",
+      "sk": "telex",
+      "czph": "thélek"
+    },
+    {
+      "th": "เครื่องพิมพ์ดีด",
+      "cz": "psací stroj",
+      "sk": "písací stroj",
+      "czph": "khrúang phym dýt"
+    },
+    {
+      "th": "พนักงานพิมพ์ดีด",
+      "cz": "písař (-ka)",
+      "sk": "pisár (-ka)",
+      "czph": "phanak ngán phym dýt"
+    },
+    {
+      "th": "เอกสาร",
+      "cz": "doklad, spis, listina",
+      "sk": "dokument, spis, listina",
+      "czph": "ekasán"
+    },
+    {
+      "th": "กระดาษโน้ต",
+      "cz": "poznámkový blok",
+      "sk": "poznámkový blok",
+      "czph": "kradát nót"
+    },
+    {
+      "th": "แฟกซ์ / โทรสาร",
+      "cz": "fax",
+      "sk": "fax",
+      "czph": "féks / thórasán"
+    },
+    {
+      "th": "เครื่องถ่ายเอกสาน",
+      "cz": "kopírka",
+      "sk": "kopírka",
+      "czph": "khrúang tháj ekasán"
+    },
+    {
+      "th": "เลขานุการ",
+      "cz": "sekretářka",
+      "sk": "sekretárka",
+      "czph": "lékhánukán"
+    },
+    {
+      "th": "เทปใส",
+      "cz": "lepící páska",
+      "sk": "lepiaca páska",
+      "czph": "thépsaj"
+    },
+    {
+      "th": "หนังยาง",
+      "cz": "gumová páska",
+      "sk": "gumená páska",
+      "czph": "nang jáng"
+    },
+    {
+      "th": "แฟมนามบัตร",
+      "cz": "vizitkář",
+      "sk": "vizitkář",
+      "czph": "fém nám bat"
+    },
+    {
+      "th": "คลิป /หนีบกระดาษ/",
+      "cz": "sponka (kancelářská)",
+      "sk": "sponka (kancelárska)",
+      "czph": "khlip (nýp kradát)"
+    },
+    {
+      "th": "ที่ย็บกระดาษ",
+      "cz": "sešívačka (kanc.)",
+      "sk": "spájkačka (kancelárska)",
+      "czph": "thý jep kradát"
+    },
+    {
+      "th": "หมุด",
+      "cz": "napínáček, připínáček",
+      "sk": "napínáčik, pripevničok",
+      "czph": "mut"
+    },
+    {
+      "th": "ที่จาะกระดาษ",
+      "cz": "děrovačka",
+      "sk": "dierečka",
+      "czph": "thý džá kradát"
+    },
+    {
+      "th": "ดินสอ",
+      "cz": "tužka",
+      "sk": "ceruzka",
+      "czph": "dynsó"
+    },
+    {
+      "th": "ปากกา",
+      "cz": "pero, propisovačka",
+      "sk": "pero, propisovačka",
+      "czph": "pák ká"
+    },
+    {
+      "th": "ที่หลาดินสอ",
+      "cz": "ořezávátko na tužky",
+      "sk": "zostrižovač na ceruzky",
+      "czph": "thý lau dynsó"
+    },
+    {
+      "th": "เครื่องคิดเลข",
+      "cz": "kalkulačka",
+      "sk": "kalkulačka",
+      "czph": "khrúang khyt lék"
+    },
+    {
+      "th": "ชั้น / หิ้ง หนังสือ",
+      "cz": "knihovna (skříň)",
+      "sk": "knižnica (skriňa)",
+      "czph": "čan / hyng nangsú"
+    },
+    {
+      "th": "กระดาษคารบ์ อน",
+      "cz": "kopírák",
+      "sk": "kopírák",
+      "czph": "kradát khábon"
+    },
+    {
+      "th": "สวิตช์บอร์ดโทรสัพท ์",
+      "cz": "telefonní ústředna",
+      "sk": "telefonní ústředna",
+      "czph": "savit bót thórasap"
+    },
+    {
+      "th": "พนักงานรับโทรสัพท ์",
+      "cz": "operátor, telefonista",
+      "sk": "operátor, telefonista",
+      "czph": "phanak ngán rap thórasap"
+    },
+    {
+      "th": "พนักงานต้อนรับ",
+      "cz": "recepční úředník",
+      "sk": "recepčný úradník",
+      "czph": "phanak ngán tónrap"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า ที่ทํางาน สำคัญ มาก",
+      "cz": "Myslím, že kancelář, úřad je velmi důležité.",
+      "sk": "Myslím, že kancelária, úrad je veľmi dôležité.",
+      "czph": "čan khyd vá thý tham nán sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ โต๊ะ ไหม ครับ",
+      "cz": "Máte rád stůl, psací stůl?",
+      "sk": "Máte radi stôl, písací stôl?",
+      "czph": "khun čóp to maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง เก้าอี้",
+      "cz": "Mluvíme o židle.",
+      "sk": "Hovoríme o židle.",
+      "czph": "rao kam lang phút thúng kau í"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ถังผง",
+      "cz": "On o odpadkový koš moc neví.",
+      "sk": "On o odpadkový kôš veľmi nevie.",
+      "czph": "khau maj khój rú rúang thangphong"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า โทรศัพ์",
+      "cz": "Dnes se budeme učit slovo telefon.",
+      "sk": "Dnes sa budeme učiť slovo telefón.",
+      "czph": "van ný rao dža rýjan kham vá thórasap"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง ที่ใส่ดินสอ",
+      "cz": "Učitel vysvětluje téma stojan na tužky.",
+      "sk": "Učiteľ vysvetľuje tému stojan na ceruzky.",
+      "czph": "khrú athi báj rúang thý saj dynsó"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ลิ้นชัก",
+      "cz": "V této lekci je slovo zásuvka (u stolu).",
+      "sk": "V tejto lekcii je slovo zásuvka (pri stole).",
+      "czph": "naj bot rýjan ný mí kham vá linčak"
+    }
+  ]
+}

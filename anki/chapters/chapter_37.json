@@ -1,0 +1,269 @@
+{
+  "chapter_id": 37,
+  "title_cz": "Bicykel a motocykel",
+  "title_sk": "Bicykel a motocykel",
+  "title_th": "Bicykel a motocykel",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "รถจักรยาน,มอเตอร์ไซด์",
+      "cz": "kolo, motocykl",
+      "sk": "bicykel, motocykl",
+      "czph": "rot džakkraján, mótósaj"
+    },
+    {
+      "th": "รถจักรยาน",
+      "cz": "kolo, bicykl",
+      "sk": "bicykel, bicykel",
+      "czph": "rot džak kraján"
+    },
+    {
+      "th": "กระดิ่ง",
+      "cz": "zvonek (kola)",
+      "sk": "zvonek (kola)",
+      "czph": "kradyng"
+    },
+    {
+      "th": "สายเบรค",
+      "cz": "bovden, lanko",
+      "sk": "bovden, lanko",
+      "czph": "sáj brék"
+    },
+    {
+      "th": "กระจกนองหลัง",
+      "cz": "zrcátko (zpětné)",
+      "sk": "zrkadlo (spätné)",
+      "czph": "kradžok móng lang"
+    },
+    {
+      "th": "อานรถ",
+      "cz": "sedlo, sedačka",
+      "sk": "sedlo, sedadlo",
+      "czph": "án rot"
+    },
+    {
+      "th": "ไฟหน้า",
+      "cz": "světlo přední",
+      "sk": "predné svetlo",
+      "czph": "faj ná"
+    },
+    {
+      "th": "แฮนรถ",
+      "cz": "řídítka",
+      "sk": "riadiace rukoväte",
+      "czph": "hén rot"
+    },
+    {
+      "th": "ก้านบรค",
+      "cz": "brzda",
+      "sk": "brzda",
+      "czph": "kán brék"
+    },
+    {
+      "th": "บันไดรถ",
+      "cz": "pedály",
+      "sk": "pedále",
+      "czph": "bandaj rot"
+    },
+    {
+      "th": "โซ่",
+      "cz": "řetěz",
+      "sk": "reťaz",
+      "czph": "só"
+    },
+    {
+      "th": "ล้อรถ",
+      "cz": "kolo",
+      "sk": "bicykel",
+      "czph": "ló rot"
+    },
+    {
+      "th": "ซี่ล้อ",
+      "cz": "drát kola",
+      "sk": "dráty bicykla",
+      "czph": "sí ló"
+    },
+    {
+      "th": "ยางรถ",
+      "cz": "pneumatika",
+      "sk": "pneumatika",
+      "czph": "jáng rot"
+    },
+    {
+      "th": "หัวสูบลม",
+      "cz": "ventilek",
+      "sk": "ventilek",
+      "czph": "húa súp lom"
+    },
+    {
+      "th": "ไฟสะท้อนแสง",
+      "cz": "odrazové sklo",
+      "sk": "odrazové sklo",
+      "czph": "faj sathón séng"
+    },
+    {
+      "th": "บังโคลนหน้า",
+      "cz": "blatník přední",
+      "sk": "predný blatník",
+      "czph": "bangkhlón ná"
+    },
+    {
+      "th": "คันเกียร์",
+      "cz": "řadicí páka motocyklu",
+      "sk": "prehadzovacia páka motocyklu",
+      "czph": "khan kyja"
+    },
+    {
+      "th": "เบรกมือ",
+      "cz": "brzda ruční",
+      "sk": "ručná brzda",
+      "czph": "brék mú"
+    },
+    {
+      "th": "บังโคลนหลัง",
+      "cz": "blatník zadní",
+      "sk": "zadný blatník",
+      "czph": "bangkhlón lang"
+    },
+    {
+      "th": "ล้อกันล้ม",
+      "cz": "pomocná kola",
+      "sk": "pomocná kola",
+      "czph": "ló kan lom"
+    },
+    {
+      "th": "รถสามล้อ",
+      "cz": "tříkolka",
+      "sk": "trojkolka",
+      "czph": "rot sám ló"
+    },
+    {
+      "th": "แตร",
+      "cz": "houkačka, klakson",
+      "sk": "klakson",
+      "czph": "tré"
+    },
+    {
+      "th": "หมวกกันน๊อค",
+      "cz": "přilba motocyklová",
+      "sk": "motocyklová prilba",
+      "czph": "muak kan nok"
+    },
+    {
+      "th": "จักรยานวิบาก",
+      "cz": "kolo horské",
+      "sk": "horský bicykel",
+      "czph": "džak kraján vibák"
+    },
+    {
+      "th": "ขาตั้งรถ",
+      "cz": "stojánek motocyklu",
+      "sk": "stojan motocyklu",
+      "czph": "khá tang rot"
+    },
+    {
+      "th": "กุญแจล๊อค",
+      "cz": "zámek",
+      "sk": "zámok",
+      "czph": "kundžaé lok"
+    },
+    {
+      "th": "จักรยานผู้ชาย",
+      "cz": "kolo pánské",
+      "sk": "pánsky bicykel",
+      "czph": "džak kraján phúčáj"
+    },
+    {
+      "th": "จักรยานผู้หญิง",
+      "cz": "kolo dámské",
+      "sk": "dámsky bicykel",
+      "czph": "džak kraján phújing"
+    },
+    {
+      "th": "รถจักรยานยนต์",
+      "cz": "motocykl",
+      "sk": "motocykl",
+      "czph": "rot džak kraján jon"
+    },
+    {
+      "th": "เครื่องยนต์",
+      "cz": "motor",
+      "sk": "motor",
+      "czph": "khrúang jon"
+    },
+    {
+      "th": "ท่อไอเสีย",
+      "cz": "výfuk",
+      "sk": "výfuk",
+      "czph": "thó aj sija"
+    },
+    {
+      "th": "คันเร่ง",
+      "cz": "akcelerátor, „plyn“",
+      "sk": "akcelerátor, „plyn“",
+      "czph": "khan reng"
+    },
+    {
+      "th": "ไฟท้าย",
+      "cz": "světlo koncové",
+      "sk": "koncové svetlo",
+      "czph": "faj tháj"
+    },
+    {
+      "th": "ที่พักเท้า",
+      "cz": "stupačka",
+      "sk": "stupačka",
+      "czph": "thý phak tháu"
+    },
+    {
+      "th": "คันสตาร์ทรถ",
+      "cz": "startér",
+      "sk": "štartér",
+      "czph": "khan satát rot"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า รถจักรยาน,มอเตอร์ไซด์ สำคัญ มาก",
+      "cz": "Myslím, že kolo, motocykl je velmi důležité.",
+      "sk": "Myslím, že bicykel, motocykl je veľmi dôležité.",
+      "czph": "čan khyd vá rot džakkraján, mótósaj sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ รถจักรยาน ไหม ครับ",
+      "cz": "Máte rád kolo, bicykl?",
+      "sk": "Máte radi bicykel, bicykel?",
+      "czph": "khun čóp rot džak kraján maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง กระดิ่ง",
+      "cz": "Mluvíme o zvonek (kola).",
+      "sk": "Hovoríme o zvonek (kola).",
+      "czph": "rao kam lang phút thúng kradyng"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง สายเบรค",
+      "cz": "On o bovden, lanko moc neví.",
+      "sk": "On o bovden, lanko veľmi nevie.",
+      "czph": "khau maj khój rú rúang sáj brék"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า กระจกนองหลัง",
+      "cz": "Dnes se budeme učit slovo zrcátko (zpětné).",
+      "sk": "Dnes sa budeme učiť slovo zrkadlo (spätné).",
+      "czph": "van ný rao dža rýjan kham vá kradžok móng lang"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง อานรถ",
+      "cz": "Učitel vysvětluje téma sedlo, sedačka.",
+      "sk": "Učiteľ vysvetľuje tému sedlo, sedadlo.",
+      "czph": "khrú athi báj rúang án rot"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ไฟหน้า",
+      "cz": "V této lekci je slovo světlo přední.",
+      "sk": "V tejto lekcii je slovo predné svetlo.",
+      "czph": "naj bot rýjan ný mí kham vá faj ná"
+    }
+  ]
+}

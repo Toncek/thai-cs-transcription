@@ -1,0 +1,203 @@
+{
+  "chapter_id": 58,
+  "title_cz": "Úrady II",
+  "title_sk": "Úrady II",
+  "title_th": "Úrady II",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ทนาย",
+      "cz": "advokát",
+      "sk": "advokát",
+      "czph": "thanáj"
+    },
+    {
+      "th": "คนร้าย",
+      "cz": "zločinec",
+      "sk": "zločinec",
+      "czph": "khon ráj"
+    },
+    {
+      "th": "การปล้น",
+      "cz": "loupež",
+      "sk": "lupičstvo",
+      "czph": "kánplon"
+    },
+    {
+      "th": "ขโมย",
+      "cz": "zloděj/krádež",
+      "sk": "zlodej/krádež",
+      "czph": "khamój"
+    },
+    {
+      "th": "ล้วงกระเปา",
+      "cz": "kapesní krádež",
+      "sk": "kapesná krádež",
+      "czph": "luang krapau"
+    },
+    {
+      "th": "ฆ่า",
+      "cz": "zabít",
+      "sk": "zabiť",
+      "czph": "khá"
+    },
+    {
+      "th": "ฆาตกรรม",
+      "cz": "vražda",
+      "sk": "vražda",
+      "czph": "khát takam"
+    },
+    {
+      "th": "แจ้งความ",
+      "cz": "policejní protokol",
+      "sk": "policajný protokol",
+      "czph": "džéng khvám"
+    },
+    {
+      "th": "ใบขับข ี่",
+      "cz": "řidičský průkaz",
+      "sk": "riaditeľský preukaz",
+      "czph": "baj khap khý"
+    },
+    {
+      "th": "ค่าปรับ",
+      "cz": "pokuta",
+      "sk": "pokuta",
+      "czph": "kháprap"
+    },
+    {
+      "th": "จับกุม",
+      "cz": "uvěznit",
+      "sk": "uväzniť",
+      "czph": "džap kum"
+    },
+    {
+      "th": "อุบัติเหตุ",
+      "cz": "nehoda",
+      "sk": "nehoda",
+      "czph": "ubat tyhét"
+    },
+    {
+      "th": "รถชนกัน",
+      "cz": "srážka vozidel",
+      "sk": "srážka vozidel",
+      "czph": "rot čon kan"
+    },
+    {
+      "th": "คุก / ห้องขัง",
+      "cz": "vězení",
+      "sk": "väzenie",
+      "czph": "khuk / hong khang"
+    },
+    {
+      "th": "สถานีตํารวจดับเพลิง",
+      "cz": "požární stanice",
+      "sk": "požiarná stanica",
+      "czph": "satháný tamruat dap phloéng"
+    },
+    {
+      "th": "ไฟไหม้ / เพลิงไหม้",
+      "cz": "požár",
+      "sk": "požiarný",
+      "czph": "fajmaj / phloéngmaj"
+    },
+    {
+      "th": "รถดับเพลิง",
+      "cz": "požární vozidlo",
+      "sk": "požiarné vozidlo",
+      "czph": "rot dap phloéng"
+    },
+    {
+      "th": "ติดต่อสถานที่ราชการ",
+      "cz": "v úřadech",
+      "sk": "v úradoch",
+      "czph": "tyt tó sathán thý ráčakán"
+    },
+    {
+      "th": "เครื่องดับเพลิง",
+      "cz": "hasicí přístroj",
+      "sk": "hasičský prístroj",
+      "czph": "khrúang dap phloéng"
+    },
+    {
+      "th": "คนดับเพลิง",
+      "cz": "hasič",
+      "sk": "hasič",
+      "czph": "khon dap phloéng"
+    },
+    {
+      "th": "ไหม้ / เผา",
+      "cz": "hořet",
+      "sk": "horieť",
+      "czph": "maj / phau"
+    },
+    {
+      "th": "ที่ว่าการอําเภอ",
+      "cz": "okresní úřad",
+      "sk": "okresný úrad",
+      "czph": "thý vákán amphé"
+    },
+    {
+      "th": "สําเนาทะเบียนบ้าน",
+      "cz": "přihlášení k pobytu",
+      "sk": "prihlásenie k pobytu",
+      "czph": "samnáu thabíjan bán"
+    },
+    {
+      "th": "บัตรประชาชน",
+      "cz": "občanský průkaz",
+      "sk": "občiansky preukaz",
+      "czph": "bat pračáčon"
+    },
+    {
+      "th": "ที่อยู่ปัจจุบัน",
+      "cz": "trvalý pobyt",
+      "sk": "trvalý pobyt",
+      "czph": "thý jú pátču ban"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า ทนาย สำคัญ มาก",
+      "cz": "Myslím, že advokát je velmi důležité.",
+      "sk": "Myslím, že advokát je veľmi dôležité.",
+      "czph": "čan khyd vá thanáj sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ คนร้าย ไหม ครับ",
+      "cz": "Máte rád zločinec?",
+      "sk": "Máte radi zločinec?",
+      "czph": "khun čóp khon ráj maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง การปล้น",
+      "cz": "Mluvíme o loupež.",
+      "sk": "Hovoríme o lupičstvo.",
+      "czph": "rao kam lang phút thúng kánplon"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ขโมย",
+      "cz": "On o zloděj/krádež moc neví.",
+      "sk": "On o zlodej/krádež veľmi nevie.",
+      "czph": "khau maj khój rú rúang khamój"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ล้วงกระเปา",
+      "cz": "Dnes se budeme učit slovo kapesní krádež.",
+      "sk": "Dnes sa budeme učiť slovo kapesná krádež.",
+      "czph": "van ný rao dža rýjan kham vá luang krapau"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง ฆ่า",
+      "cz": "Učitel vysvětluje téma zabít.",
+      "sk": "Učiteľ vysvetľuje tému zabiť.",
+      "czph": "khrú athi báj rúang khá"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ฆาตกรรม",
+      "cz": "V této lekci je slovo vražda.",
+      "sk": "V tejto lekcii je slovo vražda.",
+      "czph": "naj bot rýjan ný mí kham vá khát takam"
+    }
+  ]
+}

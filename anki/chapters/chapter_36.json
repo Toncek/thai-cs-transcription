@@ -1,0 +1,281 @@
+{
+  "chapter_id": 36,
+  "title_cz": "Auto – exteriér a motor",
+  "title_sk": "Auto – exteriér a motor",
+  "title_th": "Auto – exteriér a motor",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "รถยนต์",
+      "cz": "auto",
+      "sk": "auto",
+      "czph": "rot jon"
+    },
+    {
+      "th": "ปายทะเบียนรถ",
+      "cz": "poznávací značka",
+      "sk": "poznávacia značka",
+      "czph": "páj thabijan rot"
+    },
+    {
+      "th": "ไฟหน้า",
+      "cz": "světla přední",
+      "sk": "světla přední",
+      "czph": "faj ná"
+    },
+    {
+      "th": "ไฟเลี้ยว",
+      "cz": "světla směrová",
+      "sk": "smerové svetlá",
+      "czph": "faj líjao"
+    },
+    {
+      "th": "ไฟจอดรถ",
+      "cz": "světla parkovací",
+      "sk": "parkovacie svetlá",
+      "czph": "faj džót rot"
+    },
+    {
+      "th": "กันชนหน้า",
+      "cz": "nárazník přední",
+      "sk": "predný nárazník",
+      "czph": "kančon ná"
+    },
+    {
+      "th": "ฝากระโปรงหน้า",
+      "cz": "kapota přední",
+      "sk": "predná kapota",
+      "czph": "fá krapróng ná"
+    },
+    {
+      "th": "เสาอากาศ",
+      "cz": "anténa",
+      "sk": "anténa",
+      "czph": "sau ákát"
+    },
+    {
+      "th": "ยางรถยนต์ / ล้อรถ",
+      "cz": "pneumatika / kolo",
+      "sk": "pneumatika / kolo",
+      "czph": "jáng rot jon / ló rot"
+    },
+    {
+      "th": "ล้อแม็ก",
+      "cz": "disk kola",
+      "sk": "disk kolesa",
+      "czph": "ló mék"
+    },
+    {
+      "th": "ไฟเบรค",
+      "cz": "světla brzdová",
+      "sk": "brzdové svetlá",
+      "czph": "faj brék"
+    },
+    {
+      "th": "ไฟท้าย",
+      "cz": "světla koncová",
+      "sk": "koncové svetlá",
+      "czph": "faj tháj"
+    },
+    {
+      "th": "ไฟถอยหลัง",
+      "cz": "světla couvací",
+      "sk": "cúvacie svetlá",
+      "czph": "fai thój lang"
+    },
+    {
+      "th": "ถงั นํ้ามัน",
+      "cz": "nádrž palivová",
+      "sk": "palivová nádrž",
+      "czph": "thang nam man"
+    },
+    {
+      "th": "ที่เก็บของท้ายรถ",
+      "cz": "zavazadlový prostor",
+      "sk": "zavazadlový prostor",
+      "czph": "thý kep khóng tháj rot"
+    },
+    {
+      "th": "สปอยเลอร์ท้าย",
+      "cz": "spoiler zadní",
+      "sk": "zadný spoiler",
+      "czph": "sapójlé tháj"
+    },
+    {
+      "th": "ท่อไอเสีย",
+      "cz": "výfuk",
+      "sk": "výfuk",
+      "czph": "thó aj sija"
+    },
+    {
+      "th": "รถสปอร์ต",
+      "cz": "auto sportovní",
+      "sk": "sportové auto",
+      "czph": "rot sapót"
+    },
+    {
+      "th": "รถคูเป",
+      "cz": "auto kupé",
+      "sk": "kupé auto",
+      "czph": "rot khúpé"
+    },
+    {
+      "th": "รถแวน",
+      "cz": "auto dodávkové, van",
+      "sk": "dodávkové auto, van",
+      "czph": "rot vén"
+    },
+    {
+      "th": "รถซีดาน",
+      "cz": "auto sedan",
+      "sk": "auto sedan",
+      "czph": "rot sídán"
+    },
+    {
+      "th": "รถสเตชั่นแวกอน",
+      "cz": "auto kombi, „stejšn“",
+      "sk": "kombi auto, „stejšn“",
+      "czph": "rot satéčan vékon"
+    },
+    {
+      "th": "รถเก๋ง",
+      "cz": "auto osobní",
+      "sk": "osobné auto",
+      "czph": "rot kéng"
+    },
+    {
+      "th": "รถบรรทุก",
+      "cz": "auto nákladní",
+      "sk": "nákladné auto",
+      "czph": "rot banthuk"
+    },
+    {
+      "th": "รถแข่ง",
+      "cz": "auto závodní",
+      "sk": "závodné auto",
+      "czph": "rot khéng"
+    },
+    {
+      "th": "รถกระบะ",
+      "cz": "auto pick-up",
+      "sk": "pick-up auto",
+      "czph": "rot kraba"
+    },
+    {
+      "th": "รถยนต์",
+      "cz": "auto",
+      "sk": "auto",
+      "czph": "rot jon"
+    },
+    {
+      "th": "เครื่องยนต ์",
+      "cz": "motor",
+      "sk": "motor",
+      "czph": "khrúang jon"
+    },
+    {
+      "th": "หม้อกรองอากาศ",
+      "cz": "filtr vzduchu",
+      "sk": "filtr vzduchu",
+      "czph": "mók róng ákát"
+    },
+    {
+      "th": "จานจ่าย",
+      "cz": "rozdělovač",
+      "sk": "rozdelovač",
+      "czph": "džán džáj"
+    },
+    {
+      "th": "หัวเทียน",
+      "cz": "zapalovací svíčka",
+      "sk": "zapaľovacia sviečka",
+      "czph": "húa thyjan"
+    },
+    {
+      "th": "แบตเตอรี่",
+      "cz": "baterie",
+      "sk": "batéria",
+      "czph": "béttérý"
+    },
+    {
+      "th": "คาร์บูเรเตอร์",
+      "cz": "karburátor",
+      "sk": "karburátor",
+      "czph": "khábúrété"
+    },
+    {
+      "th": "สายพาน",
+      "cz": "řemen (motor)",
+      "sk": "remien (motor)",
+      "czph": "sáj phán"
+    },
+    {
+      "th": "ฝาสูบ",
+      "cz": "hlava válce",
+      "sk": "hlava válce",
+      "czph": "fá súp"
+    },
+    {
+      "th": "หม้อนํ้า",
+      "cz": "chladič (auta)",
+      "sk": "chladič (autá)",
+      "czph": "mó nám"
+    },
+    {
+      "th": "ฝาหม้อนํ้า",
+      "cz": "víčko chladiče",
+      "sk": "kryt chladiča",
+      "czph": "fá mó nám"
+    },
+    {
+      "th": "สายวัดนํ้ามันเครื่อง",
+      "cz": "měrka oleje",
+      "sk": "merka oleja",
+      "czph": "sáj vát nám man khrúang"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า รถยนต์ สำคัญ มาก",
+      "cz": "Myslím, že auto je velmi důležité.",
+      "sk": "Myslím, že auto je veľmi dôležité.",
+      "czph": "čan khyd vá rot jon sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ ปายทะเบียนรถ ไหม ครับ",
+      "cz": "Máte rád poznávací značka?",
+      "sk": "Máte radi poznávacia značka?",
+      "czph": "khun čóp páj thabijan rot maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง ไฟหน้า",
+      "cz": "Mluvíme o světla přední.",
+      "sk": "Hovoríme o světla přední.",
+      "czph": "rao kam lang phút thúng faj ná"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ไฟเลี้ยว",
+      "cz": "On o světla směrová moc neví.",
+      "sk": "On o smerové svetlá veľmi nevie.",
+      "czph": "khau maj khój rú rúang faj líjao"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ไฟจอดรถ",
+      "cz": "Dnes se budeme učit slovo světla parkovací.",
+      "sk": "Dnes sa budeme učiť slovo parkovacie svetlá.",
+      "czph": "van ný rao dža rýjan kham vá faj džót rot"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง กันชนหน้า",
+      "cz": "Učitel vysvětluje téma nárazník přední.",
+      "sk": "Učiteľ vysvetľuje tému predný nárazník.",
+      "czph": "khrú athi báj rúang kančon ná"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ฝากระโปรงหน้า",
+      "cz": "V této lekci je slovo kapota přední.",
+      "sk": "V tejto lekcii je slovo predná kapota.",
+      "czph": "naj bot rýjan ný mí kham vá fá krapróng ná"
+    }
+  ]
+}

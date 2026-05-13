@@ -1,0 +1,245 @@
+{
+  "chapter_id": 35,
+  "title_cz": "Auto – interiér",
+  "title_sk": "Auto – interiér",
+  "title_th": "Auto – interiér",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "รถยนต์",
+      "cz": "auto",
+      "sk": "auto",
+      "czph": "rot jon"
+    },
+    {
+      "th": "ที่นั่งคนขับ",
+      "cz": "sedadlo řidiče",
+      "sk": "sedadlo vodiča",
+      "czph": "thý nang khon khap"
+    },
+    {
+      "th": "ที่นั่งด้านหน้า",
+      "cz": "sedadlo přední",
+      "sk": "sedadlo přední",
+      "czph": "thý nang dán ná"
+    },
+    {
+      "th": "เข็มขัดนิรภัย",
+      "cz": "pás bezpečnostní",
+      "sk": "bezpečnostný pás",
+      "czph": "khem khat nyraphaj"
+    },
+    {
+      "th": "พวงมาลัย",
+      "cz": "volant",
+      "sk": "volant",
+      "czph": "phuang málaj"
+    },
+    {
+      "th": "แตร",
+      "cz": "houkačka",
+      "sk": "klakson",
+      "czph": "tré"
+    },
+    {
+      "th": "กระจกข้าง",
+      "cz": "zrcátko zpětné vnější",
+      "sk": "vonkajšie spätné zrkadlo",
+      "czph": "kradžok kháng"
+    },
+    {
+      "th": "ที่ปูดประตู",
+      "cz": "klika u dveří auta",
+      "sk": "rukojeť dverí auta",
+      "czph": "thý pét pratú"
+    },
+    {
+      "th": "ที่ไขกระจก",
+      "cz": "klička okna",
+      "sk": "klička okna",
+      "czph": "thý khaj kradžok"
+    },
+    {
+      "th": "ที่ล็อคประตู",
+      "cz": "zámek dveří auta",
+      "sk": "zámok dverí auta",
+      "czph": "thý lok pratú"
+    },
+    {
+      "th": "ที่วางแขน",
+      "cz": "opěrka ruky",
+      "sk": "opierka ruky",
+      "czph": "thý váng khén"
+    },
+    {
+      "th": "ที่บังแดด",
+      "cz": "stínítko",
+      "sk": "kryt",
+      "czph": "thý bang dét"
+    },
+    {
+      "th": "ที่ปดั นํ้ฝน",
+      "cz": "stěrač",
+      "sk": "stierač",
+      "czph": "thý pat nám fon"
+    },
+    {
+      "th": "กระจกหน้า",
+      "cz": "sklo přední",
+      "sk": "predné sklo",
+      "czph": "kradžok ná"
+    },
+    {
+      "th": "คอนโซลหม้า",
+      "cz": "palubní deska",
+      "sk": "palubní deska",
+      "czph": "khónsól ná"
+    },
+    {
+      "th": "กระจกมองหลัง",
+      "cz": "zrcátko zpětné vnitřní",
+      "sk": "vnútorné spätné zrkadlo",
+      "czph": "kradžok móng lang"
+    },
+    {
+      "th": "เข็มวัดความเร็ว",
+      "cz": "rychloměr, tachometr",
+      "sk": "rýchlomer, tachometer",
+      "czph": "khem vát khvám reu"
+    },
+    {
+      "th": "เข็มวัดระดับนํ้ามัน",
+      "cz": "palivoměr",
+      "sk": "palivomer",
+      "czph": "khem vát radap nám man"
+    },
+    {
+      "th": "เข็มวัดรอบเครื่องยนต์",
+      "cz": "otáčkoměr",
+      "sk": "otáčkomer",
+      "czph": "khem vát róp khrúang jon"
+    },
+    {
+      "th": "ที่ปูดเปูดไฟเลี้ยว",
+      "cz": "přepínač směr. světel",
+      "sk": "prepínač smer. svetiel",
+      "czph": "thý pit pét faj lijau"
+    },
+    {
+      "th": "ช่องกุญแจสตาร์ทรถ",
+      "cz": "spínací skříňka zapal.",
+      "sk": "spínací skříňka zapal.",
+      "czph": "čóng kundžaé satát rot"
+    },
+    {
+      "th": "กุญแจรถ",
+      "cz": "klíček zapalování",
+      "sk": "kľúčka zapálenia",
+      "czph": "kundžaé rot"
+    },
+    {
+      "th": "ช่องเก็บของหน้ารถ",
+      "cz": "odkládací schránka",
+      "sk": "úložná schránka",
+      "czph": "čóng kep khóng ná rot"
+    },
+    {
+      "th": "สวิตช์พัดลมแอร์",
+      "cz": "přepínač klimatizace",
+      "sk": "prepínač klimatizácie",
+      "czph": "savit phatlom é"
+    },
+    {
+      "th": "เครื่องเสียงรถยนต์",
+      "cz": "autorádio (přehrávač)",
+      "sk": "autorizmus (prehrávač)",
+      "czph": "khrúang síjang rot jon"
+    },
+    {
+      "th": "คลัทช์",
+      "cz": "spojka",
+      "sk": "spojka",
+      "czph": "khlat"
+    },
+    {
+      "th": "เบรก",
+      "cz": "brzda",
+      "sk": "brzda",
+      "czph": "brék"
+    },
+    {
+      "th": "คันเร่ง",
+      "cz": "akcelerátor, „plyn“",
+      "sk": "akcelerátor, „plyn“",
+      "czph": "khan reng"
+    },
+    {
+      "th": "เบรกมือ",
+      "cz": "brzda ruční",
+      "sk": "ručná brzda",
+      "czph": "brék mú"
+    },
+    {
+      "th": "คันเกียร์อัตโนมัต",
+      "cz": "řadící páka automat.",
+      "sk": "radičová páka automat.",
+      "czph": "khan kyja atanómat"
+    },
+    {
+      "th": "ที่เปลี่ยนเกียร์",
+      "cz": "řadící páka předlohy",
+      "sk": "radičová páka predlohy",
+      "czph": "thý plijan kyja"
+    },
+    {
+      "th": "หัวเกียร์",
+      "cz": "hlava řadicí páky",
+      "sk": "hlava řadicí páky",
+      "czph": "húa kyja"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า รถยนต์ สำคัญ มาก",
+      "cz": "Myslím, že auto je velmi důležité.",
+      "sk": "Myslím, že auto je veľmi dôležité.",
+      "czph": "čan khyd vá rot jon sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ ที่นั่งคนขับ ไหม ครับ",
+      "cz": "Máte rád sedadlo řidiče?",
+      "sk": "Máte radi sedadlo vodiča?",
+      "czph": "khun čóp thý nang khon khap maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง ที่นั่งด้านหน้า",
+      "cz": "Mluvíme o sedadlo přední.",
+      "sk": "Hovoríme o sedadlo přední.",
+      "czph": "rao kam lang phút thúng thý nang dán ná"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง เข็มขัดนิรภัย",
+      "cz": "On o pás bezpečnostní moc neví.",
+      "sk": "On o bezpečnostný pás veľmi nevie.",
+      "czph": "khau maj khój rú rúang khem khat nyraphaj"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า พวงมาลัย",
+      "cz": "Dnes se budeme učit slovo volant.",
+      "sk": "Dnes sa budeme učiť slovo volant.",
+      "czph": "van ný rao dža rýjan kham vá phuang málaj"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง แตร",
+      "cz": "Učitel vysvětluje téma houkačka.",
+      "sk": "Učiteľ vysvetľuje tému klakson.",
+      "czph": "khrú athi báj rúang tré"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า กระจกข้าง",
+      "cz": "V této lekci je slovo zrcátko zpětné vnější.",
+      "sk": "V tejto lekcii je slovo vonkajšie spätné zrkadlo.",
+      "czph": "naj bot rýjan ný mí kham vá kradžok kháng"
+    }
+  ]
+}

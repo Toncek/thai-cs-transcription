@@ -1,191 +1,233 @@
 {
   "chapter_id": 5,
-  "title_cz": "Jídlo a pití",
-  "title_sk": "Jedlo a pitie",
-  "title_th": "อาหารและเครื่องดื่ม",
-  "level": "mírně pokročilý",
+  "title_cz": "Čas a dni",
+  "title_sk": "Čas a dni",
+  "title_th": "Čas a dni",
+  "level": "začátečník",
   "words": [
     {
-      "th": "อาหาร",
-      "cz": "jídlo",
-      "sk": "jedlo",
-      "czph": "á hán"
+      "th": "เวลา",
+      "cz": "čas",
+      "sk": "čas",
+      "czph": "velá"
     },
     {
-      "th": "น้ำ",
-      "cz": "voda",
-      "sk": "voda",
-      "czph": "nam"
+      "th": "นาฬิกา",
+      "cz": "hodiny (nky) (…hodin)",
+      "sk": "hodiny (nky) (…hodín)",
+      "czph": "náliká"
     },
     {
-      "th": "ข้าว",
-      "cz": "rýže",
-      "sk": "ryža",
-      "czph": "kháu"
+      "th": "ชั่วโนง",
+      "cz": "hodina",
+      "sk": "hodina",
+      "czph": "čúa móng"
     },
     {
-      "th": "กิน",
-      "cz": "jíst",
-      "sk": "jesť",
-      "czph": "kin"
+      "th": "นาที",
+      "cz": "minuta",
+      "sk": "minúta",
+      "czph": "náthý"
     },
     {
-      "th": "ดื่ม",
-      "cz": "pít",
-      "sk": "piť",
-      "czph": "dúm"
+      "th": "วินาที",
+      "cz": "vteřina",
+      "sk": "sekunda",
+      "czph": "vináthý"
     },
     {
-      "th": "อร่อย",
-      "cz": "chutný",
-      "sk": "chutný",
-      "czph": "arój"
+      "th": "ตีหนฃ่ง",
+      "cz": "jedna hodina",
+      "sk": "jedna hodina",
+      "czph": "tý nung"
     },
     {
-      "th": "เผ็ด",
-      "cz": "pálivý",
-      "sk": "pikantný",
-      "czph": "phet"
+      "th": "ตีสอง",
+      "cz": "dvě hodiny",
+      "sk": "dve hodiny",
+      "czph": "tý sóng"
     },
     {
-      "th": "หวาน",
-      "cz": "sladký",
-      "sk": "sladký",
-      "czph": "ván"
+      "th": "ตีสาม",
+      "cz": "tři hodiny",
+      "sk": "tři hodiny",
+      "czph": "tý sám"
     },
     {
-      "th": "เค็ม",
-      "cz": "slaný",
-      "sk": "slaný",
-      "czph": "khem"
+      "th": "ตีสี",
+      "cz": "čtyři hodiny",
+      "sk": "štyri hodiny",
+      "czph": "tý sí"
     },
     {
-      "th": "เปรี้ยว",
-      "cz": "kyselý",
-      "sk": "kyslý",
-      "czph": "pryjao"
+      "th": "ตีห้า",
+      "cz": "pět hodin",
+      "sk": "päť hodín",
+      "czph": "tý há"
     },
     {
-      "th": "หมู",
-      "cz": "vepřové",
-      "sk": "bravčové",
-      "czph": "mú"
+      "th": "หกโมงเช้า",
+      "cz": "šest hodin",
+      "sk": "šesť hodín",
+      "czph": "hok móng čau"
     },
     {
-      "th": "ไก่",
-      "cz": "kuřecí",
-      "sk": "kuracie",
-      "czph": "kaj"
+      "th": "เจ็ดโมงเช้า",
+      "cz": "sedm hodin",
+      "sk": "sedem hodín",
+      "czph": "džet móng čau"
     },
     {
-      "th": "ปลา",
-      "cz": "ryba",
-      "sk": "ryba",
-      "czph": "plá"
+      "th": "แปดโมงเช้า",
+      "cz": "osm hodin",
+      "sk": "osem hodín",
+      "czph": "paét móng čau"
     },
     {
-      "th": "ผัก",
-      "cz": "zelenina",
-      "sk": "zelenina",
-      "czph": "phak"
+      "th": "เก้าโมงเช้า",
+      "cz": "devět hodin",
+      "sk": "devět hodin",
+      "czph": "kau móng čau"
     },
     {
-      "th": "ผลไม้",
-      "cz": "ovoce",
-      "sk": "ovocie",
-      "czph": "phonlamáj"
+      "th": "สิบโมงเช้า",
+      "cz": "deset hodin",
+      "sk": "desať hodín",
+      "czph": "sip móng čau"
     },
     {
-      "th": "กาแฟ",
-      "cz": "káva",
-      "sk": "káva",
-      "czph": "ká fé"
+      "th": "สิบเอ็ดโมงเช้า",
+      "cz": "jedenáct hodin",
+      "sk": "jedenásť hodín",
+      "czph": "sip et móng čau"
     },
     {
-      "th": "ชา",
-      "cz": "čaj",
-      "sk": "čaj",
-      "czph": "čá"
+      "th": "เทียง",
+      "cz": "dvanáct hod., poledne",
+      "sk": "dvanásť hod., polednie",
+      "czph": "thýjang"
     },
     {
-      "th": "หิว",
-      "cz": "mít hlad",
-      "sk": "byť hladný",
-      "czph": "hiu"
+      "th": "บ่ายโมง",
+      "cz": "třináct hodin",
+      "sk": "trinásť hodín",
+      "czph": "báj móng"
     },
     {
-      "th": "อิ่ม",
-      "cz": "být sytý",
-      "sk": "byť sýty",
-      "czph": "im"
+      "th": "บ่ายสองโมง",
+      "cz": "čtrnáct hodin",
+      "sk": "štrnásť hodín",
+      "czph": "báj sóng móng"
     },
     {
-      "th": "ร้านอาหาร",
-      "cz": "restaurace",
-      "sk": "reštaurácia",
-      "czph": "rán á hán"
+      "th": "บ่ายสามโนง",
+      "cz": "patnáct hodin",
+      "sk": "patnáct hodin",
+      "czph": "báj sám móng"
+    },
+    {
+      "th": "ปฏิทิน",
+      "cz": "kalendář",
+      "sk": "kalendár",
+      "czph": "patythyn"
+    },
+    {
+      "th": "เดือน",
+      "cz": "měsíc",
+      "sk": "mesiac",
+      "czph": "dúan"
+    },
+    {
+      "th": "เดือนมกราคม",
+      "cz": "leden",
+      "sk": "leden",
+      "czph": "dúan makarákhom"
+    },
+    {
+      "th": "เดือนกุมภาพันธ์",
+      "cz": "únor",
+      "sk": "február",
+      "czph": "dúan kumpcháphan"
+    },
+    {
+      "th": "เดือนมีนาคม",
+      "cz": "březen",
+      "sk": "marec",
+      "czph": "dúan mínákhom"
+    },
+    {
+      "th": "เดือนเมษายน",
+      "cz": "duben",
+      "sk": "apríl",
+      "czph": "dúan mésájon"
+    },
+    {
+      "th": "เดือนพฦษภาคม",
+      "cz": "květen",
+      "sk": "máj",
+      "czph": "dúan ph?t phá khom"
+    },
+    {
+      "th": "เดือนมิถุนายน",
+      "cz": "červen",
+      "sk": "jún",
+      "czph": "dúan mithunájon"
+    },
+    {
+      "th": "เดือนกรกฎาคม",
+      "cz": "červenec",
+      "sk": "červenec",
+      "czph": "dúan karakadákhom"
+    },
+    {
+      "th": "เดือนสิงหาคม",
+      "cz": "srpen",
+      "sk": "august",
+      "czph": "dúan singhákhom"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันหิวข้าว",
-      "cz": "Mám hlad.",
-      "sk": "Som hladný.",
-      "czph": "čan hiu kháu"
+      "th": "ฉัน คิด ว่า เวลา สำคัญ มาก",
+      "cz": "Myslím, že čas je velmi důležité.",
+      "sk": "Myslím, že čas je veľmi dôležité.",
+      "czph": "čan khyd vá velá sam khan mák"
     },
     {
-      "th": "อาหารอร่อยมาก",
-      "cz": "Jídlo je velmi chutné.",
-      "sk": "Jedlo je veľmi chutné.",
-      "czph": "á hán arój mák"
+      "th": "คุณ ชอบ นาฬิกา ไหม ครับ",
+      "cz": "Máte rád hodiny (nky) (…hodin)?",
+      "sk": "Máte radi hodiny (nky) (…hodín)?",
+      "czph": "khun čóp náliká maj khrap"
     },
     {
-      "th": "ผมไม่กินเผ็ด",
-      "cz": "Nejím pálivé.",
-      "sk": "Nejem pikantné.",
-      "czph": "phom maj kin phet"
+      "th": "เรา กำลัง พูด ถึง ชั่วโนง",
+      "cz": "Mluvíme o hodina.",
+      "sk": "Hovoríme o hodina.",
+      "czph": "rao kam lang phút thúng čúa móng"
     },
     {
-      "th": "ขอน้ำครับ",
-      "cz": "Prosím vodu.",
-      "sk": "Prosím vodu.",
-      "czph": "khó nam khrap"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง นาที",
+      "cz": "On o minuta moc neví.",
+      "sk": "On o minúta veľmi nevie.",
+      "czph": "khau maj khój rú rúang náthý"
     },
     {
-      "th": "ฉันชอบผลไม้",
-      "cz": "Mám ráda ovoce.",
-      "sk": "Mám rada ovocie.",
-      "czph": "čan čóp phonlamáj"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า วินาที",
+      "cz": "Dnes se budeme učit slovo vteřina.",
+      "sk": "Dnes sa budeme učiť slovo sekunda.",
+      "czph": "van ný rao dža rýjan kham vá vináthý"
     },
     {
-      "th": "กาแฟร้อน",
-      "cz": "Horká káva.",
-      "sk": "Horúca káva.",
-      "czph": "ká fé rón"
+      "th": "ครู อธิบาย เรื่อง ตีหนฃ่ง",
+      "cz": "Učitel vysvětluje téma jedna hodina.",
+      "sk": "Učiteľ vysvetľuje tému jedna hodina.",
+      "czph": "khrú athi báj rúang tý nung"
     },
     {
-      "th": "กินข้าวกับไก่",
-      "cz": "Jíst rýži s kuřecím.",
-      "sk": "Jesť ryžu s kuracím.",
-      "czph": "kin kháu kap kaj"
-    },
-    {
-      "th": "ปลาอร่อยไหม",
-      "cz": "Je ryba dobrá?",
-      "sk": "Je ryba dobrá?",
-      "czph": "plá arój maj"
-    },
-    {
-      "th": "ผมอิ่มแล้ว",
-      "cz": "Jsem plný.",
-      "sk": "Som plný.",
-      "czph": "phom im léu"
-    },
-    {
-      "th": "ไปร้านอาหาร",
-      "cz": "Jít do restaurace.",
-      "sk": "Ísť do reštaurácie.",
-      "czph": "paj rán á hán"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ตีสอง",
+      "cz": "V této lekci je slovo dvě hodiny.",
+      "sk": "V tejto lekcii je slovo dve hodiny.",
+      "czph": "naj bot rýjan ný mí kham vá tý sóng"
     }
   ]
 }

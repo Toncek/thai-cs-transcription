@@ -1,0 +1,275 @@
+{
+  "chapter_id": 33,
+  "title_cz": "Letisko",
+  "title_sk": "Letisko",
+  "title_th": "Letisko",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ที่สนามบิน",
+      "cz": "na letišti",
+      "sk": "na letisku",
+      "czph": "thý sanám bin"
+    },
+    {
+      "th": "ออกเดินทาง",
+      "cz": "odlet",
+      "sk": "odlet",
+      "czph": "ók dént háng"
+    },
+    {
+      "th": "ถึง",
+      "cz": "přílet",
+      "sk": "přílet",
+      "czph": "thúng"
+    },
+    {
+      "th": "รับผู้โดยสาร",
+      "cz": "čekat na přílet",
+      "sk": "čakať na prílet",
+      "czph": "rap phú dój sán"
+    },
+    {
+      "th": "ส่ง",
+      "cz": "vyprovodit",
+      "sk": "odviezť",
+      "czph": "song"
+    },
+    {
+      "th": "เครื่องบิน",
+      "cz": "letadlo",
+      "sk": "lietadlo",
+      "czph": "khrúang bin"
+    },
+    {
+      "th": "เครื่องบินโดยสาร",
+      "cz": "letadlo osobní",
+      "sk": "osobné lietadlo",
+      "czph": "khrúang bin dój sán"
+    },
+    {
+      "th": "สนามบิน",
+      "cz": "letiště",
+      "sk": "letisko",
+      "czph": "sanám bin"
+    },
+    {
+      "th": "ลอบบี้ขาออก",
+      "cz": "departure lobby",
+      "sk": "departure lobby",
+      "czph": "lopbí khá ók"
+    },
+    {
+      "th": "ลอบบี้ขาเข้า",
+      "cz": "arrival lobby",
+      "sk": "arrival lobby",
+      "czph": "lopbí khá khao"
+    },
+    {
+      "th": "ตารางการบิน",
+      "cz": "letový řád",
+      "sk": "letový rozpis",
+      "czph": "taráng kán bin"
+    },
+    {
+      "th": "บิน",
+      "cz": "let, letět",
+      "sk": "let, lietať",
+      "czph": "bin"
+    },
+    {
+      "th": "สายการบิน",
+      "cz": "letecká linka",
+      "sk": "letecká linka",
+      "czph": "sáj kán bin"
+    },
+    {
+      "th": "กราวนดํโฮสเตส",
+      "cz": "letuška",
+      "sk": "letuška",
+      "czph": "kráu hóstes"
+    },
+    {
+      "th": "แอรํโฮสเตส",
+      "cz": "stevardka",
+      "sk": "stevardka",
+      "czph": "éhóstét"
+    },
+    {
+      "th": "สจ๊วต",
+      "cz": "stevard",
+      "sk": "stevard",
+      "czph": "sadžuat"
+    },
+    {
+      "th": "กัปตัน",
+      "cz": "pilot, kapitán",
+      "sk": "pilot, kapitán",
+      "czph": "kaptan"
+    },
+    {
+      "th": "ตั๋วเครื่องบิน",
+      "cz": "letenka",
+      "sk": "letenka",
+      "czph": "tua khrúang bin"
+    },
+    {
+      "th": "บัตรขึ้นเครื่อง",
+      "cz": "palubní lístek",
+      "sk": "palubný lístok",
+      "czph": "bat khun khrúang"
+    },
+    {
+      "th": "ลานบิน",
+      "cz": "přistávací dráha",
+      "sk": "pristávacia dráha",
+      "czph": "lán bin"
+    },
+    {
+      "th": "ร่อนลง",
+      "cz": "přistání",
+      "sk": "přistání",
+      "czph": "ron long"
+    },
+    {
+      "th": "ร้านปลอดภาษี",
+      "cz": "duty free shop",
+      "sk": "duty free shop",
+      "czph": "rán plót phásí"
+    },
+    {
+      "th": "พาสปอร์ต",
+      "cz": "pas",
+      "sk": "pas",
+      "czph": "páspórt"
+    },
+    {
+      "th": "ตรวจคนเข้าเมือง",
+      "cz": "imigrační úřad",
+      "sk": "imigračný úrad",
+      "czph": "truat khon khau múang"
+    },
+    {
+      "th": "เดินทางเขาประเทศ",
+      "cz": "vstup do země",
+      "sk": "vstup do krajiny",
+      "czph": "dén tháng khao prathét"
+    },
+    {
+      "th": "เดินทางออกนอกประเทศ",
+      "cz": "odchod ze země",
+      "sk": "odchod zo krajiny",
+      "czph": "dén tháng ók prathét"
+    },
+    {
+      "th": "รถบัสลีมูซีน",
+      "cz": "limousine bus",
+      "sk": "limousine bus",
+      "czph": "rotbas límúsín"
+    },
+    {
+      "th": "จุดหมายปลายทาง",
+      "cz": "destinace",
+      "sk": "destinace",
+      "czph": "džut máj pláj tháng"
+    },
+    {
+      "th": "ระยะเวลาที่ใช้ในการบิน",
+      "cz": "čas odletu",
+      "sk": "čas odletu",
+      "czph": "raj vélá thý čáj najkán bin"
+    },
+    {
+      "th": "ประตูทางออก",
+      "cz": "odletový východ",
+      "sk": "odletový východ",
+      "czph": "pratú thángók"
+    },
+    {
+      "th": "เที่ยวบินที่",
+      "cz": "číslo letu…",
+      "sk": "číslo letu…",
+      "czph": "thýjao bin thý…"
+    },
+    {
+      "th": "เสึ้อชูชีพ",
+      "cz": "záchranná vesta",
+      "sk": "záchranná vesta",
+      "czph": "súa čúčíp"
+    },
+    {
+      "th": "บินขึ้น",
+      "cz": "odlet",
+      "sk": "odlet",
+      "czph": "bin kchún"
+    },
+    {
+      "th": "วีซ่า",
+      "cz": "vizum",
+      "sk": "vizum",
+      "czph": "vísá"
+    },
+    {
+      "th": "สุลกากร",
+      "cz": "celnice",
+      "sk": "celnica",
+      "czph": "sunlakákón"
+    },
+    {
+      "th": "ที่รับสัมภาระ",
+      "cz": "baggage claim",
+      "sk": "baggage claim",
+      "czph": "thý rap samphára"
+    },
+    {
+      "th": "ตกเครื่องบิน",
+      "cz": "pád letadla",
+      "sk": "pád lietadla",
+      "czph": "tok khrúang bin"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า ที่สนามบิน สำคัญ มาก",
+      "cz": "Myslím, že na letišti je velmi důležité.",
+      "sk": "Myslím, že na letisku je veľmi dôležité.",
+      "czph": "čan khyd vá thý sanám bin sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ ออกเดินทาง ไหม ครับ",
+      "cz": "Máte rád odlet?",
+      "sk": "Máte radi odlet?",
+      "czph": "khun čóp ók dént háng maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง ถึง",
+      "cz": "Mluvíme o přílet.",
+      "sk": "Hovoríme o přílet.",
+      "czph": "rao kam lang phút thúng thúng"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง รับผู้โดยสาร",
+      "cz": "On o čekat na přílet moc neví.",
+      "sk": "On o čakať na prílet veľmi nevie.",
+      "czph": "khau maj khój rú rúang rap phú dój sán"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ส่ง",
+      "cz": "Dnes se budeme učit slovo vyprovodit.",
+      "sk": "Dnes sa budeme učiť slovo odviezť.",
+      "czph": "van ný rao dža rýjan kham vá song"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง เครื่องบิน",
+      "cz": "Učitel vysvětluje téma letadlo.",
+      "sk": "Učiteľ vysvetľuje tému lietadlo.",
+      "czph": "khrú athi báj rúang khrúang bin"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า เครื่องบินโดยสาร",
+      "cz": "V této lekci je slovo letadlo osobní.",
+      "sk": "V tejto lekcii je slovo osobné lietadlo.",
+      "czph": "naj bot rýjan ný mí kham vá khrúang bin dój sán"
+    }
+  ]
+}

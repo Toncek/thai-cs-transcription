@@ -1,0 +1,203 @@
+{
+  "chapter_id": 28,
+  "title_cz": "Nákupy II",
+  "title_sk": "Nákupy II",
+  "title_th": "Nákupy II",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "เนึ้อวัว",
+      "cz": "hovězí maso",
+      "sk": "hovädzie mäso",
+      "czph": "núa vua"
+    },
+    {
+      "th": "เนึ้อหมู",
+      "cz": "vepřové maso",
+      "sk": "bravčové mäso",
+      "czph": "núa mú"
+    },
+    {
+      "th": "เนึ้อไก่",
+      "cz": "slepičí maso",
+      "sk": "sliepčie mäso",
+      "czph": "núa kaj"
+    },
+    {
+      "th": "หอย",
+      "cz": "ústřice",
+      "sk": "ústřice",
+      "czph": "hój"
+    },
+    {
+      "th": "ปลา",
+      "cz": "ryba",
+      "sk": "ryba",
+      "czph": "plá"
+    },
+    {
+      "th": "กู้ง",
+      "cz": "kreveta",
+      "sk": "kreveta",
+      "czph": "kung"
+    },
+    {
+      "th": "ปู",
+      "cz": "krab",
+      "sk": "krab",
+      "czph": "pú"
+    },
+    {
+      "th": "ไข่",
+      "cz": "vejce",
+      "sk": "vajcia",
+      "czph": "khaj"
+    },
+    {
+      "th": "อาหารกรแปอง",
+      "cz": "konzerva",
+      "sk": "konzerva",
+      "czph": "áhán krapong"
+    },
+    {
+      "th": "เครึ่องปรุงรส",
+      "cz": "koření",
+      "sk": "koření",
+      "czph": "khrúang prung rot"
+    },
+    {
+      "th": "นํ้าสลัด",
+      "cz": "dresing",
+      "sk": "dresing",
+      "czph": "nám salat"
+    },
+    {
+      "th": "นํ้าปลา",
+      "cz": "rybí omáčka",
+      "sk": "rybia omáčka",
+      "czph": "nám plá"
+    },
+    {
+      "th": "ซีอิ๊ว",
+      "cz": "sojová omáčka",
+      "sk": "sójová omáčka",
+      "czph": "sí íju"
+    },
+    {
+      "th": "นํ้าส้มสายช ู",
+      "cz": "ocet",
+      "sk": "ocot",
+      "czph": "nám som sájčú"
+    },
+    {
+      "th": "นํ้าตาล",
+      "cz": "cukr",
+      "sk": "cukor",
+      "czph": "nám tán"
+    },
+    {
+      "th": "เกลือ",
+      "cz": "sůl",
+      "sk": "sůl",
+      "czph": "klúa"
+    },
+    {
+      "th": "พริกไทย",
+      "cz": "pepř",
+      "sk": "čierne korenie",
+      "czph": "phryk thaj"
+    },
+    {
+      "th": "ซอสมะเขือเทศ",
+      "cz": "kečup",
+      "sk": "kečup",
+      "czph": "sót makchuathét"
+    },
+    {
+      "th": "ซอส",
+      "cz": "omáčka",
+      "sk": "omáčka",
+      "czph": "sót"
+    },
+    {
+      "th": "มายองเนส",
+      "cz": "majonéza",
+      "sk": "majonéza",
+      "czph": "májóngnét"
+    },
+    {
+      "th": "น ๋ามัน",
+      "cz": "olej",
+      "sk": "olej",
+      "czph": "nám man"
+    },
+    {
+      "th": "ใบเสร็จรับเงิน",
+      "cz": "účet, stvrzenka",
+      "sk": "účet, stvrzenka",
+      "czph": "baj set rap ngen"
+    },
+    {
+      "th": "บิล",
+      "cz": "účet, stvrzenka",
+      "sk": "účet, stvrzenka",
+      "czph": "bin"
+    },
+    {
+      "th": "ลดราคา",
+      "cz": "sleva",
+      "sk": "zľava",
+      "czph": "lot rákhá"
+    },
+    {
+      "th": "สินค้าราคาพเิ ศษ",
+      "cz": "speciální nabídka",
+      "sk": "špeciálna ponuka",
+      "czph": "sinkhá rákhá physét"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า เนึ้อวัว สำคัญ มาก",
+      "cz": "Myslím, že hovězí maso je velmi důležité.",
+      "sk": "Myslím, že hovädzie mäso je veľmi dôležité.",
+      "czph": "čan khyd vá núa vua sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ เนึ้อหมู ไหม ครับ",
+      "cz": "Máte rád vepřové maso?",
+      "sk": "Máte radi bravčové mäso?",
+      "czph": "khun čóp núa mú maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง เนึ้อไก่",
+      "cz": "Mluvíme o slepičí maso.",
+      "sk": "Hovoríme o sliepčie mäso.",
+      "czph": "rao kam lang phút thúng núa kaj"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง หอย",
+      "cz": "On o ústřice moc neví.",
+      "sk": "On o ústřice veľmi nevie.",
+      "czph": "khau maj khój rú rúang hój"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ปลา",
+      "cz": "Dnes se budeme učit slovo ryba.",
+      "sk": "Dnes sa budeme učiť slovo ryba.",
+      "czph": "van ný rao dža rýjan kham vá plá"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง กู้ง",
+      "cz": "Učitel vysvětluje téma kreveta.",
+      "sk": "Učiteľ vysvetľuje tému kreveta.",
+      "czph": "khrú athi báj rúang kung"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ปู",
+      "cz": "V této lekci je slovo krab.",
+      "sk": "V tejto lekcii je slovo krab.",
+      "czph": "naj bot rýjan ný mí kham vá pú"
+    }
+  ]
+}

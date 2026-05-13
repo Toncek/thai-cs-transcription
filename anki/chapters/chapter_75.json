@@ -1,0 +1,203 @@
+{
+  "chapter_id": 75,
+  "title_cz": "Thajsko – provincie II",
+  "title_sk": "Thajsko – provincie II",
+  "title_th": "Thajsko – provincie II",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "นครนายก",
+      "cz": "Nakhon Nayok",
+      "sk": "Nakhon Nayok",
+      "czph": "nakhon nájok"
+    },
+    {
+      "th": "นครปฐม",
+      "cz": "Nakhon Pathom",
+      "sk": "Nakhon Pathom",
+      "czph": "nakhon pathom"
+    },
+    {
+      "th": "นครพนม",
+      "cz": "Nakhon Phanom",
+      "sk": "Nakhon Phanom",
+      "czph": "nakhon phanom"
+    },
+    {
+      "th": "นครราชสีมา",
+      "cz": "Nakhon Ratchasima",
+      "sk": "Nakhon Ratchasima",
+      "czph": "nakhon ráčasímá"
+    },
+    {
+      "th": "นครสวรรค",
+      "cz": "Nakhon Sawan",
+      "sk": "Nakhon Sawan",
+      "czph": "nakhon savan"
+    },
+    {
+      "th": "นาน",
+      "cz": "Nan",
+      "sk": "Nan",
+      "czph": "nán"
+    },
+    {
+      "th": "นราธิวาส",
+      "cz": "Narathiwat",
+      "sk": "Narathiwat",
+      "czph": "naráthyvát"
+    },
+    {
+      "th": "หนองบัวลําภู",
+      "cz": "Nong Bualamphu",
+      "sk": "Nong Bualamphu",
+      "czph": "nong bualamphú"
+    },
+    {
+      "th": "หนองคาย",
+      "cz": "Nong Khai",
+      "sk": "Nong Khai",
+      "czph": "nong kháj"
+    },
+    {
+      "th": "นนทบุรี",
+      "cz": "Nonthaburi",
+      "sk": "Nonthaburi",
+      "czph": "nonthaburý"
+    },
+    {
+      "th": "ปทุมธานี",
+      "cz": "Pathum Thani",
+      "sk": "Pathum Thani",
+      "czph": "pathum tháný"
+    },
+    {
+      "th": "ปตั ตานี",
+      "cz": "Pattani",
+      "sk": "Pattani",
+      "czph": "paththáný"
+    },
+    {
+      "th": "พังงา",
+      "cz": "Phang Nga",
+      "sk": "Phang Nga",
+      "czph": "phan ngá"
+    },
+    {
+      "th": "พัทลุง",
+      "cz": "Phattalung",
+      "sk": "Phattalung",
+      "czph": "phatlung"
+    },
+    {
+      "th": "พะเยา",
+      "cz": "Phayao",
+      "sk": "Phayao",
+      "czph": "phajao"
+    },
+    {
+      "th": "เพชรบุรี",
+      "cz": "Phetburi",
+      "sk": "Phetburi",
+      "czph": "phet burý"
+    },
+    {
+      "th": "เพชรบูรณ",
+      "cz": "Phetchabun",
+      "sk": "Phetchabun",
+      "czph": "phetčabún"
+    },
+    {
+      "th": "พิจิตร",
+      "cz": "Phichit",
+      "sk": "Phichit",
+      "czph": "phydžit"
+    },
+    {
+      "th": "แพร",
+      "cz": "Phrae",
+      "sk": "Phrae",
+      "czph": "phrae"
+    },
+    {
+      "th": "ภูเก็ต",
+      "cz": "Phuket",
+      "sk": "Phuket",
+      "czph": "phúket"
+    },
+    {
+      "th": "พิษณุโลก",
+      "cz": "Pitsanulok",
+      "sk": "Pitsanulok",
+      "czph": "phytsanulók"
+    },
+    {
+      "th": "ปราจีนบุรี",
+      "cz": "Prachinburi",
+      "sk": "Prachinburi",
+      "czph": "prádžínn burý"
+    },
+    {
+      "th": "ประจวบคีรีขนั ธ",
+      "cz": "Prachuap Khiri Khan",
+      "sk": "Prachuap Khiri Khan",
+      "czph": "prádžuap khýrý khan"
+    },
+    {
+      "th": "ระนอง",
+      "cz": "Ranong",
+      "sk": "Ranong",
+      "czph": "ranong"
+    },
+    {
+      "th": "ราชบุรี",
+      "cz": "Ratchaburi",
+      "sk": "Ratchaburi",
+      "czph": "ráča burý"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า นครนายก สำคัญ มาก",
+      "cz": "Myslím, že Nakhon Nayok je velmi důležité.",
+      "sk": "Myslím, že Nakhon Nayok je veľmi dôležité.",
+      "czph": "čan khyd vá nakhon nájok sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ นครปฐม ไหม ครับ",
+      "cz": "Máte rád Nakhon Pathom?",
+      "sk": "Máte radi Nakhon Pathom?",
+      "czph": "khun čóp nakhon pathom maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง นครพนม",
+      "cz": "Mluvíme o Nakhon Phanom.",
+      "sk": "Hovoríme o Nakhon Phanom.",
+      "czph": "rao kam lang phút thúng nakhon phanom"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง นครราชสีมา",
+      "cz": "On o Nakhon Ratchasima moc neví.",
+      "sk": "On o Nakhon Ratchasima veľmi nevie.",
+      "czph": "khau maj khój rú rúang nakhon ráčasímá"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า นครสวรรค",
+      "cz": "Dnes se budeme učit slovo Nakhon Sawan.",
+      "sk": "Dnes sa budeme učiť slovo Nakhon Sawan.",
+      "czph": "van ný rao dža rýjan kham vá nakhon savan"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง นาน",
+      "cz": "Učitel vysvětluje téma Nan.",
+      "sk": "Učiteľ vysvetľuje tému Nan.",
+      "czph": "khrú athi báj rúang nán"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า นราธิวาส",
+      "cz": "V této lekci je slovo Narathiwat.",
+      "sk": "V tejto lekcii je slovo Narathiwat.",
+      "czph": "naj bot rýjan ný mí kham vá naráthyvát"
+    }
+  ]
+}

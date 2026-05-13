@@ -1,0 +1,221 @@
+{
+  "chapter_id": 23,
+  "title_cz": "Zelenina II",
+  "title_sk": "Zelenina II",
+  "title_th": "Zelenina II",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "พริกชี้ฟา",
+      "cz": "paprika, feferon",
+      "sk": "paprika, feferon",
+      "czph": "phryk čífá"
+    },
+    {
+      "th": "พริกขี้หน ู",
+      "cz": "paprika chili",
+      "sk": "paprika chili",
+      "czph": "phryk khý nú"
+    },
+    {
+      "th": "มันเทศ",
+      "cz": "batát, sladký brambor",
+      "sk": "batát, sladký zemiak",
+      "czph": "man thét"
+    },
+    {
+      "th": "มันฝรั่ง",
+      "cz": "brambor",
+      "sk": "brambor",
+      "czph": "man farang"
+    },
+    {
+      "th": "เผือกหอม",
+      "cz": "taro",
+      "sk": "taro",
+      "czph": "phúak hóm"
+    },
+    {
+      "th": "รากบัว",
+      "cz": "lotosový kořen",
+      "sk": "lotusový koreň",
+      "czph": "rák bua"
+    },
+    {
+      "th": "กุยช่าย",
+      "cz": "Allium tuberosum",
+      "sk": "Allium tuberosum",
+      "czph": "kujčáj"
+    },
+    {
+      "th": "กระเทียม",
+      "cz": "česnek",
+      "sk": "cesnak",
+      "czph": "krathyjam"
+    },
+    {
+      "th": "ถั่วงอก",
+      "cz": "sojové výhonky",
+      "sk": "sójové výhonky",
+      "czph": "thua ngók"
+    },
+    {
+      "th": "ถั่วฝักยาว",
+      "cz": "fazole dlouhá",
+      "sk": "fazole dlouhá",
+      "czph": "thua fak jáu"
+    },
+    {
+      "th": "ข้าวโพด",
+      "cz": "kukuřice",
+      "sk": "kukurica",
+      "czph": "kháu phót"
+    },
+    {
+      "th": "ถั่วแระ",
+      "cz": "sojové boby zelené",
+      "sk": "zelené sójové bôby",
+      "czph": "thua ré"
+    },
+    {
+      "th": "ถั่วลันเตา",
+      "cz": "hrách (lusky)",
+      "sk": "hrach (strukoviny)",
+      "czph": "thua lantau"
+    },
+    {
+      "th": "ถั่วขียว",
+      "cz": "fazole zelené",
+      "sk": "zelené fazule",
+      "czph": "thua khýjao"
+    },
+    {
+      "th": "ถั่ดํา",
+      "cz": "fazole černé",
+      "sk": "čierne fazule",
+      "czph": "thua dam"
+    },
+    {
+      "th": "ถั่เหลือง",
+      "cz": "sojové boby",
+      "sk": "sojové boby",
+      "czph": "thua lúang"
+    },
+    {
+      "th": "ถั่วลิสง",
+      "cz": "arašíd",
+      "sk": "arašíd",
+      "czph": "thua lisong"
+    },
+    {
+      "th": "มะม่วงหิมพานต์",
+      "cz": "kešu oříšek",
+      "sk": "kešu orech",
+      "czph": "mamuang hymaphán"
+    },
+    {
+      "th": "เกาลัด",
+      "cz": "lístkový oříšek",
+      "sk": "lístkový orech",
+      "czph": "kaulat"
+    },
+    {
+      "th": "งา",
+      "cz": "sezamové semínka",
+      "sk": "sezamové semienka",
+      "czph": "ngá"
+    },
+    {
+      "th": "ขิง",
+      "cz": "zázvor kořen",
+      "sk": "zázvor koreň",
+      "czph": "khyng"
+    },
+    {
+      "th": "โนริ",
+      "cz": "laver (A)",
+      "sk": "laver (A)",
+      "czph": "nóry"
+    },
+    {
+      "th": "วากาเมะ",
+      "cz": "mořské řasy",
+      "sk": "morské riasy",
+      "czph": "vákáme"
+    },
+    {
+      "th": "คอมบุ",
+      "cz": "kelp (A)",
+      "sk": "kelp (A)",
+      "czph": "khombu"
+    },
+    {
+      "th": "เห็ดมัทสึทาเคะ",
+      "cz": "houba stromová",
+      "sk": "stromová huba",
+      "czph": "het mathsútháke"
+    },
+    {
+      "th": "เห็ดสน",
+      "cz": "houba stromová",
+      "sk": "stromová huba",
+      "czph": "het son"
+    },
+    {
+      "th": "โกโบ",
+      "cz": "burdock root (A)",
+      "sk": "burdock koreň (A)",
+      "czph": "kóbó"
+    },
+    {
+      "th": "กระเจี๊ยบ",
+      "cz": "okra (A)",
+      "sk": "okra (A)",
+      "czph": "kradžíjap"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า พริกชี้ฟา สำคัญ มาก",
+      "cz": "Myslím, že paprika, feferon je velmi důležité.",
+      "sk": "Myslím, že paprika, feferon je veľmi dôležité.",
+      "czph": "čan khyd vá phryk čífá sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ พริกขี้หน ู ไหม ครับ",
+      "cz": "Máte rád paprika chili?",
+      "sk": "Máte radi paprika chili?",
+      "czph": "khun čóp phrik khí nú maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง มันเทศ",
+      "cz": "Mluvíme o batát, sladký brambor.",
+      "sk": "Hovoríme o batát, sladký zemiak.",
+      "czph": "rao kam lang phút thúng man thét"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง มันฝรั่ง",
+      "cz": "On o brambor moc neví.",
+      "sk": "On o brambor veľmi nevie.",
+      "czph": "khau maj khój rú rúang man farang"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า เผือกหอม",
+      "cz": "Dnes se budeme učit slovo taro.",
+      "sk": "Dnes sa budeme učiť slovo taro.",
+      "czph": "van ný rao dža rýjan kham vá phúak hóm"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง รากบัว",
+      "cz": "Učitel vysvětluje téma lotosový kořen.",
+      "sk": "Učiteľ vysvetľuje tému lotusový koreň.",
+      "czph": "khrú athi báj rúang rák bua"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า กุยช่าย",
+      "cz": "V této lekci je slovo Allium tuberosum.",
+      "sk": "V tejto lekcii je slovo Allium tuberosum.",
+      "czph": "naj bot rýjan ný mí kham vá kujčáj"
+    }
+  ]
+}

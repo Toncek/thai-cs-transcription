@@ -1,0 +1,209 @@
+{
+  "chapter_id": 27,
+  "title_cz": "Nákupy I",
+  "title_sk": "Nákupy I",
+  "title_th": "Nákupy I",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ซื้อของ",
+      "cz": "nákupy",
+      "sk": "nákupy",
+      "czph": "sú khóng"
+    },
+    {
+      "th": "พนักงานขายของ",
+      "cz": "zaměstnanec obchodu",
+      "sk": "zamestnanec obchodu",
+      "czph": "phanak ngán kháj khóng"
+    },
+    {
+      "th": "แคชเชียร์",
+      "cz": "pokladní",
+      "sk": "pokladní",
+      "czph": "khétčíja"
+    },
+    {
+      "th": "ลูกค้า",
+      "cz": "zákazník",
+      "sk": "zákazník",
+      "czph": "lúk khá"
+    },
+    {
+      "th": "ถุง",
+      "cz": "taška (nákupní)",
+      "sk": "taška (nákupná)",
+      "czph": "thung"
+    },
+    {
+      "th": "ตะกร้า",
+      "cz": "košík (nákupní)",
+      "sk": "košík (nákupný)",
+      "czph": "takrá"
+    },
+    {
+      "th": "รถเข็น",
+      "cz": "vozík (nákupní)",
+      "sk": "vozík (nákupný)",
+      "czph": "rot khen"
+    },
+    {
+      "th": "ขนมปัง",
+      "cz": "chléb",
+      "sk": "chlieb",
+      "czph": "khanom pang"
+    },
+    {
+      "th": "คุ้กกี้",
+      "cz": "pečivo",
+      "sk": "pečivo",
+      "czph": "khuk ký"
+    },
+    {
+      "th": "เค้ก",
+      "cz": "moučník",
+      "sk": "múčník",
+      "czph": "khék"
+    },
+    {
+      "th": "ขนมปังกรอบ",
+      "cz": "sušenky",
+      "sk": "sušienky",
+      "czph": "khanom pang króp"
+    },
+    {
+      "th": "แฮม",
+      "cz": "šunka",
+      "sk": "šunka",
+      "czph": "hém"
+    },
+    {
+      "th": "เบคอน",
+      "cz": "slanina",
+      "sk": "slanina",
+      "czph": "békhón"
+    },
+    {
+      "th": "ไส้กรอก",
+      "cz": "klobása",
+      "sk": "klobása",
+      "czph": "sajkrók"
+    },
+    {
+      "th": "แยม",
+      "cz": "marmeláda",
+      "sk": "marmeláda",
+      "czph": "jém"
+    },
+    {
+      "th": "เนย",
+      "cz": "máslo",
+      "sk": "maslo",
+      "czph": "néj"
+    },
+    {
+      "th": "เนยแข็ง",
+      "cz": "sýr",
+      "sk": "syr",
+      "czph": "néj khéng"
+    },
+    {
+      "th": "นํ้าผลไม้",
+      "cz": "džus",
+      "sk": "džús",
+      "czph": "nám phonlamáj"
+    },
+    {
+      "th": "นม",
+      "cz": "mléko",
+      "sk": "mlieko",
+      "czph": "nom"
+    },
+    {
+      "th": "ไอศกรีม",
+      "cz": "zmrzlina",
+      "sk": "zmrzlina",
+      "czph": "ajskrým"
+    },
+    {
+      "th": "โยเกิร์ต",
+      "cz": "jogurt",
+      "sk": "jogurt",
+      "czph": "jókét"
+    },
+    {
+      "th": "เต้าหู้",
+      "cz": "bean curd (?)",
+      "sk": "bean curd (?)",
+      "czph": "táu hú"
+    },
+    {
+      "th": "ผัก",
+      "cz": "zelenina",
+      "sk": "zelenina",
+      "czph": "phak"
+    },
+    {
+      "th": "ผลไม้",
+      "cz": "ovoce",
+      "sk": "ovocie",
+      "czph": "phonlamáj"
+    },
+    {
+      "th": "อาหารแช่แข็ง",
+      "cz": "mražené potraviny",
+      "sk": "mrazené potraviny",
+      "czph": "áhán čí kheng"
+    },
+    {
+      "th": "เนึ้อ",
+      "cz": "maso",
+      "sk": "mäso",
+      "czph": "núa"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า ซื้อของ สำคัญ มาก",
+      "cz": "Myslím, že nákupy je velmi důležité.",
+      "sk": "Myslím, že nákupy je veľmi dôležité.",
+      "czph": "čan khyd vá sú khóng sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ พนักงานขายของ ไหม ครับ",
+      "cz": "Máte rád zaměstnanec obchodu?",
+      "sk": "Máte radi zamestnanec obchodu?",
+      "czph": "khun čóp phanak ngán kháj khóng maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง แคชเชียร์",
+      "cz": "Mluvíme o pokladní.",
+      "sk": "Hovoríme o pokladní.",
+      "czph": "rao kam lang phút thúng khétčíja"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ลูกค้า",
+      "cz": "On o zákazník moc neví.",
+      "sk": "On o zákazník veľmi nevie.",
+      "czph": "khau maj khój rú rúang lúk khá"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ถุง",
+      "cz": "Dnes se budeme učit slovo taška (nákupní).",
+      "sk": "Dnes sa budeme učiť slovo taška (nákupná).",
+      "czph": "van ný rao dža rýjan kham vá thung"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง ตะกร้า",
+      "cz": "Učitel vysvětluje téma košík (nákupní).",
+      "sk": "Učiteľ vysvetľuje tému košík (nákupný).",
+      "czph": "khrú athi báj rúang takrá"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า รถเข็น",
+      "cz": "V této lekci je slovo vozík (nákupní).",
+      "sk": "V tejto lekcii je slovo vozík (nákupný).",
+      "czph": "naj bot rýjan ný mí kham vá rot khen"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "chapter_id": 67,
+  "title_cz": "Koníčky",
+  "title_sk": "Koníčky",
+  "title_th": "Koníčky",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "งานอดิเรก",
+      "cz": "hobby, koníčky",
+      "sk": "hobby, koníčky",
+      "czph": "ngán adýrek"
+    },
+    {
+      "th": "สะสมแสตมป",
+      "cz": "sbírat známky (pošt.)",
+      "sk": "zbierať známky (pošt.)",
+      "czph": "sasom satém"
+    },
+    {
+      "th": "อ่านหนังสือ",
+      "cz": "číst knihu",
+      "sk": "číst knihu",
+      "czph": "án nangsú"
+    },
+    {
+      "th": "ฟังดนตรี",
+      "cz": "poslouchat hudbu",
+      "sk": "počúvať hudbu",
+      "czph": "fang dontrý"
+    },
+    {
+      "th": "ดูภาพยนตร์",
+      "cz": "sledovat film (dívat se)",
+      "sk": "sledovať film (pozerať sa)",
+      "czph": "dú pháphajon"
+    },
+    {
+      "th": "ทําอาหาร",
+      "cz": "vařit",
+      "sk": "variť",
+      "czph": "tham áhán"
+    },
+    {
+      "th": "เขียนพู่กันจีน",
+      "cz": "psát (kaligraficky)",
+      "sk": "písať (kaligraficky)",
+      "czph": "khýjan phúkan džín"
+    },
+    {
+      "th": "จัดดอกไม้",
+      "cz": "aranžovat květiny",
+      "sk": "aranžovať kvety",
+      "czph": "džat dókmáj"
+    },
+    {
+      "th": "กีฬาทางนํ้า",
+      "cz": "vodní sporty (dělat)",
+      "sk": "vodní sporty (dělat)",
+      "czph": "kýlá tháng nám"
+    },
+    {
+      "th": "หมากล้อม",
+      "cz": "hrát go",
+      "sk": "hrať go",
+      "czph": "mák lóm"
+    },
+    {
+      "th": "หมากรุก",
+      "cz": "hrát šachy",
+      "sk": "hrať šachy",
+      "czph": "mák ruk"
+    },
+    {
+      "th": "หมากฮอส",
+      "cz": "hrát dámu",
+      "sk": "hrať dámy",
+      "czph": "mák hót"
+    },
+    {
+      "th": "ดํานํ้า",
+      "cz": "potápět se",
+      "sk": "potápať sa",
+      "czph": "dam nám"
+    },
+    {
+      "th": "กระดานโต้คลื่น",
+      "cz": "surfovat",
+      "sk": "surfovať",
+      "czph": "kradán tó khlún"
+    },
+    {
+      "th": "สะสมเหรียญ",
+      "cz": "sbírat mince",
+      "sk": "sbírat mince",
+      "czph": "sasom rýjan"
+    },
+    {
+      "th": "ดูโทรทัศน์",
+      "cz": "sledovat TV (dívat se)",
+      "sk": "sledovať TV (pozerať sa)",
+      "czph": "dú thórathat"
+    },
+    {
+      "th": "ตกปลา",
+      "cz": "rybařit",
+      "sk": "rybárčiť",
+      "czph": "tok plá"
+    },
+    {
+      "th": "ปลูกต้นไม้",
+      "cz": "zahradničit",
+      "sk": "záhradkárčiť",
+      "czph": "plúk tonmáj"
+    },
+    {
+      "th": "เลี้ยงสัตว์",
+      "cz": "chovat zvířata",
+      "sk": "chovať zvieratá",
+      "czph": "líjang sat"
+    },
+    {
+      "th": "ท่องเที่ยว",
+      "cz": "cestovat",
+      "sk": "cestovať",
+      "czph": "thóng thýjau"
+    },
+    {
+      "th": "ถ่ายรูป",
+      "cz": "fotografovat",
+      "sk": "fotografovat",
+      "czph": "tháj rúp"
+    },
+    {
+      "th": "สะสมของเก่า",
+      "cz": "sbírat starožitnosti",
+      "sk": "zbierať starožitnosti",
+      "czph": "sasom khong kau"
+    },
+    {
+      "th": "วาดรูป",
+      "cz": "kreslit",
+      "sk": "kresliť",
+      "czph": "vát rúp"
+    },
+    {
+      "th": "ขี่จักรยาน",
+      "cz": "jezdit na kole",
+      "sk": "jazdiť na bicykli",
+      "czph": "khý džakraján"
+    },
+    {
+      "th": "ขับรถ",
+      "cz": "řídit auto (jezdit)",
+      "sk": "riadiť auto (jazdiť)",
+      "czph": "khap rot"
+    },
+    {
+      "th": "กีฬา",
+      "cz": "sport",
+      "sk": "šport",
+      "czph": "kýlá"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า งานอดิเรก สำคัญ มาก",
+      "cz": "Myslím, že hobby, koníčky je velmi důležité.",
+      "sk": "Myslím, že hobby, koníčky je veľmi dôležité.",
+      "czph": "čan khyd vá ngán adýrek sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ สะสมแสตมป ไหม ครับ",
+      "cz": "Máte rád sbírat známky (pošt.)?",
+      "sk": "Máte radi zbierať známky (pošt.)?",
+      "czph": "khun čóp sasom satém maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง อ่านหนังสือ",
+      "cz": "Mluvíme o číst knihu.",
+      "sk": "Hovoríme o číst knihu.",
+      "czph": "rao kam lang phút thúng án nangsú"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ฟังดนตรี",
+      "cz": "On o poslouchat hudbu moc neví.",
+      "sk": "On o počúvať hudbu veľmi nevie.",
+      "czph": "khau maj khój rú rúang fang dontrý"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ดูภาพยนตร์",
+      "cz": "Dnes se budeme učit slovo sledovat film (dívat se).",
+      "sk": "Dnes sa budeme učiť slovo sledovať film (pozerať sa).",
+      "czph": "van ný rao dža rýjan kham vá dú pháphajon"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง ทําอาหาร",
+      "cz": "Učitel vysvětluje téma vařit.",
+      "sk": "Učiteľ vysvetľuje tému variť.",
+      "czph": "khrú athi báj rúang tham áhán"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า เขียนพู่กันจีน",
+      "cz": "V této lekci je slovo psát (kaligraficky).",
+      "sk": "V tejto lekcii je slovo písať (kaligraficky).",
+      "czph": "naj bot rýjan ný mí kham vá khýjan phúkan džín"
+    }
+  ]
+}

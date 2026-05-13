@@ -1,0 +1,190 @@
+{
+  "chapter_id": 30,
+  "title_cz": "PRAX 3 – V obchode a reštaurácii",
+  "title_sk": "PRAX 3 – V obchode a reštaurácii",
+  "title_th": "PRAX 3 – V obchode a reštaurácii",
+  "level": "začátečník",
+  "words": [],
+  "sentences": [
+    {
+      "th": "เจ็บ ตรง นี้ ครับ",
+      "cz": "Tady to bolí.",
+      "sk": "Tu to bolí.",
+      "czph": "džep trong ný khrap"
+    },
+    {
+      "th": "ห้องน้ำ อยู่ ที่ไหน ครับ",
+      "cz": "Kde je toaleta?",
+      "sk": "Kde je toaleta?",
+      "czph": "hóng nam jú thí naj khrap"
+    },
+    {
+      "th": "ไม่ เป็น ไร ค่ะ",
+      "cz": "To nic, v pořádku.",
+      "sk": "To nič, v poriadku.",
+      "czph": "maj pen raj kha"
+    },
+    {
+      "th": "ราคา เท่าไหร่ คะ",
+      "cz": "Kolik to stojí?",
+      "sk": "Koľko to stojí?",
+      "czph": "rá khá thao raj kha"
+    },
+    {
+      "th": "วันนี้ เป็น วัน จันทร์",
+      "cz": "Dnes je pondělí.",
+      "sk": "Dnes je pondelok.",
+      "czph": "van ný pen van džan"
+    },
+    {
+      "th": "ขอโทษ ครับ",
+      "cz": "Promiňte.",
+      "sk": "Prepáčte.",
+      "czph": "khó thót khrap"
+    },
+    {
+      "th": "เจ็บ ตรง นี้ ครับ",
+      "cz": "Tady to bolí.",
+      "sk": "Tu to bolí.",
+      "czph": "džep trong ný khrap"
+    },
+    {
+      "th": "ช่วย ด้วย",
+      "cz": "Pomoc!",
+      "sk": "Pomoc!",
+      "czph": "čuaj dúaj"
+    },
+    {
+      "th": "ฉัน ชอบ สี ฟ้า",
+      "cz": "Mám rád/a modrou barvu.",
+      "sk": "Mám rád/a modrú farbu.",
+      "czph": "čan čóp sí fá"
+    },
+    {
+      "th": "ผม ชื่อ สมชาย ครับ",
+      "cz": "Jmenuji se Somchai.",
+      "sk": "Volám sa Somchai.",
+      "czph": "phom čü som čáj khrap"
+    },
+    {
+      "th": "ฉัน ชอบ ประเทศ ไทย",
+      "cz": "Mám rád/a Thajsko.",
+      "sk": "Mám rád/a Thajsko.",
+      "czph": "čan čóp prathét thaj"
+    },
+    {
+      "th": "สบาย ดี ไหม คะ",
+      "cz": "Jak se máte?",
+      "sk": "Ako sa máte?",
+      "czph": "sabáj dý maj kha"
+    },
+    {
+      "th": "ผม ชื่อ สมชาย ครับ",
+      "cz": "Jmenuji se Somchai.",
+      "sk": "Volám sa Somchai.",
+      "czph": "phom čü som čáj khrap"
+    },
+    {
+      "th": "ห้องน้ำ อยู่ ที่ไหน ครับ",
+      "cz": "Kde je toaleta?",
+      "sk": "Kde je toaleta?",
+      "czph": "hóng nam jú thí naj khrap"
+    },
+    {
+      "th": "ขอโทษ ครับ",
+      "cz": "Promiňte.",
+      "sk": "Prepáčte.",
+      "czph": "khó thót khrap"
+    },
+    {
+      "th": "ลด ราคา ได้ ไหม ครับ",
+      "cz": "Můžete mi dát slevu?",
+      "sk": "Môžete mi dať zľavu?",
+      "czph": "lot rákhá daj maj khrap"
+    },
+    {
+      "th": "อาหาร อร่อย มาก",
+      "cz": "Jídlo je velmi chutné.",
+      "sk": "Jedlo je veľmi chutné.",
+      "czph": "á hán arój mák"
+    },
+    {
+      "th": "รถไฟ ออก กี่ โมง",
+      "cz": "V kolik hodin odjíždí vlak?",
+      "sk": "O koľkej odchádza vlak?",
+      "czph": "rot faj aok kí móng"
+    },
+    {
+      "th": "เขา อายุ ยี่สิบ ปี",
+      "cz": "Je mu dvacet let.",
+      "sk": "Má dvadsať rokov.",
+      "czph": "khau á ju jí sip pí"
+    },
+    {
+      "th": "ขอ ให้ เดินทาง ปลอดภัย นะ",
+      "cz": "Šťastnou cestu.",
+      "sk": "Šťastnú cestu.",
+      "czph": "khó haj dön tháng plót phaj na"
+    },
+    {
+      "th": "ผม ชื่อ สมชาย ครับ",
+      "cz": "Jmenuji se Somchai.",
+      "sk": "Volám sa Somchai.",
+      "czph": "phom čü som čáj khrap"
+    },
+    {
+      "th": "อาหาร อร่อย มาก",
+      "cz": "Jídlo je velmi chutné.",
+      "sk": "Jedlo je veľmi chutné.",
+      "czph": "á hán arój mák"
+    },
+    {
+      "th": "อาหาร อร่อย มาก",
+      "cz": "Jídlo je velmi chutné.",
+      "sk": "Jedlo je veľmi chutné.",
+      "czph": "á hán arój mák"
+    },
+    {
+      "th": "รถไฟ ออก กี่ โมง",
+      "cz": "V kolik hodin odjíždí vlak?",
+      "sk": "O koľkej odchádza vlak?",
+      "czph": "rot faj aok kí móng"
+    },
+    {
+      "th": "ไป เที่ยว กัน เถอะ",
+      "cz": "Pojďme na výlet.",
+      "sk": "Poďme na výlet.",
+      "czph": "paj thiau kan théóa"
+    },
+    {
+      "th": "พูด ภาษาอังกฤษ ได้ ไหม คะ",
+      "cz": "Mluvíte anglicky?",
+      "sk": "Hovoríte po anglicky?",
+      "czph": "phút phá sá ang karidt daj maj kha"
+    },
+    {
+      "th": "ขอโทษ ครับ",
+      "cz": "Promiňte.",
+      "sk": "Prepáčte.",
+      "czph": "khó thót khrap"
+    },
+    {
+      "th": "เขา อายุ ยี่สิบ ปี",
+      "cz": "Je mu dvacet let.",
+      "sk": "Má dvadsať rokov.",
+      "czph": "khau á ju jí sip pí"
+    },
+    {
+      "th": "พบ กัน ใหม่ นะ ครับ",
+      "cz": "Na shledanou.",
+      "sk": "Dovidenia.",
+      "czph": "phop kan maj na khrap"
+    },
+    {
+      "th": "ฉัน มา จาก สาธารณรัฐเช็ก",
+      "cz": "Jsem z České republiky.",
+      "sk": "Som z Českej republiky.",
+      "czph": "čan má džák sá thánna rat ček"
+    }
+  ]
+}

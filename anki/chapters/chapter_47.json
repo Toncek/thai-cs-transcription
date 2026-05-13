@@ -1,0 +1,173 @@
+{
+  "chapter_id": 47,
+  "title_cz": "U lekára",
+  "title_sk": "U lekára",
+  "title_th": "U lekára",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "การรักษาพยาบาล",
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "czph": "kánraksá phajábán"
+    },
+    {
+      "th": "ในห้องตรวจโรค",
+      "cz": "v ordinaci",
+      "sk": "v ordinácii",
+      "czph": "naj hóng truat rók"
+    },
+    {
+      "th": "นางพยาบาล",
+      "cz": "zdravotní sestra",
+      "sk": "zdravotní sestra",
+      "czph": "náng phajábán"
+    },
+    {
+      "th": "ผู้ป็วย / คนไข้",
+      "cz": "pacient, nemocný",
+      "sk": "pacient, chorý",
+      "czph": "phú puaj / khon khaj"
+    },
+    {
+      "th": "หมอ / นายแพทย์",
+      "cz": "doktor, lékař",
+      "sk": "doktor, lekár",
+      "czph": "mó / náj phét"
+    },
+    {
+      "th": "การเย็บแผล",
+      "cz": "sešít ránu",
+      "sk": "zašitou ranu",
+      "czph": "kán jep phlé"
+    },
+    {
+      "th": "บาดแผล",
+      "cz": "rána, zranění",
+      "sk": "rana, zranenie",
+      "czph": "bát phlé"
+    },
+    {
+      "th": "แอลกอฮอล์",
+      "cz": "alkohol",
+      "sk": "alkohol",
+      "czph": "élkóhó"
+    },
+    {
+      "th": "เข็มฉีดยา",
+      "cz": "injekční stříkačka",
+      "sk": "injekční stříkačka",
+      "czph": "khem čít já"
+    },
+    {
+      "th": "มีดผ่าตัด",
+      "cz": "skalpel",
+      "sk": "skalpel",
+      "czph": "mít phátat"
+    },
+    {
+      "th": "ผ้าพันแผล",
+      "cz": "obvaz",
+      "sk": "obväz",
+      "czph": "phá phan phlé"
+    },
+    {
+      "th": "แผ่นผ้าก็อต",
+      "cz": "gáza",
+      "sk": "gáza",
+      "czph": "phén phákót"
+    },
+    {
+      "th": "พลาสเตอร์ปูดแผล",
+      "cz": "leukoplast, náplast",
+      "sk": "leukoplast, náplasť",
+      "czph": "phlásté pit phlé"
+    },
+    {
+      "th": "ก้อนสําลี",
+      "cz": "vata (mul)",
+      "sk": "vata (mul)",
+      "czph": "kón samlí"
+    },
+    {
+      "th": "เทป",
+      "cz": "náplast, leukoplast",
+      "sk": "náplast, leukoplast",
+      "czph": "thép"
+    },
+    {
+      "th": "หมอฟัน / ทันตแพทย์",
+      "cz": "zubař",
+      "sk": "zubár",
+      "czph": "mó fan / thantaphét"
+    },
+    {
+      "th": "ผู้ช่วยหมอฟัน",
+      "cz": "zubní laborant",
+      "sk": "zubný laborant",
+      "czph": "phú čúaj mó fan"
+    },
+    {
+      "th": "เก้าอี้ทําฟัน",
+      "cz": "zubařské křeslo",
+      "sk": "zubárske kreslo",
+      "czph": "kau í tham fan"
+    },
+    {
+      "th": "เครื่องเจาะกรอฟัน",
+      "cz": "zubní vrtačka",
+      "sk": "zubná vrtačka",
+      "czph": "khrúang džo kró fan"
+    },
+    {
+      "th": "อ่างบ้วนปาก",
+      "cz": "miska na výplach (med.)",
+      "sk": "miska na výplach (med.)",
+      "czph": "áng buan pák"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า การรักษาพยาบาล สำคัญ มาก",
+      "cz": "Myslím, že zdravotní péče je velmi důležité.",
+      "sk": "Myslím, že zdravotná starostlivosť je veľmi dôležité.",
+      "czph": "čan khyd vá kánraksá phajábán sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ ในห้องตรวจโรค ไหม ครับ",
+      "cz": "Máte rád v ordinaci?",
+      "sk": "Máte radi v ordinácii?",
+      "czph": "khun čóp naj hóng truat rók maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง นางพยาบาล",
+      "cz": "Mluvíme o zdravotní sestra.",
+      "sk": "Hovoríme o zdravotní sestra.",
+      "czph": "rao kam lang phút thúng náng phajábán"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ผู้ป็วย / คนไข้",
+      "cz": "On o pacient, nemocný moc neví.",
+      "sk": "On o pacient, chorý veľmi nevie.",
+      "czph": "khau maj khój rú rúang phú puaj / khon khaj"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า หมอ / นายแพทย์",
+      "cz": "Dnes se budeme učit slovo doktor, lékař.",
+      "sk": "Dnes sa budeme učiť slovo doktor, lekár.",
+      "czph": "van ný rao dža rýjan kham vá mó / náj phét"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง การเย็บแผล",
+      "cz": "Učitel vysvětluje téma sešít ránu.",
+      "sk": "Učiteľ vysvetľuje tému zašitou ranu.",
+      "czph": "khrú athi báj rúang kán jep phlé"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า บาดแผล",
+      "cz": "V této lekci je slovo rána, zranění.",
+      "sk": "V tejto lekcii je slovo rana, zranenie.",
+      "czph": "naj bot rýjan ný mí kham vá bát phlé"
+    }
+  ]
+}

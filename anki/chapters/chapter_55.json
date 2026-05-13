@@ -1,0 +1,281 @@
+{
+  "chapter_id": 55,
+  "title_cz": "Pošta",
+  "title_sk": "Pošta",
+  "title_th": "Pošta",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ที่ไปรษณีย์",
+      "cz": "poštovní úřad",
+      "sk": "poštová úrad",
+      "czph": "thý prajsaný"
+    },
+    {
+      "th": "ไปรษณีย ์",
+      "cz": "pošta",
+      "sk": "pošta",
+      "czph": "prajsaný"
+    },
+    {
+      "th": "เจ้าหน้าที่/ไปรษณีย์/",
+      "cz": "úředník (poštovní)",
+      "sk": "úředník (poštovní)",
+      "czph": "džaunáthý (prajsaný)"
+    },
+    {
+      "th": "ตู้ไปรษณีย ์",
+      "cz": "poštovní schránka",
+      "sk": "poštová schránka",
+      "czph": "tú prajsaný"
+    },
+    {
+      "th": "บุรุษไปรษณยี ์",
+      "cz": "pošťák",
+      "sk": "pošťák",
+      "czph": "burut prajsaný"
+    },
+    {
+      "th": "จดหมาย",
+      "cz": "dopis",
+      "sk": "list",
+      "czph": "džotmáj"
+    },
+    {
+      "th": "จดหมายอากาศ",
+      "cz": "dopis (letecká pošta)",
+      "sk": "list (letecká pošta)",
+      "czph": "džotmáj ákát"
+    },
+    {
+      "th": "ซอง",
+      "cz": "obálka (dopisní)",
+      "sk": "obalka (listná)",
+      "czph": "sóng"
+    },
+    {
+      "th": "ไปรษณียบัตร",
+      "cz": "pohlednice",
+      "sk": "pohlednice",
+      "czph": "prajsaný jabat"
+    },
+    {
+      "th": "กระดาษเขียนจดหมาย",
+      "cz": "papír (dopisní)",
+      "sk": "papier (listný)",
+      "czph": "kradát khýjan džotmáj"
+    },
+    {
+      "th": "แสตมป",
+      "cz": "známka (poštovní)",
+      "sk": "známka (poštová)",
+      "czph": "satém"
+    },
+    {
+      "th": "ชื่อผู้รับ",
+      "cz": "adresát (jméno příjemce)",
+      "sk": "adresát (meno príjemcu)",
+      "czph": "čú phúrap"
+    },
+    {
+      "th": "ที่อยู่",
+      "cz": "adresa",
+      "sk": "adresa",
+      "czph": "thý jú"
+    },
+    {
+      "th": "ผู้ส่ง",
+      "cz": "odesílatel",
+      "sk": "odosielateľ",
+      "czph": "phú song"
+    },
+    {
+      "th": "รหัศไปรษณยี ์",
+      "cz": "PSČ (pošt.směr.číslo)",
+      "sk": "PSČ (pošt.směr.číslo)",
+      "czph": "rahat prajsaný"
+    },
+    {
+      "th": "พัสดุไปรษณยี ์",
+      "cz": "balík",
+      "sk": "balík",
+      "czph": "phatsadu prajsaný"
+    },
+    {
+      "th": "กล่องกระดาษ",
+      "cz": "krabice (papírová)",
+      "sk": "krabica (papierová)",
+      "czph": "klóng kradát"
+    },
+    {
+      "th": "เทปกาว",
+      "cz": "lepící páska",
+      "sk": "lepiaca páska",
+      "czph": "thépkáu"
+    },
+    {
+      "th": "เชือก",
+      "cz": "provázek",
+      "sk": "šnúra",
+      "czph": "čúak"
+    },
+    {
+      "th": "ทางอากาศ",
+      "cz": "letecká pošta",
+      "sk": "letecká pošta",
+      "czph": "tháng ákát"
+    },
+    {
+      "th": "ทางเรือ",
+      "cz": "námořní pošta",
+      "sk": "námořní pošta",
+      "czph": "tháng rúa"
+    },
+    {
+      "th": "ด่วน",
+      "cz": "expres",
+      "sk": "expres",
+      "czph": "duan"
+    },
+    {
+      "th": "ลงทะเบียน",
+      "cz": "doporučeně",
+      "sk": "odporúčane",
+      "czph": "long thabijan"
+    },
+    {
+      "th": "โทรเลข",
+      "cz": "telegram",
+      "sk": "telegram",
+      "czph": "thóra lék"
+    },
+    {
+      "th": "ของแตก",
+      "cz": "křehké zboží",
+      "sk": "krehký tovar",
+      "czph": "khóng ték"
+    },
+    {
+      "th": "สิ่งตีพิมพ ์",
+      "cz": "tiskopis",
+      "sk": "tlačová podoba",
+      "czph": "sintý phym"
+    },
+    {
+      "th": "โทรศัพท์",
+      "cz": "telefon",
+      "sk": "telefón",
+      "czph": "thórasap"
+    },
+    {
+      "th": "โทรศัพท์ทางไกลในประเทศ",
+      "cz": "telefon pro vnitrostátní hovor",
+      "sk": "telefon pro vnitrostátní hovor",
+      "czph": "thórasapthángklajnajprathét"
+    },
+    {
+      "th": "โทรศัพท์ทางไกลต่างประเทศ",
+      "cz": "telefon pro mezinárod hovory",
+      "sk": "telefon pro mezinárod hovory",
+      "czph": "thórasapthángklajtángprathét"
+    },
+    {
+      "th": "โทรศัพท์สาธารณะ",
+      "cz": "telefon (veřejný)",
+      "sk": "telefón (verejný)",
+      "czph": "thórasap sáthárana"
+    },
+    {
+      "th": "โทรศัพท์มือถือ",
+      "cz": "telefon (mobilní)",
+      "sk": "telefón (mobilný)",
+      "czph": "thórasap mú thú"
+    },
+    {
+      "th": "สมุดโทรศัพท์",
+      "cz": "telefonní seznam",
+      "sk": "telefonní seznam",
+      "czph": "samut thórasap"
+    },
+    {
+      "th": "โทรศัพท์หน้าเหลือง",
+      "cz": "Žluté stránky (tel.)",
+      "sk": "Žlté stránky (tel.)",
+      "czph": "thórasap ná lúang"
+    },
+    {
+      "th": "หูโทรศัพท์",
+      "cz": "sluchátko (telefonní)",
+      "sk": "slúchadlo (telefonické)",
+      "czph": "hú thórasap"
+    },
+    {
+      "th": "เครื่องโทรศัพท์",
+      "cz": "telefonní přístroj",
+      "sk": "telefonický prístroj",
+      "czph": "khrúang thórasap"
+    },
+    {
+      "th": "ตู้โทรศัพท์",
+      "cz": "telefonní budka",
+      "sk": "telefonná budka",
+      "czph": "tú thórasap"
+    },
+    {
+      "th": "สายโทรศัพท์",
+      "cz": "telefonní šňůra",
+      "sk": "telefonná šnúra",
+      "czph": "sáj thórasap"
+    },
+    {
+      "th": "บัตโทรศัพท์",
+      "cz": "telefonní karta",
+      "sk": "telefonní karta",
+      "czph": "bat thórasap"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า ที่ไปรษณีย์ สำคัญ มาก",
+      "cz": "Myslím, že poštovní úřad je velmi důležité.",
+      "sk": "Myslím, že poštová úrad je veľmi dôležité.",
+      "czph": "čan khyd vá thý prajsaný sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ ไปรษณีย ์ ไหม ครับ",
+      "cz": "Máte rád pošta?",
+      "sk": "Máte radi pošta?",
+      "czph": "khun čóp pajn sanýj  maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง เจ้าหน้าที่/ไปรษณีย์/",
+      "cz": "Mluvíme o úředník (poštovní).",
+      "sk": "Hovoríme o úředník (poštovní).",
+      "czph": "rao kam lang phút thúng džaunáthý (prajsaný)"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ตู้ไปรษณีย ์",
+      "cz": "On o poštovní schránka moc neví.",
+      "sk": "On o poštová schránka veľmi nevie.",
+      "czph": "khau maj khój rú rúang tú pajn sanýj "
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า บุรุษไปรษณยี ์",
+      "cz": "Dnes se budeme učit slovo pošťák.",
+      "sk": "Dnes sa budeme učiť slovo pošťák.",
+      "czph": "van ný rao dža rýjan kham vá bu rut paj rsn jí "
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง จดหมาย",
+      "cz": "Učitel vysvětluje téma dopis.",
+      "sk": "Učiteľ vysvetľuje tému list.",
+      "czph": "khrú athi báj rúang džotmáj"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า จดหมายอากาศ",
+      "cz": "V této lekci je slovo dopis (letecká pošta).",
+      "sk": "V tejto lekcii je slovo list (letecká pošta).",
+      "czph": "naj bot rýjan ný mí kham vá džotmáj ákát"
+    }
+  ]
+}

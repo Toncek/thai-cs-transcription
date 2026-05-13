@@ -1,0 +1,179 @@
+{
+  "chapter_id": 52,
+  "title_cz": "Povolania II",
+  "title_sk": "Povolania II",
+  "title_th": "Povolania II",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ผู้สื่อข่าว",
+      "cz": "novinář",
+      "sk": "novinár",
+      "czph": "phú sú kháu"
+    },
+    {
+      "th": "คนส่งหนังสื่อพิมพ ์",
+      "cz": "doručovatel novin",
+      "sk": "doručovateľ novín",
+      "czph": "khon song nangsú phym"
+    },
+    {
+      "th": "แอรํโฮสเตส",
+      "cz": "letuška",
+      "sk": "letuška",
+      "czph": "éhóstét"
+    },
+    {
+      "th": "นักบิน",
+      "cz": "pilot",
+      "sk": "pilot",
+      "czph": "nak bin"
+    },
+    {
+      "th": "นักธุรกิจ",
+      "cz": "obchodník",
+      "sk": "obchodník",
+      "czph": "nak thurákyt"
+    },
+    {
+      "th": "นักประพันธ์",
+      "cz": "spisovatel",
+      "sk": "spisovateľ",
+      "czph": "nak praphan"
+    },
+    {
+      "th": "ทหาร",
+      "cz": "voják",
+      "sk": "voják",
+      "czph": "thahán"
+    },
+    {
+      "th": "ตํารวจ",
+      "cz": "policista",
+      "sk": "policajt",
+      "czph": "tamruat"
+    },
+    {
+      "th": "ผู้พิพากษา",
+      "cz": "soudce",
+      "sk": "súdca",
+      "czph": "phúphypháksá"
+    },
+    {
+      "th": "ทนาย",
+      "cz": "advokát",
+      "sk": "advokát",
+      "czph": "thanáj"
+    },
+    {
+      "th": "หมอ/ แพทย์",
+      "cz": "doktor, lékař",
+      "sk": "doktor, lekár",
+      "czph": "mó, phét"
+    },
+    {
+      "th": "นางพยาบาล",
+      "cz": "ošetřovatelka, sestra",
+      "sk": "opatrovateľka, sestra",
+      "czph": "náng phajábán"
+    },
+    {
+      "th": "คนขับรถ",
+      "cz": "řidič",
+      "sk": "řidič",
+      "czph": "khon khap rot"
+    },
+    {
+      "th": "หมอฟัน/ ทันตแพทย์",
+      "cz": "zubař, dentista",
+      "sk": "zubár, dentista",
+      "czph": "mó fan, than taphét"
+    },
+    {
+      "th": "เลขานุการ",
+      "cz": "sekretářka",
+      "sk": "sekretárka",
+      "czph": "lékhánukán"
+    },
+    {
+      "th": "ครู",
+      "cz": "učitel",
+      "sk": "učiteľ",
+      "czph": "khrú"
+    },
+    {
+      "th": "นักเรียน",
+      "cz": "žák",
+      "sk": "žiak",
+      "czph": "nak rýjan"
+    },
+    {
+      "th": "นักศึกษา",
+      "cz": "student",
+      "sk": "študent",
+      "czph": "nak suksá"
+    },
+    {
+      "th": "พ่อค้า/ แม่ค้า",
+      "cz": "obchodník (-nice)",
+      "sk": "obchodník (-nice)",
+      "czph": "phó khá, mé khá"
+    },
+    {
+      "th": "ชาวประมง",
+      "cz": "rybář",
+      "sk": "rybár",
+      "czph": "čáu pramong"
+    },
+    {
+      "th": "เกษตรกร",
+      "cz": "farmář",
+      "sk": "farmár",
+      "czph": "kasét takon"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า ผู้สื่อข่าว สำคัญ มาก",
+      "cz": "Myslím, že novinář je velmi důležité.",
+      "sk": "Myslím, že novinár je veľmi dôležité.",
+      "czph": "čan khyd vá phú sú kháu sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ คนส่งหนังสื่อพิมพ ์ ไหม ครับ",
+      "cz": "Máte rád doručovatel novin?",
+      "sk": "Máte radi doručovateľ novín?",
+      "czph": "khun čóp khon song nang sü phim pha  maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง แอรํโฮสเตส",
+      "cz": "Mluvíme o letuška.",
+      "sk": "Hovoríme o letuška.",
+      "czph": "rao kam lang phút thúng éhóstét"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง นักบิน",
+      "cz": "On o pilot moc neví.",
+      "sk": "On o pilot veľmi nevie.",
+      "czph": "khau maj khój rú rúang nak bin"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า นักธุรกิจ",
+      "cz": "Dnes se budeme učit slovo obchodník.",
+      "sk": "Dnes sa budeme učiť slovo obchodník.",
+      "czph": "van ný rao dža rýjan kham vá nak thurákyt"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง นักประพันธ์",
+      "cz": "Učitel vysvětluje téma spisovatel.",
+      "sk": "Učiteľ vysvetľuje tému spisovateľ.",
+      "czph": "khrú athi báj rúang nak praphan"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ทหาร",
+      "cz": "V této lekci je slovo voják.",
+      "sk": "V tejto lekcii je slovo voják.",
+      "czph": "naj bot rýjan ný mí kham vá thahán"
+    }
+  ]
+}

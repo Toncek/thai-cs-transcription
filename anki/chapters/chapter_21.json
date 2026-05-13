@@ -1,0 +1,323 @@
+{
+  "chapter_id": 21,
+  "title_cz": "Ovocie",
+  "title_sk": "Ovocie",
+  "title_th": "Ovocie",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ผลไม้",
+      "cz": "ovoce",
+      "sk": "ovocie",
+      "czph": "phonlamáj"
+    },
+    {
+      "th": "แอปเปู๊ล",
+      "cz": "jablko",
+      "sk": "jablko",
+      "czph": "éppen"
+    },
+    {
+      "th": "แตงโม",
+      "cz": "meloun",
+      "sk": "meloun",
+      "czph": "téngmó"
+    },
+    {
+      "th": "สาลื่",
+      "cz": "hruška",
+      "sk": "hruška",
+      "czph": "sálí"
+    },
+    {
+      "th": "ส้ม",
+      "cz": "pomeranč",
+      "sk": "pomaranč",
+      "czph": "som"
+    },
+    {
+      "th": "ลูกท้อ",
+      "cz": "broskev",
+      "sk": "broskyňa",
+      "czph": "lúkthó"
+    },
+    {
+      "th": "เมล็ด",
+      "cz": "pecka ovoce",
+      "sk": "jadrovina ovocia",
+      "czph": "malet"
+    },
+    {
+      "th": "องุ่น",
+      "cz": "víno (hroznové)",
+      "sk": "víno (hroznové)",
+      "czph": "angun"
+    },
+    {
+      "th": "กล้วยหอม",
+      "cz": "banán",
+      "sk": "banán",
+      "czph": "kluaj hóm"
+    },
+    {
+      "th": "สับปะรด",
+      "cz": "ananas",
+      "sk": "ananas",
+      "czph": "sapparot"
+    },
+    {
+      "th": "ลูกบ๊วย",
+      "cz": "švestka",
+      "sk": "slivka",
+      "czph": "lúk buaj"
+    },
+    {
+      "th": "มะเดื่อ",
+      "cz": "fík",
+      "sk": "fig",
+      "czph": "madúa"
+    },
+    {
+      "th": "ทับทิม",
+      "cz": "granátové jablko",
+      "sk": "granátové jablko",
+      "czph": "thapthym"
+    },
+    {
+      "th": "แอบปริคอต",
+      "cz": "meruňka",
+      "sk": "marhuľa",
+      "czph": "épprykhot"
+    },
+    {
+      "th": "พลับ",
+      "cz": "persimmon",
+      "sk": "persimmon",
+      "czph": "phlap"
+    },
+    {
+      "th": "แคนตาลูบ",
+      "cz": "meloun (žlutý)",
+      "sk": "melón (žltý)",
+      "czph": "khéntálúp"
+    },
+    {
+      "th": "เลมอน",
+      "cz": "citrón",
+      "sk": "citrón",
+      "czph": "lémon"
+    },
+    {
+      "th": "มะนาว",
+      "cz": "limeta (citrus)",
+      "sk": "limetka (citrus)",
+      "czph": "manáo"
+    },
+    {
+      "th": "เชอรี่",
+      "cz": "třešeň",
+      "sk": "čerešňa",
+      "czph": "čérý"
+    },
+    {
+      "th": "สตรอเบอรี่",
+      "cz": "jahoda",
+      "sk": "jahoda",
+      "czph": "satróbérý"
+    },
+    {
+      "th": "มะพร้าว",
+      "cz": "kokosový ořech",
+      "sk": "kokosový ořech",
+      "czph": "maphráu"
+    },
+    {
+      "th": "เกรฟฟรุต",
+      "cz": "grapefruit",
+      "sk": "grapefruit",
+      "czph": "krépfrut"
+    },
+    {
+      "th": "ส้มโอ",
+      "cz": "pomelo",
+      "sk": "pomelo",
+      "czph": "som ó"
+    },
+    {
+      "th": "อะโวคาโด",
+      "cz": "avokádo",
+      "sk": "avokádo",
+      "czph": "avókhádó"
+    },
+    {
+      "th": "มะละกอ",
+      "cz": "papája",
+      "sk": "papája",
+      "czph": "malakó"
+    },
+    {
+      "th": "ทุเรียน",
+      "cz": "durian",
+      "sk": "durian",
+      "czph": "thuryjan"
+    },
+    {
+      "th": "มังคุด",
+      "cz": "mangosten",
+      "sk": "mangosten",
+      "czph": "mangkhut"
+    },
+    {
+      "th": "เงาะ",
+      "cz": "rambutan",
+      "sk": "rambutan",
+      "czph": "ngo"
+    },
+    {
+      "th": "ลําไย",
+      "cz": "longan",
+      "sk": "longan",
+      "czph": "lamjaj"
+    },
+    {
+      "th": "ลางสาด",
+      "cz": "lansat",
+      "sk": "lansat",
+      "czph": "lángsát"
+    },
+    {
+      "th": "ลิ้นจี่",
+      "cz": "linčí",
+      "sk": "linčí",
+      "czph": "lindží"
+    },
+    {
+      "th": "ละมุด",
+      "cz": "sapodilla",
+      "sk": "sapodilla",
+      "czph": "lamut"
+    },
+    {
+      "th": "น้อยหน่า",
+      "cz": "custard apple",
+      "sk": "custard apple",
+      "czph": "nójná"
+    },
+    {
+      "th": "ชมพู่",
+      "cz": "rose apple",
+      "sk": "rose apple",
+      "czph": "čompú"
+    },
+    {
+      "th": "ขนุน",
+      "cz": "jack fruit",
+      "sk": "jack fruit",
+      "czph": "khanun"
+    },
+    {
+      "th": "ลูกบัว",
+      "cz": "lotosové semeno",
+      "sk": "lotusové semeno",
+      "czph": "lúk bua"
+    },
+    {
+      "th": "มะม่วง",
+      "cz": "mango",
+      "sk": "mango",
+      "czph": "mamuang"
+    },
+    {
+      "th": "ลูกตาล",
+      "cz": "palmyra",
+      "sk": "palmyra",
+      "czph": "lúk tán"
+    },
+    {
+      "th": "สาเก",
+      "cz": "chlebovník",
+      "sk": "chlebovník",
+      "czph": "sáké"
+    },
+    {
+      "th": "มะยม",
+      "cz": "star gooseberry",
+      "sk": "star gooseberry",
+      "czph": "majom"
+    },
+    {
+      "th": "เสาวรส",
+      "cz": "passion fruit",
+      "sk": "passion fruit",
+      "czph": "sauvarot"
+    },
+    {
+      "th": "กีวี",
+      "cz": "kiwi",
+      "sk": "kiwi",
+      "czph": "kýví"
+    },
+    {
+      "th": "ก้าน",
+      "cz": "stopka",
+      "sk": "stopka",
+      "czph": "kán"
+    },
+    {
+      "th": "เมล็ด",
+      "cz": "semeno (ovoce)",
+      "sk": "semeno (ovocie)",
+      "czph": "malet"
+    },
+    {
+      "th": "เปลือก",
+      "cz": "kůra (ovoce)",
+      "sk": "kůra (ovoce)",
+      "czph": "plúak"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า ผลไม้ สำคัญ มาก",
+      "cz": "Myslím, že ovoce je velmi důležité.",
+      "sk": "Myslím, že ovocie je veľmi dôležité.",
+      "czph": "čan khyd vá phonlamáj sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ แอปเปู๊ล ไหม ครับ",
+      "cz": "Máte rád jablko?",
+      "sk": "Máte radi jablko?",
+      "czph": "khun čóp éppen maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง แตงโม",
+      "cz": "Mluvíme o meloun.",
+      "sk": "Hovoríme o meloun.",
+      "czph": "rao kam lang phút thúng téngmó"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง สาลื่",
+      "cz": "On o hruška moc neví.",
+      "sk": "On o hruška veľmi nevie.",
+      "czph": "khau maj khój rú rúang sálí"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ส้ม",
+      "cz": "Dnes se budeme učit slovo pomeranč.",
+      "sk": "Dnes sa budeme učiť slovo pomaranč.",
+      "czph": "van ný rao dža rýjan kham vá som"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง ลูกท้อ",
+      "cz": "Učitel vysvětluje téma broskev.",
+      "sk": "Učiteľ vysvetľuje tému broskyňa.",
+      "czph": "khrú athi báj rúang lúkthó"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า เมล็ด",
+      "cz": "V této lekci je slovo pecka ovoce.",
+      "sk": "V tejto lekcii je slovo jadrovina ovocia.",
+      "czph": "naj bot rýjan ný mí kham vá malet"
+    }
+  ]
+}

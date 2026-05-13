@@ -1,0 +1,203 @@
+{
+  "chapter_id": 76,
+  "title_cz": "Thajsko – provincie III",
+  "title_sk": "Thajsko – provincie III",
+  "title_th": "Thajsko – provincie III",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ระยอง",
+      "cz": "Rayong",
+      "sk": "Rayong",
+      "czph": "rajong"
+    },
+    {
+      "th": "ร้อยเอ็ด",
+      "cz": "Roi Et",
+      "sk": "Roi Et",
+      "czph": "rój ét"
+    },
+    {
+      "th": "สระแกว",
+      "cz": "Sa Kaew",
+      "sk": "Sa Kaew",
+      "czph": "sa kéo"
+    },
+    {
+      "th": "สกลนคร",
+      "cz": "Sakon Nakhon",
+      "sk": "Sakon Nakhon",
+      "czph": "sakon nakhon"
+    },
+    {
+      "th": "สมุทรปราการ",
+      "cz": "Samut Prakan",
+      "sk": "Samut Prakan",
+      "czph": "samut prákán"
+    },
+    {
+      "th": "สมุทรสาคร",
+      "cz": "Samut Sakhon",
+      "sk": "Samut Sakhon",
+      "czph": "samut sákhon"
+    },
+    {
+      "th": "สมุทรสงคราม",
+      "cz": "Samut Songkhram",
+      "sk": "Samut Songkhram",
+      "czph": "samut songkhrám"
+    },
+    {
+      "th": "สระบุร ี",
+      "cz": "Saraburi",
+      "sk": "Saraburi",
+      "czph": "sara burý"
+    },
+    {
+      "th": "สตูล",
+      "cz": "Satun",
+      "sk": "Satun",
+      "czph": "satún"
+    },
+    {
+      "th": "ศรีษะเกษ",
+      "cz": "Si Saket",
+      "sk": "Si Saket",
+      "czph": "sí saket"
+    },
+    {
+      "th": "สิงห์บุรี",
+      "cz": "Singburi",
+      "sk": "Singburi",
+      "czph": "sing burý"
+    },
+    {
+      "th": "สงขลา",
+      "cz": "Songkhla",
+      "sk": "Songkhla",
+      "czph": "songhlá"
+    },
+    {
+      "th": "สุโขทัย",
+      "cz": "Sukothai",
+      "sk": "Sukothai",
+      "czph": "sukhóthaj"
+    },
+    {
+      "th": "สุพรรณบุร ี",
+      "cz": "Suphanburi",
+      "sk": "Suphanburi",
+      "czph": "suphan burý"
+    },
+    {
+      "th": "สุราษฎรธานี",
+      "cz": "Surat Thani",
+      "sk": "Surat Thani",
+      "czph": "surát thaný"
+    },
+    {
+      "th": "สุรินทร",
+      "cz": "Surin",
+      "sk": "Surin",
+      "czph": "suryn"
+    },
+    {
+      "th": "ตาก",
+      "cz": "Tak",
+      "sk": "Tak",
+      "czph": "ták"
+    },
+    {
+      "th": "ตรัง",
+      "cz": "Trang",
+      "sk": "Trang",
+      "czph": "trang"
+    },
+    {
+      "th": "ตราด",
+      "cz": "Trat",
+      "sk": "Trat",
+      "czph": "trát"
+    },
+    {
+      "th": "อุบลราชธานี",
+      "cz": "Ubon Ratchathani",
+      "sk": "Ubon Ratchathani",
+      "czph": "ubon ráčatháný"
+    },
+    {
+      "th": "อุดรธานี",
+      "cz": "Udon Thani",
+      "sk": "Udon Thani",
+      "czph": "udon tháný"
+    },
+    {
+      "th": "อตุ รดิตถ",
+      "cz": "Utaradit",
+      "sk": "Utaradit",
+      "czph": "utaradyt"
+    },
+    {
+      "th": "อุทัยธานี",
+      "cz": "Uthai Thani",
+      "sk": "Uthai Thani",
+      "czph": "uthaj tháný"
+    },
+    {
+      "th": "ยะลา",
+      "cz": "Yala",
+      "sk": "Yala",
+      "czph": "jalá"
+    },
+    {
+      "th": "ยโสธร",
+      "cz": "Yasothon",
+      "sk": "Yasothon",
+      "czph": "jasóthon"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า ระยอง สำคัญ มาก",
+      "cz": "Myslím, že Rayong je velmi důležité.",
+      "sk": "Myslím, že Rayong je veľmi dôležité.",
+      "czph": "čan khyd vá rajong sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ ร้อยเอ็ด ไหม ครับ",
+      "cz": "Máte rád Roi Et?",
+      "sk": "Máte radi Roi Et?",
+      "czph": "khun čóp rój ét maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง สระแกว",
+      "cz": "Mluvíme o Sa Kaew.",
+      "sk": "Hovoríme o Sa Kaew.",
+      "czph": "rao kam lang phút thúng sa kéo"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง สกลนคร",
+      "cz": "On o Sakon Nakhon moc neví.",
+      "sk": "On o Sakon Nakhon veľmi nevie.",
+      "czph": "khau maj khój rú rúang sakon nakhon"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า สมุทรปราการ",
+      "cz": "Dnes se budeme učit slovo Samut Prakan.",
+      "sk": "Dnes sa budeme učiť slovo Samut Prakan.",
+      "czph": "van ný rao dža rýjan kham vá samut prákán"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง สมุทรสาคร",
+      "cz": "Učitel vysvětluje téma Samut Sakhon.",
+      "sk": "Učiteľ vysvetľuje tému Samut Sakhon.",
+      "czph": "khrú athi báj rúang samut sákhon"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า สมุทรสงคราม",
+      "cz": "V této lekci je slovo Samut Songkhram.",
+      "sk": "V tejto lekcii je slovo Samut Songkhram.",
+      "czph": "naj bot rýjan ný mí kham vá samut songkhrám"
+    }
+  ]
+}

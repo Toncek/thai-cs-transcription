@@ -1,0 +1,203 @@
+{
+  "chapter_id": 51,
+  "title_cz": "Povolania I",
+  "title_sk": "Povolania I",
+  "title_th": "Povolania I",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "อาชีพ",
+      "cz": "povolání",
+      "sk": "povolanie",
+      "czph": "áčíp"
+    },
+    {
+      "th": "คน",
+      "cz": "člověk, osoba",
+      "sk": "človek, osoba",
+      "czph": "khon"
+    },
+    {
+      "th": "ผู้",
+      "cz": "člověk mající profesi-ve složeninách",
+      "sk": "člověk mající profesi-ve složeninách",
+      "czph": "phú"
+    },
+    {
+      "th": "นัก",
+      "cz": "člověk mající znalost-ve složeninách",
+      "sk": "člověk mající znalost-ve složeninách",
+      "czph": "nak"
+    },
+    {
+      "th": "ชาว",
+      "cz": "člověk mající původ- ve složeninách",
+      "sk": "člověk mající původ- ve složeninách",
+      "czph": "čáu"
+    },
+    {
+      "th": "ช่าง",
+      "cz": "tvůrce, výrobce",
+      "sk": "tvorca, výrobca",
+      "czph": "čáng"
+    },
+    {
+      "th": "ช่างแต่งผม",
+      "cz": "kadeřník",
+      "sk": "kaderník",
+      "czph": "čáng téng phom"
+    },
+    {
+      "th": "ช่างตัดเสึ้อ",
+      "cz": "krejčí, švadlena",
+      "sk": "krejčí, švadlena",
+      "czph": "čáng tat súa"
+    },
+    {
+      "th": "สถาปนิก",
+      "cz": "architekt",
+      "sk": "architekt",
+      "czph": "satháphanyk"
+    },
+    {
+      "th": "วิศวกร",
+      "cz": "inženýr (vedoucí pracovník ne titul)",
+      "sk": "inženýr (vedoucí pracovník ne titul)",
+      "czph": "vitsavakón"
+    },
+    {
+      "th": "ช่างไม้",
+      "cz": "truhlář, tesař",
+      "sk": "tesár, stolár",
+      "czph": "čáng máj"
+    },
+    {
+      "th": "ช่างถ่ายรูป",
+      "cz": "fotograf (profese)",
+      "sk": "fotograf (povolanie)",
+      "czph": "čáng tháj rúp"
+    },
+    {
+      "th": "คมขายเนึ้อ",
+      "cz": "řezník",
+      "sk": "rezník",
+      "czph": "khon kháj núa"
+    },
+    {
+      "th": "คมขายผัก",
+      "cz": "prodavač zeleniny",
+      "sk": "prodavač zeleniny",
+      "czph": "khon kháj phak"
+    },
+    {
+      "th": "คมขายผลไม้",
+      "cz": "prodavač ovoce",
+      "sk": "predavač ovocia",
+      "czph": "khon kháj phonlamáj"
+    },
+    {
+      "th": "คมขายดอกไม้",
+      "cz": "květinář",
+      "sk": "kvetinár",
+      "czph": "khon kháj dok máj"
+    },
+    {
+      "th": "คมขายขนมปัง",
+      "cz": "pekař, prodavač pečiva",
+      "sk": "pekár, predavač pečiva",
+      "czph": "khon kháj khanom pang"
+    },
+    {
+      "th": "คมขายปลา",
+      "cz": "prodavač ryb",
+      "sk": "predavač rýb",
+      "czph": "khon khaj plá"
+    },
+    {
+      "th": "นักร้อง",
+      "cz": "zpěvák",
+      "sk": "spevák",
+      "czph": "nak róng"
+    },
+    {
+      "th": "นักแสดง",
+      "cz": "herec",
+      "sk": "herec",
+      "czph": "nak sadéng"
+    },
+    {
+      "th": "นางแบบ/นายแบบ",
+      "cz": "model, modelka",
+      "sk": "model, modelka",
+      "czph": "nángbér, nájbér"
+    },
+    {
+      "th": "โฆษก",
+      "cz": "hlasatel",
+      "sk": "hlasateľ",
+      "czph": "khósok"
+    },
+    {
+      "th": "นักแสดงกล",
+      "cz": "kouzelník",
+      "sk": "kúzelník",
+      "czph": "nak sadéng kon"
+    },
+    {
+      "th": "ผู้กํากับภาพยนตร์",
+      "cz": "režisér (filmový)",
+      "sk": "režisér (filmový)",
+      "czph": "phú kamkap pháphajon"
+    },
+    {
+      "th": "นักหนังสือพิมพ ์",
+      "cz": "novinář",
+      "sk": "novinár",
+      "czph": "nak nangsú phym"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า อาชีพ สำคัญ มาก",
+      "cz": "Myslím, že povolání je velmi důležité.",
+      "sk": "Myslím, že povolanie je veľmi dôležité.",
+      "czph": "čan khyd vá áčíp sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ คน ไหม ครับ",
+      "cz": "Máte rád člověk, osoba?",
+      "sk": "Máte radi človek, osoba?",
+      "czph": "khun čóp khon maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง ผู้",
+      "cz": "Mluvíme o člověk mající profesi-ve složeninách.",
+      "sk": "Hovoríme o člověk mající profesi-ve složeninách.",
+      "czph": "rao kam lang phút thúng phú"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง นัก",
+      "cz": "On o člověk mající znalost-ve složeninách moc neví.",
+      "sk": "On o člověk mající znalost-ve složeninách veľmi nevie.",
+      "czph": "khau maj khój rú rúang nak"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ชาว",
+      "cz": "Dnes se budeme učit slovo člověk mající původ- ve složeninách.",
+      "sk": "Dnes sa budeme učiť slovo člověk mající původ- ve složeninách.",
+      "czph": "van ný rao dža rýjan kham vá čáu"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง ช่าง",
+      "cz": "Učitel vysvětluje téma tvůrce, výrobce.",
+      "sk": "Učiteľ vysvetľuje tému tvorca, výrobca.",
+      "czph": "khrú athi báj rúang čáng"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ช่างแต่งผม",
+      "cz": "V této lekci je slovo kadeřník.",
+      "sk": "V tejto lekcii je slovo kaderník.",
+      "czph": "naj bot rýjan ný mí kham vá čáng téng phom"
+    }
+  ]
+}

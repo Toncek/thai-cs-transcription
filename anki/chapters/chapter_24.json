@@ -1,0 +1,215 @@
+{
+  "chapter_id": 24,
+  "title_cz": "Reštaurácia I",
+  "title_sk": "Reštaurácia I",
+  "title_th": "Reštaurácia I",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ภายในภัตตาคาร",
+      "cz": "v restauraci",
+      "sk": "v reštaurácii",
+      "czph": "paj naj phat thákhán"
+    },
+    {
+      "th": "รายการอาหาร",
+      "cz": "jídelní lístek",
+      "sk": "jídelní lístek",
+      "czph": "rájkán áhán"
+    },
+    {
+      "th": "เมนู",
+      "cz": "menu",
+      "sk": "jedálny lístok",
+      "czph": "ménú"
+    },
+    {
+      "th": "พนักงานเสิร์ฟชาย",
+      "cz": "číšník",
+      "sk": "číšnik",
+      "czph": "phanak ngán sép čáj"
+    },
+    {
+      "th": "พนักงานเสิร์ฟหญง",
+      "cz": "číšnice",
+      "sk": "číšnica",
+      "czph": "phanak ngán sép jing"
+    },
+    {
+      "th": "ผ้ากันเป฿๊อน",
+      "cz": "zástěra",
+      "sk": "zástera",
+      "czph": "phá kan phúan"
+    },
+    {
+      "th": "โต๊ะ",
+      "cz": "stůl",
+      "sk": "stôl",
+      "czph": "to"
+    },
+    {
+      "th": "เก้าอี้",
+      "cz": "židle",
+      "sk": "židle",
+      "czph": "kau í"
+    },
+    {
+      "th": "ผ้าเช็ดปาก",
+      "cz": "ubrousek",
+      "sk": "ubrus",
+      "czph": "phá čet pák"
+    },
+    {
+      "th": "ผ้าเช็ดมือ",
+      "cz": "vlhká utěrka",
+      "sk": "vlhká utierka",
+      "czph": "phá čet mú"
+    },
+    {
+      "th": "ช้อน",
+      "cz": "lžíce",
+      "sk": "lyžica",
+      "czph": "čón"
+    },
+    {
+      "th": "ส้อม",
+      "cz": "vidlička",
+      "sk": "vidlička",
+      "czph": "sóm"
+    },
+    {
+      "th": "มีด",
+      "cz": "nůž",
+      "sk": "nôž",
+      "czph": "mít"
+    },
+    {
+      "th": "ขนมปัง",
+      "cz": "chléb",
+      "sk": "chléb",
+      "czph": "khanom pang"
+    },
+    {
+      "th": "ถ้งย",
+      "cz": "šálek",
+      "sk": "šálik",
+      "czph": "thuaj"
+    },
+    {
+      "th": "จาน",
+      "cz": "talíř",
+      "sk": "tanier",
+      "czph": "džán"
+    },
+    {
+      "th": "ที่เขี่ยบุหรี่",
+      "cz": "popelník",
+      "sk": "popelník",
+      "czph": "thý khyja burý"
+    },
+    {
+      "th": "ไม้ขีดไฟ",
+      "cz": "zápalky",
+      "sk": "zapaľky",
+      "czph": "máj kchýt faj"
+    },
+    {
+      "th": "ไฟแช็ค",
+      "cz": "zapalovač",
+      "sk": "zapaľovač",
+      "czph": "fajčék"
+    },
+    {
+      "th": "บุหรี่",
+      "cz": "cigarety",
+      "sk": "cigarety",
+      "czph": "burý"
+    },
+    {
+      "th": "ขวดเกลือ",
+      "cz": "slánka",
+      "sk": "soľnička",
+      "czph": "khúat klúa"
+    },
+    {
+      "th": "ขวดพริกไทย",
+      "cz": "pepřenka",
+      "sk": "čiernička",
+      "czph": "khúat phryk thaj"
+    },
+    {
+      "th": "ไวน์",
+      "cz": "víno",
+      "sk": "víno",
+      "czph": "váj"
+    },
+    {
+      "th": "แก้งไวน์",
+      "cz": "sklenička na víno",
+      "sk": "sklenenka na víno",
+      "czph": "kéu váj"
+    },
+    {
+      "th": "ที่เปูดไวน์",
+      "cz": "vývrtka",
+      "sk": "otvárač",
+      "czph": "thý pét váj"
+    },
+    {
+      "th": "วิสกื้",
+      "cz": "whisky",
+      "sk": "whisky",
+      "czph": "vitsaký"
+    },
+    {
+      "th": "แขก",
+      "cz": "host",
+      "sk": "hosť",
+      "czph": "khék"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า ภายในภัตตาคาร สำคัญ มาก",
+      "cz": "Myslím, že v restauraci je velmi důležité.",
+      "sk": "Myslím, že v reštaurácii je veľmi dôležité.",
+      "czph": "čan khyd vá paj naj phat thákhán sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ รายการอาหาร ไหม ครับ",
+      "cz": "Máte rád jídelní lístek?",
+      "sk": "Máte radi jídelní lístek?",
+      "czph": "khun čóp rájkán áhán maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง เมนู",
+      "cz": "Mluvíme o menu.",
+      "sk": "Hovoríme o jedálny lístok.",
+      "czph": "rao kam lang phút thúng ménú"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง พนักงานเสิร์ฟชาย",
+      "cz": "On o číšník moc neví.",
+      "sk": "On o číšnik veľmi nevie.",
+      "czph": "khau maj khój rú rúang phanak ngán sép čáj"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า พนักงานเสิร์ฟหญง",
+      "cz": "Dnes se budeme učit slovo číšnice.",
+      "sk": "Dnes sa budeme učiť slovo číšnica.",
+      "czph": "van ný rao dža rýjan kham vá phanak ngán sép jing"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง ผ้ากันเป฿๊อน",
+      "cz": "Učitel vysvětluje téma zástěra.",
+      "sk": "Učiteľ vysvetľuje tému zástera.",
+      "czph": "khrú athi báj rúang phá kan phúan"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า โต๊ะ",
+      "cz": "V této lekci je slovo stůl.",
+      "sk": "V tejto lekcii je slovo stôl.",
+      "czph": "naj bot rýjan ný mí kham vá to"
+    }
+  ]
+}

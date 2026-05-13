@@ -1,0 +1,155 @@
+{
+  "chapter_id": 48,
+  "title_cz": "Lieky",
+  "title_sk": "Lieky",
+  "title_th": "Lieky",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "การรักษาพยาบาล",
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "czph": "kánraksá phajábán"
+    },
+    {
+      "th": "เตียงคนไข้",
+      "cz": "nemocniční lůžko",
+      "sk": "nemocničné lôžko",
+      "czph": "týjang khon khaj"
+    },
+    {
+      "th": "ผ้าคล้องแขน",
+      "cz": "páska, závěs (med.)",
+      "sk": "páska, závěs (med.)",
+      "czph": "phá khlóng khén"
+    },
+    {
+      "th": "ไม้คํ้ายัน",
+      "cz": "berle",
+      "sk": "berle",
+      "czph": "máj kham jan"
+    },
+    {
+      "th": "เฝัอก",
+      "cz": "sádra (med.)",
+      "sk": "sadra (med.)",
+      "czph": "fúak"
+    },
+    {
+      "th": "ยา",
+      "cz": "lék",
+      "sk": "liek",
+      "czph": "já"
+    },
+    {
+      "th": "ยาแก้หวัด",
+      "cz": "lék na nachlazení",
+      "sk": "liek na nachladnutie",
+      "czph": "já ké vat"
+    },
+    {
+      "th": "ยาหยอดตา",
+      "cz": "oční kapky",
+      "sk": "očné kvapky",
+      "czph": "já jót tá"
+    },
+    {
+      "th": "วิตามิน",
+      "cz": "vitamín",
+      "sk": "vitamín",
+      "czph": "vitamin"
+    },
+    {
+      "th": "แคปซูล",
+      "cz": "tobolka, tableta",
+      "sk": "tabletka",
+      "czph": "khépsún"
+    },
+    {
+      "th": "ยาเม็ด",
+      "cz": "tableta",
+      "sk": "tabletka",
+      "czph": "já met"
+    },
+    {
+      "th": "ยาทา",
+      "cz": "mast (med.)",
+      "sk": "mast (med.)",
+      "czph": "já thá"
+    },
+    {
+      "th": "ยาปฏิชีวนะ",
+      "cz": "antibiotika",
+      "sk": "antibiotiká",
+      "czph": "já pathyčívaná"
+    },
+    {
+      "th": "ยาลดไข้",
+      "cz": "lék proti horečce",
+      "sk": "liek proti horúčke",
+      "czph": "já lot khaj"
+    },
+    {
+      "th": "ยาแก้ปวด",
+      "cz": "lék tišící bolest",
+      "sk": "lék tišící bolest",
+      "czph": "já ké puat"
+    },
+    {
+      "th": "ยาช่วยย่อย",
+      "cz": "lék na zažívání",
+      "sk": "liek na trávenie",
+      "czph": "já čúaj jój"
+    },
+    {
+      "th": "ยาจีน",
+      "cz": "čínská medicína (přírod.)",
+      "sk": "čínská medicína (přírod.)",
+      "czph": "já džín"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า การรักษาพยาบาล สำคัญ มาก",
+      "cz": "Myslím, že zdravotní péče je velmi důležité.",
+      "sk": "Myslím, že zdravotná starostlivosť je veľmi dôležité.",
+      "czph": "čan khyd vá kánraksá phajábán sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ เตียงคนไข้ ไหม ครับ",
+      "cz": "Máte rád nemocniční lůžko?",
+      "sk": "Máte radi nemocničné lôžko?",
+      "czph": "khun čóp týjang khon khaj maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง ผ้าคล้องแขน",
+      "cz": "Mluvíme o páska, závěs (med.).",
+      "sk": "Hovoríme o páska, závěs (med.).",
+      "czph": "rao kam lang phút thúng phá khlóng khén"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ไม้คํ้ายัน",
+      "cz": "On o berle moc neví.",
+      "sk": "On o berle veľmi nevie.",
+      "czph": "khau maj khój rú rúang máj kham jan"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า เฝัอก",
+      "cz": "Dnes se budeme učit slovo sádra (med.).",
+      "sk": "Dnes sa budeme učiť slovo sadra (med.).",
+      "czph": "van ný rao dža rýjan kham vá fúak"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง ยา",
+      "cz": "Učitel vysvětluje téma lék.",
+      "sk": "Učiteľ vysvetľuje tému liek.",
+      "czph": "khrú athi báj rúang já"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ยาแก้หวัด",
+      "cz": "V této lekci je slovo lék na nachlazení.",
+      "sk": "V tejto lekcii je slovo liek na nachladnutie.",
+      "czph": "naj bot rýjan ný mí kham vá já ké vat"
+    }
+  ]
+}

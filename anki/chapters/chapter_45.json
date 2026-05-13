@@ -1,0 +1,299 @@
+{
+  "chapter_id": 45,
+  "title_cz": "Choroby",
+  "title_sk": "Choroby",
+  "title_th": "Choroby",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "การรักษาพยาบาล",
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "czph": "kánraksá phajábán"
+    },
+    {
+      "th": "การเจ็บป็วย / โรค",
+      "cz": "nemoc, choroba",
+      "sk": "choroba",
+      "czph": "kán džep púaj / rók"
+    },
+    {
+      "th": "โรคติดต่อ",
+      "cz": "přenosná nemoc",
+      "sk": "přenosná nemoc",
+      "czph": "rók tyt tó"
+    },
+    {
+      "th": "เชื้อโรค",
+      "cz": "bakterie",
+      "sk": "baktérie",
+      "czph": "čúa rók"
+    },
+    {
+      "th": "เชื้อรา",
+      "cz": "plíseň (med.)",
+      "sk": "pleseň (med.)",
+      "czph": "čúa rá"
+    },
+    {
+      "th": "เชื้อไวรัส",
+      "cz": "virus",
+      "sk": "vírus",
+      "czph": "čúa vajras"
+    },
+    {
+      "th": "พิษ (มีพิษ)",
+      "cz": "jedovatý",
+      "sk": "jedovatý",
+      "czph": "phyt (mí phyt)"
+    },
+    {
+      "th": "มะเร็ง",
+      "cz": "rakovina",
+      "sk": "rakovina",
+      "czph": "mareng"
+    },
+    {
+      "th": "ศพ",
+      "cz": "mrtvola",
+      "sk": "mrtvola",
+      "czph": "sop"
+    },
+    {
+      "th": "ไข้หวัดใหญ่",
+      "cz": "chřipka",
+      "sk": "chrípka",
+      "czph": "khaj vat jaj"
+    },
+    {
+      "th": "ต่อมทอลซิลอักเสบ",
+      "cz": "angína",
+      "sk": "angína",
+      "czph": "tomthónsin aksép"
+    },
+    {
+      "th": "ปอดอักเสบ",
+      "cz": "zápal plic",
+      "sk": "zápal pľúc",
+      "czph": "pót aksép"
+    },
+    {
+      "th": "ความดันโลหิตสูง",
+      "cz": "vysoký krevní tlak",
+      "sk": "vysoký krvný tlak",
+      "czph": "khvám dan lóhyt súng"
+    },
+    {
+      "th": "ความดันโลหิตตํ่า",
+      "cz": "nízký krevní tlak",
+      "sk": "nízky krvný tlak",
+      "czph": "khvám dan lóhyt tam"
+    },
+    {
+      "th": "หัวใจวาย",
+      "cz": "infarkt",
+      "sk": "infarkt",
+      "czph": "húa džaj váj"
+    },
+    {
+      "th": "โรคเบาหวาน",
+      "cz": "cukrovka",
+      "sk": "cukrovka",
+      "czph": "rók báu ván"
+    },
+    {
+      "th": "โรคมะเร็งในเม็ดโลหิต",
+      "cz": "leukémie",
+      "sk": "leukémia",
+      "czph": "rók maréng naj metlóhyt"
+    },
+    {
+      "th": "โรคภูมิแพ้",
+      "cz": "alergie",
+      "sk": "alergia",
+      "czph": "rók phúm phé"
+    },
+    {
+      "th": "ไข้ทรพิษ",
+      "cz": "neštovice",
+      "sk": "kiahne",
+      "czph": "khaj thóraphyt"
+    },
+    {
+      "th": "โรคโปลิโอ",
+      "cz": "obrna",
+      "sk": " obrna",
+      "czph": "rók pólió"
+    },
+    {
+      "th": "ตาแดง",
+      "cz": "červené oči (zánět)",
+      "sk": "červené oči (zánět)",
+      "czph": "tá déng"
+    },
+    {
+      "th": "ต้อกระจก",
+      "cz": "šedý zákal",
+      "sk": "šedý zákal",
+      "czph": "tó kradžok"
+    },
+    {
+      "th": "สายตาสั้น",
+      "cz": "krátkozraký",
+      "sk": "krátkozraký",
+      "czph": "sáj tá san"
+    },
+    {
+      "th": "สายตายาว",
+      "cz": "dalekozraký",
+      "sk": "ďalekozraký",
+      "czph": "sáj tá jáu"
+    },
+    {
+      "th": "หูตอนกลางอักเสบ",
+      "cz": "zánět středního ucha",
+      "sk": "zápal stredného ucha",
+      "czph": "hú tón kláng aksép"
+    },
+    {
+      "th": "หูตึง",
+      "cz": "sedět si na uších",
+      "sk": "sedieť si na ušiach",
+      "czph": "hú tung"
+    },
+    {
+      "th": "กระเพาะปัสสาวะอักเสบ",
+      "cz": "zánět moč. měchýře",
+      "sk": "zápal moč. mechúra",
+      "czph": "krapho patsáva aksép"
+    },
+    {
+      "th": "ริดสีดวงทวาร",
+      "cz": "hemeroidy",
+      "sk": "hemoroidy",
+      "czph": "ryt sí duang thaván"
+    },
+    {
+      "th": "กามโรค",
+      "cz": "pohlavní nemoc",
+      "sk": "pohlavná choroba",
+      "czph": "kámma rók"
+    },
+    {
+      "th": "โรคซิฟูลิส",
+      "cz": "syfilis",
+      "sk": "syfilis",
+      "czph": "rók sifilis"
+    },
+    {
+      "th": "ฟันผุ",
+      "cz": "zkažené zuby",
+      "sk": "poškodené zuby",
+      "czph": "fan phu"
+    },
+    {
+      "th": "ฟันปลอม",
+      "cz": "falešné zuby",
+      "sk": "falešné zuby",
+      "czph": "fan plom"
+    },
+    {
+      "th": "รํามะนาด",
+      "cz": "zánět okostnice",
+      "sk": "zápal okostnice",
+      "czph": "rammanát"
+    },
+    {
+      "th": "โรคประสาท",
+      "cz": "neuróza",
+      "sk": "neuróza",
+      "czph": "rók prasát"
+    },
+    {
+      "th": "โรคพิษสุราเรื้อรัง",
+      "cz": "alkoholismus",
+      "sk": "alkoholizmus",
+      "czph": "rók phytsurá rúarang"
+    },
+    {
+      "th": "ความเครียด",
+      "cz": "stres",
+      "sk": "stres",
+      "czph": "khvám khrýjat"
+    },
+    {
+      "th": "ตั้งครรภ์ / มีท้อง",
+      "cz": "těhotná",
+      "sk": "tehotná",
+      "czph": "tang khan / mí thóng"
+    },
+    {
+      "th": "คลอด",
+      "cz": "porodit, porod",
+      "sk": "porodit, porod",
+      "czph": "khlót"
+    },
+    {
+      "th": "แท้ง",
+      "cz": "potratit, potrat",
+      "sk": "potratiť, potrat",
+      "czph": "théng"
+    },
+    {
+      "th": "ประจําเดือน",
+      "cz": "menstruace",
+      "sk": "menštruácia",
+      "czph": "pradžam dúan"
+    },
+    {
+      "th": "การคุมกําเนิด",
+      "cz": "antikoncepce",
+      "sk": "antikoncepcia",
+      "czph": "kán khum kamnét"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า การรักษาพยาบาล สำคัญ มาก",
+      "cz": "Myslím, že zdravotní péče je velmi důležité.",
+      "sk": "Myslím, že zdravotná starostlivosť je veľmi dôležité.",
+      "czph": "čan khyd vá kánraksá phajábán sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ การเจ็บป็วย / โรค ไหม ครับ",
+      "cz": "Máte rád nemoc, choroba?",
+      "sk": "Máte radi choroba?",
+      "czph": "khun čóp kán džep puaj / rók maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง โรคติดต่อ",
+      "cz": "Mluvíme o přenosná nemoc.",
+      "sk": "Hovoríme o přenosná nemoc.",
+      "czph": "rao kam lang phút thúng rók tyt tó"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง เชื้อโรค",
+      "cz": "On o bakterie moc neví.",
+      "sk": "On o baktérie veľmi nevie.",
+      "czph": "khau maj khój rú rúang čúa rók"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า เชื้อรา",
+      "cz": "Dnes se budeme učit slovo plíseň (med.).",
+      "sk": "Dnes sa budeme učiť slovo pleseň (med.).",
+      "czph": "van ný rao dža rýjan kham vá čúa rá"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง เชื้อไวรัส",
+      "cz": "Učitel vysvětluje téma virus.",
+      "sk": "Učiteľ vysvetľuje tému vírus.",
+      "czph": "khrú athi báj rúang čúa vajras"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า พิษ (มีพิษ)",
+      "cz": "V této lekci je slovo jedovatý.",
+      "sk": "V tejto lekcii je slovo jedovatý.",
+      "czph": "naj bot rýjan ný mí kham vá phit ( mí phit )"
+    }
+  ]
+}

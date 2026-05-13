@@ -1,0 +1,185 @@
+{
+  "chapter_id": 78,
+  "title_cz": "Náboženstvo",
+  "title_sk": "Náboženstvo",
+  "title_th": "Náboženstvo",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ลูกประคํา",
+      "cz": "růženec",
+      "sk": "růženec",
+      "czph": "lúk prakham"
+    },
+    {
+      "th": "จีวร",
+      "cz": "roucho mnišské",
+      "sk": "roucho mnišské",
+      "czph": "džívón"
+    },
+    {
+      "th": "พระไตรปูฎก",
+      "cz": "písmo svaté (buddh.)",
+      "sk": "svaté písmo (buddh.)",
+      "czph": "phra trajpidok"
+    },
+    {
+      "th": "เจดีย์",
+      "cz": "pagoda",
+      "sk": "pagoda",
+      "czph": "džédý"
+    },
+    {
+      "th": "ตู้รับบริจาค",
+      "cz": "skřínka na dary",
+      "sk": "skrinka na dary",
+      "czph": "tú rap borydžák"
+    },
+    {
+      "th": "เซียมซ ี",
+      "cz": "psaná věštba",
+      "sk": "písaná veštba",
+      "czph": "siam sí"
+    },
+    {
+      "th": "พุทธศาสนิกชน",
+      "cz": "buddhista",
+      "sk": "buddhista",
+      "czph": "phut tha sátsanykakhon"
+    },
+    {
+      "th": "ศาสนาชินโต",
+      "cz": "šintoismus",
+      "sk": "šintoizmus",
+      "czph": "sátsaná čintó"
+    },
+    {
+      "th": "ศาลเจ้า",
+      "cz": "svatyně, oltář",
+      "sk": "svätyňa, oltár",
+      "czph": "sán džáu"
+    },
+    {
+      "th": "พระ (ชินโต)",
+      "cz": "kněz (šintoistický)",
+      "sk": "kňaz (šintoistický)",
+      "czph": "phra (čintó)"
+    },
+    {
+      "th": "สักการะ",
+      "cz": "modlit se ve svatyni",
+      "sk": "modliť sa vo svätyni",
+      "czph": "sak kára"
+    },
+    {
+      "th": "แท่นบูชา",
+      "cz": "oltář (domácí)",
+      "sk": "oltář (domácí)",
+      "czph": "thén búčá"
+    },
+    {
+      "th": "ประตูโทริอิ",
+      "cz": "vchod do tory",
+      "sk": "vchod do torii",
+      "czph": "pratú thorý"
+    },
+    {
+      "th": "ศาสนาครสิ ต ์",
+      "cz": "křesťanství",
+      "sk": "kresťanstvo",
+      "czph": "sátsaná kchrys"
+    },
+    {
+      "th": "โบสถ์",
+      "cz": "kostel, chrám",
+      "sk": "kostol, chrám",
+      "czph": "bót"
+    },
+    {
+      "th": "ไม้กางเขน",
+      "cz": "kříž (nábož.)",
+      "sk": "kříž (nábož.)",
+      "czph": "máj káng khén"
+    },
+    {
+      "th": "บาทหลวง",
+      "cz": "páter, pastor",
+      "sk": "páter, pastor",
+      "czph": "bát luang"
+    },
+    {
+      "th": "พระคัมภีเก่า",
+      "cz": "Starý zákon (nábož.)",
+      "sk": "Starý zákon (nábož.)",
+      "czph": "phra khamphý káu"
+    },
+    {
+      "th": "พระคัมภใหม ่",
+      "cz": "Nový zákon (nábož.)",
+      "sk": "Nový zákon (nábož.)",
+      "czph": "phra khamphý maj"
+    },
+    {
+      "th": "ศาสนาอสิ ลาม",
+      "cz": "islám",
+      "sk": "islám",
+      "czph": "sátsaná itsalám"
+    },
+    {
+      "th": "คัมภีร์กุรอ่าน",
+      "cz": "Korán",
+      "sk": "Korán",
+      "czph": "khamphý itsalám"
+    },
+    {
+      "th": "มัสยิด",
+      "cz": "mešita",
+      "sk": "mešita",
+      "czph": "matsajit"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า ลูกประคํา สำคัญ มาก",
+      "cz": "Myslím, že růženec je velmi důležité.",
+      "sk": "Myslím, že růženec je veľmi dôležité.",
+      "czph": "čan khyd vá lúk prakham sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ จีวร ไหม ครับ",
+      "cz": "Máte rád roucho mnišské?",
+      "sk": "Máte radi roucho mnišské?",
+      "czph": "khun čóp džívón maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง พระไตรปูฎก",
+      "cz": "Mluvíme o písmo svaté (buddh.).",
+      "sk": "Hovoríme o svaté písmo (buddh.).",
+      "czph": "rao kam lang phút thúng phra trajpidok"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง เจดีย์",
+      "cz": "On o pagoda moc neví.",
+      "sk": "On o pagoda veľmi nevie.",
+      "czph": "khau maj khój rú rúang džédý"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ตู้รับบริจาค",
+      "cz": "Dnes se budeme učit slovo skřínka na dary.",
+      "sk": "Dnes sa budeme učiť slovo skrinka na dary.",
+      "czph": "van ný rao dža rýjan kham vá tú rap borydžák"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง เซียมซ ี",
+      "cz": "Učitel vysvětluje téma psaná věštba.",
+      "sk": "Učiteľ vysvetľuje tému písaná veštba.",
+      "czph": "khrú athi báj rúang siam sa í"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า พุทธศาสนิกชน",
+      "cz": "V této lekci je slovo buddhista.",
+      "sk": "V tejto lekcii je slovo buddhista.",
+      "czph": "naj bot rýjan ný mí kham vá phut tha sátsanykakhon"
+    }
+  ]
+}

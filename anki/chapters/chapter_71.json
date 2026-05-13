@@ -1,0 +1,257 @@
+{
+  "chapter_id": 71,
+  "title_cz": "Zeměpis",
+  "title_sk": "Zeměpis",
+  "title_th": "Zeměpis",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ภูมิศาสตร์",
+      "cz": "zeměpis",
+      "sk": "geografia",
+      "czph": "phúmisásat"
+    },
+    {
+      "th": "แผนที่",
+      "cz": "mapa",
+      "sk": "mapa",
+      "czph": "phén thý"
+    },
+    {
+      "th": "สมุดแผนที่",
+      "cz": "atlas",
+      "sk": "atlas",
+      "czph": "samut phén thý"
+    },
+    {
+      "th": "ลูกกลม",
+      "cz": "globus",
+      "sk": "guľa",
+      "czph": "lúk klom"
+    },
+    {
+      "th": "ประเทศ",
+      "cz": "stát, země",
+      "sk": "štát, krajina",
+      "czph": "prathét"
+    },
+    {
+      "th": "เมือง",
+      "cz": "město",
+      "sk": "mesto",
+      "czph": "múang"
+    },
+    {
+      "th": "เมืองหลวง",
+      "cz": "město, hlavní",
+      "sk": "mesto, hlavné",
+      "czph": "múang lúang"
+    },
+    {
+      "th": "กรุง",
+      "cz": "město, metropole",
+      "sk": "město, metropole",
+      "czph": "krung"
+    },
+    {
+      "th": "นคร",
+      "cz": "město (samosprávní)",
+      "sk": "mesto (samosprávne)",
+      "czph": "nakhon"
+    },
+    {
+      "th": "บุรี",
+      "cz": "město (velké)",
+      "sk": "mesto (veľké)",
+      "czph": "burý"
+    },
+    {
+      "th": "หมู่บ้าน",
+      "cz": "vesnice",
+      "sk": "dedina",
+      "czph": "mú bán"
+    },
+    {
+      "th": "จังหวัด",
+      "cz": "kraj, provincie",
+      "sk": "kraj, provincia",
+      "czph": "džang vat"
+    },
+    {
+      "th": "อําเภอ",
+      "cz": "okres",
+      "sk": "okres",
+      "czph": "amphé"
+    },
+    {
+      "th": "เขตแดน",
+      "cz": "hranice",
+      "sk": "hranice",
+      "czph": "khét dén"
+    },
+    {
+      "th": "ถนน",
+      "cz": "cesta, komunikace",
+      "sk": "cesta, komunikácia",
+      "czph": "thanon"
+    },
+    {
+      "th": "ทาง",
+      "cz": "cesta",
+      "sk": "cesta",
+      "czph": "tháng"
+    },
+    {
+      "th": "ทางด่วน",
+      "cz": "dálnice",
+      "sk": "diaľnica",
+      "czph": "tháng duan"
+    },
+    {
+      "th": "ทางหลวง",
+      "cz": "dálnice, výpadovka",
+      "sk": "diaľnica, výjazd",
+      "czph": "tháng lúang"
+    },
+    {
+      "th": "ทางรถไฟ",
+      "cz": "železnice",
+      "sk": "železnice",
+      "czph": "tháng rot faj"
+    },
+    {
+      "th": "แม่นํ้า",
+      "cz": "řeka",
+      "sk": "rieka",
+      "czph": "mé nám"
+    },
+    {
+      "th": "ลําธาร",
+      "cz": "potok",
+      "sk": "potok",
+      "czph": "lam thán"
+    },
+    {
+      "th": "นํ้าตก",
+      "cz": "vodopád",
+      "sk": "vodopád",
+      "czph": "nám tok"
+    },
+    {
+      "th": "ทะเลสาบ",
+      "cz": "jezero",
+      "sk": "jazero",
+      "czph": "thalé sáp"
+    },
+    {
+      "th": "บ่อเสี้ยงปสา",
+      "cz": "rybník (chovný)",
+      "sk": "rybník (chovný)",
+      "czph": "bó líjang plá"
+    },
+    {
+      "th": "บึง",
+      "cz": "vodní nádrž (větší)",
+      "sk": "vodná nádrž (väčšia)",
+      "czph": "bung"
+    },
+    {
+      "th": "(ภู)เขา",
+      "cz": "hora",
+      "sk": "hora",
+      "czph": "(phú) khao"
+    },
+    {
+      "th": "เนิน",
+      "cz": "kopec",
+      "sk": "kopce",
+      "czph": "noén"
+    },
+    {
+      "th": "ประเทศพม่า",
+      "cz": "Barma",
+      "sk": "Barma",
+      "czph": "prathét phamá"
+    },
+    {
+      "th": "ประเทศจีน",
+      "cz": "Čína",
+      "sk": "Čína",
+      "czph": "prathét džín"
+    },
+    {
+      "th": "ประเทศญี่ปุ็น",
+      "cz": "Japonsko",
+      "sk": "Japonsko",
+      "czph": "prathét jípun"
+    },
+    {
+      "th": "ประเทศกัมพูชา",
+      "cz": "Kambodža",
+      "sk": "Kambodža",
+      "czph": "prathét kamphúčá"
+    },
+    {
+      "th": "ประเทศลาว",
+      "cz": "Laos",
+      "sk": "Laos",
+      "czph": "prathét láu"
+    },
+    {
+      "th": "ประเทศเวียดนาม",
+      "cz": "Vietnam",
+      "sk": "Vietnam",
+      "czph": "prathét vijetnám"
+    },
+    {
+      "th": "ประเทศเชค",
+      "cz": "Česko",
+      "sk": "Česko",
+      "czph": "prathét čék"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า ภูมิศาสตร์ สำคัญ มาก",
+      "cz": "Myslím, že zeměpis je velmi důležité.",
+      "sk": "Myslím, že geografia je veľmi dôležité.",
+      "czph": "čan khyd vá phúmisásat sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ แผนที่ ไหม ครับ",
+      "cz": "Máte rád mapa?",
+      "sk": "Máte radi mapa?",
+      "czph": "khun čóp phén thý maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง สมุดแผนที่",
+      "cz": "Mluvíme o atlas.",
+      "sk": "Hovoríme o atlas.",
+      "czph": "rao kam lang phút thúng samut phén thý"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ลูกกลม",
+      "cz": "On o globus moc neví.",
+      "sk": "On o guľa veľmi nevie.",
+      "czph": "khau maj khój rú rúang lúk klom"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ประเทศ",
+      "cz": "Dnes se budeme učit slovo stát, země.",
+      "sk": "Dnes sa budeme učiť slovo štát, krajina.",
+      "czph": "van ný rao dža rýjan kham vá prathét"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง เมือง",
+      "cz": "Učitel vysvětluje téma město.",
+      "sk": "Učiteľ vysvetľuje tému mesto.",
+      "czph": "khrú athi báj rúang múang"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า เมืองหลวง",
+      "cz": "V této lekci je slovo město, hlavní.",
+      "sk": "V tejto lekcii je slovo mesto, hlavné.",
+      "czph": "naj bot rýjan ný mí kham vá múang lúang"
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "chapter_id": 39,
+  "title_cz": "Základné slovesá IV",
+  "title_sk": "Základné slovesá IV",
+  "title_th": "Základné slovesá IV",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "หิ้ว",
+      "cz": "nést",
+      "sk": "niesť",
+      "czph": "hýju"
+    },
+    {
+      "th": "ดึง",
+      "cz": "táhnout",
+      "sk": "táhnout",
+      "czph": "dung"
+    },
+    {
+      "th": "ผูก",
+      "cz": "vázat, svazovat",
+      "sk": "viazať, spájať",
+      "czph": "phúk"
+    },
+    {
+      "th": "เก็บ",
+      "cz": "trhat, sklízet",
+      "sk": "trhať, zbierať",
+      "czph": "kep"
+    },
+    {
+      "th": "ปอก",
+      "cz": "loupat",
+      "sk": "lúpať",
+      "czph": "pók"
+    },
+    {
+      "th": "กัด",
+      "cz": "kousat, štípat",
+      "sk": "kúsať, štípať",
+      "czph": "kat"
+    },
+    {
+      "th": "ปฺน",
+      "cz": "lézt, šplhat",
+      "sk": "liezť, šplhať",
+      "czph": "pín"
+    },
+    {
+      "th": "เป็า",
+      "cz": "foukat, dout, troubit",
+      "sk": "fúkať, dout, trúbiť",
+      "czph": "pau"
+    },
+    {
+      "th": "ล้ม, หกล้ม",
+      "cz": "padat, upadnout",
+      "sk": "padnúť, spadnúť",
+      "czph": "lom, hok lom"
+    },
+    {
+      "th": "หัก",
+      "cz": "rozbít",
+      "sk": "rozbiť",
+      "czph": "hak"
+    },
+    {
+      "th": "(ทํา) แตก",
+      "cz": "prasknout",
+      "sk": "prasknúť",
+      "czph": "(tham) ték"
+    },
+    {
+      "th": "ฉีก",
+      "cz": "trhat, natrhnout",
+      "sk": "trhať, natrhnúť",
+      "czph": "čík"
+    },
+    {
+      "th": "แตะ",
+      "cz": "dotýkat se",
+      "sk": "dotýkat se",
+      "czph": "té"
+    },
+    {
+      "th": "ชก / ต่อย",
+      "cz": "udeřit, zmlátit",
+      "sk": "udeřit, udrieť",
+      "czph": "čok / tój"
+    },
+    {
+      "th": "ยิง",
+      "cz": "střílet",
+      "sk": "strelovať",
+      "czph": "jing"
+    },
+    {
+      "th": "เตะ",
+      "cz": "kopat",
+      "sk": "kopnúť",
+      "czph": "te"
+    },
+    {
+      "th": "ขุด",
+      "cz": "kopat co",
+      "sk": "kopnúť čo",
+      "czph": "khut"
+    },
+    {
+      "th": "ว่ายนํ้ม",
+      "cz": "plavat",
+      "sk": "plávať",
+      "czph": "váj nám"
+    },
+    {
+      "th": "กระโดด",
+      "cz": "skákat",
+      "sk": "skákat",
+      "czph": "kradót"
+    },
+    {
+      "th": "คุกเข่า",
+      "cz": "klečet",
+      "sk": "klękať",
+      "czph": "khuk khau"
+    },
+    {
+      "th": "คลาน",
+      "cz": "plazit, plížit",
+      "sk": "plaziť, plížiť",
+      "czph": "khlán"
+    },
+    {
+      "th": "พูดโกหก",
+      "cz": "lhát",
+      "sk": "ležat",
+      "czph": "phút kóhok"
+    },
+    {
+      "th": "พูดจริง",
+      "cz": "mluvit pravdu",
+      "sk": "hovoriť pravdu",
+      "czph": "phút džing"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า หิ้ว สำคัญ มาก",
+      "cz": "Myslím, že nést je velmi důležité.",
+      "sk": "Myslím, že niesť je veľmi dôležité.",
+      "czph": "čan khyd vá hýju sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ ดึง ไหม ครับ",
+      "cz": "Máte rád táhnout?",
+      "sk": "Máte radi táhnout?",
+      "czph": "khun čóp dung maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง ผูก",
+      "cz": "Mluvíme o vázat, svazovat.",
+      "sk": "Hovoríme o viazať, spájať.",
+      "czph": "rao kam lang phút thúng phúk"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง เก็บ",
+      "cz": "On o trhat, sklízet moc neví.",
+      "sk": "On o trhať, zbierať veľmi nevie.",
+      "czph": "khau maj khój rú rúang kep"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ปอก",
+      "cz": "Dnes se budeme učit slovo loupat.",
+      "sk": "Dnes sa budeme učiť slovo lúpať.",
+      "czph": "van ný rao dža rýjan kham vá pók"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง กัด",
+      "cz": "Učitel vysvětluje téma kousat, štípat.",
+      "sk": "Učiteľ vysvetľuje tému kúsať, štípať.",
+      "czph": "khrú athi báj rúang kat"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ปฺน",
+      "cz": "V této lekci je slovo lézt, šplhat.",
+      "sk": "V tejto lekcii je slovo liezť, šplhať.",
+      "czph": "naj bot rýjan ný mí kham vá pín"
+    }
+  ]
+}

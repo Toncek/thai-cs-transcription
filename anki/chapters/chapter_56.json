@@ -1,0 +1,251 @@
+{
+  "chapter_id": 56,
+  "title_cz": "Banka",
+  "title_sk": "Banka",
+  "title_th": "Banka",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ธนาคาร",
+      "cz": "banka",
+      "sk": "banka",
+      "czph": "thanákhán"
+    },
+    {
+      "th": "เคาน์เตอร์ / ช่อง",
+      "cz": "přepážka, pult",
+      "sk": "prepážka, pult",
+      "czph": "kháuté, čóng"
+    },
+    {
+      "th": "พนักงานธนาคาร",
+      "cz": "bankovní úředník",
+      "sk": "bankovní úředník",
+      "czph": "phanak ngán thanákhán"
+    },
+    {
+      "th": "สมุดฝากเงิน",
+      "cz": "vkladní knížka",
+      "sk": "vkladová knižka",
+      "czph": "samut fák ngén"
+    },
+    {
+      "th": "สมุดบัญชี",
+      "cz": "vkladní knížka",
+      "sk": "vkladová knižka",
+      "czph": "samut bančí"
+    },
+    {
+      "th": "ชื่อบัญชี",
+      "cz": "jméno účtu",
+      "sk": "názov účtu",
+      "czph": "čú bančí"
+    },
+    {
+      "th": "สาขา",
+      "cz": "filiálka, expozitura",
+      "sk": "pobočka, výdaj",
+      "czph": "sákhá"
+    },
+    {
+      "th": "เลขที่บัญชี",
+      "cz": "číslo účtu",
+      "sk": "číslo účtu",
+      "czph": "lékthý bančí"
+    },
+    {
+      "th": "ที่อยู่",
+      "cz": "adresa",
+      "sk": "adresa",
+      "czph": "thý jú"
+    },
+    {
+      "th": "ฝากเงิน",
+      "cz": "vklad (peněz)",
+      "sk": "vklad (peňazí)",
+      "czph": "fák ngén"
+    },
+    {
+      "th": "ถอนเงิน",
+      "cz": "výběr (peněz)",
+      "sk": "výber (peňazí)",
+      "czph": "thón ngén"
+    },
+    {
+      "th": "ยอดคงเหลือในบัญชี",
+      "cz": "zůstatek na účtu",
+      "sk": "zostatok na účte",
+      "czph": "jót khong lúa naj bančí"
+    },
+    {
+      "th": "บัตรเอทีเอ็ม",
+      "cz": "kreditní karta ATM",
+      "sk": "kreditná karta ATM",
+      "czph": "bat é thý em"
+    },
+    {
+      "th": "ตู้เอทีเอ็ม",
+      "cz": "bankomat ATM",
+      "sk": "bankomat ATM",
+      "czph": "tú é thý em"
+    },
+    {
+      "th": "เครื่องเอทีเอ็ม",
+      "cz": "bankomat ATM",
+      "sk": "bankomat ATM",
+      "czph": "khrúang é thý em"
+    },
+    {
+      "th": "บัตรเครดิต",
+      "cz": "kreditní karta",
+      "sk": "kreditná karta",
+      "czph": "bat khrédyt"
+    },
+    {
+      "th": "ลายเซ็น",
+      "cz": "podpis",
+      "sk": "podpis",
+      "czph": "láj sen"
+    },
+    {
+      "th": "เช็ค",
+      "cz": "šek",
+      "sk": "šek",
+      "czph": "čék"
+    },
+    {
+      "th": "ตู้นิรภัย",
+      "cz": "trezor",
+      "sk": "trezor",
+      "czph": "tú nyraphaj"
+    },
+    {
+      "th": "เงินสด",
+      "cz": "hotovost, peníze",
+      "sk": "hotovosť, peniaze",
+      "czph": "ngén sot"
+    },
+    {
+      "th": "เหรียญ",
+      "cz": "mince",
+      "sk": "mince",
+      "czph": "rýjan"
+    },
+    {
+      "th": "ธนบัตร / แบงก์",
+      "cz": "bankovka",
+      "sk": "bankovka",
+      "czph": "thanabat / béng"
+    },
+    {
+      "th": "ตั๋วแลกเงิน / ดราฟท์",
+      "cz": "bankovní směnka",
+      "sk": "banková zmenka",
+      "czph": "tualék ngén / dráf"
+    },
+    {
+      "th": "กเู้ งิน",
+      "cz": "půjčka, úvěr (peněz)",
+      "sk": "pôžička, úver (peňazí)",
+      "czph": "kú ngén"
+    },
+    {
+      "th": "โอนเงิน",
+      "cz": "převod peněz",
+      "sk": "prevod peňazí",
+      "czph": "ón ngén"
+    },
+    {
+      "th": "ส่งเงิน",
+      "cz": "posílání peněz",
+      "sk": "posielanie peňazí",
+      "czph": "song ngén"
+    },
+    {
+      "th": "คืนเงิน",
+      "cz": "splátka",
+      "sk": "splátka",
+      "czph": "khún ngén"
+    },
+    {
+      "th": "แลกเงิน",
+      "cz": "výměna peněz",
+      "sk": "výmena peňazí",
+      "czph": "lék ngén"
+    },
+    {
+      "th": "อัตราแลกเปลี่ยน",
+      "cz": "devizový kurz",
+      "sk": "devízový kurz",
+      "czph": "atrá lék plíjan"
+    },
+    {
+      "th": "เงินเยน",
+      "cz": "japonský jen",
+      "sk": "japonský jen",
+      "czph": "ngén jen"
+    },
+    {
+      "th": "เงินเหรียญสหรัฐ",
+      "cz": "US dolar",
+      "sk": "US dolár",
+      "czph": "ngén rýjan saharat"
+    },
+    {
+      "th": "เงินบาท",
+      "cz": "thajský bát",
+      "sk": "thajský bát",
+      "czph": "ngén bát"
+    },
+    {
+      "th": "ดอกเบี้ย",
+      "cz": "úroková sazba, úrok",
+      "sk": "úroková sadzba, úrok",
+      "czph": "dók bíja"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า ธนาคาร สำคัญ มาก",
+      "cz": "Myslím, že banka je velmi důležité.",
+      "sk": "Myslím, že banka je veľmi dôležité.",
+      "czph": "čan khyd vá thanákhán sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ เคาน์เตอร์ / ช่อง ไหม ครับ",
+      "cz": "Máte rád přepážka, pult?",
+      "sk": "Máte radi prepážka, pult?",
+      "czph": "khun čóp kháu té / čóng maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง พนักงานธนาคาร",
+      "cz": "Mluvíme o bankovní úředník.",
+      "sk": "Hovoríme o bankovní úředník.",
+      "czph": "rao kam lang phút thúng phanak ngán thanákhán"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง สมุดฝากเงิน",
+      "cz": "On o vkladní knížka moc neví.",
+      "sk": "On o vkladová knižka veľmi nevie.",
+      "czph": "khau maj khój rú rúang samut fák ngén"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า สมุดบัญชี",
+      "cz": "Dnes se budeme učit slovo vkladní knížka.",
+      "sk": "Dnes sa budeme učiť slovo vkladová knižka.",
+      "czph": "van ný rao dža rýjan kham vá samut bančí"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง ชื่อบัญชี",
+      "cz": "Učitel vysvětluje téma jméno účtu.",
+      "sk": "Učiteľ vysvetľuje tému názov účtu.",
+      "czph": "khrú athi báj rúang čú bančí"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า สาขา",
+      "cz": "V této lekci je slovo filiálka, expozitura.",
+      "sk": "V tejto lekcii je slovo pobočka, výdaj.",
+      "czph": "naj bot rýjan ný mí kham vá sákhá"
+    }
+  ]
+}

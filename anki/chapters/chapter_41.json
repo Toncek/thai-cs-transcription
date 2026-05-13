@@ -1,0 +1,185 @@
+{
+  "chapter_id": 41,
+  "title_cz": "Hlava a zmysly",
+  "title_sk": "Hlava a zmysly",
+  "title_th": "Hlava a zmysly",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ร่างกายมนุษย์",
+      "cz": "lidské tělo",
+      "sk": "ľudské telo",
+      "czph": "ráng káj manut"
+    },
+    {
+      "th": "ใบหน้า",
+      "cz": "obličej",
+      "sk": "tvár",
+      "czph": "baj ná"
+    },
+    {
+      "th": "ตา",
+      "cz": "oko",
+      "sk": "oko",
+      "czph": "tá"
+    },
+    {
+      "th": "จอน",
+      "cz": "kotlety (vlasy)",
+      "sk": "kotelky (vlasy)",
+      "czph": "džón"
+    },
+    {
+      "th": "แสกผม",
+      "cz": "pěšinka",
+      "sk": "čelo",
+      "czph": "sék phom"
+    },
+    {
+      "th": "หู",
+      "cz": "ucho",
+      "sk": "ucho",
+      "czph": "hú"
+    },
+    {
+      "th": "จมูก",
+      "cz": "nos",
+      "sk": "nos",
+      "czph": "džamúk"
+    },
+    {
+      "th": "แก้ม",
+      "cz": "tvář, líc",
+      "sk": "tvár, líca",
+      "czph": "kém"
+    },
+    {
+      "th": "รูจมูก",
+      "cz": "nosní dírka",
+      "sk": "nosní dírka",
+      "czph": "rú džamúk"
+    },
+    {
+      "th": "ขากรรไกร",
+      "cz": "čelist",
+      "sk": "čelist",
+      "czph": "khá kankraj"
+    },
+    {
+      "th": "หนวด",
+      "cz": "knír",
+      "sk": "brk",
+      "czph": "nuat"
+    },
+    {
+      "th": "เครา",
+      "cz": "bradka",
+      "sk": "bradka",
+      "czph": "khrau"
+    },
+    {
+      "th": "หน้าผาก",
+      "cz": "čelo",
+      "sk": "čelo",
+      "czph": "ná phák"
+    },
+    {
+      "th": "ลิ้น",
+      "cz": "jazyk",
+      "sk": "jazyk",
+      "czph": "lin"
+    },
+    {
+      "th": "ฟัน",
+      "cz": "zub, zuby",
+      "sk": "zub, zuby",
+      "czph": "fan"
+    },
+    {
+      "th": "ริมฝฺปาก",
+      "cz": "rty, ret",
+      "sk": "pery, ret",
+      "czph": "rym fí pák"
+    },
+    {
+      "th": "คิ้ว",
+      "cz": "obočí",
+      "sk": "obočie",
+      "czph": "khýu"
+    },
+    {
+      "th": "เปลือกตา",
+      "cz": "oční víčko",
+      "sk": "očná viečko",
+      "czph": "plúak tá"
+    },
+    {
+      "th": "ขนตา",
+      "cz": "řasa (oční)",
+      "sk": "řasa (oční)",
+      "czph": "khon tá"
+    },
+    {
+      "th": "ม่านตา",
+      "cz": "duhovka (oční)",
+      "sk": "duhovka (očná)",
+      "czph": "mán tá"
+    },
+    {
+      "th": "ลูกตาดํา",
+      "cz": "zornice, panenka",
+      "sk": "zornica, panenka",
+      "czph": "lúk tá dam"
+    },
+    {
+      "th": "ลูกนัยน์ตา",
+      "cz": "oční bulva",
+      "sk": "očná guľa",
+      "czph": "lúk naj tá"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า ร่างกายมนุษย์ สำคัญ มาก",
+      "cz": "Myslím, že lidské tělo je velmi důležité.",
+      "sk": "Myslím, že ľudské telo je veľmi dôležité.",
+      "czph": "čan khyd vá ráng káj manut sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ ใบหน้า ไหม ครับ",
+      "cz": "Máte rád obličej?",
+      "sk": "Máte radi tvár?",
+      "czph": "khun čóp baj ná maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง ตา",
+      "cz": "Mluvíme o oko.",
+      "sk": "Hovoríme o oko.",
+      "czph": "rao kam lang phút thúng tá"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง จอน",
+      "cz": "On o kotlety (vlasy) moc neví.",
+      "sk": "On o kotelky (vlasy) veľmi nevie.",
+      "czph": "khau maj khój rú rúang džón"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า แสกผม",
+      "cz": "Dnes se budeme učit slovo pěšinka.",
+      "sk": "Dnes sa budeme učiť slovo čelo.",
+      "czph": "van ný rao dža rýjan kham vá sék phom"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง หู",
+      "cz": "Učitel vysvětluje téma ucho.",
+      "sk": "Učiteľ vysvetľuje tému ucho.",
+      "czph": "khrú athi báj rúang hú"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า จมูก",
+      "cz": "V této lekci je slovo nos.",
+      "sk": "V tejto lekcii je slovo nos.",
+      "czph": "naj bot rýjan ný mí kham vá džamúk"
+    }
+  ]
+}

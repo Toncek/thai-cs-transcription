@@ -1,0 +1,209 @@
+{
+  "chapter_id": 74,
+  "title_cz": "Thajsko – provincie I",
+  "title_sk": "Thajsko – provincie I",
+  "title_th": "Thajsko – provincie I",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "จังหวัด",
+      "cz": "provincie",
+      "sk": "provincie",
+      "czph": "džang vat"
+    },
+    {
+      "th": "อํานาจเจริญ",
+      "cz": "Amnat Charoen",
+      "sk": "Amnat Charoen",
+      "czph": "amnát džarén"
+    },
+    {
+      "th": "อางทอง",
+      "cz": "Ang Thong",
+      "sk": "Ang Thong",
+      "czph": "áng thong"
+    },
+    {
+      "th": "อยุธยา",
+      "cz": "Ayuthaya",
+      "sk": "Ayuthaya",
+      "czph": "ajuthajá"
+    },
+    {
+      "th": "กรุงเทพ",
+      "cz": "Bangkok",
+      "sk": "Bangkok",
+      "czph": "krung thép"
+    },
+    {
+      "th": "บุรีรัมย",
+      "cz": "Buriram",
+      "sk": "Buriram",
+      "czph": "burý ram"
+    },
+    {
+      "th": "ฉะเชิงเทรา",
+      "cz": "Chachoengsao",
+      "sk": "Chachoengsao",
+      "czph": "čačengsao"
+    },
+    {
+      "th": "ชัยนาท",
+      "cz": "Chai Nat",
+      "sk": "Chai Nat",
+      "czph": "čaj nát"
+    },
+    {
+      "th": "ชัยภูมิ",
+      "cz": "Chaiyaphum",
+      "sk": "Chaiyaphum",
+      "czph": "čajaphúmi"
+    },
+    {
+      "th": "จันทบุรี",
+      "cz": "Chanthaburi",
+      "sk": "Chanthaburi",
+      "czph": "džantha burý"
+    },
+    {
+      "th": "เชียงใหม",
+      "cz": "Chiang Mai",
+      "sk": "Chiang Mai",
+      "czph": "čiang maj"
+    },
+    {
+      "th": "เชียงราย",
+      "cz": "Chiang Rai",
+      "sk": "Chiang Rai",
+      "czph": "čiang ráj"
+    },
+    {
+      "th": "ชลบุริ",
+      "cz": "Chonburi",
+      "sk": "Chonburi",
+      "czph": "čon burý"
+    },
+    {
+      "th": "ชุมพร",
+      "cz": "Chumphon",
+      "sk": "Chumphon",
+      "czph": "čum phon"
+    },
+    {
+      "th": "กาฬสินธุ",
+      "cz": "Kalasin",
+      "sk": "Kalasin",
+      "czph": "kálasinthu"
+    },
+    {
+      "th": "กาํ แพงเพชร",
+      "cz": "Kamphaeng Phet",
+      "sk": "Kamphaeng Phet",
+      "czph": "kamphéng phét"
+    },
+    {
+      "th": "กาญจนบุรี",
+      "cz": "Kanchanaburi",
+      "sk": "Kanchanaburi",
+      "czph": "kándžana burý"
+    },
+    {
+      "th": "ขอนแกน",
+      "cz": "Khon Kaen",
+      "sk": "Khon Kaen",
+      "czph": "khon kén"
+    },
+    {
+      "th": "กระบ ี่",
+      "cz": "Krabi",
+      "sk": "Krabi",
+      "czph": "krabí"
+    },
+    {
+      "th": "ลําปาง",
+      "cz": "Lampang",
+      "sk": "Lampang",
+      "czph": "lampáng"
+    },
+    {
+      "th": "ลําพูน",
+      "cz": "Lamphun",
+      "sk": "Lamphun",
+      "czph": "lamphún"
+    },
+    {
+      "th": "เลย",
+      "cz": "Loei",
+      "sk": "Loei",
+      "czph": "loéj"
+    },
+    {
+      "th": "ลพบุรี",
+      "cz": "Lopburi",
+      "sk": "Lopburi",
+      "czph": "lop burý"
+    },
+    {
+      "th": "แมฮองสอน",
+      "cz": "Mae Hong Son",
+      "sk": "Mae Hong Son",
+      "czph": "mé hong son"
+    },
+    {
+      "th": "มหาสารคาม",
+      "cz": "Maha Sarakham",
+      "sk": "Maha Sarakham",
+      "czph": "mahá sárakhán"
+    },
+    {
+      "th": "มุกดาหาร",
+      "cz": "Mukdahan",
+      "sk": "Mukdahan",
+      "czph": "mukdáhán"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า จังหวัด สำคัญ มาก",
+      "cz": "Myslím, že provincie je velmi důležité.",
+      "sk": "Myslím, že provincie je veľmi dôležité.",
+      "czph": "čan khyd vá džang vat sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ อํานาจเจริญ ไหม ครับ",
+      "cz": "Máte rád Amnat Charoen?",
+      "sk": "Máte radi Amnat Charoen?",
+      "czph": "khun čóp amnát džarén maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง อางทอง",
+      "cz": "Mluvíme o Ang Thong.",
+      "sk": "Hovoríme o Ang Thong.",
+      "czph": "rao kam lang phút thúng áng thong"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง อยุธยา",
+      "cz": "On o Ayuthaya moc neví.",
+      "sk": "On o Ayuthaya veľmi nevie.",
+      "czph": "khau maj khój rú rúang ajuthajá"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า กรุงเทพ",
+      "cz": "Dnes se budeme učit slovo Bangkok.",
+      "sk": "Dnes sa budeme učiť slovo Bangkok.",
+      "czph": "van ný rao dža rýjan kham vá krung thép"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง บุรีรัมย",
+      "cz": "Učitel vysvětluje téma Buriram.",
+      "sk": "Učiteľ vysvetľuje tému Buriram.",
+      "czph": "khrú athi báj rúang burý ram"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ฉะเชิงเทรา",
+      "cz": "V této lekci je slovo Chachoengsao.",
+      "sk": "V tejto lekcii je slovo Chachoengsao.",
+      "czph": "naj bot rýjan ný mí kham vá čačengsao"
+    }
+  ]
+}

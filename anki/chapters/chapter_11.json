@@ -1,9 +1,9 @@
 {
   "chapter_id": 11,
-  "title_cz": "Dům a byt",
+  "title_cz": "Dom a byt",
   "title_sk": "Dom a byt",
-  "title_th": "บ้านและอพาร์ตเมนต์",
-  "level": "pokročilý začátečník",
+  "title_th": "Dom a byt",
+  "level": "začátečník",
   "words": [
     {
       "th": "บ้าน",
@@ -12,16 +12,28 @@
       "czph": "bán"
     },
     {
-      "th": "ห้อง",
-      "cz": "pokoj",
-      "sk": "izba",
-      "czph": "hóng"
+      "th": "หลังคา",
+      "cz": "střecha šikmá",
+      "sk": "šikmá strecha",
+      "czph": "lang khá"
     },
     {
-      "th": "ประตู",
-      "cz": "dveře",
-      "sk": "dvere",
-      "czph": "pona tú"
+      "th": "ดาดฟา",
+      "cz": "střecha rovná",
+      "sk": "střecha rovná",
+      "czph": "dád fá"
+    },
+    {
+      "th": "เสาอากาศ",
+      "cz": "anténa",
+      "sk": "anténa",
+      "czph": "sau ákát"
+    },
+    {
+      "th": "จานดาวเทียม",
+      "cz": "anténa satelitní",
+      "sk": "satelitná anténa",
+      "czph": "džán dáu thiam"
     },
     {
       "th": "หน้าต่าง",
@@ -30,162 +42,228 @@
       "czph": "nátáng"
     },
     {
-      "th": "พื้น",
-      "cz": "podlaha",
-      "sk": "podlaha",
-      "czph": "phún"
+      "th": "ระเบียง",
+      "cz": "balkón",
+      "sk": "balkón",
+      "czph": "rabíjang"
     },
     {
-      "th": "หลังคา",
-      "cz": "střecha",
-      "sk": "strecha",
-      "czph": "lang khá"
+      "th": "ประต ู",
+      "cz": "dveře",
+      "sk": "dvere",
+      "czph": "pratú"
     },
     {
-      "th": "กำแพง",
-      "cz": "zeď",
-      "sk": "stena",
-      "czph": "kam phéng"
+      "th": "สวน",
+      "cz": "zahrada",
+      "sk": "zahrada",
+      "czph": "suan"
     },
     {
-      "th": "เตียง",
-      "cz": "postel",
-      "sk": "posteľ",
-      "czph": "týjang"
+      "th": "บันได",
+      "cz": "žebřík",
+      "sk": "rebrík",
+      "czph": "bandaj"
     },
     {
-      "th": "โต๊ะ",
-      "cz": "stůl",
-      "sk": "stôl",
-      "czph": "to"
+      "th": "โรงรถ",
+      "cz": "garáž",
+      "sk": "garáž",
+      "czph": "róng rot"
     },
     {
-      "th": "เก้าอี้",
-      "cz": "židle",
-      "sk": "stolička",
-      "czph": "kau í"
+      "th": "ห้องเก็บของ",
+      "cz": "sklad, kůlna",
+      "sk": "sklad, stodola",
+      "czph": "hóng kep khong"
     },
     {
-      "th": "ตู้",
-      "cz": "skříň",
-      "sk": "skriňa",
-      "czph": "tú"
+      "th": "ประตูเหล็กม้วน",
+      "cz": "roleta",
+      "sk": "roleta",
+      "czph": "pratú lek muan"
     },
     {
-      "th": "โซฟา",
-      "cz": "pohovka",
-      "sk": "pohovka",
-      "czph": "sófá"
+      "th": "สนามหญา",
+      "cz": "trávník",
+      "sk": "trávnik",
+      "czph": "sanám já"
     },
     {
-      "th": "เปิด",
-      "cz": "otevřít",
-      "sk": "otvoriť",
-      "czph": "pöt"
+      "th": "ลาน",
+      "cz": "trávník před domem",
+      "sk": "trávník před domem",
+      "czph": "lán"
     },
     {
-      "th": "ปิด",
-      "cz": "zavřít",
-      "sk": "zatvoriť",
-      "czph": "pit"
+      "th": "รั้ว",
+      "cz": "plot",
+      "sk": "plot",
+      "czph": "rúa"
     },
     {
-      "th": "อยู่",
-      "cz": "být (někde)",
-      "sk": "byť (niekde)",
-      "czph": "jú"
+      "th": "รั้วบ้าน",
+      "cz": "plot kolem domu",
+      "sk": "plot okolo domu",
+      "czph": "rúa bán"
     },
     {
-      "th": "ใน",
-      "cz": "v, uvnitř",
-      "sk": "v, vnútri",
-      "czph": "naj"
+      "th": "ประตูรั้ว",
+      "cz": "vrata, brána",
+      "sk": "vráta, brána",
+      "czph": "pratú rúa"
     },
     {
-      "th": "นอก",
-      "cz": "venku",
-      "sk": "vonku",
-      "czph": "nók"
+      "th": "ออด",
+      "cz": "zvonek (domovní)",
+      "sk": "zvonček (domový)",
+      "czph": "ót"
     },
     {
-      "th": "บน",
-      "cz": "na",
-      "sk": "na",
-      "czph": "bon"
+      "th": "ปายชื่อ",
+      "cz": "domovní deska",
+      "sk": "domová doska",
+      "czph": "páj čú"
     },
     {
-      "th": "ใต้",
-      "cz": "pod",
-      "sk": "pod",
-      "czph": "táj"
+      "th": "กล่องจดหมาย",
+      "cz": "poštovní schránka",
+      "sk": "poštovní schránka",
+      "czph": "klóng džot máj"
     },
     {
-      "th": "สะอาด",
-      "cz": "čistý",
-      "sk": "čistý",
-      "czph": "sa át"
+      "th": "ห้อง",
+      "cz": "pokoj, místnost",
+      "sk": "izba, miestnosť",
+      "czph": "hóng"
+    },
+    {
+      "th": "ห้องรับแขก",
+      "cz": "salón",
+      "sk": "salón",
+      "czph": "hóng rap khék"
+    },
+    {
+      "th": "ห้องส้วม",
+      "cz": "záchod",
+      "sk": "záchod",
+      "czph": "hóng súam"
+    },
+    {
+      "th": "ห้องสุขา",
+      "cz": "záchod (veřejný)",
+      "sk": "verejný záchod",
+      "czph": "hóng sukhá"
+    },
+    {
+      "th": "ห้องนํ้",
+      "cz": "toaleta, záchod",
+      "sk": "toaleta, záchod",
+      "czph": "hóng nám"
+    },
+    {
+      "th": "ห้องทานข้าว",
+      "cz": "jídelna",
+      "sk": "jedáleň",
+      "czph": "hóng thán kháu"
+    },
+    {
+      "th": "ห้องครัว",
+      "cz": "kuchyně",
+      "sk": "kuchyňa",
+      "czph": "hóng khrúa"
+    },
+    {
+      "th": "ห้องเก็บของ",
+      "cz": "komora",
+      "sk": "komora",
+      "czph": "hóng kep khong"
+    },
+    {
+      "th": "ห้องนั่งล่น",
+      "cz": "obývací pokoj",
+      "sk": "obývací pokoj",
+      "czph": "hóng nang len"
+    },
+    {
+      "th": "ห้องหนังสือ",
+      "cz": "studovna",
+      "sk": "študovňa",
+      "czph": "hóng nangsú"
+    },
+    {
+      "th": "ห้องสมุด",
+      "cz": "knihovna (místnost)",
+      "sk": "knižnica (miestnosť)",
+      "czph": "hóng samut"
+    },
+    {
+      "th": "ห้องด็ก",
+      "cz": "dětský pokoj",
+      "sk": "detská izba",
+      "czph": "hóng dek"
+    },
+    {
+      "th": "ห้องนอน",
+      "cz": "ložnice",
+      "sk": "spálňa",
+      "czph": "hóng nón"
+    },
+    {
+      "th": "ห้องอาบนํ้า",
+      "cz": "koupelna",
+      "sk": "kúpeľňa",
+      "czph": "hóng ápnám"
+    },
+    {
+      "th": "ทางเดิน",
+      "cz": "chodba",
+      "sk": "chodba",
+      "czph": "tháng dén"
     }
   ],
   "sentences": [
     {
-      "th": "บ้านหลังนี้ใหญ่",
-      "cz": "Tento dům je velký.",
-      "sk": "Tento dom je veľký.",
-      "czph": "bán lang ný jaj"
+      "th": "ฉัน คิด ว่า บ้าน สำคัญ มาก",
+      "cz": "Myslím, že dům je velmi důležité.",
+      "sk": "Myslím, že dom je veľmi dôležité.",
+      "czph": "čan khyd vá bán sam khan mák"
     },
     {
-      "th": "เขาอยู่ในห้อง",
-      "cz": "On je v pokoji.",
-      "sk": "On je v izbe.",
-      "czph": "khau jú naj hóng"
+      "th": "คุณ ชอบ หลังคา ไหม ครับ",
+      "cz": "Máte rád střecha šikmá?",
+      "sk": "Máte radi šikmá strecha?",
+      "czph": "khun čóp lang khá maj khrap"
     },
     {
-      "th": "เปิดประตูครับ",
-      "cz": "Otevřete dveře, prosím.",
-      "sk": "Otvorte dvere, prosím.",
-      "czph": "pöt pona tú khrap"
+      "th": "เรา กำลัง พูด ถึง ดาดฟา",
+      "cz": "Mluvíme o střecha rovná.",
+      "sk": "Hovoríme o střecha rovná.",
+      "czph": "rao kam lang phút thúng dád fá"
     },
     {
-      "th": "ปิดหน้าต่างค่ะ",
-      "cz": "Zavřete okno.",
-      "sk": "Zatvorte okno.",
-      "czph": "pit nátáng kha"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง เสาอากาศ",
+      "cz": "On o anténa moc neví.",
+      "sk": "On o anténa veľmi nevie.",
+      "czph": "khau maj khój rú rúang sau ákát"
     },
     {
-      "th": "โต๊ะอยู่บนพื้น",
-      "cz": "Stůl je na podlaze.",
-      "sk": "Stôl je na podlahe.",
-      "czph": "to jú bon phún"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า จานดาวเทียม",
+      "cz": "Dnes se budeme učit slovo anténa satelitní.",
+      "sk": "Dnes sa budeme učiť slovo satelitná anténa.",
+      "czph": "van ný rao dža rýjan kham vá džán dáu thiam"
     },
     {
-      "th": "เก้าอี้อยู่ใกล้โต๊ะ",
-      "cz": "Židle je blízko stolu.",
-      "sk": "Stolička je blízko stola.",
-      "czph": "kau í jú klaj (vyslov klesající tón) to"
+      "th": "ครู อธิบาย เรื่อง หน้าต่าง",
+      "cz": "Učitel vysvětluje téma okno.",
+      "sk": "Učiteľ vysvetľuje tému okno.",
+      "czph": "khrú athi báj rúang nátáng"
     },
     {
-      "th": "ห้องนี้สะอาด",
-      "cz": "Tento pokoj je čistý.",
-      "sk": "Táto izba je čistá.",
-      "czph": "hóng ný sa át"
-    },
-    {
-      "th": "ฉันอยากได้เตียง",
-      "cz": "Chci postel.",
-      "sk": "Chcem posteľ.",
-      "czph": "čan ják daj týjang"
-    },
-    {
-      "th": "มีตู้ในห้อง",
-      "cz": "V pokoji je skříň.",
-      "sk": "V izbe je skriňa.",
-      "czph": "mí tú naj hóng"
-    },
-    {
-      "th": "โซฟาสีแดง",
-      "cz": "Červená pohovka.",
-      "sk": "Červená pohovka.",
-      "czph": "sófá sí déng"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ระเบียง",
+      "cz": "V této lekci je slovo balkón.",
+      "sk": "V tejto lekcii je slovo balkón.",
+      "czph": "naj bot rýjan ný mí kham vá rabíjang"
     }
   ]
 }

@@ -1,0 +1,227 @@
+{
+  "chapter_id": 62,
+  "title_cz": "Zvieratá – hmyz",
+  "title_sk": "Zvieratá – hmyz",
+  "title_th": "Zvieratá – hmyz",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "สัตว์",
+      "cz": "zvířata",
+      "sk": "zvieratá",
+      "czph": "sat"
+    },
+    {
+      "th": "แมลง",
+      "cz": "hmyz",
+      "sk": "hmyz",
+      "czph": "maléng"
+    },
+    {
+      "th": "ตัวหนอนแมลง",
+      "cz": "larva",
+      "sk": "larva",
+      "czph": "tua nón maléng"
+    },
+    {
+      "th": "ปลอกดักแด้",
+      "cz": "kokon, zámotek",
+      "sk": "kokon, zámok",
+      "czph": "plók dak dé"
+    },
+    {
+      "th": "ตัวบุ้ง",
+      "cz": "housenka",
+      "sk": "húsenica",
+      "czph": "tua bung"
+    },
+    {
+      "th": "ตัวดักแด้",
+      "cz": "kukla",
+      "sk": "kukla",
+      "czph": "tua dak dé"
+    },
+    {
+      "th": "ตั๊กแตน",
+      "cz": "kobylka (luční)",
+      "sk": "kobylka (lúčna)",
+      "czph": "tak katén"
+    },
+    {
+      "th": "จิ้งหรีด",
+      "cz": "cvrček",
+      "sk": "cvrček",
+      "czph": "džing rýt"
+    },
+    {
+      "th": "ตั๊กแตนยักษ์",
+      "cz": "saranče",
+      "sk": "saranče",
+      "czph": "tak katén jak"
+    },
+    {
+      "th": "ตั๊กแตนตําข้าว",
+      "cz": "mantis (zoo)",
+      "sk": "mantis (zoo)",
+      "czph": "tak katén tam khao"
+    },
+    {
+      "th": "ด้วง",
+      "cz": "brouk",
+      "sk": "brouk",
+      "czph": "duang"
+    },
+    {
+      "th": "จักจั่น",
+      "cz": "cikáda",
+      "sk": "cikáda",
+      "czph": "džak kadžan"
+    },
+    {
+      "th": "แมลงสาบ",
+      "cz": "šváb",
+      "sk": "šváb",
+      "czph": "maléng sáp"
+    },
+    {
+      "th": "แมลงปอ",
+      "cz": "vážka, šídlo",
+      "sk": "vážka, šídlo",
+      "czph": "maléng pó"
+    },
+    {
+      "th": "ผีเสื้อ",
+      "cz": "motýl",
+      "sk": "motýl",
+      "czph": "phý súa"
+    },
+    {
+      "th": "หิ่งห้อย",
+      "cz": "světluška",
+      "sk": "svietluška",
+      "czph": "hyng hój"
+    },
+    {
+      "th": "ปลวก",
+      "cz": "termit, všekaz",
+      "sk": "termít, všekaz",
+      "czph": "pluak"
+    },
+    {
+      "th": "มด",
+      "cz": "mravenec",
+      "sk": "mravenec",
+      "czph": "mot"
+    },
+    {
+      "th": "เต่าทอง",
+      "cz": "beruška (zoo)",
+      "sk": "beruška (zoo)",
+      "czph": "tau thóng"
+    },
+    {
+      "th": "ยุง",
+      "cz": "komár",
+      "sk": "komár",
+      "czph": "jung"
+    },
+    {
+      "th": "แมงมุม",
+      "cz": "pavouk",
+      "sk": "pavouk",
+      "czph": "méng mum"
+    },
+    {
+      "th": "ใยแมงมุม",
+      "cz": "pavučina",
+      "sk": "pavučina",
+      "czph": "jaj méng mum"
+    },
+    {
+      "th": "แมลงวัน",
+      "cz": "moucha",
+      "sk": "muška",
+      "czph": "maléng van"
+    },
+    {
+      "th": "เห้บ / หมัด",
+      "cz": "blecha",
+      "sk": "blcha",
+      "czph": "hep / mat"
+    },
+    {
+      "th": "ผึ้ง",
+      "cz": "včela",
+      "sk": "včela",
+      "czph": "phung"
+    },
+    {
+      "th": "ตัวต่อ",
+      "cz": "vosa",
+      "sk": "vos",
+      "czph": "tua tó"
+    },
+    {
+      "th": "ชีปะขาว",
+      "cz": "můra",
+      "sk": "múra",
+      "czph": "čípakháu"
+    },
+    {
+      "th": "ตะขาบ",
+      "cz": "stonožka",
+      "sk": "stonožka",
+      "czph": "takháp"
+    },
+    {
+      "th": "แมงป็อง",
+      "cz": "štír",
+      "sk": "škorpión",
+      "czph": "méng póng"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า สัตว์ สำคัญ มาก",
+      "cz": "Myslím, že zvířata je velmi důležité.",
+      "sk": "Myslím, že zvieratá je veľmi dôležité.",
+      "czph": "čan khyd vá sat sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ แมลง ไหม ครับ",
+      "cz": "Máte rád hmyz?",
+      "sk": "Máte radi hmyz?",
+      "czph": "khun čóp maléng maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง ตัวหนอนแมลง",
+      "cz": "Mluvíme o larva.",
+      "sk": "Hovoríme o larva.",
+      "czph": "rao kam lang phút thúng tua nón maléng"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ปลอกดักแด้",
+      "cz": "On o kokon, zámotek moc neví.",
+      "sk": "On o kokon, zámok veľmi nevie.",
+      "czph": "khau maj khój rú rúang plók dak dé"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ตัวบุ้ง",
+      "cz": "Dnes se budeme učit slovo housenka.",
+      "sk": "Dnes sa budeme učiť slovo húsenica.",
+      "czph": "van ný rao dža rýjan kham vá tua bung"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง ตัวดักแด้",
+      "cz": "Učitel vysvětluje téma kukla.",
+      "sk": "Učiteľ vysvetľuje tému kukla.",
+      "czph": "khrú athi báj rúang tua dak dé"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ตั๊กแตน",
+      "cz": "V této lekci je slovo kobylka (luční).",
+      "sk": "V tejto lekcii je slovo kobylka (lúčna).",
+      "czph": "naj bot rýjan ný mí kham vá tak katén"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "chapter_id": 34,
+  "title_cz": "Prístav a miery",
+  "title_sk": "Prístav a miery",
+  "title_th": "Prístav a miery",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "ที่ท่าเรือ",
+      "cz": "v přístavu",
+      "sk": "v prístave",
+      "czph": "thý thá rúa"
+    },
+    {
+      "th": "เรือโดยสาร",
+      "cz": "loď osobní",
+      "sk": "osobná loď",
+      "czph": "rúa dój sán"
+    },
+    {
+      "th": "เรือข้ามฟาก",
+      "cz": "rychlý člun (ferry)",
+      "sk": "rychlý člun (ferry)",
+      "czph": "rúa khám fák"
+    },
+    {
+      "th": "เรือสินค้า",
+      "cz": "loď nákladní",
+      "sk": "nákladná loď",
+      "czph": "rúa sinkhá"
+    },
+    {
+      "th": "เรือจ้าง",
+      "cz": "lodní taxi",
+      "sk": "lodné taxi",
+      "czph": "rúa džáng"
+    },
+    {
+      "th": "ท่าเรือ",
+      "cz": "přístav",
+      "sk": "prístav",
+      "czph": "thá rúa"
+    },
+    {
+      "th": "ท่าเทียบเรือ",
+      "cz": "molo",
+      "sk": "molo",
+      "czph": "thá thyjap rúa"
+    },
+    {
+      "th": "สมอเรือ",
+      "cz": "kotva",
+      "sk": "kotva",
+      "czph": "samó rúa"
+    },
+    {
+      "th": "เทียบท่า",
+      "cz": "nástupiště, můstek",
+      "sk": "nástupiště, můstek",
+      "czph": "thyjap thá"
+    },
+    {
+      "th": "ออกเรือ",
+      "cz": "výstup z lodi",
+      "sk": "výstup z lode",
+      "czph": "ók rúa"
+    },
+    {
+      "th": "แพชูชีพ",
+      "cz": "plovací vesta",
+      "sk": "plávacia vesta",
+      "czph": "phé čúčíp"
+    },
+    {
+      "th": "เรือล่ม",
+      "cz": "potápějící se loď",
+      "sk": "potápačská loď",
+      "czph": "rúa lom"
+    },
+    {
+      "th": "กัปตันเรือ",
+      "cz": "kapitán lodi",
+      "sk": "kapitán lode",
+      "czph": "kaptan rúa"
+    },
+    {
+      "th": "ลูกเรือ",
+      "cz": "námořník",
+      "sk": "námořník",
+      "czph": "lúk krúa"
+    },
+    {
+      "th": "ส่วนสัด",
+      "cz": "míry, rozměry",
+      "sk": "miery, rozměry",
+      "czph": "súan sat"
+    },
+    {
+      "th": "วัด",
+      "cz": "měřit",
+      "sk": "merať",
+      "czph": "vat"
+    },
+    {
+      "th": "มาตร",
+      "cz": "metr (měřidlo)",
+      "sk": "metr (měřidlo)",
+      "czph": "mát"
+    },
+    {
+      "th": "สายวัด",
+      "cz": "metr (krejčovský)",
+      "sk": "meter (krajčírsky)",
+      "czph": "sáj vat"
+    },
+    {
+      "th": "มิลลิเมตร",
+      "cz": "milimetr",
+      "sk": "milimeter",
+      "czph": "mitlimét"
+    },
+    {
+      "th": "เซนติเมตร",
+      "cz": "centimetr",
+      "sk": "centimeter",
+      "czph": "sén ty mét"
+    },
+    {
+      "th": "เมตร",
+      "cz": "metr (100 cm)",
+      "sk": "meter (100 cm)",
+      "czph": "mét"
+    },
+    {
+      "th": "วา",
+      "cz": "dva metry (th.míra)",
+      "sk": "dva metry (th.míra)",
+      "czph": "vá"
+    },
+    {
+      "th": "กิโสเมตร",
+      "cz": "kilometr",
+      "sk": "kilometer",
+      "czph": "kyló mét"
+    },
+    {
+      "th": "ตรางเมตร",
+      "cz": "metr čtvereční",
+      "sk": "meter štvorcový",
+      "czph": "tá ráng mét"
+    },
+    {
+      "th": "ไร่",
+      "cz": "raj (th.plošná míra)",
+      "sk": "raj (th. plošná miera)",
+      "czph": "raj"
+    },
+    {
+      "th": "มํ้าหนัก",
+      "cz": "váha, hmotnost",
+      "sk": "váha, hmotnosť",
+      "czph": "nám nak"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า ที่ท่าเรือ สำคัญ มาก",
+      "cz": "Myslím, že v přístavu je velmi důležité.",
+      "sk": "Myslím, že v prístave je veľmi dôležité.",
+      "czph": "čan khyd vá thý thá rúa sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ เรือโดยสาร ไหม ครับ",
+      "cz": "Máte rád loď osobní?",
+      "sk": "Máte radi osobná loď?",
+      "czph": "khun čóp rúa dój sán maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง เรือข้ามฟาก",
+      "cz": "Mluvíme o rychlý člun (ferry).",
+      "sk": "Hovoríme o rychlý člun (ferry).",
+      "czph": "rao kam lang phút thúng rúa khám fák"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง เรือสินค้า",
+      "cz": "On o loď nákladní moc neví.",
+      "sk": "On o nákladná loď veľmi nevie.",
+      "czph": "khau maj khój rú rúang rúa sinkhá"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า เรือจ้าง",
+      "cz": "Dnes se budeme učit slovo lodní taxi.",
+      "sk": "Dnes sa budeme učiť slovo lodné taxi.",
+      "czph": "van ný rao dža rýjan kham vá rúa džáng"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง ท่าเรือ",
+      "cz": "Učitel vysvětluje téma přístav.",
+      "sk": "Učiteľ vysvetľuje tému prístav.",
+      "czph": "khrú athi báj rúang thá rúa"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ท่าเทียบเรือ",
+      "cz": "V této lekci je slovo molo.",
+      "sk": "V tejto lekcii je slovo molo.",
+      "czph": "naj bot rýjan ný mí kham vá thá thyjap rúa"
+    }
+  ]
+}

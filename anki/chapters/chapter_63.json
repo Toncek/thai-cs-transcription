@@ -1,0 +1,347 @@
+{
+  "chapter_id": 63,
+  "title_cz": "Zvieratá – vtáky a cicavce",
+  "title_sk": "Zvieratá – vtáky a cicavce",
+  "title_th": "Zvieratá – vtáky a cicavce",
+  "level": "začátečník",
+  "words": [
+    {
+      "th": "สัตว์",
+      "cz": "zvířata",
+      "sk": "zvieratá",
+      "czph": "sat"
+    },
+    {
+      "th": "สัตว์ปฺก",
+      "cz": "ptáci",
+      "sk": "vtáky",
+      "czph": "sat pik"
+    },
+    {
+      "th": "นกอินทรี",
+      "cz": "orel",
+      "sk": "orel",
+      "czph": "nok insí"
+    },
+    {
+      "th": "อุ้งเล็บ",
+      "cz": "dráp, pařát",
+      "sk": "dráp, pařát",
+      "czph": "unglep"
+    },
+    {
+      "th": "จะงอยปาก",
+      "cz": "zobák",
+      "sk": "zobák",
+      "czph": "džangój pák"
+    },
+    {
+      "th": "ปฺก",
+      "cz": "křídlo",
+      "sk": "krídlo",
+      "czph": "pík"
+    },
+    {
+      "th": "นกกระจอกเทศ",
+      "cz": "pštros",
+      "sk": "pštros",
+      "czph": "nok kradžók thét"
+    },
+    {
+      "th": "เหยี่ยว",
+      "cz": "jestřáb",
+      "sk": "jastrab",
+      "czph": "íjau"
+    },
+    {
+      "th": "นกฮูก",
+      "cz": "sova",
+      "sk": "sova",
+      "czph": "nok húk"
+    },
+    {
+      "th": "นกฟลามิงโก้",
+      "cz": "plameňák",
+      "sk": "plameniak",
+      "czph": "nok flámingkó"
+    },
+    {
+      "th": "พังผืดเท้า",
+      "cz": "plovací blány",
+      "sk": "plávacie blany",
+      "czph": "phangphút tháu"
+    },
+    {
+      "th": "นกยูง",
+      "cz": "páv",
+      "sk": "páv",
+      "czph": "nok júng"
+    },
+    {
+      "th": "หงอน",
+      "cz": "hřebínek, chochol",
+      "sk": "hrebienok, chochol",
+      "czph": "ngón"
+    },
+    {
+      "th": "นกแร้ง",
+      "cz": "sup, kondor",
+      "sk": "sup, kondor",
+      "czph": "nok réng"
+    },
+    {
+      "th": "นกเพนกวิน",
+      "cz": "tučňák",
+      "sk": "tučňák",
+      "czph": "nok phenkvin"
+    },
+    {
+      "th": "ไก่ฟา",
+      "cz": "bažant",
+      "sk": "bažant",
+      "czph": "kaj fá"
+    },
+    {
+      "th": "ไก่งวง",
+      "cz": "krocan",
+      "sk": "krocan",
+      "czph": "kaj nguang"
+    },
+    {
+      "th": "หงส์",
+      "cz": "labuť",
+      "sk": "labuť",
+      "czph": "hong"
+    },
+    {
+      "th": "นกคีรีบูน",
+      "cz": "kanárek",
+      "sk": "kanárek",
+      "czph": "nok khýrýbún"
+    },
+    {
+      "th": "นกแก้ว",
+      "cz": "papoušek",
+      "sk": "papagáj",
+      "czph": "nok kaéu"
+    },
+    {
+      "th": "สัตว์เลี้ยงลกู ด้วยนม",
+      "cz": "savci",
+      "sk": "savce",
+      "czph": "sat líjang lúk duaj nom"
+    },
+    {
+      "th": "หมาป็า",
+      "cz": "vlk",
+      "sk": "vlk",
+      "czph": "má pá"
+    },
+    {
+      "th": "หมาจิ้งจอก",
+      "cz": "liška",
+      "sk": "líška",
+      "czph": "má džingdžók"
+    },
+    {
+      "th": "สุนัข / หมา",
+      "cz": "pes",
+      "sk": "pes",
+      "czph": "sunak / má"
+    },
+    {
+      "th": "ลูกสุนัข",
+      "cz": "štěně",
+      "sk": " šteňä",
+      "czph": "lúk sunak"
+    },
+    {
+      "th": "หนู",
+      "cz": "myš, krysa",
+      "sk": "myš, potkan",
+      "czph": "nú"
+    },
+    {
+      "th": "กระรอก",
+      "cz": "veverka",
+      "sk": "veverka",
+      "czph": "krarók"
+    },
+    {
+      "th": "กระต่าย",
+      "cz": "králík",
+      "sk": "králik",
+      "czph": "kratáj"
+    },
+    {
+      "th": "ค้างคาว",
+      "cz": "netopýr",
+      "sk": "netopier",
+      "czph": "kháng kháu"
+    },
+    {
+      "th": "ปลาโลมา",
+      "cz": "delfín",
+      "sk": "delfín",
+      "czph": "plá lómá"
+    },
+    {
+      "th": "ปลาวาฬ",
+      "cz": "velryba",
+      "sk": "velryba",
+      "czph": "plá ván"
+    },
+    {
+      "th": "ครีบ",
+      "cz": "ploutev",
+      "sk": "plutva",
+      "czph": "khrýp"
+    },
+    {
+      "th": "แมวนํ้า",
+      "cz": "tuleň",
+      "sk": "tuleň",
+      "czph": "maéu nám"
+    },
+    {
+      "th": "นาก",
+      "cz": "vydra",
+      "sk": "vydra",
+      "czph": "nák"
+    },
+    {
+      "th": "นกหงส์หยก",
+      "cz": "parakeet",
+      "sk": "parakeet",
+      "czph": "nok hongjok"
+    },
+    {
+      "th": "นกกระจอก",
+      "cz": "vrabec",
+      "sk": "vrabec",
+      "czph": "nok kradžók"
+    },
+    {
+      "th": "รังนก",
+      "cz": "hnízdo",
+      "sk": "hniezdo",
+      "czph": "rang nok"
+    },
+    {
+      "th": "นกนางแอ่น",
+      "cz": "vlaštovka",
+      "sk": "vlaštovka",
+      "czph": "nok nángén"
+    },
+    {
+      "th": "นกพิราบ",
+      "cz": "holub",
+      "sk": "holub",
+      "czph": "nok phyráp"
+    },
+    {
+      "th": "ห่าน",
+      "cz": "husa",
+      "sk": "hus",
+      "czph": "hán"
+    },
+    {
+      "th": "นกนางนวล",
+      "cz": "racek",
+      "sk": "racek",
+      "czph": "nok nángnuan"
+    },
+    {
+      "th": "เป่ด",
+      "cz": "kachna",
+      "sk": "kačica",
+      "czph": "pet"
+    },
+    {
+      "th": "นกกระสา",
+      "cz": "čáp",
+      "sk": "čap",
+      "czph": "nok krasá"
+    },
+    {
+      "th": "นกกระเรียน",
+      "cz": "jeřáb (zoo)",
+      "sk": "žerav (zoo)",
+      "czph": "nok kraryjan"
+    },
+    {
+      "th": "กา",
+      "cz": "vrána",
+      "sk": "vrána",
+      "czph": "ká"
+    },
+    {
+      "th": "ไก่",
+      "cz": "kuře, slepice",
+      "sk": "kurča, sliepka",
+      "czph": "kaj"
+    },
+    {
+      "th": "ไข่",
+      "cz": "vejce",
+      "sk": "vejce",
+      "czph": "khaj"
+    },
+    {
+      "th": "นกหัวขวาน",
+      "cz": "datel",
+      "sk": "datel",
+      "czph": "nok hua khwán"
+    },
+    {
+      "th": "นกเป่ดนํ้า",
+      "cz": "kachna divoká",
+      "sk": "divoká kačica",
+      "czph": "nok pet nám"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉัน คิด ว่า สัตว์ สำคัญ มาก",
+      "cz": "Myslím, že zvířata je velmi důležité.",
+      "sk": "Myslím, že zvieratá je veľmi dôležité.",
+      "czph": "čan khyd vá sat sam khan mák"
+    },
+    {
+      "th": "คุณ ชอบ สัตว์ปฺก ไหม ครับ",
+      "cz": "Máte rád ptáci?",
+      "sk": "Máte radi vtáky?",
+      "czph": "khun čóp sat pik maj khrap"
+    },
+    {
+      "th": "เรา กำลัง พูด ถึง นกอินทรี",
+      "cz": "Mluvíme o orel.",
+      "sk": "Hovoríme o orel.",
+      "czph": "rao kam lang phút thúng nok insí"
+    },
+    {
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง อุ้งเล็บ",
+      "cz": "On o dráp, pařát moc neví.",
+      "sk": "On o dráp, pařát veľmi nevie.",
+      "czph": "khau maj khój rú rúang unglep"
+    },
+    {
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า จะงอยปาก",
+      "cz": "Dnes se budeme učit slovo zobák.",
+      "sk": "Dnes sa budeme učiť slovo zobák.",
+      "czph": "van ný rao dža rýjan kham vá džangój pák"
+    },
+    {
+      "th": "ครู อธิบาย เรื่อง ปฺก",
+      "cz": "Učitel vysvětluje téma křídlo.",
+      "sk": "Učiteľ vysvetľuje tému krídlo.",
+      "czph": "khrú athi báj rúang pík"
+    },
+    {
+      "th": "ใน บทเรียน นี้ มี คำ ว่า นกกระจอกเทศ",
+      "cz": "V této lekci je slovo pštros.",
+      "sk": "V tejto lekcii je slovo pštros.",
+      "czph": "naj bot rýjan ný mí kham vá nok kradžók thét"
+    }
+  ]
+}

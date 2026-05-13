@@ -224,46 +224,46 @@
   ],
   "sentences": [
     {
-      "th": "เขา ทำงาน ที่ โรงพยาบาล",
-      "cz": "On pracuje v nemocnici.",
-      "sk": "On pracuje v nemocnici.",
-      "czph": "khau tham gán thí róng pha já bán"
+      "th": "ฉัน คิด ว่า รถจักรยาน,มอเตอร์ไซด์ สำคัญ มาก",
+      "cz": "Myslím, že kolo, motocykl je velmi důležité.",
+      "sk": "Myslím, že bicykel, motocykl je veľmi dôležité.",
+      "czph": "čan khyd vá rot džakkraján, mótósaj sam khan mák"
     },
     {
-      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-      "cz": "Rád jím thajské jídlo.",
-      "sk": "Rád jem thajské jedlo.",
-      "czph": "čan čóp kin á hán thaj khrap"
+      "th": "คุณ ชอบ รถจักรยาน ไหม ครับ",
+      "cz": "Máte rád kolo, bicykl?",
+      "sk": "Máte radi bicykel, bicykel?",
+      "czph": "khun čóp rot džak kraján maj khrap"
     },
     {
-      "th": "แมว ตัว นี้ น่ารัก มาก",
-      "cz": "Tato kočka je velmi roztomilá.",
-      "sk": "Táto mačka je veľmi roztomilá.",
-      "czph": "maéu túa ný ná rak mák"
+      "th": "เรา กำลัง พูด ถึง กระดิ่ง",
+      "cz": "Mluvíme o zvonek (kola).",
+      "sk": "Hovoríme o zvonek (kola).",
+      "czph": "rao kam lang phút thúng kradyng"
     },
     {
-      "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-      "cz": "Kudy se jde na toaletu?",
-      "sk": "Kadiaľ sa ide na toaletu?",
-      "czph": "hóng nam jú tháng naj kha"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง สายเบรค",
+      "cz": "On o bovden, lanko moc neví.",
+      "sk": "On o bovden, lanko veľmi nevie.",
+      "czph": "khau maj khój rú rúang sáj brék"
     },
     {
-      "th": "หนังสือ เล่ม นี้ สนุก มาก",
-      "cz": "Tato kniha je velmi zábavná.",
-      "sk": "Táto kniha je veľmi zábavná.",
-      "czph": "nangsú lém ný sanuk mák"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า กระจกนองหลัง",
+      "cz": "Dnes se budeme učit slovo zrcátko (zpětné).",
+      "sk": "Dnes sa budeme učiť slovo zrkadlo (spätné).",
+      "czph": "van ný rao dža rýjan kham vá kradžok móng lang"
     },
     {
-      "th": "รถไฟ จะ ออก กี่ โมง",
-      "cz": "V kolik hodin odjíždí vlak?",
-      "sk": "O koľkej odchádza vlak?",
-      "czph": "rot faj dža aok kí móng"
+      "th": "ครู อธิบาย เรื่อง อานรถ",
+      "cz": "Učitel vysvětluje téma sedlo, sedačka.",
+      "sk": "Učiteľ vysvetľuje tému sedlo, sedadlo.",
+      "czph": "khrú athi báj rúang án rot"
     },
     {
-      "th": "ไป เที่ยว ทะเล กัน เถอะ",
-      "cz": "Pojďme k moři.",
-      "sk": "Poďme k moru.",
-      "czph": "paj thiau thalé kan théóa"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ไฟหน้า",
+      "cz": "V této lekci je slovo světlo přední.",
+      "sk": "V tejto lekcii je slovo predné svetlo.",
+      "czph": "naj bot rýjan ný mí kham vá faj ná"
     }
   ]
 }

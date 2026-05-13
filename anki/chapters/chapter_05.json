@@ -188,46 +188,46 @@
   ],
   "sentences": [
     {
-      "th": "คุณ ชื่อ อะไร คะ",
-      "cz": "Jak se jmenujete?",
-      "sk": "Ako sa voláte?",
-      "czph": "khun čü a raj kha"
+      "th": "ฉัน คิด ว่า เวลา สำคัญ มาก",
+      "cz": "Myslím, že čas je velmi důležité.",
+      "sk": "Myslím, že čas je veľmi dôležité.",
+      "czph": "čan khyd vá velá sam khan mák"
     },
     {
-      "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-      "cz": "Kudy se jde na toaletu?",
-      "sk": "Kadiaľ sa ide na toaletu?",
-      "czph": "hóng nam jú tháng naj kha"
+      "th": "คุณ ชอบ นาฬิกา ไหม ครับ",
+      "cz": "Máte rád hodiny (nky) (…hodin)?",
+      "sk": "Máte radi hodiny (nky) (…hodín)?",
+      "czph": "khun čóp náliká maj khrap"
     },
     {
-      "th": "แมว ตัว นี้ น่ารัก มาก",
-      "cz": "Tato kočka je velmi roztomilá.",
-      "sk": "Táto mačka je veľmi roztomilá.",
-      "czph": "maéu túa ný ná rak mák"
+      "th": "เรา กำลัง พูด ถึง ชั่วโนง",
+      "cz": "Mluvíme o hodina.",
+      "sk": "Hovoríme o hodina.",
+      "czph": "rao kam lang phút thúng čúa móng"
     },
     {
-      "th": "วัน นี้ อากาศ ดี มาก",
-      "cz": "Dnes je velmi hezké počasí.",
-      "sk": "Dnes je veľmi pekné počasie.",
-      "czph": "van ný ákát dý mák"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง นาที",
+      "cz": "On o minuta moc neví.",
+      "sk": "On o minúta veľmi nevie.",
+      "czph": "khau maj khój rú rúang náthý"
     },
     {
-      "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-      "cz": "Včera jsme šli do kina.",
-      "sk": "Včera sme išli do kina.",
-      "czph": "phuak rao paj dú nang múa ván ný"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า วินาที",
+      "cz": "Dnes se budeme učit slovo vteřina.",
+      "sk": "Dnes sa budeme učiť slovo sekunda.",
+      "czph": "van ný rao dža rýjan kham vá vináthý"
     },
     {
-      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-      "cz": "Prosím, jednu horkou kávu.",
-      "sk": "Prosím, jednu horúcu kávu.",
-      "czph": "khó ká fé rón nung kaéu khrap"
+      "th": "ครู อธิบาย เรื่อง ตีหนฃ่ง",
+      "cz": "Učitel vysvětluje téma jedna hodina.",
+      "sk": "Učiteľ vysvetľuje tému jedna hodina.",
+      "czph": "khrú athi báj rúang tý nung"
     },
     {
-      "th": "หนังสือ เล่ม นี้ สนุก มาก",
-      "cz": "Tato kniha je velmi zábavná.",
-      "sk": "Táto kniha je veľmi zábavná.",
-      "czph": "nangsú lém ný sanuk mák"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ตีสอง",
+      "cz": "V této lekci je slovo dvě hodiny.",
+      "sk": "V tejto lekcii je slovo dve hodiny.",
+      "czph": "naj bot rýjan ný mí kham vá tý sóng"
     }
   ]
 }

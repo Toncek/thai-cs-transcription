@@ -224,46 +224,46 @@
   ],
   "sentences": [
     {
-      "th": "พรุ่งนี้ เจอ กัน นะ",
-      "cz": "Uvidíme se zítra.",
-      "sk": "Uvidíme sa zajtra.",
-      "czph": "phrung ný džéó kan na"
+      "th": "ฉัน คิด ว่า โรงเรียน สำคัญ มาก",
+      "cz": "Myslím, že škola je velmi důležité.",
+      "sk": "Myslím, že škola je veľmi dôležité.",
+      "czph": "čan khyd vá róng rýjan sam khan mák"
     },
     {
-      "th": "หนังสือ เล่ม นี้ สนุก มาก",
-      "cz": "Tato kniha je velmi zábavná.",
-      "sk": "Táto kniha je veľmi zábavná.",
-      "czph": "nangsú lém ný sanuk mák"
+      "th": "คุณ ชอบ ครู ไหม ครับ",
+      "cz": "Máte rád učitel?",
+      "sk": "Máte radi učiteľ?",
+      "czph": "khun čóp khrú maj khrap"
     },
     {
-      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-      "cz": "Je tady blízko restaurace?",
-      "sk": "Je tu blízko reštaurácia?",
-      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+      "th": "เรา กำลัง พูด ถึง อาจารย์",
+      "cz": "Mluvíme o učitel, profesor.",
+      "sk": "Hovoríme o učitel, profesor.",
+      "czph": "rao kam lang phút thúng ádžán"
     },
     {
-      "th": "เขา ทำงาน ที่ โรงพยาบาล",
-      "cz": "On pracuje v nemocnici.",
-      "sk": "On pracuje v nemocnici.",
-      "czph": "khau tham gán thí róng pha já bán"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง นักเรียน",
+      "cz": "On o žák, student moc neví.",
+      "sk": "On o žiak, študent veľmi nevie.",
+      "czph": "khau maj khój rú rúang nak rýjan"
     },
     {
-      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-      "cz": "Prosím, jednu horkou kávu.",
-      "sk": "Prosím, jednu horúcu kávu.",
-      "czph": "khó ká fé rón nung kaéu khrap"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า นักศึกษา",
+      "cz": "Dnes se budeme učit slovo student, vysokoškolák.",
+      "sk": "Dnes sa budeme učiť slovo študent, vysokoškolák.",
+      "czph": "van ný rao dža rýjan kham vá nak suksá"
     },
     {
-      "th": "ฉัน รู้สึก ไม่ สบาย",
-      "cz": "Necítím se dobře.",
-      "sk": "Necítim sa dobre.",
-      "czph": "čan rú suk maj sabáj"
+      "th": "ครู อธิบาย เรื่อง ท้องเรียน",
+      "cz": "Učitel vysvětluje téma třída (ve škole).",
+      "sk": "Učiteľ vysvetľuje tému trieda (vo škole).",
+      "czph": "khrú athi báj rúang hóng rýjan"
     },
     {
-      "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-      "cz": "Kudy se jde na toaletu?",
-      "sk": "Kadiaľ sa ide na toaletu?",
-      "czph": "hóng nam jú tháng naj kha"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า กระดานดํา",
+      "cz": "V této lekci je slovo tabule (školní, černá).",
+      "sk": "V tejto lekcii je slovo tabuľa (školská, čierna).",
+      "czph": "naj bot rýjan ný mí kham vá kradán dam"
     }
   ]
 }

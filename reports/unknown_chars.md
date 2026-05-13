@@ -1,6 +1,0 @@
-# Unknown Characters
-
-- `ฦ`
-- `ฺ`
-- ``
-- ``

@@ -200,46 +200,46 @@
   ],
   "sentences": [
     {
-      "th": "วัน นี้ อากาศ ดี มาก",
-      "cz": "Dnes je velmi hezké počasí.",
-      "sk": "Dnes je veľmi pekné počasie.",
-      "czph": "van ný ákát dý mák"
+      "th": "ฉัน คิด ว่า รถยนต์ สำคัญ มาก",
+      "cz": "Myslím, že auto je velmi důležité.",
+      "sk": "Myslím, že auto je veľmi dôležité.",
+      "czph": "čan khyd vá rot jon sam khan mák"
     },
     {
-      "th": "ไป เที่ยว ทะเล กัน เถอะ",
-      "cz": "Pojďme k moři.",
-      "sk": "Poďme k moru.",
-      "czph": "paj thiau thalé kan théóa"
+      "th": "คุณ ชอบ ที่นั่งคนขับ ไหม ครับ",
+      "cz": "Máte rád sedadlo řidiče?",
+      "sk": "Máte radi sedadlo vodiča?",
+      "czph": "khun čóp thý nang khon khap maj khrap"
     },
     {
-      "th": "เขา ทำงาน ที่ โรงพยาบาล",
-      "cz": "On pracuje v nemocnici.",
-      "sk": "On pracuje v nemocnici.",
-      "czph": "khau tham gán thí róng pha já bán"
+      "th": "เรา กำลัง พูด ถึง ที่นั่งด้านหน้า",
+      "cz": "Mluvíme o sedadlo přední.",
+      "sk": "Hovoríme o sedadlo přední.",
+      "czph": "rao kam lang phút thúng thý nang dán ná"
     },
     {
-      "th": "หนังสือ เล่ม นี้ สนุก มาก",
-      "cz": "Tato kniha je velmi zábavná.",
-      "sk": "Táto kniha je veľmi zábavná.",
-      "czph": "nangsú lém ný sanuk mák"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง เข็มขัดนิรภัย",
+      "cz": "On o pás bezpečnostní moc neví.",
+      "sk": "On o bezpečnostný pás veľmi nevie.",
+      "czph": "khau maj khój rú rúang khem khat nyraphaj"
     },
     {
-      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-      "cz": "Nerozumím thajsky.",
-      "sk": "Nerozumiem po thajsky.",
-      "czph": "čan maj khao džaj phá sá thaj kha"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า พวงมาลัย",
+      "cz": "Dnes se budeme učit slovo volant.",
+      "sk": "Dnes sa budeme učiť slovo volant.",
+      "czph": "van ný rao dža rýjan kham vá phuang málaj"
     },
     {
-      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-      "cz": "Tohle jídlo je trochu moc pálivé.",
-      "sk": "Toto jedlo je trochu príliš pikantné.",
-      "czph": "á hán džán ný phet paj nój"
+      "th": "ครู อธิบาย เรื่อง แตร",
+      "cz": "Učitel vysvětluje téma houkačka.",
+      "sk": "Učiteľ vysvetľuje tému klakson.",
+      "czph": "khrú athi báj rúang tré"
     },
     {
-      "th": "คุณ จะ ไป ไหน ครับ",
-      "cz": "Kam jdete?",
-      "sk": "Kam idete?",
-      "czph": "khun dža paj naj khrap"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า กระจกข้าง",
+      "cz": "V této lekci je slovo zrcátko zpětné vnější.",
+      "sk": "V tejto lekcii je slovo vonkajšie spätné zrkadlo.",
+      "czph": "naj bot rýjan ný mí kham vá kradžok kháng"
     }
   ]
 }

@@ -260,46 +260,46 @@
   ],
   "sentences": [
     {
-      "th": "เขา ทำงาน ที่ โรงพยาบาล",
-      "cz": "On pracuje v nemocnici.",
-      "sk": "On pracuje v nemocnici.",
-      "czph": "khau tham gán thí róng pha já bán"
+      "th": "ฉัน คิด ว่า สัตว์ สำคัญ มาก",
+      "cz": "Myslím, že zvířata je velmi důležité.",
+      "sk": "Myslím, že zvieratá je veľmi dôležité.",
+      "czph": "čan khyd vá sat sam khan mák"
     },
     {
-      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-      "cz": "Rád jím thajské jídlo.",
-      "sk": "Rád jem thajské jedlo.",
-      "czph": "čan čóp kin á hán thaj khrap"
+      "th": "คุณ ชอบ สัตว์เลื้อยคลาน ไหม ครับ",
+      "cz": "Máte rád plazi?",
+      "sk": "Máte radi plazy?",
+      "czph": "khun čóp sat luaj khlán maj khrap"
     },
     {
-      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-      "cz": "Je tady blízko restaurace?",
-      "sk": "Je tu blízko reštaurácia?",
-      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+      "th": "เรา กำลัง พูด ถึง จระเข้",
+      "cz": "Mluvíme o krokodýl.",
+      "sk": "Hovoríme o krokodýl.",
+      "czph": "rao kam lang phút thúng džarakhé"
     },
     {
-      "th": "คุณ ชื่อ อะไร คะ",
-      "cz": "Jak se jmenujete?",
-      "sk": "Ako sa voláte?",
-      "czph": "khun čü a raj kha"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง เต่าบก",
+      "cz": "On o želva (sladkovodní) moc neví.",
+      "sk": "On o korytnačka (sladkovodná) veľmi nevie.",
+      "czph": "khau maj khój rú rúang tau bok"
     },
     {
-      "th": "แมว ตัว นี้ น่ารัก มาก",
-      "cz": "Tato kočka je velmi roztomilá.",
-      "sk": "Táto mačka je veľmi roztomilá.",
-      "czph": "maéu túa ný ná rak mák"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า เต่าทะเล",
+      "cz": "Dnes se budeme učit slovo želva (mořská).",
+      "sk": "Dnes sa budeme učiť slovo korytnačka (morská).",
+      "czph": "van ný rao dža rýjan kham vá tau thalé"
     },
     {
-      "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-      "cz": "Včera jsme šli do kina.",
-      "sk": "Včera sme išli do kina.",
-      "czph": "phuak rao paj dú nang múa ván ný"
+      "th": "ครู อธิบาย เรื่อง กระดอง",
+      "cz": "Učitel vysvětluje téma krunýř, ulita (zoo).",
+      "sk": "Učiteľ vysvetľuje tému krunýř, ulita (zoo).",
+      "czph": "khrú athi báj rúang kradóng"
     },
     {
-      "th": "อากาศ หนาว มาก วัน นี้",
-      "cz": "Dnes je velmi chladno.",
-      "sk": "Dnes je veľmi chladno.",
-      "czph": "ákát náu mák van ný"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ปลาไหล",
+      "cz": "V této lekci je slovo úhoř.",
+      "sk": "V tejto lekcii je slovo úhor.",
+      "czph": "naj bot rýjan ný mí kham vá plálai"
     }
   ]
 }

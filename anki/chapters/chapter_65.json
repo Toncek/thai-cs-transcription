@@ -206,46 +206,46 @@
   ],
   "sentences": [
     {
-      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-      "cz": "Nerozumím thajsky.",
-      "sk": "Nerozumiem po thajsky.",
-      "czph": "čan maj khao džaj phá sá thaj kha"
+      "th": "ฉัน คิด ว่า กีฬา สำคัญ มาก",
+      "cz": "Myslím, že sport je velmi důležité.",
+      "sk": "Myslím, že šport je veľmi dôležité.",
+      "czph": "čan khyd vá kýlá sam khan mák"
     },
     {
-      "th": "คุณ จะ ไป ไหน ครับ",
-      "cz": "Kam jdete?",
-      "sk": "Kam idete?",
-      "czph": "khun dža paj naj khrap"
+      "th": "คุณ ชอบ มวยไทย ไหม ครับ",
+      "cz": "Máte rád box (thajský)?",
+      "sk": "Máte radi box (thajský)?",
+      "czph": "khun čóp muaj thaj maj khrap"
     },
     {
-      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-      "cz": "Rád jím thajské jídlo.",
-      "sk": "Rád jem thajské jedlo.",
-      "czph": "čan čóp kin á hán thaj khrap"
+      "th": "เรา กำลัง พูด ถึง ตะกร้อ",
+      "cz": "Mluvíme o fotbal (thajský).",
+      "sk": "Hovoríme o fotbal (thajský).",
+      "czph": "rao kam lang phút thúng takró"
     },
     {
-      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-      "cz": "Tohle jídlo je trochu moc pálivé.",
-      "sk": "Toto jedlo je trochu príliš pikantné.",
-      "czph": "á hán džán ný phet paj nój"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง แข่งรือ",
+      "cz": "On o závody lodí moc neví.",
+      "sk": "On o závody lodí veľmi nevie.",
+      "czph": "khau maj khój rú rúang khéng rúa"
     },
     {
-      "th": "อากาศ หนาว มาก วัน นี้",
-      "cz": "Dnes je velmi chladno.",
-      "sk": "Dnes je veľmi chladno.",
-      "czph": "ákát náu mák van ný"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ซูโม่",
+      "cz": "Dnes se budeme učit slovo sumo.",
+      "sk": "Dnes sa budeme učiť slovo sumo.",
+      "czph": "van ný rao dža rýjan kham vá súmó"
     },
     {
-      "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-      "cz": "Můžete to prosím zopakovat?",
-      "sk": "Môžete to prosím zopakovať?",
-      "czph": "čuaj phút ík khrang daj maj khrap"
+      "th": "ครู อธิบาย เรื่อง ยูโด",
+      "cz": "Učitel vysvětluje téma judo.",
+      "sk": "Učiteľ vysvetľuje tému judo.",
+      "czph": "khrú athi báj rúang júdó"
     },
     {
-      "th": "ฉัน อยาก ซื้อ ของฝาก",
-      "cz": "Chci si koupit suvenýry.",
-      "sk": "Chcem si kúpiť suveníry.",
-      "czph": "čan ják sú khóng fák"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า คาราเต้",
+      "cz": "V této lekci je slovo karate.",
+      "sk": "V tejto lekcii je slovo karate.",
+      "czph": "naj bot rýjan ný mí kham vá kháráté"
     }
   ]
 }

@@ -254,46 +254,46 @@
   ],
   "sentences": [
     {
-      "th": "คุณ ชื่อ อะไร คะ",
-      "cz": "Jak se jmenujete?",
-      "sk": "Ako sa voláte?",
-      "czph": "khun čü a raj kha"
+      "th": "ฉัน คิด ว่า การรักษาพยาบาล สำคัญ มาก",
+      "cz": "Myslím, že zdravotní péče je velmi důležité.",
+      "sk": "Myslím, že zdravotná starostlivosť je veľmi dôležité.",
+      "czph": "čan khyd vá kánraksá phajábán sam khan mák"
     },
     {
-      "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-      "cz": "Můžete to prosím zopakovat?",
-      "sk": "Môžete to prosím zopakovať?",
-      "czph": "čuaj phút ík khrang daj maj khrap"
+      "th": "คุณ ชอบ การเจ็บป็วย / โรค ไหม ครับ",
+      "cz": "Máte rád nemoc, choroba?",
+      "sk": "Máte radi choroba?",
+      "czph": "khun čóp kán džep puaj / rók maj khrap"
     },
     {
-      "th": "ฉัน รู้สึก ไม่ สบาย",
-      "cz": "Necítím se dobře.",
-      "sk": "Necítim sa dobre.",
-      "czph": "čan rú suk maj sabáj"
+      "th": "เรา กำลัง พูด ถึง โรคติดต่อ",
+      "cz": "Mluvíme o přenosná nemoc.",
+      "sk": "Hovoríme o přenosná nemoc.",
+      "czph": "rao kam lang phút thúng rók tyt tó"
     },
     {
-      "th": "หนังสือ เล่ม นี้ สนุก มาก",
-      "cz": "Tato kniha je velmi zábavná.",
-      "sk": "Táto kniha je veľmi zábavná.",
-      "czph": "nangsú lém ný sanuk mák"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง เชื้อโรค",
+      "cz": "On o bakterie moc neví.",
+      "sk": "On o baktérie veľmi nevie.",
+      "czph": "khau maj khój rú rúang čúa rók"
     },
     {
-      "th": "บ้าน ของ เขา ใหญ่ มาก",
-      "cz": "Jeho dům je velmi velký.",
-      "sk": "Jeho dom je veľmi veľký.",
-      "czph": "bán khóng khau jaj mák"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า เชื้อรา",
+      "cz": "Dnes se budeme učit slovo plíseň (med.).",
+      "sk": "Dnes sa budeme učiť slovo pleseň (med.).",
+      "czph": "van ný rao dža rýjan kham vá čúa rá"
     },
     {
-      "th": "รถไฟ จะ ออก กี่ โมง",
-      "cz": "V kolik hodin odjíždí vlak?",
-      "sk": "O koľkej odchádza vlak?",
-      "czph": "rot faj dža aok kí móng"
+      "th": "ครู อธิบาย เรื่อง เชื้อไวรัส",
+      "cz": "Učitel vysvětluje téma virus.",
+      "sk": "Učiteľ vysvetľuje tému vírus.",
+      "czph": "khrú athi báj rúang čúa vajras"
     },
     {
-      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-      "cz": "Tohle jídlo je trochu moc pálivé.",
-      "sk": "Toto jedlo je trochu príliš pikantné.",
-      "czph": "á hán džán ný phet paj nój"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า พิษ (มีพิษ)",
+      "cz": "V této lekci je slovo jedovatý.",
+      "sk": "V tejto lekcii je slovo jedovatý.",
+      "czph": "naj bot rýjan ný mí kham vá phit ( mí phit )"
     }
   ]
 }

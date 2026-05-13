@@ -230,46 +230,46 @@
   ],
   "sentences": [
     {
-      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-      "cz": "Nerozumím thajsky.",
-      "sk": "Nerozumiem po thajsky.",
-      "czph": "čan maj khao džaj phá sá thaj kha"
+      "th": "ฉัน คิด ว่า โลก สำคัญ มาก",
+      "cz": "Myslím, že svět je velmi důležité.",
+      "sk": "Myslím, že svet je veľmi dôležité.",
+      "czph": "čan khyd vá lók sam khan mák"
     },
     {
-      "th": "รถไฟ จะ ออก กี่ โมง",
-      "cz": "V kolik hodin odjíždí vlak?",
-      "sk": "O koľkej odchádza vlak?",
-      "czph": "rot faj dža aok kí móng"
+      "th": "คุณ ชอบ ขั้วโลกเหนือ ไหม ครับ",
+      "cz": "Máte rád severní pól?",
+      "sk": "Máte radi severný pól?",
+      "czph": "khun čóp khua lók núa maj khrap"
     },
     {
-      "th": "พรุ่งนี้ เจอ กัน นะ",
-      "cz": "Uvidíme se zítra.",
-      "sk": "Uvidíme sa zajtra.",
-      "czph": "phrung ný džéó kan na"
+      "th": "เรา กำลัง พูด ถึง ขั้วโลกใต้",
+      "cz": "Mluvíme o jižní pól.",
+      "sk": "Hovoríme o jižní pól.",
+      "czph": "rao kam lang phút thúng khua lók táj"
     },
     {
-      "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-      "cz": "Můžete mi prosím otevřít dveře?",
-      "sk": "Môžete mi prosím otvoriť dvere?",
-      "czph": "čuaj pöt pona tú haj nój khrap"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง เส้นศูนย์สูตร",
+      "cz": "On o rovník moc neví.",
+      "sk": "On o rovník veľmi nevie.",
+      "czph": "khau maj khój rú rúang sén sún sút"
     },
     {
-      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-      "cz": "Tohle jídlo je trochu moc pálivé.",
-      "sk": "Toto jedlo je trochu príliš pikantné.",
-      "czph": "á hán džán ný phet paj nój"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ทวีป",
+      "cz": "Dnes se budeme učit slovo kontinent.",
+      "sk": "Dnes sa budeme učiť slovo kontinent.",
+      "czph": "van ný rao dža rýjan kham vá thvíp"
     },
     {
-      "th": "คุณ ชื่อ อะไร คะ",
-      "cz": "Jak se jmenujete?",
-      "sk": "Ako sa voláte?",
-      "czph": "khun čü a raj kha"
+      "th": "ครู อธิบาย เรื่อง ทวีปอเมริกาหนือ",
+      "cz": "Učitel vysvětluje téma Severní Amerika.",
+      "sk": "Učiteľ vysvetľuje tému Severná Amerika.",
+      "czph": "khrú athi báj rúang thvíp améryká núa"
     },
     {
-      "th": "คุณ จะ ไป ไหน ครับ",
-      "cz": "Kam jdete?",
-      "sk": "Kam idete?",
-      "czph": "khun dža paj naj khrap"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ทวีปอเมริกาใต้",
+      "cz": "V této lekci je slovo Jižní Amerika.",
+      "sk": "V tejto lekcii je slovo Južná Amerika.",
+      "czph": "naj bot rýjan ný mí kham vá thvíp améryká táj"
     }
   ]
 }

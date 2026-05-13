@@ -182,46 +182,46 @@
   ],
   "sentences": [
     {
-      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-      "cz": "Je tady blízko restaurace?",
-      "sk": "Je tu blízko reštaurácia?",
-      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+      "th": "ฉัน คิด ว่า สัตว์ สำคัญ มาก",
+      "cz": "Myslím, že zvířata je velmi důležité.",
+      "sk": "Myslím, že zvieratá je veľmi dôležité.",
+      "czph": "čan khyd vá sat sam khan mák"
     },
     {
-      "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-      "cz": "Můžete mi prosím otevřít dveře?",
-      "sk": "Môžete mi prosím otvoriť dvere?",
-      "czph": "čuaj pöt pona tú haj nój khrap"
+      "th": "คุณ ชอบ แมลง ไหม ครับ",
+      "cz": "Máte rád hmyz?",
+      "sk": "Máte radi hmyz?",
+      "czph": "khun čóp maléng maj khrap"
     },
     {
-      "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-      "cz": "On se učí anglicky.",
-      "sk": "On sa učí po anglicky.",
-      "czph": "khau kam lang rýjan phá sá ang karidt"
+      "th": "เรา กำลัง พูด ถึง ตัวหนอนแมลง",
+      "cz": "Mluvíme o larva.",
+      "sk": "Hovoríme o larva.",
+      "czph": "rao kam lang phút thúng tua nón maléng"
     },
     {
-      "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-      "cz": "Kudy se jde na toaletu?",
-      "sk": "Kadiaľ sa ide na toaletu?",
-      "czph": "hóng nam jú tháng naj kha"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ปลอกดักแด้",
+      "cz": "On o kokon, zámotek moc neví.",
+      "sk": "On o kokon, zámok veľmi nevie.",
+      "czph": "khau maj khój rú rúang plók dak dé"
     },
     {
-      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-      "cz": "Nerozumím thajsky.",
-      "sk": "Nerozumiem po thajsky.",
-      "czph": "čan maj khao džaj phá sá thaj kha"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ตัวบุ้ง",
+      "cz": "Dnes se budeme učit slovo housenka.",
+      "sk": "Dnes sa budeme učiť slovo húsenica.",
+      "czph": "van ný rao dža rýjan kham vá tua bung"
     },
     {
-      "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
-      "cz": "Kolik stojí tahle košile?",
-      "sk": "Koľko stojí táto košeľa?",
-      "czph": "súa túa ný rá khá thao raj kha"
+      "th": "ครู อธิบาย เรื่อง ตัวดักแด้",
+      "cz": "Učitel vysvětluje téma kukla.",
+      "sk": "Učiteľ vysvetľuje tému kukla.",
+      "czph": "khrú athi báj rúang tua dak dé"
     },
     {
-      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-      "cz": "Rád jím thajské jídlo.",
-      "sk": "Rád jem thajské jedlo.",
-      "czph": "čan čóp kin á hán thaj khrap"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ตั๊กแตน",
+      "cz": "V této lekci je slovo kobylka (luční).",
+      "sk": "V tejto lekcii je slovo kobylka (lúčna).",
+      "czph": "naj bot rýjan ný mí kham vá tak katén"
     }
   ]
 }

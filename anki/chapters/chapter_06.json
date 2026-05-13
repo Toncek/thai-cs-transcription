@@ -254,46 +254,46 @@
   ],
   "sentences": [
     {
-      "th": "ไป เที่ยว ทะเล กัน เถอะ",
-      "cz": "Pojďme k moři.",
-      "sk": "Poďme k moru.",
-      "czph": "paj thiau thalé kan théóa"
+      "th": "ฉัน คิด ว่า ครอบครัว สำคัญ มาก",
+      "cz": "Myslím, že rodina je velmi důležité.",
+      "sk": "Myslím, že rodina je veľmi dôležité.",
+      "czph": "čan khyd vá khrób khrúa sam khan mák"
     },
     {
-      "th": "ฉัน รู้สึก ไม่ สบาย",
-      "cz": "Necítím se dobře.",
-      "sk": "Necítim sa dobre.",
-      "czph": "čan rú suk maj sabáj"
+      "th": "คุณ ชอบ ปู็ ไหม ครับ",
+      "cz": "Máte rád dědeček (z otcovy strany)?",
+      "sk": "Máte radi dedko (z otcovej strany)?",
+      "czph": "khun čóp pú maj khrap"
     },
     {
-      "th": "รถไฟ จะ ออก กี่ โมง",
-      "cz": "V kolik hodin odjíždí vlak?",
-      "sk": "O koľkej odchádza vlak?",
-      "czph": "rot faj dža aok kí móng"
+      "th": "เรา กำลัง พูด ถึง ย่า",
+      "cz": "Mluvíme o babička (z otcovy strany).",
+      "sk": "Hovoríme o babička (z otcovy strany).",
+      "czph": "rao kam lang phút thúng já"
     },
     {
-      "th": "คุณ จะ ไป ไหน ครับ",
-      "cz": "Kam jdete?",
-      "sk": "Kam idete?",
-      "czph": "khun dža paj naj khrap"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ตา",
+      "cz": "On o dědeček (z matčiny strany) moc neví.",
+      "sk": "On o dedko (z matkiny strany) veľmi nevie.",
+      "czph": "khau maj khój rú rúang tá"
     },
     {
-      "th": "ฉัน อยาก ซื้อ ของฝาก",
-      "cz": "Chci si koupit suvenýry.",
-      "sk": "Chcem si kúpiť suveníry.",
-      "czph": "čan ják sú khóng fák"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ยาย",
+      "cz": "Dnes se budeme učit slovo babička (z matčiny strany).",
+      "sk": "Dnes sa budeme učiť slovo babička (z matkiny strany).",
+      "czph": "van ný rao dža rýjan kham vá jáj"
     },
     {
-      "th": "หนังสือ เล่ม นี้ สนุก มาก",
-      "cz": "Tato kniha je velmi zábavná.",
-      "sk": "Táto kniha je veľmi zábavná.",
-      "czph": "nangsú lém ný sanuk mák"
+      "th": "ครู อธิบาย เรื่อง ลุง",
+      "cz": "Učitel vysvětluje téma strýc (starší bratr rodičů).",
+      "sk": "Učiteľ vysvetľuje tému strýko (starší brat rodičov).",
+      "czph": "khrú athi báj rúang lung"
     },
     {
-      "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-      "cz": "Můžete to prosím zopakovat?",
-      "sk": "Môžete to prosím zopakovať?",
-      "czph": "čuaj phút ík khrang daj maj khrap"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ปา",
+      "cz": "V této lekci je slovo teta (starší sestra rodičů).",
+      "sk": "V tejto lekcii je slovo teta (staršia sestra rodičov).",
+      "czph": "naj bot rýjan ný mí kham vá pá"
     }
   ]
 }

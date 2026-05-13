@@ -158,46 +158,46 @@
   ],
   "sentences": [
     {
-      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-      "cz": "Rád jím thajské jídlo.",
-      "sk": "Rád jem thajské jedlo.",
-      "czph": "čan čóp kin á hán thaj khrap"
+      "th": "ฉัน คิด ว่า อาชีพ สำคัญ มาก",
+      "cz": "Myslím, že povolání je velmi důležité.",
+      "sk": "Myslím, že povolanie je veľmi dôležité.",
+      "czph": "čan khyd vá áčíp sam khan mák"
     },
     {
-      "th": "คุณ ชื่อ อะไร คะ",
-      "cz": "Jak se jmenujete?",
-      "sk": "Ako sa voláte?",
-      "czph": "khun čü a raj kha"
+      "th": "คุณ ชอบ คน ไหม ครับ",
+      "cz": "Máte rád člověk, osoba?",
+      "sk": "Máte radi človek, osoba?",
+      "czph": "khun čóp khon maj khrap"
     },
     {
-      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-      "cz": "Prosím, jednu horkou kávu.",
-      "sk": "Prosím, jednu horúcu kávu.",
-      "czph": "khó ká fé rón nung kaéu khrap"
+      "th": "เรา กำลัง พูด ถึง ผู้",
+      "cz": "Mluvíme o člověk mající profesi-ve složeninách.",
+      "sk": "Hovoríme o člověk mající profesi-ve složeninách.",
+      "czph": "rao kam lang phút thúng phú"
     },
     {
-      "th": "คุณ จะ ไป ไหน ครับ",
-      "cz": "Kam jdete?",
-      "sk": "Kam idete?",
-      "czph": "khun dža paj naj khrap"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง นัก",
+      "cz": "On o člověk mající znalost-ve složeninách moc neví.",
+      "sk": "On o člověk mající znalost-ve složeninách veľmi nevie.",
+      "czph": "khau maj khój rú rúang nak"
     },
     {
-      "th": "ฉัน รู้สึก ไม่ สบาย",
-      "cz": "Necítím se dobře.",
-      "sk": "Necítim sa dobre.",
-      "czph": "čan rú suk maj sabáj"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ชาว",
+      "cz": "Dnes se budeme učit slovo člověk mající původ- ve složeninách.",
+      "sk": "Dnes sa budeme učiť slovo člověk mající původ- ve složeninách.",
+      "czph": "van ný rao dža rýjan kham vá čáu"
     },
     {
-      "th": "วัน นี้ อากาศ ดี มาก",
-      "cz": "Dnes je velmi hezké počasí.",
-      "sk": "Dnes je veľmi pekné počasie.",
-      "czph": "van ný ákát dý mák"
+      "th": "ครู อธิบาย เรื่อง ช่าง",
+      "cz": "Učitel vysvětluje téma tvůrce, výrobce.",
+      "sk": "Učiteľ vysvetľuje tému tvorca, výrobca.",
+      "czph": "khrú athi báj rúang čáng"
     },
     {
-      "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-      "cz": "Můžete to prosím zopakovat?",
-      "sk": "Môžete to prosím zopakovať?",
-      "czph": "čuaj phút ík khrang daj maj khrap"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ช่างแต่งผม",
+      "cz": "V této lekci je slovo kadeřník.",
+      "sk": "V tejto lekcii je slovo kaderník.",
+      "czph": "naj bot rýjan ný mí kham vá čáng téng phom"
     }
   ]
 }

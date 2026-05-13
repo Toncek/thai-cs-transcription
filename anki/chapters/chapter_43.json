@@ -206,46 +206,46 @@
   ],
   "sentences": [
     {
-      "th": "ฉัน รู้สึก ไม่ สบาย",
-      "cz": "Necítím se dobře.",
-      "sk": "Necítim sa dobre.",
-      "czph": "čan rú suk maj sabáj"
+      "th": "ฉัน คิด ว่า ร่างกายมนุษย์ สำคัญ มาก",
+      "cz": "Myslím, že lidské tělo je velmi důležité.",
+      "sk": "Myslím, že ľudské telo je veľmi dôležité.",
+      "czph": "čan khyd vá ráng káj manut sam khan mák"
     },
     {
-      "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-      "cz": "Můžete mi prosím otevřít dveře?",
-      "sk": "Môžete mi prosím otvoriť dvere?",
-      "czph": "čuaj pöt pona tú haj nój khrap"
+      "th": "คุณ ชอบ โครงกระดกู ไหม ครับ",
+      "cz": "Máte rád kostra?",
+      "sk": "Máte radi kostra?",
+      "czph": "khun čóp khrong kradúk maj khrap"
     },
     {
-      "th": "รถไฟ จะ ออก กี่ โมง",
-      "cz": "V kolik hodin odjíždí vlak?",
-      "sk": "O koľkej odchádza vlak?",
-      "czph": "rot faj dža aok kí móng"
+      "th": "เรา กำลัง พูด ถึง กระโหลกศีรษะ",
+      "cz": "Mluvíme o lebka.",
+      "sk": "Hovoríme o lebka.",
+      "czph": "rao kam lang phút thúng kralók sísa"
     },
     {
-      "th": "เขา ทำงาน ที่ โรงพยาบาล",
-      "cz": "On pracuje v nemocnici.",
-      "sk": "On pracuje v nemocnici.",
-      "czph": "khau tham gán thí róng pha já bán"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง กระดูกสะบัก",
+      "cz": "On o lopatka moc neví.",
+      "sk": "On o lopatka veľmi nevie.",
+      "czph": "khau maj khój rú rúang kradúk sabak"
     },
     {
-      "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-      "cz": "Můžete to prosím zopakovat?",
-      "sk": "Môžete to prosím zopakovať?",
-      "czph": "čuaj phút ík khrang daj maj khrap"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า กระดูกไหปลาร้า",
+      "cz": "Dnes se budeme učit slovo klíční kost.",
+      "sk": "Dnes sa budeme učiť slovo klíčna kost.",
+      "czph": "van ný rao dža rýjan kham vá kradúk hajplárá"
     },
     {
-      "th": "แมว ตัว นี้ น่ารัก มาก",
-      "cz": "Tato kočka je velmi roztomilá.",
-      "sk": "Táto mačka je veľmi roztomilá.",
-      "czph": "maéu túa ný ná rak mák"
+      "th": "ครู อธิบาย เรื่อง กระดูกหน้าอก",
+      "cz": "Učitel vysvětluje téma prsní kost.",
+      "sk": "Učiteľ vysvetľuje tému prsná kost.",
+      "czph": "khrú athi báj rúang kradúk náok"
     },
     {
-      "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-      "cz": "Včera jsme šli do kina.",
-      "sk": "Včera sme išli do kina.",
-      "czph": "phuak rao paj dú nang múa ván ný"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า กระดูกซี่โครง",
+      "cz": "V této lekci je slovo žebro.",
+      "sk": "V tejto lekcii je slovo žebro.",
+      "czph": "naj bot rýjan ný mí kham vá kradúk síkhróng"
     }
   ]
 }

@@ -236,46 +236,46 @@
   ],
   "sentences": [
     {
-      "th": "รถไฟ จะ ออก กี่ โมง",
-      "cz": "V kolik hodin odjíždí vlak?",
-      "sk": "O koľkej odchádza vlak?",
-      "czph": "rot faj dža aok kí móng"
+      "th": "ฉัน คิด ว่า รถยนต์ สำคัญ มาก",
+      "cz": "Myslím, že auto je velmi důležité.",
+      "sk": "Myslím, že auto je veľmi dôležité.",
+      "czph": "čan khyd vá rot jon sam khan mák"
     },
     {
-      "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-      "cz": "Můžete mi prosím otevřít dveře?",
-      "sk": "Môžete mi prosím otvoriť dvere?",
-      "czph": "čuaj pöt pona tú haj nój khrap"
+      "th": "คุณ ชอบ ปายทะเบียนรถ ไหม ครับ",
+      "cz": "Máte rád poznávací značka?",
+      "sk": "Máte radi poznávacia značka?",
+      "czph": "khun čóp páj thabijan rot maj khrap"
     },
     {
-      "th": "คุณ จะ ไป ไหน ครับ",
-      "cz": "Kam jdete?",
-      "sk": "Kam idete?",
-      "czph": "khun dža paj naj khrap"
+      "th": "เรา กำลัง พูด ถึง ไฟหน้า",
+      "cz": "Mluvíme o světla přední.",
+      "sk": "Hovoríme o světla přední.",
+      "czph": "rao kam lang phút thúng faj ná"
     },
     {
-      "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-      "cz": "Můžete to prosím zopakovat?",
-      "sk": "Môžete to prosím zopakovať?",
-      "czph": "čuaj phút ík khrang daj maj khrap"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ไฟเลี้ยว",
+      "cz": "On o světla směrová moc neví.",
+      "sk": "On o smerové svetlá veľmi nevie.",
+      "czph": "khau maj khój rú rúang faj líjao"
     },
     {
-      "th": "ฉัน อยาก ซื้อ ของฝาก",
-      "cz": "Chci si koupit suvenýry.",
-      "sk": "Chcem si kúpiť suveníry.",
-      "czph": "čan ják sú khóng fák"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ไฟจอดรถ",
+      "cz": "Dnes se budeme učit slovo světla parkovací.",
+      "sk": "Dnes sa budeme učiť slovo parkovacie svetlá.",
+      "czph": "van ný rao dža rýjan kham vá faj džót rot"
     },
     {
-      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-      "cz": "Je tady blízko restaurace?",
-      "sk": "Je tu blízko reštaurácia?",
-      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+      "th": "ครู อธิบาย เรื่อง กันชนหน้า",
+      "cz": "Učitel vysvětluje téma nárazník přední.",
+      "sk": "Učiteľ vysvetľuje tému predný nárazník.",
+      "czph": "khrú athi báj rúang kančon ná"
     },
     {
-      "th": "พรุ่งนี้ เจอ กัน นะ",
-      "cz": "Uvidíme se zítra.",
-      "sk": "Uvidíme sa zajtra.",
-      "czph": "phrung ný džéó kan na"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ฝากระโปรงหน้า",
+      "cz": "V této lekci je slovo kapota přední.",
+      "sk": "V tejto lekcii je slovo predná kapota.",
+      "czph": "naj bot rýjan ný mí kham vá fá krapróng ná"
     }
   ]
 }

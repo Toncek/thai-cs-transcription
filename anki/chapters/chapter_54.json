@@ -212,46 +212,46 @@
   ],
   "sentences": [
     {
-      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-      "cz": "Prosím, jednu horkou kávu.",
-      "sk": "Prosím, jednu horúcu kávu.",
-      "czph": "khó ká fé rón nung kaéu khrap"
+      "th": "ฉัน คิด ว่า ที่ทํางาน สำคัญ มาก",
+      "cz": "Myslím, že kancelář, úřad je velmi důležité.",
+      "sk": "Myslím, že kancelária, úrad je veľmi dôležité.",
+      "czph": "čan khyd vá thý tham nán sam khan mák"
     },
     {
-      "th": "พรุ่งนี้ เจอ กัน นะ",
-      "cz": "Uvidíme se zítra.",
-      "sk": "Uvidíme sa zajtra.",
-      "czph": "phrung ný džéó kan na"
+      "th": "คุณ ชอบ โต๊ะ ไหม ครับ",
+      "cz": "Máte rád stůl, psací stůl?",
+      "sk": "Máte radi stôl, písací stôl?",
+      "czph": "khun čóp to maj khrap"
     },
     {
-      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-      "cz": "Je tady blízko restaurace?",
-      "sk": "Je tu blízko reštaurácia?",
-      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+      "th": "เรา กำลัง พูด ถึง เก้าอี้",
+      "cz": "Mluvíme o židle.",
+      "sk": "Hovoríme o židle.",
+      "czph": "rao kam lang phút thúng kau í"
     },
     {
-      "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-      "cz": "Můžete to prosím zopakovat?",
-      "sk": "Môžete to prosím zopakovať?",
-      "czph": "čuaj phút ík khrang daj maj khrap"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ถังผง",
+      "cz": "On o odpadkový koš moc neví.",
+      "sk": "On o odpadkový kôš veľmi nevie.",
+      "czph": "khau maj khój rú rúang thangphong"
     },
     {
-      "th": "คุณ จะ ไป ไหน ครับ",
-      "cz": "Kam jdete?",
-      "sk": "Kam idete?",
-      "czph": "khun dža paj naj khrap"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า โทรศัพ์",
+      "cz": "Dnes se budeme učit slovo telefon.",
+      "sk": "Dnes sa budeme učiť slovo telefón.",
+      "czph": "van ný rao dža rýjan kham vá thórasap"
     },
     {
-      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-      "cz": "Nerozumím thajsky.",
-      "sk": "Nerozumiem po thajsky.",
-      "czph": "čan maj khao džaj phá sá thaj kha"
+      "th": "ครู อธิบาย เรื่อง ที่ใส่ดินสอ",
+      "cz": "Učitel vysvětluje téma stojan na tužky.",
+      "sk": "Učiteľ vysvetľuje tému stojan na ceruzky.",
+      "czph": "khrú athi báj rúang thý saj dynsó"
     },
     {
-      "th": "วัน นี้ อากาศ ดี มาก",
-      "cz": "Dnes je velmi hezké počasí.",
-      "sk": "Dnes je veľmi pekné počasie.",
-      "czph": "van ný ákát dý mák"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ลิ้นชัก",
+      "cz": "V této lekci je slovo zásuvka (u stolu).",
+      "sk": "V tejto lekcii je slovo zásuvka (pri stole).",
+      "czph": "naj bot rýjan ný mí kham vá linčak"
     }
   ]
 }

@@ -140,46 +140,46 @@
   ],
   "sentences": [
     {
-      "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-      "cz": "Můžete to prosím zopakovat?",
-      "sk": "Môžete to prosím zopakovať?",
-      "czph": "čuaj phút ík khrang daj maj khrap"
+      "th": "ฉัน คิด ว่า ลูกประคํา สำคัญ มาก",
+      "cz": "Myslím, že růženec je velmi důležité.",
+      "sk": "Myslím, že růženec je veľmi dôležité.",
+      "czph": "čan khyd vá lúk prakham sam khan mák"
     },
     {
-      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-      "cz": "Tohle jídlo je trochu moc pálivé.",
-      "sk": "Toto jedlo je trochu príliš pikantné.",
-      "czph": "á hán džán ný phet paj nój"
+      "th": "คุณ ชอบ จีวร ไหม ครับ",
+      "cz": "Máte rád roucho mnišské?",
+      "sk": "Máte radi roucho mnišské?",
+      "czph": "khun čóp džívón maj khrap"
     },
     {
-      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-      "cz": "Rád jím thajské jídlo.",
-      "sk": "Rád jem thajské jedlo.",
-      "czph": "čan čóp kin á hán thaj khrap"
+      "th": "เรา กำลัง พูด ถึง พระไตรปูฎก",
+      "cz": "Mluvíme o písmo svaté (buddh.).",
+      "sk": "Hovoríme o svaté písmo (buddh.).",
+      "czph": "rao kam lang phút thúng phra trajpidok"
     },
     {
-      "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-      "cz": "On se učí anglicky.",
-      "sk": "On sa učí po anglicky.",
-      "czph": "khau kam lang rýjan phá sá ang karidt"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง เจดีย์",
+      "cz": "On o pagoda moc neví.",
+      "sk": "On o pagoda veľmi nevie.",
+      "czph": "khau maj khój rú rúang džédý"
     },
     {
-      "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-      "cz": "Můžete mi prosím otevřít dveře?",
-      "sk": "Môžete mi prosím otvoriť dvere?",
-      "czph": "čuaj pöt pona tú haj nój khrap"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ตู้รับบริจาค",
+      "cz": "Dnes se budeme učit slovo skřínka na dary.",
+      "sk": "Dnes sa budeme učiť slovo skrinka na dary.",
+      "czph": "van ný rao dža rýjan kham vá tú rap borydžák"
     },
     {
-      "th": "ไป เที่ยว ทะเล กัน เถอะ",
-      "cz": "Pojďme k moři.",
-      "sk": "Poďme k moru.",
-      "czph": "paj thiau thalé kan théóa"
+      "th": "ครู อธิบาย เรื่อง เซียมซ ี",
+      "cz": "Učitel vysvětluje téma psaná věštba.",
+      "sk": "Učiteľ vysvetľuje tému písaná veštba.",
+      "czph": "khrú athi báj rúang siam sa í"
     },
     {
-      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-      "cz": "Prosím, jednu horkou kávu.",
-      "sk": "Prosím, jednu horúcu kávu.",
-      "czph": "khó ká fé rón nung kaéu khrap"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า พุทธศาสนิกชน",
+      "cz": "V této lekci je slovo buddhista.",
+      "sk": "V tejto lekcii je slovo buddhista.",
+      "czph": "naj bot rýjan ný mí kham vá phut tha sátsanykakhon"
     }
   ]
 }

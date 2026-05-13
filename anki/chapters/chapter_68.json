@@ -230,46 +230,46 @@
   ],
   "sentences": [
     {
-      "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-      "cz": "Můžete mi prosím otevřít dveře?",
-      "sk": "Môžete mi prosím otvoriť dvere?",
-      "czph": "čuaj pöt pona tú haj nój khrap"
+      "th": "ฉัน คิด ว่า เครื่องแต่งกาย สำคัญ มาก",
+      "cz": "Myslím, že kostým (tradiční) je velmi důležité.",
+      "sk": "Myslím, že kostým (tradičný) je veľmi dôležité.",
+      "czph": "čan khyd vá khrúang téng káj sam khan mák"
     },
     {
-      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-      "cz": "Rád jím thajské jídlo.",
-      "sk": "Rád jem thajské jedlo.",
-      "czph": "čan čóp kin á hán thaj khrap"
+      "th": "คุณ ชอบ เครื่องแต่งญี่ปุ็น ไหม ครับ",
+      "cz": "Máte rád kostým (japonský trad.)?",
+      "sk": "Máte radi kostým (japonský trad.)?",
+      "czph": "khun čóp khrúang téng káj jípun maj khrap"
     },
     {
-      "th": "บ้าน ของ เขา ใหญ่ มาก",
-      "cz": "Jeho dům je velmi velký.",
-      "sk": "Jeho dom je veľmi veľký.",
-      "czph": "bán khóng khau jaj mák"
+      "th": "เรา กำลัง พูด ถึง เสื้อคลุมกิโมโน",
+      "cz": "Mluvíme o plášť pánský, kimono.",
+      "sk": "Hovoríme o plášť pánský, kimono.",
+      "czph": "rao kam lang phút thúng súa khlum kymónó"
     },
     {
-      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-      "cz": "Nerozumím thajsky.",
-      "sk": "Nerozumiem po thajsky.",
-      "czph": "čan maj khao džaj phá sá thaj kha"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง กางเกงฮากามะ",
+      "cz": "On o kalhoty pánské (Jap.) moc neví.",
+      "sk": "On o pánske nohavice (jap.) veľmi nevie.",
+      "czph": "khau maj khój rú rúang káng kéng hakama"
     },
     {
-      "th": "คุณ จะ ไป ไหน ครับ",
-      "cz": "Kam jdete?",
-      "sk": "Kam idete?",
-      "czph": "khun dža paj naj khrap"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า กิโมโน",
+      "cz": "Dnes se budeme učit slovo kimono (ženské, Jap.).",
+      "sk": "Dnes sa budeme učiť slovo kimono (ženské, jap.).",
+      "czph": "van ný rao dža rýjan kham vá kymónó"
     },
     {
-      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-      "cz": "Je tady blízko restaurace?",
-      "sk": "Je tu blízko reštaurácia?",
-      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+      "th": "ครู อธิบาย เรื่อง ผ้าโอบิ",
+      "cz": "Učitel vysvětluje téma šerpa ke kimonu.",
+      "sk": "Učiteľ vysvetľuje tému šerpa ku kimonu.",
+      "czph": "khrú athi báj rúang phá óbi"
     },
     {
-      "th": "รถไฟ จะ ออก กี่ โมง",
-      "cz": "V kolik hodin odjíždí vlak?",
-      "sk": "O koľkej odchádza vlak?",
-      "czph": "rot faj dža aok kí móng"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า สายรัดโอบิ",
+      "cz": "V této lekci je slovo stuha na šerpě kimona.",
+      "sk": "V tejto lekcii je slovo stuha na šerpe kimona.",
+      "czph": "naj bot rýjan ný mí kham vá sájrat óbi"
     }
   ]
 }

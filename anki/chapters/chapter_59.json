@@ -116,46 +116,46 @@
   ],
   "sentences": [
     {
-      "th": "หนังสือ เล่ม นี้ สนุก มาก",
-      "cz": "Tato kniha je velmi zábavná.",
-      "sk": "Táto kniha je veľmi zábavná.",
-      "czph": "nangsú lém ný sanuk mák"
+      "th": "ฉัน คิด ว่า ภูมิลําเนา สำคัญ มาก",
+      "cz": "Myslím, že bydliště (sídlo) je velmi důležité.",
+      "sk": "Myslím, že bydlisko (sídlo) je veľmi dôležité.",
+      "czph": "čan khyd vá phúmlamnau sam khan mák"
     },
     {
-      "th": "ไป เที่ยว ทะเล กัน เถอะ",
-      "cz": "Pojďme k moři.",
-      "sk": "Poďme k moru.",
-      "czph": "paj thiau thalé kan théóa"
+      "th": "คุณ ชอบ จดทะเบียนสมรส ไหม ครับ",
+      "cz": "Máte rád registrace manželství?",
+      "sk": "Máte radi registrácia sobáša?",
+      "czph": "khun čóp džot thabíjan somrot maj khrap"
     },
     {
-      "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-      "cz": "On se učí anglicky.",
-      "sk": "On sa učí po anglicky.",
-      "czph": "khau kam lang rýjan phá sá ang karidt"
+      "th": "เรา กำลัง พูด ถึง ใบทะเบียนสมรส",
+      "cz": "Mluvíme o oddací list.",
+      "sk": "Hovoríme o odvodný list.",
+      "czph": "rao kam lang phút thúng baj thabíjan somrot"
     },
     {
-      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-      "cz": "Tohle jídlo je trochu moc pálivé.",
-      "sk": "Toto jedlo je trochu príliš pikantné.",
-      "czph": "á hán džán ný phet paj nój"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง จดทะเบียนหย่า",
+      "cz": "On o registrace rozvodu moc neví.",
+      "sk": "On o registrácia rozvodu veľmi nevie.",
+      "czph": "khau maj khój rú rúang džot thabíjan já"
     },
     {
-      "th": "แมว ตัว นี้ น่ารัก มาก",
-      "cz": "Tato kočka je velmi roztomilá.",
-      "sk": "Táto mačka je veľmi roztomilá.",
-      "czph": "maéu túa ný ná rak mák"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า สูติบัตร",
+      "cz": "Dnes se budeme učit slovo rodný list.",
+      "sk": "Dnes sa budeme učiť slovo rodný list.",
+      "czph": "van ný rao dža rýjan kham vá súty bat"
     },
     {
-      "th": "พรุ่งนี้ เจอ กัน นะ",
-      "cz": "Uvidíme se zítra.",
-      "sk": "Uvidíme sa zajtra.",
-      "czph": "phrung ný džéó kan na"
+      "th": "ครู อธิบาย เรื่อง แจ้งเกิด",
+      "cz": "Učitel vysvětluje téma ohlášení narození.",
+      "sk": "Učiteľ vysvetľuje tému ohlášení narození.",
+      "czph": "khrú athi báj rúang džéng két"
     },
     {
-      "th": "บ้าน ของ เขา ใหญ่ มาก",
-      "cz": "Jeho dům je velmi velký.",
-      "sk": "Jeho dom je veľmi veľký.",
-      "czph": "bán khóng khau jaj mák"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ใบมรณบัตร",
+      "cz": "V této lekci je slovo úmrtní list.",
+      "sk": "V tejto lekcii je slovo úmrtný list.",
+      "czph": "naj bot rýjan ný mí kham vá baj morana bát"
     }
   ]
 }

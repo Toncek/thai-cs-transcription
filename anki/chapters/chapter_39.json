@@ -146,46 +146,46 @@
   ],
   "sentences": [
     {
-      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-      "cz": "Tohle jídlo je trochu moc pálivé.",
-      "sk": "Toto jedlo je trochu príliš pikantné.",
-      "czph": "á hán džán ný phet paj nój"
+      "th": "ฉัน คิด ว่า หิ้ว สำคัญ มาก",
+      "cz": "Myslím, že nést je velmi důležité.",
+      "sk": "Myslím, že niesť je veľmi dôležité.",
+      "czph": "čan khyd vá hýju sam khan mák"
     },
     {
-      "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-      "cz": "Můžete to prosím zopakovat?",
-      "sk": "Môžete to prosím zopakovať?",
-      "czph": "čuaj phút ík khrang daj maj khrap"
+      "th": "คุณ ชอบ ดึง ไหม ครับ",
+      "cz": "Máte rád táhnout?",
+      "sk": "Máte radi táhnout?",
+      "czph": "khun čóp dung maj khrap"
     },
     {
-      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-      "cz": "Je tady blízko restaurace?",
-      "sk": "Je tu blízko reštaurácia?",
-      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+      "th": "เรา กำลัง พูด ถึง ผูก",
+      "cz": "Mluvíme o vázat, svazovat.",
+      "sk": "Hovoríme o viazať, spájať.",
+      "czph": "rao kam lang phút thúng phúk"
     },
     {
-      "th": "หนังสือ เล่ม นี้ สนุก มาก",
-      "cz": "Tato kniha je velmi zábavná.",
-      "sk": "Táto kniha je veľmi zábavná.",
-      "czph": "nangsú lém ný sanuk mák"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง เก็บ",
+      "cz": "On o trhat, sklízet moc neví.",
+      "sk": "On o trhať, zbierať veľmi nevie.",
+      "czph": "khau maj khój rú rúang kep"
     },
     {
-      "th": "รถไฟ จะ ออก กี่ โมง",
-      "cz": "V kolik hodin odjíždí vlak?",
-      "sk": "O koľkej odchádza vlak?",
-      "czph": "rot faj dža aok kí móng"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ปอก",
+      "cz": "Dnes se budeme učit slovo loupat.",
+      "sk": "Dnes sa budeme učiť slovo lúpať.",
+      "czph": "van ný rao dža rýjan kham vá pók"
     },
     {
-      "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-      "cz": "Včera jsme šli do kina.",
-      "sk": "Včera sme išli do kina.",
-      "czph": "phuak rao paj dú nang múa ván ný"
+      "th": "ครู อธิบาย เรื่อง กัด",
+      "cz": "Učitel vysvětluje téma kousat, štípat.",
+      "sk": "Učiteľ vysvetľuje tému kúsať, štípať.",
+      "czph": "khrú athi báj rúang kat"
     },
     {
-      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-      "cz": "Prosím, jednu horkou kávu.",
-      "sk": "Prosím, jednu horúcu kávu.",
-      "czph": "khó ká fé rón nung kaéu khrap"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ปฺน",
+      "cz": "V této lekci je slovo lézt, šplhat.",
+      "sk": "V tejto lekcii je slovo liezť, šplhať.",
+      "czph": "naj bot rýjan ný mí kham vá pín"
     }
   ]
 }

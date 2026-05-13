@@ -128,46 +128,46 @@
   ],
   "sentences": [
     {
-      "th": "พรุ่งนี้ เจอ กัน นะ",
-      "cz": "Uvidíme se zítra.",
-      "sk": "Uvidíme sa zajtra.",
-      "czph": "phrung ný džéó kan na"
+      "th": "ฉัน คิด ว่า กริยา สำคัญ มาก",
+      "cz": "Myslím, že slovesa je velmi důležité.",
+      "sk": "Myslím, že slovesa je veľmi dôležité.",
+      "czph": "čan khyd vá kryjá sam khan mák"
     },
     {
-      "th": "รถไฟ จะ ออก กี่ โมง",
-      "cz": "V kolik hodin odjíždí vlak?",
-      "sk": "O koľkej odchádza vlak?",
-      "czph": "rot faj dža aok kí móng"
+      "th": "คุณ ชอบ เป่น ไหม ครับ",
+      "cz": "Máte rád být (něčím, někým)?",
+      "sk": "Máte radi byť (niečím, niekým)?",
+      "czph": "khun čóp pen maj khrap"
     },
     {
-      "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-      "cz": "Máte rádi čaj nebo kávu?",
-      "sk": "Máte radi čaj alebo kávu?",
-      "czph": "khun čóp dúm čá rú ká fé"
+      "th": "เรา กำลัง พูด ถึง อยู่",
+      "cz": "Mluvíme o být (někde).",
+      "sk": "Hovoríme o být (někde).",
+      "czph": "rao kam lang phút thúng jú"
     },
     {
-      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-      "cz": "Nerozumím thajsky.",
-      "sk": "Nerozumiem po thajsky.",
-      "czph": "čan maj khao džaj phá sá thaj kha"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง มี",
+      "cz": "On o mít, vlastnit moc neví.",
+      "sk": "On o mať, vlastniť veľmi nevie.",
+      "czph": "khau maj khój rú rúang mí"
     },
     {
-      "th": "หนังสือ เล่ม นี้ สนุก มาก",
-      "cz": "Tato kniha je velmi zábavná.",
-      "sk": "Táto kniha je veľmi zábavná.",
-      "czph": "nangsú lém ný sanuk mák"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ชอบ / รัก",
+      "cz": "Dnes se budeme učit slovo mít rád, líbit se.",
+      "sk": "Dnes sa budeme učiť slovo mať rád, páčiť sa.",
+      "czph": "van ný rao dža rýjan kham vá čóp / rak"
     },
     {
-      "th": "เขา ทำงาน ที่ โรงพยาบาล",
-      "cz": "On pracuje v nemocnici.",
-      "sk": "On pracuje v nemocnici.",
-      "czph": "khau tham gán thí róng pha já bán"
+      "th": "ครู อธิบาย เรื่อง อยาก",
+      "cz": "Učitel vysvětluje téma chtít.",
+      "sk": "Učiteľ vysvetľuje tému chcieť.",
+      "czph": "khrú athi báj rúang ják"
     },
     {
-      "th": "ไป เที่ยว ทะเล กัน เถอะ",
-      "cz": "Pojďme k moři.",
-      "sk": "Poďme k moru.",
-      "czph": "paj thiau thalé kan théóa"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ขอ",
+      "cz": "V této lekci je slovo potřebovat.",
+      "sk": "V tejto lekcii je slovo potrebovať.",
+      "czph": "naj bot rýjan ný mí kham vá khó"
     }
   ]
 }

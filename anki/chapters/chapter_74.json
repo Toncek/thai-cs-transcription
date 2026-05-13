@@ -164,46 +164,46 @@
   ],
   "sentences": [
     {
-      "th": "คุณ ชื่อ อะไร คะ",
-      "cz": "Jak se jmenujete?",
-      "sk": "Ako sa voláte?",
-      "czph": "khun čü a raj kha"
+      "th": "ฉัน คิด ว่า จังหวัด สำคัญ มาก",
+      "cz": "Myslím, že provincie je velmi důležité.",
+      "sk": "Myslím, že provincie je veľmi dôležité.",
+      "czph": "čan khyd vá džang vat sam khan mák"
     },
     {
-      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-      "cz": "Prosím, jednu horkou kávu.",
-      "sk": "Prosím, jednu horúcu kávu.",
-      "czph": "khó ká fé rón nung kaéu khrap"
+      "th": "คุณ ชอบ อํานาจเจริญ ไหม ครับ",
+      "cz": "Máte rád Amnat Charoen?",
+      "sk": "Máte radi Amnat Charoen?",
+      "czph": "khun čóp amnát džarén maj khrap"
     },
     {
-      "th": "ฉัน รู้สึก ไม่ สบาย",
-      "cz": "Necítím se dobře.",
-      "sk": "Necítim sa dobre.",
-      "czph": "čan rú suk maj sabáj"
+      "th": "เรา กำลัง พูด ถึง อางทอง",
+      "cz": "Mluvíme o Ang Thong.",
+      "sk": "Hovoríme o Ang Thong.",
+      "czph": "rao kam lang phút thúng áng thong"
     },
     {
-      "th": "ไป เที่ยว ทะเล กัน เถอะ",
-      "cz": "Pojďme k moři.",
-      "sk": "Poďme k moru.",
-      "czph": "paj thiau thalé kan théóa"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง อยุธยา",
+      "cz": "On o Ayuthaya moc neví.",
+      "sk": "On o Ayuthaya veľmi nevie.",
+      "czph": "khau maj khój rú rúang ajuthajá"
     },
     {
-      "th": "วัน นี้ อากาศ ดี มาก",
-      "cz": "Dnes je velmi hezké počasí.",
-      "sk": "Dnes je veľmi pekné počasie.",
-      "czph": "van ný ákát dý mák"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า กรุงเทพ",
+      "cz": "Dnes se budeme učit slovo Bangkok.",
+      "sk": "Dnes sa budeme učiť slovo Bangkok.",
+      "czph": "van ný rao dža rýjan kham vá krung thép"
     },
     {
-      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-      "cz": "Rád jím thajské jídlo.",
-      "sk": "Rád jem thajské jedlo.",
-      "czph": "čan čóp kin á hán thaj khrap"
+      "th": "ครู อธิบาย เรื่อง บุรีรัมย",
+      "cz": "Učitel vysvětluje téma Buriram.",
+      "sk": "Učiteľ vysvetľuje tému Buriram.",
+      "czph": "khrú athi báj rúang burý ram"
     },
     {
-      "th": "แมว ตัว นี้ น่ารัก มาก",
-      "cz": "Tato kočka je velmi roztomilá.",
-      "sk": "Táto mačka je veľmi roztomilá.",
-      "czph": "maéu túa ný ná rak mák"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ฉะเชิงเทรา",
+      "cz": "V této lekci je slovo Chachoengsao.",
+      "sk": "V tejto lekcii je slovo Chachoengsao.",
+      "czph": "naj bot rýjan ný mí kham vá čačengsao"
     }
   ]
 }

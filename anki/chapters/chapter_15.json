@@ -314,46 +314,46 @@
   ],
   "sentences": [
     {
-      "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-      "cz": "Včera jsme šli do kina.",
-      "sk": "Včera sme išli do kina.",
-      "czph": "phuak rao paj dú nang múa ván ný"
+      "th": "ฉัน คิด ว่า ชําระล้าง สำคัญ มาก",
+      "cz": "Myslím, že úklid, praní je velmi důležité.",
+      "sk": "Myslím, že upratovanie, pranie je veľmi dôležité.",
+      "czph": "čan khyd vá čam ra láng sam khan mák"
     },
     {
-      "th": "คุณ ชื่อ อะไร คะ",
-      "cz": "Jak se jmenujete?",
-      "sk": "Ako sa voláte?",
-      "czph": "khun čü a raj kha"
+      "th": "คุณ ชอบ ที่รองรีด ไหม ครับ",
+      "cz": "Máte rád žehlící prkno?",
+      "sk": "Máte radi žehliaca doska?",
+      "czph": "khun čóp thý róng rýt maj khrap"
     },
     {
-      "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-      "cz": "On se učí anglicky.",
-      "sk": "On sa učí po anglicky.",
-      "czph": "khau kam lang rýjan phá sá ang karidt"
+      "th": "เรา กำลัง พูด ถึง เครื่องซักผ้า",
+      "cz": "Mluvíme o pračka.",
+      "sk": "Hovoríme o pračka.",
+      "czph": "rao kam lang phút thúng khrúang sak phá"
     },
     {
-      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-      "cz": "Rád jím thajské jídlo.",
-      "sk": "Rád jem thajské jedlo.",
-      "czph": "čan čóp kin á hán thaj khrap"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง เครื่องอบผ้า",
+      "cz": "On o ždímačka moc neví.",
+      "sk": "On o šťavač veľmi nevie.",
+      "czph": "khau maj khój rú rúang khrúang op phá"
     },
     {
-      "th": "ฉัน รู้สึก ไม่ สบาย",
-      "cz": "Necítím se dobře.",
-      "sk": "Necítim sa dobre.",
-      "czph": "čan rú suk maj sabáj"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ถังนํ้า",
+      "cz": "Dnes se budeme učit slovo vědro, kbelík.",
+      "sk": "Dnes sa budeme učiť slovo vedro, kýbeľ.",
+      "czph": "van ný rao dža rýjan kham vá tháng nám"
     },
     {
-      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-      "cz": "Tohle jídlo je trochu moc pálivé.",
-      "sk": "Toto jedlo je trochu príliš pikantné.",
-      "czph": "á hán džán ný phet paj nój"
+      "th": "ครู อธิบาย เรื่อง ไม้กวาด",
+      "cz": "Učitel vysvětluje téma koště, smeták.",
+      "sk": "Učiteľ vysvetľuje tému metla, zametač.",
+      "czph": "khrú athi báj rúang máj kvát"
     },
     {
-      "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-      "cz": "Máte rádi čaj nebo kávu?",
-      "sk": "Máte radi čaj alebo kávu?",
-      "czph": "khun čóp dúm čá rú ká fé"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ไม้ฦ๊พึ้น",
+      "cz": "V této lekci je slovo mop (hadrový smeták).",
+      "sk": "V tejto lekcii je slovo mop (handrový zametač).",
+      "czph": "naj bot rýjan ný mí kham vá máj thú phún"
     }
   ]
 }

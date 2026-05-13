@@ -398,46 +398,46 @@
   ],
   "sentences": [
     {
-      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-      "cz": "Prosím, jednu horkou kávu.",
-      "sk": "Prosím, jednu horúcu kávu.",
-      "czph": "khó ká fé rón nung kaéu khrap"
+      "th": "ฉัน คิด ว่า อักขระ สำคัญ มาก",
+      "cz": "Myslím, že abeceda je velmi důležité.",
+      "sk": "Myslím, že abeceda je veľmi dôležité.",
+      "czph": "čan khyd vá ak kcha rá sam khan mák"
     },
     {
-      "th": "แมว ตัว นี้ น่ารัก มาก",
-      "cz": "Tato kočka je velmi roztomilá.",
-      "sk": "Táto mačka je veľmi roztomilá.",
-      "czph": "maéu túa ný ná rak mák"
+      "th": "คุณ ชอบ อักษร ไหม ครับ",
+      "cz": "Máte rád souhlásky?",
+      "sk": "Máte radi súhlásky?",
+      "czph": "khun čóp ak son maj khrap"
     },
     {
-      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-      "cz": "Je tady blízko restaurace?",
-      "sk": "Je tu blízko reštaurácia?",
-      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+      "th": "เรา กำลัง พูด ถึง ก ไก่",
+      "cz": "Mluvíme o kó kaj.",
+      "sk": "Hovoríme o kó kaj.",
+      "czph": "rao kam lang phút thúng ka kaj"
     },
     {
-      "th": "หนังสือ เล่ม นี้ สนุก มาก",
-      "cz": "Tato kniha je velmi zábavná.",
-      "sk": "Táto kniha je veľmi zábavná.",
-      "czph": "nangsú lém ný sanuk mák"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ข ไข่",
+      "cz": "On o khó khaj moc neví.",
+      "sk": "On o khó khaj veľmi nevie.",
+      "czph": "khau maj khój rú rúang kha khaj"
     },
     {
-      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-      "cz": "Tohle jídlo je trochu moc pálivé.",
-      "sk": "Toto jedlo je trochu príliš pikantné.",
-      "czph": "á hán džán ný phet paj nój"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ฃ ฃวด",
+      "cz": "Dnes se budeme učit slovo khó khúat.",
+      "sk": "Dnes sa budeme učiť slovo khó khúat.",
+      "czph": "van ný rao dža rýjan kham vá kha khuat"
     },
     {
-      "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-      "cz": "Kudy se jde na toaletu?",
-      "sk": "Kadiaľ sa ide na toaletu?",
-      "czph": "hóng nam jú tháng naj kha"
+      "th": "ครู อธิบาย เรื่อง ค ควาย",
+      "cz": "Učitel vysvětluje téma khó khváj.",
+      "sk": "Učiteľ vysvetľuje tému khó khváj.",
+      "czph": "khrú athi báj rúang kha khváj"
     },
     {
-      "th": "คุณ จะ ไป ไหน ครับ",
-      "cz": "Kam jdete?",
-      "sk": "Kam idete?",
-      "czph": "khun dža paj naj khrap"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ฅ ฅน",
+      "cz": "V této lekci je slovo khó khon.",
+      "sk": "V tejto lekcii je slovo khó khon.",
+      "czph": "naj bot rýjan ný mí kham vá kha khon"
     }
   ]
 }

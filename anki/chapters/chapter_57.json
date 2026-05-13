@@ -158,46 +158,46 @@
   ],
   "sentences": [
     {
-      "th": "บ้าน ของ เขา ใหญ่ มาก",
-      "cz": "Jeho dům je velmi velký.",
-      "sk": "Jeho dom je veľmi veľký.",
-      "czph": "bán khóng khau jaj mák"
+      "th": "ฉัน คิด ว่า ติดต่อสถานที่ราชการ สำคัญ มาก",
+      "cz": "Myslím, že na úřadech je velmi důležité.",
+      "sk": "Myslím, že na úradoch je veľmi dôležité.",
+      "czph": "čan khyd vá tyt tó sathán thý ráčakán sam khan mák"
     },
     {
-      "th": "ฉัน รู้สึก ไม่ สบาย",
-      "cz": "Necítím se dobře.",
-      "sk": "Necítim sa dobre.",
-      "czph": "čan rú suk maj sabáj"
+      "th": "คุณ ชอบ ศาลากลางจังหวัด ไหม ครับ",
+      "cz": "Máte rád obecní úřad?",
+      "sk": "Máte radi obecný úrad?",
+      "czph": "khun čóp sálá kláng džangvat maj khrap"
     },
     {
-      "th": "ไป เที่ยว ทะเล กัน เถอะ",
-      "cz": "Pojďme k moři.",
-      "sk": "Poďme k moru.",
-      "czph": "paj thiau thalé kan théóa"
+      "th": "เรา กำลัง พูด ถึง สํานักงานเขต",
+      "cz": "Mluvíme o okrskový úřad.",
+      "sk": "Hovoríme o okrskový úřad.",
+      "czph": "rao kam lang phút thúng samnák ngán khét"
     },
     {
-      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-      "cz": "Nerozumím thajsky.",
-      "sk": "Nerozumiem po thajsky.",
-      "czph": "čan maj khao džaj phá sá thaj kha"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ที่ว่าการอําเภอ",
+      "cz": "On o městský (okres.) úřad moc neví.",
+      "sk": "On o mestský (okresný) úrad veľmi nevie.",
+      "czph": "khau maj khój rú rúang thý vákán amphé"
     },
     {
-      "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-      "cz": "Včera jsme šli do kina.",
-      "sk": "Včera sme išli do kina.",
-      "czph": "phuak rao paj dú nang múa ván ný"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า โรงพยาบาล",
+      "cz": "Dnes se budeme učit slovo nemocnice.",
+      "sk": "Dnes sa budeme učiť slovo nemocnica.",
+      "czph": "van ný rao dža rýjan kham vá róng pha já bán"
     },
     {
-      "th": "ฉัน อยาก ซื้อ ของฝาก",
-      "cz": "Chci si koupit suvenýry.",
-      "sk": "Chcem si kúpiť suveníry.",
-      "czph": "čan ják sú khóng fák"
+      "th": "ครู อธิบาย เรื่อง รถพยาบาล",
+      "cz": "Učitel vysvětluje téma ambulance.",
+      "sk": "Učiteľ vysvetľuje tému ambulancia.",
+      "czph": "khrú athi báj rúang rot phajábán"
     },
     {
-      "th": "หนังสือ เล่ม นี้ สนุก มาก",
-      "cz": "Tato kniha je velmi zábavná.",
-      "sk": "Táto kniha je veľmi zábavná.",
-      "czph": "nangsú lém ný sanuk mák"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า หมอ/แพทย์",
+      "cz": "V této lekci je slovo doktor.",
+      "sk": "V tejto lekcii je slovo doktor.",
+      "czph": "naj bot rýjan ný mí kham vá mó / phét"
     }
   ]
 }

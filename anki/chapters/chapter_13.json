@@ -290,46 +290,46 @@
   ],
   "sentences": [
     {
-      "th": "คุณ จะ ไป ไหน ครับ",
-      "cz": "Kam jdete?",
-      "sk": "Kam idete?",
-      "czph": "khun dža paj naj khrap"
+      "th": "ฉัน คิด ว่า ห้องครัว สำคัญ มาก",
+      "cz": "Myslím, že kuchyně je velmi důležité.",
+      "sk": "Myslím, že kuchyň je veľmi dôležité.",
+      "czph": "čan khyd vá hóng khrúa sam khan mák"
     },
     {
-      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-      "cz": "Rád jím thajské jídlo.",
-      "sk": "Rád jem thajské jedlo.",
-      "czph": "čan čóp kin á hán thaj khrap"
+      "th": "คุณ ชอบ เตา ไหม ครับ",
+      "cz": "Máte rád sporák?",
+      "sk": "Máte radi sporák?",
+      "czph": "khun čóp tau maj khrap"
     },
     {
-      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-      "cz": "Je tady blízko restaurace?",
-      "sk": "Je tu blízko reštaurácia?",
-      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+      "th": "เรา กำลัง พูด ถึง เตาอบ",
+      "cz": "Mluvíme o trouba (u kamen).",
+      "sk": "Hovoríme o trouba (u kamen).",
+      "czph": "rao kam lang phút thúng tau op"
     },
     {
-      "th": "อากาศ หนาว มาก วัน นี้",
-      "cz": "Dnes je velmi chladno.",
-      "sk": "Dnes je veľmi chladno.",
-      "czph": "ákát náu mák van ný"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง เตาปู๊ง",
+      "cz": "On o gril (u kamen) moc neví.",
+      "sk": "On o gril (pri kameni) veľmi nevie.",
+      "czph": "khau maj khój rú rúang tau ping"
     },
     {
-      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-      "cz": "Prosím, jednu horkou kávu.",
-      "sk": "Prosím, jednu horúcu kávu.",
-      "czph": "khó ká fé rón nung kaéu khrap"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ถังขยะ",
+      "cz": "Dnes se budeme učit slovo odpadkový koš.",
+      "sk": "Dnes sa budeme učiť slovo odpadkový kôš.",
+      "czph": "van ný rao dža rýjan kham vá thang khaja"
     },
     {
-      "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-      "cz": "On se učí anglicky.",
-      "sk": "On sa učí po anglicky.",
-      "czph": "khau kam lang rýjan phá sá ang karidt"
+      "th": "ครู อธิบาย เรื่อง หัวแก๊ส",
+      "cz": "Učitel vysvětluje téma hořák (u sporáku).",
+      "sk": "Učiteľ vysvetľuje tému horák (pri sporáku).",
+      "czph": "khrú athi báj rúang húa két"
     },
     {
-      "th": "แมว ตัว นี้ น่ารัก มาก",
-      "cz": "Tato kočka je velmi roztomilá.",
-      "sk": "Táto mačka je veľmi roztomilá.",
-      "czph": "maéu túa ný ná rak mák"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า กาต้มนํ้า",
+      "cz": "V této lekci je slovo konvice.",
+      "sk": "V tejto lekcii je slovo konvice.",
+      "czph": "naj bot rýjan ný mí kham vá ká tom nám"
     }
   ]
 }

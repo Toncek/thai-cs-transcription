@@ -164,46 +164,46 @@
   ],
   "sentences": [
     {
-      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-      "cz": "Je tady blízko restaurace?",
-      "sk": "Je tu blízko reštaurácia?",
-      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+      "th": "ฉัน คิด ว่า ที่ท่าเรือ สำคัญ มาก",
+      "cz": "Myslím, že v přístavu je velmi důležité.",
+      "sk": "Myslím, že v prístave je veľmi dôležité.",
+      "czph": "čan khyd vá thý thá rúa sam khan mák"
     },
     {
-      "th": "เขา ทำงาน ที่ โรงพยาบาล",
-      "cz": "On pracuje v nemocnici.",
-      "sk": "On pracuje v nemocnici.",
-      "czph": "khau tham gán thí róng pha já bán"
+      "th": "คุณ ชอบ เรือโดยสาร ไหม ครับ",
+      "cz": "Máte rád loď osobní?",
+      "sk": "Máte radi osobná loď?",
+      "czph": "khun čóp rúa dój sán maj khrap"
     },
     {
-      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-      "cz": "Rád jím thajské jídlo.",
-      "sk": "Rád jem thajské jedlo.",
-      "czph": "čan čóp kin á hán thaj khrap"
+      "th": "เรา กำลัง พูด ถึง เรือข้ามฟาก",
+      "cz": "Mluvíme o rychlý člun (ferry).",
+      "sk": "Hovoríme o rychlý člun (ferry).",
+      "czph": "rao kam lang phút thúng rúa khám fák"
     },
     {
-      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-      "cz": "Prosím, jednu horkou kávu.",
-      "sk": "Prosím, jednu horúcu kávu.",
-      "czph": "khó ká fé rón nung kaéu khrap"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง เรือสินค้า",
+      "cz": "On o loď nákladní moc neví.",
+      "sk": "On o nákladná loď veľmi nevie.",
+      "czph": "khau maj khój rú rúang rúa sinkhá"
     },
     {
-      "th": "ฉัน อยาก ซื้อ ของฝาก",
-      "cz": "Chci si koupit suvenýry.",
-      "sk": "Chcem si kúpiť suveníry.",
-      "czph": "čan ják sú khóng fák"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า เรือจ้าง",
+      "cz": "Dnes se budeme učit slovo lodní taxi.",
+      "sk": "Dnes sa budeme učiť slovo lodné taxi.",
+      "czph": "van ný rao dža rýjan kham vá rúa džáng"
     },
     {
-      "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-      "cz": "Kudy se jde na toaletu?",
-      "sk": "Kadiaľ sa ide na toaletu?",
-      "czph": "hóng nam jú tháng naj kha"
+      "th": "ครู อธิบาย เรื่อง ท่าเรือ",
+      "cz": "Učitel vysvětluje téma přístav.",
+      "sk": "Učiteľ vysvetľuje tému prístav.",
+      "czph": "khrú athi báj rúang thá rúa"
     },
     {
-      "th": "หนังสือ เล่ม นี้ สนุก มาก",
-      "cz": "Tato kniha je velmi zábavná.",
-      "sk": "Táto kniha je veľmi zábavná.",
-      "czph": "nangsú lém ný sanuk mák"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ท่าเทียบเรือ",
+      "cz": "V této lekci je slovo molo.",
+      "sk": "V tejto lekcii je slovo molo.",
+      "czph": "naj bot rýjan ný mí kham vá thá thyjap rúa"
     }
   ]
 }

@@ -212,46 +212,46 @@
   ],
   "sentences": [
     {
-      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-      "cz": "Nerozumím thajsky.",
-      "sk": "Nerozumiem po thajsky.",
-      "czph": "čan maj khao džaj phá sá thaj kha"
+      "th": "ฉัน คิด ว่า ภูมิศาสตร์ สำคัญ มาก",
+      "cz": "Myslím, že zeměpis je velmi důležité.",
+      "sk": "Myslím, že geografia je veľmi dôležité.",
+      "czph": "čan khyd vá phúmisásat sam khan mák"
     },
     {
-      "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-      "cz": "Rád jím thajské jídlo.",
-      "sk": "Rád jem thajské jedlo.",
-      "czph": "čan čóp kin á hán thaj khrap"
+      "th": "คุณ ชอบ แผนที่ ไหม ครับ",
+      "cz": "Máte rád mapa?",
+      "sk": "Máte radi mapa?",
+      "czph": "khun čóp phén thý maj khrap"
     },
     {
-      "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-      "cz": "Prosím, jednu horkou kávu.",
-      "sk": "Prosím, jednu horúcu kávu.",
-      "czph": "khó ká fé rón nung kaéu khrap"
+      "th": "เรา กำลัง พูด ถึง สมุดแผนที่",
+      "cz": "Mluvíme o atlas.",
+      "sk": "Hovoríme o atlas.",
+      "czph": "rao kam lang phút thúng samut phén thý"
     },
     {
-      "th": "วัน นี้ อากาศ ดี มาก",
-      "cz": "Dnes je velmi hezké počasí.",
-      "sk": "Dnes je veľmi pekné počasie.",
-      "czph": "van ný ákát dý mák"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ลูกกลม",
+      "cz": "On o globus moc neví.",
+      "sk": "On o guľa veľmi nevie.",
+      "czph": "khau maj khój rú rúang lúk klom"
     },
     {
-      "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-      "cz": "Včera jsme šli do kina.",
-      "sk": "Včera sme išli do kina.",
-      "czph": "phuak rao paj dú nang múa ván ný"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า ประเทศ",
+      "cz": "Dnes se budeme učit slovo stát, země.",
+      "sk": "Dnes sa budeme učiť slovo štát, krajina.",
+      "czph": "van ný rao dža rýjan kham vá prathét"
     },
     {
-      "th": "หนังสือ เล่ม นี้ สนุก มาก",
-      "cz": "Tato kniha je velmi zábavná.",
-      "sk": "Táto kniha je veľmi zábavná.",
-      "czph": "nangsú lém ný sanuk mák"
+      "th": "ครู อธิบาย เรื่อง เมือง",
+      "cz": "Učitel vysvětluje téma město.",
+      "sk": "Učiteľ vysvetľuje tému mesto.",
+      "czph": "khrú athi báj rúang múang"
     },
     {
-      "th": "ฉัน รู้สึก ไม่ สบาย",
-      "cz": "Necítím se dobře.",
-      "sk": "Necítim sa dobre.",
-      "czph": "čan rú suk maj sabáj"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า เมืองหลวง",
+      "cz": "V této lekci je slovo město, hlavní.",
+      "sk": "V tejto lekcii je slovo mesto, hlavné.",
+      "czph": "naj bot rýjan ný mí kham vá múang lúang"
     }
   ]
 }

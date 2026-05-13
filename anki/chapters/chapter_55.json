@@ -236,46 +236,46 @@
   ],
   "sentences": [
     {
-      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-      "cz": "Nerozumím thajsky.",
-      "sk": "Nerozumiem po thajsky.",
-      "czph": "čan maj khao džaj phá sá thaj kha"
+      "th": "ฉัน คิด ว่า ที่ไปรษณีย์ สำคัญ มาก",
+      "cz": "Myslím, že poštovní úřad je velmi důležité.",
+      "sk": "Myslím, že poštová úrad je veľmi dôležité.",
+      "czph": "čan khyd vá thý prajsaný sam khan mák"
     },
     {
-      "th": "แมว ตัว นี้ น่ารัก มาก",
-      "cz": "Tato kočka je velmi roztomilá.",
-      "sk": "Táto mačka je veľmi roztomilá.",
-      "czph": "maéu túa ný ná rak mák"
+      "th": "คุณ ชอบ ไปรษณีย ์ ไหม ครับ",
+      "cz": "Máte rád pošta?",
+      "sk": "Máte radi pošta?",
+      "czph": "khun čóp pajn sanýj  maj khrap"
     },
     {
-      "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-      "cz": "Máte rádi čaj nebo kávu?",
-      "sk": "Máte radi čaj alebo kávu?",
-      "czph": "khun čóp dúm čá rú ká fé"
+      "th": "เรา กำลัง พูด ถึง เจ้าหน้าที่/ไปรษณีย์/",
+      "cz": "Mluvíme o úředník (poštovní).",
+      "sk": "Hovoríme o úředník (poštovní).",
+      "czph": "rao kam lang phút thúng džaunáthý (prajsaný)"
     },
     {
-      "th": "ไป เที่ยว ทะเล กัน เถอะ",
-      "cz": "Pojďme k moři.",
-      "sk": "Poďme k moru.",
-      "czph": "paj thiau thalé kan théóa"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ตู้ไปรษณีย ์",
+      "cz": "On o poštovní schránka moc neví.",
+      "sk": "On o poštová schránka veľmi nevie.",
+      "czph": "khau maj khój rú rúang tú pajn sanýj "
     },
     {
-      "th": "บ้าน ของ เขา ใหญ่ มาก",
-      "cz": "Jeho dům je velmi velký.",
-      "sk": "Jeho dom je veľmi veľký.",
-      "czph": "bán khóng khau jaj mák"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า บุรุษไปรษณยี ์",
+      "cz": "Dnes se budeme učit slovo pošťák.",
+      "sk": "Dnes sa budeme učiť slovo pošťák.",
+      "czph": "van ný rao dža rýjan kham vá bu rut paj rsn jí "
     },
     {
-      "th": "รถไฟ จะ ออก กี่ โมง",
-      "cz": "V kolik hodin odjíždí vlak?",
-      "sk": "O koľkej odchádza vlak?",
-      "czph": "rot faj dža aok kí móng"
+      "th": "ครู อธิบาย เรื่อง จดหมาย",
+      "cz": "Učitel vysvětluje téma dopis.",
+      "sk": "Učiteľ vysvetľuje tému list.",
+      "czph": "khrú athi báj rúang džotmáj"
     },
     {
-      "th": "คุณ ชื่อ อะไร คะ",
-      "cz": "Jak se jmenujete?",
-      "sk": "Ako sa voláte?",
-      "czph": "khun čü a raj kha"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า จดหมายอากาศ",
+      "cz": "V této lekci je slovo dopis (letecká pošta).",
+      "sk": "V tejto lekcii je slovo list (letecká pošta).",
+      "czph": "naj bot rýjan ný mí kham vá džotmáj ákát"
     }
   ]
 }

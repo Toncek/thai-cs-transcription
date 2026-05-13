@@ -224,46 +224,46 @@
   ],
   "sentences": [
     {
-      "th": "บ้าน ของ เขา ใหญ่ มาก",
-      "cz": "Jeho dům je velmi velký.",
-      "sk": "Jeho dom je veľmi veľký.",
-      "czph": "bán khóng khau jaj mák"
+      "th": "ฉัน คิด ว่า บ้าน สำคัญ มาก",
+      "cz": "Myslím, že dům je velmi důležité.",
+      "sk": "Myslím, že dom je veľmi dôležité.",
+      "czph": "čan khyd vá bán sam khan mák"
     },
     {
-      "th": "คุณ จะ ไป ไหน ครับ",
-      "cz": "Kam jdete?",
-      "sk": "Kam idete?",
-      "czph": "khun dža paj naj khrap"
+      "th": "คุณ ชอบ หลังคา ไหม ครับ",
+      "cz": "Máte rád střecha šikmá?",
+      "sk": "Máte radi šikmá strecha?",
+      "czph": "khun čóp lang khá maj khrap"
     },
     {
-      "th": "ไป เที่ยว ทะเล กัน เถอะ",
-      "cz": "Pojďme k moři.",
-      "sk": "Poďme k moru.",
-      "czph": "paj thiau thalé kan théóa"
+      "th": "เรา กำลัง พูด ถึง ดาดฟา",
+      "cz": "Mluvíme o střecha rovná.",
+      "sk": "Hovoríme o střecha rovná.",
+      "czph": "rao kam lang phút thúng dád fá"
     },
     {
-      "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-      "cz": "On se učí anglicky.",
-      "sk": "On sa učí po anglicky.",
-      "czph": "khau kam lang rýjan phá sá ang karidt"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง เสาอากาศ",
+      "cz": "On o anténa moc neví.",
+      "sk": "On o anténa veľmi nevie.",
+      "czph": "khau maj khój rú rúang sau ákát"
     },
     {
-      "th": "แมว ตัว นี้ น่ารัก มาก",
-      "cz": "Tato kočka je velmi roztomilá.",
-      "sk": "Táto mačka je veľmi roztomilá.",
-      "czph": "maéu túa ný ná rak mák"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า จานดาวเทียม",
+      "cz": "Dnes se budeme učit slovo anténa satelitní.",
+      "sk": "Dnes sa budeme učiť slovo satelitná anténa.",
+      "czph": "van ný rao dža rýjan kham vá džán dáu thiam"
     },
     {
-      "th": "ฉัน อยาก ซื้อ ของฝาก",
-      "cz": "Chci si koupit suvenýry.",
-      "sk": "Chcem si kúpiť suveníry.",
-      "czph": "čan ják sú khóng fák"
+      "th": "ครู อธิบาย เรื่อง หน้าต่าง",
+      "cz": "Učitel vysvětluje téma okno.",
+      "sk": "Učiteľ vysvetľuje tému okno.",
+      "czph": "khrú athi báj rúang nátáng"
     },
     {
-      "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-      "cz": "Můžete to prosím zopakovat?",
-      "sk": "Môžete to prosím zopakovať?",
-      "czph": "čuaj phút ík khrang daj maj khrap"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ระเบียง",
+      "cz": "V této lekci je slovo balkón.",
+      "sk": "V tejto lekcii je slovo balkón.",
+      "czph": "naj bot rýjan ný mí kham vá rabíjang"
     }
   ]
 }

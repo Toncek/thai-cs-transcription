@@ -95,39 +95,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-                "cz": "Nerozumím thajsky.",
-                "sk": "Nerozumiem po thajsky."
+                "th": "ฉัน คิด ว่า สรรพนาม สำคัญ มาก",
+                "cz": "Myslím, že zájména je velmi důležité.",
+                "sk": "Myslím, že zámená je veľmi dôležité."
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "คุณ ชอบ ผม ไหม ครับ",
+                "cz": "Máte rád já, (muž)?",
+                "sk": "Máte radi ja, (muž)?"
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "เรา กำลัง พูด ถึง ฉัน",
+                "cz": "Mluvíme o já, (žena).",
+                "sk": "Hovoríme o ja, (žena)."
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ดิฉัน",
+                "cz": "On o já, (žena) moc neví.",
+                "sk": "On o ja, (žena) veľmi nevie."
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า คุณ",
+                "cz": "Dnes se budeme učit slovo ty (tykání i vykání).",
+                "sk": "Dnes sa budeme učiť slovo ty (tykanie i vykání)."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "ครู อธิบาย เรื่อง เธอ",
+                "cz": "Učitel vysvětluje téma ty,(intimně).",
+                "sk": "Učiteľ vysvetľuje tému ty,(intímne)."
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ท่าน",
+                "cz": "V této lekci je slovo vykání, s respektem.",
+                "sk": "V tejto lekcii je slovo vykání, s úctou."
             }
         ]
     },
@@ -251,39 +251,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "ฉัน คิด ว่า ตัวเลข สำคัญ มาก",
+                "cz": "Myslím, že číslice je velmi důležité.",
+                "sk": "Myslím, že číslice je veľmi dôležité."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "คุณ ชอบ ศูนย์ ไหม ครับ",
+                "cz": "Máte rád nula?",
+                "sk": "Máte radi nula?"
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "เรา กำลัง พูด ถึง หนึ่ง",
+                "cz": "Mluvíme o jedna.",
+                "sk": "Hovoríme o jedna."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง สอง",
+                "cz": "On o dvě moc neví.",
+                "sk": "On o dve veľmi nevie."
             },
             {
-                "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-                "cz": "Máte rádi čaj nebo kávu?",
-                "sk": "Máte radi čaj alebo kávu?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า สาม",
+                "cz": "Dnes se budeme učit slovo tři.",
+                "sk": "Dnes sa budeme učiť slovo tri."
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "ครู อธิบาย เรื่อง สี่",
+                "cz": "Učitel vysvětluje téma čtyři.",
+                "sk": "Učiteľ vysvetľuje tému štyri."
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ห้า",
+                "cz": "V této lekci je slovo pět.",
+                "sk": "V tejto lekcii je slovo päť."
             }
         ]
     },
@@ -397,39 +397,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "ฉัน คิด ว่า กริยา สำคัญ มาก",
+                "cz": "Myslím, že slovesa je velmi důležité.",
+                "sk": "Myslím, že slovesa je veľmi dôležité."
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "คุณ ชอบ เป่น ไหม ครับ",
+                "cz": "Máte rád být (něčím, někým)?",
+                "sk": "Máte radi byť (niečím, niekým)?"
             },
             {
-                "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-                "cz": "Máte rádi čaj nebo kávu?",
-                "sk": "Máte radi čaj alebo kávu?"
+                "th": "เรา กำลัง พูด ถึง อยู่",
+                "cz": "Mluvíme o být (někde).",
+                "sk": "Hovoríme o být (někde)."
             },
             {
-                "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-                "cz": "Nerozumím thajsky.",
-                "sk": "Nerozumiem po thajsky."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง มี",
+                "cz": "On o mít, vlastnit moc neví.",
+                "sk": "On o mať, vlastniť veľmi nevie."
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ชอบ / รัก",
+                "cz": "Dnes se budeme učit slovo mít rád, líbit se.",
+                "sk": "Dnes sa budeme učiť slovo mať rád, páčiť sa."
             },
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "ครู อธิบาย เรื่อง อยาก",
+                "cz": "Učitel vysvětluje téma chtít.",
+                "sk": "Učiteľ vysvetľuje tému chcieť."
             },
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ขอ",
+                "cz": "V této lekci je slovo potřebovat.",
+                "sk": "V tejto lekcii je slovo potrebovať."
             }
         ]
     },
@@ -543,39 +543,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "ฉัน คิด ว่า คุณศัพท์ สำคัญ มาก",
+                "cz": "Myslím, že přídavná jména je velmi důležité.",
+                "sk": "Myslím, že prídavné mená je veľmi dôležité."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "คุณ ชอบ ใหญ่ ไหม ครับ",
+                "cz": "Máte rád velký?",
+                "sk": "Máte radi veľký?"
             },
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "เรา กำลัง พูด ถึง เล็ก",
+                "cz": "Mluvíme o malý.",
+                "sk": "Hovoríme o malý."
             },
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง แพง",
+                "cz": "On o drahý moc neví.",
+                "sk": "On o drahý veľmi nevie."
             },
             {
-                "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-                "cz": "Nerozumím thajsky.",
-                "sk": "Nerozumiem po thajsky."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ถูก",
+                "cz": "Dnes se budeme učit slovo levný.",
+                "sk": "Dnes sa budeme učiť slovo lacný."
             },
             {
-                "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
-                "cz": "Kolik stojí tahle košile?",
-                "sk": "Koľko stojí táto košeľa?"
+                "th": "ครู อธิบาย เรื่อง ร้อน",
+                "cz": "Učitel vysvětluje téma horký.",
+                "sk": "Učiteľ vysvetľuje tému horúci."
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า หนาว",
+                "cz": "V této lekci je slovo studený.",
+                "sk": "V tejto lekcii je slovo studený."
             }
         ]
     },
@@ -739,39 +739,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "ฉัน คิด ว่า เวลา สำคัญ มาก",
+                "cz": "Myslím, že čas je velmi důležité.",
+                "sk": "Myslím, že čas je veľmi dôležité."
             },
             {
-                "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-                "cz": "Kudy se jde na toaletu?",
-                "sk": "Kadiaľ sa ide na toaletu?"
+                "th": "คุณ ชอบ นาฬิกา ไหม ครับ",
+                "cz": "Máte rád hodiny (nky) (…hodin)?",
+                "sk": "Máte radi hodiny (nky) (…hodín)?"
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "เรา กำลัง พูด ถึง ชั่วโนง",
+                "cz": "Mluvíme o hodina.",
+                "sk": "Hovoríme o hodina."
             },
             {
-                "th": "วัน นี้ อากาศ ดี มาก",
-                "cz": "Dnes je velmi hezké počasí.",
-                "sk": "Dnes je veľmi pekné počasie."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง นาที",
+                "cz": "On o minuta moc neví.",
+                "sk": "On o minúta veľmi nevie."
             },
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า วินาที",
+                "cz": "Dnes se budeme učit slovo vteřina.",
+                "sk": "Dnes sa budeme učiť slovo sekunda."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "ครู อธิบาย เรื่อง ตีหนฃ่ง",
+                "cz": "Učitel vysvětluje téma jedna hodina.",
+                "sk": "Učiteľ vysvetľuje tému jedna hodina."
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ตีสอง",
+                "cz": "V této lekci je slovo dvě hodiny.",
+                "sk": "V tejto lekcii je slovo dve hodiny."
             }
         ]
     },
@@ -990,39 +990,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "ฉัน คิด ว่า ครอบครัว สำคัญ มาก",
+                "cz": "Myslím, že rodina je velmi důležité.",
+                "sk": "Myslím, že rodina je veľmi dôležité."
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "คุณ ชอบ ปู็ ไหม ครับ",
+                "cz": "Máte rád dědeček (z otcovy strany)?",
+                "sk": "Máte radi dedko (z otcovej strany)?"
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "เรา กำลัง พูด ถึง ย่า",
+                "cz": "Mluvíme o babička (z otcovy strany).",
+                "sk": "Hovoríme o babička (z otcovy strany)."
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ตา",
+                "cz": "On o dědeček (z matčiny strany) moc neví.",
+                "sk": "On o dedko (z matkiny strany) veľmi nevie."
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ยาย",
+                "cz": "Dnes se budeme učit slovo babička (z matčiny strany).",
+                "sk": "Dnes sa budeme učiť slovo babička (z matkiny strany)."
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "ครู อธิบาย เรื่อง ลุง",
+                "cz": "Učitel vysvětluje téma strýc (starší bratr rodičů).",
+                "sk": "Učiteľ vysvetľuje tému strýko (starší brat rodičov)."
             },
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ปา",
+                "cz": "V této lekci je slovo teta (starší sestra rodičů).",
+                "sk": "V tejto lekcii je slovo teta (staršia sestra rodičov)."
             }
         ]
     },
@@ -1186,39 +1186,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "ฉัน คิด ว่า สี สำคัญ มาก",
+                "cz": "Myslím, že barvy je velmi důležité.",
+                "sk": "Myslím, že farby je veľmi dôležité."
             },
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "คุณ ชอบ สีขาว ไหม ครับ",
+                "cz": "Máte rád bílý?",
+                "sk": "Máte radi biely?"
             },
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "เรา กำลัง พูด ถึง สีเหลือง",
+                "cz": "Mluvíme o žlutý.",
+                "sk": "Hovoríme o žltý."
             },
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง สีกากี",
+                "cz": "On o béžový moc neví.",
+                "sk": "On o béžový veľmi nevie."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า สีส้ม",
+                "cz": "Dnes se budeme učit slovo oranžový, pomeranč..",
+                "sk": "Dnes sa budeme učiť slovo oranžový, pomarančový."
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "ครู อธิบาย เรื่อง สีชมพ ู",
+                "cz": "Učitel vysvětluje téma růžový.",
+                "sk": "Učiteľ vysvetľuje tému ružový."
             },
             {
-                "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-                "cz": "Máte rádi čaj nebo kávu?",
-                "sk": "Máte radi čaj alebo kávu?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า สีแดง",
+                "cz": "V této lekci je slovo červený.",
+                "sk": "V tejto lekcii je slovo červený."
             }
         ]
     },
@@ -1332,39 +1332,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "ฉัน คิด ว่า นอนหลับ สำคัญ มาก",
+                "cz": "Myslím, že spát je velmi důležité.",
+                "sk": "Myslím, že spát je veľmi dôležité."
             },
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "คุณ ชอบ ตื่น (นอน) ไหม ครับ",
+                "cz": "Máte rád probudit se?",
+                "sk": "Máte radi prebudiť sa?"
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "เรา กำลัง พูด ถึง ดื่ม",
+                "cz": "Mluvíme o pít.",
+                "sk": "Hovoríme o piť."
             },
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง กิน / ทาน",
+                "cz": "On o jíst moc neví.",
+                "sk": "On o jesť veľmi nevie."
             },
             {
-                "th": "อากาศ หนาว มาก วัน นี้",
-                "cz": "Dnes je velmi chladno.",
-                "sk": "Dnes je veľmi chladno."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ชิม",
+                "cz": "Dnes se budeme učit slovo ochutnat.",
+                "sk": "Dnes sa budeme učiť slovo ochutnať."
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "ครู อธิบาย เรื่อง เลีย",
+                "cz": "Učitel vysvětluje téma lízat.",
+                "sk": "Učiteľ vysvetľuje tému lízť."
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ดู",
+                "cz": "V této lekci je slovo vidět, dívat se.",
+                "sk": "V tejto lekcii je slovo vidieť, dívať sa."
             }
         ]
     },
@@ -1478,39 +1478,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "ฉัน คิด ว่า สันธาน, บุพบท สำคัญ มาก",
+                "cz": "Myslím, že spojky,předložky je velmi důležité.",
+                "sk": "Myslím, že spojky,predložky je veľmi dôležité."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "คุณ ชอบ และ ไหม ครับ",
+                "cz": "Máte rád a?",
+                "sk": "Máte radi a?"
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "เรา กำลัง พูด ถึง กับ",
+                "cz": "Mluvíme o s.",
+                "sk": "Hovoríme o s."
             },
             {
-                "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-                "cz": "Máte rádi čaj nebo kávu?",
-                "sk": "Máte radi čaj alebo kávu?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง แต่",
+                "cz": "On o ale moc neví.",
+                "sk": "On o ale veľmi nevie."
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า หรือ",
+                "cz": "Dnes se budeme učit slovo nebo.",
+                "sk": "Dnes sa budeme učiť slovo alebo."
             },
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "ครู อธิบาย เรื่อง ว่า",
+                "cz": "Učitel vysvětluje téma že.",
+                "sk": "Učiteľ vysvetľuje tému že."
             },
             {
-                "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
-                "cz": "Kolik stojí tahle košile?",
-                "sk": "Koľko stojí táto košeľa?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า โดยไม่",
+                "cz": "V této lekci je slovo bez.",
+                "sk": "V tejto lekcii je slovo bez."
             }
         ]
     },
@@ -1864,39 +1864,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "ฉัน คิด ว่า บ้าน สำคัญ มาก",
+                "cz": "Myslím, že dům je velmi důležité.",
+                "sk": "Myslím, že dom je veľmi dôležité."
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "คุณ ชอบ หลังคา ไหม ครับ",
+                "cz": "Máte rád střecha šikmá?",
+                "sk": "Máte radi šikmá strecha?"
             },
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "เรา กำลัง พูด ถึง ดาดฟา",
+                "cz": "Mluvíme o střecha rovná.",
+                "sk": "Hovoríme o střecha rovná."
             },
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง เสาอากาศ",
+                "cz": "On o anténa moc neví.",
+                "sk": "On o anténa veľmi nevie."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า จานดาวเทียม",
+                "cz": "Dnes se budeme učit slovo anténa satelitní.",
+                "sk": "Dnes sa budeme učiť slovo satelitná anténa."
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "ครู อธิบาย เรื่อง หน้าต่าง",
+                "cz": "Učitel vysvětluje téma okno.",
+                "sk": "Učiteľ vysvetľuje tému okno."
             },
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ระเบียง",
+                "cz": "V této lekci je slovo balkón.",
+                "sk": "V tejto lekcii je slovo balkón."
             }
         ]
     },
@@ -2175,39 +2175,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "ฉัน คิด ว่า ห้องโถง สำคัญ มาก",
+                "cz": "Myslím, že vstupní hala je velmi důležité.",
+                "sk": "Myslím, že vstupná hala je veľmi dôležité."
             },
             {
-                "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-                "cz": "Máte rádi čaj nebo kávu?",
-                "sk": "Máte radi čaj alebo kávu?"
+                "th": "คุณ ชอบ ประต ู ไหม ครับ",
+                "cz": "Máte rád dveře?",
+                "sk": "Máte radi dvere?"
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "เรา กำลัง พูด ถึง กลอน",
+                "cz": "Mluvíme o zástrčka.",
+                "sk": "Hovoríme o zástrčka."
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง แม่กุญแง",
+                "cz": "On o zámek (na klíč) moc neví.",
+                "sk": "On o zámok (na kľúč) veľmi nevie."
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ล็อค",
+                "cz": "Dnes se budeme učit slovo zámek (visací).",
+                "sk": "Dnes sa budeme učiť slovo visací zámok."
             },
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "ครู อธิบาย เรื่อง ลูกบิด",
+                "cz": "Učitel vysvětluje téma klika (kulovitá u dveří).",
+                "sk": "Učiteľ vysvetľuje tému klinka (guľatá pri dverách)."
             },
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า บานพับ",
+                "cz": "V této lekci je slovo závěs (u dveří).",
+                "sk": "V tejto lekcii je slovo záves (pri dverách)."
             }
         ]
     },
@@ -2456,39 +2456,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "ฉัน คิด ว่า ห้องครัว สำคัญ มาก",
+                "cz": "Myslím, že kuchyně je velmi důležité.",
+                "sk": "Myslím, že kuchyň je veľmi dôležité."
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "คุณ ชอบ เตา ไหม ครับ",
+                "cz": "Máte rád sporák?",
+                "sk": "Máte radi sporák?"
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "เรา กำลัง พูด ถึง เตาอบ",
+                "cz": "Mluvíme o trouba (u kamen).",
+                "sk": "Hovoríme o trouba (u kamen)."
             },
             {
-                "th": "อากาศ หนาว มาก วัน นี้",
-                "cz": "Dnes je velmi chladno.",
-                "sk": "Dnes je veľmi chladno."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง เตาปู๊ง",
+                "cz": "On o gril (u kamen) moc neví.",
+                "sk": "On o gril (pri kameni) veľmi nevie."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ถังขยะ",
+                "cz": "Dnes se budeme učit slovo odpadkový koš.",
+                "sk": "Dnes sa budeme učiť slovo odpadkový kôš."
             },
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "ครู อธิบาย เรื่อง หัวแก๊ส",
+                "cz": "Učitel vysvětluje téma hořák (u sporáku).",
+                "sk": "Učiteľ vysvetľuje tému horák (pri sporáku)."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า กาต้มนํ้า",
+                "cz": "V této lekci je slovo konvice.",
+                "sk": "V tejto lekcii je slovo konvice."
             }
         ]
     },
@@ -2797,39 +2797,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "อากาศ หนาว มาก วัน นี้",
-                "cz": "Dnes je velmi chladno.",
-                "sk": "Dnes je veľmi chladno."
+                "th": "ฉัน คิด ว่า ห้องนอน สำคัญ มาก",
+                "cz": "Myslím, že ložnice je velmi důležité.",
+                "sk": "Myslím, že spálňa je veľmi dôležité."
             },
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "คุณ ชอบ เตียง ไหม ครับ",
+                "cz": "Máte rád postel, lůžko?",
+                "sk": "Máte radi posteľ, lôžko?"
             },
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "เรา กำลัง พูด ถึง หัวเตียง",
+                "cz": "Mluvíme o čelo postele.",
+                "sk": "Hovoríme o čelo postele."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง หมอน",
+                "cz": "On o polštář moc neví.",
+                "sk": "On o vankúš veľmi nevie."
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ปลอกหมอน",
+                "cz": "Dnes se budeme učit slovo povlak na polštář.",
+                "sk": "Dnes sa budeme učiť slovo povlak na vankúš."
             },
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "ครู อธิบาย เรื่อง ผ้าปูที่นอน",
+                "cz": "Učitel vysvětluje téma prostěradlo.",
+                "sk": "Učiteľ vysvetľuje tému plachtá."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ที่นอน",
+                "cz": "V této lekci je slovo matrace.",
+                "sk": "V tejto lekcii je slovo matrac."
             }
         ]
     },
@@ -3098,39 +3098,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "ฉัน คิด ว่า ชําระล้าง สำคัญ มาก",
+                "cz": "Myslím, že úklid, praní je velmi důležité.",
+                "sk": "Myslím, že upratovanie, pranie je veľmi dôležité."
             },
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "คุณ ชอบ ที่รองรีด ไหม ครับ",
+                "cz": "Máte rád žehlící prkno?",
+                "sk": "Máte radi žehliaca doska?"
             },
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "เรา กำลัง พูด ถึง เครื่องซักผ้า",
+                "cz": "Mluvíme o pračka.",
+                "sk": "Hovoríme o pračka."
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง เครื่องอบผ้า",
+                "cz": "On o ždímačka moc neví.",
+                "sk": "On o šťavač veľmi nevie."
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ถังนํ้า",
+                "cz": "Dnes se budeme učit slovo vědro, kbelík.",
+                "sk": "Dnes sa budeme učiť slovo vedro, kýbeľ."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "ครู อธิบาย เรื่อง ไม้กวาด",
+                "cz": "Učitel vysvětluje téma koště, smeták.",
+                "sk": "Učiteľ vysvetľuje tému metla, zametač."
             },
             {
-                "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-                "cz": "Máte rádi čaj nebo kávu?",
-                "sk": "Máte radi čaj alebo kávu?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ไม้ฦ๊พึ้น",
+                "cz": "V této lekci je slovo mop (hadrový smeták).",
+                "sk": "V tejto lekcii je slovo mop (handrový zametač)."
             }
         ]
     },
@@ -3244,39 +3244,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "ฉัน คิด ว่า มืด สำคัญ มาก",
+                "cz": "Myslím, že tmavý je velmi důležité.",
+                "sk": "Myslím, že tmavý je veľmi dôležité."
             },
             {
-                "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-                "cz": "Kudy se jde na toaletu?",
-                "sk": "Kadiaľ sa ide na toaletu?"
+                "th": "คุณ ชอบ ไกล ไหม ครับ",
+                "cz": "Máte rád daleko?",
+                "sk": "Máte radi ďalej?"
             },
             {
-                "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
-                "cz": "Kolik stojí tahle košile?",
-                "sk": "Koľko stojí táto košeľa?"
+                "th": "เรา กำลัง พูด ถึง ใกล้",
+                "cz": "Mluvíme o blízko.",
+                "sk": "Hovoríme o blízko."
             },
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง น่าสนใจ",
+                "cz": "On o zajímavý moc neví.",
+                "sk": "On o zaujímavý veľmi nevie."
             },
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า น่าเบื่อ",
+                "cz": "Dnes se budeme učit slovo nudný.",
+                "sk": "Dnes sa budeme učiť slovo nudný."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "ครู อธิบาย เรื่อง แข็ง",
+                "cz": "Učitel vysvětluje téma tvrdý.",
+                "sk": "Učiteľ vysvetľuje tému tvrdý."
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า นิ่ม",
+                "cz": "V této lekci je slovo měkký.",
+                "sk": "V tejto lekcii je slovo mäkký."
             }
         ]
     },
@@ -3490,39 +3490,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "ฉัน คิด ว่า ราศี สำคัญ มาก",
+                "cz": "Myslím, že zvěrokruh je velmi důležité.",
+                "sk": "Myslím, že zverokruh je veľmi dôležité."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "คุณ ชอบ 12 นักษตร ไหม ครับ",
+                "cz": "Máte rád jména v 12-ti letém cyklu?",
+                "sk": "Máte radi mená v 12-ročnom cykle?"
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "เรา กำลัง พูด ถึง ปฺ",
+                "cz": "Mluvíme o rok.",
+                "sk": "Hovoríme o rok."
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ปฺชวด",
+                "cz": "On o rok krysy moc neví.",
+                "sk": "On o rok potkana veľmi nevie."
             },
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ปฺฉลู",
+                "cz": "Dnes se budeme učit slovo rok krávy.",
+                "sk": "Dnes sa budeme učiť slovo rok kravy."
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "ครู อธิบาย เรื่อง ปฺฃาล",
+                "cz": "Učitel vysvětluje téma rok tygra.",
+                "sk": "Učiteľ vysvetľuje tému rok tigra."
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ปฺเถาะ",
+                "cz": "V této lekci je slovo rok králíka.",
+                "sk": "V tejto lekcii je slovo rok králika."
             }
         ]
     },
@@ -3636,39 +3636,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "ฉัน คิด ว่า กริยาวิเศษณ์ สำคัญ มาก",
+                "cz": "Myslím, že příslovce je velmi důležité.",
+                "sk": "Myslím, že príslovky je veľmi dôležité."
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "คุณ ชอบ ข้างนอก ไหม ครับ",
+                "cz": "Máte rád venku?",
+                "sk": "Máte radi vonku?"
             },
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "เรา กำลัง พูด ถึง ข้างใน",
+                "cz": "Mluvíme o uvnitř.",
+                "sk": "Hovoríme o uvnitř."
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ข้างบน",
+                "cz": "On o na (nahoře) moc neví.",
+                "sk": "On o na (hore) veľmi nevie."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ข้างใต้",
+                "cz": "Dnes se budeme učit slovo pod.",
+                "sk": "Dnes sa budeme učiť slovo pod."
             },
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "ครู อธิบาย เรื่อง ข้างหน้า",
+                "cz": "Učitel vysvětluje téma vpředu.",
+                "sk": "Učiteľ vysvetľuje tému vpredu."
             },
             {
-                "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
-                "cz": "Kolik stojí tahle košile?",
-                "sk": "Koľko stojí táto košeľa?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ข้างหลัง",
+                "cz": "V této lekci je slovo vzadu.",
+                "sk": "V tejto lekcii je slovo vzadu."
             }
         ]
     },
@@ -3782,39 +3782,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "ฉัน คิด ว่า เขียน สำคัญ มาก",
+                "cz": "Myslím, že psát (rukou) je velmi důležité.",
+                "sk": "Myslím, že písať (rukou) je veľmi dôležité."
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "คุณ ชอบ วาด ไหม ครับ",
+                "cz": "Máte rád kreslit, malovat?",
+                "sk": "Máte radi kresliť, maľovať?"
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "เรา กำลัง พูด ถึง ล้าง",
+                "cz": "Mluvíme o mýt.",
+                "sk": "Hovoríme o umývať."
             },
             {
-                "th": "อากาศ หนาว มาก วัน นี้",
-                "cz": "Dnes je velmi chladno.",
-                "sk": "Dnes je veľmi chladno."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง อาบนํ้า",
+                "cz": "On o sprchovat se moc neví.",
+                "sk": "On o sprchovat se veľmi nevie."
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า หวี",
+                "cz": "Dnes se budeme učit slovo česat se.",
+                "sk": "Dnes sa budeme učiť slovo česať sa."
             },
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "ครู อธิบาย เรื่อง สีฟัน",
+                "cz": "Učitel vysvětluje téma čistit si zuby.",
+                "sk": "Učiteľ vysvetľuje tému čistiť si zuby."
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า โกน",
+                "cz": "V této lekci je slovo holit se.",
+                "sk": "V tejto lekcii je slovo holiť sa."
             }
         ]
     },
@@ -4213,39 +4213,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "ฉัน คิด ว่า ผลไม้ สำคัญ มาก",
+                "cz": "Myslím, že ovoce je velmi důležité.",
+                "sk": "Myslím, že ovocie je veľmi dôležité."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "คุณ ชอบ แอปเปู๊ล ไหม ครับ",
+                "cz": "Máte rád jablko?",
+                "sk": "Máte radi jablko?"
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "เรา กำลัง พูด ถึง แตงโม",
+                "cz": "Mluvíme o meloun.",
+                "sk": "Hovoríme o meloun."
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง สาลื่",
+                "cz": "On o hruška moc neví.",
+                "sk": "On o hruška veľmi nevie."
             },
             {
-                "th": "อากาศ หนาว มาก วัน นี้",
-                "cz": "Dnes je velmi chladno.",
-                "sk": "Dnes je veľmi chladno."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ส้ม",
+                "cz": "Dnes se budeme učit slovo pomeranč.",
+                "sk": "Dnes sa budeme učiť slovo pomaranč."
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "ครู อธิบาย เรื่อง ลูกท้อ",
+                "cz": "Učitel vysvětluje téma broskev.",
+                "sk": "Učiteľ vysvetľuje tému broskyňa."
             },
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า เมล็ด",
+                "cz": "V této lekci je slovo pecka ovoce.",
+                "sk": "V tejto lekcii je slovo jadrovina ovocia."
             }
         ]
     },
@@ -4409,39 +4409,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "ฉัน คิด ว่า ผัก สำคัญ มาก",
+                "cz": "Myslím, že zelenina je velmi důležité.",
+                "sk": "Myslím, že zelenina je veľmi dôležité."
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "คุณ ชอบ ผักกาดขาว ไหม ครับ",
+                "cz": "Máte rád zelí (čínské)?",
+                "sk": "Máte radi kapusta (čínska)?"
             },
             {
-                "th": "วัน นี้ อากาศ ดี มาก",
-                "cz": "Dnes je velmi hezké počasí.",
-                "sk": "Dnes je veľmi pekné počasie."
+                "th": "เรา กำลัง พูด ถึง กะหลํ่าปลี",
+                "cz": "Mluvíme o zelí.",
+                "sk": "Hovoríme o zelí."
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ดอกกะหลํ่า",
+                "cz": "On o květák moc neví.",
+                "sk": "On o kveták veľmi nevie."
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ผักกาดหอม",
+                "cz": "Dnes se budeme učit slovo hlávkový salát.",
+                "sk": "Dnes sa budeme učiť slovo hlávkový šalát."
             },
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "ครู อธิบาย เรื่อง บรอคเคอลี่",
+                "cz": "Učitel vysvětluje téma brokolice.",
+                "sk": "Učiteľ vysvetľuje tému brokolica."
             },
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ผักขม",
+                "cz": "V této lekci je slovo špenát.",
+                "sk": "V tejto lekcii je slovo špenát."
             }
         ]
     },
@@ -4595,39 +4595,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "ฉัน คิด ว่า พริกชี้ฟา สำคัญ มาก",
+                "cz": "Myslím, že paprika, feferon je velmi důležité.",
+                "sk": "Myslím, že paprika, feferon je veľmi dôležité."
             },
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "คุณ ชอบ พริกขี้หน ู ไหม ครับ",
+                "cz": "Máte rád paprika chili?",
+                "sk": "Máte radi paprika chili?"
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "เรา กำลัง พูด ถึง มันเทศ",
+                "cz": "Mluvíme o batát, sladký brambor.",
+                "sk": "Hovoríme o batát, sladký zemiak."
             },
             {
-                "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
-                "cz": "Kolik stojí tahle košile?",
-                "sk": "Koľko stojí táto košeľa?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง มันฝรั่ง",
+                "cz": "On o brambor moc neví.",
+                "sk": "On o brambor veľmi nevie."
             },
             {
-                "th": "อากาศ หนาว มาก วัน นี้",
-                "cz": "Dnes je velmi chladno.",
-                "sk": "Dnes je veľmi chladno."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า เผือกหอม",
+                "cz": "Dnes se budeme učit slovo taro.",
+                "sk": "Dnes sa budeme učiť slovo taro."
             },
             {
-                "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-                "cz": "Máte rádi čaj nebo kávu?",
-                "sk": "Máte radi čaj alebo kávu?"
+                "th": "ครู อธิบาย เรื่อง รากบัว",
+                "cz": "Učitel vysvětluje téma lotosový kořen.",
+                "sk": "Učiteľ vysvetľuje tému lotusový koreň."
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า กุยช่าย",
+                "cz": "V této lekci je slovo Allium tuberosum.",
+                "sk": "V tejto lekcii je slovo Allium tuberosum."
             }
         ]
     },
@@ -4776,39 +4776,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "ฉัน คิด ว่า ภายในภัตตาคาร สำคัญ มาก",
+                "cz": "Myslím, že v restauraci je velmi důležité.",
+                "sk": "Myslím, že v reštaurácii je veľmi dôležité."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "คุณ ชอบ รายการอาหาร ไหม ครับ",
+                "cz": "Máte rád jídelní lístek?",
+                "sk": "Máte radi jídelní lístek?"
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "เรา กำลัง พูด ถึง เมนู",
+                "cz": "Mluvíme o menu.",
+                "sk": "Hovoríme o jedálny lístok."
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง พนักงานเสิร์ฟชาย",
+                "cz": "On o číšník moc neví.",
+                "sk": "On o číšnik veľmi nevie."
             },
             {
-                "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-                "cz": "Máte rádi čaj nebo kávu?",
-                "sk": "Máte radi čaj alebo kávu?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า พนักงานเสิร์ฟหญง",
+                "cz": "Dnes se budeme učit slovo číšnice.",
+                "sk": "Dnes sa budeme učiť slovo číšnica."
             },
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "ครู อธิบาย เรื่อง ผ้ากันเป฿๊อน",
+                "cz": "Učitel vysvětluje téma zástěra.",
+                "sk": "Učiteľ vysvetľuje tému zástera."
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า โต๊ะ",
+                "cz": "V této lekci je slovo stůl.",
+                "sk": "V tejto lekcii je slovo stôl."
             }
         ]
     },
@@ -4957,39 +4957,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "ฉัน คิด ว่า ลูกค้า สำคัญ มาก",
+                "cz": "Myslím, že zákazník, klient je velmi důležité.",
+                "sk": "Myslím, že zákazník, klient je veľmi dôležité."
             },
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "คุณ ชอบ ผ้าปูโต๊ะ ไหม ครับ",
+                "cz": "Máte rád ubrus?",
+                "sk": "Máte radi ubrus?"
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "เรา กำลัง พูด ถึง ไม้จิ้มฟัน",
+                "cz": "Mluvíme o párátko.",
+                "sk": "Hovoríme o vysávač."
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ใบสั่งอาหาร",
+                "cz": "On o účtenka moc neví.",
+                "sk": "On o účtenka veľmi nevie."
             },
             {
-                "th": "อากาศ หนาว มาก วัน นี้",
-                "cz": "Dnes je velmi chladno.",
-                "sk": "Dnes je veľmi chladno."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า เบียร์ (ขวด)",
+                "cz": "Dnes se budeme učit slovo pivo (lahev).",
+                "sk": "Dnes sa budeme učiť slovo pivo (fľaša)."
             },
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "ครู อธิบาย เรื่อง เบียร์ (กระปอง)",
+                "cz": "Učitel vysvětluje téma pivo (plechovka).",
+                "sk": "Učiteľ vysvetľuje tému pivo (plechovka)."
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ภัตตาคาร",
+                "cz": "V této lekci je slovo restaurace.",
+                "sk": "V tejto lekcii je slovo reštaurácia."
             }
         ]
     },
@@ -5138,39 +5138,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "ฉัน คิด ว่า สปาเกตตี้ สำคัญ มาก",
+                "cz": "Myslím, že špagety je velmi důležité.",
+                "sk": "Myslím, že špagety je veľmi dôležité."
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "คุณ ชอบ สตูเนึ้อ ไหม ครับ",
+                "cz": "Máte rád biftek dušený?",
+                "sk": "Máte radi biftek dusený?"
             },
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "เรา กำลัง พูด ถึง ไข่เจียว",
+                "cz": "Mluvíme o omeleta.",
+                "sk": "Hovoríme o omeleta."
             },
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง สลัด",
+                "cz": "On o salát moc neví.",
+                "sk": "On o šalát veľmi nevie."
             },
             {
-                "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-                "cz": "Máte rádi čaj nebo kávu?",
-                "sk": "Máte radi čaj alebo kávu?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ข้าวแกงกะหรี่",
+                "cz": "Dnes se budeme učit slovo rýže s duš.mas. na kari (Jap).",
+                "sk": "Dnes sa budeme učiť slovo ryža s duš. mäsom na kari (Jap)."
             },
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "ครู อธิบาย เรื่อง หอยนางรนชุบแปงทอด",
+                "cz": "Učitel vysvětluje téma smažené ústřice.",
+                "sk": "Učiteľ vysvetľuje tému smažené ústřice."
             },
             {
-                "th": "อากาศ หนาว มาก วัน นี้",
-                "cz": "Dnes je velmi chladno.",
-                "sk": "Dnes je veľmi chladno."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ไก่ทอด",
+                "cz": "V této lekci je slovo smažené kuře.",
+                "sk": "V tejto lekcii je slovo vyprážané kura."
             }
         ]
     },
@@ -5314,39 +5314,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "ฉัน คิด ว่า ซื้อของ สำคัญ มาก",
+                "cz": "Myslím, že nákupy je velmi důležité.",
+                "sk": "Myslím, že nákupy je veľmi dôležité."
             },
             {
-                "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-                "cz": "Kudy se jde na toaletu?",
-                "sk": "Kadiaľ sa ide na toaletu?"
+                "th": "คุณ ชอบ พนักงานขายของ ไหม ครับ",
+                "cz": "Máte rád zaměstnanec obchodu?",
+                "sk": "Máte radi zamestnanec obchodu?"
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "เรา กำลัง พูด ถึง แคชเชียร์",
+                "cz": "Mluvíme o pokladní.",
+                "sk": "Hovoríme o pokladní."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ลูกค้า",
+                "cz": "On o zákazník moc neví.",
+                "sk": "On o zákazník veľmi nevie."
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ถุง",
+                "cz": "Dnes se budeme učit slovo taška (nákupní).",
+                "sk": "Dnes sa budeme učiť slovo taška (nákupná)."
             },
             {
-                "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-                "cz": "Nerozumím thajsky.",
-                "sk": "Nerozumiem po thajsky."
+                "th": "ครู อธิบาย เรื่อง ตะกร้า",
+                "cz": "Učitel vysvětluje téma košík (nákupní).",
+                "sk": "Učiteľ vysvetľuje tému košík (nákupný)."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า รถเข็น",
+                "cz": "V této lekci je slovo vozík (nákupní).",
+                "sk": "V tejto lekcii je slovo vozík (nákupný)."
             }
         ]
     },
@@ -5485,39 +5485,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "ฉัน คิด ว่า เนึ้อวัว สำคัญ มาก",
+                "cz": "Myslím, že hovězí maso je velmi důležité.",
+                "sk": "Myslím, že hovädzie mäso je veľmi dôležité."
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "คุณ ชอบ เนึ้อหมู ไหม ครับ",
+                "cz": "Máte rád vepřové maso?",
+                "sk": "Máte radi bravčové mäso?"
             },
             {
-                "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-                "cz": "Nerozumím thajsky.",
-                "sk": "Nerozumiem po thajsky."
+                "th": "เรา กำลัง พูด ถึง เนึ้อไก่",
+                "cz": "Mluvíme o slepičí maso.",
+                "sk": "Hovoríme o sliepčie mäso."
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง หอย",
+                "cz": "On o ústřice moc neví.",
+                "sk": "On o ústřice veľmi nevie."
             },
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ปลา",
+                "cz": "Dnes se budeme učit slovo ryba.",
+                "sk": "Dnes sa budeme učiť slovo ryba."
             },
             {
-                "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-                "cz": "Kudy se jde na toaletu?",
-                "sk": "Kadiaľ sa ide na toaletu?"
+                "th": "ครู อธิบาย เรื่อง กู้ง",
+                "cz": "Učitel vysvětluje téma kreveta.",
+                "sk": "Učiteľ vysvetľuje tému kreveta."
             },
             {
-                "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-                "cz": "Máte rádi čaj nebo kávu?",
-                "sk": "Máte radi čaj alebo kávu?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ปู",
+                "cz": "V této lekci je slovo krab.",
+                "sk": "V tejto lekcii je slovo krab."
             }
         ]
     },
@@ -5701,39 +5701,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "ฉัน คิด ว่า ชุด สำคัญ มาก",
+                "cz": "Myslím, že šaty je velmi důležité.",
+                "sk": "Myslím, že šaty je veľmi dôležité."
             },
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "คุณ ชอบ ชุดแซก ไหม ครับ",
+                "cz": "Máte rád šaty dámské (jednodílné)?",
+                "sk": "Máte radi dámske šaty (jednodielové)?"
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "เรา กำลัง พูด ถึง ชุดราตรี",
+                "cz": "Mluvíme o šaty dámské (večerní, dlouhé).",
+                "sk": "Hovoríme o šaty dámské (večerní, dlouhé)."
             },
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ชุดคลุมท้อง",
+                "cz": "On o šaty (těhotenské) moc neví.",
+                "sk": "On o šaty (tehotenské) veľmi nevie."
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า เสื้อผู้หณิง",
+                "cz": "Dnes se budeme učit slovo blůza (dámská).",
+                "sk": "Dnes sa budeme učiť slovo blúzka (dámska)."
             },
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "ครู อธิบาย เรื่อง กระโปรง",
+                "cz": "Učitel vysvětluje téma sukně.",
+                "sk": "Učiteľ vysvetľuje tému sukňa."
             },
             {
-                "th": "วัน นี้ อากาศ ดี มาก",
-                "cz": "Dnes je velmi hezké počasí.",
-                "sk": "Dnes je veľmi pekné počasie."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า เสื้อเชิ้ต",
+                "cz": "V této lekci je slovo košile.",
+                "sk": "V tejto lekcii je slovo košeľa."
             }
         ]
     },
@@ -6112,39 +6112,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "ฉัน คิด ว่า เมือง สำคัญ มาก",
+                "cz": "Myslím, že město je velmi důležité.",
+                "sk": "Myslím, že mesto je veľmi dôležité."
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "คุณ ชอบ สี่แยก ไหม ครับ",
+                "cz": "Máte rád křižovatka (4 cest)?",
+                "sk": "Máte radi krížovatka (4 cesty)?"
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "เรา กำลัง พูด ถึง ทางแยก",
+                "cz": "Mluvíme o křižovatka (obecně).",
+                "sk": "Hovoríme o křižovatka (obecně)."
             },
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง สัญญาณไฟจราจร",
+                "cz": "On o semafor moc neví.",
+                "sk": "On o semafor veľmi nevie."
             },
             {
-                "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
-                "cz": "Kolik stojí tahle košile?",
-                "sk": "Koľko stojí táto košeľa?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ถนน",
+                "cz": "Dnes se budeme učit slovo silnice, ulice.",
+                "sk": "Dnes sa budeme učiť slovo cesta, ulica."
             },
             {
-                "th": "อากาศ หนาว มาก วัน นี้",
-                "cz": "Dnes je velmi chladno.",
-                "sk": "Dnes je veľmi chladno."
+                "th": "ครู อธิบาย เรื่อง ทางเดินเท้า",
+                "cz": "Učitel vysvětluje téma chodník.",
+                "sk": "Učiteľ vysvetľuje tému chodník."
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ทางข้าม",
+                "cz": "V této lekci je slovo přechod (zebra).",
+                "sk": "V tejto lekcii je slovo prechod (zebra)."
             }
         ]
     },
@@ -6393,39 +6393,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "วัน นี้ อากาศ ดี มาก",
-                "cz": "Dnes je velmi hezké počasí.",
-                "sk": "Dnes je veľmi pekné počasie."
+                "th": "ฉัน คิด ว่า การท่องเที่ยว สำคัญ มาก",
+                "cz": "Myslím, že cestování je velmi důležité.",
+                "sk": "Myslím, že cestovanie je veľmi dôležité."
             },
             {
-                "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-                "cz": "Máte rádi čaj nebo kávu?",
-                "sk": "Máte radi čaj alebo kávu?"
+                "th": "คุณ ชอบ ภูเขา ไหม ครับ",
+                "cz": "Máte rád hora?",
+                "sk": "Máte radi hora?"
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "เรา กำลัง พูด ถึง นํ้าตก",
+                "cz": "Mluvíme o vodopád.",
+                "sk": "Hovoríme o vodopád."
             },
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ป็า",
+                "cz": "On o les moc neví.",
+                "sk": "On o les veľmi nevie."
             },
             {
-                "th": "อากาศ หนาว มาก วัน นี้",
-                "cz": "Dnes je velmi chladno.",
-                "sk": "Dnes je veľmi chladno."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ที่ราบสูง",
+                "cz": "Dnes se budeme učit slovo plošina (náhorní).",
+                "sk": "Dnes sa budeme učiť slovo platnica (horská)."
             },
             {
-                "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
-                "cz": "Kolik stojí tahle košile?",
-                "sk": "Koľko stojí táto košeľa?"
+                "th": "ครู อธิบาย เรื่อง แม่นํ้า",
+                "cz": "Učitel vysvětluje téma řeka.",
+                "sk": "Učiteľ vysvetľuje tému rieka."
             },
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ไร่",
+                "cz": "V této lekci je slovo pole.",
+                "sk": "V tejto lekcii je slovo pole."
             }
         ]
     },
@@ -6624,39 +6624,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "ฉัน คิด ว่า ที่สนามบิน สำคัญ มาก",
+                "cz": "Myslím, že na letišti je velmi důležité.",
+                "sk": "Myslím, že na letisku je veľmi dôležité."
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "คุณ ชอบ ออกเดินทาง ไหม ครับ",
+                "cz": "Máte rád odlet?",
+                "sk": "Máte radi odlet?"
             },
             {
-                "th": "อากาศ หนาว มาก วัน นี้",
-                "cz": "Dnes je velmi chladno.",
-                "sk": "Dnes je veľmi chladno."
+                "th": "เรา กำลัง พูด ถึง ถึง",
+                "cz": "Mluvíme o přílet.",
+                "sk": "Hovoríme o přílet."
             },
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง รับผู้โดยสาร",
+                "cz": "On o čekat na přílet moc neví.",
+                "sk": "On o čakať na prílet veľmi nevie."
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ส่ง",
+                "cz": "Dnes se budeme učit slovo vyprovodit.",
+                "sk": "Dnes sa budeme učiť slovo odviezť."
             },
             {
-                "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
-                "cz": "Kolik stojí tahle košile?",
-                "sk": "Koľko stojí táto košeľa?"
+                "th": "ครู อธิบาย เรื่อง เครื่องบิน",
+                "cz": "Učitel vysvětluje téma letadlo.",
+                "sk": "Učiteľ vysvetľuje tému lietadlo."
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า เครื่องบินโดยสาร",
+                "cz": "V této lekci je slovo letadlo osobní.",
+                "sk": "V tejto lekcii je slovo osobné lietadlo."
             }
         ]
     },
@@ -6800,39 +6800,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "ฉัน คิด ว่า ที่ท่าเรือ สำคัญ มาก",
+                "cz": "Myslím, že v přístavu je velmi důležité.",
+                "sk": "Myslím, že v prístave je veľmi dôležité."
             },
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "คุณ ชอบ เรือโดยสาร ไหม ครับ",
+                "cz": "Máte rád loď osobní?",
+                "sk": "Máte radi osobná loď?"
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "เรา กำลัง พูด ถึง เรือข้ามฟาก",
+                "cz": "Mluvíme o rychlý člun (ferry).",
+                "sk": "Hovoríme o rychlý člun (ferry)."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง เรือสินค้า",
+                "cz": "On o loď nákladní moc neví.",
+                "sk": "On o nákladná loď veľmi nevie."
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า เรือจ้าง",
+                "cz": "Dnes se budeme učit slovo lodní taxi.",
+                "sk": "Dnes sa budeme učiť slovo lodné taxi."
             },
             {
-                "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-                "cz": "Kudy se jde na toaletu?",
-                "sk": "Kadiaľ sa ide na toaletu?"
+                "th": "ครู อธิบาย เรื่อง ท่าเรือ",
+                "cz": "Učitel vysvětluje téma přístav.",
+                "sk": "Učiteľ vysvetľuje tému prístav."
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ท่าเทียบเรือ",
+                "cz": "V této lekci je slovo molo.",
+                "sk": "V tejto lekcii je slovo molo."
             }
         ]
     },
@@ -7006,39 +7006,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "วัน นี้ อากาศ ดี มาก",
-                "cz": "Dnes je velmi hezké počasí.",
-                "sk": "Dnes je veľmi pekné počasie."
+                "th": "ฉัน คิด ว่า รถยนต์ สำคัญ มาก",
+                "cz": "Myslím, že auto je velmi důležité.",
+                "sk": "Myslím, že auto je veľmi dôležité."
             },
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "คุณ ชอบ ที่นั่งคนขับ ไหม ครับ",
+                "cz": "Máte rád sedadlo řidiče?",
+                "sk": "Máte radi sedadlo vodiča?"
             },
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "เรา กำลัง พูด ถึง ที่นั่งด้านหน้า",
+                "cz": "Mluvíme o sedadlo přední.",
+                "sk": "Hovoríme o sedadlo přední."
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง เข็มขัดนิรภัย",
+                "cz": "On o pás bezpečnostní moc neví.",
+                "sk": "On o bezpečnostný pás veľmi nevie."
             },
             {
-                "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-                "cz": "Nerozumím thajsky.",
-                "sk": "Nerozumiem po thajsky."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า พวงมาลัย",
+                "cz": "Dnes se budeme učit slovo volant.",
+                "sk": "Dnes sa budeme učiť slovo volant."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "ครู อธิบาย เรื่อง แตร",
+                "cz": "Učitel vysvětluje téma houkačka.",
+                "sk": "Učiteľ vysvetľuje tému klakson."
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า กระจกข้าง",
+                "cz": "V této lekci je slovo zrcátko zpětné vnější.",
+                "sk": "V tejto lekcii je slovo vonkajšie spätné zrkadlo."
             }
         ]
     },
@@ -7242,39 +7242,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "ฉัน คิด ว่า รถยนต์ สำคัญ มาก",
+                "cz": "Myslím, že auto je velmi důležité.",
+                "sk": "Myslím, že auto je veľmi dôležité."
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "คุณ ชอบ ปายทะเบียนรถ ไหม ครับ",
+                "cz": "Máte rád poznávací značka?",
+                "sk": "Máte radi poznávacia značka?"
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "เรา กำลัง พูด ถึง ไฟหน้า",
+                "cz": "Mluvíme o světla přední.",
+                "sk": "Hovoríme o světla přední."
             },
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ไฟเลี้ยว",
+                "cz": "On o světla směrová moc neví.",
+                "sk": "On o smerové svetlá veľmi nevie."
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ไฟจอดรถ",
+                "cz": "Dnes se budeme učit slovo světla parkovací.",
+                "sk": "Dnes sa budeme učiť slovo parkovacie svetlá."
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "ครู อธิบาย เรื่อง กันชนหน้า",
+                "cz": "Učitel vysvětluje téma nárazník přední.",
+                "sk": "Učiteľ vysvetľuje tému predný nárazník."
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ฝากระโปรงหน้า",
+                "cz": "V této lekci je slovo kapota přední.",
+                "sk": "V tejto lekcii je slovo predná kapota."
             }
         ]
     },
@@ -7468,39 +7468,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "ฉัน คิด ว่า รถจักรยาน,มอเตอร์ไซด์ สำคัญ มาก",
+                "cz": "Myslím, že kolo, motocykl je velmi důležité.",
+                "sk": "Myslím, že bicykel, motocykl je veľmi dôležité."
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "คุณ ชอบ รถจักรยาน ไหม ครับ",
+                "cz": "Máte rád kolo, bicykl?",
+                "sk": "Máte radi bicykel, bicykel?"
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "เรา กำลัง พูด ถึง กระดิ่ง",
+                "cz": "Mluvíme o zvonek (kola).",
+                "sk": "Hovoríme o zvonek (kola)."
             },
             {
-                "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-                "cz": "Kudy se jde na toaletu?",
-                "sk": "Kadiaľ sa ide na toaletu?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง สายเบรค",
+                "cz": "On o bovden, lanko moc neví.",
+                "sk": "On o bovden, lanko veľmi nevie."
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า กระจกนองหลัง",
+                "cz": "Dnes se budeme učit slovo zrcátko (zpětné).",
+                "sk": "Dnes sa budeme učiť slovo zrkadlo (spätné)."
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "ครู อธิบาย เรื่อง อานรถ",
+                "cz": "Učitel vysvětluje téma sedlo, sedačka.",
+                "sk": "Učiteľ vysvetľuje tému sedlo, sedadlo."
             },
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ไฟหน้า",
+                "cz": "V této lekci je slovo světlo přední.",
+                "sk": "V tejto lekcii je slovo predné svetlo."
             }
         ]
     },
@@ -7719,39 +7719,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "อากาศ หนาว มาก วัน นี้",
-                "cz": "Dnes je velmi chladno.",
-                "sk": "Dnes je veľmi chladno."
+                "th": "ฉัน คิด ว่า ทําด้วย สำคัญ มาก",
+                "cz": "Myslím, že vyrobeno z čeho je velmi důležité.",
+                "sk": "Myslím, že vyrobeno z čeho je veľmi dôležité."
             },
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "คุณ ชอบ เพือ ไหม ครับ",
+                "cz": "Máte rád aby, proto aby?",
+                "sk": "Máte radi aby, preto aby?"
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "เรา กำลัง พูด ถึง ให",
+                "cz": "Mluvíme o aby, proto aby.",
+                "sk": "Hovoríme o aby, preto aby."
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง เพือว่า",
+                "cz": "On o aby, proto aby moc neví.",
+                "sk": "On o aby, preto aby veľmi nevie."
             },
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า เพือให",
+                "cz": "Dnes se budeme učit slovo aby, proto aby.",
+                "sk": "Dnes sa budeme učiť slovo aby, preto aby."
             },
             {
-                "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-                "cz": "Máte rádi čaj nebo kávu?",
-                "sk": "Máte radi čaj alebo kávu?"
+                "th": "ครู อธิบาย เรื่อง เพราะ",
+                "cz": "Učitel vysvětluje téma proto.",
+                "sk": "Učiteľ vysvetľuje tému preto."
             },
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า เพราะฉะนั้น",
+                "cz": "V této lekci je slovo proto.",
+                "sk": "V tejto lekcii je slovo preto."
             }
         ]
     },
@@ -7880,39 +7880,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "ฉัน คิด ว่า หิ้ว สำคัญ มาก",
+                "cz": "Myslím, že nést je velmi důležité.",
+                "sk": "Myslím, že niesť je veľmi dôležité."
             },
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "คุณ ชอบ ดึง ไหม ครับ",
+                "cz": "Máte rád táhnout?",
+                "sk": "Máte radi táhnout?"
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "เรา กำลัง พูด ถึง ผูก",
+                "cz": "Mluvíme o vázat, svazovat.",
+                "sk": "Hovoríme o viazať, spájať."
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง เก็บ",
+                "cz": "On o trhat, sklízet moc neví.",
+                "sk": "On o trhať, zbierať veľmi nevie."
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ปอก",
+                "cz": "Dnes se budeme učit slovo loupat.",
+                "sk": "Dnes sa budeme učiť slovo lúpať."
             },
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "ครู อธิบาย เรื่อง กัด",
+                "cz": "Učitel vysvětluje téma kousat, štípat.",
+                "sk": "Učiteľ vysvetľuje tému kúsať, štípať."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ปฺน",
+                "cz": "V této lekci je slovo lézt, šplhat.",
+                "sk": "V tejto lekcii je slovo liezť, šplhať."
             }
         ]
     },
@@ -8196,39 +8196,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "ฉัน คิด ว่า ร่างกายมนุษย์ สำคัญ มาก",
+                "cz": "Myslím, že lidské tělo je velmi důležité.",
+                "sk": "Myslím, že ľudské telo je veľmi dôležité."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "คุณ ชอบ ใบหน้า ไหม ครับ",
+                "cz": "Máte rád obličej?",
+                "sk": "Máte radi tvár?"
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "เรา กำลัง พูด ถึง ตา",
+                "cz": "Mluvíme o oko.",
+                "sk": "Hovoríme o oko."
             },
             {
-                "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-                "cz": "Máte rádi čaj nebo kávu?",
-                "sk": "Máte radi čaj alebo kávu?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง จอน",
+                "cz": "On o kotlety (vlasy) moc neví.",
+                "sk": "On o kotelky (vlasy) veľmi nevie."
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า แสกผม",
+                "cz": "Dnes se budeme učit slovo pěšinka.",
+                "sk": "Dnes sa budeme učiť slovo čelo."
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "ครู อธิบาย เรื่อง หู",
+                "cz": "Učitel vysvětluje téma ucho.",
+                "sk": "Učiteľ vysvetľuje tému ucho."
             },
             {
-                "th": "อากาศ หนาว มาก วัน นี้",
-                "cz": "Dnes je velmi chladno.",
-                "sk": "Dnes je veľmi chladno."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า จมูก",
+                "cz": "V této lekci je slovo nos.",
+                "sk": "V tejto lekcii je slovo nos."
             }
         ]
     },
@@ -8427,39 +8427,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "ฉัน คิด ว่า ร่างกายมนุษย์ สำคัญ มาก",
+                "cz": "Myslím, že lidské tělo je velmi důležité.",
+                "sk": "Myslím, že ľudské telo je veľmi dôležité."
             },
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "คุณ ชอบ มือ, เ ทา ไหม ครับ",
+                "cz": "Máte rád ruka, chodidlo?",
+                "sk": "Máte radi ruka, chodidlo?"
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "เรา กำลัง พูด ถึง ข้อมือ",
+                "cz": "Mluvíme o zápěstí.",
+                "sk": "Hovoríme o zápěstí."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ข้อนิ้วมือ",
+                "cz": "On o kotník na ruce moc neví.",
+                "sk": "On o kĺb na ruke veľmi nevie."
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า นิ้วโปง",
+                "cz": "Dnes se budeme učit slovo palec.",
+                "sk": "Dnes sa budeme učiť slovo palec."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "ครู อธิบาย เรื่อง นิ้วชี้",
+                "cz": "Učitel vysvětluje téma ukazovák.",
+                "sk": "Učiteľ vysvetľuje tému ukazovák."
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า นิ้วกลาง",
+                "cz": "V této lekci je slovo prostředník.",
+                "sk": "V tejto lekcii je slovo prostredník."
             }
         ]
     },
@@ -8638,39 +8638,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "ฉัน คิด ว่า ร่างกายมนุษย์ สำคัญ มาก",
+                "cz": "Myslím, že lidské tělo je velmi důležité.",
+                "sk": "Myslím, že ľudské telo je veľmi dôležité."
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "คุณ ชอบ โครงกระดกู ไหม ครับ",
+                "cz": "Máte rád kostra?",
+                "sk": "Máte radi kostra?"
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "เรา กำลัง พูด ถึง กระโหลกศีรษะ",
+                "cz": "Mluvíme o lebka.",
+                "sk": "Hovoríme o lebka."
             },
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง กระดูกสะบัก",
+                "cz": "On o lopatka moc neví.",
+                "sk": "On o lopatka veľmi nevie."
             },
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า กระดูกไหปลาร้า",
+                "cz": "Dnes se budeme učit slovo klíční kost.",
+                "sk": "Dnes sa budeme učiť slovo klíčna kost."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "ครู อธิบาย เรื่อง กระดูกหน้าอก",
+                "cz": "Učitel vysvětluje téma prsní kost.",
+                "sk": "Učiteľ vysvetľuje tému prsná kost."
             },
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า กระดูกซี่โครง",
+                "cz": "V této lekci je slovo žebro.",
+                "sk": "V tejto lekcii je slovo žebro."
             }
         ]
     },
@@ -8884,39 +8884,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
-                "cz": "Kolik stojí tahle košile?",
-                "sk": "Koľko stojí táto košeľa?"
+                "th": "ฉัน คิด ว่า การรักษาพยาบาล สำคัญ มาก",
+                "cz": "Myslím, že zdravotní péče je velmi důležité.",
+                "sk": "Myslím, že zdravotná starostlivosť je veľmi dôležité."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "คุณ ชอบ โรงพยาบาล ไหม ครับ",
+                "cz": "Máte rád nemocnice?",
+                "sk": "Máte radi nemocnica?"
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "เรา กำลัง พูด ถึง แผนกตา",
+                "cz": "Mluvíme o oční (oddělení).",
+                "sk": "Hovoríme o oční (oddělení)."
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง แผนกศัลยกรรม",
+                "cz": "On o chirurgie moc neví.",
+                "sk": "On o chirurgia veľmi nevie."
             },
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า แผนกอายุรกรรม",
+                "cz": "Dnes se budeme učit slovo vnitřní lék.(interna).",
+                "sk": "Dnes sa budeme učiť slovo vnútorná lek. (interná)."
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "ครู อธิบาย เรื่อง แผนกสูตินารีเวช",
+                "cz": "Učitel vysvětluje téma porodnictví a gynekol..",
+                "sk": "Učiteľ vysvetľuje tému porodníctvo a gynekológia."
             },
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า แผนกทันตกรรม",
+                "cz": "V této lekci je slovo zubní (oddělení).",
+                "sk": "V tejto lekcii je slovo zubné (oddelenie)."
             }
         ]
     },
@@ -9135,39 +9135,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "ฉัน คิด ว่า การรักษาพยาบาล สำคัญ มาก",
+                "cz": "Myslím, že zdravotní péče je velmi důležité.",
+                "sk": "Myslím, že zdravotná starostlivosť je veľmi dôležité."
             },
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "คุณ ชอบ การเจ็บป็วย / โรค ไหม ครับ",
+                "cz": "Máte rád nemoc, choroba?",
+                "sk": "Máte radi choroba?"
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "เรา กำลัง พูด ถึง โรคติดต่อ",
+                "cz": "Mluvíme o přenosná nemoc.",
+                "sk": "Hovoríme o přenosná nemoc."
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง เชื้อโรค",
+                "cz": "On o bakterie moc neví.",
+                "sk": "On o baktérie veľmi nevie."
             },
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า เชื้อรา",
+                "cz": "Dnes se budeme učit slovo plíseň (med.).",
+                "sk": "Dnes sa budeme učiť slovo pleseň (med.)."
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "ครู อธิบาย เรื่อง เชื้อไวรัส",
+                "cz": "Učitel vysvětluje téma virus.",
+                "sk": "Učiteľ vysvetľuje tému vírus."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า พิษ (มีพิษ)",
+                "cz": "V této lekci je slovo jedovatý.",
+                "sk": "V tejto lekcii je slovo jedovatý."
             }
         ]
     },
@@ -9361,39 +9361,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "ฉัน คิด ว่า การรักษาพยาบาล สำคัญ มาก",
+                "cz": "Myslím, že zdravotní péče je velmi důležité.",
+                "sk": "Myslím, že zdravotná starostlivosť je veľmi dôležité."
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "คุณ ชอบ อาการป็วย ไหม ครับ",
+                "cz": "Máte rád stavy, pocity (med.)?",
+                "sk": "Máte radi stavy, pocity (med.)?"
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "เรา กำลัง พูด ถึง เหนื่อย",
+                "cz": "Mluvíme o unavený.",
+                "sk": "Hovoríme o unavený."
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง อ่อนเพลีย",
+                "cz": "On o vyčerpaný moc neví.",
+                "sk": "On o vyčerpaný veľmi nevie."
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า หน้าซีด",
+                "cz": "Dnes se budeme učit slovo bledý.",
+                "sk": "Dnes sa budeme učiť slovo bledý."
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "ครู อธิบาย เรื่อง ปวดหัว",
+                "cz": "Učitel vysvětluje téma bolest hlavy.",
+                "sk": "Učiteľ vysvetľuje tému bolesť hlavy."
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ปวดท้อง",
+                "cz": "V této lekci je slovo bolest břicha (žaludku).",
+                "sk": "V tejto lekcii je slovo bolesť brucha (žalúdka)."
             }
         ]
     },
@@ -9507,39 +9507,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "ฉัน คิด ว่า การรักษาพยาบาล สำคัญ มาก",
+                "cz": "Myslím, že zdravotní péče je velmi důležité.",
+                "sk": "Myslím, že zdravotná starostlivosť je veľmi dôležité."
             },
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "คุณ ชอบ ในห้องตรวจโรค ไหม ครับ",
+                "cz": "Máte rád v ordinaci?",
+                "sk": "Máte radi v ordinácii?"
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "เรา กำลัง พูด ถึง นางพยาบาล",
+                "cz": "Mluvíme o zdravotní sestra.",
+                "sk": "Hovoríme o zdravotní sestra."
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ผู้ป็วย / คนไข้",
+                "cz": "On o pacient, nemocný moc neví.",
+                "sk": "On o pacient, chorý veľmi nevie."
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า หมอ / นายแพทย์",
+                "cz": "Dnes se budeme učit slovo doktor, lékař.",
+                "sk": "Dnes sa budeme učiť slovo doktor, lekár."
             },
             {
-                "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-                "cz": "Nerozumím thajsky.",
-                "sk": "Nerozumiem po thajsky."
+                "th": "ครู อธิบาย เรื่อง การเย็บแผล",
+                "cz": "Učitel vysvětluje téma sešít ránu.",
+                "sk": "Učiteľ vysvetľuje tému zašitou ranu."
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า บาดแผล",
+                "cz": "V této lekci je slovo rána, zranění.",
+                "sk": "V tejto lekcii je slovo rana, zranenie."
             }
         ]
     },
@@ -9638,39 +9638,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-                "cz": "Nerozumím thajsky.",
-                "sk": "Nerozumiem po thajsky."
+                "th": "ฉัน คิด ว่า การรักษาพยาบาล สำคัญ มาก",
+                "cz": "Myslím, že zdravotní péče je velmi důležité.",
+                "sk": "Myslím, že zdravotná starostlivosť je veľmi dôležité."
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "คุณ ชอบ เตียงคนไข้ ไหม ครับ",
+                "cz": "Máte rád nemocniční lůžko?",
+                "sk": "Máte radi nemocničné lôžko?"
             },
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "เรา กำลัง พูด ถึง ผ้าคล้องแขน",
+                "cz": "Mluvíme o páska, závěs (med.).",
+                "sk": "Hovoríme o páska, závěs (med.)."
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ไม้คํ้ายัน",
+                "cz": "On o berle moc neví.",
+                "sk": "On o berle veľmi nevie."
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า เฝัอก",
+                "cz": "Dnes se budeme učit slovo sádra (med.).",
+                "sk": "Dnes sa budeme učiť slovo sadra (med.)."
             },
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "ครู อธิบาย เรื่อง ยา",
+                "cz": "Učitel vysvětluje téma lék.",
+                "sk": "Učiteľ vysvetľuje tému liek."
             },
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ยาแก้หวัด",
+                "cz": "V této lekci je slovo lék na nachlazení.",
+                "sk": "V tejto lekcii je slovo liek na nachladnutie."
             }
         ]
     },
@@ -9849,39 +9849,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "ฉัน คิด ว่า เผ็ด สำคัญ มาก",
+                "cz": "Myslím, že pálivý je velmi důležité.",
+                "sk": "Myslím, že pálivý je veľmi dôležité."
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "คุณ ชอบ เปรี้ยว ไหม ครับ",
+                "cz": "Máte rád kyselý?",
+                "sk": "Máte radi kyselý?"
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "เรา กำลัง พูด ถึง หวาน",
+                "cz": "Mluvíme o sladký.",
+                "sk": "Hovoríme o sladký."
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง เค็ม",
+                "cz": "On o slaný moc neví.",
+                "sk": "On o slaný veľmi nevie."
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า จืด",
+                "cz": "Dnes se budeme učit slovo lehký, light.",
+                "sk": "Dnes sa budeme učiť slovo ľahký, light."
             },
             {
-                "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
-                "cz": "Kolik stojí tahle košile?",
-                "sk": "Koľko stojí táto košeľa?"
+                "th": "ครู อธิบาย เรื่อง จัด",
+                "cz": "Učitel vysvětluje téma silný.",
+                "sk": "Učiteľ vysvetľuje tému silný."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า น่ากลียด",
+                "cz": "V této lekci je slovo ošklivý.",
+                "sk": "V tejto lekcii je slovo škaredý."
             }
         ]
     },
@@ -10180,39 +10180,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "ฉัน คิด ว่า อาชีพ สำคัญ มาก",
+                "cz": "Myslím, že povolání je velmi důležité.",
+                "sk": "Myslím, že povolanie je veľmi dôležité."
             },
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "คุณ ชอบ คน ไหม ครับ",
+                "cz": "Máte rád člověk, osoba?",
+                "sk": "Máte radi človek, osoba?"
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "เรา กำลัง พูด ถึง ผู้",
+                "cz": "Mluvíme o člověk mající profesi-ve složeninách.",
+                "sk": "Hovoríme o člověk mající profesi-ve složeninách."
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง นัก",
+                "cz": "On o člověk mající znalost-ve složeninách moc neví.",
+                "sk": "On o člověk mající znalost-ve složeninách veľmi nevie."
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ชาว",
+                "cz": "Dnes se budeme učit slovo člověk mající původ- ve složeninách.",
+                "sk": "Dnes sa budeme učiť slovo člověk mající původ- ve složeninách."
             },
             {
-                "th": "วัน นี้ อากาศ ดี มาก",
-                "cz": "Dnes je velmi hezké počasí.",
-                "sk": "Dnes je veľmi pekné počasie."
+                "th": "ครู อธิบาย เรื่อง ช่าง",
+                "cz": "Učitel vysvětluje téma tvůrce, výrobce.",
+                "sk": "Učiteľ vysvetľuje tému tvorca, výrobca."
             },
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ช่างแต่งผม",
+                "cz": "V této lekci je slovo kadeřník.",
+                "sk": "V tejto lekcii je slovo kaderník."
             }
         ]
     },
@@ -10331,39 +10331,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-                "cz": "Kudy se jde na toaletu?",
-                "sk": "Kadiaľ sa ide na toaletu?"
+                "th": "ฉัน คิด ว่า ผู้สื่อข่าว สำคัญ มาก",
+                "cz": "Myslím, že novinář je velmi důležité.",
+                "sk": "Myslím, že novinár je veľmi dôležité."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "คุณ ชอบ คนส่งหนังสื่อพิมพ ์ ไหม ครับ",
+                "cz": "Máte rád doručovatel novin?",
+                "sk": "Máte radi doručovateľ novín?"
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "เรา กำลัง พูด ถึง แอรํโฮสเตส",
+                "cz": "Mluvíme o letuška.",
+                "sk": "Hovoríme o letuška."
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง นักบิน",
+                "cz": "On o pilot moc neví.",
+                "sk": "On o pilot veľmi nevie."
             },
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า นักธุรกิจ",
+                "cz": "Dnes se budeme učit slovo obchodník.",
+                "sk": "Dnes sa budeme učiť slovo obchodník."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "ครู อธิบาย เรื่อง นักประพันธ์",
+                "cz": "Učitel vysvětluje téma spisovatel.",
+                "sk": "Učiteľ vysvetľuje tému spisovateľ."
             },
             {
-                "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
-                "cz": "Kolik stojí tahle košile?",
-                "sk": "Koľko stojí táto košeľa?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ทหาร",
+                "cz": "V této lekci je slovo voják.",
+                "sk": "V tejto lekcii je slovo voják."
             }
         ]
     },
@@ -10557,39 +10557,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "ฉัน คิด ว่า โรงเรียน สำคัญ มาก",
+                "cz": "Myslím, že škola je velmi důležité.",
+                "sk": "Myslím, že škola je veľmi dôležité."
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "คุณ ชอบ ครู ไหม ครับ",
+                "cz": "Máte rád učitel?",
+                "sk": "Máte radi učiteľ?"
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "เรา กำลัง พูด ถึง อาจารย์",
+                "cz": "Mluvíme o učitel, profesor.",
+                "sk": "Hovoríme o učitel, profesor."
             },
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง นักเรียน",
+                "cz": "On o žák, student moc neví.",
+                "sk": "On o žiak, študent veľmi nevie."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า นักศึกษา",
+                "cz": "Dnes se budeme učit slovo student, vysokoškolák.",
+                "sk": "Dnes sa budeme učiť slovo študent, vysokoškolák."
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "ครู อธิบาย เรื่อง ท้องเรียน",
+                "cz": "Učitel vysvětluje téma třída (ve škole).",
+                "sk": "Učiteľ vysvetľuje tému trieda (vo škole)."
             },
             {
-                "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-                "cz": "Kudy se jde na toaletu?",
-                "sk": "Kadiaľ sa ide na toaletu?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า กระดานดํา",
+                "cz": "V této lekci je slovo tabule (školní, černá).",
+                "sk": "V tejto lekcii je slovo tabuľa (školská, čierna)."
             }
         ]
     },
@@ -10773,39 +10773,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "ฉัน คิด ว่า ที่ทํางาน สำคัญ มาก",
+                "cz": "Myslím, že kancelář, úřad je velmi důležité.",
+                "sk": "Myslím, že kancelária, úrad je veľmi dôležité."
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "คุณ ชอบ โต๊ะ ไหม ครับ",
+                "cz": "Máte rád stůl, psací stůl?",
+                "sk": "Máte radi stôl, písací stôl?"
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "เรา กำลัง พูด ถึง เก้าอี้",
+                "cz": "Mluvíme o židle.",
+                "sk": "Hovoríme o židle."
             },
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ถังผง",
+                "cz": "On o odpadkový koš moc neví.",
+                "sk": "On o odpadkový kôš veľmi nevie."
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า โทรศัพ์",
+                "cz": "Dnes se budeme učit slovo telefon.",
+                "sk": "Dnes sa budeme učiť slovo telefón."
             },
             {
-                "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-                "cz": "Nerozumím thajsky.",
-                "sk": "Nerozumiem po thajsky."
+                "th": "ครู อธิบาย เรื่อง ที่ใส่ดินสอ",
+                "cz": "Učitel vysvětluje téma stojan na tužky.",
+                "sk": "Učiteľ vysvetľuje tému stojan na ceruzky."
             },
             {
-                "th": "วัน นี้ อากาศ ดี มาก",
-                "cz": "Dnes je velmi hezké počasí.",
-                "sk": "Dnes je veľmi pekné počasie."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ลิ้นชัก",
+                "cz": "V této lekci je slovo zásuvka (u stolu).",
+                "sk": "V tejto lekcii je slovo zásuvka (pri stole)."
             }
         ]
     },
@@ -11009,39 +11009,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-                "cz": "Nerozumím thajsky.",
-                "sk": "Nerozumiem po thajsky."
+                "th": "ฉัน คิด ว่า ที่ไปรษณีย์ สำคัญ มาก",
+                "cz": "Myslím, že poštovní úřad je velmi důležité.",
+                "sk": "Myslím, že poštová úrad je veľmi dôležité."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "คุณ ชอบ ไปรษณีย ์ ไหม ครับ",
+                "cz": "Máte rád pošta?",
+                "sk": "Máte radi pošta?"
             },
             {
-                "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-                "cz": "Máte rádi čaj nebo kávu?",
-                "sk": "Máte radi čaj alebo kávu?"
+                "th": "เรา กำลัง พูด ถึง เจ้าหน้าที่/ไปรษณีย์/",
+                "cz": "Mluvíme o úředník (poštovní).",
+                "sk": "Hovoríme o úředník (poštovní)."
             },
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ตู้ไปรษณีย ์",
+                "cz": "On o poštovní schránka moc neví.",
+                "sk": "On o poštová schránka veľmi nevie."
             },
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า บุรุษไปรษณยี ์",
+                "cz": "Dnes se budeme učit slovo pošťák.",
+                "sk": "Dnes sa budeme učiť slovo pošťák."
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "ครู อธิบาย เรื่อง จดหมาย",
+                "cz": "Učitel vysvětluje téma dopis.",
+                "sk": "Učiteľ vysvetľuje tému list."
             },
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า จดหมายอากาศ",
+                "cz": "V této lekci je slovo dopis (letecká pošta).",
+                "sk": "V tejto lekcii je slovo list (letecká pošta)."
             }
         ]
     },
@@ -11220,39 +11220,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "ฉัน คิด ว่า ธนาคาร สำคัญ มาก",
+                "cz": "Myslím, že banka je velmi důležité.",
+                "sk": "Myslím, že banka je veľmi dôležité."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "คุณ ชอบ เคาน์เตอร์ / ช่อง ไหม ครับ",
+                "cz": "Máte rád přepážka, pult?",
+                "sk": "Máte radi prepážka, pult?"
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "เรา กำลัง พูด ถึง พนักงานธนาคาร",
+                "cz": "Mluvíme o bankovní úředník.",
+                "sk": "Hovoríme o bankovní úředník."
             },
             {
-                "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-                "cz": "Máte rádi čaj nebo kávu?",
-                "sk": "Máte radi čaj alebo kávu?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง สมุดฝากเงิน",
+                "cz": "On o vkladní knížka moc neví.",
+                "sk": "On o vkladová knižka veľmi nevie."
             },
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า สมุดบัญชี",
+                "cz": "Dnes se budeme učit slovo vkladní knížka.",
+                "sk": "Dnes sa budeme učiť slovo vkladová knižka."
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "ครู อธิบาย เรื่อง ชื่อบัญชี",
+                "cz": "Učitel vysvětluje téma jméno účtu.",
+                "sk": "Učiteľ vysvetľuje tému názov účtu."
             },
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า สาขา",
+                "cz": "V této lekci je slovo filiálka, expozitura.",
+                "sk": "V tejto lekcii je slovo pobočka, výdaj."
             }
         ]
     },
@@ -11391,39 +11391,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "ฉัน คิด ว่า ติดต่อสถานที่ราชการ สำคัญ มาก",
+                "cz": "Myslím, že na úřadech je velmi důležité.",
+                "sk": "Myslím, že na úradoch je veľmi dôležité."
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "คุณ ชอบ ศาลากลางจังหวัด ไหม ครับ",
+                "cz": "Máte rád obecní úřad?",
+                "sk": "Máte radi obecný úrad?"
             },
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "เรา กำลัง พูด ถึง สํานักงานเขต",
+                "cz": "Mluvíme o okrskový úřad.",
+                "sk": "Hovoríme o okrskový úřad."
             },
             {
-                "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-                "cz": "Nerozumím thajsky.",
-                "sk": "Nerozumiem po thajsky."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ที่ว่าการอําเภอ",
+                "cz": "On o městský (okres.) úřad moc neví.",
+                "sk": "On o mestský (okresný) úrad veľmi nevie."
             },
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า โรงพยาบาล",
+                "cz": "Dnes se budeme učit slovo nemocnice.",
+                "sk": "Dnes sa budeme učiť slovo nemocnica."
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "ครู อธิบาย เรื่อง รถพยาบาล",
+                "cz": "Učitel vysvětluje téma ambulance.",
+                "sk": "Učiteľ vysvetľuje tému ambulancia."
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า หมอ/แพทย์",
+                "cz": "V této lekci je slovo doktor.",
+                "sk": "V tejto lekcii je slovo doktor."
             }
         ]
     },
@@ -11562,39 +11562,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "ฉัน คิด ว่า ทนาย สำคัญ มาก",
+                "cz": "Myslím, že advokát je velmi důležité.",
+                "sk": "Myslím, že advokát je veľmi dôležité."
             },
             {
-                "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-                "cz": "Máte rádi čaj nebo kávu?",
-                "sk": "Máte radi čaj alebo kávu?"
+                "th": "คุณ ชอบ คนร้าย ไหม ครับ",
+                "cz": "Máte rád zločinec?",
+                "sk": "Máte radi zločinec?"
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "เรา กำลัง พูด ถึง การปล้น",
+                "cz": "Mluvíme o loupež.",
+                "sk": "Hovoríme o lupičstvo."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ขโมย",
+                "cz": "On o zloděj/krádež moc neví.",
+                "sk": "On o zlodej/krádež veľmi nevie."
             },
             {
-                "th": "วัน นี้ อากาศ ดี มาก",
-                "cz": "Dnes je velmi hezké počasí.",
-                "sk": "Dnes je veľmi pekné počasie."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ล้วงกระเปา",
+                "cz": "Dnes se budeme učit slovo kapesní krádež.",
+                "sk": "Dnes sa budeme učiť slovo kapesná krádež."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "ครู อธิบาย เรื่อง ฆ่า",
+                "cz": "Učitel vysvětluje téma zabít.",
+                "sk": "Učiteľ vysvetľuje tému zabiť."
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ฆาตกรรม",
+                "cz": "V této lekci je slovo vražda.",
+                "sk": "V tejto lekcii je slovo vražda."
             }
         ]
     },
@@ -11698,39 +11698,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "ฉัน คิด ว่า ภูมิลําเนา สำคัญ มาก",
+                "cz": "Myslím, že bydliště (sídlo) je velmi důležité.",
+                "sk": "Myslím, že bydlisko (sídlo) je veľmi dôležité."
             },
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "คุณ ชอบ จดทะเบียนสมรส ไหม ครับ",
+                "cz": "Máte rád registrace manželství?",
+                "sk": "Máte radi registrácia sobáša?"
             },
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "เรา กำลัง พูด ถึง ใบทะเบียนสมรส",
+                "cz": "Mluvíme o oddací list.",
+                "sk": "Hovoríme o odvodný list."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง จดทะเบียนหย่า",
+                "cz": "On o registrace rozvodu moc neví.",
+                "sk": "On o registrácia rozvodu veľmi nevie."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า สูติบัตร",
+                "cz": "Dnes se budeme učit slovo rodný list.",
+                "sk": "Dnes sa budeme učiť slovo rodný list."
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "ครู อธิบาย เรื่อง แจ้งเกิด",
+                "cz": "Učitel vysvětluje téma ohlášení narození.",
+                "sk": "Učiteľ vysvetľuje tému ohlášení narození."
             },
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ใบมรณบัตร",
+                "cz": "V této lekci je slovo úmrtní list.",
+                "sk": "V tejto lekcii je slovo úmrtný list."
             }
         ]
     },
@@ -12114,39 +12114,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "ฉัน คิด ว่า สัตว์ สำคัญ มาก",
+                "cz": "Myslím, že zvířata je velmi důležité.",
+                "sk": "Myslím, že zvieratá je veľmi dôležité."
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "คุณ ชอบ สัตว์เลื้อยคลาน ไหม ครับ",
+                "cz": "Máte rád plazi?",
+                "sk": "Máte radi plazy?"
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "เรา กำลัง พูด ถึง จระเข้",
+                "cz": "Mluvíme o krokodýl.",
+                "sk": "Hovoríme o krokodýl."
             },
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง เต่าบก",
+                "cz": "On o želva (sladkovodní) moc neví.",
+                "sk": "On o korytnačka (sladkovodná) veľmi nevie."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า เต่าทะเล",
+                "cz": "Dnes se budeme učit slovo želva (mořská).",
+                "sk": "Dnes sa budeme učiť slovo korytnačka (morská)."
             },
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "ครู อธิบาย เรื่อง กระดอง",
+                "cz": "Učitel vysvětluje téma krunýř, ulita (zoo).",
+                "sk": "Učiteľ vysvetľuje tému krunýř, ulita (zoo)."
             },
             {
-                "th": "อากาศ หนาว มาก วัน นี้",
-                "cz": "Dnes je velmi chladno.",
-                "sk": "Dnes je veľmi chladno."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ปลาไหล",
+                "cz": "V této lekci je slovo úhoř.",
+                "sk": "V tejto lekcii je slovo úhor."
             }
         ]
     },
@@ -12305,39 +12305,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "ฉัน คิด ว่า สัตว์ สำคัญ มาก",
+                "cz": "Myslím, že zvířata je velmi důležité.",
+                "sk": "Myslím, že zvieratá je veľmi dôležité."
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "คุณ ชอบ แมลง ไหม ครับ",
+                "cz": "Máte rád hmyz?",
+                "sk": "Máte radi hmyz?"
             },
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "เรา กำลัง พูด ถึง ตัวหนอนแมลง",
+                "cz": "Mluvíme o larva.",
+                "sk": "Hovoríme o larva."
             },
             {
-                "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-                "cz": "Kudy se jde na toaletu?",
-                "sk": "Kadiaľ sa ide na toaletu?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ปลอกดักแด้",
+                "cz": "On o kokon, zámotek moc neví.",
+                "sk": "On o kokon, zámok veľmi nevie."
             },
             {
-                "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-                "cz": "Nerozumím thajsky.",
-                "sk": "Nerozumiem po thajsky."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ตัวบุ้ง",
+                "cz": "Dnes se budeme učit slovo housenka.",
+                "sk": "Dnes sa budeme učiť slovo húsenica."
             },
             {
-                "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
-                "cz": "Kolik stojí tahle košile?",
-                "sk": "Koľko stojí táto košeľa?"
+                "th": "ครู อธิบาย เรื่อง ตัวดักแด้",
+                "cz": "Učitel vysvětluje téma kukla.",
+                "sk": "Učiteľ vysvetľuje tému kukla."
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ตั๊กแตน",
+                "cz": "V této lekci je slovo kobylka (luční).",
+                "sk": "V tejto lekcii je slovo kobylka (lúčna)."
             }
         ]
     },
@@ -12596,39 +12596,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "ฉัน คิด ว่า สัตว์ สำคัญ มาก",
+                "cz": "Myslím, že zvířata je velmi důležité.",
+                "sk": "Myslím, že zvieratá je veľmi dôležité."
             },
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "คุณ ชอบ สัตว์ปฺก ไหม ครับ",
+                "cz": "Máte rád ptáci?",
+                "sk": "Máte radi vtáky?"
             },
             {
-                "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-                "cz": "Kudy se jde na toaletu?",
-                "sk": "Kadiaľ sa ide na toaletu?"
+                "th": "เรา กำลัง พูด ถึง นกอินทรี",
+                "cz": "Mluvíme o orel.",
+                "sk": "Hovoríme o orel."
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง อุ้งเล็บ",
+                "cz": "On o dráp, pařát moc neví.",
+                "sk": "On o dráp, pařát veľmi nevie."
             },
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า จะงอยปาก",
+                "cz": "Dnes se budeme učit slovo zobák.",
+                "sk": "Dnes sa budeme učiť slovo zobák."
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "ครู อธิบาย เรื่อง ปฺก",
+                "cz": "Učitel vysvětluje téma křídlo.",
+                "sk": "Učiteľ vysvetľuje tému krídlo."
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า นกกระจอกเทศ",
+                "cz": "V této lekci je slovo pštros.",
+                "sk": "V tejto lekcii je slovo pštros."
             }
         ]
     },
@@ -12832,39 +12832,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "ฉัน คิด ว่า อากาศ สำคัญ มาก",
+                "cz": "Myslím, že počasí je velmi důležité.",
+                "sk": "Myslím, že počasie je veľmi dôležité."
             },
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "คุณ ชอบ ฦดูใบไม้ผลิ ไหม ครับ",
+                "cz": "Máte rád jaro?",
+                "sk": "Máte radi jar?"
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "เรา กำลัง พูด ถึง ฦดูร้อน",
+                "cz": "Mluvíme o léto.",
+                "sk": "Hovoríme o léto."
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ฦดูฝน",
+                "cz": "On o období dešťů moc neví.",
+                "sk": "On o dážďové obdobie veľmi nevie."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ฦดูใบไม้ร่วง",
+                "cz": "Dnes se budeme učit slovo podzim.",
+                "sk": "Dnes sa budeme učiť slovo jeseň."
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "ครู อธิบาย เรื่อง ฦดูหนาว",
+                "cz": "Učitel vysvětluje téma zima.",
+                "sk": "Učiteľ vysvetľuje tému zima."
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า มีเมฆ",
+                "cz": "V této lekci je slovo oblačno.",
+                "sk": "V tejto lekcii je slovo oblačno."
             }
         ]
     },
@@ -13043,39 +13043,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-                "cz": "Nerozumím thajsky.",
-                "sk": "Nerozumiem po thajsky."
+                "th": "ฉัน คิด ว่า กีฬา สำคัญ มาก",
+                "cz": "Myslím, že sport je velmi důležité.",
+                "sk": "Myslím, že šport je veľmi dôležité."
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "คุณ ชอบ มวยไทย ไหม ครับ",
+                "cz": "Máte rád box (thajský)?",
+                "sk": "Máte radi box (thajský)?"
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "เรา กำลัง พูด ถึง ตะกร้อ",
+                "cz": "Mluvíme o fotbal (thajský).",
+                "sk": "Hovoríme o fotbal (thajský)."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง แข่งรือ",
+                "cz": "On o závody lodí moc neví.",
+                "sk": "On o závody lodí veľmi nevie."
             },
             {
-                "th": "อากาศ หนาว มาก วัน นี้",
-                "cz": "Dnes je velmi chladno.",
-                "sk": "Dnes je veľmi chladno."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ซูโม่",
+                "cz": "Dnes se budeme učit slovo sumo.",
+                "sk": "Dnes sa budeme učiť slovo sumo."
             },
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "ครู อธิบาย เรื่อง ยูโด",
+                "cz": "Učitel vysvětluje téma judo.",
+                "sk": "Učiteľ vysvetľuje tému judo."
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า คาราเต้",
+                "cz": "V této lekci je slovo karate.",
+                "sk": "V tejto lekcii je slovo karate."
             }
         ]
     },
@@ -13319,39 +13319,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "คุณ ชอบ ดื่ม ชา หรือ กาแฟ",
-                "cz": "Máte rádi čaj nebo kávu?",
-                "sk": "Máte radi čaj alebo kávu?"
+                "th": "ฉัน คิด ว่า เครื่องดนตรี สำคัญ มาก",
+                "cz": "Myslím, že hudební nástroje je velmi důležité.",
+                "sk": "Myslím, že hudobné nástroje je veľmi dôležité."
             },
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "คุณ ชอบ ระนาด ไหม ครับ",
+                "cz": "Máte rád xylofon?",
+                "sk": "Máte radi xylofón?"
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "เรา กำลัง พูด ถึง ฆ้อง",
+                "cz": "Mluvíme o gong.",
+                "sk": "Hovoríme o gong."
             },
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง กลองไทย",
+                "cz": "On o buben (hudeb.) moc neví.",
+                "sk": "On o bubon (hudeb.) veľmi nevie."
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ฉิ่ง",
+                "cz": "Dnes se budeme učit slovo činely (malé).",
+                "sk": "Dnes sa budeme učiť slovo cimbrá (malé)."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "ครู อธิบาย เรื่อง ซอ",
+                "cz": "Učitel vysvětluje téma housle (thajské).",
+                "sk": "Učiteľ vysvetľuje tému husle (thajské)."
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ขิม",
+                "cz": "V této lekci je slovo citera.",
+                "sk": "V tejto lekcii je slovo cetera."
             }
         ]
     },
@@ -13495,39 +13495,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "ฉัน คิด ว่า งานอดิเรก สำคัญ มาก",
+                "cz": "Myslím, že hobby, koníčky je velmi důležité.",
+                "sk": "Myslím, že hobby, koníčky je veľmi dôležité."
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "คุณ ชอบ สะสมแสตมป ไหม ครับ",
+                "cz": "Máte rád sbírat známky (pošt.)?",
+                "sk": "Máte radi zbierať známky (pošt.)?"
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "เรา กำลัง พูด ถึง อ่านหนังสือ",
+                "cz": "Mluvíme o číst knihu.",
+                "sk": "Hovoríme o číst knihu."
             },
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ฟังดนตรี",
+                "cz": "On o poslouchat hudbu moc neví.",
+                "sk": "On o počúvať hudbu veľmi nevie."
             },
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ดูภาพยนตร์",
+                "cz": "Dnes se budeme učit slovo sledovat film (dívat se).",
+                "sk": "Dnes sa budeme učiť slovo sledovať film (pozerať sa)."
             },
             {
-                "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-                "cz": "Nerozumím thajsky.",
-                "sk": "Nerozumiem po thajsky."
+                "th": "ครู อธิบาย เรื่อง ทําอาหาร",
+                "cz": "Učitel vysvětluje téma vařit.",
+                "sk": "Učiteľ vysvetľuje tému variť."
             },
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า เขียนพู่กันจีน",
+                "cz": "V této lekci je slovo psát (kaligraficky).",
+                "sk": "V tejto lekcii je slovo písať (kaligraficky)."
             }
         ]
     },
@@ -13726,39 +13726,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "ฉัน คิด ว่า เครื่องแต่งกาย สำคัญ มาก",
+                "cz": "Myslím, že kostým (tradiční) je velmi důležité.",
+                "sk": "Myslím, že kostým (tradičný) je veľmi dôležité."
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "คุณ ชอบ เครื่องแต่งญี่ปุ็น ไหม ครับ",
+                "cz": "Máte rád kostým (japonský trad.)?",
+                "sk": "Máte radi kostým (japonský trad.)?"
             },
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "เรา กำลัง พูด ถึง เสื้อคลุมกิโมโน",
+                "cz": "Mluvíme o plášť pánský, kimono.",
+                "sk": "Hovoríme o plášť pánský, kimono."
             },
             {
-                "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-                "cz": "Nerozumím thajsky.",
-                "sk": "Nerozumiem po thajsky."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง กางเกงฮากามะ",
+                "cz": "On o kalhoty pánské (Jap.) moc neví.",
+                "sk": "On o pánske nohavice (jap.) veľmi nevie."
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า กิโมโน",
+                "cz": "Dnes se budeme učit slovo kimono (ženské, Jap.).",
+                "sk": "Dnes sa budeme učiť slovo kimono (ženské, jap.)."
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "ครู อธิบาย เรื่อง ผ้าโอบิ",
+                "cz": "Učitel vysvětluje téma šerpa ke kimonu.",
+                "sk": "Učiteľ vysvetľuje tému šerpa ku kimonu."
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า สายรัดโอบิ",
+                "cz": "V této lekci je slovo stuha na šerpě kimona.",
+                "sk": "V tejto lekcii je slovo stuha na šerpe kimona."
             }
         ]
     },
@@ -13957,39 +13957,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "ฉัน คิด ว่า มิลลิกรัม สำคัญ มาก",
+                "cz": "Myslím, že miligram je velmi důležité.",
+                "sk": "Myslím, že miligram je veľmi dôležité."
             },
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "คุณ ชอบ กรัม ไหม ครับ",
+                "cz": "Máte rád gram?",
+                "sk": "Máte radi gram?"
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "เรา กำลัง พูด ถึง กิโล",
+                "cz": "Mluvíme o kilogram.",
+                "sk": "Hovoríme o kilogram."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ตัน",
+                "cz": "On o tuna moc neví.",
+                "sk": "On o tona veľmi nevie."
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ชั่งมํ้าหนัก",
+                "cz": "Dnes se budeme učit slovo vážit (na váze).",
+                "sk": "Dnes sa budeme učiť slovo vážiť (na váhe)."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "ครู อธิบาย เรื่อง เครื่องชั่ง",
+                "cz": "Učitel vysvětluje téma váha (zařízení).",
+                "sk": "Učiteľ vysvetľuje tému váha (zariadenie)."
             },
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ปริมาตร",
+                "cz": "V této lekci je slovo objem, obsah.",
+                "sk": "V tejto lekcii je slovo objem, obsah."
             }
         ]
     },
@@ -14333,39 +14333,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-                "cz": "Nerozumím thajsky.",
-                "sk": "Nerozumiem po thajsky."
+                "th": "ฉัน คิด ว่า ภูมิศาสตร์ สำคัญ มาก",
+                "cz": "Myslím, že zeměpis je velmi důležité.",
+                "sk": "Myslím, že geografia je veľmi dôležité."
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "คุณ ชอบ แผนที่ ไหม ครับ",
+                "cz": "Máte rád mapa?",
+                "sk": "Máte radi mapa?"
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "เรา กำลัง พูด ถึง สมุดแผนที่",
+                "cz": "Mluvíme o atlas.",
+                "sk": "Hovoríme o atlas."
             },
             {
-                "th": "วัน นี้ อากาศ ดี มาก",
-                "cz": "Dnes je velmi hezké počasí.",
-                "sk": "Dnes je veľmi pekné počasie."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ลูกกลม",
+                "cz": "On o globus moc neví.",
+                "sk": "On o guľa veľmi nevie."
             },
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ประเทศ",
+                "cz": "Dnes se budeme učit slovo stát, země.",
+                "sk": "Dnes sa budeme učiť slovo štát, krajina."
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "ครู อธิบาย เรื่อง เมือง",
+                "cz": "Učitel vysvětluje téma město.",
+                "sk": "Učiteľ vysvetľuje tému mesto."
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า เมืองหลวง",
+                "cz": "V této lekci je slovo město, hlavní.",
+                "sk": "V tejto lekcii je slovo mesto, hlavné."
             }
         ]
     },
@@ -14564,39 +14564,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-                "cz": "Nerozumím thajsky.",
-                "sk": "Nerozumiem po thajsky."
+                "th": "ฉัน คิด ว่า โลก สำคัญ มาก",
+                "cz": "Myslím, že svět je velmi důležité.",
+                "sk": "Myslím, že svet je veľmi dôležité."
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "คุณ ชอบ ขั้วโลกเหนือ ไหม ครับ",
+                "cz": "Máte rád severní pól?",
+                "sk": "Máte radi severný pól?"
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "เรา กำลัง พูด ถึง ขั้วโลกใต้",
+                "cz": "Mluvíme o jižní pól.",
+                "sk": "Hovoríme o jižní pól."
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง เส้นศูนย์สูตร",
+                "cz": "On o rovník moc neví.",
+                "sk": "On o rovník veľmi nevie."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ทวีป",
+                "cz": "Dnes se budeme učit slovo kontinent.",
+                "sk": "Dnes sa budeme učiť slovo kontinent."
             },
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "ครู อธิบาย เรื่อง ทวีปอเมริกาหนือ",
+                "cz": "Učitel vysvětluje téma Severní Amerika.",
+                "sk": "Učiteľ vysvetľuje tému Severná Amerika."
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ทวีปอเมริกาใต้",
+                "cz": "V této lekci je slovo Jižní Amerika.",
+                "sk": "V tejto lekcii je slovo Južná Amerika."
             }
         ]
     },
@@ -14755,39 +14755,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "ฉัน คิด ว่า โลก สำคัญ มาก",
+                "cz": "Myslím, že svět je velmi důležité.",
+                "sk": "Myslím, že svet je veľmi dôležité."
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "คุณ ชอบ เทือกเขา ไหม ครับ",
+                "cz": "Máte rád pohoří?",
+                "sk": "Máte radi pohorie?"
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "เรา กำลัง พูด ถึง เทือกเขาร็อคกี้",
+                "cz": "Mluvíme o Rocky Mountains.",
+                "sk": "Hovoríme o Rocky Mountains."
             },
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง เทือกเขาแอนดีส",
+                "cz": "On o Andy moc neví.",
+                "sk": "On o Andy veľmi nevie."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า เทือกเขาแอลปส",
+                "cz": "Dnes se budeme učit slovo Alpy.",
+                "sk": "Dnes sa budeme učiť slovo Alpy."
             },
             {
-                "th": "วัน นี้ อากาศ ดี มาก",
-                "cz": "Dnes je velmi hezké počasí.",
-                "sk": "Dnes je veľmi pekné počasie."
+                "th": "ครู อธิบาย เรื่อง เทือกเขายูราล",
+                "cz": "Učitel vysvětluje téma Ural.",
+                "sk": "Učiteľ vysvetľuje tému Urál."
             },
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า เทือกเขาหิมาลัย",
+                "cz": "V této lekci je slovo Himaláje.",
+                "sk": "V tejto lekcii je slovo Himaláje."
             }
         ]
     },
@@ -14931,39 +14931,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "ฉัน คิด ว่า จังหวัด สำคัญ มาก",
+                "cz": "Myslím, že provincie je velmi důležité.",
+                "sk": "Myslím, že provincie je veľmi dôležité."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "คุณ ชอบ อํานาจเจริญ ไหม ครับ",
+                "cz": "Máte rád Amnat Charoen?",
+                "sk": "Máte radi Amnat Charoen?"
             },
             {
-                "th": "ฉัน รู้สึก ไม่ สบาย",
-                "cz": "Necítím se dobře.",
-                "sk": "Necítim sa dobre."
+                "th": "เรา กำลัง พูด ถึง อางทอง",
+                "cz": "Mluvíme o Ang Thong.",
+                "sk": "Hovoríme o Ang Thong."
             },
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง อยุธยา",
+                "cz": "On o Ayuthaya moc neví.",
+                "sk": "On o Ayuthaya veľmi nevie."
             },
             {
-                "th": "วัน นี้ อากาศ ดี มาก",
-                "cz": "Dnes je velmi hezké počasí.",
-                "sk": "Dnes je veľmi pekné počasie."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า กรุงเทพ",
+                "cz": "Dnes se budeme učit slovo Bangkok.",
+                "sk": "Dnes sa budeme učiť slovo Bangkok."
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "ครู อธิบาย เรื่อง บุรีรัมย",
+                "cz": "Učitel vysvětluje téma Buriram.",
+                "sk": "Učiteľ vysvetľuje tému Buriram."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ฉะเชิงเทรา",
+                "cz": "V této lekci je slovo Chachoengsao.",
+                "sk": "V tejto lekcii je slovo Chachoengsao."
             }
         ]
     },
@@ -15102,39 +15102,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "ฉัน คิด ว่า นครนายก สำคัญ มาก",
+                "cz": "Myslím, že Nakhon Nayok je velmi důležité.",
+                "sk": "Myslím, že Nakhon Nayok je veľmi dôležité."
             },
             {
-                "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-                "cz": "Kudy se jde na toaletu?",
-                "sk": "Kadiaľ sa ide na toaletu?"
+                "th": "คุณ ชอบ นครปฐม ไหม ครับ",
+                "cz": "Máte rád Nakhon Pathom?",
+                "sk": "Máte radi Nakhon Pathom?"
             },
             {
-                "th": "คุณ ชื่อ อะไร คะ",
-                "cz": "Jak se jmenujete?",
-                "sk": "Ako sa voláte?"
+                "th": "เรา กำลัง พูด ถึง นครพนม",
+                "cz": "Mluvíme o Nakhon Phanom.",
+                "sk": "Hovoríme o Nakhon Phanom."
             },
             {
-                "th": "เสื้อ ตัว นี้ ราคา เท่าไหร่ คะ",
-                "cz": "Kolik stojí tahle košile?",
-                "sk": "Koľko stojí táto košeľa?"
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง นครราชสีมา",
+                "cz": "On o Nakhon Ratchasima moc neví.",
+                "sk": "On o Nakhon Ratchasima veľmi nevie."
             },
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า นครสวรรค",
+                "cz": "Dnes se budeme učit slovo Nakhon Sawan.",
+                "sk": "Dnes sa budeme učiť slovo Nakhon Sawan."
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "ครู อธิบาย เรื่อง นาน",
+                "cz": "Učitel vysvětluje téma Nan.",
+                "sk": "Učiteľ vysvetľuje tému Nan."
             },
             {
-                "th": "รถไฟ จะ ออก กี่ โมง",
-                "cz": "V kolik hodin odjíždí vlak?",
-                "sk": "O koľkej odchádza vlak?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า นราธิวาส",
+                "cz": "V této lekci je slovo Narathiwat.",
+                "sk": "V tejto lekcii je slovo Narathiwat."
             }
         ]
     },
@@ -15273,39 +15273,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ฉัน อยาก ซื้อ ของฝาก",
-                "cz": "Chci si koupit suvenýry.",
-                "sk": "Chcem si kúpiť suveníry."
+                "th": "ฉัน คิด ว่า ระยอง สำคัญ มาก",
+                "cz": "Myslím, že Rayong je velmi důležité.",
+                "sk": "Myslím, že Rayong je veľmi dôležité."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "คุณ ชอบ ร้อยเอ็ด ไหม ครับ",
+                "cz": "Máte rád Roi Et?",
+                "sk": "Máte radi Roi Et?"
             },
             {
-                "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-                "cz": "Včera jsme šli do kina.",
-                "sk": "Včera sme išli do kina."
+                "th": "เรา กำลัง พูด ถึง สระแกว",
+                "cz": "Mluvíme o Sa Kaew.",
+                "sk": "Hovoríme o Sa Kaew."
             },
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง สกลนคร",
+                "cz": "On o Sakon Nakhon moc neví.",
+                "sk": "On o Sakon Nakhon veľmi nevie."
             },
             {
-                "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-                "cz": "Kudy se jde na toaletu?",
-                "sk": "Kadiaľ sa ide na toaletu?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า สมุทรปราการ",
+                "cz": "Dnes se budeme učit slovo Samut Prakan.",
+                "sk": "Dnes sa budeme učiť slovo Samut Prakan."
             },
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "ครู อธิบาย เรื่อง สมุทรสาคร",
+                "cz": "Učitel vysvětluje téma Samut Sakhon.",
+                "sk": "Učiteľ vysvetľuje tému Samut Sakhon."
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า สมุทรสงคราม",
+                "cz": "V této lekci je slovo Samut Songkhram.",
+                "sk": "V tejto lekcii je slovo Samut Songkhram."
             }
         ]
     },
@@ -15494,39 +15494,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "ฉัน คิด ว่า วันหยุด สำคัญ มาก",
+                "cz": "Myslím, že svátek, pracovní volno je velmi důležité.",
+                "sk": "Myslím, že sviatok, voľno je veľmi dôležité."
             },
             {
-                "th": "บ้าน ของ เขา ใหญ่ มาก",
-                "cz": "Jeho dům je velmi velký.",
-                "sk": "Jeho dom je veľmi veľký."
+                "th": "คุณ ชอบ วันขึ้นปฺใหม่ ไหม ครับ",
+                "cz": "Máte rád Nový rok?",
+                "sk": "Máte radi Nový rok?"
             },
             {
-                "th": "พรุ่งนี้ เจอ กัน นะ",
-                "cz": "Uvidíme se zítra.",
-                "sk": "Uvidíme sa zajtra."
+                "th": "เรา กำลัง พูด ถึง วันมาฆบูชา",
+                "cz": "Mluvíme o všichni svatí.",
+                "sk": "Hovoríme o všichni svatí."
             },
             {
-                "th": "เขา ทำงาน ที่ โรงพยาบาล",
-                "cz": "On pracuje v nemocnici.",
-                "sk": "On pracuje v nemocnici."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง วันจักรี",
+                "cz": "On o den dynastie Džakrý moc neví.",
+                "sk": "On o deň dynastie Džakrý veľmi nevie."
             },
             {
-                "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-                "cz": "Kudy se jde na toaletu?",
-                "sk": "Kadiaľ sa ide na toaletu?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า วันครอบครัว",
+                "cz": "Dnes se budeme učit slovo den rodiny.",
+                "sk": "Dnes sa budeme učiť slovo deň rodiny."
             },
             {
-                "th": "วัน นี้ อากาศ ดี มาก",
-                "cz": "Dnes je velmi hezké počasí.",
-                "sk": "Dnes je veľmi pekné počasie."
+                "th": "ครู อธิบาย เรื่อง วันแรงงาน",
+                "cz": "Učitel vysvětluje téma svátek práce.",
+                "sk": "Učiteľ vysvetľuje tému sviatok práce."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า วันฉัตรมงคล",
+                "cz": "V této lekci je slovo den korunovace.",
+                "sk": "V tejto lekcii je slovo deň korunovácie."
             }
         ]
     },
@@ -15650,39 +15650,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ช่วย พูด อีก ครั้ง ได้ ไหม ครับ",
-                "cz": "Můžete to prosím zopakovat?",
-                "sk": "Môžete to prosím zopakovať?"
+                "th": "ฉัน คิด ว่า ลูกประคํา สำคัญ มาก",
+                "cz": "Myslím, že růženec je velmi důležité.",
+                "sk": "Myslím, že růženec je veľmi dôležité."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "คุณ ชอบ จีวร ไหม ครับ",
+                "cz": "Máte rád roucho mnišské?",
+                "sk": "Máte radi roucho mnišské?"
             },
             {
-                "th": "ฉัน ชอบ กิน อาหาร ไทย ครับ",
-                "cz": "Rád jím thajské jídlo.",
-                "sk": "Rád jem thajské jedlo."
+                "th": "เรา กำลัง พูด ถึง พระไตรปูฎก",
+                "cz": "Mluvíme o písmo svaté (buddh.).",
+                "sk": "Hovoríme o svaté písmo (buddh.)."
             },
             {
-                "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-                "cz": "On se učí anglicky.",
-                "sk": "On sa učí po anglicky."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง เจดีย์",
+                "cz": "On o pagoda moc neví.",
+                "sk": "On o pagoda veľmi nevie."
             },
             {
-                "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-                "cz": "Můžete mi prosím otevřít dveře?",
-                "sk": "Môžete mi prosím otvoriť dvere?"
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ตู้รับบริจาค",
+                "cz": "Dnes se budeme učit slovo skřínka na dary.",
+                "sk": "Dnes sa budeme učiť slovo skrinka na dary."
             },
             {
-                "th": "ไป เที่ยว ทะเล กัน เถอะ",
-                "cz": "Pojďme k moři.",
-                "sk": "Poďme k moru."
+                "th": "ครู อธิบาย เรื่อง เซียมซ ี",
+                "cz": "Učitel vysvětluje téma psaná věštba.",
+                "sk": "Učiteľ vysvetľuje tému písaná veštba."
             },
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "ใน บทเรียน นี้ มี คำ ว่า พุทธศาสนิกชน",
+                "cz": "V této lekci je slovo buddhista.",
+                "sk": "V tejto lekcii je slovo buddhista."
             }
         ]
     },
@@ -16021,39 +16021,39 @@ CHAPTERS = \
         ],
         "sentences": [
             {
-                "th": "ขอ กาแฟ ร้อน หนึ่ง แก้ว ครับ",
-                "cz": "Prosím, jednu horkou kávu.",
-                "sk": "Prosím, jednu horúcu kávu."
+                "th": "ฉัน คิด ว่า อักขระ สำคัญ มาก",
+                "cz": "Myslím, že abeceda je velmi důležité.",
+                "sk": "Myslím, že abeceda je veľmi dôležité."
             },
             {
-                "th": "แมว ตัว นี้ น่ารัก มาก",
-                "cz": "Tato kočka je velmi roztomilá.",
-                "sk": "Táto mačka je veľmi roztomilá."
+                "th": "คุณ ชอบ อักษร ไหม ครับ",
+                "cz": "Máte rád souhlásky?",
+                "sk": "Máte radi súhlásky?"
             },
             {
-                "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-                "cz": "Je tady blízko restaurace?",
-                "sk": "Je tu blízko reštaurácia?"
+                "th": "เรา กำลัง พูด ถึง ก ไก่",
+                "cz": "Mluvíme o kó kaj.",
+                "sk": "Hovoríme o kó kaj."
             },
             {
-                "th": "หนังสือ เล่ม นี้ สนุก มาก",
-                "cz": "Tato kniha je velmi zábavná.",
-                "sk": "Táto kniha je veľmi zábavná."
+                "th": "เขา ไม่ ค่อย รู้ เรื่อง ข ไข่",
+                "cz": "On o khó khaj moc neví.",
+                "sk": "On o khó khaj veľmi nevie."
             },
             {
-                "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-                "cz": "Tohle jídlo je trochu moc pálivé.",
-                "sk": "Toto jedlo je trochu príliš pikantné."
+                "th": "วัน นี้ เรา จะ เรียน คำ ว่า ฃ ฃวด",
+                "cz": "Dnes se budeme učit slovo khó khúat.",
+                "sk": "Dnes sa budeme učiť slovo khó khúat."
             },
             {
-                "th": "ห้องน้ำ อยู่ ทาง ไหน คะ",
-                "cz": "Kudy se jde na toaletu?",
-                "sk": "Kadiaľ sa ide na toaletu?"
+                "th": "ครู อธิบาย เรื่อง ค ควาย",
+                "cz": "Učitel vysvětluje téma khó khváj.",
+                "sk": "Učiteľ vysvetľuje tému khó khváj."
             },
             {
-                "th": "คุณ จะ ไป ไหน ครับ",
-                "cz": "Kam jdete?",
-                "sk": "Kam idete?"
+                "th": "ใน บทเรียน นี้ มี คำ ว่า ฅ ฅน",
+                "cz": "V této lekci je slovo khó khon.",
+                "sk": "V tejto lekcii je slovo khó khon."
             }
         ]
     },

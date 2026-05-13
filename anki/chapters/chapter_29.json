@@ -212,46 +212,46 @@
   ],
   "sentences": [
     {
-      "th": "รถไฟ จะ ออก กี่ โมง",
-      "cz": "V kolik hodin odjíždí vlak?",
-      "sk": "O koľkej odchádza vlak?",
-      "czph": "rot faj dža aok kí móng"
+      "th": "ฉัน คิด ว่า ชุด สำคัญ มาก",
+      "cz": "Myslím, že šaty je velmi důležité.",
+      "sk": "Myslím, že šaty je veľmi dôležité.",
+      "czph": "čan khyd vá čut sam khan mák"
     },
     {
-      "th": "พวกเรา ไป ดู หนัง เมื่อวาน นี้",
-      "cz": "Včera jsme šli do kina.",
-      "sk": "Včera sme išli do kina.",
-      "czph": "phuak rao paj dú nang múa ván ný"
+      "th": "คุณ ชอบ ชุดแซก ไหม ครับ",
+      "cz": "Máte rád šaty dámské (jednodílné)?",
+      "sk": "Máte radi dámske šaty (jednodielové)?",
+      "czph": "khun čóp čut saék maj khrap"
     },
     {
-      "th": "หนังสือ เล่ม นี้ สนุก มาก",
-      "cz": "Tato kniha je velmi zábavná.",
-      "sk": "Táto kniha je veľmi zábavná.",
-      "czph": "nangsú lém ný sanuk mák"
+      "th": "เรา กำลัง พูด ถึง ชุดราตรี",
+      "cz": "Mluvíme o šaty dámské (večerní, dlouhé).",
+      "sk": "Hovoríme o šaty dámské (večerní, dlouhé).",
+      "czph": "rao kam lang phút thúng čut rátrý"
     },
     {
-      "th": "เขา ทำงาน ที่ โรงพยาบาล",
-      "cz": "On pracuje v nemocnici.",
-      "sk": "On pracuje v nemocnici.",
-      "czph": "khau tham gán thí róng pha já bán"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ชุดคลุมท้อง",
+      "cz": "On o šaty (těhotenské) moc neví.",
+      "sk": "On o šaty (tehotenské) veľmi nevie.",
+      "czph": "khau maj khój rú rúang čut khlum thóng"
     },
     {
-      "th": "ฉัน รู้สึก ไม่ สบาย",
-      "cz": "Necítím se dobře.",
-      "sk": "Necítim sa dobre.",
-      "czph": "čan rú suk maj sabáj"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า เสื้อผู้หณิง",
+      "cz": "Dnes se budeme učit slovo blůza (dámská).",
+      "sk": "Dnes sa budeme učiť slovo blúzka (dámska).",
+      "czph": "van ný rao dža rýjan kham vá súa phújing"
     },
     {
-      "th": "เขา กำลัง เรียน ภาษาอังกฤษ",
-      "cz": "On se učí anglicky.",
-      "sk": "On sa učí po anglicky.",
-      "czph": "khau kam lang rýjan phá sá ang karidt"
+      "th": "ครู อธิบาย เรื่อง กระโปรง",
+      "cz": "Učitel vysvětluje téma sukně.",
+      "sk": "Učiteľ vysvetľuje tému sukňa.",
+      "czph": "khrú athi báj rúang krapróng"
     },
     {
-      "th": "วัน นี้ อากาศ ดี มาก",
-      "cz": "Dnes je velmi hezké počasí.",
-      "sk": "Dnes je veľmi pekné počasie.",
-      "czph": "van ný ákát dý mák"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า เสื้อเชิ้ต",
+      "cz": "V této lekci je slovo košile.",
+      "sk": "V tejto lekcii je slovo košeľa.",
+      "czph": "naj bot rýjan ný mí kham vá súa (čoét)"
     }
   ]
 }

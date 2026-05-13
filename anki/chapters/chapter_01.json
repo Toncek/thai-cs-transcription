@@ -110,46 +110,46 @@
   ],
   "sentences": [
     {
-      "th": "ฉัน ไม่ เข้าใจ ภาษา ไทย ค่ะ",
-      "cz": "Nerozumím thajsky.",
-      "sk": "Nerozumiem po thajsky.",
-      "czph": "čan maj khao džaj phá sá thaj kha"
+      "th": "ฉัน คิด ว่า สรรพนาม สำคัญ มาก",
+      "cz": "Myslím, že zájména je velmi důležité.",
+      "sk": "Myslím, že zámená je veľmi dôležité.",
+      "czph": "čan khyd vá sap phanám sam khan mák"
     },
     {
-      "th": "คุณ จะ ไป ไหน ครับ",
-      "cz": "Kam jdete?",
-      "sk": "Kam idete?",
-      "czph": "khun dža paj naj khrap"
+      "th": "คุณ ชอบ ผม ไหม ครับ",
+      "cz": "Máte rád já, (muž)?",
+      "sk": "Máte radi ja, (muž)?",
+      "czph": "khun čóp phom maj khrap"
     },
     {
-      "th": "ที่นี่ มี ร้านอาหาร ใกล้ ๆ ไหม",
-      "cz": "Je tady blízko restaurace?",
-      "sk": "Je tu blízko reštaurácia?",
-      "czph": "thí ný mí rán á hán klaj (vyslov klesající tón) klaj (vyslov klesající tón) maj"
+      "th": "เรา กำลัง พูด ถึง ฉัน",
+      "cz": "Mluvíme o já, (žena).",
+      "sk": "Hovoríme o ja, (žena).",
+      "czph": "rao kam lang phút thúng čan"
     },
     {
-      "th": "ช่วย เปิด ประตู ให้ หน่อย ครับ",
-      "cz": "Můžete mi prosím otevřít dveře?",
-      "sk": "Môžete mi prosím otvoriť dvere?",
-      "czph": "čuaj pöt pona tú haj nój khrap"
+      "th": "เขา ไม่ ค่อย รู้ เรื่อง ดิฉัน",
+      "cz": "On o já, (žena) moc neví.",
+      "sk": "On o ja, (žena) veľmi nevie.",
+      "czph": "khau maj khój rú rúang dy čan"
     },
     {
-      "th": "พรุ่งนี้ เจอ กัน นะ",
-      "cz": "Uvidíme se zítra.",
-      "sk": "Uvidíme sa zajtra.",
-      "czph": "phrung ný džéó kan na"
+      "th": "วัน นี้ เรา จะ เรียน คำ ว่า คุณ",
+      "cz": "Dnes se budeme učit slovo ty (tykání i vykání).",
+      "sk": "Dnes sa budeme učiť slovo ty (tykanie i vykání).",
+      "czph": "van ný rao dža rýjan kham vá khun"
     },
     {
-      "th": "อาหาร จาน นี้ เผ็ด ไป หน่อย",
-      "cz": "Tohle jídlo je trochu moc pálivé.",
-      "sk": "Toto jedlo je trochu príliš pikantné.",
-      "czph": "á hán džán ný phet paj nój"
+      "th": "ครู อธิบาย เรื่อง เธอ",
+      "cz": "Učitel vysvětluje téma ty,(intimně).",
+      "sk": "Učiteľ vysvetľuje tému ty,(intímne).",
+      "czph": "khrú athi báj rúang thé"
     },
     {
-      "th": "รถไฟ จะ ออก กี่ โมง",
-      "cz": "V kolik hodin odjíždí vlak?",
-      "sk": "O koľkej odchádza vlak?",
-      "czph": "rot faj dža aok kí móng"
+      "th": "ใน บทเรียน นี้ มี คำ ว่า ท่าน",
+      "cz": "V této lekci je slovo vykání, s respektem.",
+      "sk": "V tejto lekcii je slovo vykání, s úctou.",
+      "czph": "naj bot rýjan ný mí kham vá thán"
     }
   ]
 }

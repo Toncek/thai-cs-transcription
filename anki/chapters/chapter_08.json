@@ -1,173 +1,191 @@
 {
   "chapter_id": 8,
-  "title_cz": "Základné slovesá II",
-  "title_sk": "Základné slovesá II",
-  "title_th": "Základné slovesá II",
-  "level": "začátečník",
+  "title_cz": "Tělo",
+  "title_sk": "Telo",
+  "title_th": "ร่างกาย",
+  "level": "mírně pokročilý",
   "words": [
     {
-      "th": "นอนหลับ",
-      "cz": "spát",
-      "sk": "spát",
-      "czph": "nón lab"
+      "th": "ร่างกาย",
+      "cz": "tělo",
+      "sk": "telo",
+      "czph": "ráng káj"
     },
     {
-      "th": "ตื่น (นอน)",
-      "cz": "probudit se",
-      "sk": "prebudiť sa",
-      "czph": "tún (nón)"
+      "th": "หัว",
+      "cz": "hlava",
+      "sk": "hlava",
+      "czph": "húa"
     },
     {
-      "th": "ดื่ม",
-      "cz": "pít",
-      "sk": "piť",
-      "czph": "dúm"
+      "th": "ตา",
+      "cz": "oko",
+      "sk": "oko",
+      "czph": "tá"
     },
     {
-      "th": "กิน / ทาน",
-      "cz": "jíst",
-      "sk": "jesť",
-      "czph": "kyn / thán"
+      "th": "หู",
+      "cz": "ucho",
+      "sk": "ucho",
+      "czph": "hú"
     },
     {
-      "th": "ชิม",
-      "cz": "ochutnat",
-      "sk": "ochutnať",
-      "czph": "čim"
+      "th": "จมูก",
+      "cz": "nos",
+      "sk": "nos",
+      "czph": "džamúk"
     },
     {
-      "th": "เลีย",
-      "cz": "lízat",
-      "sk": "lízť",
-      "czph": "líja"
+      "th": "ปาก",
+      "cz": "ústa",
+      "sk": "ústa",
+      "czph": "pák"
     },
     {
-      "th": "ดู",
-      "cz": "vidět, dívat se",
-      "sk": "vidieť, dívať sa",
-      "czph": "dú"
+      "th": "ฟัน",
+      "cz": "zub",
+      "sk": "zub",
+      "czph": "fan"
     },
     {
-      "th": "ยิน, ได้ยิน",
-      "cz": "slyšet",
-      "sk": "počúvať",
-      "czph": "jin, dáj jin"
+      "th": "ผม",
+      "cz": "vlasy",
+      "sk": "vlasy",
+      "czph": "phom"
     },
     {
-      "th": "ฟัง",
-      "cz": "poslouchat",
-      "sk": "počúvať",
-      "czph": "fang"
+      "th": "มือ",
+      "cz": "ruka",
+      "sk": "ruka",
+      "czph": "mü"
     },
     {
-      "th": "พูด",
-      "cz": "mluvit, povídat",
-      "sk": "hovoriť, rozprávať",
-      "czph": "phút"
+      "th": "แขน",
+      "cz": "paže",
+      "sk": "paže",
+      "czph": "khén"
     },
     {
-      "th": "บอก",
-      "cz": "říkat",
-      "sk": "hovoriť",
-      "czph": "bók"
+      "th": "ขา",
+      "cz": "noha",
+      "sk": "noha",
+      "czph": "khá"
     },
     {
-      "th": "ถาม",
-      "cz": "ptát se",
-      "sk": "ptát se",
-      "czph": "thám"
+      "th": "เท้า",
+      "cz": "chodidlo",
+      "sk": "chodidlo",
+      "czph": "thao"
     },
     {
-      "th": "ตอบ",
-      "cz": "odpovídat",
-      "sk": "odpovedať",
-      "czph": "tóp"
+      "th": "เจ็บ",
+      "cz": "bolet",
+      "sk": "bolieť",
+      "czph": "džep"
     },
     {
-      "th": "ยิ้ม",
-      "cz": "smát se, usmívat",
-      "sk": "smiať sa, usmievať",
-      "czph": "jim"
+      "th": "ป่วย",
+      "cz": "být nemocný",
+      "sk": "byť chorý",
+      "czph": "puaj"
     },
     {
-      "th": "หัวเราะ",
-      "cz": "smát se hlasitě",
-      "sk": "smiať sa hlasno",
-      "czph": "hua ro"
+      "th": "ยา",
+      "cz": "lék",
+      "sk": "liek",
+      "czph": "já"
     },
     {
-      "th": "ร้องไห้",
-      "cz": "plakat",
-      "sk": "plakať",
-      "czph": "róng haj"
+      "th": "หมอ",
+      "cz": "doktor",
+      "sk": "doktor",
+      "czph": "mó"
     },
     {
-      "th": "หลงใหล",
-      "cz": "milovat",
-      "sk": "milovať",
-      "czph": "long laj"
+      "th": "โรงพยาบาล",
+      "cz": "nemocnice",
+      "sk": "nemocnica",
+      "czph": "róng pha já bán"
     },
     {
-      "th": "เต้น (รํา)",
-      "cz": "tančit",
-      "sk": "tančit",
-      "czph": "ten (ram)"
+      "th": "เหนื่อย",
+      "cz": "unavený",
+      "sk": "unavený",
+      "czph": "núaj"
     },
     {
-      "th": "ร้องเพลง",
-      "cz": "zpívat",
-      "sk": "spievať",
-      "czph": "róng phléng"
+      "th": "พักผ่อน",
+      "cz": "odpočívat",
+      "sk": "odpočívať",
+      "czph": "phak phón"
     },
     {
-      "th": "อ่าน",
-      "cz": "číst",
-      "sk": "čítať",
-      "czph": "án"
+      "th": "ดีขึ้น",
+      "cz": "zlepšit se",
+      "sk": "zlepšiť sa",
+      "czph": "dý khun"
     }
   ],
   "sentences": [
     {
-      "th": "มาที่นี่บ่อยไหมคะ",
-      "cz": "Chodíte sem často?",
-      "sk": "Chodíte sem často?",
-      "czph": "má thí ný bój maj kha"
+      "th": "ผมเจ็บหัว",
+      "cz": "Bolí mě hlava.",
+      "sk": "Bolí ma hlava.",
+      "czph": "phom džep húa"
     },
     {
-      "th": "ฉันมีพี่น้องสองคน",
-      "cz": "Mám dva sourozence.",
-      "sk": "Mám dvoch súrodencov.",
-      "czph": "čan mí phí nóng sóng khon"
+      "th": "ฉันป่วย",
+      "cz": "Jsem nemocná.",
+      "sk": "Som chorá.",
+      "czph": "čan puaj"
     },
     {
-      "th": "นี่เพื่อนของผมครับ",
-      "cz": "To je můj kamarád.",
-      "sk": "To je môj kamarát.",
-      "czph": "ný phúan khóng phom khrap"
+      "th": "ไปหาหมอ",
+      "cz": "Jít k doktorovi.",
+      "sk": "Ísť k doktorovi.",
+      "czph": "paj há mó"
     },
     {
-      "th": "ช่วยพูดช้าๆ หน่อยค่ะ",
-      "cz": "Mluvte pomaleji, prosím.",
-      "sk": "Hovorte pomalšie, prosím.",
-      "czph": "čuaj phút čá čá nój kha"
+      "th": "โรงพยาบาลอยู่ไหน",
+      "cz": "Kde je nemocnice?",
+      "sk": "Kde je nemocnica?",
+      "czph": "róng pha já bán jú naj"
     },
     {
-      "th": "เข้าใจแล้วครับ",
-      "cz": "Už rozumím.",
-      "sk": "Už rozumiem.",
-      "czph": "khao džaj léu khrap"
+      "th": "กินยา",
+      "cz": "Vzít si lék.",
+      "sk": "Vziať si liek.",
+      "czph": "kin já"
     },
     {
-      "th": "เขาอายุเท่าไหร่คะ",
-      "cz": "Kolik mu je let?",
-      "sk": "Koľko má rokov?",
-      "czph": "khau á ju thao raj kha"
+      "th": "ตาของเขา",
+      "cz": "Jeho oči.",
+      "sk": "Jeho oči.",
+      "czph": "tá khóng khau"
     },
     {
-      "th": "ฉันหิวมากเลย",
-      "cz": "Mám velký hlad.",
-      "sk": "Mám veľký hlad.",
-      "czph": "čan hiu mák loéj"
+      "th": "เจ็บฟัน",
+      "cz": "Bolí mě zub.",
+      "sk": "Bolí ma zub.",
+      "czph": "džep fan"
+    },
+    {
+      "th": "ผมเหนื่อยมาก",
+      "cz": "Jsem velmi unavený.",
+      "sk": "Som veľmi unavený.",
+      "czph": "phom núaj mák"
+    },
+    {
+      "th": "พักผ่อนหน่อย",
+      "cz": "Trochu si odpočiň.",
+      "sk": "Trochu si odpočiň.",
+      "czph": "phak phón nój"
+    },
+    {
+      "th": "ดีขึ้นไหม",
+      "cz": "Je to lepší?",
+      "sk": "Je to lepšie?",
+      "czph": "dý khun maj"
     }
   ]
 }

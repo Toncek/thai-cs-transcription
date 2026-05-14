@@ -1,190 +1,191 @@
 {
   "chapter_id": 10,
-  "title_cz": "PRAX 1 – Základná konverzácia",
-  "title_sk": "PRAX 1 – Základná konverzácia",
-  "title_th": "PRAX 1 – Základná konverzácia",
-  "level": "začátečník",
-  "words": [],
+  "title_cz": "Příroda a počasí",
+  "title_sk": "Príroda a počasie",
+  "title_th": "ธรรมชาติและสภาพอากาศ",
+  "level": "pokročilý začátečník",
+  "words": [
+    {
+      "th": "ธรรมชาติ",
+      "cz": "příroda",
+      "sk": "príroda",
+      "czph": "tham čáty"
+    },
+    {
+      "th": "อากาศ",
+      "cz": "počasí / vzduch",
+      "sk": "počasie / vzduch",
+      "czph": "ákát"
+    },
+    {
+      "th": "ร้อน",
+      "cz": "horko",
+      "sk": "horúco",
+      "czph": "rón"
+    },
+    {
+      "th": "หนาว",
+      "cz": "zima",
+      "sk": "zima",
+      "czph": "náu"
+    },
+    {
+      "th": "เย็น",
+      "cz": "chladno",
+      "sk": "chladno",
+      "czph": "jen"
+    },
+    {
+      "th": "ฝน",
+      "cz": "déšť",
+      "sk": "dážď",
+      "czph": "fon"
+    },
+    {
+      "th": "แดด",
+      "cz": "slunce (svit)",
+      "sk": "slnko (svit)",
+      "czph": "dét"
+    },
+    {
+      "th": "ลม",
+      "cz": "vítr",
+      "sk": "vietor",
+      "czph": "lom"
+    },
+    {
+      "th": "ตก",
+      "cz": "padat (pršet)",
+      "sk": "padať (pršať)",
+      "czph": "tok"
+    },
+    {
+      "th": "ทะเล",
+      "cz": "moře",
+      "sk": "more",
+      "czph": "thalé"
+    },
+    {
+      "th": "ภูเขา",
+      "cz": "hora",
+      "sk": "hora",
+      "czph": "phúkhao"
+    },
+    {
+      "th": "ต้นไม้",
+      "cz": "strom",
+      "sk": "strom",
+      "czph": "ton máj"
+    },
+    {
+      "th": "ดอกไม้",
+      "cz": "květina",
+      "sk": "kvetina",
+      "czph": "dók maj"
+    },
+    {
+      "th": "ท้องฟ้า",
+      "cz": "obloha",
+      "sk": "obloha",
+      "czph": "thóng fá"
+    },
+    {
+      "th": "ดวงอาทิตย์",
+      "cz": "slunce",
+      "sk": "slnko",
+      "czph": "duang áthyt"
+    },
+    {
+      "th": "ดวงจันทร์",
+      "cz": "měsíc",
+      "sk": "mesiac",
+      "czph": "duang džantha"
+    },
+    {
+      "th": "ดาว",
+      "cz": "hvězda",
+      "sk": "hviezda",
+      "czph": "dáu"
+    },
+    {
+      "th": "สวย",
+      "cz": "krásný",
+      "sk": "krásny",
+      "czph": "suaj"
+    },
+    {
+      "th": "ฤดู",
+      "cz": "roční období",
+      "sk": "ročné obdobie",
+      "czph": "ridú"
+    },
+    {
+      "th": "เที่ยว",
+      "cz": "cestovat / výlet",
+      "sk": "cestovať / výlet",
+      "czph": "thiau"
+    }
+  ],
   "sentences": [
     {
-      "th": "วันนี้อากาศดีจังเลยครับ",
-      "cz": "Dnes je skvělé počasí.",
-      "sk": "Dnes je skvelé počasie.",
-      "czph": "van ný ákát dý džang loéj khrap"
+      "th": "วันนี้อากาศร้อน",
+      "cz": "Dnes je horko.",
+      "sk": "Dnes je horúco.",
+      "czph": "van ný ákát rón"
     },
     {
-      "th": "แล้วพบกันใหม่นะคะ",
-      "cz": "Na viděnou příště.",
-      "sk": "Do videnia nabudúce.",
-      "czph": "léu phop kan maj na kha"
+      "th": "ฝนตกไหม",
+      "cz": "Prší?",
+      "sk": "Prší?",
+      "czph": "fon tok maj"
     },
     {
-      "th": "ผมขอเมนูหน่อยครับ",
-      "cz": "Mohu dostat jídelní lístek?",
-      "sk": "Môžem dostať jedálny lístok?",
-      "czph": "phom khó ménú nój khrap"
+      "th": "พรุ่งนี้หนาว",
+      "cz": "Zítra bude zima.",
+      "sk": "Zajtra bude zima.",
+      "czph": "phrung ný náu"
     },
     {
-      "th": "เช็คบิลด้วยค่ะ",
-      "cz": "Účet, prosím.",
-      "sk": "Účet, prosím.",
-      "czph": "čék bin dúaj kha"
+      "th": "ลมแรงมาก",
+      "cz": "Vítr je velmi silný.",
+      "sk": "Vietor je veľmi silný.",
+      "czph": "lom réng mák"
     },
     {
-      "th": "เผ็ดนิดหน่อยครับ",
-      "cz": "Trochu pálivé.",
-      "sk": "Trochu pikantné.",
-      "czph": "phet nyt nój khrap"
+      "th": "ไปเที่ยวทะเล",
+      "cz": "Jet na výlet k moři.",
+      "sk": "Ísť na výlet k moru.",
+      "czph": "paj thiau thalé"
     },
     {
-      "th": "ไม่ใส่ผักชีนะคะ",
-      "cz": "Bez koriandru, prosím.",
-      "sk": "Bez koriandra, prosím.",
-      "czph": "maj saj phak čí na kha"
+      "th": "ภูเขาสวยมาก",
+      "cz": "Hora je velmi krásná.",
+      "sk": "Hora je veľmi krásna.",
+      "czph": "phúkhao suaj mák"
     },
     {
-      "th": "ขับรถดีๆ นะครับ",
-      "cz": "Řiďte opatrně.",
-      "sk": "Jazdite opatrne.",
-      "czph": "khap rot dý dý na khrap"
+      "th": "แดดร้อน",
+      "cz": "Slunce pálí.",
+      "sk": "Slnko páli.",
+      "czph": "dét rón"
     },
     {
-      "th": "ขอให้โชคดีค่ะ",
-      "cz": "Hodně štěstí.",
-      "sk": "Veľa šťastia.",
-      "czph": "khó haj čó khadý kha"
+      "th": "ดอกไม้สีแดง",
+      "cz": "Červená květina.",
+      "sk": "Červená kvetina.",
+      "czph": "dók maj sí déng"
     },
     {
-      "th": "ฉันไม่ชอบกินเผ็ด",
-      "cz": "Nemám ráda pálivé jídlo.",
-      "sk": "Nemám rada pikantné jedlo.",
-      "czph": "čan maj čóp kin phet"
+      "th": "ท้องฟ้าสวย",
+      "cz": "Krásná obloha.",
+      "sk": "Krásna obloha.",
+      "czph": "thóng fá suaj"
     },
     {
-      "th": "คุณทำงานอะไรครับ",
-      "cz": "Jaké je vaše povolání?",
-      "sk": "Aké je vaše povolanie?",
-      "czph": "khun tham gán a raj khrap"
-    },
-    {
-      "th": "ฉันเป็นนักเรียนค่ะ",
-      "cz": "Jsem studentka.",
-      "sk": "Som študentka.",
-      "czph": "čan pen nak rýjan kha"
-    },
-    {
-      "th": "บ้านของคุณอยู่ที่ไหนครับ",
-      "cz": "Kde bydlíte?",
-      "sk": "Kde bývate?",
-      "czph": "bán khóng khun jú thí naj khrap"
-    },
-    {
-      "th": "มาที่นี่บ่อยไหมคะ",
-      "cz": "Chodíte sem často?",
-      "sk": "Chodíte sem často?",
-      "czph": "má thí ný bój maj kha"
-    },
-    {
-      "th": "ฉันมีพี่น้องสองคน",
-      "cz": "Mám dva sourozence.",
-      "sk": "Mám dvoch súrodencov.",
-      "czph": "čan mí phí nóng sóng khon"
-    },
-    {
-      "th": "นี่เพื่อนของผมครับ",
-      "cz": "To je můj kamarád.",
-      "sk": "To je môj kamarát.",
-      "czph": "ný phúan khóng phom khrap"
-    },
-    {
-      "th": "ช่วยพูดช้าๆ หน่อยค่ะ",
-      "cz": "Mluvte pomaleji, prosím.",
-      "sk": "Hovorte pomalšie, prosím.",
-      "czph": "čuaj phút čá čá nój kha"
-    },
-    {
-      "th": "เข้าใจแล้วครับ",
-      "cz": "Už rozumím.",
-      "sk": "Už rozumiem.",
-      "czph": "khao džaj léu khrap"
-    },
-    {
-      "th": "เขาอายุเท่าไหร่คะ",
-      "cz": "Kolik mu je let?",
-      "sk": "Koľko má rokov?",
-      "czph": "khau á ju thao raj kha"
-    },
-    {
-      "th": "ฉันหิวมากเลย",
-      "cz": "Mám velký hlad.",
-      "sk": "Mám veľký hlad.",
-      "czph": "čan hiu mák loéj"
-    },
-    {
-      "th": "อยากดื่มน้ำเย็นๆ",
-      "cz": "Chci pít studenou vodu.",
-      "sk": "Chcem piť studenú vodu.",
-      "czph": "ják dúm nam jen jen"
-    },
-    {
-      "th": "สวัสดีครับ สบายดีไหมครับ",
-      "cz": "Dobrý den, jak se máte?",
-      "sk": "Dobrý deň, ako sa máte?",
-      "czph": "savat dý khrap sabáj dý maj khrap"
-    },
-    {
-      "th": "ผมชอบเรียนภาษาไทยครับ",
-      "cz": "Rád se učím thajsky.",
-      "sk": "Rád sa učím thajsky.",
-      "czph": "phom čóp rýjan phá sá thaj khrap"
-    },
-    {
-      "th": "นี่คืออะไรคะ",
-      "cz": "Co je tohle?",
-      "sk": "Čo je toto?",
-      "czph": "ný khü a raj kha"
-    },
-    {
-      "th": "ขอโทษครับ ผมไม่เข้าใจ",
-      "cz": "Promiňte, nerozumím.",
-      "sk": "Prepáčte, nerozumiem.",
-      "czph": "khó thót khrap phom maj khao džaj"
-    },
-    {
-      "th": "ขอบคุณมากค่ะ",
-      "cz": "Moc děkuji.",
-      "sk": "Veľmi pekne ďakujem.",
-      "czph": "khóp khun mák kha"
-    },
-    {
-      "th": "คุณพูดภาษาไทยได้ไหมครับ",
-      "cz": "Mluvíte thajsky?",
-      "sk": "Hovoríte po thajsky?",
-      "czph": "khun phút phá sá thaj daj maj khrap"
-    },
-    {
-      "th": "อาหารไทยอร่อยมากครับ",
-      "cz": "Thajské jídlo je velmi chutné.",
-      "sk": "Thajské jedlo je veľmi chutné.",
-      "czph": "á hán thaj arój mák khrap"
-    },
-    {
-      "th": "ห้องน้ำอยู่ที่ไหนคะ",
-      "cz": "Kde je toaleta?",
-      "sk": "Kde je toaleta?",
-      "czph": "hóng nam jú thí naj kha"
-    },
-    {
-      "th": "อันนี้ราคาเท่าไหร่ครับ",
-      "cz": "Kolik to stojí?",
-      "sk": "Koľko to stojí?",
-      "czph": "an ný rá khá thao raj khrap"
-    },
-    {
-      "th": "ฉันอยากไปเที่ยวเมืองไทยค่ะ",
-      "cz": "Chci cestovat do Thajska.",
-      "sk": "Chcem cestovať do Thajska.",
-      "czph": "čan ják paj thiau múang thaj kha"
+      "th": "ดาวเยอะมาก",
+      "cz": "Mnoho hvězd.",
+      "sk": "Veľa hviezd.",
+      "czph": "dáu jéóa mák"
     }
   ]
 }

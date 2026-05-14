@@ -2,15 +2,9 @@
   "chapter_id": 2,
   "title_cz": "Čísla 0–20",
   "title_sk": "Čísla 0–20",
-  "title_th": "Čísla 0–20",
+  "title_th": "ตัวเลข 0–20",
   "level": "začátečník",
   "words": [
-    {
-      "th": "ตัวเลข",
-      "cz": "číslice",
-      "sk": "číslice",
-      "czph": "túa lék"
-    },
     {
       "th": "ศูนย์",
       "cz": "nula",
@@ -20,13 +14,13 @@
     {
       "th": "หนึ่ง",
       "cz": "jedna",
-      "sk": "jedna",
+      "sk": "jeden",
       "czph": "nung"
     },
     {
       "th": "สอง",
-      "cz": "dvě",
-      "sk": "dve",
+      "cz": "dva",
+      "sk": "dva",
       "czph": "sóng"
     },
     {
@@ -56,7 +50,7 @@
     {
       "th": "เจ็ด",
       "cz": "sedm",
-      "sk": "sedm",
+      "sk": "sedem",
       "czph": "džet"
     },
     {
@@ -74,8 +68,14 @@
     {
       "th": "สิบ",
       "cz": "deset",
-      "sk": "desiat",
+      "sk": "desať",
       "czph": "sip"
+    },
+    {
+      "th": "เอ็ด",
+      "cz": "jeden (v číslovkách)",
+      "sk": "jeden (v číslovkách)",
+      "czph": "et"
     },
     {
       "th": "สิบเอ็ด",
@@ -92,8 +92,14 @@
     {
       "th": "สิบสาม",
       "cz": "třináct",
-      "sk": "třináct",
+      "sk": "trinásť",
       "czph": "sip sám"
+    },
+    {
+      "th": "สิบสี่",
+      "cz": "čtrnáct",
+      "sk": "štrnásť",
+      "czph": "sip sí"
     },
     {
       "th": "ยี่สิบ",
@@ -102,84 +108,84 @@
       "czph": "jí sip"
     },
     {
-      "th": "ยี่สิบเอ็ด",
-      "cz": "dvacet jedna",
-      "sk": "dvadsať jedna",
-      "czph": "jí sip et"
+      "th": "เท่าไหร่",
+      "cz": "kolik",
+      "sk": "koľko",
+      "czph": "thao raj"
     },
     {
-      "th": "ยี่สิบสอง",
-      "cz": "dvacet dva",
-      "sk": "dvadsať dva",
-      "czph": "jí sip sóng"
+      "th": "อายุ",
+      "cz": "věk",
+      "sk": "vek",
+      "czph": "á ju"
     },
     {
-      "th": "สามสิบ",
-      "cz": "třicet",
-      "sk": "tridsať",
-      "czph": "sám sip"
-    },
-    {
-      "th": "ร้อย",
-      "cz": "sto",
-      "sk": "sto",
-      "czph": "rój"
-    },
-    {
-      "th": "ร้ยเอ็ด",
-      "cz": "stojedna",
-      "sk": "stojedna",
-      "czph": "rój ét"
-    },
-    {
-      "th": "สองร้อย",
-      "cz": "dvěstě",
-      "sk": "dvesto",
-      "czph": "sóng rój"
+      "th": "ปี",
+      "cz": "rok",
+      "sk": "rok",
+      "czph": "pí"
     }
   ],
   "sentences": [
     {
-      "th": "ผมขอเมนูหน่อยครับ",
-      "cz": "Mohu dostat jídelní lístek?",
-      "sk": "Môžem dostať jedálny lístok?",
-      "czph": "phom khó ménú nój khrap"
+      "th": "หนึ่ง สอง สาม",
+      "cz": "Jedna, dva, tři.",
+      "sk": "Jeden, dva, tri.",
+      "czph": "nung sóng sám"
     },
     {
-      "th": "เช็คบิลด้วยค่ะ",
-      "cz": "Účet, prosím.",
-      "sk": "Účet, prosím.",
-      "czph": "čék bin dúaj kha"
+      "th": "อายุเท่าไหร่ครับ",
+      "cz": "Kolik je vám let?",
+      "sk": "Koľko máte rokov?",
+      "czph": "á ju thao raj khrap"
     },
     {
-      "th": "เผ็ดนิดหน่อยครับ",
-      "cz": "Trochu pálivé.",
-      "sk": "Trochu pikantné.",
-      "czph": "phet nyt nój khrap"
+      "th": "ผมอายุยี่สิบปี",
+      "cz": "Je mi dvacet let.",
+      "sk": "Mám dvadsať rokov.",
+      "czph": "phom á ju jí sip pí"
     },
     {
-      "th": "ไม่ใส่ผักชีนะคะ",
-      "cz": "Bez koriandru, prosím.",
-      "sk": "Bez koriandra, prosím.",
-      "czph": "maj saj phak čí na kha"
+      "th": "มีห้า",
+      "cz": "Mám pět.",
+      "sk": "Mám päť.",
+      "czph": "mí há"
     },
     {
-      "th": "ขับรถดีๆ นะครับ",
-      "cz": "Řiďte opatrně.",
-      "sk": "Jazdite opatrne.",
-      "czph": "khap rot dý dý na khrap"
+      "th": "มีสิบสอง",
+      "cz": "Mám dvanáct.",
+      "sk": "Mám dvanásť.",
+      "czph": "mí sip sóng"
     },
     {
-      "th": "ขอให้โชคดีค่ะ",
-      "cz": "Hodně štěstí.",
-      "sk": "Veľa šťastia.",
-      "czph": "khó haj čó khadý kha"
+      "th": "เขาอายุสิบแปดปี",
+      "cz": "Je mu osmnáct let.",
+      "sk": "Má osemnásť rokov.",
+      "czph": "khau á ju sip paét pí"
     },
     {
-      "th": "ฉันไม่ชอบกินเผ็ด",
-      "cz": "Nemám ráda pálivé jídlo.",
-      "sk": "Nemám rada pikantné jedlo.",
-      "czph": "čan maj čóp kin phet"
+      "th": "มีเท่าไหร่",
+      "cz": "Kolik toho máte?",
+      "sk": "Koľko toho máte?",
+      "czph": "mí thao raj"
+    },
+    {
+      "th": "ผมมีสาม",
+      "cz": "Mám tři. (muž)",
+      "sk": "Mám tri. (muž)",
+      "czph": "phom mí sám"
+    },
+    {
+      "th": "คุณมีสิบ",
+      "cz": "Ty máš deset.",
+      "sk": "Ty máš desať.",
+      "czph": "khun mí sip"
+    },
+    {
+      "th": "เขาอายุเก้าปี",
+      "cz": "Je mu devět let.",
+      "sk": "Má deväť rokov.",
+      "czph": "khau á ju kau pí"
     }
   ]
 }

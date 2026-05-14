@@ -1,371 +1,191 @@
 {
   "chapter_id": 12,
-  "title_cz": "Vstupná hala a obývačka",
-  "title_sk": "Vstupná hala a obývačka",
-  "title_th": "Vstupná hala a obývačka",
-  "level": "začátečník",
+  "title_cz": "Kuchyně a koupelna",
+  "title_sk": "Kuchyňa a kúpeľňa",
+  "title_th": "ห้องครัวและห้องน้ำ",
+  "level": "pokročilý začátečník",
   "words": [
     {
-      "th": "ห้องโถง",
-      "cz": "vstupní hala",
-      "sk": "vstupná hala",
-      "czph": "hóng thóng"
+      "th": "ห้องครัว",
+      "cz": "kuchyně",
+      "sk": "kuchyňa",
+      "czph": "hóng khrúa"
     },
     {
-      "th": "ประต ู",
-      "cz": "dveře",
-      "sk": "dvere",
-      "czph": "pratú"
+      "th": "ห้องน้ำ",
+      "cz": "koupelna",
+      "sk": "kúpeľňa",
+      "czph": "hóng nam"
     },
     {
-      "th": "กลอน",
-      "cz": "zástrčka",
-      "sk": "zástrčka",
-      "czph": "klón"
+      "th": "จาน",
+      "cz": "talíř",
+      "sk": "tanier",
+      "czph": "džán"
     },
     {
-      "th": "แม่กุญแง",
-      "cz": "zámek (na klíč)",
-      "sk": "zámok (na kľúč)",
-      "czph": "maé kundžaé"
+      "th": "ชาม",
+      "cz": "miska",
+      "sk": "miska",
+      "czph": "čám"
     },
     {
-      "th": "ล็อค",
-      "cz": "zámek (visací)",
-      "sk": "visací zámok",
-      "czph": "lok"
+      "th": "แก้ว",
+      "cz": "sklenice",
+      "sk": "pohár",
+      "czph": "kaéu"
     },
     {
-      "th": "ลูกบิด",
-      "cz": "klika (kulovitá u dveří)",
-      "sk": "klinka (guľatá pri dverách)",
-      "czph": "lúk bit"
+      "th": "ช้อน",
+      "cz": "lžíce",
+      "sk": "lyžica",
+      "czph": "čón"
     },
     {
-      "th": "บานพับ",
-      "cz": "závěs (u dveří)",
-      "sk": "záves (pri dverách)",
-      "czph": "bán phap"
+      "th": "ส้อม",
+      "cz": "vidlička",
+      "sk": "vidlička",
+      "czph": "sóm"
     },
     {
-      "th": "กุญแจ",
-      "cz": "klíč",
-      "sk": "kľúč",
-      "czph": "kundžaé"
+      "th": "มีด",
+      "cz": "nůž",
+      "sk": "nôž",
+      "czph": "mít"
     },
     {
-      "th": "สวิตช์ไฟ",
-      "cz": "vypínač",
-      "sk": "vypínač",
-      "czph": "savit faj"
+      "th": "สบู่",
+      "cz": "mýdlo",
+      "sk": "mydlo",
+      "czph": "sabú"
     },
     {
-      "th": "ตะขอแขวนเ อ",
-      "cz": "věšák",
-      "sk": "vesták",
-      "czph": "takhó khvén súa"
+      "th": "ผ้าเช็ดตัว",
+      "cz": "ručník",
+      "sk": "uterák",
+      "czph": "phá čet tua"
     },
     {
-      "th": "ดวงไฟ",
-      "cz": "světlo (lampa)",
-      "sk": "svetlo (lampa)",
-      "czph": "duang faj"
+      "th": "ล้าง",
+      "cz": "mýt",
+      "sk": "umyť",
+      "czph": "láng"
     },
     {
-      "th": "รูปภาพ",
-      "cz": "obraz",
-      "sk": "obraz",
-      "czph": "rúp pháp"
+      "th": "ซัก",
+      "cz": "prát",
+      "sk": "prať",
+      "czph": "sak"
     },
     {
-      "th": "บันได",
-      "cz": "schodiště",
-      "sk": "schodisko",
-      "czph": "bandaj"
+      "th": "อาบน้ำ",
+      "cz": "koupání, sprchovat se",
+      "sk": "kúpanie, sprchovať sa",
+      "czph": "áp nam"
     },
     {
-      "th": "ราวบันได",
-      "cz": "zábradlí",
-      "sk": "zábradlie",
-      "czph": "ráu bandaj"
+      "th": "แปรงฟัน",
+      "cz": "čistit si zuby",
+      "sk": "čistiť si zuby",
+      "czph": "préng fan"
     },
     {
-      "th": "ขั้นบันได",
-      "cz": "schod, stupeň",
-      "sk": "schod, stupeň",
-      "czph": "khán bandaj"
+      "th": "สกปรก",
+      "cz": "špinavý",
+      "sk": "špinavý",
+      "czph": "sok kaprok"
     },
     {
-      "th": "ชั้นล่าง",
-      "cz": "dolní patro, přízemí",
-      "sk": "dolné poschodie, prízemie",
-      "czph": "čan láng"
+      "th": "ก๊อกน้ำ",
+      "cz": "kohoutek",
+      "sk": "kohútik",
+      "czph": "kók nam"
     },
     {
-      "th": "ชั้นบน",
-      "cz": "horní patro",
-      "sk": "horné poschodie",
-      "czph": "čan bon"
+      "th": "ทำความสะอาด",
+      "cz": "uklízet",
+      "sk": "upratovať",
+      "czph": "tham khuaám sa át"
     },
     {
-      "th": "พื้นห้อง",
-      "cz": "podlaha",
-      "sk": "podlaha",
-      "czph": "phún hóng"
+      "th": "ตู้เย็น",
+      "cz": "lednička",
+      "sk": "chladnička",
+      "czph": "tú jen"
     },
     {
-      "th": "พรมเช๊ดเท้า",
-      "cz": "rohožka",
-      "sk": "rohožka",
-      "czph": "phrom čét tháu"
+      "th": "กระทะ",
+      "cz": "pánev",
+      "sk": "panvica",
+      "czph": "kratha"
     },
     {
-      "th": "พรมห้อง",
-      "cz": "koberec",
-      "sk": "koberec",
-      "czph": "phrom hóng"
-    },
-    {
-      "th": "โทรศัพท์",
-      "cz": "telefon",
-      "sk": "telefon",
-      "czph": "thórasap"
-    },
-    {
-      "th": "โทรศัพท์มือถือ",
-      "cz": "telefon (mobilní)",
-      "sk": "telefón (mobilný)",
-      "czph": "thórasap mú thú"
-    },
-    {
-      "th": "ทูโทรศัพท์",
-      "cz": "záznamník (telefonní)",
-      "sk": "záznamník (telefonný)",
-      "czph": "hú thórasap"
-    },
-    {
-      "th": "สายโทรศัพท์",
-      "cz": "šňůra (telefonní)",
-      "sk": "šnúra (telefonná)",
-      "czph": "sáj thórasap"
-    },
-    {
-      "th": "สมุดโทรศัพท์",
-      "cz": "telefonní seznam",
-      "sk": "telefonný zoznam",
-      "czph": "samut thórasap"
-    },
-    {
-      "th": "ห้องน่งั ลน่",
-      "cz": "obývací pokoj",
-      "sk": "obývačka",
-      "czph": "hóng nang len"
-    },
-    {
-      "th": "เพดาน",
-      "cz": "strop",
-      "sk": "strop",
-      "czph": "phédán"
-    },
-    {
-      "th": "ฝาผนัง",
-      "cz": "stěna",
-      "sk": "stena",
-      "czph": "fá phanang"
-    },
-    {
-      "th": "ม่าน",
-      "cz": "záclona",
-      "sk": "záclona",
-      "czph": "mán"
-    },
-    {
-      "th": "พรม",
-      "cz": "koberec",
-      "sk": "koberec",
-      "czph": "phrom"
-    },
-    {
-      "th": "ชั้นหนังสือ",
-      "cz": "knihovna (skříň)",
-      "sk": "knižnica (skrinka)",
-      "czph": "čan nangsú"
-    },
-    {
-      "th": "ที่วางนิตยสาร",
-      "cz": "stojan na časopisy",
-      "sk": "stojan na časopisy",
-      "czph": "thý váng nytajasán"
-    },
-    {
-      "th": "นิตยสาร",
-      "cz": "časopis",
-      "sk": "časopis",
-      "czph": "nytajasán"
-    },
-    {
-      "th": "โซฟา",
-      "cz": "pohovka, sofa",
-      "sk": "pohovka, sofa",
-      "czph": "sófá"
-    },
-    {
-      "th": "หมอนอิง",
-      "cz": "polštář, poduška",
-      "sk": "vankúš, vankúšik",
-      "czph": "món ing"
-    },
-    {
-      "th": "รูปภาพ",
-      "cz": "obraz",
-      "sk": "obraz",
-      "czph": "rúp pháp"
-    },
-    {
-      "th": "เก้าอี้เท้าแขน",
-      "cz": "křeslo s opěradly",
-      "sk": "stolička s opierkou",
-      "czph": "kau í tháu khén"
-    },
-    {
-      "th": "หนังสือพิมพ ์",
-      "cz": "noviny",
-      "sk": "noviny",
-      "czph": "nangsú phym"
-    },
-    {
-      "th": "ที่เขี่ยบุหรี่",
-      "cz": "popelník",
-      "sk": "popelník",
-      "czph": "thý khyja burý"
-    },
-    {
-      "th": "ชั้น",
-      "cz": "police",
-      "sk": "polica",
-      "czph": "čan"
-    },
-    {
-      "th": "ชั้นวางของ",
-      "cz": "skříň s policemi",
-      "sk": "skriňa s policami",
-      "czph": "čán váng khóng"
-    },
-    {
-      "th": "โทรทัศน์",
-      "cz": "televize (přístroj)",
-      "sk": "televize (přístroj)",
-      "czph": "thórathat"
-    },
-    {
-      "th": "วีดีโอ",
-      "cz": "video (obecně)",
-      "sk": "video (všeobecne)",
-      "czph": "vídýó"
-    },
-    {
-      "th": "เครื่องเล่นวีดีโอ",
-      "cz": "videopřehrávač",
-      "sk": "videoprehrávač",
-      "czph": "khrúang len vídýó"
-    },
-    {
-      "th": "สเตอริโอ",
-      "cz": "stereo",
-      "sk": "stereo",
-      "czph": "satéryó"
-    },
-    {
-      "th": "เครื่องขยายเสียง",
-      "cz": "zesilovač",
-      "sk": "zosilňovač",
-      "czph": "khrúang khajáj síjang"
-    },
-    {
-      "th": "เครื่องเล่นเทป",
-      "cz": "magnetofon, tape deck",
-      "sk": "magnetofon, tape deck",
-      "czph": "khrúang len thép"
-    },
-    {
-      "th": "เครื่องเล่นซีดี",
-      "cz": "CD přehrávač",
-      "sk": "CD prehrávač",
-      "czph": "khrúang len sídý"
-    },
-    {
-      "th": "ลําโพง",
-      "cz": "reproduktor",
-      "sk": "reproduktor",
-      "czph": "lamphong"
-    },
-    {
-      "th": "เก้าอี้",
-      "cz": "židle",
-      "sk": "stolička",
-      "czph": "kau í"
-    },
-    {
-      "th": "โต๊ะ",
-      "cz": "stůl",
-      "sk": "stôl",
-      "czph": "to"
-    },
-    {
-      "th": "วิทยุเทป",
-      "cz": "radiomagnetofon",
-      "sk": "radiomagnetofón",
-      "czph": "víthaju thép"
-    },
-    {
-      "th": "โคมไฟตั้งโต๊ะ",
-      "cz": "lampa (stolní)",
-      "sk": "lampa (stolní)",
-      "czph": "khóm faj tang to"
+      "th": "หม้อ",
+      "cz": "hrnec",
+      "sk": "hrniec",
+      "czph": "mó"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันไม่ชอบกินเผ็ด",
-      "cz": "Nemám ráda pálivé jídlo.",
-      "sk": "Nemám rada pikantné jedlo.",
-      "czph": "čan maj čóp kin phet"
+      "th": "แม่ล้างจานในห้องครัว",
+      "cz": "Matka myje nádobí v kuchyni.",
+      "sk": "Matka umýva riad v kuchyni.",
+      "czph": "mé láng džán naj hóng khrúa"
     },
     {
-      "th": "คุณทำงานอะไรครับ",
-      "cz": "Jaké je vaše povolání?",
-      "sk": "Aké je vaše povolanie?",
-      "czph": "khun tham gán a raj khrap"
+      "th": "ผมอาบน้ำในห้องน้ำ",
+      "cz": "Sprchuji se v koupelně.",
+      "sk": "Sprchujem sa v kúpeľni.",
+      "czph": "phom áp nam naj hóng nam"
     },
     {
-      "th": "ฉันเป็นนักเรียนค่ะ",
-      "cz": "Jsem studentka.",
-      "sk": "Som študentka.",
-      "czph": "čan pen nak rýjan kha"
+      "th": "ขอแก้วน้ำครับ",
+      "cz": "Prosím sklenici vody.",
+      "sk": "Prosím pohár vody.",
+      "czph": "khó kaéu nam khrap"
     },
     {
-      "th": "บ้านของคุณอยู่ที่ไหนครับ",
-      "cz": "Kde bydlíte?",
-      "sk": "Kde bývate?",
-      "czph": "bán khóng khun jú thí naj khrap"
+      "th": "ช้อนและส้อม",
+      "cz": "Lžíce a vidlička.",
+      "sk": "Lyžica a vidlička.",
+      "czph": "čón le sóm"
     },
     {
-      "th": "มาที่นี่บ่อยไหมคะ",
-      "cz": "Chodíte sem často?",
-      "sk": "Chodíte sem často?",
-      "czph": "má thí ný bój maj kha"
+      "th": "ห้องน้ำสกปรก",
+      "cz": "Koupelna je špinavá.",
+      "sk": "Kúpeľňa je špinavá.",
+      "czph": "hóng nam sok kaprok"
     },
     {
-      "th": "ฉันมีพี่น้องสองคน",
-      "cz": "Mám dva sourozence.",
-      "sk": "Mám dvoch súrodencov.",
-      "czph": "čan mí phí nóng sóng khon"
+      "th": "ฉันทำความสะอาดบ้าน",
+      "cz": "Uklízím dům.",
+      "sk": "Upratujem dom.",
+      "czph": "čan tham khuaám sa át bán"
     },
     {
-      "th": "นี่เพื่อนของผมครับ",
-      "cz": "To je můj kamarád.",
-      "sk": "To je môj kamarát.",
-      "czph": "ný phúan khóng phom khrap"
+      "th": "ตู้เย็นเปิดอยู่",
+      "cz": "Lednička je otevřená.",
+      "sk": "Chladnička je otvorená.",
+      "czph": "tú jen pöt jú"
+    },
+    {
+      "th": "สบู่อยู่ที่ไหน",
+      "cz": "Kde je mýdlo?",
+      "sk": "Kde je mydlo?",
+      "czph": "sabú jú thí naj"
+    },
+    {
+      "th": "เขาแปรงฟันตอนเช้า",
+      "cz": "Ráno si čistí zuby.",
+      "sk": "Ráno si čistí zuby.",
+      "czph": "khau préng fan tón čao"
+    },
+    {
+      "th": "พ่อซักเสื้อผ้า",
+      "cz": "Otec pere oblečení.",
+      "sk": "Otec perie oblečenie.",
+      "czph": "phó sak súa phá"
     }
   ]
 }

@@ -1,233 +1,191 @@
 {
   "chapter_id": 7,
-  "title_cz": "Farby",
-  "title_sk": "Farby",
-  "title_th": "Farby",
-  "level": "začátečník",
+  "title_cz": "Doprava",
+  "title_sk": "Doprava",
+  "title_th": "การคมนาคม",
+  "level": "mírně pokročilý",
   "words": [
     {
-      "th": "สี",
-      "cz": "barvy",
-      "sk": "farby",
-      "czph": "sí"
+      "th": "รถ",
+      "cz": "auto",
+      "sk": "auto",
+      "czph": "rot"
     },
     {
-      "th": "สีขาว",
-      "cz": "bílý",
-      "sk": "biely",
-      "czph": "sí kháu"
+      "th": "รถเมล์",
+      "cz": "autobus",
+      "sk": "autobus",
+      "czph": "rot mé"
     },
     {
-      "th": "สีเหลือง",
-      "cz": "žlutý",
-      "sk": "žltý",
-      "czph": "sí lúang"
+      "th": "รถไฟ",
+      "cz": "vlak",
+      "sk": "vlak",
+      "czph": "rot faj"
     },
     {
-      "th": "สีกากี",
-      "cz": "béžový",
-      "sk": "béžový",
-      "czph": "sí káký"
+      "th": "แท็กซี่",
+      "cz": "taxi",
+      "sk": "taxi",
+      "czph": "thek sí"
     },
     {
-      "th": "สีส้ม",
-      "cz": "oranžový, pomeranč.",
-      "sk": "oranžový, pomarančový",
-      "czph": "sí som"
+      "th": "เครื่องบิน",
+      "cz": "letadlo",
+      "sk": "lietadlo",
+      "czph": "khrúang bin"
     },
     {
-      "th": "สีชมพ ู",
-      "cz": "růžový",
-      "sk": "ružový",
-      "czph": "sí čomphú"
+      "th": "ไป",
+      "cz": "jít / jet",
+      "sk": "ísť",
+      "czph": "paj"
     },
     {
-      "th": "สีแดง",
-      "cz": "červený",
-      "sk": "červený",
-      "czph": "sí déng"
+      "th": "มา",
+      "cz": "přijít",
+      "sk": "prísť",
+      "czph": "má"
     },
     {
-      "th": "สีม่วง",
-      "cz": "fialový, purpurový",
-      "sk": "fialový, purpurový",
-      "czph": "sí muang"
+      "th": "ซ้าย",
+      "cz": "vlevo",
+      "sk": "vľavo",
+      "czph": "sáj"
     },
     {
-      "th": "สีนํ้า",
-      "cz": "modrý, světle",
-      "sk": "modrý, svetlý",
-      "czph": "sí nám"
+      "th": "ขวา",
+      "cz": "vpravo",
+      "sk": "vpravo",
+      "czph": "kháu"
     },
     {
-      "th": "สีฟา",
-      "cz": "modrý",
-      "sk": "modrý",
-      "czph": "sí fá"
+      "th": "ตรงไป",
+      "cz": "rovně",
+      "sk": "rovno",
+      "czph": "trong paj"
     },
     {
-      "th": "สีนํ้าเงิน",
-      "cz": "modrý, tmavě",
-      "sk": "modrý, tmavý",
-      "czph": "sí nám ngoén"
+      "th": "ใกล้",
+      "cz": "blízko",
+      "sk": "blízko",
+      "czph": "klaj (vyslov klesající tón)"
     },
     {
-      "th": "สีเขียว",
-      "cz": "zelený",
-      "sk": "zelený",
-      "czph": "sí khýjau"
+      "th": "ไกล",
+      "cz": "daleko",
+      "sk": "ďaleko",
+      "czph": "klaj"
     },
     {
-      "th": "สีนํ้าตาล",
-      "cz": "hnědý",
-      "sk": "hnedý",
-      "czph": "sí nám tán"
+      "th": "ที่ไหน",
+      "cz": "kde",
+      "sk": "kde",
+      "czph": "thí naj"
     },
     {
-      "th": "สีเทา",
-      "cz": "šedý",
-      "sk": "šedý",
-      "czph": "sí thau"
+      "th": "ถนน",
+      "cz": "ulice",
+      "sk": "ulica",
+      "czph": "thanon"
     },
     {
-      "th": "สีดํา",
-      "cz": "černý",
-      "sk": "čierny",
-      "czph": "sí dam"
+      "th": "สถานี",
+      "cz": "stanice",
+      "sk": "stanica",
+      "czph": "sathá ný"
     },
     {
-      "th": "มืด",
-      "cz": "tmavý",
-      "sk": "tmavý",
-      "czph": "mút"
+      "th": "สนามบิน",
+      "cz": "letiště",
+      "sk": "letisko",
+      "czph": "sanám bin"
     },
     {
-      "th": "สีเข้ม",
-      "cz": "tmavší barva (odstín)",
-      "sk": "tmavší farba (odtieň)",
-      "czph": "sí khém"
+      "th": "ขับรถ",
+      "cz": "řídit",
+      "sk": "šoférovať",
+      "czph": "khap rot"
     },
     {
-      "th": "สีอ่อน",
-      "cz": "světlý (barva)",
-      "sk": "svetlá (farba)",
-      "czph": "sí ón"
+      "th": "เดิน",
+      "cz": "chodit pěšky",
+      "sk": "kráčať",
+      "czph": "dön"
     },
     {
-      "th": "เขียวอ่อน",
-      "cz": "světlezelený",
-      "sk": "svetlozelený",
-      "czph": "khiau aon"
+      "th": "จอด",
+      "cz": "zastavit",
+      "sk": "zastaviť",
+      "czph": "džót"
     },
     {
-      "th": "เขียวขจี",
-      "cz": "zelený, sytě, čerstvě",
-      "sk": "zelený, sýty, čerstvý",
-      "czph": "khýjau khadží"
-    },
-    {
-      "th": "สีรุ้ง",
-      "cz": "barevné spektrum",
-      "sk": "barevné spektrum",
-      "czph": "sí rung"
-    },
-    {
-      "th": "หลายสี",
-      "cz": "barevný",
-      "sk": "farebný",
-      "czph": "láj sí"
-    },
-    {
-      "th": "ไม่มีส ี",
-      "cz": "bezbarvý",
-      "sk": "bezfarebný",
-      "czph": "maj mí sí"
-    },
-    {
-      "th": "ทาสี",
-      "cz": "natírat",
-      "sk": "maľovať",
-      "czph": "thá sí"
-    },
-    {
-      "th": "ช่างทาสี",
-      "cz": "natěrač",
-      "sk": "natěrač",
-      "czph": "čáng thá sí"
-    },
-    {
-      "th": "วาด",
-      "cz": "malovat, kreslit",
-      "sk": "maľovať, kresliť",
-      "czph": "vát"
-    },
-    {
-      "th": "ระบายส ี",
-      "cz": "malovat barvou",
-      "sk": "maľovať farbou",
-      "czph": "rabáj sí"
-    },
-    {
-      "th": "นักวาดรูป",
-      "cz": "malíř (umělec)",
-      "sk": "maliar (umelec)",
-      "czph": "nak vát rúp"
-    },
-    {
-      "th": "พู่กัน",
-      "cz": "štětec",
-      "sk": "štetec",
-      "czph": "phú kan"
-    },
-    {
-      "th": "ฉีด",
-      "cz": "stříkat",
-      "sk": "striekať",
-      "czph": "čít"
+      "th": "ทาง",
+      "cz": "cesta",
+      "sk": "cesta",
+      "czph": "tháng"
     }
   ],
   "sentences": [
     {
-      "th": "ไม่ใส่ผักชีนะคะ",
-      "cz": "Bez koriandru, prosím.",
-      "sk": "Bez koriandra, prosím.",
-      "czph": "maj saj phak čí na kha"
+      "th": "รถไฟไปที่ไหน",
+      "cz": "Kam jede vlak?",
+      "sk": "Kam ide vlak?",
+      "czph": "rot faj paj thí naj"
     },
     {
-      "th": "ขับรถดีๆ นะครับ",
-      "cz": "Řiďte opatrně.",
-      "sk": "Jazdite opatrne.",
-      "czph": "khap rot dý dý na khrap"
+      "th": "สนามบินอยู่ไกลไหม",
+      "cz": "Je letiště daleko?",
+      "sk": "Je letisko ďaleko?",
+      "czph": "sanám bin jú klaj maj"
     },
     {
-      "th": "ขอให้โชคดีค่ะ",
-      "cz": "Hodně štěstí.",
-      "sk": "Veľa šťastia.",
-      "czph": "khó haj čó khadý kha"
+      "th": "สถานีอยู่ใกล้",
+      "cz": "Stanice je blízko.",
+      "sk": "Stanica je blízko.",
+      "czph": "sathá ný jú klaj (vyslov klesající tón)"
     },
     {
-      "th": "ฉันไม่ชอบกินเผ็ด",
-      "cz": "Nemám ráda pálivé jídlo.",
-      "sk": "Nemám rada pikantné jedlo.",
-      "czph": "čan maj čóp kin phet"
+      "th": "เลี้ยวซ้าย",
+      "cz": "Zahněte doleva.",
+      "sk": "Odbočte doľava.",
+      "czph": "lyau sáj"
     },
     {
-      "th": "คุณทำงานอะไรครับ",
-      "cz": "Jaké je vaše povolání?",
-      "sk": "Aké je vaše povolanie?",
-      "czph": "khun tham gán a raj khrap"
+      "th": "เลี้ยวขวา",
+      "cz": "Zahněte doprava.",
+      "sk": "Odbočte doprava.",
+      "czph": "lyau kháu"
     },
     {
-      "th": "ฉันเป็นนักเรียนค่ะ",
-      "cz": "Jsem studentka.",
-      "sk": "Som študentka.",
-      "czph": "čan pen nak rýjan kha"
+      "th": "เดินตรงไป",
+      "cz": "Jděte rovně.",
+      "sk": "Choďte rovno.",
+      "czph": "dön trong paj"
     },
     {
-      "th": "บ้านของคุณอยู่ที่ไหนครับ",
-      "cz": "Kde bydlíte?",
-      "sk": "Kde bývate?",
-      "czph": "bán khóng khun jú thí naj khrap"
+      "th": "ผมขับรถ",
+      "cz": "Řídím auto.",
+      "sk": "Šoférujem auto.",
+      "czph": "phom khap rot"
+    },
+    {
+      "th": "แท็กซี่มาแล้ว",
+      "cz": "Taxík už přijel.",
+      "sk": "Taxík už prišiel.",
+      "czph": "thek sí má léu"
+    },
+    {
+      "th": "จอดที่นี่ครับ",
+      "cz": "Zastavte tady, prosím.",
+      "sk": "Zastavte tu, prosím.",
+      "czph": "džót thí ný khrap"
+    },
+    {
+      "th": "ไปรถเมล์",
+      "cz": "Jet autobusem.",
+      "sk": "Ísť autobusom.",
+      "czph": "paj rot mé"
     }
   ]
 }

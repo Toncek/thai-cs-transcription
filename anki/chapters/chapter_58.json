@@ -1,0 +1,149 @@
+{
+  "chapter_id": 58,
+  "title_cz": "Frekvence a časové výrazy",
+  "title_sk": "Frekvencia a časové výrazy",
+  "title_th": "ความถี่และเวลา",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "เครื่องดูดฝุ็น",
+      "cz": "vysavač",
+      "sk": "vysávač",
+      "czph": "khrúang dút fun"
+    },
+    {
+      "th": "ที่ตักผง",
+      "cz": "lopatka na smetí",
+      "sk": "lopatka na smetí",
+      "czph": "thý tak phong"
+    },
+    {
+      "th": "สายยาง",
+      "cz": "hadice",
+      "sk": "hadice",
+      "czph": "sáj jáng"
+    },
+    {
+      "th": "นํ้ายาฟอกขาว",
+      "cz": "bělicí prostředek",
+      "sk": "bieliaci prostriedok",
+      "czph": "nám já fók kháu"
+    },
+    {
+      "th": "สเปรย์อัดกลีบ",
+      "cz": "rozprašovač",
+      "sk": "rozprašovač",
+      "czph": "sapré at klíp"
+    },
+    {
+      "th": "นํ้ายาซักแห้ง",
+      "cz": "suchý čistič (chem.)",
+      "sk": "suchý čistič (chem.)",
+      "czph": "nám já sak héng"
+    },
+    {
+      "th": "นํ้ายาเช็ดกระจก",
+      "cz": "čistič oken (chem.)",
+      "sk": "čistič okien (chem.)",
+      "czph": "nám já čet kradžok"
+    },
+    {
+      "th": "นํ้ายาปรับผ้านุ่ม",
+      "cz": "změkčovadlo (chem.)",
+      "sk": "zmierňovač (chem.)",
+      "czph": "nam já prap phá num"
+    },
+    {
+      "th": "ผงซักฟอก",
+      "cz": "saponát",
+      "sk": "saponát",
+      "czph": "phong sak fók"
+    },
+    {
+      "th": "แผงไฟฟา",
+      "cz": "jistič, el. hodiny",
+      "sk": "istič, el. hodiny",
+      "czph": "phéng fajfá"
+    },
+    {
+      "th": "พ้า",
+      "cz": "prádlo",
+      "sk": "prádelá",
+      "czph": "phá"
+    },
+    {
+      "th": "ซักพ้า",
+      "cz": "prát (prádlo)",
+      "sk": "práť (prádelá)",
+      "czph": "sak phá"
+    },
+    {
+      "th": "แขวนพ้า",
+      "cz": "věšet prádlo",
+      "sk": "zavesiť prádelá",
+      "czph": "khvaen phá"
+    },
+    {
+      "th": "บิด",
+      "cz": "ždímat",
+      "sk": "šťaviť",
+      "czph": "bit"
+    },
+    {
+      "th": "ทําความสะอาด",
+      "cz": "uklízet",
+      "sk": "upratovať",
+      "czph": "tham khvám sa át"
+    },
+    {
+      "th": "คนทําความสะอาด",
+      "cz": "uklízečka",
+      "sk": "upratovačka",
+      "czph": "khon tham khvám sa át"
+    },
+    {
+      "th": "ภาชนะ",
+      "cz": "obaly",
+      "sk": "obaly",
+      "czph": "pháčana"
+    },
+    {
+      "th": "กล่องกระดาษ",
+      "cz": "krabice",
+      "sk": "krabice",
+      "czph": "klóng kradát"
+    },
+    {
+      "th": "ถุงกระดาษ",
+      "cz": "taška (papírová)",
+      "sk": "taška (papírová)",
+      "czph": "thung kradát"
+    },
+    {
+      "th": "ถุงพลาสติก",
+      "cz": "taška (plastiková)",
+      "sk": "taška (plastová)",
+      "czph": "thung phlástyk"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันไปทะเลบ่อยมากค่ะ",
+      "cz": "Chodím na pláž velmi často.",
+      "sk": "Chodím na pláž veľmi často.",
+      "czph": "čan paj tha lé bój mák kha"
+    },
+    {
+      "th": "บางครั้งฉันก็ขี้เกียจครับ",
+      "cz": "Někdy jsem líný.",
+      "sk": "Niekedy som lenivý.",
+      "czph": "báng khrang čan ka khí kiat khrap"
+    },
+    {
+      "th": "เจอกันพรุ่งนี้นะครับ",
+      "cz": "Uvidíme se zítra.",
+      "sk": "Uvidíme sa zajtra.",
+      "czph": "džéó kan phrung ný na khrap"
+    }
+  ]
+}

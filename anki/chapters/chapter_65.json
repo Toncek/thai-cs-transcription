@@ -1,0 +1,149 @@
+{
+  "chapter_id": 65,
+  "title_cz": "Zemědělství a rostliny",
+  "title_sk": "Poľnohospodárstvo a rastliny",
+  "title_th": "เกษตรกรรมและพืช",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "มะละกอ",
+      "cz": "papája",
+      "sk": "papája",
+      "czph": "malakó"
+    },
+    {
+      "th": "ทุเรียน",
+      "cz": "durian",
+      "sk": "durian",
+      "czph": "thuryjan"
+    },
+    {
+      "th": "มังคุด",
+      "cz": "mangosten",
+      "sk": "mangosten",
+      "czph": "mangkhut"
+    },
+    {
+      "th": "เงาะ",
+      "cz": "rambutan",
+      "sk": "rambutan",
+      "czph": "ngo"
+    },
+    {
+      "th": "ลําไย",
+      "cz": "longan",
+      "sk": "longan",
+      "czph": "lamjaj"
+    },
+    {
+      "th": "ลางสาด",
+      "cz": "lansat",
+      "sk": "lansat",
+      "czph": "lángsát"
+    },
+    {
+      "th": "ลิ้นจี่",
+      "cz": "linčí",
+      "sk": "linčí",
+      "czph": "lindží"
+    },
+    {
+      "th": "ละมุด",
+      "cz": "sapodilla",
+      "sk": "sapodilla",
+      "czph": "lamut"
+    },
+    {
+      "th": "น้อยหน่า",
+      "cz": "custard apple",
+      "sk": "custard apple",
+      "czph": "nójná"
+    },
+    {
+      "th": "ชมพู่",
+      "cz": "rose apple",
+      "sk": "rose apple",
+      "czph": "čompú"
+    },
+    {
+      "th": "ขนุน",
+      "cz": "jack fruit",
+      "sk": "jack fruit",
+      "czph": "khanun"
+    },
+    {
+      "th": "ลูกบัว",
+      "cz": "lotosové semeno",
+      "sk": "lotusové semeno",
+      "czph": "lúk bua"
+    },
+    {
+      "th": "มะม่วง",
+      "cz": "mango",
+      "sk": "mango",
+      "czph": "mamuang"
+    },
+    {
+      "th": "ลูกตาล",
+      "cz": "palmyra",
+      "sk": "palmyra",
+      "czph": "lúk tán"
+    },
+    {
+      "th": "สาเก",
+      "cz": "chlebovník",
+      "sk": "chlebovník",
+      "czph": "sáké"
+    },
+    {
+      "th": "มะยม",
+      "cz": "star gooseberry",
+      "sk": "star gooseberry",
+      "czph": "majom"
+    },
+    {
+      "th": "เสาวรส",
+      "cz": "passion fruit",
+      "sk": "passion fruit",
+      "czph": "sauvarot"
+    },
+    {
+      "th": "กีวี",
+      "cz": "kiwi",
+      "sk": "kiwi",
+      "czph": "kýví"
+    },
+    {
+      "th": "ก้าน",
+      "cz": "stopka",
+      "sk": "stopka",
+      "czph": "kán"
+    },
+    {
+      "th": "เปลือก",
+      "cz": "kůra (ovoce)",
+      "sk": "kůra (ovoce)",
+      "czph": "plúak"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ชาวนากำลังปลูกข้าวครับ",
+      "cz": "Zemědělci sázejí rýži.",
+      "sk": "Poľnohospodári sadia ryžu.",
+      "czph": "čá vaná kam lang plúk kháu khrap"
+    },
+    {
+      "th": "ดอกไม้ดอกนี้หอมมากค่ะ",
+      "cz": "Tato květina krásně voní.",
+      "sk": "Táto kvetina krásne vonia.",
+      "czph": "dók maj dók ný hó ma mák kha"
+    },
+    {
+      "th": "ต้นไม้ใหญ่ร่มรื่นดีครับ",
+      "cz": "Ten velký strom dává příjemný stín.",
+      "sk": "Ten veľký strom dáva príjemný tieň.",
+      "czph": "ton maj jaj rom rún dý khrap"
+    }
+  ]
+}

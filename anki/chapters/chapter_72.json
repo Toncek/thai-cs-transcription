@@ -1,0 +1,149 @@
+{
+  "chapter_id": 72,
+  "title_cz": "Vesnice a venkov",
+  "title_sk": "Dedina a vidiek",
+  "title_th": "หมู่บ้านและชนบท",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "เก้าอี้หน้าเคาน์เตอร์",
+      "cz": "stolička (barová)",
+      "sk": "stolička (barová)",
+      "czph": "kau í ná kháu té"
+    },
+    {
+      "th": "นํ้าอัดลม",
+      "cz": "soft drink",
+      "sk": "nealkoholický nápoj",
+      "czph": "nám atlom"
+    },
+    {
+      "th": "นํ้าผลไม้",
+      "cz": "džus (ovocný)",
+      "sk": "džus (ovocný)",
+      "czph": "nám phonlamáj"
+    },
+    {
+      "th": "นํ้าโซดา",
+      "cz": "soda",
+      "sk": "sóda",
+      "czph": "nam sódá"
+    },
+    {
+      "th": "เหล้าฝรั่ง",
+      "cz": "lihovina, likér",
+      "sk": "liehovina, likér",
+      "czph": "lao farang"
+    },
+    {
+      "th": "หลอด",
+      "cz": "brčko (na pití)",
+      "sk": "slamka (na pitie)",
+      "czph": "lót"
+    },
+    {
+      "th": "นํ้าแข็ง",
+      "cz": "led",
+      "sk": "ľad",
+      "czph": "nám kheng"
+    },
+    {
+      "th": "สเต็คเนึ้อ",
+      "cz": "biftek",
+      "sk": "biftek",
+      "czph": "saték núa"
+    },
+    {
+      "th": "แฮมเบอร์เกอร์",
+      "cz": "hamburger",
+      "sk": "hamburger",
+      "czph": "hémbéké"
+    },
+    {
+      "th": "สปาเกตตี้",
+      "cz": "špagety",
+      "sk": "špagety",
+      "czph": "sapáket tý"
+    },
+    {
+      "th": "สตูเนึ้อ",
+      "cz": "biftek dušený",
+      "sk": "biftek dusený",
+      "czph": "satú núa"
+    },
+    {
+      "th": "ไข่เจียว",
+      "cz": "omeleta",
+      "sk": "omeleta",
+      "czph": "khaj džijao"
+    },
+    {
+      "th": "สลัด",
+      "cz": "salát",
+      "sk": "šalát",
+      "czph": "salat"
+    },
+    {
+      "th": "ข้าวแกงกะหรี่",
+      "cz": "rýže s duš.mas. na kari (Jap)",
+      "sk": "ryža s duš. mäsom na kari (Jap)",
+      "czph": "kháo kéng karý"
+    },
+    {
+      "th": "หอยนางรนชุบแปงทอด",
+      "cz": "smažené ústřice",
+      "sk": "smažené ústřice",
+      "czph": "hój náng rom čup péng thót"
+    },
+    {
+      "th": "ไก่ทอด",
+      "cz": "smažené kuře",
+      "sk": "vyprážané kura",
+      "czph": "kaj thót"
+    },
+    {
+      "th": "ร้านกาแพ",
+      "cz": "kavárna",
+      "sk": "kaviareň",
+      "czph": "rán káfé"
+    },
+    {
+      "th": "เบียร์การ์เดน",
+      "cz": "pivní zahrada",
+      "sk": "pivná záhrada",
+      "czph": "bija káden"
+    },
+    {
+      "th": "สวนอาหาร",
+      "cz": "zahradní restaurace",
+      "sk": "záhradná reštaurácia",
+      "czph": "suan áhán"
+    },
+    {
+      "th": "โรงอาหาร",
+      "cz": "jídelna",
+      "sk": "jedáleň",
+      "czph": "róng áhán"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันชอบชีวิตที่เงียบสงบในชนบทค่ะ",
+      "cz": "Mám ráda klidný život na venkově.",
+      "sk": "Mám rada pokojný život na vidieku.",
+      "czph": "čan čóp čí vit thí ngyjap sgp naj čon bot kha"
+    },
+    {
+      "th": "อากาศที่นี่สดชื่นมากครับ",
+      "cz": "Vzduch tady je velmi svěží.",
+      "sk": "Vzduch tu je veľmi svieži.",
+      "czph": "á kát thí ný sot čún mák khrap"
+    },
+    {
+      "th": "ชาวบ้านที่นี่ใจดีครับ",
+      "cz": "Místní lidé jsou velmi milí.",
+      "sk": "Miestni ľudia sú veľmi milí.",
+      "czph": "čáu bán thí ný džaj dý khrap"
+    }
+  ]
+}

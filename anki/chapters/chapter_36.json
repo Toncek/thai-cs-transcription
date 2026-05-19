@@ -1,0 +1,149 @@
+{
+  "chapter_id": 36,
+  "title_cz": "Jídlo doma",
+  "title_sk": "Jedlo doma",
+  "title_th": "อาหารที่บ้าน",
+  "level": "mírně pokročilý",
+  "words": [
+    {
+      "th": "สีเขียว",
+      "cz": "zelený",
+      "sk": "zelený",
+      "czph": "sí khýjau"
+    },
+    {
+      "th": "สีนํ้าตาล",
+      "cz": "hnědý",
+      "sk": "hnedý",
+      "czph": "sí nám tán"
+    },
+    {
+      "th": "สีเทา",
+      "cz": "šedý",
+      "sk": "šedý",
+      "czph": "sí thau"
+    },
+    {
+      "th": "สีดํา",
+      "cz": "černý",
+      "sk": "čierny",
+      "czph": "sí dam"
+    },
+    {
+      "th": "สีเข้ม",
+      "cz": "tmavší barva (odstín)",
+      "sk": "tmavší farba (odtieň)",
+      "czph": "sí khém"
+    },
+    {
+      "th": "สีอ่อน",
+      "cz": "světlý (barva)",
+      "sk": "svetlá (farba)",
+      "czph": "sí ón"
+    },
+    {
+      "th": "เขียวอ่อน",
+      "cz": "světlezelený",
+      "sk": "svetlozelený",
+      "czph": "khiau aon"
+    },
+    {
+      "th": "เขียวขจี",
+      "cz": "zelený, sytě, čerstvě",
+      "sk": "zelený, sýty, čerstvý",
+      "czph": "khýjau khadží"
+    },
+    {
+      "th": "สีรุ้ง",
+      "cz": "barevné spektrum",
+      "sk": "barevné spektrum",
+      "czph": "sí rung"
+    },
+    {
+      "th": "หลายสี",
+      "cz": "barevný",
+      "sk": "farebný",
+      "czph": "láj sí"
+    },
+    {
+      "th": "ไม่มีส ี",
+      "cz": "bezbarvý",
+      "sk": "bezfarebný",
+      "czph": "maj mí sí"
+    },
+    {
+      "th": "ทาสี",
+      "cz": "natírat",
+      "sk": "maľovať",
+      "czph": "thá sí"
+    },
+    {
+      "th": "ช่างทาสี",
+      "cz": "natěrač",
+      "sk": "natěrač",
+      "czph": "čáng thá sí"
+    },
+    {
+      "th": "ระบายส ี",
+      "cz": "malovat barvou",
+      "sk": "maľovať farbou",
+      "czph": "rabáj sí"
+    },
+    {
+      "th": "นักวาดรูป",
+      "cz": "malíř (umělec)",
+      "sk": "maliar (umelec)",
+      "czph": "nak vát rúp"
+    },
+    {
+      "th": "พู่กัน",
+      "cz": "štětec",
+      "sk": "štetec",
+      "czph": "phú kan"
+    },
+    {
+      "th": "ฉีด",
+      "cz": "stříkat",
+      "sk": "striekať",
+      "czph": "čít"
+    },
+    {
+      "th": "บ่ายสีโมง",
+      "cz": "šestnáct hodin",
+      "sk": "šesťnásť hodín",
+      "czph": "báj sí móng"
+    },
+    {
+      "th": "บ่ายห้าโมง",
+      "cz": "sedmnáct hodin",
+      "sk": "sedemnásť hodín",
+      "czph": "báj há móng"
+    },
+    {
+      "th": "หกโมงเย็น",
+      "cz": "osmnáct hodin",
+      "sk": "osemnásť hodín",
+      "czph": "hok móng jen"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "วันนี้เราจะกินอะไรดีครับ",
+      "cz": "Co dnes budeme jíst?",
+      "sk": "Čo dnes budeme jesť?",
+      "czph": "van ný rao dža kin a raj dý khrap"
+    },
+    {
+      "th": "ข้าวผัดอร่อยมากค่ะ",
+      "cz": "Smažená rýže je velmi dobrá.",
+      "sk": "Vyprážaná ryža je veľmi dobrá.",
+      "czph": "kháu phat arój mák kha"
+    },
+    {
+      "th": "มีน้ำในตู้เย็นไหมครับ",
+      "cz": "Je v lednici voda?",
+      "sk": "Je v chladničke voda?",
+      "czph": "mí nam naj tú jen maj khrap"
+    }
+  ]
+}

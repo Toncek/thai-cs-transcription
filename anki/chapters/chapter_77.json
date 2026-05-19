@@ -1,0 +1,149 @@
+{
+  "chapter_id": 77,
+  "title_cz": "Recenze a názory",
+  "title_sk": "Recenzie a názory",
+  "title_th": "รีวิวและความคิดเห็น",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "นางเอก",
+      "cz": "hrdinka",
+      "sk": "hrdinka",
+      "czph": "náng ék"
+    },
+    {
+      "th": "นักแสดงหญิง",
+      "cz": "herečka",
+      "sk": "herečka",
+      "czph": "nak sadéng jing"
+    },
+    {
+      "th": "ปายรถเมล์",
+      "cz": "zastávka autobusu",
+      "sk": "zastávka autobusu",
+      "czph": "páj rot mé"
+    },
+    {
+      "th": "คนเดินถนน",
+      "cz": "chodec",
+      "sk": "chodec",
+      "czph": "khon dén thanon"
+    },
+    {
+      "th": "ฝาท่อระบายนํ้า",
+      "cz": "kanál (poklop)",
+      "sk": "kanál (výmenný kryt)",
+      "czph": "fá thó rabájnám"
+    },
+    {
+      "th": "อนุสาวรีย์",
+      "cz": "památník",
+      "sk": "památník",
+      "czph": "anusávarý"
+    },
+    {
+      "th": "วงเวียน",
+      "cz": "kruhový objezd",
+      "sk": "kruhový objazd",
+      "czph": "vong vijan"
+    },
+    {
+      "th": "รถยนต์",
+      "cz": "automobil osobní",
+      "sk": "osobné auto",
+      "czph": "rot jon"
+    },
+    {
+      "th": "รถแท็กซี่",
+      "cz": "taxi",
+      "sk": "taxi",
+      "czph": "rot théksí"
+    },
+    {
+      "th": "รถตุ๊กตุ๊ก",
+      "cz": "tuk tuk",
+      "sk": "tuk tuk",
+      "czph": "rot tuktuk"
+    },
+    {
+      "th": "รถมอเตอร์ไซด์",
+      "cz": "motocykl",
+      "sk": "motocykl",
+      "czph": "rot mótésaj"
+    },
+    {
+      "th": "รถเมล์",
+      "cz": "autobus městský",
+      "sk": "autobus městský",
+      "czph": "rot mé"
+    },
+    {
+      "th": "รถแอร์",
+      "cz": "autobus klimatizovaný",
+      "sk": "klimatizovaný autobus",
+      "czph": "rot é"
+    },
+    {
+      "th": "รถทัวร์",
+      "cz": "autobus dálkový",
+      "sk": "diaľkový autobus",
+      "czph": "rot thua"
+    },
+    {
+      "th": "รถจักรยาน",
+      "cz": "bicykl",
+      "sk": "bicykel",
+      "czph": "rot džak kraján"
+    },
+    {
+      "th": "รถบรรทุก",
+      "cz": "automobil nákladní",
+      "sk": "nákladné auto",
+      "czph": "rot banthuk"
+    },
+    {
+      "th": "รถสองแถว",
+      "cz": "minibus (pick up)",
+      "sk": "minibus (pick up)",
+      "czph": "rot sóng théo"
+    },
+    {
+      "th": "รถพยาบาล",
+      "cz": "ambulance (auto)",
+      "sk": "ambulance (auto)",
+      "czph": "rot phajábán"
+    },
+    {
+      "th": "สะพาน",
+      "cz": "most",
+      "sk": "most",
+      "czph": "saphán"
+    },
+    {
+      "th": "ด่านเก็บค่าผานทาง",
+      "cz": "závora na výběr poplatku",
+      "sk": "závora na výber poplatku",
+      "czph": "dán kep khá phántháng"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "หนังเรื่องนี้สนุกมากค่ะ",
+      "cz": "Tento film je velmi zábavný.",
+      "sk": "Tento film je veľmi zábavný.",
+      "czph": "nang rúang ný sanuk mák kha"
+    },
+    {
+      "th": "ผมคิดว่าราคาแพงไปครับ",
+      "cz": "Myslím, že je to příliš drahé.",
+      "sk": "Myslím, že je to príliš drahé.",
+      "czph": "phom khyd vá rá khá phéng paj khrap"
+    },
+    {
+      "th": "คุณมีความคิดเห็นอย่างไรบ้างครับ",
+      "cz": "Jaký na to máte názor?",
+      "sk": "Aký na to máte názor?",
+      "czph": "khun mí khuaám khyd hen jáng raj báng khrap"
+    }
+  ]
+}

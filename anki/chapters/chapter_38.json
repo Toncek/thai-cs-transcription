@@ -1,0 +1,149 @@
+{
+  "chapter_id": 38,
+  "title_cz": "Nástroje a opravy",
+  "title_sk": "Nástroje a opravy",
+  "title_th": "เครื่องมือและการซ่อมแซม",
+  "level": "mírně pokročilý",
+  "words": [
+    {
+      "th": "เครื่องดนตรี",
+      "cz": "hudební nástroje",
+      "sk": "hudobné nástroje",
+      "czph": "khrúang dontrý"
+    },
+    {
+      "th": "ระนาด",
+      "cz": "xylofon",
+      "sk": "xylofón",
+      "czph": "ranát"
+    },
+    {
+      "th": "ฆ้อง",
+      "cz": "gong",
+      "sk": "gong",
+      "czph": "khóng"
+    },
+    {
+      "th": "กลองไทย",
+      "cz": "buben (hudeb.)",
+      "sk": "bubon (hudeb.)",
+      "czph": "klóng thaj"
+    },
+    {
+      "th": "ฉิ่ง",
+      "cz": "činely (malé)",
+      "sk": "cimbrá (malé)",
+      "czph": "čing"
+    },
+    {
+      "th": "ซอ",
+      "cz": "housle (thajské)",
+      "sk": "husle (thajské)",
+      "czph": "só"
+    },
+    {
+      "th": "ขิม",
+      "cz": "citera",
+      "sk": "cetera",
+      "czph": "khym"
+    },
+    {
+      "th": "จะเข้",
+      "cz": "loutna",
+      "sk": "loutna",
+      "czph": "džakhé"
+    },
+    {
+      "th": "ขสุ่ย",
+      "cz": "flétna",
+      "sk": "flétna",
+      "czph": "khluj"
+    },
+    {
+      "th": "โกะโตะ",
+      "cz": "koto (thaj. hud. nástroj)",
+      "sk": "koto (thaj. hud. nástroj)",
+      "czph": "koto"
+    },
+    {
+      "th": "ซามิเซง",
+      "cz": "sámiseng (thaj. hud. nás.)",
+      "sk": "sámiseng (thaj. hud. nás.)",
+      "czph": "sámiseng"
+    },
+    {
+      "th": "บิวะ",
+      "cz": "biva (thaj.hud.nástroj)",
+      "sk": "biva (thaj.hud.nástroj)",
+      "czph": "biva"
+    },
+    {
+      "th": "เปฺยโน",
+      "cz": "klavír, piano",
+      "sk": "klavír, piano",
+      "czph": "pianó"
+    },
+    {
+      "th": "ไวโอลิน",
+      "cz": "housle",
+      "sk": "husle",
+      "czph": "vajólin"
+    },
+    {
+      "th": "กีตาร์",
+      "cz": "kytara",
+      "sk": "kytara",
+      "czph": "kýtá"
+    },
+    {
+      "th": "ทรัมเพ็ต",
+      "cz": "trubka (hud. nástroj)",
+      "sk": "trúba (hud. nástroj)",
+      "czph": "thramphet"
+    },
+    {
+      "th": "แซกโซโฟน",
+      "cz": "saxofon",
+      "sk": "saxofón",
+      "czph": "séksófón"
+    },
+    {
+      "th": "ออร์แกน",
+      "cz": "varhany",
+      "sk": "varhany",
+      "czph": "ókén"
+    },
+    {
+      "th": "หีบเพลงเป็า",
+      "cz": "harmonika (foukací)",
+      "sk": "harmonika (fúkaná)",
+      "czph": "hýp phléng pau"
+    },
+    {
+      "th": "กลองซัด",
+      "cz": "tamburína, bubínek",
+      "sk": "tamburína, bubínek",
+      "czph": "klóng sat"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันทำแก้วแตกครับ",
+      "cz": "Rozbil jsem sklenici.",
+      "sk": "Rozbil som pohár.",
+      "czph": "čan tham kaéu ték khrap"
+    },
+    {
+      "th": "ขอยืมค้อนหน่อยค่ะ",
+      "cz": "Mohu si půjčit kladivo?",
+      "sk": "Môžem si požičať kladivo?",
+      "czph": "khó júm khón nój kha"
+    },
+    {
+      "th": "เขามาซ่อมท่อน้ำครับ",
+      "cz": "Přišel opravit potrubí.",
+      "sk": "Prišiel opraviť potrubie.",
+      "czph": "khau má sóm thó nam khrap"
+    }
+  ]
+}

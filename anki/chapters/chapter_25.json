@@ -1,0 +1,149 @@
+{
+  "chapter_id": 25,
+  "title_cz": "Základní slovesa II",
+  "title_sk": "Základné slovesá II",
+  "title_th": "คำกริยาพื้นฐาน II",
+  "level": "mírně pokročilý",
+  "words": [
+    {
+      "th": "หวี",
+      "cz": "česat se",
+      "sk": "česať sa",
+      "czph": "ví"
+    },
+    {
+      "th": "สีฟัน",
+      "cz": "čistit si zuby",
+      "sk": "čistiť si zuby",
+      "czph": "sí fan"
+    },
+    {
+      "th": "โกน",
+      "cz": "holit se",
+      "sk": "holiť sa",
+      "czph": "kón"
+    },
+    {
+      "th": "ตัด",
+      "cz": "stříhat, řezat, dělit",
+      "sk": "striháť, rezat, deliť",
+      "czph": "tat"
+    },
+    {
+      "th": "เย็บ",
+      "cz": "šít",
+      "sk": "šívať",
+      "czph": "jep"
+    },
+    {
+      "th": "รีด",
+      "cz": "žehlit",
+      "sk": "žehlit",
+      "czph": "rýt"
+    },
+    {
+      "th": "กวาด",
+      "cz": "zametat",
+      "sk": "zametáť",
+      "czph": "kvát"
+    },
+    {
+      "th": "ต้ม",
+      "cz": "vařit",
+      "sk": "variť",
+      "czph": "tom"
+    },
+    {
+      "th": "ทอด",
+      "cz": "smažit",
+      "sk": "smažiť",
+      "czph": "thót"
+    },
+    {
+      "th": "เปูด",
+      "cz": "otevřít",
+      "sk": "otvoriť",
+      "czph": "pét"
+    },
+    {
+      "th": "ปูด",
+      "cz": "zavřít",
+      "sk": "zavrieť",
+      "czph": "pit"
+    },
+    {
+      "th": "ผลัก",
+      "cz": "tlačit",
+      "sk": "tlačit",
+      "czph": "phlak"
+    },
+    {
+      "th": "ขาย",
+      "cz": "prodávat",
+      "sk": "predávať",
+      "czph": "kháj"
+    },
+    {
+      "th": "ซื้อ",
+      "cz": "kupovat",
+      "sk": "kúpiť",
+      "czph": "sú"
+    },
+    {
+      "th": "จ่าย",
+      "cz": "platit",
+      "sk": "platiť",
+      "czph": "džáj"
+    },
+    {
+      "th": "จับ",
+      "cz": "chytit, uchopit",
+      "sk": "chytiť, uchopiť",
+      "czph": "džap"
+    },
+    {
+      "th": "หิ้ว",
+      "cz": "nést",
+      "sk": "niesť",
+      "czph": "hýju"
+    },
+    {
+      "th": "ดึง",
+      "cz": "táhnout",
+      "sk": "táhnout",
+      "czph": "dung"
+    },
+    {
+      "th": "ผูก",
+      "cz": "vázat, svazovat",
+      "sk": "viazať, spájať",
+      "czph": "phúk"
+    },
+    {
+      "th": "เก็บ",
+      "cz": "trhat, sklízet",
+      "sk": "trhať, zbierať",
+      "czph": "kep"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "กรุณาฟังฉันพูดค่ะ",
+      "cz": "Prosím, poslouchej mě.",
+      "sk": "Prosím, počúvaj ma.",
+      "czph": "kun ná fang čan phút kha"
+    },
+    {
+      "th": "เขาเขียนจดหมายครับ",
+      "cz": "Píše dopis.",
+      "sk": "Píše list.",
+      "czph": "khau khýjan džot máj khrap"
+    },
+    {
+      "th": "ฉันอ่านหนังสือทุกวันค่ะ",
+      "cz": "Čtu knihy každý den.",
+      "sk": "Čítam knihy každý deň.",
+      "czph": "čan án nang sü thuk van kha"
+    }
+  ]
+}

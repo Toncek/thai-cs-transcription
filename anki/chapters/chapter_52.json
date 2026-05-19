@@ -1,0 +1,149 @@
+{
+  "chapter_id": 52,
+  "title_cz": "Povolání II",
+  "title_sk": "Povolania II",
+  "title_th": "อาชีพ II",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "อาชีพ",
+      "cz": "povolání",
+      "sk": "povolanie",
+      "czph": "áčíp"
+    },
+    {
+      "th": "คน",
+      "cz": "člověk, osoba",
+      "sk": "človek, osoba",
+      "czph": "khon"
+    },
+    {
+      "th": "ผู้",
+      "cz": "člověk mající profesi-ve složeninách",
+      "sk": "člověk mající profesi-ve složeninách",
+      "czph": "phú"
+    },
+    {
+      "th": "นัก",
+      "cz": "člověk mající znalost-ve složeninách",
+      "sk": "člověk mající znalost-ve složeninách",
+      "czph": "nak"
+    },
+    {
+      "th": "ชาว",
+      "cz": "člověk mající původ- ve složeninách",
+      "sk": "člověk mající původ- ve složeninách",
+      "czph": "čáu"
+    },
+    {
+      "th": "ช่าง",
+      "cz": "tvůrce, výrobce",
+      "sk": "tvorca, výrobca",
+      "czph": "čáng"
+    },
+    {
+      "th": "ช่างแต่งผม",
+      "cz": "kadeřník",
+      "sk": "kaderník",
+      "czph": "čáng téng phom"
+    },
+    {
+      "th": "ช่างตัดเสึ้อ",
+      "cz": "krejčí, švadlena",
+      "sk": "krejčí, švadlena",
+      "czph": "čáng tat súa"
+    },
+    {
+      "th": "สถาปนิก",
+      "cz": "architekt",
+      "sk": "architekt",
+      "czph": "satháphanyk"
+    },
+    {
+      "th": "วิศวกร",
+      "cz": "inženýr (vedoucí pracovník ne titul)",
+      "sk": "inženýr (vedoucí pracovník ne titul)",
+      "czph": "vitsavakón"
+    },
+    {
+      "th": "ช่างไม้",
+      "cz": "truhlář, tesař",
+      "sk": "tesár, stolár",
+      "czph": "čáng máj"
+    },
+    {
+      "th": "ช่างถ่ายรูป",
+      "cz": "fotograf (profese)",
+      "sk": "fotograf (povolanie)",
+      "czph": "čáng tháj rúp"
+    },
+    {
+      "th": "คมขายเนึ้อ",
+      "cz": "řezník",
+      "sk": "rezník",
+      "czph": "khon kháj núa"
+    },
+    {
+      "th": "คมขายผัก",
+      "cz": "prodavač zeleniny",
+      "sk": "prodavač zeleniny",
+      "czph": "khon kháj phak"
+    },
+    {
+      "th": "คมขายผลไม้",
+      "cz": "prodavač ovoce",
+      "sk": "predavač ovocia",
+      "czph": "khon kháj phonlamáj"
+    },
+    {
+      "th": "คมขายดอกไม้",
+      "cz": "květinář",
+      "sk": "kvetinár",
+      "czph": "khon kháj dok máj"
+    },
+    {
+      "th": "คมขายขนมปัง",
+      "cz": "pekař, prodavač pečiva",
+      "sk": "pekár, predavač pečiva",
+      "czph": "khon kháj khanom pang"
+    },
+    {
+      "th": "คมขายปลา",
+      "cz": "prodavač ryb",
+      "sk": "predavač rýb",
+      "czph": "khon khaj plá"
+    },
+    {
+      "th": "นักร้อง",
+      "cz": "zpěvák",
+      "sk": "spevák",
+      "czph": "nak róng"
+    },
+    {
+      "th": "นักแสดง",
+      "cz": "herec",
+      "sk": "herec",
+      "czph": "nak sadéng"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "เขาเป็นหมอที่เก่งมากครับ",
+      "cz": "Je velmi dobrý lékař.",
+      "sk": "Je veľmi dobrý lekár.",
+      "czph": "khau pen mó thí kéng mák khrap"
+    },
+    {
+      "th": "ฉันอยากเป็นวิศวกรค่ะ",
+      "cz": "Chci se stát inženýrkou.",
+      "sk": "Chcem sa stať inžinierkou.",
+      "czph": "čan ják pen vitva kon kha"
+    },
+    {
+      "th": "เรากำลังหางานใหม่ครับ",
+      "cz": "Hledáme novou práci.",
+      "sk": "Hľadáme novú prácu.",
+      "czph": "rao kam lang há gán maj khrap"
+    }
+  ]
+}

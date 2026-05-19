@@ -1,0 +1,149 @@
+{
+  "chapter_id": 80,
+  "title_cz": "Smíšené opakovací kapitoly",
+  "title_sk": "Zmiešané opakovacie kapitoly",
+  "title_th": "บททบทวนผสม",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "ร้านปลอดภาษี",
+      "cz": "duty free shop",
+      "sk": "duty free shop",
+      "czph": "rán plót phásí"
+    },
+    {
+      "th": "พาสปอร์ต",
+      "cz": "pas",
+      "sk": "pas",
+      "czph": "páspórt"
+    },
+    {
+      "th": "ตรวจคนเข้าเมือง",
+      "cz": "imigrační úřad",
+      "sk": "imigračný úrad",
+      "czph": "truat khon khau múang"
+    },
+    {
+      "th": "เดินทางเขาประเทศ",
+      "cz": "vstup do země",
+      "sk": "vstup do krajiny",
+      "czph": "dén tháng khao prathét"
+    },
+    {
+      "th": "เดินทางออกนอกประเทศ",
+      "cz": "odchod ze země",
+      "sk": "odchod zo krajiny",
+      "czph": "dén tháng ók prathét"
+    },
+    {
+      "th": "รถบัสลีมูซีน",
+      "cz": "limousine bus",
+      "sk": "limousine bus",
+      "czph": "rotbas límúsín"
+    },
+    {
+      "th": "จุดหมายปลายทาง",
+      "cz": "destinace",
+      "sk": "destinace",
+      "czph": "džut máj pláj tháng"
+    },
+    {
+      "th": "ระยะเวลาที่ใช้ในการบิน",
+      "cz": "čas odletu",
+      "sk": "čas odletu",
+      "czph": "raj vélá thý čáj najkán bin"
+    },
+    {
+      "th": "ประตูทางออก",
+      "cz": "odletový východ",
+      "sk": "odletový východ",
+      "czph": "pratú thángók"
+    },
+    {
+      "th": "เที่ยวบินที่",
+      "cz": "číslo letu…",
+      "sk": "číslo letu…",
+      "czph": "thýjao bin thý…"
+    },
+    {
+      "th": "เสึ้อชูชีพ",
+      "cz": "záchranná vesta",
+      "sk": "záchranná vesta",
+      "czph": "súa čúčíp"
+    },
+    {
+      "th": "บินขึ้น",
+      "cz": "odlet",
+      "sk": "odlet",
+      "czph": "bin kchún"
+    },
+    {
+      "th": "วีซ่า",
+      "cz": "vizum",
+      "sk": "vizum",
+      "czph": "vísá"
+    },
+    {
+      "th": "สุลกากร",
+      "cz": "celnice",
+      "sk": "celnica",
+      "czph": "sunlakákón"
+    },
+    {
+      "th": "ที่รับสัมภาระ",
+      "cz": "baggage claim",
+      "sk": "baggage claim",
+      "czph": "thý rap samphára"
+    },
+    {
+      "th": "ตกเครื่องบิน",
+      "cz": "pád letadla",
+      "sk": "pád lietadla",
+      "czph": "tok khrúang bin"
+    },
+    {
+      "th": "ที่ท่าเรือ",
+      "cz": "v přístavu",
+      "sk": "v prístave",
+      "czph": "thý thá rúa"
+    },
+    {
+      "th": "เรือโดยสาร",
+      "cz": "loď osobní",
+      "sk": "osobná loď",
+      "czph": "rúa dój sán"
+    },
+    {
+      "th": "เรือข้ามฟาก",
+      "cz": "rychlý člun (ferry)",
+      "sk": "rychlý člun (ferry)",
+      "czph": "rúa khám fák"
+    },
+    {
+      "th": "เรือสินค้า",
+      "cz": "loď nákladní",
+      "sk": "nákladná loď",
+      "czph": "rúa sinkhá"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "คุณพูดภาษาไทยเก่งมากค่ะ",
+      "cz": "Mluvíte thajsky velmi dobře.",
+      "sk": "Hovoríte po thajsky veľmi dobre.",
+      "czph": "khun phút phá sá thaj kéng mák kha"
+    },
+    {
+      "th": "ฉันจำคำศัพท์ได้หมดแล้วครับ",
+      "cz": "Už si pamatuji všechna slovíčka.",
+      "sk": "Už si pamätám všetky slovíčka.",
+      "czph": "čan džam kham sap daj mot léu khrap"
+    },
+    {
+      "th": "ขอขอบคุณสำหรับทุกอย่างครับ",
+      "cz": "Děkuji za všechno.",
+      "sk": "Ďakujem za všetko.",
+      "czph": "khó khóp khun sam rap thuk jáng khrap"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "chapter_id": 49,
+  "title_cz": "Nakupování II",
+  "title_sk": "Nakupovanie II",
+  "title_th": "การช็อปปิ้ง II",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "ลูกสาวคนรอง",
+      "cz": "dcera (druhorozená)",
+      "sk": "dcéra (druhorodená)",
+      "czph": "lúk sáu khon róng"
+    },
+    {
+      "th": "ลูกคนสุดท้อง",
+      "cz": "dítě (nejmladší)",
+      "sk": "dieťa (najmladšie)",
+      "czph": "lúk khon sut thóng"
+    },
+    {
+      "th": "ลูกสาวคนโต",
+      "cz": "dcera (nejstarší)",
+      "sk": "dcéra (najstaršia)",
+      "czph": "lúk sau khontó"
+    },
+    {
+      "th": "ลูกชายคนรอง",
+      "cz": "syn (druhorozený)",
+      "sk": "syn (druhorodený)",
+      "czph": "lúk čáj khon róng"
+    },
+    {
+      "th": "พ่อตา",
+      "cz": "tchán (otec manželky)",
+      "sk": "tchán (otec manželky)",
+      "czph": "phó tá"
+    },
+    {
+      "th": "พ่อสาม ี",
+      "cz": "tchán (otec manžela)",
+      "sk": "tchán (otec manžela)",
+      "czph": "phó sámí"
+    },
+    {
+      "th": "แม่ยาย",
+      "cz": "tchyně (matka manželky)",
+      "sk": "tchyně (matka manželky)",
+      "czph": "mé jáj"
+    },
+    {
+      "th": "แม่สามี",
+      "cz": "tchyně (matka manžela)",
+      "sk": "tchyně (matka manžela)",
+      "czph": "mé sámí"
+    },
+    {
+      "th": "ลูกสะใภ้",
+      "cz": "švagrová",
+      "sk": "švagr (manželka ml. brata)",
+      "czph": "lúk saphaj"
+    },
+    {
+      "th": "ลูกเขย",
+      "cz": "švagr",
+      "sk": "švagr",
+      "czph": "lúk khej"
+    },
+    {
+      "th": "พี่สะใภ ้",
+      "cz": "švagrová (manželka st.bratra)",
+      "sk": "švagrová (manželka st.bratra)",
+      "czph": "phý saphaj"
+    },
+    {
+      "th": "พี่เขย",
+      "cz": "švagr (manžel st.sestry)",
+      "sk": "švagr (manžel staršej sestry)",
+      "czph": "phý khéj"
+    },
+    {
+      "th": "น้องสะใภ้",
+      "cz": "švagrová(manželka ml.bratra)",
+      "sk": "švagrová (manželka mladšieho brata)",
+      "czph": "nóng saphaj"
+    },
+    {
+      "th": "น้องเขย",
+      "cz": "švagr (manžel ml. sestry)",
+      "sk": "švagr (manžel mladšej sestry)",
+      "czph": "nóng khéj"
+    },
+    {
+      "th": "กล่องจดหมาย",
+      "cz": "poštovní schránka",
+      "sk": "poštovní schránka",
+      "czph": "klóng džot máj"
+    },
+    {
+      "th": "ห้อง",
+      "cz": "pokoj, místnost",
+      "sk": "izba, miestnosť",
+      "czph": "hóng"
+    },
+    {
+      "th": "ห้องรับแขก",
+      "cz": "salón",
+      "sk": "salón",
+      "czph": "hóng rap khék"
+    },
+    {
+      "th": "ห้องส้วม",
+      "cz": "záchod",
+      "sk": "záchod",
+      "czph": "hóng súam"
+    },
+    {
+      "th": "ห้องสุขา",
+      "cz": "záchod (veřejný)",
+      "sk": "verejný záchod",
+      "czph": "hóng sukhá"
+    },
+    {
+      "th": "ห้องนํ้",
+      "cz": "toaleta, záchod",
+      "sk": "toaleta, záchod",
+      "czph": "hóng nám"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ลดราคาได้ไหมครับ",
+      "cz": "Můžete mi dát slevu?",
+      "sk": "Môžete mi dať zľavu?",
+      "czph": "lot rá khá daj maj khrap"
+    },
+    {
+      "th": "ฉันขอลองใส่เสื้อตัวนี้ได้ไหมคะ",
+      "cz": "Mohu si vyzkoušet toto tričko?",
+      "sk": "Môžem si vyskúšať toto tričko?",
+      "czph": "čan khó lóng saj súa túa ný daj maj kha"
+    },
+    {
+      "th": "จ่ายด้วยบัตรเครดิตได้ไหมครับ",
+      "cz": "Mohu platit kartou?",
+      "sk": "Môžem platiť kartou?",
+      "czph": "džáj dúaj batra khén dyt daj maj khrap"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "chapter_id": 23,
+  "title_cz": "Emoce",
+  "title_sk": "Emócie",
+  "title_th": "อารมณ์",
+  "level": "mírně pokročilý",
+  "words": [
+    {
+      "th": "ชอบ / รัก",
+      "cz": "mít rád, líbit se",
+      "sk": "mať rád, páčiť sa",
+      "czph": "čób, rak"
+    },
+    {
+      "th": "อยาก",
+      "cz": "chtít",
+      "sk": "chcieť",
+      "czph": "ják"
+    },
+    {
+      "th": "ขอ",
+      "cz": "potřebovat",
+      "sk": "potrebovať",
+      "czph": "khó"
+    },
+    {
+      "th": "ทํา (งาน)",
+      "cz": "dělat, pracovat",
+      "sk": "robiť, pracovať",
+      "czph": "tham (ngán)"
+    },
+    {
+      "th": "รู้จัก",
+      "cz": "vědět, znát",
+      "sk": "vědět, znát",
+      "czph": "rú (džak)"
+    },
+    {
+      "th": "คิด",
+      "cz": "myslet",
+      "sk": "myslieť",
+      "czph": "khyd"
+    },
+    {
+      "th": "หา",
+      "cz": "hledat",
+      "sk": "hľadať",
+      "czph": "há"
+    },
+    {
+      "th": "ไป",
+      "cz": "jít, jet",
+      "sk": "ísť, jazdiť",
+      "czph": "paj"
+    },
+    {
+      "th": "เดิน (ไป)",
+      "cz": "jít, chodit",
+      "sk": "ísť, chodiť",
+      "czph": "doén (paj)"
+    },
+    {
+      "th": "มา",
+      "cz": "přijít, přicházet",
+      "sk": "prísť, prichádzať",
+      "czph": "má"
+    },
+    {
+      "th": "บิน",
+      "cz": "letět",
+      "sk": "letět",
+      "czph": "bin"
+    },
+    {
+      "th": "ขับรถ",
+      "cz": "řídit (auto)",
+      "sk": "riadiť (auto)",
+      "czph": "khap rot"
+    },
+    {
+      "th": "ยืน",
+      "cz": "stát",
+      "sk": "stáť",
+      "czph": "jún"
+    },
+    {
+      "th": "นั่ง",
+      "cz": "sedět",
+      "sk": "sedieť",
+      "czph": "nang"
+    },
+    {
+      "th": "วิ่ง",
+      "cz": "běžet",
+      "sk": "bežať",
+      "czph": "ving"
+    },
+    {
+      "th": "นอน",
+      "cz": "ležet",
+      "sk": "ležať",
+      "czph": "nón"
+    },
+    {
+      "th": "นอนหลับ",
+      "cz": "spát",
+      "sk": "spát",
+      "czph": "nón lab"
+    },
+    {
+      "th": "ตื่น (นอน)",
+      "cz": "probudit se",
+      "sk": "prebudiť sa",
+      "czph": "tún (nón)"
+    },
+    {
+      "th": "ดื่ม",
+      "cz": "pít",
+      "sk": "piť",
+      "czph": "dúm"
+    },
+    {
+      "th": "กิน / ทาน",
+      "cz": "jíst",
+      "sk": "jesť",
+      "czph": "kyn / thán"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันมีความสุขมากค่ะ",
+      "cz": "Jsem velmi šťastná.",
+      "sk": "Som veľmi šťastná.",
+      "czph": "čan mí khuaám suk mák kha"
+    },
+    {
+      "th": "เขาโกรธฉันครับ",
+      "cz": "Zlobí se na mě.",
+      "sk": "Hnevá sa na mňa.",
+      "czph": "khau kórt čan khrap"
+    },
+    {
+      "th": "อย่าร้องไห้เลยนะ",
+      "cz": "Neplač.",
+      "sk": "Neplač.",
+      "czph": "já róng haj loéj na"
+    }
+  ]
+}

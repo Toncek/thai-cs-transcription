@@ -1,191 +1,149 @@
 {
   "chapter_id": 19,
-  "title_cz": "Předložky a příslovce",
-  "title_sk": "Predložky a príslovky",
-  "title_th": "คำบุพบทและคำวิเศษณ์",
+  "title_cz": "Koníčky a volný čas",
+  "title_sk": "Koníčky a voľný čas",
+  "title_th": "งานอดิเรกและเวลาว่าง",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "ใน",
-      "cz": "v, uvnitř",
-      "sk": "v, vnútri",
-      "czph": "naj"
+      "th": "เวลา",
+      "cz": "čas",
+      "sk": "čas",
+      "czph": "velá"
     },
     {
-      "th": "นอก",
-      "cz": "ven, venku",
-      "sk": "von, vonku",
-      "czph": "nók"
+      "th": "นาฬิกา",
+      "cz": "hodiny (nky) (…hodin)",
+      "sk": "hodiny (nky) (…hodín)",
+      "czph": "náliká"
     },
     {
-      "th": "บน",
-      "cz": "na (povrchu)",
-      "sk": "na (povrchu)",
-      "czph": "bon"
+      "th": "ชั่วโนง",
+      "cz": "hodina",
+      "sk": "hodina",
+      "czph": "čúa móng"
     },
     {
-      "th": "ใต้",
-      "cz": "pod",
-      "sk": "pod",
-      "czph": "táj"
+      "th": "นาที",
+      "cz": "minuta",
+      "sk": "minúta",
+      "czph": "náthý"
     },
     {
-      "th": "หน้า",
-      "cz": "před",
-      "sk": "pred",
-      "czph": "ná"
+      "th": "วินาที",
+      "cz": "vteřina",
+      "sk": "sekunda",
+      "czph": "vináthý"
     },
     {
-      "th": "หลัง",
-      "cz": "za",
-      "sk": "za",
-      "czph": "lang"
+      "th": "ตีหนฃ่ง",
+      "cz": "jedna hodina",
+      "sk": "jedna hodina",
+      "czph": "tý nung"
     },
     {
-      "th": "ข้าง",
-      "cz": "vedle",
-      "sk": "vedľa",
-      "czph": "kháng"
+      "th": "ตีสอง",
+      "cz": "dvě hodiny",
+      "sk": "dve hodiny",
+      "czph": "tý sóng"
     },
     {
-      "th": "ระหว่าง",
-      "cz": "mezi",
-      "sk": "medzi",
-      "czph": "ra váng"
+      "th": "ตีสาม",
+      "cz": "tři hodiny",
+      "sk": "tři hodiny",
+      "czph": "tý sám"
     },
     {
-      "th": "เสมอ",
-      "cz": "vždy",
-      "sk": "vždy",
-      "czph": "samoé"
+      "th": "ตีสี",
+      "cz": "čtyři hodiny",
+      "sk": "štyri hodiny",
+      "czph": "tý sí"
     },
     {
-      "th": "บ่อยๆ",
-      "cz": "často",
-      "sk": "často",
-      "czph": "bój bój"
+      "th": "ตีห้า",
+      "cz": "pět hodin",
+      "sk": "päť hodín",
+      "czph": "tý há"
     },
     {
-      "th": "บางครั้ง",
-      "cz": "někdy",
-      "sk": "niekedy",
-      "czph": "báng khrang"
+      "th": "หกโมงเช้า",
+      "cz": "šest hodin",
+      "sk": "šesť hodín",
+      "czph": "hok móng čau"
     },
     {
-      "th": "ไม่เคย",
-      "cz": "nikdy",
-      "sk": "nikdy",
-      "czph": "maj khoéj"
+      "th": "เจ็ดโมงเช้า",
+      "cz": "sedm hodin",
+      "sk": "sedem hodín",
+      "czph": "džet móng čau"
     },
     {
-      "th": "ด้วยกัน",
-      "cz": "spolu",
-      "sk": "spolu",
-      "czph": "dúaj kan"
+      "th": "แปดโมงเช้า",
+      "cz": "osm hodin",
+      "sk": "osem hodín",
+      "czph": "paét móng čau"
     },
     {
-      "th": "คนเดียว",
-      "cz": "sám",
-      "sk": "sám",
-      "czph": "khon dyau"
+      "th": "เก้าโมงเช้า",
+      "cz": "devět hodin",
+      "sk": "devět hodin",
+      "czph": "kau móng čau"
     },
     {
-      "th": "ก่อน",
-      "cz": "dříve, před (časem)",
-      "sk": "skôr, pred (časom)",
-      "czph": "kón"
+      "th": "สิบโมงเช้า",
+      "cz": "deset hodin",
+      "sk": "desať hodín",
+      "czph": "sip móng čau"
     },
     {
-      "th": "หลัง",
-      "cz": "poté, po (čase)",
-      "sk": "potom, po (čase)",
-      "czph": "lang"
+      "th": "สิบเอ็ดโมงเช้า",
+      "cz": "jedenáct hodin",
+      "sk": "jedenásť hodín",
+      "czph": "sip et móng čau"
     },
     {
-      "th": "ตอนนี้",
-      "cz": "teď",
-      "sk": "teraz",
-      "czph": "tón ný"
+      "th": "เทียง",
+      "cz": "dvanáct hod., poledne",
+      "sk": "dvanásť hod., polednie",
+      "czph": "thýjang"
     },
     {
-      "th": "เดี๋ยวนี้",
-      "cz": "hned teď",
-      "sk": "hneď teraz",
-      "czph": "dyau ný"
+      "th": "บ่ายโมง",
+      "cz": "třináct hodin",
+      "sk": "trinásť hodín",
+      "czph": "báj móng"
     },
     {
-      "th": "แล้ว",
-      "cz": "už",
-      "sk": "už",
-      "czph": "léu"
+      "th": "บ่ายสองโมง",
+      "cz": "čtrnáct hodin",
+      "sk": "štrnásť hodín",
+      "czph": "báj sóng móng"
     },
     {
-      "th": "ยัง",
-      "cz": "ještě",
-      "sk": "ešte",
-      "czph": "jang"
+      "th": "บ่ายสามโนง",
+      "cz": "patnáct hodin",
+      "sk": "patnáct hodin",
+      "czph": "báj sám móng"
     }
   ],
   "sentences": [
     {
-      "th": "แมวอยู่ใต้โต๊ะ",
-      "cz": "Kočka je pod stolem.",
-      "sk": "Mačka je pod stolom.",
-      "czph": "maéu jú táj to"
+      "th": "งานอดิเรกของฉันคือการอ่านหนังสือค่ะ",
+      "cz": "Mým koníčkem je čtení.",
+      "sk": "Mojím koníčkom je čítanie.",
+      "czph": "gán ady rék khóng čan khü kán án nang sü kha"
     },
     {
-      "th": "หมาอยู่หน้าบ้าน",
-      "cz": "Pes je před domem.",
-      "sk": "Pes je pred domom.",
-      "czph": "má jú ná bán"
+      "th": "เขาชอบเล่นฟุตบอลครับ",
+      "cz": "Rád hraje fotbal.",
+      "sk": "Rád hrá futbal.",
+      "czph": "khau čóp lén fut bón khrap"
     },
     {
-      "th": "ผมไปบ่อยๆ",
-      "cz": "Chodím tam často.",
-      "sk": "Chodím tam často.",
-      "czph": "phom paj bój bój"
-    },
-    {
-      "th": "ฉันไม่เคยไป",
-      "cz": "Nikdy jsem tam nebyla.",
-      "sk": "Nikdy som tam nebola.",
-      "czph": "čan maj khoéj paj"
-    },
-    {
-      "th": "เราไปด้วยกัน",
-      "cz": "Půjdeme spolu.",
-      "sk": "Pôjdeme spolu.",
-      "czph": "rao paj dúaj kan"
-    },
-    {
-      "th": "เขาอยู่คนเดียว",
-      "cz": "On je sám.",
-      "sk": "On je sám.",
-      "czph": "khau jú khon dyau"
-    },
-    {
-      "th": "กินข้าวก่อน",
-      "cz": "Sněz jídlo nejdříve.",
-      "sk": "Zjedz jedlo najskôr.",
-      "czph": "kin kháu kón"
-    },
-    {
-      "th": "ยังไม่ได้กิน",
-      "cz": "Ještě jsem nejedl.",
-      "sk": "Ešte som nejedol.",
-      "czph": "jang maj daj kin"
-    },
-    {
-      "th": "ไปเดี๋ยวนี้",
-      "cz": "Jdi hned teď.",
-      "sk": "Choď hneď teraz.",
-      "czph": "paj dyau ný"
-    },
-    {
-      "th": "เขานอนแล้ว",
-      "cz": "On už spí.",
-      "sk": "On už spí.",
-      "czph": "khau nón léu"
+      "th": "เวลาว่างคุณทำอะไรครับ",
+      "cz": "Co děláš ve volném čase?",
+      "sk": "Čo robíš vo voľnom čase?",
+      "czph": "vé lá váng khun tham a raj khrap"
     }
   ]
 }

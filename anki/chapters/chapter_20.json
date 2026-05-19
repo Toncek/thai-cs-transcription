@@ -1,191 +1,149 @@
 {
   "chapter_id": 20,
-  "title_cz": "Praxe 4: Ve městě",
-  "title_sk": "Prax 4: V meste",
-  "title_th": "ฝึกหัด 4: ในเมือง",
+  "title_cz": "Zdraví a medicína",
+  "title_sk": "Zdravie a medicína",
+  "title_th": "สุขภาพและการแพทย์",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "เมือง",
-      "cz": "město",
-      "sk": "mesto",
-      "czph": "múang"
+      "th": "ร้ยเอ็ด",
+      "cz": "stojedna",
+      "sk": "stojedna",
+      "czph": "rój ét"
     },
     {
-      "th": "โรงเรียน",
-      "cz": "škola",
-      "sk": "škola",
-      "czph": "róng rýjan"
+      "th": "สองร้อย",
+      "cz": "dvěstě",
+      "sk": "dvesto",
+      "czph": "sóng rój"
     },
     {
-      "th": "โรงแรม",
-      "cz": "hotel",
-      "sk": "hotel",
-      "czph": "róng rém"
+      "th": "สวมร้อย",
+      "cz": "třista",
+      "sk": "tristo",
+      "czph": "sám rój"
     },
     {
-      "th": "สถานีรถไฟ",
-      "cz": "vlakové nádraží",
-      "sk": "vlaková stanica",
-      "czph": "satháný rot faj"
+      "th": "พัน",
+      "cz": "tisíc",
+      "sk": "tisíc",
+      "czph": "phan"
     },
     {
-      "th": "ตั๋ว",
-      "cz": "jízdenka",
-      "sk": "lístok",
-      "czph": "tua"
+      "th": "หมื่น",
+      "cz": "deset tisíc",
+      "sk": "desiat tisíc",
+      "czph": "mún"
     },
     {
-      "th": "แผนที่",
-      "cz": "mapa",
-      "sk": "mapa",
-      "czph": "phén thý"
+      "th": "แสน",
+      "cz": "sto tisíc",
+      "sk": "sto tisíc",
+      "czph": "saén"
     },
     {
-      "th": "ใน",
-      "cz": "v, uvnitř",
-      "sk": "v, vnútri",
-      "czph": "naj"
+      "th": "ล้าน",
+      "cz": "milion",
+      "sk": "milión",
+      "czph": "lán"
     },
     {
-      "th": "นอก",
-      "cz": "ven, venku",
-      "sk": "von, vonku",
-      "czph": "nók"
+      "th": "ครึ่ง",
+      "cz": "půl",
+      "sk": "polovica",
+      "czph": "khrúng"
     },
     {
-      "th": "ไซส์",
-      "cz": "velikost",
-      "sk": "veľkosť",
-      "czph": "saj"
+      "th": "เศษหนึ่งส่วนสอง",
+      "cz": "polovina (mat.)",
+      "sk": "polovica (mat.)",
+      "czph": "sét nung súan sóng"
     },
     {
-      "th": "ลอง",
-      "cz": "zkusit",
-      "sk": "skúsiť",
-      "czph": "lóng"
+      "th": "ศูนย์จุดห้า",
+      "cz": "nula celá pět (0,5)",
+      "sk": "nula celá päť (0,5)",
+      "czph": "sún džut há"
     },
     {
-      "th": "เสมอ",
-      "cz": "vždy",
-      "sk": "vždy",
-      "czph": "samoé"
+      "th": "คูณ",
+      "cz": "násobit (mat.)",
+      "sk": "násobiť (mat.)",
+      "czph": "khún"
     },
     {
-      "th": "ไม่เคย",
-      "cz": "nikdy",
-      "sk": "nikdy",
-      "czph": "maj khoéj"
+      "th": "สองเท่า",
+      "cz": "dva krát (2x)",
+      "sk": "dva krát (2x)",
+      "czph": "sóng thau"
     },
     {
-      "th": "ด้วยกัน",
-      "cz": "spolu",
-      "sk": "spolu",
-      "czph": "dúaj kan"
+      "th": "เท่ากับ",
+      "cz": "rovná se (=)",
+      "sk": "rovná sa (=)",
+      "czph": "tháu kap"
     },
     {
-      "th": "จ่าย",
-      "cz": "platit",
-      "sk": "platiť",
-      "czph": "džáj"
+      "th": "สามทับส ี่",
+      "cz": "tři lomeno čtyřmi",
+      "sk": "tri delené štyrmi",
+      "czph": "sám thab sí"
     },
     {
-      "th": "เงินสด",
-      "cz": "hotovost",
-      "sk": "hotovosť",
-      "czph": "ngén sot"
+      "th": "เสษสามส่วนสี่",
+      "cz": "třičtvrtiny",
+      "sk": "tri štvrtiny",
+      "czph": "sét sám súan sí"
     },
     {
-      "th": "บัตรเครดิต",
-      "cz": "kreditní karta",
-      "sk": "kreditná karta",
-      "czph": "bat khrédyt"
+      "th": "หาร",
+      "cz": "dělit (celek)",
+      "sk": "delenie (celý)",
+      "czph": "hán"
     },
     {
-      "th": "ออก",
-      "cz": "odjet",
-      "sk": "odísť",
-      "czph": "aok"
+      "th": "บวก",
+      "cz": "plus (mat.)",
+      "sk": "plus (mat.)",
+      "czph": "búak"
     },
     {
-      "th": "ถึง",
-      "cz": "dorazit",
-      "sk": "doraziť",
-      "czph": "thúng"
+      "th": "หมายถึง",
+      "cz": "plus (znaménko +)",
+      "sk": "plus (znaménko +)",
+      "czph": "máj thung"
     },
     {
-      "th": "ช้า",
-      "cz": "pozdě",
-      "sk": "neskoro",
-      "czph": "čá"
+      "th": "ลบ",
+      "cz": "minus (mat.)",
+      "sk": "mínus (mat.)",
+      "czph": "lob"
     },
     {
-      "th": "เร็ว",
-      "cz": "rychle",
-      "sk": "rýchlo",
-      "czph": "reu"
+      "th": "ผลบวก",
+      "cz": "součet (mat)",
+      "sk": "súčet (mat)",
+      "czph": "phon búak"
     }
   ],
   "sentences": [
     {
-      "th": "เมืองนี้ใหญ่มาก",
-      "cz": "Toto město je velmi velké.",
-      "sk": "Toto mesto je veľmi veľké.",
-      "czph": "múang ný jaj mák"
+      "th": "ฉันไม่สบายค่ะ",
+      "cz": "Jsem nemocná.",
+      "sk": "Som chorá.",
+      "czph": "čan maj sabáj kha"
     },
     {
-      "th": "โรงแรมอยู่ใกล้สถานีรถไฟ",
-      "cz": "Hotel je blízko vlakového nádraží.",
-      "sk": "Hotel je blízko vlakovej stanice.",
-      "czph": "róng rém jú klaj (vyslov klesající tón) satháný rot faj"
+      "th": "ปวดหัวมากเลยครับ",
+      "cz": "Hrozně mě bolí hlava.",
+      "sk": "Veľmi ma bolí hlava.",
+      "czph": "puat húa mák loéj khrap"
     },
     {
-      "th": "ขอซื้อตั๋วครับ",
-      "cz": "Rád bych koupil jízdenku.",
-      "sk": "Rád by som kúpil lístok.",
-      "czph": "khó sú tua khrap"
-    },
-    {
-      "th": "จ่ายด้วยบัตรเครดิต",
-      "cz": "Platit kreditní kartou.",
-      "sk": "Platiť kreditnou kartou.",
-      "czph": "džáj dúaj bat khrédyt"
-    },
-    {
-      "th": "ขอลองไซส์ใหญ่",
-      "cz": "Mohu zkusit větší velikost?",
-      "sk": "Môžem skúsiť väčšiu veľkosť?",
-      "czph": "khó lóng saj jaj"
-    },
-    {
-      "th": "ฉันไม่เคยไปเมืองนี้",
-      "cz": "Nikdy jsem v tomto městě nebyla.",
-      "sk": "Nikdy som v tomto meste nebola.",
-      "czph": "čan maj khoéj paj múang ný"
-    },
-    {
-      "th": "เราเดินทางด้วยกัน",
-      "cz": "Cestujeme spolu.",
-      "sk": "Cestujeme spolu.",
-      "czph": "rao dön tháng dúaj kan"
-    },
-    {
-      "th": "รถไฟออกเร็ว",
-      "cz": "Vlak odjíždí rychle.",
-      "sk": "Vlak odchádza rýchlo.",
-      "czph": "rot faj aok reu"
-    },
-    {
-      "th": "แผนที่อยู่ในกระเป๋า",
-      "cz": "Mapa je v tašce.",
-      "sk": "Mapa je v taške.",
-      "czph": "phén thý jú naj kona pao"
-    },
-    {
-      "th": "รถไฟถึงช้า",
-      "cz": "Vlak přijel pozdě.",
-      "sk": "Vlak prišiel neskoro.",
-      "czph": "rot faj thúng čá"
+      "th": "ต้องกินยาหลังอาหารครับ",
+      "cz": "Musíte brát léky po jídle.",
+      "sk": "Musíte brať lieky po jedle.",
+      "czph": "tóng kin já lang á hán khrap"
     }
   ]
 }

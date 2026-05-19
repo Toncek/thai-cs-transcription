@@ -1,0 +1,149 @@
+{
+  "chapter_id": 39,
+  "title_cz": "Budovy",
+  "title_sk": "Budovy",
+  "title_th": "อาคาร",
+  "level": "mírně pokročilý",
+  "words": [
+    {
+      "th": "ใคร",
+      "cz": "kdo, někdo",
+      "sk": "kto, niekto",
+      "czph": "khraj"
+    },
+    {
+      "th": "ใคร่",
+      "cz": "chtít, raději",
+      "sk": "chtít, raději",
+      "czph": "khraj"
+    },
+    {
+      "th": "ใจ",
+      "cz": "srdce, povaha, stav mysli",
+      "sk": "srdce, povaha, stav mysle",
+      "czph": "džaj"
+    },
+    {
+      "th": "ใช่",
+      "cz": "ano",
+      "sk": "áno",
+      "czph": "čaj"
+    },
+    {
+      "th": "ใช้",
+      "cz": "(po) užívat",
+      "sk": "(po) užívať",
+      "czph": "čaj"
+    },
+    {
+      "th": "ใด",
+      "cz": "ten, kdo, který",
+      "sk": "ten, kto, ktorý",
+      "czph": "daj"
+    },
+    {
+      "th": "ใบ",
+      "cz": "list",
+      "sk": "list",
+      "czph": "baj"
+    },
+    {
+      "th": "ใบ้",
+      "cz": "němý",
+      "sk": "neúplný",
+      "czph": "baj"
+    },
+    {
+      "th": "ใฝ็",
+      "cz": "uvažovat",
+      "sk": "uvažovať",
+      "czph": "faj"
+    },
+    {
+      "th": "ใย",
+      "cz": "vlákno",
+      "sk": "vlákno",
+      "czph": "jaj"
+    },
+    {
+      "th": "สะใภ้",
+      "cz": "přivdaná žena",
+      "sk": "príbraná žena",
+      "czph": "sa phaj"
+    },
+    {
+      "th": "ใส",
+      "cz": "čirý",
+      "sk": "čirý",
+      "czph": "saj"
+    },
+    {
+      "th": "ใส่",
+      "cz": "dát do, vložit",
+      "sk": "dať do, vložiť",
+      "czph": "saj"
+    },
+    {
+      "th": "ให้",
+      "cz": "dát, pro, nechat",
+      "sk": "dať, pre, nechať",
+      "czph": "haj"
+    },
+    {
+      "th": "หลงใหล่",
+      "cz": "zamilovat se",
+      "sk": "zamilovat se",
+      "czph": "long laj"
+    },
+    {
+      "th": "ๆ",
+      "cz": "opakování slova",
+      "sk": "opakovanie slova",
+      "czph": "jamok"
+    },
+    {
+      "th": "ฯ",
+      "cz": "zkrácení slova",
+      "sk": "skrátenie slova",
+      "czph": "phaján nój"
+    },
+    {
+      "th": "ฯลฯ",
+      "cz": "a tak dále (atd.)",
+      "sk": "a tak ďalej (atď.)",
+      "czph": "phaján jaj"
+    },
+    {
+      "th": "อ์",
+      "cz": "zamlčení písmena",
+      "sk": "zamlčenie písmena",
+      "czph": "káran"
+    },
+    {
+      "th": "อ็",
+      "cz": "zkrácení dlouhé samohlásky",
+      "sk": "zkrácení dlouhé samohlásky",
+      "czph": "máj taj khú"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ตึกนี้สูงมากครับ",
+      "cz": "Tato budova je velmi vysoká.",
+      "sk": "Táto budova je veľmi vysoká.",
+      "czph": "tuk ný súng mák khrap"
+    },
+    {
+      "th": "ทางออกอยู่ทางไหนคะ",
+      "cz": "Kde je východ?",
+      "sk": "Kde je východ?",
+      "czph": "tháng aok jú tháng haj na kha"
+    },
+    {
+      "th": "ลิฟต์เสียครับ",
+      "cz": "Výtah je rozbitý.",
+      "sk": "Výťah je pokazený.",
+      "czph": "lyp sia khrap"
+    }
+  ]
+}

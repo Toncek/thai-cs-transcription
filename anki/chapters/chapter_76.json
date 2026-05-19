@@ -1,0 +1,149 @@
+{
+  "chapter_id": 76,
+  "title_cz": "Formuláře a žádosti",
+  "title_sk": "Formuláre a žiadosti",
+  "title_th": "แบบฟอร์มและใบสมัคร",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "ตั๋ว",
+      "cz": "vstupenka",
+      "sk": "vstupenka",
+      "czph": "tua"
+    },
+    {
+      "th": "เวที",
+      "cz": "jeviště",
+      "sk": "javisko",
+      "czph": "véthý"
+    },
+    {
+      "th": "ผู้ชม",
+      "cz": "publikum",
+      "sk": "publikum",
+      "czph": "phú čom"
+    },
+    {
+      "th": "แสงสว่าง",
+      "cz": "světlo",
+      "sk": "svetlo",
+      "czph": "séngsaváng"
+    },
+    {
+      "th": "ไฟ",
+      "cz": "světlo (svítilna)",
+      "sk": "svetlo (baterka)",
+      "czph": "faj"
+    },
+    {
+      "th": "ที่นั่งชม",
+      "cz": "křeslo",
+      "sk": "křeslo",
+      "czph": "thý nang čom"
+    },
+    {
+      "th": "ดารา",
+      "cz": "herečka (hvězda)",
+      "sk": "herečka (hviezda)",
+      "czph": "dárá"
+    },
+    {
+      "th": "โรงหนัง",
+      "cz": "kino",
+      "sk": "kino",
+      "czph": "róng nang"
+    },
+    {
+      "th": "โรงภาพยนตร ์",
+      "cz": "kino",
+      "sk": "kino",
+      "czph": "róng pháp phajon"
+    },
+    {
+      "th": "ที่ขายตั๋ว",
+      "cz": "pokladna",
+      "sk": "pokladna",
+      "czph": "thý kháj tua"
+    },
+    {
+      "th": "จอหนัง",
+      "cz": "filmové plátno",
+      "sk": "filmové plátno",
+      "czph": "džó nang"
+    },
+    {
+      "th": "ผู้กํากับ",
+      "cz": "režisér",
+      "sk": "režisér",
+      "czph": "phú kampak"
+    },
+    {
+      "th": "เครืองฉายหนัง",
+      "cz": "filmový projektor",
+      "sk": "filmový projektor",
+      "czph": "khrúang čáj nang"
+    },
+    {
+      "th": "ห้องฉายหนัง",
+      "cz": "projekční místnost",
+      "sk": "projekčná miestnosť",
+      "czph": "hóng čáj nang"
+    },
+    {
+      "th": "หนัง",
+      "cz": "film (představení)",
+      "sk": "film (predstavenie)",
+      "czph": "nang"
+    },
+    {
+      "th": "ภาพยนตร์",
+      "cz": "film (představení)",
+      "sk": "film (predstavenie)",
+      "czph": "pháp phajon"
+    },
+    {
+      "th": "พนักงานเดินตั๋ว",
+      "cz": "uvaděč",
+      "sk": "uvádzač",
+      "czph": "phanak ngán dén tua"
+    },
+    {
+      "th": "ฉากละคร",
+      "cz": "obraz, výjev (film.)",
+      "sk": "obraz, výjav (filmový)",
+      "czph": "čák lakhón"
+    },
+    {
+      "th": "ฟูล์มหนัง",
+      "cz": "film (pásek)",
+      "sk": "film (pás)",
+      "czph": "fím nang"
+    },
+    {
+      "th": "พระเอก",
+      "cz": "hrdina",
+      "sk": "hrdina",
+      "czph": "phra ék"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "กรุณากรอกแบบฟอร์มนี้ค่ะ",
+      "cz": "Vyplňte, prosím, tento formulář.",
+      "sk": "Vyplňte, prosím, tento formulár.",
+      "czph": "kun ná krók bép fóma ný kha"
+    },
+    {
+      "th": "เซ็นชื่อตรงนี้ครับ",
+      "cz": "Podepište se zde.",
+      "sk": "Podpíšte sa tu.",
+      "czph": "sen čü trong ný khrap"
+    },
+    {
+      "th": "ต้องใช้รูปถ่ายสองใบครับ",
+      "cz": "Budete potřebovat dvě fotografie.",
+      "sk": "Budete potrebovať dve fotografie.",
+      "czph": "tóng čaj rúp tháj sóng baj khrap"
+    }
+  ]
+}

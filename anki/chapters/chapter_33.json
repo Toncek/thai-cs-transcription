@@ -1,0 +1,149 @@
+{
+  "chapter_id": 33,
+  "title_cz": "Peníze a bankovnictví",
+  "title_sk": "Peniaze a bankovníctvo",
+  "title_th": "เงินและการธนาคาร",
+  "level": "mírně pokročilý",
+  "words": [
+    {
+      "th": "เป่นเพราะ",
+      "cz": "protože",
+      "sk": "pretože",
+      "czph": "pen phro"
+    },
+    {
+      "th": "จึง",
+      "cz": "takže, tedy, proto tedy",
+      "sk": "takže, teda, preto teda",
+      "czph": "džung"
+    },
+    {
+      "th": "ดังนั้น",
+      "cz": "takže, tedy, proto tedy",
+      "sk": "takže, teda, preto teda",
+      "czph": "dang nan"
+    },
+    {
+      "th": "สําหรับ",
+      "cz": "pro, proč, pro co",
+      "sk": "pro, proč, pro co",
+      "czph": "samrap"
+    },
+    {
+      "th": "ทั้ง…ทั้ง",
+      "cz": "jak…tak",
+      "sk": "ako…tak",
+      "czph": "thang…thang"
+    },
+    {
+      "th": "แม้ว่า",
+      "cz": "i když, ačkoli",
+      "sk": "aj keď, hoci",
+      "czph": "mé vá"
+    },
+    {
+      "th": "สู",
+      "cz": "(vítejte) v",
+      "sk": "(vítejte) v",
+      "czph": "sú"
+    },
+    {
+      "th": "กวา",
+      "cz": "než (srovnávání)",
+      "sk": "než (porovnávanie)",
+      "czph": "kvá"
+    },
+    {
+      "th": "ยิ่ง … ยิ่ง",
+      "cz": "čím … tím",
+      "sk": "čím … tým",
+      "czph": "jing … jing"
+    },
+    {
+      "th": "กริยาวิเศษณ์",
+      "cz": "příslovce",
+      "sk": "príslovky",
+      "czph": "kryjá visét"
+    },
+    {
+      "th": "ข้างนอก",
+      "cz": "venku",
+      "sk": "vonku",
+      "czph": "kháng nók"
+    },
+    {
+      "th": "ข้างใน",
+      "cz": "uvnitř",
+      "sk": "uvnitř",
+      "czph": "kháng naj"
+    },
+    {
+      "th": "ข้างบน",
+      "cz": "na (nahoře)",
+      "sk": "na (hore)",
+      "czph": "kháng bon"
+    },
+    {
+      "th": "ข้างใต้",
+      "cz": "pod",
+      "sk": "pod",
+      "czph": "kháng táj"
+    },
+    {
+      "th": "ข้างหน้า",
+      "cz": "vpředu",
+      "sk": "vpredu",
+      "czph": "kháng ná"
+    },
+    {
+      "th": "ข้างหลัง",
+      "cz": "vzadu",
+      "sk": "vzadu",
+      "czph": "kháng lang"
+    },
+    {
+      "th": "ข้าง ๆ",
+      "cz": "vedle",
+      "sk": "vedľa",
+      "czph": "khang kháng"
+    },
+    {
+      "th": "ข้างซ้าย",
+      "cz": "vlevo (od)",
+      "sk": "vlevo (od)",
+      "czph": "kháng sáj"
+    },
+    {
+      "th": "ข้างขวา",
+      "cz": "vpravo (od)",
+      "sk": "vpravo (od)",
+      "czph": "kháng khvá"
+    },
+    {
+      "th": "ที่มี้",
+      "cz": "zde",
+      "sk": "tu",
+      "czph": "thý ný"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันอยากถอนเงินครับ",
+      "cz": "Chci vybrat peníze.",
+      "sk": "Chcem vybrať peniaze.",
+      "czph": "čan ják thón gön khrap"
+    },
+    {
+      "th": "ธนาคารปิดกี่โมงคะ",
+      "cz": "V kolik zavírá banka?",
+      "sk": "O koľkej zatvára banka?",
+      "czph": "thaná khán pit kí móng kha"
+    },
+    {
+      "th": "รับบัตรเครดิตไหมครับ",
+      "cz": "Přijímáte kreditní karty?",
+      "sk": "Prijímate kreditné karty?",
+      "czph": "rap batra khén dyt maj khrap"
+    }
+  ]
+}

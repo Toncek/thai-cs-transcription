@@ -147,14 +147,14 @@
     },
     {
       "th": "มีห้า",
-      "cz": "Mám pět.",
-      "sk": "Mám päť.",
+      "cz": "Je jich pět.",
+      "sk": "Je ich päť.",
       "czph": "mí há"
     },
     {
       "th": "มีสิบสอง",
-      "cz": "Mám dvanáct.",
-      "sk": "Mám dvanásť.",
+      "cz": "Je jich dvanáct.",
+      "sk": "Je ich dvanásť.",
       "czph": "mí sip sóng"
     },
     {
@@ -165,20 +165,20 @@
     },
     {
       "th": "มีเท่าไหร่",
-      "cz": "Kolik toho máte?",
-      "sk": "Koľko toho máte?",
+      "cz": "Kolik toho je?",
+      "sk": "Koľko toho je?",
       "czph": "mí thao raj"
     },
     {
       "th": "ผมมีสาม",
-      "cz": "Mám tři. (muž)",
-      "sk": "Mám tri. (muž)",
+      "cz": "Mám tři.",
+      "sk": "Mám tri.",
       "czph": "phom mí sám"
     },
     {
       "th": "คุณมีสิบ",
-      "cz": "Ty máš deset.",
-      "sk": "Ty máš desať.",
+      "cz": "Máte deset.",
+      "sk": "Máte desať.",
       "czph": "khun mí sip"
     },
     {

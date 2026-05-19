@@ -1,0 +1,149 @@
+{
+  "chapter_id": 56,
+  "title_cz": "Směr a poloha",
+  "title_sk": "Smer a poloha",
+  "title_th": "ทิศทางและตำแหน่ง",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "ฝกบัว",
+      "cz": "sprcha (hlavice,tryska)",
+      "sk": "sprcha (hlavice, tryska)",
+      "czph": "fak bua"
+    },
+    {
+      "th": "สปู็",
+      "cz": "mýdlo",
+      "sk": "mydlo",
+      "czph": "sabú"
+    },
+    {
+      "th": "ฟองนํ้า",
+      "cz": "houba (mycí)",
+      "sk": "hubka (čistiaca)",
+      "czph": "fóng nám"
+    },
+    {
+      "th": "แปรงขัดเล็บ",
+      "cz": "kartáček (na nehty)",
+      "sk": "kartáček (na nehty)",
+      "czph": "préng khat lep"
+    },
+    {
+      "th": "โลชั่น",
+      "cz": "pleťová voda (lotion)",
+      "sk": "pleťová voda (lotion)",
+      "czph": "lóčan"
+    },
+    {
+      "th": "สบู่หลว",
+      "cz": "mýdlo (tekuté)",
+      "sk": "mydlo (tekuté)",
+      "czph": "sabú léu"
+    },
+    {
+      "th": "ครีมนวดผม",
+      "cz": "kondicionér (na vlasy)",
+      "sk": "kondicionér (na vlasy)",
+      "czph": "khrým nuat phom"
+    },
+    {
+      "th": "แชมพู",
+      "cz": "šampón",
+      "sk": "šampón",
+      "czph": "čemphú"
+    },
+    {
+      "th": "ม่านห้องนํ้า",
+      "cz": "závěs okolo sprchy",
+      "sk": "záves okolo sprchy",
+      "czph": "mán hóng nám"
+    },
+    {
+      "th": "ราวผ้าม่าน",
+      "cz": "tyč na závěs",
+      "sk": "tyč na závěs",
+      "czph": "ráu phá mán"
+    },
+    {
+      "th": "แปรงโกมหนวด",
+      "cz": "štětka na holení",
+      "sk": "štetka na holenie",
+      "czph": "préng kón nuat"
+    },
+    {
+      "th": "ยาสีฟัน",
+      "cz": "pasta na zuby",
+      "sk": "zubná pasta",
+      "czph": "já sí fan"
+    },
+    {
+      "th": "แปรงสีฟัน",
+      "cz": "kartáček na zuby",
+      "sk": "zubná kefka",
+      "czph": "préng sí fan"
+    },
+    {
+      "th": "มีดโกน",
+      "cz": "holicí strojek",
+      "sk": "holiaci strojček",
+      "czph": "mít kón"
+    },
+    {
+      "th": "เครื่องโกนหนวด",
+      "cz": "holicí strojek (elektr.)",
+      "sk": "holicí strojek (elektr.)",
+      "czph": "khrúang kón nuat"
+    },
+    {
+      "th": "ใบมีดโกน",
+      "cz": "žiletka",
+      "sk": "holiaci stroj",
+      "czph": "baj mít kón"
+    },
+    {
+      "th": "อ่างล้างหน้า",
+      "cz": "umyvadlo (na zdi)",
+      "sk": "umyvadlo (na stene)",
+      "czph": "áng láng ná"
+    },
+    {
+      "th": "ก๊อกนํ้าร้อน",
+      "cz": "kohoutek (horká voda)",
+      "sk": "kohútik (horúca voda)",
+      "czph": "kót nám rón"
+    },
+    {
+      "th": "ก๊อกนํ้าเย็น",
+      "cz": "kohoutek (studená voda)",
+      "sk": "kohútik (studená voda)",
+      "czph": "kót nám jen"
+    },
+    {
+      "th": "ราวแขวนผ้าช็ดตัว",
+      "cz": "věšák na ručníky",
+      "sk": "vešák na uteráky",
+      "czph": "ráu khvén phá čet tua"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ห้องน้ำอยู่ทางซ้ายมือครับ",
+      "cz": "Koupelna je nalevo.",
+      "sk": "Kúpeľňa je naľavo.",
+      "czph": "hóng nam jú tháng sáj mü khrap"
+    },
+    {
+      "th": "เดินตรงไปอีกนิดค่ะ",
+      "cz": "Jděte rovně ještě kousek.",
+      "sk": "Choďte rovno ešte kúsok.",
+      "czph": "dön trong paj ík nyt kha"
+    },
+    {
+      "th": "ธนาคารอยู่ตรงข้ามโรงพยาบาลครับ",
+      "cz": "Banka je naproti nemocnici.",
+      "sk": "Banka je naproti nemocnici.",
+      "czph": "thaná khán jú trong khám róng phajá bán khrap"
+    }
+  ]
+}

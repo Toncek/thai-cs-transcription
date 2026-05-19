@@ -1,0 +1,149 @@
+{
+  "chapter_id": 69,
+  "title_cz": "Jídlo II",
+  "title_sk": "Jedlo II",
+  "title_th": "อาหาร II",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "ฟักเขียว",
+      "cz": "tykev, dýně",
+      "sk": "tykev, dýně",
+      "czph": "fak khýjao"
+    },
+    {
+      "th": "มะเขือม่วง",
+      "cz": "lilek",
+      "sk": "baklažán",
+      "czph": "makhúa muang"
+    },
+    {
+      "th": "มะเขือเทศ",
+      "cz": "rajče",
+      "sk": "paradajka",
+      "czph": "makhúa thét"
+    },
+    {
+      "th": "มะระ",
+      "cz": "cuketa",
+      "sk": "cuketa",
+      "czph": "mara"
+    },
+    {
+      "th": "เห็ด",
+      "cz": "houba",
+      "sk": "huba",
+      "czph": "het"
+    },
+    {
+      "th": "เห็ดหอม",
+      "cz": "houba černá",
+      "sk": "čierna huba",
+      "czph": "het hóm"
+    },
+    {
+      "th": "เห็ดหูหนู",
+      "cz": "houba čínská",
+      "sk": "čínska huba",
+      "czph": "het húnú"
+    },
+    {
+      "th": "หน่อไม้",
+      "cz": "bambus (výhonek)",
+      "sk": "bambus (výhonok)",
+      "czph": "nómaj"
+    },
+    {
+      "th": "พริกหยวก",
+      "cz": "paprika",
+      "sk": "paprika",
+      "czph": "phryk juak"
+    },
+    {
+      "th": "พริกหวาน",
+      "cz": "paprika zelená",
+      "sk": "zelená paprika",
+      "czph": "phryk ván"
+    },
+    {
+      "th": "พริกชี้ฟา",
+      "cz": "paprika, feferon",
+      "sk": "paprika, feferon",
+      "czph": "phryk čífá"
+    },
+    {
+      "th": "พริกขี้หน ู",
+      "cz": "paprika chili",
+      "sk": "paprika chili",
+      "czph": "phryk khý nú"
+    },
+    {
+      "th": "มันเทศ",
+      "cz": "batát, sladký brambor",
+      "sk": "batát, sladký zemiak",
+      "czph": "man thét"
+    },
+    {
+      "th": "มันฝรั่ง",
+      "cz": "brambor",
+      "sk": "brambor",
+      "czph": "man farang"
+    },
+    {
+      "th": "เผือกหอม",
+      "cz": "taro",
+      "sk": "taro",
+      "czph": "phúak hóm"
+    },
+    {
+      "th": "รากบัว",
+      "cz": "lotosový kořen",
+      "sk": "lotusový koreň",
+      "czph": "rák bua"
+    },
+    {
+      "th": "กุยช่าย",
+      "cz": "Allium tuberosum",
+      "sk": "Allium tuberosum",
+      "czph": "kujčáj"
+    },
+    {
+      "th": "กระเทียม",
+      "cz": "česnek",
+      "sk": "cesnak",
+      "czph": "krathyjam"
+    },
+    {
+      "th": "ถั่วงอก",
+      "cz": "sojové výhonky",
+      "sk": "sójové výhonky",
+      "czph": "thua ngók"
+    },
+    {
+      "th": "ถั่วฝักยาว",
+      "cz": "fazole dlouhá",
+      "sk": "fazole dlouhá",
+      "czph": "thua fak jáu"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันแพ้อาหารทะเลค่ะ",
+      "cz": "Jsem alergická na mořské plody.",
+      "sk": "Som alergická na morské plody.",
+      "czph": "čan phé á hán tha lé kha"
+    },
+    {
+      "th": "ขอส้มตำเผ็ดน้อยครับ",
+      "cz": "Prosím, som tam méně pálivé.",
+      "sk": "Prosím, som tam menej pikantné.",
+      "czph": "khó som tam phet nój khrap"
+    },
+    {
+      "th": "ของหวานร้านนี้อร่อยมากครับ",
+      "cz": "Dezerty v této restauraci jsou výborné.",
+      "sk": "Dezerty v tejto reštaurácii sú výborné.",
+      "czph": "khóng ván rán ný arój mák khrap"
+    }
+  ]
+}

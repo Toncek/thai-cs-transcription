@@ -1,0 +1,149 @@
+{
+  "chapter_id": 68,
+  "title_cz": "Pocity II",
+  "title_sk": "Pocity II",
+  "title_th": "ความรู้สึก II",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "ผัก",
+      "cz": "zelenina",
+      "sk": "zelenina",
+      "czph": "phak"
+    },
+    {
+      "th": "ผักกาดขาว",
+      "cz": "zelí (čínské)",
+      "sk": "kapusta (čínska)",
+      "czph": "phak kát kháu"
+    },
+    {
+      "th": "กะหลํ่าปลี",
+      "cz": "zelí",
+      "sk": "zelí",
+      "czph": "kalamplí"
+    },
+    {
+      "th": "ดอกกะหลํ่า",
+      "cz": "květák",
+      "sk": "kveták",
+      "czph": "dók kalam"
+    },
+    {
+      "th": "ผักกาดหอม",
+      "cz": "hlávkový salát",
+      "sk": "hlávkový šalát",
+      "czph": "phak kát hóm"
+    },
+    {
+      "th": "บรอคเคอลี่",
+      "cz": "brokolice",
+      "sk": "brokolica",
+      "czph": "brók khélí"
+    },
+    {
+      "th": "ผักขม",
+      "cz": "špenát",
+      "sk": "špenát",
+      "czph": "phak khom"
+    },
+    {
+      "th": "คื่นฉาย",
+      "cz": "celer",
+      "sk": "celer",
+      "czph": "khúnčáj"
+    },
+    {
+      "th": "พักชีฝรั่ง",
+      "cz": "petržel",
+      "sk": "petržel",
+      "czph": "phak čí farang"
+    },
+    {
+      "th": "ผักชี",
+      "cz": "koriandr",
+      "sk": "koriander",
+      "czph": "phak čí"
+    },
+    {
+      "th": "หัวผักกาด",
+      "cz": "ředkev",
+      "sk": "reďkovka",
+      "czph": "húa phak kát"
+    },
+    {
+      "th": "หัวผักกาดหวาน",
+      "cz": "červená řepa",
+      "sk": "červená repa",
+      "czph": "húa phak kát ván"
+    },
+    {
+      "th": "หัวผักกาดฝรั่ง",
+      "cz": "tuřín",
+      "sk": "tuřín",
+      "czph": "húa phak kát farang"
+    },
+    {
+      "th": "แครอท",
+      "cz": "mrkev, karotka",
+      "sk": "mrkva, karotka",
+      "czph": "khérót"
+    },
+    {
+      "th": "หวั หอมแดง",
+      "cz": "cibule (červená)",
+      "sk": "cibule (červená)",
+      "czph": "húa hóm déng"
+    },
+    {
+      "th": "หัวหอมใหญ่",
+      "cz": "cibule",
+      "sk": "cibuľa",
+      "czph": "húa hóm jaj"
+    },
+    {
+      "th": "ต้นหอม",
+      "cz": "cibule (mladá)",
+      "sk": "cibuľa (mladá)",
+      "czph": "ton hóm"
+    },
+    {
+      "th": "หน่อไม้ฝรั่ง",
+      "cz": "chřest",
+      "sk": "špargľa",
+      "czph": "nó maj farang"
+    },
+    {
+      "th": "แตงกวา",
+      "cz": "okurka",
+      "sk": "uhorka",
+      "czph": "téngkvá"
+    },
+    {
+      "th": "ฟักทอง",
+      "cz": "dýně, tykev",
+      "sk": "tekvica, tekvica",
+      "czph": "fak thóng"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันรู้สึกเหงาค่ะ",
+      "cz": "Cítím se osaměle.",
+      "sk": "Cítim sa osamelo.",
+      "czph": "čan rú suk gao kha"
+    },
+    {
+      "th": "เขาดีใจที่สอบผ่านครับ",
+      "cz": "Má radost, že udělal zkoušku.",
+      "sk": "Má radosť, že spravil skúšku.",
+      "czph": "khau dý džaj thí sóp phán khrap"
+    },
+    {
+      "th": "ผมตื่นเต้นมากเลยครับ",
+      "cz": "Jsem velmi nadšený.",
+      "sk": "Som veľmi nadšený.",
+      "czph": "phom tún tén mák loéj khrap"
+    }
+  ]
+}

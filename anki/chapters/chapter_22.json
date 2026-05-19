@@ -1,0 +1,149 @@
+{
+  "chapter_id": 22,
+  "title_cz": "Zvířata",
+  "title_sk": "Zvieratá",
+  "title_th": "สัตว์",
+  "level": "mírně pokročilý",
+  "words": [
+    {
+      "th": "สัตว์",
+      "cz": "zvířata",
+      "sk": "zvieratá",
+      "czph": "sat"
+    },
+    {
+      "th": "สัตว์เลื้อยคลาน",
+      "cz": "plazi",
+      "sk": "plazy",
+      "czph": "sat luaj khlán"
+    },
+    {
+      "th": "จระเข้",
+      "cz": "krokodýl",
+      "sk": "krokodýl",
+      "czph": "džarakhé"
+    },
+    {
+      "th": "เต่าบก",
+      "cz": "želva (sladkovodní)",
+      "sk": "korytnačka (sladkovodná)",
+      "czph": "tau bok"
+    },
+    {
+      "th": "เต่าทะเล",
+      "cz": "želva (mořská)",
+      "sk": "korytnačka (morská)",
+      "czph": "tau thalé"
+    },
+    {
+      "th": "กระดอง",
+      "cz": "krunýř, ulita (zoo)",
+      "sk": "krunýř, ulita (zoo)",
+      "czph": "kradóng"
+    },
+    {
+      "th": "ปลาไหล",
+      "cz": "úhoř",
+      "sk": "úhor",
+      "czph": "plálai"
+    },
+    {
+      "th": "งู",
+      "cz": "had",
+      "sk": "had",
+      "czph": "ngú"
+    },
+    {
+      "th": "งูเห่า",
+      "cz": "kobra",
+      "sk": "kobra",
+      "czph": "ngú háu"
+    },
+    {
+      "th": "กิ้งก่า",
+      "cz": "chameleon",
+      "sk": "chameleon",
+      "czph": "kyng ká"
+    },
+    {
+      "th": "ตะกวด",
+      "cz": "iguana",
+      "sk": "iguana",
+      "czph": "takuat"
+    },
+    {
+      "th": "จิ้งจก",
+      "cz": "ještěrka",
+      "sk": "jašterica",
+      "czph": "džingdžok"
+    },
+    {
+      "th": "กบ",
+      "cz": "žába",
+      "sk": "žaba",
+      "czph": "kop"
+    },
+    {
+      "th": "ลูกอ๊อด",
+      "cz": "pulec",
+      "sk": "pulec",
+      "czph": "lúk ót"
+    },
+    {
+      "th": "สัตว์เลี้ยงลกู ด้วยนม",
+      "cz": "savci",
+      "sk": "savce",
+      "czph": "sat líjang lúk duaj nom"
+    },
+    {
+      "th": "ช้าง",
+      "cz": "slon",
+      "sk": "slon",
+      "czph": "čáng"
+    },
+    {
+      "th": "งวง",
+      "cz": "chobot",
+      "sk": "chobot",
+      "czph": "nguang"
+    },
+    {
+      "th": "งา",
+      "cz": "kel (sloní)",
+      "sk": "kel (sloní)",
+      "czph": "ngá"
+    },
+    {
+      "th": "ยีราฟ",
+      "cz": "žirafa",
+      "sk": "žirafa",
+      "czph": "jíráf"
+    },
+    {
+      "th": "ม้าลาย",
+      "cz": "zebra",
+      "sk": "zebra",
+      "czph": "má láj"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "สุนัขของฉันน่ารักครับ",
+      "cz": "Můj pes je roztomilý.",
+      "sk": "Môj pes je roztomilý.",
+      "czph": "sunak khóng čan ná rak khrap"
+    },
+    {
+      "th": "แมวชอบนอนทั้งวันค่ะ",
+      "cz": "Kočky rády spí celý den.",
+      "sk": "Mačky rady spia celý deň.",
+      "czph": "maéu čóp nón thang van kha"
+    },
+    {
+      "th": "นกตัวนั้นสีแดงครับ",
+      "cz": "Ten pták je červený.",
+      "sk": "Ten vták je červený.",
+      "czph": "nok túa nan sí déng khrap"
+    }
+  ]
+}

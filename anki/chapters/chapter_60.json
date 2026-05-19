@@ -1,0 +1,149 @@
+{
+  "chapter_id": 60,
+  "title_cz": "Minulé události",
+  "title_sk": "Minulé udalosti",
+  "title_th": "เหตุการณ์ในอดีต",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "หมากล้อม",
+      "cz": "hrát go",
+      "sk": "hrať go",
+      "czph": "mák lóm"
+    },
+    {
+      "th": "หมากรุก",
+      "cz": "hrát šachy",
+      "sk": "hrať šachy",
+      "czph": "mák ruk"
+    },
+    {
+      "th": "หมากฮอส",
+      "cz": "hrát dámu",
+      "sk": "hrať dámy",
+      "czph": "mák hót"
+    },
+    {
+      "th": "ดํานํ้า",
+      "cz": "potápět se",
+      "sk": "potápať sa",
+      "czph": "dam nám"
+    },
+    {
+      "th": "กระดานโต้คลื่น",
+      "cz": "surfovat",
+      "sk": "surfovať",
+      "czph": "kradán tó khlún"
+    },
+    {
+      "th": "สะสมเหรียญ",
+      "cz": "sbírat mince",
+      "sk": "sbírat mince",
+      "czph": "sasom rýjan"
+    },
+    {
+      "th": "ดูโทรทัศน์",
+      "cz": "sledovat TV (dívat se)",
+      "sk": "sledovať TV (pozerať sa)",
+      "czph": "dú thórathat"
+    },
+    {
+      "th": "ตกปลา",
+      "cz": "rybařit",
+      "sk": "rybárčiť",
+      "czph": "tok plá"
+    },
+    {
+      "th": "ปลูกต้นไม้",
+      "cz": "zahradničit",
+      "sk": "záhradkárčiť",
+      "czph": "plúk tonmáj"
+    },
+    {
+      "th": "เลี้ยงสัตว์",
+      "cz": "chovat zvířata",
+      "sk": "chovať zvieratá",
+      "czph": "líjang sat"
+    },
+    {
+      "th": "ท่องเที่ยว",
+      "cz": "cestovat",
+      "sk": "cestovať",
+      "czph": "thóng thýjau"
+    },
+    {
+      "th": "ถ่ายรูป",
+      "cz": "fotografovat",
+      "sk": "fotografovat",
+      "czph": "tháj rúp"
+    },
+    {
+      "th": "สะสมของเก่า",
+      "cz": "sbírat starožitnosti",
+      "sk": "zbierať starožitnosti",
+      "czph": "sasom khong kau"
+    },
+    {
+      "th": "วาดรูป",
+      "cz": "kreslit",
+      "sk": "kresliť",
+      "czph": "vát rúp"
+    },
+    {
+      "th": "ขี่จักรยาน",
+      "cz": "jezdit na kole",
+      "sk": "jazdiť na bicykli",
+      "czph": "khý džakraján"
+    },
+    {
+      "th": "กอล์ฟ",
+      "cz": "golf",
+      "sk": "golf",
+      "czph": "kóp"
+    },
+    {
+      "th": "รักบี้",
+      "cz": "ragby",
+      "sk": "rugby",
+      "czph": "rakbí"
+    },
+    {
+      "th": "ปูงปอง",
+      "cz": "ping pong, stolní tenis",
+      "sk": "ping pong, stolný tenis",
+      "czph": "ping pong"
+    },
+    {
+      "th": "แข่งจักรยาน",
+      "cz": "závody na kole",
+      "sk": "závody na bicykli",
+      "czph": "khéng džakraján"
+    },
+    {
+      "th": "โบว์ลิ่ง",
+      "cz": "bowling, kuželky",
+      "sk": "bowling, kuželky",
+      "czph": "bóling"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "เมื่อวานนี้ฝนตกหนักมากค่ะ",
+      "cz": "Včera silně pršelo.",
+      "sk": "Včera silno pršalo.",
+      "czph": "múa ván ný fon tok nak mák kha"
+    },
+    {
+      "th": "ฉันเคยไปเชียงใหม่แล้วครับ",
+      "cz": "Už jsem byl v Chiang Mai.",
+      "sk": "Už som bol v Chiang Mai.",
+      "czph": "čan khéj paj čiang maj léu khrap"
+    },
+    {
+      "th": "เขาลาออกไปแล้วครับ",
+      "cz": "Už dal výpověď.",
+      "sk": "Už dal výpoveď.",
+      "czph": "khau lá aok paj léu khrap"
+    }
+  ]
+}

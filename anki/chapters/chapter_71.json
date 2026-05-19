@@ -1,0 +1,149 @@
+{
+  "chapter_id": 71,
+  "title_cz": "Městský život II",
+  "title_sk": "Mestský život II",
+  "title_th": "ชีวิตในเมือง II",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "ข้าวโพด",
+      "cz": "kukuřice",
+      "sk": "kukurica",
+      "czph": "kháu phót"
+    },
+    {
+      "th": "ถั่วแระ",
+      "cz": "sojové boby zelené",
+      "sk": "zelené sójové bôby",
+      "czph": "thua ré"
+    },
+    {
+      "th": "ถั่วลันเตา",
+      "cz": "hrách (lusky)",
+      "sk": "hrach (strukoviny)",
+      "czph": "thua lantau"
+    },
+    {
+      "th": "ถั่วขียว",
+      "cz": "fazole zelené",
+      "sk": "zelené fazule",
+      "czph": "thua khýjao"
+    },
+    {
+      "th": "ถั่ดํา",
+      "cz": "fazole černé",
+      "sk": "čierne fazule",
+      "czph": "thua dam"
+    },
+    {
+      "th": "ถั่เหลือง",
+      "cz": "sojové boby",
+      "sk": "sojové boby",
+      "czph": "thua lúang"
+    },
+    {
+      "th": "ถั่วลิสง",
+      "cz": "arašíd",
+      "sk": "arašíd",
+      "czph": "thua lisong"
+    },
+    {
+      "th": "มะม่วงหิมพานต์",
+      "cz": "kešu oříšek",
+      "sk": "kešu orech",
+      "czph": "mamuang hymaphán"
+    },
+    {
+      "th": "เกาลัด",
+      "cz": "lístkový oříšek",
+      "sk": "lístkový orech",
+      "czph": "kaulat"
+    },
+    {
+      "th": "ขิง",
+      "cz": "zázvor kořen",
+      "sk": "zázvor koreň",
+      "czph": "khyng"
+    },
+    {
+      "th": "โนริ",
+      "cz": "laver (A)",
+      "sk": "laver (A)",
+      "czph": "nóry"
+    },
+    {
+      "th": "วากาเมะ",
+      "cz": "mořské řasy",
+      "sk": "morské riasy",
+      "czph": "vákáme"
+    },
+    {
+      "th": "คอมบุ",
+      "cz": "kelp (A)",
+      "sk": "kelp (A)",
+      "czph": "khombu"
+    },
+    {
+      "th": "เห็ดมัทสึทาเคะ",
+      "cz": "houba stromová",
+      "sk": "stromová huba",
+      "czph": "het mathsútháke"
+    },
+    {
+      "th": "เห็ดสน",
+      "cz": "houba stromová",
+      "sk": "stromová huba",
+      "czph": "het son"
+    },
+    {
+      "th": "โกโบ",
+      "cz": "burdock root (A)",
+      "sk": "burdock koreň (A)",
+      "czph": "kóbó"
+    },
+    {
+      "th": "กระเจี๊ยบ",
+      "cz": "okra (A)",
+      "sk": "okra (A)",
+      "czph": "kradžíjap"
+    },
+    {
+      "th": "เบียร์สด",
+      "cz": "pivo (točené)",
+      "sk": "pivo (čapované)",
+      "czph": "bija sot"
+    },
+    {
+      "th": "บาร์เทนเดอร์",
+      "cz": "barman",
+      "sk": "barman",
+      "czph": "báthendé"
+    },
+    {
+      "th": "เคาน์เตอร์",
+      "cz": "barový pult",
+      "sk": "barový pult",
+      "czph": "kháu té"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "รถติดมากเลยค่ะ",
+      "cz": "Doprava je tu hrozná.",
+      "sk": "Doprava je tu hrozná.",
+      "czph": "rot tyt mák loéj kha"
+    },
+    {
+      "th": "ฉันจะไปจ่ายบิลที่ธนาคารครับ",
+      "cz": "Jdu do banky zaplatit účty.",
+      "sk": "Idem do banky zaplatiť účty.",
+      "czph": "čan dža paj džáj bin thí thaná khán khrap"
+    },
+    {
+      "th": "ตอนเย็นจะไปเดินห้างครับ",
+      "cz": "Večer se půjdu projít do obchodního centra.",
+      "sk": "Večer sa pôjdem prejsť do obchodného centra.",
+      "czph": "tón jen dža paj dön háng khrap"
+    }
+  ]
+}

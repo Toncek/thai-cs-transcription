@@ -1,0 +1,149 @@
+{
+  "chapter_id": 62,
+  "title_cz": "Instrukce a příkazy",
+  "title_sk": "Inštrukcie a príkazy",
+  "title_th": "คำแนะนำและคำสั่ง",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "ฟาผ่า",
+      "cz": "blesk",
+      "sk": "blesk",
+      "czph": "fá phá"
+    },
+    {
+      "th": "พาย ุ",
+      "cz": "bouře",
+      "sk": "búrka",
+      "czph": "pháju"
+    },
+    {
+      "th": "ลูกเห็บ",
+      "cz": "krupobití",
+      "sk": "krupobití",
+      "czph": "lúkhep"
+    },
+    {
+      "th": "อุณหภูนิ",
+      "cz": "teplota",
+      "sk": "teplota",
+      "czph": "unhaphúm"
+    },
+    {
+      "th": "ความกดอากาศสูง",
+      "cz": "vysoký tlak, tlaková výše",
+      "sk": "vysoký tlak",
+      "czph": "khvám kot ákát súng"
+    },
+    {
+      "th": "ความกดอากาศตํ่า",
+      "cz": "nízký tlak, tlaková níže",
+      "sk": "nízky tlak",
+      "czph": "khvám kot ákát tam"
+    },
+    {
+      "th": "ความชื้น",
+      "cz": "vlhkost",
+      "sk": "vlhkosť",
+      "czph": "khvám čún"
+    },
+    {
+      "th": "ชุด",
+      "cz": "šaty",
+      "sk": "šaty",
+      "czph": "čut"
+    },
+    {
+      "th": "ชุดแซก",
+      "cz": "šaty dámské (jednodílné)",
+      "sk": "dámske šaty (jednodielové)",
+      "czph": "čut saék"
+    },
+    {
+      "th": "ชุดราตรี",
+      "cz": "šaty dámské (večerní, dlouhé)",
+      "sk": "šaty dámské (večerní, dlouhé)",
+      "czph": "čut rátrý"
+    },
+    {
+      "th": "ชุดคลุมท้อง",
+      "cz": "šaty (těhotenské)",
+      "sk": "šaty (tehotenské)",
+      "czph": "čut khlum thóng"
+    },
+    {
+      "th": "เสื้อผู้หณิง",
+      "cz": "blůza (dámská)",
+      "sk": "blúzka (dámska)",
+      "czph": "súa phújing"
+    },
+    {
+      "th": "กระโปรง",
+      "cz": "sukně",
+      "sk": "sukňa",
+      "czph": "krapróng"
+    },
+    {
+      "th": "เสื้อเชิ้ต",
+      "cz": "košile",
+      "sk": "košeľa",
+      "czph": "súa (čoét)"
+    },
+    {
+      "th": "เสื้อเชิ้ตแขนสั้น",
+      "cz": "košile s krátkým rukávem",
+      "sk": "košeľa s krátkym rukávom",
+      "czph": "súa čoét khaén san"
+    },
+    {
+      "th": "เนคไท",
+      "cz": "kravata",
+      "sk": "kravata",
+      "czph": "nék thaj"
+    },
+    {
+      "th": "เข็มขัด",
+      "cz": "pásek, řemen (u kalhot)",
+      "sk": "pásek, remienok (pri nohaviciach)",
+      "czph": "khem khat"
+    },
+    {
+      "th": "กางเกง",
+      "cz": "kalhoty",
+      "sk": "nohavice",
+      "czph": "káng kéng"
+    },
+    {
+      "th": "กางเกงขาสั้น",
+      "cz": "kalhoty (krátké)",
+      "sk": "krátke nohavice",
+      "czph": "káng kéng khá san"
+    },
+    {
+      "th": "รองเท้า",
+      "cz": "boty",
+      "sk": "topánky",
+      "czph": "róng thau"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "กรุณาถอดรองเท้าค่ะ",
+      "cz": "Prosím, zujte si boty.",
+      "sk": "Prosím, vyzujte si topánky.",
+      "czph": "kun ná thót róng thao kha"
+    },
+    {
+      "th": "ห้ามถ่ายรูปที่นี่ครับ",
+      "cz": "Tady se nesmí fotit.",
+      "sk": "Tu sa nesmie fotiť.",
+      "czph": "hám tháj rúp thí ný khrap"
+    },
+    {
+      "th": "รอสักครู่นะครับ",
+      "cz": "Počkejte chvíli, prosím.",
+      "sk": "Počkajte chvíľu, prosím.",
+      "czph": "ró sak khún na khrap"
+    }
+  ]
+}

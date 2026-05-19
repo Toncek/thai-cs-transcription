@@ -1,0 +1,149 @@
+{
+  "chapter_id": 42,
+  "title_cz": "Hudba",
+  "title_sk": "Hudba",
+  "title_th": "ดนตรี",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "ฏ ปฏัก (ประตัก)",
+      "cz": "tó patak",
+      "sk": "tó patak",
+      "czph": "kopí, bodec"
+    },
+    {
+      "th": "ฐ ฐาน",
+      "cz": "tó thán",
+      "sk": "tó thán",
+      "czph": "podstavec, základ"
+    },
+    {
+      "th": "ฑ มณโฑ",
+      "cz": "thó monthó",
+      "sk": "thó monthó",
+      "czph": "monthó (bájná postava)"
+    },
+    {
+      "th": "ฒ ผู้เฒ่า",
+      "cz": "thó phú thau",
+      "sk": "thó phú thau",
+      "czph": "starý muž, vážená osoba"
+    },
+    {
+      "th": "ณ เณร",
+      "cz": "nó nén",
+      "sk": "nó nén",
+      "czph": "novic"
+    },
+    {
+      "th": "ด เด็ก",
+      "cz": "dó dek",
+      "sk": "dó dek",
+      "czph": "dítě"
+    },
+    {
+      "th": "ต เต่า",
+      "cz": "tó tau",
+      "sk": "tó tau",
+      "czph": "želva"
+    },
+    {
+      "th": "ถ ถุง",
+      "cz": "thó thung",
+      "sk": "thó thung",
+      "czph": "pytel"
+    },
+    {
+      "th": "ท ทหาร",
+      "cz": "thó thahán",
+      "sk": "thó thahán",
+      "czph": "voják"
+    },
+    {
+      "th": "ธ ธง",
+      "cz": "thó thong",
+      "sk": "thó thong",
+      "czph": "vlajka"
+    },
+    {
+      "th": "น หนู",
+      "cz": "nó nú",
+      "sk": "nó nú",
+      "czph": "myš"
+    },
+    {
+      "th": "บ ใบไม้",
+      "cz": "bó baj maj",
+      "sk": "bó baj maj",
+      "czph": "list"
+    },
+    {
+      "th": "ป ปลา",
+      "cz": "pó plá",
+      "sk": "pó plá",
+      "czph": "ryba"
+    },
+    {
+      "th": "ผ ผึ้ง",
+      "cz": "phó phung",
+      "sk": "phó phung",
+      "czph": "včela"
+    },
+    {
+      "th": "ฝ ฝา",
+      "cz": "fó fá",
+      "sk": "fó fá",
+      "czph": "víko"
+    },
+    {
+      "th": "พ พาน",
+      "cz": "phó phán",
+      "sk": "phó phán",
+      "czph": "miska, tác"
+    },
+    {
+      "th": "ฟ ฟัน",
+      "cz": "fó fan",
+      "sk": "fó fan",
+      "czph": "zuby"
+    },
+    {
+      "th": "ภ สําเเถา",
+      "cz": "phó samphau",
+      "sk": "phó samphau",
+      "czph": "džunka"
+    },
+    {
+      "th": "ม ม้า",
+      "cz": "mó má",
+      "sk": "mó má",
+      "czph": "kůň"
+    },
+    {
+      "th": "ย ยักษ์",
+      "cz": "jó jak",
+      "sk": "jó jak",
+      "czph": "obr"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "คุณชอบฟังเพลงแนวไหนครับ",
+      "cz": "Jaký druh hudby rád posloucháš?",
+      "sk": "Aký druh hudby rád počúvaš?",
+      "czph": "khun čóp fang phélng néu naj khrap"
+    },
+    {
+      "th": "ฉันเล่นกีตาร์ได้นิดหน่อยค่ะ",
+      "cz": "Umím trochu hrát na kytaru.",
+      "sk": "Viem trochu hrať na gitaru.",
+      "czph": "čan lén kí tá daj nyt nój kha"
+    },
+    {
+      "th": "เพลงนี้เพราะมากครับ",
+      "cz": "Tato píseň je velmi hezká.",
+      "sk": "Táto pieseň je veľmi pekná.",
+      "czph": "phélng ný phro mák khrap"
+    }
+  ]
+}

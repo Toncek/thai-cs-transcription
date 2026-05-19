@@ -1,0 +1,149 @@
+{
+  "chapter_id": 41,
+  "title_cz": "Sport",
+  "title_sk": "Šport",
+  "title_th": "กีฬา",
+  "level": "pokročilý",
+  "words": [
+    {
+      "th": "กีฬา",
+      "cz": "sport",
+      "sk": "šport",
+      "czph": "kýlá"
+    },
+    {
+      "th": "มวยไทย",
+      "cz": "box (thajský)",
+      "sk": "box (thajský)",
+      "czph": "muaj thaj"
+    },
+    {
+      "th": "ตะกร้อ",
+      "cz": "fotbal (thajský)",
+      "sk": "fotbal (thajský)",
+      "czph": "takró"
+    },
+    {
+      "th": "แข่งรือ",
+      "cz": "závody lodí",
+      "sk": "závody lodí",
+      "czph": "khéng rúa"
+    },
+    {
+      "th": "ซูโม่",
+      "cz": "sumo",
+      "sk": "sumo",
+      "czph": "súmó"
+    },
+    {
+      "th": "ยูโด",
+      "cz": "judo",
+      "sk": "judo",
+      "czph": "júdó"
+    },
+    {
+      "th": "คาราเต้",
+      "cz": "karate",
+      "sk": "karate",
+      "czph": "kháráté"
+    },
+    {
+      "th": "ไอคิโด",
+      "cz": "aikido (sport)",
+      "sk": "aikido (šport)",
+      "czph": "aikhydó"
+    },
+    {
+      "th": "เคนโด",
+      "cz": "kendo (sport)",
+      "sk": "kendo (sport)",
+      "czph": "khendó"
+    },
+    {
+      "th": "แข่งม้า",
+      "cz": "závody na koních",
+      "sk": "závody na koňoch",
+      "czph": "khéng má"
+    },
+    {
+      "th": "วอลเลย์บอล",
+      "cz": "volejbal",
+      "sk": "volejbal",
+      "czph": "vonlé bón"
+    },
+    {
+      "th": "บาสเกตบอล",
+      "cz": "basketbal",
+      "sk": "basketbal",
+      "czph": "báskét bón"
+    },
+    {
+      "th": "เบสบอล",
+      "cz": "basebal",
+      "sk": "basebal",
+      "czph": "bés bón"
+    },
+    {
+      "th": "แฮนด์บอล",
+      "cz": "házená",
+      "sk": "házená",
+      "czph": "hén bón"
+    },
+    {
+      "th": "แบดมินตัน",
+      "cz": "badminton",
+      "sk": "badminton",
+      "czph": "bétmintan"
+    },
+    {
+      "th": "เทนนิส",
+      "cz": "tenis",
+      "sk": "tenis",
+      "czph": "thénýs"
+    },
+    {
+      "th": "ฮอกกี้",
+      "cz": "hokej",
+      "sk": "hokej",
+      "czph": "hóký"
+    },
+    {
+      "th": "ฟุตบอล",
+      "cz": "fotbal (evropský)",
+      "sk": "futbal (európsky)",
+      "czph": "futbón"
+    },
+    {
+      "th": "อเมริกันฟุตบอล",
+      "cz": "fotbal (americký)",
+      "sk": "futbal (americký)",
+      "czph": "amerykan futbón"
+    },
+    {
+      "th": "ว่ยมํ้า",
+      "cz": "plavání, plavat",
+      "sk": "plávanie, plávať",
+      "czph": "váj nám"
+    }
+  ],
+  "sentences": [
+    {
+      "th": "ฉันชอบว่ายน้ำค่ะ",
+      "cz": "Ráda plavu.",
+      "sk": "Rada plávam.",
+      "czph": "čan čóp váj nam kha"
+    },
+    {
+      "th": "เราไปตีแบดมินตันกันเถอะครับ",
+      "cz": "Pojďme hrát badminton.",
+      "sk": "Poďme hrať bedminton.",
+      "czph": "rao paj tý bét min tan kan théóa khrap"
+    },
+    {
+      "th": "เขาเป็นนักฟุตบอลครับ",
+      "cz": "Je fotbalista.",
+      "sk": "Je futbalista.",
+      "czph": "khau pen nak fut bón khrap"
+    }
+  ]
+}

@@ -1,149 +1,181 @@
 {
   "chapter_id": 47,
-  "title_cz": "Životní prostředí",
-  "title_sk": "Životné prostredie",
-  "title_th": "สิ่งแวดล้อม",
+  "title_cz": "Divadlo, kino",
+  "title_sk": "Divadlo, kino",
+  "title_th": "Divadlo, kino",
   "level": "pokročilý",
   "words": [
     {
-      "th": "จักรราศี",
-      "cz": "znamení zvěrokruhu",
-      "sk": "znamenie zverokruhu",
-      "czph": "džaka rásí"
+      "cz": "divadlo",
+      "sk": "divadlo",
+      "th": "โรงละคร",
+      "czph": "róng lakhón",
+      "skph": "róng lakhón"
     },
     {
-      "th": "ราศีเมษ",
-      "cz": "znamení berana",
-      "sk": "znamenie barana",
-      "czph": "rásí mét"
+      "cz": "vstupenka",
+      "sk": "vstupenka",
+      "th": "ตั๋ว",
+      "czph": "tua",
+      "skph": "tua"
     },
     {
-      "th": "ราศีพฦษภ",
-      "cz": "znamení býka",
-      "sk": "znamenie býka",
-      "czph": "rásí phrút sop"
+      "cz": "jeviště",
+      "sk": "javisko",
+      "th": "เวที",
+      "czph": "véthý",
+      "skph": "véthý"
     },
     {
-      "th": "ราศีเมถุน",
-      "cz": "znamení blíženců",
-      "sk": "znamenie blížencov",
-      "czph": "rásí méthun"
+      "cz": "opona",
+      "sk": "opona",
+      "th": "ม่าน",
+      "czph": "mán",
+      "skph": "mán"
     },
     {
-      "th": "ราศีกรกฎ",
-      "cz": "znamení raka",
-      "sk": "znamení raka",
-      "czph": "rásí kórakot"
+      "cz": "publikum",
+      "sk": "publikum",
+      "th": "ผู้ชม",
+      "czph": "phú čom",
+      "skph": "phúčom"
     },
     {
-      "th": "ราศีสิงห์",
-      "cz": "znamení lva",
-      "sk": "znamenie leva",
-      "czph": "rásí sing"
+      "cz": "světlo",
+      "sk": "svetlo",
+      "th": "แสงสว่าง",
+      "czph": "séngsaváng",
+      "skph": "séngsaváng"
     },
     {
-      "th": "ราศีกันย์",
-      "cz": "znamení panny",
-      "sk": "znamenie panny",
-      "czph": "rásí kan"
+      "cz": "světlo (svítilna)",
+      "sk": "svetlo (baterka)",
+      "th": "ไฟ",
+      "czph": "faj",
+      "skph": "faj"
     },
     {
-      "th": "ราศีตุลย์",
-      "cz": "znamení vah",
-      "sk": "znamenie váh",
-      "czph": "rásí tun"
+      "cz": "křeslo",
+      "sk": "křeslo",
+      "th": "ที่นั่งชม",
+      "czph": "thý nang čom",
+      "skph": "thý nang čom"
     },
     {
-      "th": "ราศีพิจิก",
-      "cz": "znamení štíra",
-      "sk": "znamenie škreca",
-      "czph": "rásí phydžik"
+      "cz": "herec",
+      "sk": "herec",
+      "th": "นักแสดง",
+      "czph": "nak sadéng",
+      "skph": "nak sadéng"
     },
     {
-      "th": "ราศีธนู",
-      "cz": "znamení střelce",
-      "sk": "znamenie strelca",
-      "czph": "rásí thanú"
+      "cz": "herečka (hvězda)",
+      "sk": "herečka (hviezda)",
+      "th": "ดารา",
+      "czph": "dárá",
+      "skph": "dárá"
     },
     {
-      "th": "ราศีนังกร",
-      "cz": "znamení kozoroha",
-      "sk": "znamenie kozoroha",
-      "czph": "rásí nang kon"
+      "cz": "kino",
+      "sk": "kino",
+      "th": "โรงหนัง",
+      "czph": "róng nang",
+      "skph": "róng nang"
     },
     {
-      "th": "ราศีกุนภ์",
-      "cz": "znamení vodnáře",
-      "sk": "znamenie vodnára",
-      "czph": "rásí kum"
+      "cz": "kino",
+      "sk": "kino",
+      "th": "โรงภาพยนตร ์",
+      "czph": "róng pháp phajon",
+      "skph": "róng pháp phajon"
     },
     {
-      "th": "ราศีมีน",
-      "cz": "znamení ryb",
-      "sk": "znamenie rýb",
-      "czph": "rásí mín"
+      "cz": "pokladna",
+      "sk": "pokladna",
+      "th": "ที่ขายตั๋ว",
+      "czph": "thý kháj tua",
+      "skph": "thý kháj tua"
     },
     {
-      "th": "ครอบครัว",
-      "cz": "rodina",
-      "sk": "rodina",
-      "czph": "khrób khrúa"
+      "cz": "filmové plátno",
+      "sk": "filmové plátno",
+      "th": "จอหนัง",
+      "czph": "džó nang",
+      "skph": "džó nang"
     },
     {
-      "th": "ปู็",
-      "cz": "dědeček (z otcovy strany)",
-      "sk": "dedko (z otcovej strany)",
-      "czph": "pú"
+      "cz": "režisér",
+      "sk": "režisér",
+      "th": "ผู้กํากับ",
+      "czph": "phú kampak",
+      "skph": "phú kampak"
     },
     {
-      "th": "ย่า",
-      "cz": "babička (z otcovy strany)",
-      "sk": "babička (z otcovy strany)",
-      "czph": "já"
+      "cz": "filmový projektor",
+      "sk": "filmový projektor",
+      "th": "เครืองฉายหนัง",
+      "czph": "khrúang čáj nang",
+      "skph": "khrúang čáj nang"
     },
     {
-      "th": "ตา",
-      "cz": "dědeček (z matčiny strany)",
-      "sk": "dedko (z matkiny strany)",
-      "czph": "tá"
+      "cz": "projekční místnost",
+      "sk": "projekčná miestnosť",
+      "th": "ห้องฉายหนัง",
+      "czph": "hóng čáj nang",
+      "skph": "hóng čáj nang"
     },
     {
-      "th": "ยาย",
-      "cz": "babička (z matčiny strany)",
-      "sk": "babička (z matkiny strany)",
-      "czph": "jáj"
+      "cz": "film (představení)",
+      "sk": "film (predstavenie)",
+      "th": "หนัง",
+      "czph": "nang",
+      "skph": "nang"
     },
     {
-      "th": "ลุง",
-      "cz": "strýc (starší bratr rodičů)",
-      "sk": "strýko (starší brat rodičov)",
-      "czph": "lung"
+      "cz": "film (představení)",
+      "sk": "film (predstavenie)",
+      "th": "ภาพยนตร์",
+      "czph": "pháp phajon",
+      "skph": "pháp phajon"
     },
     {
-      "th": "ปา",
-      "cz": "teta (starší sestra rodičů)",
-      "sk": "teta (staršia sestra rodičov)",
-      "czph": "pá"
+      "cz": "uvaděč",
+      "sk": "uvádzač",
+      "th": "พนักงานเดินตั๋ว",
+      "czph": "phanak ngán dén tua",
+      "skph": "phanak ngán dén tua"
     }
   ],
   "sentences": [
     {
-      "th": "เราต้องช่วยกันรักษาโลกครับ",
-      "cz": "Musíme chránit naši planetu.",
-      "sk": "Musíme chrániť našu planétu.",
-      "czph": "rao tóng čuaj kan rak sá lók khrap"
+      "th": "เราจะไปดูหนังเรื่องอะไรดีครับ",
+      "cz": "Na jaký film se půjdeme podívat?",
+      "sk": "Na aký film sa pôjdeme pozrieť?",
+      "czph": "rao dža paj dú nang rúang a raj dý khrap"
     },
     {
-      "th": "อากาศบริสุทธิ์ดีจังเลยค่ะ",
-      "cz": "Čerstvý vzduch je tak příjemný.",
-      "sk": "Čerstvý vzduch je tak príjemný.",
-      "czph": "á kát bori suttha dý džang loéj kha"
+      "th": "ตั๋วหนังราคาเท่าไหร่คะ",
+      "cz": "Kolik stojí lístek do kina?",
+      "sk": "Koľko stojí lístok do kina?",
+      "czph": "tua nang rá khá thao raj kha"
     },
     {
-      "th": "อย่าทิ้งขยะที่นี่ครับ",
-      "cz": "Zákaz odhazování odpadků.",
-      "sk": "Zákaz odhadzovania odpadkov.",
-      "czph": "já thing khoja thí ný khrap"
+      "th": "โรงละครอยู่ที่ไหนครับ",
+      "cz": "Kde se nachází divadlo?",
+      "sk": "Kde sa nachádza divadlo?",
+      "czph": "róng lakhón jú thí naj khrap"
+    },
+    {
+      "th": "การแสดงสนุกมากเลยค่ะ",
+      "cz": "Představení bylo velmi zábavné.",
+      "sk": "Predstavenie bolo veľmi zábavné.",
+      "czph": "kán sédng sanuk mák loéj kha"
+    },
+    {
+      "th": "ฉันชอบกินป๊อปคอร์นเวลาดูหนัง",
+      "cz": "Ráda jím popcorn při sledování filmu.",
+      "sk": "Rada jem pukance pri sledovaní filmu.",
+      "czph": "čan čóp kin póp khóna velá dú nang"
     }
   ]
 }

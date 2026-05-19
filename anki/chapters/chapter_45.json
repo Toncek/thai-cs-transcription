@@ -1,149 +1,181 @@
 {
   "chapter_id": 45,
-  "title_cz": "Roční období a kalendář",
-  "title_sk": "Ročné obdobia a kalendár",
-  "title_th": "ฤดูกาลและปฏิทิน",
+  "title_cz": "Restaurace II",
+  "title_sk": "Restaurace II",
+  "title_th": "Restaurace II",
   "level": "pokročilý",
   "words": [
     {
-      "th": "วันจันทร์",
-      "cz": "pondělí",
-      "sk": "pondelok",
-      "czph": "van džan"
+      "cz": "noční klub",
+      "sk": "nočný klub",
+      "th": "ไนท์คลับ",
+      "czph": "naj khlab",
+      "skph": "naj khlab"
     },
     {
-      "th": "วันอังคาร",
-      "cz": "úterý",
-      "sk": "utorok",
-      "czph": "van anghán"
+      "cz": "víčko, uzávěr",
+      "sk": "víčko, uzávěr",
+      "th": "ฝา",
+      "czph": "fá",
+      "skph": "fá"
     },
     {
-      "th": "วันพุธ",
-      "cz": "středa",
-      "sk": "streda",
-      "czph": "van phut"
+      "cz": "pivo (točené)",
+      "sk": "pivo (čapované)",
+      "th": "เบียร์สด",
+      "czph": "bija sot",
+      "skph": "bija sot"
     },
     {
-      "th": "วันพฦหัสบดี",
-      "cz": "čtvrtek",
-      "sk": "čtvrtek",
-      "czph": "van pharuhat sabodý"
+      "cz": "barman",
+      "sk": "barman",
+      "th": "บาร์เทนเดอร์",
+      "czph": "báthendé",
+      "skph": "báthendé"
     },
     {
-      "th": "วันศุกร์",
-      "cz": "pátek",
-      "sk": "piatok",
-      "czph": "van suk"
+      "cz": "barový pult",
+      "sk": "barový pult",
+      "th": "เคาน์เตอร์",
+      "czph": "kháu té",
+      "skph": "kháu té"
     },
     {
-      "th": "วันสาร์",
-      "cz": "sobota",
-      "sk": "sobota",
-      "czph": "van sao"
+      "cz": "stolička (barová)",
+      "sk": "stolička (barová)",
+      "th": "เก้าอี้หน้าเคาน์เตอร์",
+      "czph": "kau í ná kháu té",
+      "skph": "kau í ná kháu té"
     },
     {
-      "th": "ราศี",
-      "cz": "zvěrokruh",
-      "sk": "zverokruh",
-      "czph": "rásí"
+      "cz": "soft drink",
+      "sk": "nealkoholický nápoj",
+      "th": "นํ้าอัดลม",
+      "czph": "nám atlom",
+      "skph": "nám atlom"
     },
     {
-      "th": "12 นักษตร",
-      "cz": "jména v 12-ti letém cyklu",
-      "sk": "mená v 12-ročnom cykle",
-      "czph": "sip sóng naksat"
+      "cz": "džus (ovocný)",
+      "sk": "džus (ovocný)",
+      "th": "นํ้าผลไม้",
+      "czph": "nám phonlamáj",
+      "skph": "nám phonlamáj"
     },
     {
-      "th": "ปฺชวด",
-      "cz": "rok krysy",
-      "sk": "rok potkana",
-      "czph": "pí čuat"
+      "cz": "soda",
+      "sk": "sóda",
+      "th": "นํ้าโซดา",
+      "czph": "nam sódá",
+      "skph": "nam sódá"
     },
     {
-      "th": "ปฺฉลู",
-      "cz": "rok krávy",
-      "sk": "rok kravy",
-      "czph": "pí čalú"
+      "cz": "lihovina, likér",
+      "sk": "liehovina, likér",
+      "th": "เหล้าฝรั่ง",
+      "czph": "lao farang",
+      "skph": "lao farang"
     },
     {
-      "th": "ปฺฃาล",
-      "cz": "rok tygra",
-      "sk": "rok tigra",
-      "czph": "pí khán"
+      "cz": "brčko (na pití)",
+      "sk": "slamka (na pitie)",
+      "th": "หลอด",
+      "czph": "lót",
+      "skph": "lót"
     },
     {
-      "th": "ปฺเถาะ",
-      "cz": "rok králíka",
-      "sk": "rok králika",
-      "czph": "pí tho"
+      "cz": "led",
+      "sk": "ľad",
+      "th": "นํ้าแข็ง",
+      "czph": "nám kheng",
+      "skph": "nám kheng"
     },
     {
-      "th": "ปฺมะโรง",
-      "cz": "rok draka",
-      "sk": "rok draka",
-      "czph": "pí maróng"
+      "cz": "biftek",
+      "sk": "biftek",
+      "th": "สเต็คเนึ้อ",
+      "czph": "saték núa",
+      "skph": "saték núa"
     },
     {
-      "th": "ปฺมะเส็ง",
-      "cz": "rok hada",
-      "sk": "rok hada",
-      "czph": "pí maseng"
+      "cz": "hamburger",
+      "sk": "hamburger",
+      "th": "แฮมเบอร์เกอร์",
+      "czph": "hémbéké",
+      "skph": "hémbéké"
     },
     {
-      "th": "ปฺมะมีย",
-      "cz": "rok koně",
-      "sk": "rok koňa",
-      "czph": "pí mamíja"
+      "cz": "špagety",
+      "sk": "špagety",
+      "th": "สปาเกตตี้",
+      "czph": "sapáket tý",
+      "skph": "sapáket tý"
     },
     {
-      "th": "ปฺมะแม",
-      "cz": "rok kozy",
-      "sk": "rok kozy",
-      "czph": "pí mamaé"
+      "cz": "biftek dušený",
+      "sk": "biftek dusený",
+      "th": "สตูเนึ้อ",
+      "czph": "satú núa",
+      "skph": "satú núa"
     },
     {
-      "th": "ปฺวอก",
-      "cz": "rok opice",
-      "sk": "rok opice",
-      "czph": "pí vók"
+      "cz": "omeleta",
+      "sk": "omeleta",
+      "th": "ไข่เจียว",
+      "czph": "khaj džijao",
+      "skph": "khaj džijao"
     },
     {
-      "th": "ปฺระกา",
-      "cz": "rok kohouta",
-      "sk": "rok kohúta",
-      "czph": "pí raká"
+      "cz": "salát",
+      "sk": "šalát",
+      "th": "สลัด",
+      "czph": "salat",
+      "skph": "salat"
     },
     {
-      "th": "ปฺจอ",
-      "cz": "rok psa",
-      "sk": "rok psa",
-      "czph": "pí džó"
+      "cz": "rýže s duš.mas. na kari (Jap)",
+      "sk": "ryža s duš. mäsom na kari (Jap)",
+      "th": "ข้าวแกงกะหรี่",
+      "czph": "kháo kéng karý",
+      "skph": "kháo kéng karý"
     },
     {
-      "th": "ปฺกุน",
-      "cz": "rok prasete",
-      "sk": "rok prasete",
-      "czph": "pí kun"
+      "cz": "smažené ústřice",
+      "sk": "smažené ústřice",
+      "th": "หอยนางรนชุบแปงทอด",
+      "czph": "hój náng rom čup péng thót",
+      "skph": "hój náng rom čup péng thót"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันเกิดเดือนมกราคมค่ะ",
-      "cz": "Narodila jsem se v lednu.",
-      "sk": "Narodila som sa v januári.",
-      "czph": "čan köt dúan mok rá khom kha"
+      "th": "จองโต๊ะสำหรับสองที่ครับ",
+      "cz": "Mám rezervaci pro dva.",
+      "sk": "Mám rezerváciu pre dvoch.",
+      "czph": "džóng to sam rap sóng thí khrap"
     },
     {
-      "th": "วันนี้เป็นวันจันทร์ครับ",
-      "cz": "Dnes je pondělí.",
-      "sk": "Dnes je pondelok.",
-      "czph": "van ný pen van džantha khrap"
+      "th": "มีโต๊ะว่างไหมคะ",
+      "cz": "Máte volný stůl?",
+      "sk": "Máte voľný stôl?",
+      "czph": "mí to váng maj kha"
     },
     {
-      "th": "ฤดูหนาวอากาศเย็นสบายครับ",
-      "cz": "V zimě je příjemně chladno.",
-      "sk": "V zime je príjemne chladno.",
-      "czph": "ridú náu á kát jen sabáj khrap"
+      "th": "ห้องน้ำอยู่ทางไหนครับ",
+      "cz": "Kde je toaleta?",
+      "sk": "Kde je toaleta?",
+      "czph": "hóng nam jú tháng naj khrap"
+    },
+    {
+      "th": "ขอส้อมและมีดเพิ่มได้ไหมคะ",
+      "cz": "Mohu dostat další nůž a vidličku?",
+      "sk": "Môžem dostať ďalší nôž a vidličku?",
+      "czph": "khó sóm le mít phöm daj maj kha"
+    },
+    {
+      "th": "อาหารอร่อยมาก ขอบคุณครับ",
+      "cz": "Jídlo bylo výborné, děkuji.",
+      "sk": "Jedlo bolo výborné, ďakujem.",
+      "czph": "á hán arój mák khóp khun khrap"
     }
   ]
 }

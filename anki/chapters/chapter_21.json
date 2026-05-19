@@ -1,149 +1,181 @@
 {
   "chapter_id": 21,
-  "title_cz": "Oblečení",
-  "title_sk": "Oblečenie",
-  "title_th": "เสื้อผ้า",
+  "title_cz": "Slova s aj",
+  "title_sk": "Slova s aj",
+  "title_th": "Slova s aj",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "ผลต่าง",
-      "cz": "rozdíl (mat.)",
-      "sk": "rozdiel (mat.)",
-      "czph": "phon lob"
+      "cz": "abeceda",
+      "sk": "abeceda",
+      "th": "อักขระ",
+      "czph": "ak kcha rá",
+      "skph": "ak kcha rá"
     },
     {
-      "th": "สรรพนาม",
-      "cz": "zájména",
-      "sk": "zámená",
-      "czph": "sap phanám"
+      "cz": "slova s „aj“",
+      "sk": "slová s „aj“",
+      "th": "ใ",
+      "czph": "aj máj múan",
+      "skph": "aj máj múan"
     },
     {
-      "th": "ผม",
-      "cz": "já, (muž)",
-      "sk": "ja, (muž)",
-      "czph": "phom"
+      "cz": "blízko",
+      "sk": "blízko",
+      "th": "ใกล้",
+      "czph": "klaj (vyslov klesající tón)",
+      "skph": "klaj"
     },
     {
-      "th": "ฉัน",
-      "cz": "já, (žena)",
-      "sk": "ja, (žena)",
-      "czph": "čan"
+      "cz": "kdo, někdo",
+      "sk": "kto, niekto",
+      "th": "ใคร",
+      "czph": "khraj",
+      "skph": "khraj"
     },
     {
-      "th": "ดิฉัน",
-      "cz": "já, (žena)",
-      "sk": "ja, (žena)",
-      "czph": "dy čan"
+      "cz": "chtít, raději",
+      "sk": "chtít, raději",
+      "th": "ใคร่",
+      "czph": "khraj",
+      "skph": "khraj"
     },
     {
-      "th": "คุณ",
-      "cz": "ty (tykání i vykání)",
-      "sk": "ty (tykanie i vykání)",
-      "czph": "khun"
+      "cz": "srdce, povaha, stav mysli",
+      "sk": "srdce, povaha, stav mysle",
+      "th": "ใจ",
+      "czph": "džaj",
+      "skph": "džaj"
     },
     {
-      "th": "เธอ",
-      "cz": "ty,(intimně)",
-      "sk": "ty,(intímne)",
-      "czph": "thé"
+      "cz": "ano",
+      "sk": "áno",
+      "th": "ใช่",
+      "czph": "čaj",
+      "skph": "čaj"
     },
     {
-      "th": "ท่าน",
-      "cz": "vykání, s respektem",
-      "sk": "vykání, s úctou",
-      "czph": "thán"
+      "cz": "(po) užívat",
+      "sk": "(po) užívať",
+      "th": "ใช้",
+      "czph": "čaj",
+      "skph": "čaj"
     },
     {
-      "th": "เขา",
-      "cz": "on, ona",
-      "sk": "on, ona",
-      "czph": "khau"
+      "cz": "ten, kdo, který",
+      "sk": "ten, kto, ktorý",
+      "th": "ใด",
+      "czph": "daj",
+      "skph": "daj"
     },
     {
-      "th": "เขาผู้ชาย",
-      "cz": "on",
-      "sk": "on",
-      "czph": "khao phú čáj"
+      "cz": "jih",
+      "sk": "juh",
+      "th": "ใต้",
+      "czph": "táj",
+      "skph": "taj"
     },
     {
-      "th": "เขาผู้หญิง",
-      "cz": "ona",
-      "sk": "ona",
-      "czph": "khao phú jing"
+      "cz": "v, kde, kam",
+      "sk": "v, kde, kam",
+      "th": "ใน",
+      "czph": "naj",
+      "skph": "naj"
     },
     {
-      "th": "มัน",
-      "cz": "ono, to",
-      "sk": "ono, to",
-      "czph": "man"
+      "cz": "list",
+      "sk": "list",
+      "th": "ใบ",
+      "czph": "baj",
+      "skph": "baj"
     },
     {
-      "th": "เรา",
-      "cz": "my",
-      "sk": "my",
-      "czph": "rao"
+      "cz": "němý",
+      "sk": "neúplný",
+      "th": "ใบ้",
+      "czph": "baj",
+      "skph": "baj"
     },
     {
-      "th": "ผวกเรา",
-      "cz": "my (více osob)",
-      "sk": "my (viac osôb)",
-      "czph": "phúak rao"
+      "cz": "uvažovat",
+      "sk": "uvažovať",
+      "th": "ใฝ็",
+      "czph": "faj",
+      "skph": "faj"
     },
     {
-      "th": "ผวกคุณ",
-      "cz": "vy (více osob)",
-      "sk": "vy (viac osôb)",
-      "czph": "phúak khun"
+      "cz": "vlákno",
+      "sk": "vlákno",
+      "th": "ใย",
+      "czph": "jaj",
+      "skph": "jaj"
     },
     {
-      "th": "ผวกเขา",
-      "cz": "oni",
-      "sk": "oni",
-      "czph": "phúak khao"
+      "cz": "přivdaná žena",
+      "sk": "príbraná žena",
+      "th": "สะใภ้",
+      "czph": "sa phaj",
+      "skph": "sa phaj"
     },
     {
-      "th": "กริยา",
-      "cz": "slovesa",
-      "sk": "slovesa",
-      "czph": "kryjá"
+      "cz": "čirý",
+      "sk": "čirý",
+      "th": "ใส",
+      "czph": "saj",
+      "skph": "saj"
     },
     {
-      "th": "เป่น",
-      "cz": "být (něčím, někým)",
-      "sk": "byť (niečím, niekým)",
-      "czph": "pen"
+      "cz": "dát do, vložit",
+      "sk": "dať do, vložiť",
+      "th": "ใส่",
+      "czph": "saj",
+      "skph": "saj"
     },
     {
-      "th": "อยู่",
-      "cz": "být (někde)",
-      "sk": "být (někde)",
-      "czph": "jú"
+      "cz": "dát, pro, nechat",
+      "sk": "dať, pre, nechať",
+      "th": "ให้",
+      "czph": "haj",
+      "skph": "haj"
     },
     {
-      "th": "มี",
-      "cz": "mít, vlastnit",
-      "sk": "mať, vlastniť",
-      "czph": "mí"
+      "cz": "velký",
+      "sk": "veľký",
+      "th": "ใหญ่",
+      "czph": "jaj",
+      "skph": "jaj"
     }
   ],
   "sentences": [
     {
-      "th": "เสื้อตัวนี้สวยมากค่ะ",
-      "cz": "Toto tričko je velmi pěkné.",
-      "sk": "Toto tričko je veľmi pekné.",
-      "czph": "súa túa ný suaj mák kha"
+      "th": "คำนี้แปลว่าอะไรครับ",
+      "cz": "Co znamená toto slovo?",
+      "sk": "Čo znamená toto slovo?",
+      "czph": "kham ný pén vá a raj khrap"
     },
     {
-      "th": "คุณใส่ไซส์อะไรครับ",
-      "cz": "Jakou velikost nosíte?",
-      "sk": "Akú veľkosť nosíte?",
-      "czph": "khun saj saj a raj khrap"
+      "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
+      "cz": "Učím se thajsky.",
+      "sk": "Učím sa po thajsky.",
+      "czph": "čan kam lang rýjan phá sá thaj kha"
     },
     {
-      "th": "ฉันอยากซื้อรองเท้าใหม่ค่ะ",
-      "cz": "Chci si koupit nové boty.",
-      "sk": "Chcem si kúpiť nové topánky.",
-      "czph": "čan ják sú róng thao maj kha"
+      "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
+      "cz": "Thajská výslovnost je trochu těžká.",
+      "sk": "Thajská výslovnosť je trochu ťažká.",
+      "czph": "phá sá thaj aok siang ják nyt nój"
+    },
+    {
+      "th": "ฉันเข้าใจแล้วครับ",
+      "cz": "Už rozumím.",
+      "sk": "Už rozumiem.",
+      "czph": "čan khao džaj léu khrap"
+    },
+    {
+      "th": "ขอบคุณที่สอนฉันค่ะ",
+      "cz": "Děkuji, že mě učíte.",
+      "sk": "Ďakujem, že ma učíte.",
+      "czph": "khóp khun thí són čan kha"
     }
   ]
 }

@@ -1,149 +1,181 @@
 {
   "chapter_id": 75,
-  "title_cz": "Telefon a zprávy",
-  "title_sk": "Telefón a správy",
-  "title_th": "โทรศัพท์และข้อความ",
+  "title_cz": "Zeměpis",
+  "title_sk": "Zeměpis",
+  "title_th": "Zeměpis",
   "level": "pokročilý",
   "words": [
     {
-      "th": "กู้ง",
-      "cz": "kreveta",
-      "sk": "kreveta",
-      "czph": "kung"
+      "cz": "zeměpis",
+      "sk": "geografia",
+      "th": "ภูมิศาสตร์",
+      "czph": "phúmisásat",
+      "skph": "phúmisásat"
     },
     {
-      "th": "ปู",
-      "cz": "krab",
-      "sk": "krab",
-      "czph": "pú"
+      "cz": "mapa",
+      "sk": "mapa",
+      "th": "แผนที่",
+      "czph": "phén thý",
+      "skph": "phén thý"
     },
     {
-      "th": "ไข่",
-      "cz": "vejce",
-      "sk": "vajcia",
-      "czph": "khaj"
+      "cz": "atlas",
+      "sk": "atlas",
+      "th": "สมุดแผนที่",
+      "czph": "samut phén thý",
+      "skph": "samut phén thý"
     },
     {
-      "th": "อาหารกรแปอง",
-      "cz": "konzerva",
-      "sk": "konzerva",
-      "czph": "áhán krapong"
+      "cz": "globus",
+      "sk": "guľa",
+      "th": "ลูกกลม",
+      "czph": "lúk klom",
+      "skph": "lúk klom"
     },
     {
-      "th": "เครึ่องปรุงรส",
-      "cz": "koření",
-      "sk": "koření",
-      "czph": "khrúang prung rot"
+      "cz": "stát, země",
+      "sk": "štát, krajina",
+      "th": "ประเทศ",
+      "czph": "prathét",
+      "skph": "prathét"
     },
     {
-      "th": "นํ้าสลัด",
-      "cz": "dresing",
-      "sk": "dresing",
-      "czph": "nám salat"
+      "cz": "město",
+      "sk": "mesto",
+      "th": "เมือง",
+      "czph": "múang",
+      "skph": "múang"
     },
     {
-      "th": "นํ้าปลา",
-      "cz": "rybí omáčka",
-      "sk": "rybia omáčka",
-      "czph": "nám plá"
+      "cz": "město, hlavní",
+      "sk": "mesto, hlavné",
+      "th": "เมืองหลวง",
+      "czph": "múang lúang",
+      "skph": "múang lúang"
     },
     {
-      "th": "ซีอิ๊ว",
-      "cz": "sojová omáčka",
-      "sk": "sójová omáčka",
-      "czph": "sí íju"
+      "cz": "město, metropole",
+      "sk": "město, metropole",
+      "th": "กรุง",
+      "czph": "krung",
+      "skph": "krung"
     },
     {
-      "th": "นํ้าตาล",
-      "cz": "cukr",
-      "sk": "cukor",
-      "czph": "nám tán"
+      "cz": "město (samosprávní)",
+      "sk": "mesto (samosprávne)",
+      "th": "นคร",
+      "czph": "nakhon",
+      "skph": "nakhon"
     },
     {
-      "th": "เกลือ",
-      "cz": "sůl",
-      "sk": "sůl",
-      "czph": "klúa"
+      "cz": "město (velké)",
+      "sk": "mesto (veľké)",
+      "th": "บุรี",
+      "czph": "burý",
+      "skph": "burý"
     },
     {
-      "th": "พริกไทย",
-      "cz": "pepř",
-      "sk": "čierne korenie",
-      "czph": "phryk thaj"
+      "cz": "vesnice",
+      "sk": "dedina",
+      "th": "หมู่บ้าน",
+      "czph": "mú bán",
+      "skph": "mú bán"
     },
     {
-      "th": "ซอสมะเขือเทศ",
-      "cz": "kečup",
-      "sk": "kečup",
-      "czph": "sót makchuathét"
+      "cz": "kraj, provincie",
+      "sk": "kraj, provincia",
+      "th": "จังหวัด",
+      "czph": "džang vat",
+      "skph": "džang vat"
     },
     {
-      "th": "ซอส",
-      "cz": "omáčka",
-      "sk": "omáčka",
-      "czph": "sót"
+      "cz": "okres",
+      "sk": "okres",
+      "th": "อําเภอ",
+      "czph": "amphé",
+      "skph": "amphé"
     },
     {
-      "th": "มายองเนส",
-      "cz": "majonéza",
-      "sk": "majonéza",
-      "czph": "májóngnét"
+      "cz": "hranice",
+      "sk": "hranice",
+      "th": "เขตแดน",
+      "czph": "khét dén",
+      "skph": "khét dén"
     },
     {
-      "th": "น ๋ามัน",
-      "cz": "olej",
-      "sk": "olej",
-      "czph": "nám man"
+      "cz": "cesta, komunikace",
+      "sk": "cesta, komunikácia",
+      "th": "ถนน",
+      "czph": "thanon",
+      "skph": "thanon"
     },
     {
-      "th": "ใบเสร็จรับเงิน",
-      "cz": "účet, stvrzenka",
-      "sk": "účet, stvrzenka",
-      "czph": "baj set rap ngen"
+      "cz": "cesta",
+      "sk": "cesta",
+      "th": "ทาง",
+      "czph": "tháng",
+      "skph": "tháng"
     },
     {
-      "th": "บิล",
-      "cz": "účet, stvrzenka",
-      "sk": "účet, stvrzenka",
-      "czph": "bin"
+      "cz": "dálnice",
+      "sk": "diaľnica",
+      "th": "ทางด่วน",
+      "czph": "tháng duan",
+      "skph": "tháng dúan"
     },
     {
-      "th": "ลดราคา",
-      "cz": "sleva",
-      "sk": "zľava",
-      "czph": "lot rákhá"
+      "cz": "dálnice, výpadovka",
+      "sk": "diaľnica, výjazd",
+      "th": "ทางหลวง",
+      "czph": "tháng lúang",
+      "skph": "tháng lúang"
     },
     {
-      "th": "สินค้าราคาพเิ ศษ",
-      "cz": "speciální nabídka",
-      "sk": "špeciálna ponuka",
-      "czph": "sinkhá rákhá physét"
+      "cz": "železnice",
+      "sk": "železnice",
+      "th": "ทางรถไฟ",
+      "czph": "tháng rot faj",
+      "skph": "tháng rot faj"
     },
     {
-      "th": "โรงละคร",
-      "cz": "divadlo",
-      "sk": "divadlo",
-      "czph": "róng lakhón"
+      "cz": "řeka",
+      "sk": "rieka",
+      "th": "แม่นํ้า",
+      "czph": "mé nám",
+      "skph": "mé nám"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันจะโทรหาคุณพรุ่งนี้ค่ะ",
-      "cz": "Zítra ti zavolám.",
-      "sk": "Zajtra ti zavolám.",
-      "czph": "čan dža thón há khun phrung ný kha"
+      "th": "ประเทศไทยอยู่ในทวีปเอเชียครับ",
+      "cz": "Thajsko se nachází v Asii.",
+      "sk": "Thajsko sa nachádza v Ázii.",
+      "czph": "prathét thaj jú naj thvíp é čia khrap"
     },
     {
-      "th": "สัญญาณไม่ดีเลยครับ",
-      "cz": "Signál je špatný.",
-      "sk": "Signál je zlý.",
-      "czph": "san ján maj dý loéj khrap"
+      "th": "แผนที่บอกทางไปภูเขาค่ะ",
+      "cz": "Mapa ukazuje cestu k hoře.",
+      "sk": "Mapa ukazuje cestu k hore.",
+      "czph": "phén thý bók tháng paj phúkhao kha"
     },
     {
-      "th": "ส่งข้อความมานะ",
-      "cz": "Pošli mi zprávu.",
-      "sk": "Pošli mi správu.",
-      "czph": "song khó khuaám má na"
+      "th": "แม่น้ำสายนี้ยาวมาก",
+      "cz": "Tato řeka je velmi dlouhá.",
+      "sk": "Táto rieka je veľmi dlhá.",
+      "czph": "mé nam sáj ný jáu mák"
+    },
+    {
+      "th": "ทะเลสวยงามมากในฤดูร้อนครับ",
+      "cz": "Moře je v létě velmi krásné.",
+      "sk": "More je v lete veľmi krásne.",
+      "czph": "thalé suaj gám mák naj ridú rón khrap"
+    },
+    {
+      "th": "เกาะนี้มีนักท่องเที่ยวเยอะมากค่ะ",
+      "cz": "Na tomto ostrově je spousta turistů.",
+      "sk": "Na tomto ostrove je veľa turistov.",
+      "czph": "kaoa ný mí nak thóng thýjau jéóa mák kha"
     }
   ]
 }

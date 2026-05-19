@@ -1,149 +1,181 @@
 {
   "chapter_id": 19,
-  "title_cz": "Koníčky a volný čas",
-  "title_sk": "Koníčky a voľný čas",
-  "title_th": "งานอดิเรกและเวลาว่าง",
+  "title_cz": "Barvy",
+  "title_sk": "Barvy",
+  "title_th": "Barvy",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "เวลา",
-      "cz": "čas",
-      "sk": "čas",
-      "czph": "velá"
+      "cz": "barvy",
+      "sk": "farby",
+      "th": "สี",
+      "czph": "sí",
+      "skph": "sí"
     },
     {
-      "th": "นาฬิกา",
-      "cz": "hodiny (nky) (…hodin)",
-      "sk": "hodiny (nky) (…hodín)",
-      "czph": "náliká"
+      "cz": "bílý",
+      "sk": "biely",
+      "th": "สีขาว",
+      "czph": "sí kháu",
+      "skph": "sí kháu"
     },
     {
-      "th": "ชั่วโนง",
-      "cz": "hodina",
-      "sk": "hodina",
-      "czph": "čúa móng"
+      "cz": "žlutý",
+      "sk": "žltý",
+      "th": "สีเหลือง",
+      "czph": "sí lúang",
+      "skph": "sí lúang"
     },
     {
-      "th": "นาที",
-      "cz": "minuta",
-      "sk": "minúta",
-      "czph": "náthý"
+      "cz": "béžový",
+      "sk": "béžový",
+      "th": "สีกากี",
+      "czph": "sí káký",
+      "skph": "sí káký"
     },
     {
-      "th": "วินาที",
-      "cz": "vteřina",
-      "sk": "sekunda",
-      "czph": "vináthý"
+      "cz": "oranžový, pomeranč.",
+      "sk": "oranžový, pomarančový",
+      "th": "สีส้ม",
+      "czph": "sí som",
+      "skph": "sí som"
     },
     {
-      "th": "ตีหนฃ่ง",
-      "cz": "jedna hodina",
-      "sk": "jedna hodina",
-      "czph": "tý nung"
+      "cz": "růžový",
+      "sk": "ružový",
+      "th": "สีชมพ ู",
+      "czph": "sí čomphú",
+      "skph": "sí čomphú"
     },
     {
-      "th": "ตีสอง",
-      "cz": "dvě hodiny",
-      "sk": "dve hodiny",
-      "czph": "tý sóng"
+      "cz": "červený",
+      "sk": "červený",
+      "th": "สีแดง",
+      "czph": "sí déng",
+      "skph": "sí déng"
     },
     {
-      "th": "ตีสาม",
-      "cz": "tři hodiny",
-      "sk": "tři hodiny",
-      "czph": "tý sám"
+      "cz": "fialový, purpurový",
+      "sk": "fialový, purpurový",
+      "th": "สีม่วง",
+      "czph": "sí muang",
+      "skph": "sí muang"
     },
     {
-      "th": "ตีสี",
-      "cz": "čtyři hodiny",
-      "sk": "štyri hodiny",
-      "czph": "tý sí"
+      "cz": "modrý, světle",
+      "sk": "modrý, svetlý",
+      "th": "สีนํ้า",
+      "czph": "sí nám",
+      "skph": "sí nám"
     },
     {
-      "th": "ตีห้า",
-      "cz": "pět hodin",
-      "sk": "päť hodín",
-      "czph": "tý há"
+      "cz": "modrý",
+      "sk": "modrý",
+      "th": "สีฟา",
+      "czph": "sí fá",
+      "skph": "sí fá"
     },
     {
-      "th": "หกโมงเช้า",
-      "cz": "šest hodin",
-      "sk": "šesť hodín",
-      "czph": "hok móng čau"
+      "cz": "modrý, tmavě",
+      "sk": "modrý, tmavý",
+      "th": "สีนํ้าเงิน",
+      "czph": "sí nám ngoén",
+      "skph": "sí nám ngoén"
     },
     {
-      "th": "เจ็ดโมงเช้า",
-      "cz": "sedm hodin",
-      "sk": "sedem hodín",
-      "czph": "džet móng čau"
+      "cz": "zelený",
+      "sk": "zelený",
+      "th": "สีเขียว",
+      "czph": "sí khýjau",
+      "skph": "sí khýjau"
     },
     {
-      "th": "แปดโมงเช้า",
-      "cz": "osm hodin",
-      "sk": "osem hodín",
-      "czph": "paét móng čau"
+      "cz": "hnědý",
+      "sk": "hnedý",
+      "th": "สีนํ้าตาล",
+      "czph": "sí nám tán",
+      "skph": "sí nám tán"
     },
     {
-      "th": "เก้าโมงเช้า",
-      "cz": "devět hodin",
-      "sk": "devět hodin",
-      "czph": "kau móng čau"
+      "cz": "šedý",
+      "sk": "šedý",
+      "th": "สีเทา",
+      "czph": "sí thau",
+      "skph": "sí thau"
     },
     {
-      "th": "สิบโมงเช้า",
-      "cz": "deset hodin",
-      "sk": "desať hodín",
-      "czph": "sip móng čau"
+      "cz": "černý",
+      "sk": "čierny",
+      "th": "สีดํา",
+      "czph": "sí dam",
+      "skph": "sí dam"
     },
     {
-      "th": "สิบเอ็ดโมงเช้า",
-      "cz": "jedenáct hodin",
-      "sk": "jedenásť hodín",
-      "czph": "sip et móng čau"
+      "cz": "tmavý",
+      "sk": "tmavý",
+      "th": "มืด",
+      "czph": "mút",
+      "skph": "mút"
     },
     {
-      "th": "เทียง",
-      "cz": "dvanáct hod., poledne",
-      "sk": "dvanásť hod., polednie",
-      "czph": "thýjang"
+      "cz": "tmavší barva (odstín)",
+      "sk": "tmavší farba (odtieň)",
+      "th": "สีเข้ม",
+      "czph": "sí khém",
+      "skph": "sí khém"
     },
     {
-      "th": "บ่ายโมง",
-      "cz": "třináct hodin",
-      "sk": "trinásť hodín",
-      "czph": "báj móng"
+      "cz": "světlý (barva)",
+      "sk": "svetlá (farba)",
+      "th": "สีอ่อน",
+      "czph": "sí ón",
+      "skph": "sí ón"
     },
     {
-      "th": "บ่ายสองโมง",
-      "cz": "čtrnáct hodin",
-      "sk": "štrnásť hodín",
-      "czph": "báj sóng móng"
+      "cz": "světlezelený",
+      "sk": "svetlozelený",
+      "th": "เขียวอ่อน",
+      "czph": "khiau aon",
+      "skph": "khýjau ón"
     },
     {
-      "th": "บ่ายสามโนง",
-      "cz": "patnáct hodin",
-      "sk": "patnáct hodin",
-      "czph": "báj sám móng"
+      "cz": "zelený, sytě, čerstvě",
+      "sk": "zelený, sýty, čerstvý",
+      "th": "เขียวขจี",
+      "czph": "khýjau khadží",
+      "skph": "khýjau khadží"
     }
   ],
   "sentences": [
     {
-      "th": "งานอดิเรกของฉันคือการอ่านหนังสือค่ะ",
-      "cz": "Mým koníčkem je čtení.",
-      "sk": "Mojím koníčkom je čítanie.",
-      "czph": "gán ady rék khóng čan khü kán án nang sü kha"
+      "th": "คำนี้แปลว่าอะไรครับ",
+      "cz": "Co znamená toto slovo?",
+      "sk": "Čo znamená toto slovo?",
+      "czph": "kham ný pén vá a raj khrap"
     },
     {
-      "th": "เขาชอบเล่นฟุตบอลครับ",
-      "cz": "Rád hraje fotbal.",
-      "sk": "Rád hrá futbal.",
-      "czph": "khau čóp lén fut bón khrap"
+      "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
+      "cz": "Učím se thajsky.",
+      "sk": "Učím sa po thajsky.",
+      "czph": "čan kam lang rýjan phá sá thaj kha"
     },
     {
-      "th": "เวลาว่างคุณทำอะไรครับ",
-      "cz": "Co děláš ve volném čase?",
-      "sk": "Čo robíš vo voľnom čase?",
-      "czph": "vé lá váng khun tham a raj khrap"
+      "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
+      "cz": "Thajská výslovnost je trochu těžká.",
+      "sk": "Thajská výslovnosť je trochu ťažká.",
+      "czph": "phá sá thaj aok siang ják nyt nój"
+    },
+    {
+      "th": "ฉันเข้าใจแล้วครับ",
+      "cz": "Už rozumím.",
+      "sk": "Už rozumiem.",
+      "czph": "čan khao džaj léu khrap"
+    },
+    {
+      "th": "ขอบคุณที่สอนฉันค่ะ",
+      "cz": "Děkuji, že mě učíte.",
+      "sk": "Ďakujem, že ma učíte.",
+      "czph": "khóp khun thí són čan kha"
     }
   ]
 }

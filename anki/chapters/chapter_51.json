@@ -1,149 +1,181 @@
 {
   "chapter_id": 51,
-  "title_cz": "Vzdělávání II",
-  "title_sk": "Vzdelávanie II",
-  "title_th": "การศึกษา II",
+  "title_cz": "Letiště",
+  "title_sk": "Letiště",
+  "title_th": "Letiště",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ตะขอแขวนเ อ",
-      "cz": "věšák",
-      "sk": "vesták",
-      "czph": "takhó khvén súa"
+      "cz": "na letišti",
+      "sk": "na letisku",
+      "th": "ที่สนามบิน",
+      "czph": "thý sanám bin",
+      "skph": "thý sanám bin"
     },
     {
-      "th": "ดวงไฟ",
-      "cz": "světlo (lampa)",
-      "sk": "svetlo (lampa)",
-      "czph": "duang faj"
+      "cz": "odlet",
+      "sk": "odlet",
+      "th": "ออกเดินทาง",
+      "czph": "ók dént háng",
+      "skph": "ók dént háng"
     },
     {
-      "th": "รูปภาพ",
-      "cz": "obraz",
-      "sk": "obraz",
-      "czph": "rúp pháp"
+      "cz": "přílet",
+      "sk": "přílet",
+      "th": "ถึง",
+      "czph": "thúng",
+      "skph": "thúng"
     },
     {
-      "th": "ราวบันได",
-      "cz": "zábradlí",
-      "sk": "zábradlie",
-      "czph": "ráu bandaj"
+      "cz": "čekat na přílet",
+      "sk": "čakať na prílet",
+      "th": "รับผู้โดยสาร",
+      "czph": "rap phú dój sán",
+      "skph": "rap phú dój sán"
     },
     {
-      "th": "ขั้นบันได",
-      "cz": "schod, stupeň",
-      "sk": "schod, stupeň",
-      "czph": "khán bandaj"
+      "cz": "vyprovodit",
+      "sk": "odviezť",
+      "th": "ส่ง",
+      "czph": "song",
+      "skph": "song"
     },
     {
-      "th": "ชั้นล่าง",
-      "cz": "dolní patro, přízemí",
-      "sk": "dolné poschodie, prízemie",
-      "czph": "čan láng"
+      "cz": "letadlo",
+      "sk": "lietadlo",
+      "th": "เครื่องบิน",
+      "czph": "khrúang bin",
+      "skph": "khrúang bin"
     },
     {
-      "th": "ชั้นบน",
-      "cz": "horní patro",
-      "sk": "horné poschodie",
-      "czph": "čan bon"
+      "cz": "letadlo osobní",
+      "sk": "osobné lietadlo",
+      "th": "เครื่องบินโดยสาร",
+      "czph": "khrúang bin dój sán",
+      "skph": "khrúang bin dój sán"
     },
     {
-      "th": "พื้นห้อง",
-      "cz": "podlaha",
-      "sk": "podlaha",
-      "czph": "phún hóng"
+      "cz": "letiště",
+      "sk": "letisko",
+      "th": "สนามบิน",
+      "czph": "sanám bin",
+      "skph": "sanám bin"
     },
     {
-      "th": "พรมเช๊ดเท้า",
-      "cz": "rohožka",
-      "sk": "rohožka",
-      "czph": "phrom čét tháu"
+      "cz": "departure lobby",
+      "sk": "departure lobby",
+      "th": "ลอบบี้ขาออก",
+      "czph": "lopbí khá ók",
+      "skph": "lopbí khá ók"
     },
     {
-      "th": "พรมห้อง",
-      "cz": "koberec",
-      "sk": "koberec",
-      "czph": "phrom hóng"
+      "cz": "arrival lobby",
+      "sk": "arrival lobby",
+      "th": "ลอบบี้ขาเข้า",
+      "czph": "lopbí khá khao",
+      "skph": "lopbí khá khao"
     },
     {
-      "th": "โทรศัพท์",
-      "cz": "telefon",
-      "sk": "telefon",
-      "czph": "thórasap"
+      "cz": "letový řád",
+      "sk": "letový rozpis",
+      "th": "ตารางการบิน",
+      "czph": "taráng kán bin",
+      "skph": "taráng kán bin"
     },
     {
-      "th": "โทรศัพท์มือถือ",
-      "cz": "telefon (mobilní)",
-      "sk": "telefón (mobilný)",
-      "czph": "thórasap mú thú"
+      "cz": "let, letět",
+      "sk": "let, lietať",
+      "th": "บิน",
+      "czph": "bin",
+      "skph": "bin"
     },
     {
-      "th": "ทูโทรศัพท์",
-      "cz": "záznamník (telefonní)",
-      "sk": "záznamník (telefonný)",
-      "czph": "hú thórasap"
+      "cz": "letecká linka",
+      "sk": "letecká linka",
+      "th": "สายการบิน",
+      "czph": "sáj kán bin",
+      "skph": "sáj kán bin"
     },
     {
-      "th": "สายโทรศัพท์",
-      "cz": "šňůra (telefonní)",
-      "sk": "šnúra (telefonná)",
-      "czph": "sáj thórasap"
+      "cz": "letuška",
+      "sk": "letuška",
+      "th": "กราวนดํโฮสเตส",
+      "czph": "kráu hóstes",
+      "skph": "kráu hóstes"
     },
     {
-      "th": "สมุดโทรศัพท์",
-      "cz": "telefonní seznam",
-      "sk": "telefonný zoznam",
-      "czph": "samut thórasap"
+      "cz": "stevardka",
+      "sk": "stevardka",
+      "th": "แอรํโฮสเตส",
+      "czph": "éhóstét",
+      "skph": "éhóstét"
     },
     {
-      "th": "ห้องน่งั ลน่",
-      "cz": "obývací pokoj",
-      "sk": "obývačka",
-      "czph": "hóng nang len"
+      "cz": "stevard",
+      "sk": "stevard",
+      "th": "สจ๊วต",
+      "czph": "sadžuat",
+      "skph": "sadžuat"
     },
     {
-      "th": "เพดาน",
-      "cz": "strop",
-      "sk": "strop",
-      "czph": "phédán"
+      "cz": "pilot, kapitán",
+      "sk": "pilot, kapitán",
+      "th": "กัปตัน",
+      "czph": "kaptan",
+      "skph": "kaptan"
     },
     {
-      "th": "ฝาผนัง",
-      "cz": "stěna",
-      "sk": "stena",
-      "czph": "fá phanang"
+      "cz": "letenka",
+      "sk": "letenka",
+      "th": "ตั๋วเครื่องบิน",
+      "czph": "tua khrúang bin",
+      "skph": "tua khrúang bin"
     },
     {
-      "th": "ม่าน",
-      "cz": "záclona",
-      "sk": "záclona",
-      "czph": "mán"
+      "cz": "palubní lístek",
+      "sk": "palubný lístok",
+      "th": "บัตรขึ้นเครื่อง",
+      "czph": "bat khun khrúang",
+      "skph": "bat khun khrúang"
     },
     {
-      "th": "พรม",
-      "cz": "koberec",
-      "sk": "koberec",
-      "czph": "phrom"
+      "cz": "přistávací dráha",
+      "sk": "pristávacia dráha",
+      "th": "ลานบิน",
+      "czph": "lán bin",
+      "skph": "lán bin"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันกำลังเตรียมตัวสอบค่ะ",
-      "cz": "Připravuji se na zkoušky.",
-      "sk": "Pripravujem sa na skúšky.",
-      "czph": "čan kam lang téríjm túa sóp kha"
+      "th": "สนามบินสุวรรณภูมิใหญ่มากครับ",
+      "cz": "Letiště Suvarnabhumi je velmi velké.",
+      "sk": "Letisko Suvarnabhumi je veľmi veľké.",
+      "czph": "sanám bin su van phúmi jaj mák khrap"
     },
     {
-      "th": "ห้องสมุดปิดกี่โมงครับ",
-      "cz": "V kolik hodin zavírá knihovna?",
-      "sk": "O koľkej hodine zatvára knižnica?",
-      "czph": "hóng samut pit kí móng khrap"
+      "th": "กรุณาแสดงหนังสือเดินทางค่ะ",
+      "cz": "Prosím, ukažte svůj cestovní pas.",
+      "sk": "Prosím, ukážte svoj cestovný pas.",
+      "czph": "kun ná sédng nangsú dön tháng kha"
     },
     {
-      "th": "ข้อสอบยากมากครับ",
-      "cz": "Zkouška byla velmi těžká.",
-      "sk": "Skúška bola veľmi ťažká.",
-      "czph": "khó sóp ják mák khrap"
+      "th": "เครื่องบินจะลงจอดเวลาไหนครับ",
+      "cz": "V kolik hodin letadlo přistane?",
+      "sk": "O koľkej hodine lietadlo pristane?",
+      "czph": "khrúang bin dža long džót velá naj khrap"
+    },
+    {
+      "th": "กระเป๋าใบนี้หนักเกินไปค่ะ",
+      "cz": "Toto zavazadlo má nadváhu.",
+      "sk": "Táto batožina má nadváhu.",
+      "czph": "kona pao baj ný nak kön paj kha"
+    },
+    {
+      "th": "เราต้องไปรอที่ประตูทางออกครับ",
+      "cz": "Musíme jít čekat k odletové bráně.",
+      "sk": "Musíme ísť čakať k odletovej bráne.",
+      "czph": "rao tóng paj ró thí pratú thángók khrap"
     }
   ]
 }

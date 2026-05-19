@@ -1,149 +1,181 @@
 {
   "chapter_id": 55,
-  "title_cz": "Domácí práce",
-  "title_sk": "Domáce práce",
-  "title_th": "งานบ้าน",
+  "title_cz": "Lidské tělo - kostra",
+  "title_sk": "Lidské tělo - kostra",
+  "title_th": "Lidské tělo - kostra",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ปลอกหมอน",
-      "cz": "povlak na polštář",
-      "sk": "povlak na vankúš",
-      "czph": "plók món"
+      "cz": "lidské tělo",
+      "sk": "ľudské telo",
+      "th": "ร่างกายมนุษย์",
+      "czph": "ráng káj manut",
+      "skph": "ráng káj manut"
     },
     {
-      "th": "ผ้าปูที่นอน",
-      "cz": "prostěradlo",
-      "sk": "plachtá",
-      "czph": "phá phú thýnón"
+      "cz": "kostra",
+      "sk": "kostra",
+      "th": "โครงกระดกู",
+      "czph": "khrong kradúk",
+      "skph": "khrong kradúk"
     },
     {
-      "th": "ที่นอน",
-      "cz": "matrace",
-      "sk": "matrac",
-      "czph": "thý nón"
+      "cz": "lebka",
+      "sk": "lebka",
+      "th": "กระโหลกศีรษะ",
+      "czph": "kralók sísa",
+      "skph": "kralók sísa"
     },
     {
-      "th": "ผ้าห่ม",
-      "cz": "přikrývka",
-      "sk": "prikrývka",
-      "czph": "phá hom"
+      "cz": "lopatka",
+      "sk": "lopatka",
+      "th": "กระดูกสะบัก",
+      "czph": "kradúk sabak",
+      "skph": "kradúk sabak"
     },
     {
-      "th": "ผ้าคลุมเตียง",
-      "cz": "přehoz na postel",
-      "sk": "přehoz na postel",
-      "czph": "phá khlum týjang"
+      "cz": "klíční kost",
+      "sk": "klíčna kost",
+      "th": "กระดูกไหปลาร้า",
+      "czph": "kradúk hajplárá",
+      "skph": "kradúk hajplárá"
     },
     {
-      "th": "โต๊ะหัวเตียง",
-      "cz": "noční stolek",
-      "sk": "nočný stolík",
-      "czph": "to hua týjang"
+      "cz": "prsní kost",
+      "sk": "prsná kost",
+      "th": "กระดูกหน้าอก",
+      "czph": "kradúk náok",
+      "skph": "kradúk náok"
     },
     {
-      "th": "นาฬิกาปลุก",
-      "cz": "budík",
-      "sk": "budík",
-      "czph": "náliká pluk"
+      "cz": "žebro",
+      "sk": "žebro",
+      "th": "กระดูกซี่โครง",
+      "czph": "kradúk síkhróng",
+      "skph": "kradúk síkhróng"
     },
     {
-      "th": "ตู้เสึ้อผ้า",
-      "cz": "skříň na šaty, šatník",
-      "sk": "skriňa na šaty, šatník",
-      "czph": "tú súa phá"
+      "cz": "páteř",
+      "sk": "chrbtica",
+      "th": "กระดูกสันหลัง",
+      "czph": "kradúk sanlang",
+      "skph": "kradúk sanlang"
     },
     {
-      "th": "แอร้",
-      "cz": "klimatizace",
-      "sk": "klimatizácia",
-      "czph": "é"
+      "cz": "pánev",
+      "sk": "pánev",
+      "th": "กระดูกบั้นเอว",
+      "czph": "kradúk ban éu",
+      "skph": "kradúk ban éu"
     },
     {
-      "th": "โต๊ะเครื่องแปง",
-      "cz": "toaletní stolek",
-      "sk": "toaletný stolík",
-      "czph": "to khrúang péng"
+      "cz": "koleno (jablko)",
+      "sk": "koleno (jablko)",
+      "th": "ลูกสะบ้า",
+      "czph": "lúk sabá",
+      "skph": "lúk sabá"
     },
     {
-      "th": "เก้าอี้โต๊ะเครื่องแปง",
-      "cz": "stolička",
-      "sk": "stolička",
-      "czph": "kau í to khrúang péng"
+      "cz": "tělo",
+      "sk": "telo",
+      "th": "ร่างกาย",
+      "czph": "ráng káj",
+      "skph": "ráng káj"
     },
     {
-      "th": "กระจก",
-      "cz": "zrcadlo",
-      "sk": "zrkadlo",
-      "czph": "kradžok"
+      "cz": "vlasy",
+      "sk": "vlasy",
+      "th": "เส้นผม",
+      "czph": "sen phom",
+      "skph": "sen phom"
     },
     {
-      "th": "กล่องทิชชู",
-      "cz": "krabice s papír. ubr.",
-      "sk": "krabica s papierovou úpravou",
-      "czph": "klóng thytčú"
+      "cz": "obličej",
+      "sk": "tvár",
+      "th": "ใบหน้า",
+      "czph": "baj ná",
+      "skph": "baj ná"
     },
     {
-      "th": "แปรง",
-      "cz": "kartáč na vlasy",
-      "sk": "kefa na vlasy",
-      "czph": "préng"
+      "cz": "ústa",
+      "sk": "ústa",
+      "th": "ปาก",
+      "czph": "pák",
+      "skph": "pák"
     },
     {
-      "th": "กล่องเครื่องเพชร",
-      "cz": "šperkovnice",
-      "sk": "klenotnica",
-      "czph": "klóng khrúang phét"
+      "cz": "brada",
+      "sk": "brada",
+      "th": "คาง",
+      "czph": "kháng",
+      "skph": "kháng"
     },
     {
-      "th": "ห้องนํ้า",
-      "cz": "koupelna",
-      "sk": "kúpeľňa",
-      "czph": "hóng nám"
+      "cz": "krk",
+      "sk": "krk",
+      "th": "คอ",
+      "czph": "khó",
+      "skph": "khó"
     },
     {
-      "th": "อ่างอาบนํ้า",
-      "cz": "vana",
-      "sk": "vaňa",
-      "czph": "áng ápnám"
+      "cz": "ohryzek",
+      "sk": "ohryzek",
+      "th": "ลูกกระเดือก",
+      "czph": "lúk kradúak",
+      "skph": "lúk kradúak"
     },
     {
-      "th": "ก๊อกปรับทางนํ้า",
-      "cz": "kohoutek (vodovodní)",
-      "sk": "kohoutek (vodovodní)",
-      "czph": "kók phrap thang nám"
+      "cz": "rameno",
+      "sk": "rameno",
+      "th": "ไหล่ / บ่า",
+      "czph": "laj / bá",
+      "skph": "laj / bá"
     },
     {
-      "th": "จุก",
-      "cz": "zátka, špunt",
-      "sk": "zátka, kolík",
-      "czph": "džuk"
+      "cz": "paže (celá)",
+      "sk": "ruka (celá)",
+      "th": "แขน",
+      "czph": "khén",
+      "skph": "khén"
     },
     {
-      "th": "ท่อนํ้าทิ้ง",
-      "cz": "odpad (např. u vany)",
-      "sk": "odpad (napr. pri vani)",
-      "czph": "thó nám thyg"
+      "cz": "paže (horní část)",
+      "sk": "paže (horní část)",
+      "th": "ต้นแขน",
+      "czph": "ton khén",
+      "skph": "ton khén"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันต้องซักผ้าวันนี้ค่ะ",
-      "cz": "Dnes musím vyprat.",
-      "sk": "Dnes musím vyprať.",
-      "czph": "čan tóng sak phá van ný kha"
+      "th": "กระดูกแขนหักครับ",
+      "cz": "Kost v paži je zlomená.",
+      "sk": "Kosť v ruke je zlomená.",
+      "czph": "kona dúk khén hak khrap"
     },
     {
-      "th": "ช่วยกวาดบ้านหน่อยครับ",
-      "cz": "Prosím, zameť podlahu.",
-      "sk": "Prosím, zameť podlahu.",
-      "czph": "čuaj kvát bán nój khrap"
+      "th": "คุณหมอจะเอกซเรย์กระดูกสันหลังค่ะ",
+      "cz": "Doktor udělá rentgen páteře.",
+      "sk": "Doktor urobí röntgen chrbtice.",
+      "czph": "khun mó dža ékt ré kradúk sanlang kha"
     },
     {
-      "th": "เราล้างจานเสร็จแล้วครับ",
-      "cz": "Umyly jsme nádobí.",
-      "sk": "Umyli sme riad.",
-      "czph": "rao láng džán sérot léu khrap"
+      "th": "ดื่มนมช่วยให้กระดูกแข็งแรง",
+      "cz": "Pití mléka pomáhá posilovat kosti.",
+      "sk": "Pitie mlieka pomáha posilňovať kosti.",
+      "czph": "dúm nom čuaj haj kona dúk khéng réng"
+    },
+    {
+      "th": "กระโหลกศีรษะป้องกันสมองครับ",
+      "cz": "Lebka chrání mozek.",
+      "sk": "Lebka chráni mozog.",
+      "czph": "kralók sísa póng kan samóng khrap"
+    },
+    {
+      "th": "ฉันปวดข้อเข่ามากค่ะ",
+      "cz": "Velmi mě bolí kolenní kloub.",
+      "sk": "Veľmi ma bolí kolenný kĺb.",
+      "czph": "čan puat khó khao mák kha"
     }
   ]
 }

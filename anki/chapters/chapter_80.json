@@ -1,149 +1,181 @@
 {
   "chapter_id": 80,
-  "title_cz": "Smíšené opakovací kapitoly",
-  "title_sk": "Zmiešané opakovacie kapitoly",
-  "title_th": "บททบทวนผสม",
+  "title_cz": "Náboženství",
+  "title_sk": "Náboženství",
+  "title_th": "Náboženství",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ร้านปลอดภาษี",
-      "cz": "duty free shop",
-      "sk": "duty free shop",
-      "czph": "rán plót phásí"
+      "cz": "náboženství",
+      "sk": "náboženstvo",
+      "th": "ศาสนา",
+      "czph": "sátsaná",
+      "skph": "sátsaná"
     },
     {
-      "th": "พาสปอร์ต",
-      "cz": "pas",
-      "sk": "pas",
-      "czph": "páspórt"
+      "cz": "modlit se",
+      "sk": "modliť sa",
+      "th": "สวดมนต์",
+      "czph": "súat mon",
+      "skph": "súat mon"
     },
     {
-      "th": "ตรวจคนเข้าเมือง",
-      "cz": "imigrační úřad",
-      "sk": "imigračný úrad",
-      "czph": "truat khon khau múang"
+      "cz": "věřit (obecně)",
+      "sk": "věřit (obecně)",
+      "th": "เชื่อ",
+      "czph": "čúa",
+      "skph": "čúa"
     },
     {
-      "th": "เดินทางเขาประเทศ",
-      "cz": "vstup do země",
-      "sk": "vstup do krajiny",
-      "czph": "dén tháng khao prathét"
+      "cz": "milodar (církvi)",
+      "sk": "milodar (cirkev)",
+      "th": "ทําบุญ",
+      "czph": "tham bun",
+      "skph": "tham bun"
     },
     {
-      "th": "เดินทางออกนอกประเทศ",
-      "cz": "odchod ze země",
-      "sk": "odchod zo krajiny",
-      "czph": "dén tháng ók prathét"
+      "cz": "dar (almužna buddh. mnichovi)",
+      "sk": "dar (almužna buddh. mnichovi)",
+      "th": "ตักบาตร",
+      "czph": "tak bát",
+      "skph": "tak bát"
     },
     {
-      "th": "รถบัสลีมูซีน",
-      "cz": "limousine bus",
-      "sk": "limousine bus",
-      "czph": "rotbas límúsín"
+      "cz": "dar (peněžní, církvi, mnichům)",
+      "sk": "dar (peněžní, církvi, mnichům)",
+      "th": "ปัจจัย",
+      "czph": "pat džaj",
+      "skph": "pat džaj"
     },
     {
-      "th": "จุดหมายปลายทาง",
-      "cz": "destinace",
-      "sk": "destinace",
-      "czph": "džut máj pláj tháng"
+      "cz": "obětovat (dát dary na oltář)",
+      "sk": "obětovat (dát dary na oltář)",
+      "th": "บวงสรวง",
+      "czph": "búang súang",
+      "skph": "búang súang"
     },
     {
-      "th": "ระยะเวลาที่ใช้ในการบิน",
-      "cz": "čas odletu",
-      "sk": "čas odletu",
-      "czph": "raj vélá thý čáj najkán bin"
+      "cz": "obětovat (dát dary mnichům)",
+      "sk": "obětovat (dát dary mnichům)",
+      "th": "ถวาย",
+      "czph": "tha váj",
+      "skph": "tha váj"
     },
     {
-      "th": "ประตูทางออก",
-      "cz": "odletový východ",
-      "sk": "odletový východ",
-      "czph": "pratú thángók"
+      "cz": "Mahajana (nábož.)",
+      "sk": "Mahajana (nábož.)",
+      "th": "นิกายมหายาน",
+      "czph": "nykáj maháján",
+      "skph": "nykáj maháján"
     },
     {
-      "th": "เที่ยวบินที่",
-      "cz": "číslo letu…",
-      "sk": "číslo letu…",
-      "czph": "thýjao bin thý…"
+      "cz": "Hinajana (nábož.)",
+      "sk": "Hinajana (nábož.)",
+      "th": "นิกายหินยาน",
+      "czph": "nykáj hynaján",
+      "skph": "nykáj hynaján"
     },
     {
-      "th": "เสึ้อชูชีพ",
-      "cz": "záchranná vesta",
-      "sk": "záchranná vesta",
-      "czph": "súa čúčíp"
+      "cz": "protestantství",
+      "sk": "protestantizmus",
+      "th": "นิกายโปรแตสแตนท์",
+      "czph": "nykáj prótéstén",
+      "skph": "nykáj prótéstén"
     },
     {
-      "th": "บินขึ้น",
-      "cz": "odlet",
-      "sk": "odlet",
-      "czph": "bin kchún"
+      "cz": "katolicismus",
+      "sk": "katolicizmus",
+      "th": "นิกายแคธอลิก",
+      "czph": "nykáj khéthólik",
+      "skph": "nykáj khéthólik"
     },
     {
-      "th": "วีซ่า",
-      "cz": "vizum",
-      "sk": "vizum",
-      "czph": "vísá"
+      "cz": "buddhismus",
+      "sk": "buddhizmus",
+      "th": "ศาสนาพุทธ",
+      "czph": "sátsaná phut",
+      "skph": "sátsaná phut"
     },
     {
-      "th": "สุลกากร",
-      "cz": "celnice",
-      "sk": "celnica",
-      "czph": "sunlakákón"
+      "cz": "chrám",
+      "sk": "chrám",
+      "th": "วัด",
+      "czph": "vat",
+      "skph": "vat"
     },
     {
-      "th": "ที่รับสัมภาระ",
-      "cz": "baggage claim",
-      "sk": "baggage claim",
-      "czph": "thý rap samphára"
+      "cz": "mnich",
+      "sk": "mnich",
+      "th": "พระ",
+      "czph": "phra",
+      "skph": "phra"
     },
     {
-      "th": "ตกเครื่องบิน",
-      "cz": "pád letadla",
-      "sk": "pád lietadla",
-      "czph": "tok khrúang bin"
+      "cz": "mniška",
+      "sk": "mníška",
+      "th": "ชี",
+      "czph": "čí",
+      "skph": "čí"
     },
     {
-      "th": "ที่ท่าเรือ",
-      "cz": "v přístavu",
-      "sk": "v prístave",
-      "czph": "thý thá rúa"
+      "cz": "oltář, svatyně",
+      "sk": "oltár, svätyňa",
+      "th": "หิ้งพระ",
+      "czph": "hyng phra",
+      "skph": "hyng phra"
     },
     {
-      "th": "เรือโดยสาร",
-      "cz": "loď osobní",
-      "sk": "osobná loď",
-      "czph": "rúa dój sán"
+      "cz": "svíčka",
+      "sk": "sviečka",
+      "th": "เทียน",
+      "czph": "thýjan",
+      "skph": "thýjan"
     },
     {
-      "th": "เรือข้ามฟาก",
-      "cz": "rychlý člun (ferry)",
-      "sk": "rychlý člun (ferry)",
-      "czph": "rúa khám fák"
+      "cz": "tyčinka (vonná)",
+      "sk": "tyčinka (voňavá)",
+      "th": "ธูป",
+      "czph": "thúp",
+      "skph": "thúp"
     },
     {
-      "th": "เรือสินค้า",
-      "cz": "loď nákladní",
-      "sk": "nákladná loď",
-      "czph": "rúa sinkhá"
+      "cz": "obraz Buddhy",
+      "sk": "obraz Buddhu",
+      "th": "พระพุทธรูป",
+      "czph": "phra phut tha rúp",
+      "skph": "phra phut tha rúp"
     }
   ],
   "sentences": [
     {
-      "th": "คุณพูดภาษาไทยเก่งมากค่ะ",
-      "cz": "Mluvíte thajsky velmi dobře.",
-      "sk": "Hovoríte po thajsky veľmi dobre.",
-      "czph": "khun phút phá sá thaj kéng mák kha"
+      "th": "คนไทยส่วนใหญ่นับถือศาสนาพุทธครับ",
+      "cz": "Většina Thajců jsou buddhisté.",
+      "sk": "Väčšina Thajčanov sú budhisti.",
+      "czph": "khon thaj suan jaj nap thü sátsaná phut khrap"
     },
     {
-      "th": "ฉันจำคำศัพท์ได้หมดแล้วครับ",
-      "cz": "Už si pamatuji všechna slovíčka.",
-      "sk": "Už si pamätám všetky slovíčka.",
-      "czph": "čan džam kham sap daj mot léu khrap"
+      "th": "ฉันไปสวดมนต์ที่วัดทุกวันอาทิตย์ค่ะ",
+      "cz": "Každou neděli chodím do chrámu odříkávat modlitby.",
+      "sk": "Každú nedeľu chodím do chrámu odriekať modlitby.",
+      "czph": "čan paj súat mon thí vat thuk van áthyt kha"
     },
     {
-      "th": "ขอขอบคุณสำหรับทุกอย่างครับ",
-      "cz": "Děkuji za všechno.",
-      "sk": "Ďakujem za všetko.",
-      "czph": "khó khóp khun sam rap thuk jáng khrap"
+      "th": "พระสงฆ์กำลังบิณฑบาตตอนเช้า",
+      "cz": "Mniši vybírají ranní almužny.",
+      "sk": "Mnísi vyberajú ranné almužny.",
+      "czph": "phra song kam lang bintha bát tón čao"
+    },
+    {
+      "th": "โบสถ์คริสต์อยู่ใกล้กับโรงเรียนครับ",
+      "cz": "Křesťanský kostel je blízko školy.",
+      "sk": "Kresťanský kostol je blízko školy.",
+      "czph": "bót khrit jú klaj (vyslov klesající tón) kap róng rýjan khrap"
+    },
+    {
+      "th": "เราเคารพศาสนาของทุกคนค่ะ",
+      "cz": "Respektujeme náboženství všech.",
+      "sk": "Rešpektujeme náboženstvo všetkých.",
+      "czph": "rao khao rop sátsaná khóng thuk khon kha"
     }
   ]
 }

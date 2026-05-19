@@ -1,149 +1,125 @@
 {
   "chapter_id": 73,
-  "title_cz": "Služby II",
-  "title_sk": "Služby II",
-  "title_th": "บริการ II",
+  "title_cz": "Automobil - motor",
+  "title_sk": "Automobil - motor",
+  "title_th": "Automobil - motor",
   "level": "pokročilý",
   "words": [
     {
-      "th": "อาหารเช้า",
-      "cz": "snídaně",
-      "sk": "raňajky",
-      "czph": "áhán čáo"
+      "cz": "auto",
+      "sk": "auto",
+      "th": "รถยนต์",
+      "czph": "rot jon",
+      "skph": "rot jon"
     },
     {
-      "th": "อาหารกลางวัน",
-      "cz": "oběd",
-      "sk": "obed",
-      "czph": "áhán kláng van"
+      "cz": "motor",
+      "sk": "motor",
+      "th": "เครื่องยนต ์",
+      "czph": "khrúang jon",
+      "skph": "khrúang jon"
     },
     {
-      "th": "อาหารว่าง",
-      "cz": "přesnídávka",
-      "sk": "preobedová desiata",
-      "czph": "áhán váng"
+      "cz": "filtr vzduchu",
+      "sk": "filtr vzduchu",
+      "th": "หม้อกรองอากาศ",
+      "czph": "mók róng ákát",
+      "skph": "mók róng ákát"
     },
     {
-      "th": "อาหารเย็น",
-      "cz": "večeře",
-      "sk": "večera",
-      "czph": "áhán jen"
+      "cz": "rozdělovač",
+      "sk": "rozdelovač",
+      "th": "จานจ่าย",
+      "czph": "džán džáj",
+      "skph": "džán džáj"
     },
     {
-      "th": "อาหารแช่แข็ง",
-      "cz": "jídlo mražené",
-      "sk": "jídlo mražené",
-      "czph": "áhán čí kheng"
+      "cz": "zapalovací svíčka",
+      "sk": "zapaľovacia sviečka",
+      "th": "หัวเทียน",
+      "czph": "húa thyjan",
+      "skph": "húa thyjan"
     },
     {
-      "th": "อาหารกระปอ ง",
-      "cz": "jídlo konzervované",
-      "sk": "konzervované jedlo",
-      "czph": "áhán krapong"
+      "cz": "baterie",
+      "sk": "batéria",
+      "th": "แบตเตอรี่",
+      "czph": "béttérý",
+      "skph": "béttérý"
     },
     {
-      "th": "อาหารแห้ง",
-      "cz": "jídlo sušené",
-      "sk": "sušené jedlo",
-      "czph": "áhán héng"
+      "cz": "karburátor",
+      "sk": "karburátor",
+      "th": "คาร์บูเรเตอร์",
+      "czph": "khábúrété",
+      "skph": "khábúrété"
     },
     {
-      "th": "อาหารญี่ปุ็น",
-      "cz": "jídlo japonské",
-      "sk": "japonské jedlo",
-      "czph": "áhán jípun"
+      "cz": "řemen (motor)",
+      "sk": "remien (motor)",
+      "th": "สายพาน",
+      "czph": "sáj phán",
+      "skph": "sáj phán"
     },
     {
-      "th": "อาหารจีน",
-      "cz": "jídlo čínské",
-      "sk": "čínske jedlo",
-      "czph": "áhán džín"
+      "cz": "hlava válce",
+      "sk": "hlava válce",
+      "th": "ฝาสูบ",
+      "czph": "fá súp",
+      "skph": "fá súp"
     },
     {
-      "th": "อาหารฝรั่ง",
-      "cz": "jídlo evropské",
-      "sk": "európske jedlo",
-      "czph": "áhán faranf"
+      "cz": "chladič (auta)",
+      "sk": "chladič (autá)",
+      "th": "หม้อนํ้า",
+      "czph": "mó nám",
+      "skph": "mó nám"
     },
     {
-      "th": "อาหารมังสวิรัติ",
-      "cz": "jídlo vegetariánské",
-      "sk": "jídlo vegetariánské",
-      "czph": "áhán mangsavírát"
+      "cz": "víčko chladiče",
+      "sk": "kryt chladiča",
+      "th": "ฝาหม้อนํ้า",
+      "czph": "fá mó nám",
+      "skph": "fá mó nám"
     },
     {
-      "th": "โปรตีน",
-      "cz": "bílkovina",
-      "sk": "bielkovina",
-      "czph": "prótýn"
-    },
-    {
-      "th": "ไขมัน",
-      "cz": "tuk",
-      "sk": "tuk",
-      "czph": "khaj man"
-    },
-    {
-      "th": "แปง",
-      "cz": "škrob",
-      "sk": "škrob",
-      "czph": "péng"
-    },
-    {
-      "th": "ไวตามิน",
-      "cz": "vitamín",
-      "sk": "vitamín",
-      "czph": "vajtámin"
-    },
-    {
-      "th": "แคลเซี่ยม",
-      "cz": "vápník",
-      "sk": "vápnik",
-      "czph": "khélsíjam"
-    },
-    {
-      "th": "ซื้อของ",
-      "cz": "nákupy",
-      "sk": "nákupy",
-      "czph": "sú khóng"
-    },
-    {
-      "th": "พนักงานขายของ",
-      "cz": "zaměstnanec obchodu",
-      "sk": "zamestnanec obchodu",
-      "czph": "phanak ngán kháj khóng"
-    },
-    {
-      "th": "แคชเชียร์",
-      "cz": "pokladní",
-      "sk": "pokladní",
-      "czph": "khétčíja"
-    },
-    {
-      "th": "ถุง",
-      "cz": "taška (nákupní)",
-      "sk": "taška (nákupná)",
-      "czph": "thung"
+      "cz": "měrka oleje",
+      "sk": "merka oleja",
+      "th": "สายวัดนํ้ามันเครื่อง",
+      "czph": "sáj vát nám man khrúang",
+      "skph": "sáj vát nám man khrúang"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันอยากตัดผมค่ะ",
-      "cz": "Chci se nechat ostříhat.",
-      "sk": "Chcem sa dať ostrihať.",
-      "czph": "čan ják tat phom kha"
+      "th": "เครื่องยนต์มีปัญหาครับ",
+      "cz": "Motor má problém.",
+      "sk": "Motor má problém.",
+      "czph": "khrúang jon mí pan há khrap"
     },
     {
-      "th": "เรียกแท็กซี่ให้หน่อยครับ",
-      "cz": "Můžete mi zavolat taxi?",
-      "sk": "Môžete mi zavolať taxík?",
-      "czph": "riak thek sí haj nój khrap"
+      "th": "ต้องเปลี่ยนน้ำมันเครื่องแล้วค่ะ",
+      "cz": "Je nutné vyměnit motorový olej.",
+      "sk": "Je nutné vymeniť motorový olej.",
+      "czph": "tóng pélíjn nam man khérüng léu kha"
     },
     {
-      "th": "แอร์ไม่เย็นเลยครับ",
-      "cz": "Klimatizace nefunguje.",
-      "sk": "Klimatizácia nefunguje.",
-      "czph": "é maj jen loéj khrap"
+      "th": "หม้อน้ำรถยนต์รั่ว",
+      "cz": "Chladič auta teče.",
+      "sk": "Chladič auta tečie.",
+      "czph": "mó nam rot jon rúa"
+    },
+    {
+      "th": "สตาร์ทรถไม่ติดครับ",
+      "cz": "Auto nechce nastartovat.",
+      "sk": "Auto nechce naštartovať.",
+      "czph": "satá tha rot maj tyt khrap"
+    },
+    {
+      "th": "แบตเตอรี่รถหมดไฟค่ะ",
+      "cz": "Baterie v autě je vybitá.",
+      "sk": "Batéria v aute je vybitá.",
+      "czph": "béttérý rot mot faj kha"
     }
   ]
 }

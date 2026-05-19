@@ -1,149 +1,181 @@
 {
   "chapter_id": 38,
-  "title_cz": "Nástroje a opravy",
-  "title_sk": "Nástroje a opravy",
-  "title_th": "เครื่องมือและการซ่อมแซม",
+  "title_cz": "Hudební nástroje",
+  "title_sk": "Hudební nástroje",
+  "title_th": "Hudební nástroje",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "เครื่องดนตรี",
       "cz": "hudební nástroje",
       "sk": "hudobné nástroje",
-      "czph": "khrúang dontrý"
+      "th": "เครื่องดนตรี",
+      "czph": "khrúang dontrý",
+      "skph": "khrúang dontrý"
     },
     {
-      "th": "ระนาด",
       "cz": "xylofon",
       "sk": "xylofón",
-      "czph": "ranát"
+      "th": "ระนาด",
+      "czph": "ranát",
+      "skph": "ranát"
     },
     {
-      "th": "ฆ้อง",
       "cz": "gong",
       "sk": "gong",
-      "czph": "khóng"
+      "th": "ฆ้อง",
+      "czph": "khóng",
+      "skph": "khóng"
     },
     {
-      "th": "กลองไทย",
       "cz": "buben (hudeb.)",
       "sk": "bubon (hudeb.)",
-      "czph": "klóng thaj"
+      "th": "กลองไทย",
+      "czph": "klóng thaj",
+      "skph": "klóng thaj"
     },
     {
-      "th": "ฉิ่ง",
       "cz": "činely (malé)",
       "sk": "cimbrá (malé)",
-      "czph": "čing"
+      "th": "ฉิ่ง",
+      "czph": "čing",
+      "skph": "čing"
     },
     {
-      "th": "ซอ",
       "cz": "housle (thajské)",
       "sk": "husle (thajské)",
-      "czph": "só"
+      "th": "ซอ",
+      "czph": "só",
+      "skph": "só"
     },
     {
-      "th": "ขิม",
       "cz": "citera",
       "sk": "cetera",
-      "czph": "khym"
+      "th": "ขิม",
+      "czph": "khym",
+      "skph": "khym"
     },
     {
-      "th": "จะเข้",
       "cz": "loutna",
       "sk": "loutna",
-      "czph": "džakhé"
+      "th": "จะเข้",
+      "czph": "džakhé",
+      "skph": "džakhé"
     },
     {
-      "th": "ขสุ่ย",
       "cz": "flétna",
       "sk": "flétna",
-      "czph": "khluj"
+      "th": "ขสุ่ย",
+      "czph": "khluj",
+      "skph": "khluj"
     },
     {
-      "th": "โกะโตะ",
       "cz": "koto (thaj. hud. nástroj)",
       "sk": "koto (thaj. hud. nástroj)",
-      "czph": "koto"
+      "th": "โกะโตะ",
+      "czph": "koto",
+      "skph": "koto"
     },
     {
-      "th": "ซามิเซง",
       "cz": "sámiseng (thaj. hud. nás.)",
       "sk": "sámiseng (thaj. hud. nás.)",
-      "czph": "sámiseng"
+      "th": "ซามิเซง",
+      "czph": "sámiseng",
+      "skph": "sámiseng"
     },
     {
-      "th": "บิวะ",
       "cz": "biva (thaj.hud.nástroj)",
       "sk": "biva (thaj.hud.nástroj)",
-      "czph": "biva"
+      "th": "บิวะ",
+      "czph": "biva",
+      "skph": "biva"
     },
     {
-      "th": "เปฺยโน",
       "cz": "klavír, piano",
       "sk": "klavír, piano",
-      "czph": "pianó"
+      "th": "เปฺยโน",
+      "czph": "pianó",
+      "skph": "pianó"
     },
     {
-      "th": "ไวโอลิน",
       "cz": "housle",
       "sk": "husle",
-      "czph": "vajólin"
+      "th": "ไวโอลิน",
+      "czph": "vajólin",
+      "skph": "vajólin"
     },
     {
-      "th": "กีตาร์",
       "cz": "kytara",
       "sk": "kytara",
-      "czph": "kýtá"
+      "th": "กีตาร์",
+      "czph": "kýtá",
+      "skph": "kýtá"
     },
     {
-      "th": "ทรัมเพ็ต",
       "cz": "trubka (hud. nástroj)",
       "sk": "trúba (hud. nástroj)",
-      "czph": "thramphet"
+      "th": "ทรัมเพ็ต",
+      "czph": "thramphet",
+      "skph": "thramphet"
     },
     {
-      "th": "แซกโซโฟน",
       "cz": "saxofon",
       "sk": "saxofón",
-      "czph": "séksófón"
+      "th": "แซกโซโฟน",
+      "czph": "séksófón",
+      "skph": "séksófón"
     },
     {
-      "th": "ออร์แกน",
       "cz": "varhany",
       "sk": "varhany",
-      "czph": "ókén"
+      "th": "ออร์แกน",
+      "czph": "ókén",
+      "skph": "ókén"
     },
     {
-      "th": "หีบเพลงเป็า",
       "cz": "harmonika (foukací)",
       "sk": "harmonika (fúkaná)",
-      "czph": "hýp phléng pau"
+      "th": "หีบเพลงเป็า",
+      "czph": "hýp phléng pau",
+      "skph": "hýp phléng pau"
     },
     {
-      "th": "กลองซัด",
       "cz": "tamburína, bubínek",
       "sk": "tamburína, bubínek",
-      "czph": "klóng sat"
+      "th": "กลองซัด",
+      "czph": "klóng sat",
+      "skph": "klóng sat"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันทำแก้วแตกครับ",
-      "cz": "Rozbil jsem sklenici.",
-      "sk": "Rozbil som pohár.",
-      "czph": "čan tham kaéu ték khrap"
+      "th": "ฉันเล่นเปียโนได้นิดหน่อยค่ะ",
+      "cz": "Umím trochu hrát na klavír.",
+      "sk": "Viem trochu hrať na klavíri.",
+      "czph": "čan lén pia nó daj nyt nój kha"
     },
     {
-      "th": "ขอยืมค้อนหน่อยค่ะ",
-      "cz": "Mohu si půjčit kladivo?",
-      "sk": "Môžem si požičať kladivo?",
-      "czph": "khó júm khón nój kha"
+      "th": "เขาเล่นกีตาร์เก่งมากครับ",
+      "cz": "Hraje na kytaru velmi dobře.",
+      "sk": "Hrá na gitaru veľmi dobre.",
+      "czph": "khau lén kýtá kéng mák khrap"
     },
     {
-      "th": "เขามาซ่อมท่อน้ำครับ",
-      "cz": "Přišel opravit potrubí.",
-      "sk": "Prišiel opraviť potrubie.",
-      "czph": "khau má sóm thó nam khrap"
+      "th": "เสียงไวโอลินเพราะจัง",
+      "cz": "Zvuk houslí je nádherný.",
+      "sk": "Zvuk huslí je nádherný.",
+      "czph": "siang vajólin phro džang"
+    },
+    {
+      "th": "คุณเป่าขลุ่ยเป็นไหมคะ",
+      "cz": "Umíš hrát na flétnu?",
+      "sk": "Vieš hrať na flaute?",
+      "czph": "khun pao khluj pen maj kha"
+    },
+    {
+      "th": "เราจะไปเรียนตีกลองพรุ่งนี้ครับ",
+      "cz": "Zítra jdeme na lekci hry na bubny.",
+      "sk": "Zajtra ideme na lekciu hry na bubny.",
+      "czph": "rao dža paj rýjan tý klóng phrung ný khrap"
     }
   ]
 }

@@ -1,149 +1,181 @@
 {
   "chapter_id": 43,
-  "title_cz": "Umění a kultura",
-  "title_sk": "Umenie a kultúra",
-  "title_th": "ศิลปะและวัฒนธรรม",
+  "title_cz": "Zelenina",
+  "title_sk": "Zelenina",
+  "title_th": "Zelenina",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ร เรือ",
-      "cz": "ró rúa",
-      "sk": "ró rúa",
-      "czph": "loď"
+      "cz": "zelenina",
+      "sk": "zelenina",
+      "th": "ผัก",
+      "czph": "phak",
+      "skph": "phak"
     },
     {
-      "th": "ล ลิง",
-      "cz": "ló ling",
-      "sk": "ló ling",
-      "czph": "opice"
+      "cz": "zelí (čínské)",
+      "sk": "kapusta (čínska)",
+      "th": "ผักกาดขาว",
+      "czph": "phak kát kháu",
+      "skph": "phak kát kháu"
     },
     {
-      "th": "ว แหวน",
-      "cz": "vó vén",
-      "sk": "vó vén",
-      "czph": "prsten"
+      "cz": "zelí",
+      "sk": "zelí",
+      "th": "กะหลํ่าปลี",
+      "czph": "kalamplí",
+      "skph": "kalamplí"
     },
     {
-      "th": "ศ ศาลา",
-      "cz": "só sálá",
-      "sk": "só sálá",
-      "czph": "sálá (přístřeší)"
+      "cz": "květák",
+      "sk": "kveták",
+      "th": "ดอกกะหลํ่า",
+      "czph": "dók kalam",
+      "skph": "dók kalam"
     },
     {
-      "th": "ษ ฤษี",
-      "cz": "só rúsí",
-      "sk": "só rúsí",
-      "czph": "poustevník"
+      "cz": "hlávkový salát",
+      "sk": "hlávkový šalát",
+      "th": "ผักกาดหอม",
+      "czph": "phak kát hóm",
+      "skph": "phak kát hóm"
     },
     {
-      "th": "ส เสือ",
-      "cz": "só súa",
-      "sk": "só súa",
-      "czph": "tygr"
+      "cz": "brokolice",
+      "sk": "brokolica",
+      "th": "บรอคเคอลี่",
+      "czph": "brók khélí",
+      "skph": "brók khélí"
     },
     {
-      "th": "ห หีบ",
-      "cz": "hó hýb",
-      "sk": "hó hýb",
-      "czph": "krabice"
+      "cz": "špenát",
+      "sk": "špenát",
+      "th": "ผักขม",
+      "czph": "phak khom",
+      "skph": "phak khom"
     },
     {
-      "th": "ฬ จฬา",
-      "cz": "ló džulá",
-      "sk": "ló džulá",
-      "czph": "drak - hvězda"
+      "cz": "celer",
+      "sk": "celer",
+      "th": "คื่นฉาย",
+      "czph": "khúnčáj",
+      "skph": "khúnčáj"
     },
     {
-      "th": "อ อ่าง",
-      "cz": "ó áng",
-      "sk": "ó áng",
-      "czph": "umyvadlo"
+      "cz": "petržel",
+      "sk": "petržel",
+      "th": "พักชีฝรั่ง",
+      "czph": "phak čí farang",
+      "skph": "phak čí farang"
     },
     {
-      "th": "ฮ นกฮุก",
-      "cz": "hó nok húk",
-      "sk": "hó nok húk",
-      "czph": "sova"
+      "cz": "koriandr",
+      "sk": "koriander",
+      "th": "ผักชี",
+      "czph": "phak čí",
+      "skph": "phak čí"
     },
     {
-      "th": "สระ",
-      "cz": "samohlásky",
-      "sk": "samohlásky",
-      "czph": "sa ra"
+      "cz": "ředkev",
+      "sk": "reďkovka",
+      "th": "หัวผักกาด",
+      "czph": "húa phak kát",
+      "skph": "húa phak kát"
     },
     {
-      "th": "ปฏิทิน",
-      "cz": "kalendář",
-      "sk": "kalendár",
-      "czph": "patythyn"
+      "cz": "červená řepa",
+      "sk": "červená repa",
+      "th": "หัวผักกาดหวาน",
+      "czph": "húa phak kát ván",
+      "skph": "húa phak kát ván"
     },
     {
-      "th": "เดือนมกราคม",
-      "cz": "leden",
-      "sk": "leden",
-      "czph": "dúan makarákhom"
+      "cz": "tuřín",
+      "sk": "tuřín",
+      "th": "หัวผักกาดฝรั่ง",
+      "czph": "húa phak kát farang",
+      "skph": "húa phak kát farang"
     },
     {
-      "th": "เดือนกุมภาพันธ์",
-      "cz": "únor",
-      "sk": "február",
-      "czph": "dúan kumpcháphan"
+      "cz": "mrkev, karotka",
+      "sk": "mrkva, karotka",
+      "th": "แครอท",
+      "czph": "khérót",
+      "skph": "khérót"
     },
     {
-      "th": "เดือนมีนาคม",
-      "cz": "březen",
-      "sk": "marec",
-      "czph": "dúan mínákhom"
+      "cz": "cibule (červená)",
+      "sk": "cibule (červená)",
+      "th": "หวั หอมแดง",
+      "czph": "húa hóm déng",
+      "skph": "húa hóm déng"
     },
     {
-      "th": "เดือนเมษายน",
-      "cz": "duben",
-      "sk": "apríl",
-      "czph": "dúan mésájon"
+      "cz": "cibule",
+      "sk": "cibuľa",
+      "th": "หัวหอมใหญ่",
+      "czph": "húa hóm jaj",
+      "skph": "húa hóm jaj"
     },
     {
-      "th": "เดือนพฦษภาคม",
-      "cz": "květen",
-      "sk": "máj",
-      "czph": "dúan pht phá khom"
+      "cz": "cibule (mladá)",
+      "sk": "cibuľa (mladá)",
+      "th": "ต้นหอม",
+      "czph": "ton hóm",
+      "skph": "ton hóm"
     },
     {
-      "th": "เดือนมิถุนายน",
-      "cz": "červen",
-      "sk": "jún",
-      "czph": "dúan mithunájon"
+      "cz": "chřest",
+      "sk": "špargľa",
+      "th": "หน่อไม้ฝรั่ง",
+      "czph": "nó maj farang",
+      "skph": "nó maj farang"
     },
     {
-      "th": "เดือนกรกฎาคม",
-      "cz": "červenec",
-      "sk": "červenec",
-      "czph": "dúan karakadákhom"
+      "cz": "okurka",
+      "sk": "uhorka",
+      "th": "แตงกวา",
+      "czph": "téngkvá",
+      "skph": "téngkvá"
     },
     {
-      "th": "เดือนสิงหาคม",
-      "cz": "srpen",
-      "sk": "august",
-      "czph": "dúan singhákhom"
+      "cz": "dýně, tykev",
+      "sk": "tekvica, tekvica",
+      "th": "ฟักทอง",
+      "czph": "fak thóng",
+      "skph": "fak thóng"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันชอบดูภาพวาดนี้ค่ะ",
-      "cz": "Tento obraz se mi líbí.",
-      "sk": "Tento obraz sa mi páči.",
-      "czph": "čan čóp dú pháp vát ný kha"
+      "th": "ผักกาดขาวเอามาทำซุปอร่อยค่ะ",
+      "cz": "Čínské zelí je výborné do polévky.",
+      "sk": "Čínska kapusta je výborná do polievky.",
+      "czph": "phak kát kháu ao má tham sup arój kha"
     },
     {
-      "th": "วัฒนธรรมไทยน่าสนใจมากครับ",
-      "cz": "Thajská kultura je velmi zajímavá.",
-      "sk": "Thajská kultúra je veľmi zaujímavá.",
-      "czph": "vatna tham thaj ná son džaj mák khrap"
+      "th": "ฉันชอบกินมะเขือเทศสด",
+      "cz": "Rád jím čerstvá rajčata.",
+      "sk": "Rád jem čerstvé paradajky.",
+      "czph": "čan čóp kin makhúa thét sot"
     },
     {
-      "th": "พรุ่งนี้เราจะไปพิพิธภัณฑ์ครับ",
-      "cz": "Zítra jdeme do muzea.",
-      "sk": "Zajtra ideme do múzea.",
-      "czph": "phrung ný rao dža paj phi phit phan khrap"
+      "th": "ใส่กระเทียมลงไปผัดให้หอมครับ",
+      "cz": "Přidejte česnek a osmahněte, aby voněl.",
+      "sk": "Pridajte cesnak a osmažte, aby voňal.",
+      "czph": "saj krathyjam long paj phat haj hóm khrap"
+    },
+    {
+      "th": "หอมใหญ่ใช้ทำอาหารได้หลายอย่างค่ะ",
+      "cz": "Cibuli lze použít v mnoha pokrmech.",
+      "sk": "Cibuľu možno použiť v mnohých pokrmoch.",
+      "czph": "hóm jaj čaj tham á hán daj láj jáng kha"
+    },
+    {
+      "th": "พริกขี้หนูเผ็ดมากระวังนะครับ",
+      "cz": "Malé chilli papričky jsou velmi pálivé, buďte opatrní.",
+      "sk": "Malé čili papričky sú veľmi pikantné, buďte opatrní.",
+      "czph": "phrik khí nú phet mák ra vang na khrap"
     }
   ]
 }

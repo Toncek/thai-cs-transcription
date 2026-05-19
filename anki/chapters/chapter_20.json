@@ -1,149 +1,181 @@
 {
   "chapter_id": 20,
-  "title_cz": "Zdraví a medicína",
-  "title_sk": "Zdravie a medicína",
-  "title_th": "สุขภาพและการแพทย์",
+  "title_cz": "Čas",
+  "title_sk": "Čas",
+  "title_th": "Čas",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "ร้ยเอ็ด",
-      "cz": "stojedna",
-      "sk": "stojedna",
-      "czph": "rój ét"
+      "cz": "čas",
+      "sk": "čas",
+      "th": "เวลา",
+      "czph": "velá",
+      "skph": "velá"
     },
     {
-      "th": "สองร้อย",
-      "cz": "dvěstě",
-      "sk": "dvesto",
-      "czph": "sóng rój"
+      "cz": "hodiny (nky) (…hodin)",
+      "sk": "hodiny (nky) (…hodín)",
+      "th": "นาฬิกา",
+      "czph": "náliká",
+      "skph": "náliká"
     },
     {
-      "th": "สวมร้อย",
-      "cz": "třista",
-      "sk": "tristo",
-      "czph": "sám rój"
+      "cz": "hodina",
+      "sk": "hodina",
+      "th": "ชั่วโนง",
+      "czph": "čúa móng",
+      "skph": "čúa móng"
     },
     {
-      "th": "พัน",
-      "cz": "tisíc",
-      "sk": "tisíc",
-      "czph": "phan"
+      "cz": "minuta",
+      "sk": "minúta",
+      "th": "นาที",
+      "czph": "náthý",
+      "skph": "náthý"
     },
     {
-      "th": "หมื่น",
-      "cz": "deset tisíc",
-      "sk": "desiat tisíc",
-      "czph": "mún"
+      "cz": "vteřina",
+      "sk": "sekunda",
+      "th": "วินาที",
+      "czph": "vináthý",
+      "skph": "vináthý"
     },
     {
-      "th": "แสน",
-      "cz": "sto tisíc",
-      "sk": "sto tisíc",
-      "czph": "saén"
+      "cz": "jedna hodina",
+      "sk": "jedna hodina",
+      "th": "ตีหนฃ่ง",
+      "czph": "tý nung",
+      "skph": "tý nung"
     },
     {
-      "th": "ล้าน",
-      "cz": "milion",
-      "sk": "milión",
-      "czph": "lán"
+      "cz": "dvě hodiny",
+      "sk": "dve hodiny",
+      "th": "ตีสอง",
+      "czph": "tý sóng",
+      "skph": "tý sóng"
     },
     {
-      "th": "ครึ่ง",
-      "cz": "půl",
-      "sk": "polovica",
-      "czph": "khrúng"
+      "cz": "tři hodiny",
+      "sk": "tři hodiny",
+      "th": "ตีสาม",
+      "czph": "tý sám",
+      "skph": "tý sám"
     },
     {
-      "th": "เศษหนึ่งส่วนสอง",
-      "cz": "polovina (mat.)",
-      "sk": "polovica (mat.)",
-      "czph": "sét nung súan sóng"
+      "cz": "čtyři hodiny",
+      "sk": "štyri hodiny",
+      "th": "ตีสี",
+      "czph": "tý sí",
+      "skph": "tý sí"
     },
     {
-      "th": "ศูนย์จุดห้า",
-      "cz": "nula celá pět (0,5)",
-      "sk": "nula celá päť (0,5)",
-      "czph": "sún džut há"
+      "cz": "pět hodin",
+      "sk": "päť hodín",
+      "th": "ตีห้า",
+      "czph": "tý há",
+      "skph": "tý há"
     },
     {
-      "th": "คูณ",
-      "cz": "násobit (mat.)",
-      "sk": "násobiť (mat.)",
-      "czph": "khún"
+      "cz": "šest hodin",
+      "sk": "šesť hodín",
+      "th": "หกโมงเช้า",
+      "czph": "hok móng čau",
+      "skph": "hok móng čau"
     },
     {
-      "th": "สองเท่า",
-      "cz": "dva krát (2x)",
-      "sk": "dva krát (2x)",
-      "czph": "sóng thau"
+      "cz": "sedm hodin",
+      "sk": "sedem hodín",
+      "th": "เจ็ดโมงเช้า",
+      "czph": "džet móng čau",
+      "skph": "džet móng čau"
     },
     {
-      "th": "เท่ากับ",
-      "cz": "rovná se (=)",
-      "sk": "rovná sa (=)",
-      "czph": "tháu kap"
+      "cz": "osm hodin",
+      "sk": "osem hodín",
+      "th": "แปดโมงเช้า",
+      "czph": "paét móng čau",
+      "skph": "paét móng čau"
     },
     {
-      "th": "สามทับส ี่",
-      "cz": "tři lomeno čtyřmi",
-      "sk": "tri delené štyrmi",
-      "czph": "sám thab sí"
+      "cz": "devět hodin",
+      "sk": "devět hodin",
+      "th": "เก้าโมงเช้า",
+      "czph": "kau móng čau",
+      "skph": "kau móng čau"
     },
     {
-      "th": "เสษสามส่วนสี่",
-      "cz": "třičtvrtiny",
-      "sk": "tri štvrtiny",
-      "czph": "sét sám súan sí"
+      "cz": "deset hodin",
+      "sk": "desať hodín",
+      "th": "สิบโมงเช้า",
+      "czph": "sip móng čau",
+      "skph": "sip móng čau"
     },
     {
-      "th": "หาร",
-      "cz": "dělit (celek)",
-      "sk": "delenie (celý)",
-      "czph": "hán"
+      "cz": "jedenáct hodin",
+      "sk": "jedenásť hodín",
+      "th": "สิบเอ็ดโมงเช้า",
+      "czph": "sip et móng čau",
+      "skph": "sip et móng čau"
     },
     {
-      "th": "บวก",
-      "cz": "plus (mat.)",
-      "sk": "plus (mat.)",
-      "czph": "búak"
+      "cz": "dvanáct hod., poledne",
+      "sk": "dvanásť hod., polednie",
+      "th": "เทียง",
+      "czph": "thýjang",
+      "skph": "thýjang"
     },
     {
-      "th": "หมายถึง",
-      "cz": "plus (znaménko +)",
-      "sk": "plus (znaménko +)",
-      "czph": "máj thung"
+      "cz": "třináct hodin",
+      "sk": "trinásť hodín",
+      "th": "บ่ายโมง",
+      "czph": "báj móng",
+      "skph": "báj móng"
     },
     {
-      "th": "ลบ",
-      "cz": "minus (mat.)",
-      "sk": "mínus (mat.)",
-      "czph": "lob"
+      "cz": "čtrnáct hodin",
+      "sk": "štrnásť hodín",
+      "th": "บ่ายสองโมง",
+      "czph": "báj sóng móng",
+      "skph": "báj sóng móng"
     },
     {
-      "th": "ผลบวก",
-      "cz": "součet (mat)",
-      "sk": "súčet (mat)",
-      "czph": "phon búak"
+      "cz": "patnáct hodin",
+      "sk": "patnáct hodin",
+      "th": "บ่ายสามโนง",
+      "czph": "báj sám móng",
+      "skph": "báj sám móng"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันไม่สบายค่ะ",
-      "cz": "Jsem nemocná.",
-      "sk": "Som chorá.",
-      "czph": "čan maj sabáj kha"
+      "th": "คำนี้แปลว่าอะไรครับ",
+      "cz": "Co znamená toto slovo?",
+      "sk": "Čo znamená toto slovo?",
+      "czph": "kham ný pén vá a raj khrap"
     },
     {
-      "th": "ปวดหัวมากเลยครับ",
-      "cz": "Hrozně mě bolí hlava.",
-      "sk": "Veľmi ma bolí hlava.",
-      "czph": "puat húa mák loéj khrap"
+      "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
+      "cz": "Učím se thajsky.",
+      "sk": "Učím sa po thajsky.",
+      "czph": "čan kam lang rýjan phá sá thaj kha"
     },
     {
-      "th": "ต้องกินยาหลังอาหารครับ",
-      "cz": "Musíte brát léky po jídle.",
-      "sk": "Musíte brať lieky po jedle.",
-      "czph": "tóng kin já lang á hán khrap"
+      "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
+      "cz": "Thajská výslovnost je trochu těžká.",
+      "sk": "Thajská výslovnosť je trochu ťažká.",
+      "czph": "phá sá thaj aok siang ják nyt nój"
+    },
+    {
+      "th": "ฉันเข้าใจแล้วครับ",
+      "cz": "Už rozumím.",
+      "sk": "Už rozumiem.",
+      "czph": "čan khao džaj léu khrap"
+    },
+    {
+      "th": "ขอบคุณที่สอนฉันค่ะ",
+      "cz": "Děkuji, že mě učíte.",
+      "sk": "Ďakujem, že ma učíte.",
+      "czph": "khóp khun thí són čan kha"
     }
   ]
 }

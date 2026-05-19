@@ -1,149 +1,181 @@
 {
   "chapter_id": 34,
-  "title_cz": "Služby",
-  "title_sk": "Služby",
-  "title_th": "บริการ",
+  "title_cz": "Úklid",
+  "title_sk": "Úklid",
+  "title_th": "Úklid",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "ตรงนี้",
-      "cz": "právě zde, přesně",
-      "sk": "presne tu, presne",
-      "czph": "trong ný"
+      "cz": "úklid, praní",
+      "sk": "upratovanie, pranie",
+      "th": "ชําระล้าง",
+      "czph": "čam ra láng",
+      "skph": "čam ra láng"
     },
     {
-      "th": "ที่นั่น",
-      "cz": "tam",
-      "sk": "tam",
-      "czph": "thý nan"
+      "cz": "žehlící prkno",
+      "sk": "žehliaca doska",
+      "th": "ที่รองรีด",
+      "czph": "thý róng rýt",
+      "skph": "thý róng rýt"
     },
     {
-      "th": "ที่โน่น",
-      "cz": "tamhle",
-      "sk": "tamto",
-      "czph": "thý nón"
+      "cz": "pračka",
+      "sk": "pračka",
+      "th": "เครื่องซักผ้า",
+      "czph": "khrúang sak phá",
+      "skph": "khrúang sak phá"
     },
     {
-      "th": "ติดข้าง",
-      "cz": "vedle sebe, těsně",
-      "sk": "vedle sebe, těsně",
-      "czph": "tyt kháng"
+      "cz": "ždímačka",
+      "sk": "šťavač",
+      "th": "เครื่องอบผ้า",
+      "czph": "khrúang op phá",
+      "skph": "khrúang op phá"
     },
     {
-      "th": "ข้าม",
-      "cz": "přes (co, něco)",
-      "sk": "cez (čo, niečo)",
-      "czph": "khám"
+      "cz": "vědro, kbelík",
+      "sk": "vedro, kýbeľ",
+      "th": "ถังนํ้า",
+      "czph": "tháng nám",
+      "skph": "thang nám"
     },
     {
-      "th": "ตรง",
-      "cz": "přímo, rovně",
-      "sk": "priamo, rovno",
-      "czph": "trong"
+      "cz": "koště, smeták",
+      "sk": "metla, zametač",
+      "th": "ไม้กวาด",
+      "czph": "máj kvát",
+      "skph": "máj kvát"
     },
     {
-      "th": "ฝั้งโน้น",
-      "cz": "na druhé straně",
-      "sk": "na druhej strane",
-      "czph": "fang nón"
+      "cz": "mop (hadrový smeták)",
+      "sk": "mop (handrový zametač)",
+      "th": "ไม้ฦ๊พึ้น",
+      "czph": "máj thú phún",
+      "skph": "máj thú phún"
     },
     {
-      "th": "ตรงมุม",
-      "cz": "na rohu",
-      "sk": "na rohu",
-      "czph": "trongmum"
+      "cz": "smeták z peří",
+      "sk": "zametač z pier",
+      "th": "ไม้ขนไก่",
+      "czph": "máj khon kaj",
+      "skph": "máj khon kaj"
     },
     {
-      "th": "ดา้ นหม้า",
-      "cz": "před",
-      "sk": "pred",
-      "czph": "dán ná"
+      "cz": "žehlička",
+      "sk": "žehlička",
+      "th": "เตารีด",
+      "czph": "tau rýt",
+      "skph": "tau rýt"
     },
     {
-      "th": "ตรงปลาย",
-      "cz": "na konci",
-      "sk": "na konci",
-      "czph": "trong pláj"
+      "cz": "kartáč",
+      "sk": "kefa",
+      "th": "แปรง",
+      "czph": "préng",
+      "skph": "préng"
     },
     {
-      "th": "ตรงกลาง",
-      "cz": "uprostřed",
-      "sk": "uprostred",
-      "czph": "trong kláng"
+      "cz": "hadr (na mytí)",
+      "sk": "handra (na umývanie)",
+      "th": "ผ้าขี้ริ้ว",
+      "czph": "phá khý ryu",
+      "skph": "phá khý ryu"
     },
     {
-      "th": "ต่อจาก",
-      "cz": "vedle (čeho)",
-      "sk": "vedľa (niečo)",
-      "czph": "tó džák"
+      "cz": "kolík na prádlo",
+      "sk": "špendlík na prádlo",
+      "th": "ไม้หนีบผ้า",
+      "czph": "máj nýp phá",
+      "skph": "máj nýp phá"
     },
     {
-      "th": "เยื้อง",
-      "cz": "přes (napříč)",
-      "sk": "cez (napriac)",
-      "czph": "júang"
+      "cz": "vysavač",
+      "sk": "vysávač",
+      "th": "เครื่องดูดฝุ็น",
+      "czph": "khrúang dút fun",
+      "skph": "khrúang dút fun"
     },
     {
-      "th": "ฝั้งตรงข้าม",
-      "cz": "naproti (od)",
-      "sk": "naproti (od)",
-      "czph": "fang trong khám"
+      "cz": "lopatka na smetí",
+      "sk": "lopatka na smetí",
+      "th": "ที่ตักผง",
+      "czph": "thý tak phong",
+      "skph": "thý tak phong"
     },
     {
-      "th": "รอบ",
-      "cz": "kolem, okolo",
-      "sk": "okolo, okolo",
-      "czph": "róp"
+      "cz": "hadice",
+      "sk": "hadice",
+      "th": "สายยาง",
+      "czph": "sáj jáng",
+      "skph": "sáj jáng"
     },
     {
-      "th": "ใกล้ ๆ",
-      "cz": "blízko, blizoučko",
-      "sk": "blízko, blízkoučko",
-      "czph": "klaj klaj"
+      "cz": "bělicí prostředek",
+      "sk": "bieliaci prostriedok",
+      "th": "นํ้ายาฟอกขาว",
+      "czph": "nám já fók kháu",
+      "skph": "nám já fók kháu"
     },
     {
-      "th": "(เมื่อ) ก่อน",
-      "cz": "před (časově)",
-      "sk": "pred (časovo)",
-      "czph": "(múa) kón"
+      "cz": "rozprašovač",
+      "sk": "rozprašovač",
+      "th": "สเปรย์อัดกลีบ",
+      "czph": "sapré at klíp",
+      "skph": "sapré at klíp"
     },
     {
-      "th": "ตอนนี้",
-      "cz": "teď, v tomto okamžiku",
-      "sk": "teraz, v tomto okamihu",
-      "czph": "tón ný"
+      "cz": "suchý čistič (chem.)",
+      "sk": "suchý čistič (chem.)",
+      "th": "นํ้ายาซักแห้ง",
+      "czph": "nám já sak héng",
+      "skph": "nám já sak héng"
     },
     {
-      "th": "เวลานี้",
-      "cz": "nyní, v tuto dobu",
-      "sk": "nyní, v tuto dobu",
-      "czph": "vélá ný"
+      "cz": "čistič oken (chem.)",
+      "sk": "čistič okien (chem.)",
+      "th": "นํ้ายาเช็ดกระจก",
+      "czph": "nám já čet kradžok",
+      "skph": "nám já čet kradžok"
     },
     {
-      "th": "เวลาที",
-      "cz": "v dobu kdy …, až",
-      "sk": "v dobu keď …, až",
-      "czph": "vélá thý"
+      "cz": "změkčovadlo (chem.)",
+      "sk": "zmierňovač (chem.)",
+      "th": "นํ้ายาปรับผ้านุ่ม",
+      "czph": "nam já prap phá num",
+      "skph": "nám já prap phá num"
     }
   ],
   "sentences": [
     {
-      "th": "บริการที่นี่ดีมากครับ",
-      "cz": "Služby jsou zde velmi dobré.",
-      "sk": "Služby sú tu veľmi dobré.",
-      "czph": "bori kán thí ný dý mák khrap"
+      "th": "ฉันกำลังกวาดพื้นอยู่ค่ะ",
+      "cz": "Právě zametám podlahu.",
+      "sk": "Práve zametám podlahu.",
+      "czph": "čan kam lang kvát phún jú kha"
     },
     {
-      "th": "ฉันต้องการความช่วยเหลือค่ะ",
-      "cz": "Potřebuji pomoc.",
-      "sk": "Potrebujem pomoc.",
-      "czph": "čan tóng kán khuaám čuaj lúa kha"
+      "th": "คุณช่วยถูบ้านหน่อยได้ไหมครับ",
+      "cz": "Můžeš, prosím, vytřít dům?",
+      "sk": "Môžeš, prosím, zotrieť dom?",
+      "czph": "khun čuaj thú bán nój daj maj khrap"
     },
     {
-      "th": "มีร้านซักรีดแถวนี้ไหมครับ",
-      "cz": "Je tady někde prádelna?",
-      "sk": "Je tu niekde práčovňa?",
-      "czph": "mí rán sak rýt théu ný maj khrap"
+      "th": "ถังขยะเต็มแล้ว",
+      "cz": "Odpadkový koš je plný.",
+      "sk": "Odpadkový kôš je plný.",
+      "czph": "thang khaja tem léu"
+    },
+    {
+      "th": "ไม้กวาดอยู่หลังประตูค่ะ",
+      "cz": "Koště je za dveřmi.",
+      "sk": "Metla je za dverami.",
+      "czph": "máj kvát jú lang pona tú kha"
+    },
+    {
+      "th": "เราต้องล้างจานทุกวันครับ",
+      "cz": "Musíme mýt nádobí každý den.",
+      "sk": "Musíme umývať riad každý deň.",
+      "czph": "rao tóng láng džán thuk van khrap"
     }
   ]
 }

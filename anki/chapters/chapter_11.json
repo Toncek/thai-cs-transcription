@@ -1,149 +1,181 @@
 {
   "chapter_id": 11,
-  "title_cz": "Dům a byt",
-  "title_sk": "Dom a byt",
-  "title_th": "บ้านและอพาร์ตเมนต์",
+  "title_cz": "Číslice",
+  "title_sk": "Číslice",
+  "title_th": "Číslice",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "บ้าน",
-      "cz": "dům",
-      "sk": "dom",
-      "czph": "bán"
+      "cz": "číslice",
+      "sk": "číslice",
+      "th": "ตัวเลข",
+      "czph": "túa lék",
+      "skph": "túa lék"
     },
     {
-      "th": "หลังคา",
-      "cz": "střecha šikmá",
-      "sk": "šikmá strecha",
-      "czph": "lang khá"
+      "cz": "nula",
+      "sk": "nula",
+      "th": "ศูนย์",
+      "czph": "sún",
+      "skph": "sún"
     },
     {
-      "th": "ดาดฟา",
-      "cz": "střecha rovná",
-      "sk": "střecha rovná",
-      "czph": "dád fá"
+      "cz": "jedna",
+      "sk": "jedna",
+      "th": "หนึ่ง",
+      "czph": "nung",
+      "skph": "nung"
     },
     {
-      "th": "เสาอากาศ",
-      "cz": "anténa",
-      "sk": "anténa",
-      "czph": "sau ákát"
+      "cz": "dvě",
+      "sk": "dve",
+      "th": "สอง",
+      "czph": "sóng",
+      "skph": "sóng"
     },
     {
-      "th": "จานดาวเทียม",
-      "cz": "anténa satelitní",
-      "sk": "satelitná anténa",
-      "czph": "džán dáu thiam"
+      "cz": "tři",
+      "sk": "tri",
+      "th": "สาม",
+      "czph": "sám",
+      "skph": "sám"
     },
     {
-      "th": "หน้าต่าง",
-      "cz": "okno",
-      "sk": "okno",
-      "czph": "nátáng"
+      "cz": "čtyři",
+      "sk": "štyri",
+      "th": "สี่",
+      "czph": "sí",
+      "skph": "sí"
     },
     {
-      "th": "ระเบียง",
-      "cz": "balkón",
-      "sk": "balkón",
-      "czph": "rabíjang"
+      "cz": "pět",
+      "sk": "päť",
+      "th": "ห้า",
+      "czph": "há",
+      "skph": "há"
     },
     {
-      "th": "ประต ู",
-      "cz": "dveře",
-      "sk": "dvere",
-      "czph": "pratú"
+      "cz": "šest",
+      "sk": "šesť",
+      "th": "หก",
+      "czph": "hok",
+      "skph": "hok"
     },
     {
-      "th": "สวน",
-      "cz": "zahrada",
-      "sk": "zahrada",
-      "czph": "suan"
+      "cz": "sedm",
+      "sk": "sedm",
+      "th": "เจ็ด",
+      "czph": "džet",
+      "skph": "džet"
     },
     {
-      "th": "บันได",
-      "cz": "žebřík",
-      "sk": "rebrík",
-      "czph": "bandaj"
+      "cz": "osm",
+      "sk": "osem",
+      "th": "แปด",
+      "czph": "paét",
+      "skph": "paét"
     },
     {
-      "th": "โรงรถ",
-      "cz": "garáž",
-      "sk": "garáž",
-      "czph": "róng rot"
+      "cz": "devět",
+      "sk": "deväť",
+      "th": "เก้า",
+      "czph": "kau",
+      "skph": "kau"
     },
     {
-      "th": "ห้องเก็บของ",
-      "cz": "sklad, kůlna",
-      "sk": "sklad, stodola",
-      "czph": "hóng kep khong"
+      "cz": "deset",
+      "sk": "desiat",
+      "th": "สิบ",
+      "czph": "sip",
+      "skph": "sip"
     },
     {
-      "th": "ประตูเหล็กม้วน",
-      "cz": "roleta",
-      "sk": "roleta",
-      "czph": "pratú lek muan"
+      "cz": "jedenáct",
+      "sk": "jedenásť",
+      "th": "สิบเอ็ด",
+      "czph": "sip et",
+      "skph": "sip et"
     },
     {
-      "th": "สนามหญา",
-      "cz": "trávník",
-      "sk": "trávnik",
-      "czph": "sanám já"
+      "cz": "dvanáct",
+      "sk": "dvanásť",
+      "th": "สิบสอง",
+      "czph": "sip sóng",
+      "skph": "sip sóng"
     },
     {
-      "th": "ลาน",
-      "cz": "trávník před domem",
-      "sk": "trávník před domem",
-      "czph": "lán"
+      "cz": "třináct",
+      "sk": "třináct",
+      "th": "สิบสาม",
+      "czph": "sip sám",
+      "skph": "sip sám"
     },
     {
-      "th": "รั้ว",
-      "cz": "plot",
-      "sk": "plot",
-      "czph": "rúa"
+      "cz": "dvacet",
+      "sk": "dvadsať",
+      "th": "ยี่สิบ",
+      "czph": "jí sip",
+      "skph": "jí sip"
     },
     {
-      "th": "รั้วบ้าน",
-      "cz": "plot kolem domu",
-      "sk": "plot okolo domu",
-      "czph": "rúa bán"
+      "cz": "dvacet jedna",
+      "sk": "dvadsať jedna",
+      "th": "ยี่สิบเอ็ด",
+      "czph": "jí sip et",
+      "skph": "jí sip et"
     },
     {
-      "th": "ประตูรั้ว",
-      "cz": "vrata, brána",
-      "sk": "vráta, brána",
-      "czph": "pratú rúa"
+      "cz": "dvacet dva",
+      "sk": "dvadsať dva",
+      "th": "ยี่สิบสอง",
+      "czph": "jí sip sóng",
+      "skph": "jí sip sóng"
     },
     {
-      "th": "ออด",
-      "cz": "zvonek (domovní)",
-      "sk": "zvonček (domový)",
-      "czph": "ót"
+      "cz": "třicet",
+      "sk": "tridsať",
+      "th": "สามสิบ",
+      "czph": "sám sip",
+      "skph": "sám sip"
     },
     {
-      "th": "ปายชื่อ",
-      "cz": "domovní deska",
-      "sk": "domová doska",
-      "czph": "páj čú"
+      "cz": "sto",
+      "sk": "sto",
+      "th": "ร้อย",
+      "czph": "rój",
+      "skph": "rój"
     }
   ],
   "sentences": [
     {
-      "th": "บ้านของฉันใหญ่มากค่ะ",
-      "cz": "Můj dům je velmi velký.",
-      "sk": "Môj dom je veľmi veľký.",
-      "czph": "bán khóng čan jaj mák kha"
+      "th": "คำนี้แปลว่าอะไรครับ",
+      "cz": "Co znamená toto slovo?",
+      "sk": "Čo znamená toto slovo?",
+      "czph": "kham ný pén vá a raj khrap"
     },
     {
-      "th": "อพาร์ตเมนต์นี้มีสามห้องนอนครับ",
-      "cz": "Tento byt má tři ložnice.",
-      "sk": "Tento byt má tri spálne.",
-      "czph": "apháta mén ný mí sám hóng nón khrap"
+      "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
+      "cz": "Učím se thajsky.",
+      "sk": "Učím sa po thajsky.",
+      "czph": "čan kam lang rýjan phá sá thaj kha"
     },
     {
-      "th": "เราเพิ่งย้ายบ้านใหม่ครับ",
-      "cz": "Právě jsme se přestěhovali.",
-      "sk": "Práve sme sa presťahovali.",
-      "czph": "rao phöng jáj bán maj khrap"
+      "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
+      "cz": "Thajská výslovnost je trochu těžká.",
+      "sk": "Thajská výslovnosť je trochu ťažká.",
+      "czph": "phá sá thaj aok siang ják nyt nój"
+    },
+    {
+      "th": "ฉันเข้าใจแล้วครับ",
+      "cz": "Už rozumím.",
+      "sk": "Už rozumiem.",
+      "czph": "čan khao džaj léu khrap"
+    },
+    {
+      "th": "ขอบคุณที่สอนฉันค่ะ",
+      "cz": "Děkuji, že mě učíte.",
+      "sk": "Ďakujem, že ma učíte.",
+      "czph": "khóp khun thí són čan kha"
     }
   ]
 }

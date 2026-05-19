@@ -1,149 +1,181 @@
 {
   "chapter_id": 36,
-  "title_cz": "Jídlo doma",
-  "title_sk": "Jedlo doma",
-  "title_th": "อาหารที่บ้าน",
+  "title_cz": "Koníčky, záliby",
+  "title_sk": "Koníčky, záliby",
+  "title_th": "Koníčky, záliby",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "สีเขียว",
-      "cz": "zelený",
-      "sk": "zelený",
-      "czph": "sí khýjau"
+      "cz": "hobby, koníčky",
+      "sk": "hobby, koníčky",
+      "th": "งานอดิเรก",
+      "czph": "ngán adýrek",
+      "skph": "ngán adýrek"
     },
     {
-      "th": "สีนํ้าตาล",
-      "cz": "hnědý",
-      "sk": "hnedý",
-      "czph": "sí nám tán"
+      "cz": "sbírat známky (pošt.)",
+      "sk": "zbierať známky (pošt.)",
+      "th": "สะสมแสตมป",
+      "czph": "sasom satém",
+      "skph": "sasom satém"
     },
     {
-      "th": "สีเทา",
-      "cz": "šedý",
-      "sk": "šedý",
-      "czph": "sí thau"
+      "cz": "číst knihu",
+      "sk": "číst knihu",
+      "th": "อ่านหนังสือ",
+      "czph": "án nangsú",
+      "skph": "án nangsú"
     },
     {
-      "th": "สีดํา",
-      "cz": "černý",
-      "sk": "čierny",
-      "czph": "sí dam"
+      "cz": "poslouchat hudbu",
+      "sk": "počúvať hudbu",
+      "th": "ฟังดนตรี",
+      "czph": "fang dontrý",
+      "skph": "fang dontrý"
     },
     {
-      "th": "สีเข้ม",
-      "cz": "tmavší barva (odstín)",
-      "sk": "tmavší farba (odtieň)",
-      "czph": "sí khém"
+      "cz": "sledovat film (dívat se)",
+      "sk": "sledovať film (pozerať sa)",
+      "th": "ดูภาพยนตร์",
+      "czph": "dú pháphajon",
+      "skph": "dú pháphajon"
     },
     {
-      "th": "สีอ่อน",
-      "cz": "světlý (barva)",
-      "sk": "svetlá (farba)",
-      "czph": "sí ón"
+      "cz": "vařit",
+      "sk": "variť",
+      "th": "ทําอาหาร",
+      "czph": "tham áhán",
+      "skph": "tham áhán"
     },
     {
-      "th": "เขียวอ่อน",
-      "cz": "světlezelený",
-      "sk": "svetlozelený",
-      "czph": "khiau aon"
+      "cz": "psát (kaligraficky)",
+      "sk": "písať (kaligraficky)",
+      "th": "เขียนพู่กันจีน",
+      "czph": "khýjan phúkan džín",
+      "skph": "khýjan phúkan džín"
     },
     {
-      "th": "เขียวขจี",
-      "cz": "zelený, sytě, čerstvě",
-      "sk": "zelený, sýty, čerstvý",
-      "czph": "khýjau khadží"
+      "cz": "aranžovat květiny",
+      "sk": "aranžovať kvety",
+      "th": "จัดดอกไม้",
+      "czph": "džat dókmáj",
+      "skph": "džat dókmáj"
     },
     {
-      "th": "สีรุ้ง",
-      "cz": "barevné spektrum",
-      "sk": "barevné spektrum",
-      "czph": "sí rung"
+      "cz": "vodní sporty (dělat)",
+      "sk": "vodní sporty (dělat)",
+      "th": "กีฬาทางนํ้า",
+      "czph": "kýlá tháng nám",
+      "skph": "kýlá tháng nám"
     },
     {
-      "th": "หลายสี",
-      "cz": "barevný",
-      "sk": "farebný",
-      "czph": "láj sí"
+      "cz": "hrát go",
+      "sk": "hrať go",
+      "th": "หมากล้อม",
+      "czph": "mák lóm",
+      "skph": "mák lóm"
     },
     {
-      "th": "ไม่มีส ี",
-      "cz": "bezbarvý",
-      "sk": "bezfarebný",
-      "czph": "maj mí sí"
+      "cz": "hrát šachy",
+      "sk": "hrať šachy",
+      "th": "หมากรุก",
+      "czph": "mák ruk",
+      "skph": "mák ruk"
     },
     {
-      "th": "ทาสี",
-      "cz": "natírat",
-      "sk": "maľovať",
-      "czph": "thá sí"
+      "cz": "hrát dámu",
+      "sk": "hrať dámy",
+      "th": "หมากฮอส",
+      "czph": "mák hót",
+      "skph": "mák hót"
     },
     {
-      "th": "ช่างทาสี",
-      "cz": "natěrač",
-      "sk": "natěrač",
-      "czph": "čáng thá sí"
+      "cz": "potápět se",
+      "sk": "potápať sa",
+      "th": "ดํานํ้า",
+      "czph": "dam nám",
+      "skph": "dam nám"
     },
     {
-      "th": "ระบายส ี",
-      "cz": "malovat barvou",
-      "sk": "maľovať farbou",
-      "czph": "rabáj sí"
+      "cz": "surfovat",
+      "sk": "surfovať",
+      "th": "กระดานโต้คลื่น",
+      "czph": "kradán tó khlún",
+      "skph": "kradán tó khlún"
     },
     {
-      "th": "นักวาดรูป",
-      "cz": "malíř (umělec)",
-      "sk": "maliar (umelec)",
-      "czph": "nak vát rúp"
+      "cz": "sbírat mince",
+      "sk": "sbírat mince",
+      "th": "สะสมเหรียญ",
+      "czph": "sasom rýjan",
+      "skph": "sasom rýjan"
     },
     {
-      "th": "พู่กัน",
-      "cz": "štětec",
-      "sk": "štetec",
-      "czph": "phú kan"
+      "cz": "sledovat TV (dívat se)",
+      "sk": "sledovať TV (pozerať sa)",
+      "th": "ดูโทรทัศน์",
+      "czph": "dú thórathat",
+      "skph": "dú thórathat"
     },
     {
-      "th": "ฉีด",
-      "cz": "stříkat",
-      "sk": "striekať",
-      "czph": "čít"
+      "cz": "rybařit",
+      "sk": "rybárčiť",
+      "th": "ตกปลา",
+      "czph": "tok plá",
+      "skph": "tok plá"
     },
     {
-      "th": "บ่ายสีโมง",
-      "cz": "šestnáct hodin",
-      "sk": "šesťnásť hodín",
-      "czph": "báj sí móng"
+      "cz": "zahradničit",
+      "sk": "záhradkárčiť",
+      "th": "ปลูกต้นไม้",
+      "czph": "plúk tonmáj",
+      "skph": "plúk tonmáj"
     },
     {
-      "th": "บ่ายห้าโมง",
-      "cz": "sedmnáct hodin",
-      "sk": "sedemnásť hodín",
-      "czph": "báj há móng"
+      "cz": "chovat zvířata",
+      "sk": "chovať zvieratá",
+      "th": "เลี้ยงสัตว์",
+      "czph": "líjang sat",
+      "skph": "líjang sat"
     },
     {
-      "th": "หกโมงเย็น",
-      "cz": "osmnáct hodin",
-      "sk": "osemnásť hodín",
-      "czph": "hok móng jen"
+      "cz": "cestovat",
+      "sk": "cestovať",
+      "th": "ท่องเที่ยว",
+      "czph": "thóng thýjau",
+      "skph": "thóng thýjau"
     }
   ],
   "sentences": [
     {
-      "th": "วันนี้เราจะกินอะไรดีครับ",
-      "cz": "Co dnes budeme jíst?",
-      "sk": "Čo dnes budeme jesť?",
-      "czph": "van ný rao dža kin a raj dý khrap"
+      "th": "งานอดิเรกของฉันคือการวาดภาพค่ะ",
+      "cz": "Mým koníčkem je malování.",
+      "sk": "Mojím koníčkom je maľovanie.",
+      "czph": "ngán adýrek khóng čan khü kán vát pháp kha"
     },
     {
-      "th": "ข้าวผัดอร่อยมากค่ะ",
-      "cz": "Smažená rýže je velmi dobrá.",
-      "sk": "Vyprážaná ryža je veľmi dobrá.",
-      "czph": "kháu phat arój mák kha"
+      "th": "เขาชอบอ่านหนังสือเวลาว่างครับ",
+      "cz": "Ve volném čase rád čte knihy.",
+      "sk": "Vo voľnom čase rád číta knihy.",
+      "czph": "khau čóp án nangsú velá váng khrap"
     },
     {
-      "th": "มีน้ำในตู้เย็นไหมครับ",
-      "cz": "Je v lednici voda?",
-      "sk": "Je v chladničke voda?",
-      "czph": "mí nam naj tú jen maj khrap"
+      "th": "ฉันชอบถ่ายรูปวิวสวยๆ",
+      "cz": "Ráda fotím krásné scenérie.",
+      "sk": "Rada fotím krásne scenérie.",
+      "czph": "čan čóp tháj rúp viu suaj suaj"
+    },
+    {
+      "th": "เราไปตกปลากันวันหยุดครับ",
+      "cz": "Ve svátek jezdíme na ryby.",
+      "sk": "Cez sviatok chodíme na ryby.",
+      "czph": "rao paj tok plá kan van jut khrap"
+    },
+    {
+      "th": "คุณชอบทำสวนไหมคะ",
+      "cz": "Baví tě zahradničení?",
+      "sk": "Baví ťa záhradníčenie?",
+      "czph": "khun čóp tham suan maj kha"
     }
   ]
 }

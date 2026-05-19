@@ -1,149 +1,181 @@
 {
   "chapter_id": 24,
-  "title_cz": "Základní slovesa I",
-  "title_sk": "Základné slovesá I",
-  "title_th": "คำกริยาพื้นฐาน I",
+  "title_cz": "Kalendář",
+  "title_sk": "Kalendář",
+  "title_th": "Kalendář",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "ชิม",
-      "cz": "ochutnat",
-      "sk": "ochutnať",
-      "czph": "čim"
+      "cz": "kalendář",
+      "sk": "kalendár",
+      "th": "ปฏิทิน",
+      "czph": "patythyn",
+      "skph": "patythyn"
     },
     {
-      "th": "เลีย",
-      "cz": "lízat",
-      "sk": "lízť",
-      "czph": "líja"
+      "cz": "měsíc",
+      "sk": "mesiac",
+      "th": "เดือน",
+      "czph": "dúan",
+      "skph": "dúan"
     },
     {
-      "th": "ดู",
-      "cz": "vidět, dívat se",
-      "sk": "vidieť, dívať sa",
-      "czph": "dú"
+      "cz": "leden",
+      "sk": "leden",
+      "th": "เดือนมกราคม",
+      "czph": "dúan makarákhom",
+      "skph": "dúan makarákhom"
     },
     {
-      "th": "ยิน, ได้ยิน",
-      "cz": "slyšet",
-      "sk": "počúvať",
-      "czph": "jin, dáj jin"
+      "cz": "únor",
+      "sk": "február",
+      "th": "เดือนกุมภาพันธ์",
+      "czph": "dúan kumpcháphan",
+      "skph": "dúan kumpcháphan"
     },
     {
-      "th": "ฟัง",
-      "cz": "poslouchat",
-      "sk": "počúvať",
-      "czph": "fang"
+      "cz": "březen",
+      "sk": "marec",
+      "th": "เดือนมีนาคม",
+      "czph": "dúan mínákhom",
+      "skph": "dúan mínákhom"
     },
     {
-      "th": "พูด",
-      "cz": "mluvit, povídat",
-      "sk": "hovoriť, rozprávať",
-      "czph": "phút"
+      "cz": "duben",
+      "sk": "apríl",
+      "th": "เดือนเมษายน",
+      "czph": "dúan mésájon",
+      "skph": "dúan mésájon"
     },
     {
-      "th": "บอก",
-      "cz": "říkat",
-      "sk": "hovoriť",
-      "czph": "bók"
+      "cz": "květen",
+      "sk": "máj",
+      "th": "เดือนพฦษภาคม",
+      "czph": "dúan pht phá khom",
+      "skph": "dúan prútsaphákhom"
     },
     {
-      "th": "ถาม",
-      "cz": "ptát se",
-      "sk": "ptát se",
-      "czph": "thám"
+      "cz": "červen",
+      "sk": "jún",
+      "th": "เดือนมิถุนายน",
+      "czph": "dúan mithunájon",
+      "skph": "dúan mithunájon"
     },
     {
-      "th": "ตอบ",
-      "cz": "odpovídat",
-      "sk": "odpovedať",
-      "czph": "tóp"
+      "cz": "červenec",
+      "sk": "červenec",
+      "th": "เดือนกรกฎาคม",
+      "czph": "dúan karakadákhom",
+      "skph": "dúan karakadákhom"
     },
     {
-      "th": "ยิ้ม",
-      "cz": "smát se, usmívat",
-      "sk": "smiať sa, usmievať",
-      "czph": "jim"
+      "cz": "srpen",
+      "sk": "august",
+      "th": "เดือนสิงหาคม",
+      "czph": "dúan singhákhom",
+      "skph": "dúan singhákhom"
     },
     {
-      "th": "หัวเราะ",
-      "cz": "smát se hlasitě",
-      "sk": "smiať sa hlasno",
-      "czph": "hua ro"
+      "cz": "září",
+      "sk": "september",
+      "th": "เดือนกันยายน",
+      "czph": "dúan kanjájon",
+      "skph": "dúan kanjájon"
     },
     {
-      "th": "ร้องไห้",
-      "cz": "plakat",
-      "sk": "plakať",
-      "czph": "róng haj"
+      "cz": "říjen",
+      "sk": "október",
+      "th": "เดือนตุลาคม",
+      "czph": "dúan tulákhom",
+      "skph": "dúan tulákhom"
     },
     {
-      "th": "หลงใหล",
-      "cz": "milovat",
-      "sk": "milovať",
-      "czph": "long laj"
+      "cz": "listopad",
+      "sk": "november",
+      "th": "เดือนพฦศจิกายน",
+      "czph": "dúan phrutsadžikájon",
+      "skph": "dúan phrutsadžikájon"
     },
     {
-      "th": "เต้น (รํา)",
-      "cz": "tančit",
-      "sk": "tančit",
-      "czph": "ten (ram)"
+      "cz": "prosinec",
+      "sk": "december",
+      "th": "เดือนธันวาคม",
+      "czph": "dúan thanvákhom",
+      "skph": "dúan thanvákhom"
     },
     {
-      "th": "ร้องเพลง",
-      "cz": "zpívat",
-      "sk": "spievať",
-      "czph": "róng phléng"
+      "cz": "den",
+      "sk": "deň",
+      "th": "วัน",
+      "czph": "van",
+      "skph": "van"
     },
     {
-      "th": "อ่าน",
-      "cz": "číst",
-      "sk": "čítať",
-      "czph": "án"
+      "cz": "neděle",
+      "sk": "nedeľa",
+      "th": "วันอาทิตย์",
+      "czph": "van áthyt",
+      "skph": "van áthyt"
     },
     {
-      "th": "เขียน",
-      "cz": "psát (rukou)",
-      "sk": "písať (rukou)",
-      "czph": "khýjan"
+      "cz": "pondělí",
+      "sk": "pondelok",
+      "th": "วันจันทร์",
+      "czph": "van džan",
+      "skph": "van džan"
     },
     {
-      "th": "วาด",
-      "cz": "kreslit, malovat",
-      "sk": "kresliť, maľovať",
-      "czph": "vát"
+      "cz": "úterý",
+      "sk": "utorok",
+      "th": "วันอังคาร",
+      "czph": "van anghán",
+      "skph": "van anghán"
     },
     {
-      "th": "ล้าง",
-      "cz": "mýt",
-      "sk": "umývať",
-      "czph": "láng"
+      "cz": "středa",
+      "sk": "streda",
+      "th": "วันพุธ",
+      "czph": "van phut",
+      "skph": "van phut"
     },
     {
-      "th": "อาบนํ้า",
-      "cz": "sprchovat se",
-      "sk": "sprchovat se",
-      "czph": "áp nám"
+      "cz": "čtvrtek",
+      "sk": "čtvrtek",
+      "th": "วันพฦหัสบดี",
+      "czph": "van pharuhat sabodý",
+      "skph": "van pharuhat sabodý"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันเดินไปทำงานครับ",
-      "cz": "Chodím do práce pěšky.",
-      "sk": "Chodím do práce pešo.",
-      "czph": "čan dön paj tham gán khrap"
+      "th": "วันนี้เป็นวันจันทร์ครับ",
+      "cz": "Dnes je pondělí.",
+      "sk": "Dnes je pondelok.",
+      "czph": "van ný pen van džan khrap"
     },
     {
-      "th": "เขานอนแล้วค่ะ",
-      "cz": "Už spí.",
-      "sk": "Už spí.",
-      "czph": "khau nón léu kha"
+      "th": "ฉันเกิดเดือนมกราคมค่ะ",
+      "cz": "Narodila jsem se v lednu.",
+      "sk": "Narodila som sa v januári.",
+      "czph": "čan köt dúan makarákhom kha"
     },
     {
-      "th": "ผมกินข้าวเสร็จแล้วครับ",
-      "cz": "Už jsem dojedl.",
-      "sk": "Už som dojedol.",
-      "czph": "phom kin kháu sérot léu khrap"
+      "th": "พรุ่งนี้เป็นวันหยุดครับ",
+      "cz": "Zítra je svátek.",
+      "sk": "Zajtra je sviatok.",
+      "czph": "phrung ný pen van jut khrap"
+    },
+    {
+      "th": "ปีหน้าเราจะไปเที่ยว",
+      "cz": "Příští rok pojedeme na výlet.",
+      "sk": "Budúci rok pôjdeme na výlet.",
+      "czph": "pí ná rao dža paj thiau"
+    },
+    {
+      "th": "สัปดาห์นี้ฉันยุ่งมากค่ะ",
+      "cz": "Tento týden jsem velmi zaneprázdněná.",
+      "sk": "Tento týždeň som veľmi zaneprázdnená.",
+      "czph": "sapadá ný čan jung mák kha"
     }
   ]
 }

@@ -1,149 +1,181 @@
 {
   "chapter_id": 67,
-  "title_cz": "Tělo a zdraví II",
-  "title_sk": "Telo a zdravie II",
-  "title_th": "ร่างกายและสุขภาพ II",
+  "title_cz": "Banka",
+  "title_sk": "Banka",
+  "title_th": "Banka",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ร่างกายมนุษย์",
-      "cz": "lidské tělo",
-      "sk": "ľudské telo",
-      "czph": "ráng káj manut"
+      "cz": "banka",
+      "sk": "banka",
+      "th": "ธนาคาร",
+      "czph": "thanákhán",
+      "skph": "thanákhán"
     },
     {
-      "th": "ใบหน้า",
-      "cz": "obličej",
-      "sk": "tvár",
-      "czph": "baj ná"
+      "cz": "přepážka, pult",
+      "sk": "prepážka, pult",
+      "th": "เคาน์เตอร์ / ช่อง",
+      "czph": "kháuté, čóng",
+      "skph": "kháuté, čóng"
     },
     {
-      "th": "จอน",
-      "cz": "kotlety (vlasy)",
-      "sk": "kotelky (vlasy)",
-      "czph": "džón"
+      "cz": "bankovní úředník",
+      "sk": "bankovní úředník",
+      "th": "พนักงานธนาคาร",
+      "czph": "phanak ngán thanákhán",
+      "skph": "phanak ngán thanákhán"
     },
     {
-      "th": "แสกผม",
-      "cz": "pěšinka",
-      "sk": "čelo",
-      "czph": "sék phom"
+      "cz": "vkladní knížka",
+      "sk": "vkladová knižka",
+      "th": "สมุดฝากเงิน",
+      "czph": "samut fák ngén",
+      "skph": "samut fák ngén"
     },
     {
-      "th": "หู",
-      "cz": "ucho",
-      "sk": "ucho",
-      "czph": "hú"
+      "cz": "vkladní knížka",
+      "sk": "vkladová knižka",
+      "th": "สมุดบัญชี",
+      "czph": "samut bančí",
+      "skph": "samut bančí"
     },
     {
-      "th": "จมูก",
-      "cz": "nos",
-      "sk": "nos",
-      "czph": "džamúk"
+      "cz": "jméno účtu",
+      "sk": "názov účtu",
+      "th": "ชื่อบัญชี",
+      "czph": "čú bančí",
+      "skph": "čú bančí"
     },
     {
-      "th": "แก้ม",
-      "cz": "tvář, líc",
-      "sk": "tvár, líca",
-      "czph": "kém"
+      "cz": "filiálka, expozitura",
+      "sk": "pobočka, výdaj",
+      "th": "สาขา",
+      "czph": "sákhá",
+      "skph": "sákhá"
     },
     {
-      "th": "รูจมูก",
-      "cz": "nosní dírka",
-      "sk": "nosní dírka",
-      "czph": "rú džamúk"
+      "cz": "číslo účtu",
+      "sk": "číslo účtu",
+      "th": "เลขที่บัญชี",
+      "czph": "lékthý bančí",
+      "skph": "lékthý bančí"
     },
     {
-      "th": "ขากรรไกร",
-      "cz": "čelist",
-      "sk": "čelist",
-      "czph": "khá kankraj"
+      "cz": "adresa",
+      "sk": "adresa",
+      "th": "ที่อยู่",
+      "czph": "thý jú",
+      "skph": "thý jú"
     },
     {
-      "th": "หนวด",
-      "cz": "knír",
-      "sk": "brk",
-      "czph": "nuat"
+      "cz": "vklad (peněz)",
+      "sk": "vklad (peňazí)",
+      "th": "ฝากเงิน",
+      "czph": "fák ngén",
+      "skph": "fák ngén"
     },
     {
-      "th": "เครา",
-      "cz": "bradka",
-      "sk": "bradka",
-      "czph": "khrau"
+      "cz": "výběr (peněz)",
+      "sk": "výber (peňazí)",
+      "th": "ถอนเงิน",
+      "czph": "thón ngén",
+      "skph": "thón ngén"
     },
     {
-      "th": "หน้าผาก",
-      "cz": "čelo",
-      "sk": "čelo",
-      "czph": "ná phák"
+      "cz": "zůstatek na účtu",
+      "sk": "zostatok na účte",
+      "th": "ยอดคงเหลือในบัญชี",
+      "czph": "jót khong lúa naj bančí",
+      "skph": "jót khong lúa naj bančí"
     },
     {
-      "th": "ลิ้น",
-      "cz": "jazyk",
-      "sk": "jazyk",
-      "czph": "lin"
+      "cz": "kreditní karta ATM",
+      "sk": "kreditná karta ATM",
+      "th": "บัตรเอทีเอ็ม",
+      "czph": "bat é thý em",
+      "skph": "bat é thý em"
     },
     {
-      "th": "ฟัน",
-      "cz": "zub, zuby",
-      "sk": "zub, zuby",
-      "czph": "fan"
+      "cz": "bankomat ATM",
+      "sk": "bankomat ATM",
+      "th": "ตู้เอทีเอ็ม",
+      "czph": "tú é thý em",
+      "skph": "tú é thý em"
     },
     {
-      "th": "ริมฝฺปาก",
-      "cz": "rty, ret",
-      "sk": "pery, ret",
-      "czph": "rym fí pák"
+      "cz": "bankomat ATM",
+      "sk": "bankomat ATM",
+      "th": "เครื่องเอทีเอ็ม",
+      "czph": "khrúang é thý em",
+      "skph": "khrúang é thý em"
     },
     {
-      "th": "คิ้ว",
-      "cz": "obočí",
-      "sk": "obočie",
-      "czph": "khýu"
+      "cz": "kreditní karta",
+      "sk": "kreditná karta",
+      "th": "บัตรเครดิต",
+      "czph": "bat khrédyt",
+      "skph": "bat khrédyt"
     },
     {
-      "th": "เปลือกตา",
-      "cz": "oční víčko",
-      "sk": "očná viečko",
-      "czph": "plúak tá"
+      "cz": "podpis",
+      "sk": "podpis",
+      "th": "ลายเซ็น",
+      "czph": "láj sen",
+      "skph": "láj sen"
     },
     {
-      "th": "ขนตา",
-      "cz": "řasa (oční)",
-      "sk": "řasa (oční)",
-      "czph": "khon tá"
+      "cz": "šek",
+      "sk": "šek",
+      "th": "เช็ค",
+      "czph": "čék",
+      "skph": "čék"
     },
     {
-      "th": "ม่านตา",
-      "cz": "duhovka (oční)",
-      "sk": "duhovka (očná)",
-      "czph": "mán tá"
+      "cz": "trezor",
+      "sk": "trezor",
+      "th": "ตู้นิรภัย",
+      "czph": "tú nyraphaj",
+      "skph": "tú nyraphaj"
     },
     {
-      "th": "ลูกตาดํา",
-      "cz": "zornice, panenka",
-      "sk": "zornica, panenka",
-      "czph": "lúk tá dam"
+      "cz": "hotovost, peníze",
+      "sk": "hotovosť, peniaze",
+      "th": "เงินสด",
+      "czph": "ngén sot",
+      "skph": "ngén sot"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันปวดหลังมากค่ะ",
-      "cz": "Velmi mě bolí záda.",
-      "sk": "Veľmi ma bolí chrbát.",
-      "czph": "čan puat lang mák kha"
+      "th": "ฉันต้องการเปิดบัญชีใหม่ค่ะ",
+      "cz": "Chtěla bych si otevřít nový účet.",
+      "sk": "Chcela by som si otvoriť nový účet.",
+      "czph": "čan tóng kán pöt ban čí maj kha"
     },
     {
-      "th": "คุณต้องพักผ่อนเยอะๆ นะครับ",
-      "cz": "Musíte hodně odpočívat.",
-      "sk": "Musíte veľa odpočívať.",
-      "czph": "khun tóng phak phón jéóa jéóa na khrap"
+      "th": "ตู้เอทีเอ็มอยู่ข้างนอกครับ",
+      "cz": "Bankomat je venku.",
+      "sk": "Bankomat je vonku.",
+      "czph": "tú é thý em jú kháng nók khrap"
     },
     {
-      "th": "แผลนี้หายดีแล้วครับ",
-      "cz": "Tato rána už se zahojila.",
-      "sk": "Táto rana sa už zahojila.",
-      "czph": "phén ný háj dý léu khrap"
+      "th": "ขอถอนเงินสองพันบาทนะคะ",
+      "cz": "Chtěla bych vybrat dva tisíce bahtů.",
+      "sk": "Chcela by som vybrať dvetisíc bahtov.",
+      "czph": "khó thón ngén sóng phan bát na kha"
+    },
+    {
+      "th": "อัตราแลกเปลี่ยนวันนี้เท่าไหร่ครับ",
+      "cz": "Jaký je dnešní směnný kurz?",
+      "sk": "Aký je dnešný výmenný kurz?",
+      "czph": "atrá lék plíjan van ný thao raj khrap"
+    },
+    {
+      "th": "รับบัตรเครดิตไหมคะ",
+      "cz": "Přijímáte kreditní karty?",
+      "sk": "Prijímate kreditné karty?",
+      "czph": "rap bat khrédyt maj kha"
     }
   ]
 }

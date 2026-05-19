@@ -1,149 +1,181 @@
 {
   "chapter_id": 29,
-  "title_cz": "Komunikace",
-  "title_sk": "Komunikácia",
-  "title_th": "การสื่อสาร",
+  "title_cz": "Vstupní hala",
+  "title_sk": "Vstupní hala",
+  "title_th": "Vstupní hala",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "เปรี้ยว",
-      "cz": "kyselý",
-      "sk": "kyselý",
-      "czph": "pryjao"
+      "cz": "vstupní hala",
+      "sk": "vstupná hala",
+      "th": "ห้องโถง",
+      "czph": "hóng thóng",
+      "skph": "hóng thóng"
     },
     {
-      "th": "หวาน",
-      "cz": "sladký",
-      "sk": "sladký",
-      "czph": "ván"
+      "cz": "dveře",
+      "sk": "dvere",
+      "th": "ประต ู",
+      "czph": "pratú",
+      "skph": "pratú"
     },
     {
-      "th": "เค็ม",
-      "cz": "slaný",
-      "sk": "slaný",
-      "czph": "khem"
+      "cz": "zástrčka",
+      "sk": "zástrčka",
+      "th": "กลอน",
+      "czph": "klón",
+      "skph": "klón"
     },
     {
-      "th": "จืด",
-      "cz": "lehký, light",
-      "sk": "ľahký, light",
-      "czph": "džút"
+      "cz": "zámek (na klíč)",
+      "sk": "zámok (na kľúč)",
+      "th": "แม่กุญแง",
+      "czph": "maé kundžaé",
+      "skph": "maé kundžaé"
     },
     {
-      "th": "จัด",
-      "cz": "silný",
-      "sk": "silný",
-      "czph": "džat"
+      "cz": "zámek (visací)",
+      "sk": "visací zámok",
+      "th": "ล็อค",
+      "czph": "lok",
+      "skph": "lok"
     },
     {
-      "th": "น่ากลียด",
-      "cz": "ošklivý",
-      "sk": "škaredý",
-      "czph": "ná klijat"
+      "cz": "klika (kulovitá u dveří)",
+      "sk": "klinka (guľatá pri dverách)",
+      "th": "ลูกบิด",
+      "czph": "lúk bit",
+      "skph": "lúk bit"
     },
     {
-      "th": "สวย",
-      "cz": "hezký, krásný",
-      "sk": "pekný, krásny",
-      "czph": "suaj"
+      "cz": "závěs (u dveří)",
+      "sk": "záves (pri dverách)",
+      "th": "บานพับ",
+      "czph": "bán phap",
+      "skph": "bán phap"
     },
     {
-      "th": "สกปรก",
-      "cz": "špinavý",
-      "sk": "špinavý",
-      "czph": "sok kaprok"
+      "cz": "klíč",
+      "sk": "kľúč",
+      "th": "กุญแจ",
+      "czph": "kundžaé",
+      "skph": "kundžaé"
     },
     {
-      "th": "สะอาด",
-      "cz": "čistý",
-      "sk": "čistý",
-      "czph": "sa át"
+      "cz": "vypínač",
+      "sk": "vypínač",
+      "th": "สวิตช์ไฟ",
+      "czph": "savit faj",
+      "skph": "savit faj"
     },
     {
-      "th": "เงียบ",
-      "cz": "tichý, klidný",
-      "sk": "tichý, pokojný",
-      "czph": "ngyjap"
+      "cz": "věšák",
+      "sk": "vesták",
+      "th": "ตะขอแขวนเ อ",
+      "czph": "takhó khvén súa",
+      "skph": "takhó khvén súa"
     },
     {
-      "th": "อึกทึก, จอแจ",
-      "cz": "hlučný",
-      "sk": "hlučný",
-      "czph": "úk kathúk, džódžé"
+      "cz": "světlo (lampa)",
+      "sk": "svetlo (lampa)",
+      "th": "ดวงไฟ",
+      "czph": "duang faj",
+      "skph": "duang faj"
     },
     {
-      "th": "ชอบ",
-      "cz": "milý",
-      "sk": "milý",
-      "czph": "čóp"
+      "cz": "obraz",
+      "sk": "obraz",
+      "th": "รูปภาพ",
+      "czph": "rúp pháp",
+      "skph": "rúp pháp"
     },
     {
-      "th": "เกลียด",
-      "cz": "odporný, nenáviděný",
-      "sk": "odporný, nenávidený",
-      "czph": "klijat"
+      "cz": "schodiště",
+      "sk": "schodisko",
+      "th": "บันได",
+      "czph": "bandaj",
+      "skph": "bandaj"
     },
     {
-      "th": "เก่ง",
-      "cz": "vynikající, výborný",
-      "sk": "vynikajúci, výborný",
-      "czph": "kéng"
+      "cz": "zábradlí",
+      "sk": "zábradlie",
+      "th": "ราวบันได",
+      "czph": "ráu bandaj",
+      "skph": "ráu bandaj"
     },
     {
-      "th": "ไม่เก่ง",
-      "cz": "špatný (výkon)",
-      "sk": "špatný (výkon)",
-      "czph": "maj kéng"
+      "cz": "schod, stupeň",
+      "sk": "schod, stupeň",
+      "th": "ขั้นบันได",
+      "czph": "khán bandaj",
+      "skph": "khán bandaj"
     },
     {
-      "th": "เรียบ, ขรึม",
-      "cz": "hladký, rovný",
-      "sk": "hladký, rovný",
-      "czph": "rýjap, khrúm"
+      "cz": "dolní patro, přízemí",
+      "sk": "dolné poschodie, prízemie",
+      "th": "ชั้นล่าง",
+      "czph": "čan láng",
+      "skph": "čan láng"
     },
     {
-      "th": "ฉูดฉาด",
-      "cz": "nápadný",
-      "sk": "nápadný",
-      "czph": "čút čát"
+      "cz": "horní patro",
+      "sk": "horné poschodie",
+      "th": "ชั้นบน",
+      "czph": "čan bon",
+      "skph": "čan bon"
     },
     {
-      "th": "สําคัญ",
-      "cz": "důležitý, významný",
-      "sk": "dôležitý, významný",
-      "czph": "samkhan"
+      "cz": "podlaha",
+      "sk": "podlaha",
+      "th": "พื้นห้อง",
+      "czph": "phún hóng",
+      "skph": "phún hóng"
     },
     {
-      "th": "มีชื่อเสียง",
-      "cz": "slavný, proslulý",
-      "sk": "slávny, preslávny",
-      "czph": "mí čú sijang"
+      "cz": "rohožka",
+      "sk": "rohožka",
+      "th": "พรมเช๊ดเท้า",
+      "czph": "phrom čét tháu",
+      "skph": "phrom čét tháu"
     },
     {
-      "th": "สุข",
-      "cz": "šťastný",
-      "sk": "šťastný",
-      "czph": "suk"
+      "cz": "koberec",
+      "sk": "koberec",
+      "th": "พรมห้อง",
+      "czph": "phrom hóng",
+      "skph": "phrom hóng"
     }
   ],
   "sentences": [
     {
-      "th": "คุณพูดภาษาอังกฤษได้ไหมครับ",
-      "cz": "Mluvíte anglicky?",
-      "sk": "Hovoríte po anglicky?",
-      "czph": "khun phút phá sá ang karidt daj maj khrap"
+      "th": "กรุณาถอดรองเท้าก่อนเข้าบ้านครับ",
+      "cz": "Před vstupem do domu si prosím zujte boty.",
+      "sk": "Pred vstupom do domu si prosím vyzujte topánky.",
+      "czph": "kun ná thót róng thau kón khao bán khrap"
     },
     {
-      "th": "ฉันไม่เข้าใจค่ะ",
-      "cz": "Nerozumím.",
-      "sk": "Nerozumiem.",
-      "czph": "čan maj khao džaj kha"
+      "th": "วางกุญแจไว้บนโต๊ะนะคะ",
+      "cz": "Položte klíče na stůl.",
+      "sk": "Položte kľúče na stôl.",
+      "czph": "váng kundžaé vaj bon to na kha"
     },
     {
-      "th": "กรุณาพูดช้าๆ หน่อยครับ",
-      "cz": "Prosím, mluvte pomalu.",
-      "sk": "Prosím, hovorte pomaly.",
-      "czph": "kun ná phút čá čá nój khrap"
+      "th": "ฉันแขวนเสื้อโค้ทไว้ที่นี่ค่ะ",
+      "cz": "Tady jsem si pověsila kabát.",
+      "sk": "Tu som si zavesila kabát.",
+      "czph": "čan khéuan súa khót vaj thí ný kha"
+    },
+    {
+      "th": "ไฟในโถงทางเดินสว่างดีครับ",
+      "cz": "Světlo na chodbě je jasné.",
+      "sk": "Svetlo na chodbe je jasné.",
+      "czph": "faj naj thóng tháng dén saváng dý khrap"
+    },
+    {
+      "th": "เช็ดเท้าที่พรมก่อนนะคะ",
+      "cz": "Otřete si nohy o rohožku.",
+      "sk": "Utrite si nohy o rohožku.",
+      "czph": "čet thao thí phrom kón na kha"
     }
   ]
 }

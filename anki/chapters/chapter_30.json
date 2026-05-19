@@ -1,149 +1,181 @@
 {
   "chapter_id": 30,
-  "title_cz": "Technologie",
-  "title_sk": "Technológie",
-  "title_th": "เทคโนโลยี",
+  "title_cz": "Obývací pokoj",
+  "title_sk": "Obývací pokoj",
+  "title_th": "Obývací pokoj",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "ทุกข์",
-      "cz": "nešťastný",
-      "sk": "nešťastný",
-      "czph": "thuk"
+      "cz": "obývací pokoj",
+      "sk": "obývačka",
+      "th": "ห้องน่งั ลน่",
+      "czph": "hóng nang len",
+      "skph": "hóng nang len"
     },
     {
-      "th": "หึงหวง",
-      "cz": "žárlivý",
-      "sk": "žiarlivý",
-      "czph": "hung húang"
+      "cz": "strop",
+      "sk": "strop",
+      "th": "เพดาน",
+      "czph": "phédán",
+      "skph": "phédán"
     },
     {
-      "th": "เจ้าชู้",
-      "cz": "nevěrný, záletník",
-      "sk": "neverný, zrádca",
-      "czph": "džau čú"
+      "cz": "stěna",
+      "sk": "stena",
+      "th": "ฝาผนัง",
+      "czph": "fá phanang",
+      "skph": "fá phanang"
     },
     {
-      "th": "โบราณ",
-      "cz": "tradiční, starobylý",
-      "sk": "tradičný, starobylý",
-      "czph": "bó rán"
+      "cz": "záclona",
+      "sk": "záclona",
+      "th": "ม่าน",
+      "czph": "mán",
+      "skph": "mán"
     },
     {
-      "th": "สมัย",
-      "cz": "moderní",
-      "sk": "moderný",
-      "czph": "sa maj"
+      "cz": "koberec",
+      "sk": "koberec",
+      "th": "พรม",
+      "czph": "phrom",
+      "skph": "phrom"
     },
     {
-      "th": "คม",
-      "cz": "ostrý",
-      "sk": "ostrý",
-      "czph": "khom"
+      "cz": "knihovna (skříň)",
+      "sk": "knižnica (skrinka)",
+      "th": "ชั้นหนังสือ",
+      "czph": "čan nangsú",
+      "skph": "čan nangsú"
     },
     {
-      "th": "ทื่อ",
-      "cz": "tupý",
-      "sk": "tupý",
-      "czph": "thú"
+      "cz": "stojan na časopisy",
+      "sk": "stojan na časopisy",
+      "th": "ที่วางนิตยสาร",
+      "czph": "thý váng nytajasán",
+      "skph": "thý váng nytajasán"
     },
     {
-      "th": "ฉลาด",
-      "cz": "chytrý",
-      "sk": "chytrý",
-      "czph": "čalád"
+      "cz": "časopis",
+      "sk": "časopis",
+      "th": "นิตยสาร",
+      "czph": "nytajasán",
+      "skph": "nytajasán"
     },
     {
-      "th": "โง่เง่า",
-      "cz": "hloupý",
-      "sk": "hlúpy",
-      "czph": "ngó ngau"
+      "cz": "pohovka, sofa",
+      "sk": "pohovka, sofa",
+      "th": "โซฟา",
+      "czph": "sófá",
+      "skph": "sófá"
     },
     {
-      "th": "บ้า",
-      "cz": "bláznivý",
-      "sk": "bláznivý",
-      "czph": "bá"
+      "cz": "polštář, poduška",
+      "sk": "vankúš, vankúšik",
+      "th": "หมอนอิง",
+      "czph": "món ing",
+      "skph": "món ing"
     },
     {
-      "th": "รวย",
-      "cz": "bohatý",
-      "sk": "bohatý",
-      "czph": "rúaj"
+      "cz": "obraz",
+      "sk": "obraz",
+      "th": "รูปภาพ",
+      "czph": "rúp pháp",
+      "skph": "rúp pháp"
     },
     {
-      "th": "คนจน",
-      "cz": "chudý",
-      "sk": "chudý",
-      "czph": "khon džon"
+      "cz": "křeslo s opěradly",
+      "sk": "stolička s opierkou",
+      "th": "เก้าอี้เท้าแขน",
+      "czph": "kau í tháu khén",
+      "skph": "kau í tháu khén"
     },
     {
-      "th": "สันธาน, บุพบท",
-      "cz": "spojky,předložky",
-      "sk": "spojky,predložky",
-      "czph": "san thán, bup bot"
+      "cz": "noviny",
+      "sk": "noviny",
+      "th": "หนังสือพิมพ ์",
+      "czph": "nangsú phym",
+      "skph": "nangsú phym"
     },
     {
-      "th": "และ",
-      "cz": "a",
-      "sk": "a",
-      "czph": "le"
+      "cz": "popelník",
+      "sk": "popelník",
+      "th": "ที่เขี่ยบุหรี่",
+      "czph": "thý khyja burý",
+      "skph": "thýkhyja burý"
     },
     {
-      "th": "กับ",
-      "cz": "s",
-      "sk": "s",
-      "czph": "kap"
+      "cz": "police",
+      "sk": "polica",
+      "th": "ชั้น",
+      "czph": "čan",
+      "skph": "čan"
     },
     {
-      "th": "แต่",
-      "cz": "ale",
-      "sk": "ale",
-      "czph": "té"
+      "cz": "skříň s policemi",
+      "sk": "skriňa s policami",
+      "th": "ชั้นวางของ",
+      "czph": "čán váng khóng",
+      "skph": "čan váng khóng"
     },
     {
-      "th": "หรือ",
-      "cz": "nebo",
-      "sk": "alebo",
-      "czph": "rú"
+      "cz": "televize (přístroj)",
+      "sk": "televize (přístroj)",
+      "th": "โทรทัศน์",
+      "czph": "thórathat",
+      "skph": "thórathat"
     },
     {
-      "th": "ว่า",
-      "cz": "že",
-      "sk": "že",
-      "czph": "vá"
+      "cz": "video (obecně)",
+      "sk": "video (všeobecne)",
+      "th": "วีดีโอ",
+      "czph": "vídýó",
+      "skph": "vídýó"
     },
     {
-      "th": "โดยไม่",
-      "cz": "bez",
-      "sk": "bez",
-      "czph": "dój maj"
+      "cz": "videopřehrávač",
+      "sk": "videoprehrávač",
+      "th": "เครื่องเล่นวีดีโอ",
+      "czph": "khrúang len vídýó",
+      "skph": "khrúang len vídýó"
     },
     {
-      "th": "เว้น",
-      "cz": "kromě",
-      "sk": "okrem",
-      "czph": "vén"
+      "cz": "stereo",
+      "sk": "stereo",
+      "th": "สเตอริโอ",
+      "czph": "satéryó",
+      "skph": "satéryó"
     }
   ],
   "sentences": [
     {
-      "th": "โทรศัพท์ของฉันแบตหมดค่ะ",
-      "cz": "Mému telefonu došla baterie.",
-      "sk": "Môjmu telefónu došla batéria.",
-      "czph": "thón sap khóng čan bét mot kha"
+      "th": "เราดูทีวีในห้องนั่งเล่นครับ",
+      "cz": "Díváme se na televizi v obývacím pokoji.",
+      "sk": "Pozeráme televíziu v obývacej izbe.",
+      "czph": "rao dú thý ví naj hóng nang lén khrap"
     },
     {
-      "th": "คอมพิวเตอร์เสียครับ",
-      "cz": "Počítač je rozbitý.",
-      "sk": "Počítač je pokazený.",
-      "czph": "khóm phiu téó sia khrap"
+      "th": "โซฟานี้นุ่มและนั่งสบายมากค่ะ",
+      "cz": "Tato pohovka je měkká a velmi pohodlná.",
+      "sk": "Táto pohovka je mäkká a veľmi pohodlná.",
+      "czph": "sófá ný num le nang sabáj mák kha"
     },
     {
-      "th": "รหัสผ่านคืออะไรครับ",
-      "cz": "Jaké je heslo?",
-      "sk": "Aké je heslo?",
-      "czph": "rahat phán khü a raj khrap"
+      "th": "มีหมอนอิงสองใบอยู่บนเก้าอี้",
+      "cz": "Na křesle jsou dva polštáře.",
+      "sk": "Na kresle sú dva vankúše.",
+      "czph": "mí món ing sóng baj jú bon kau í"
+    },
+    {
+      "th": "พรมปูพื้นสีสวยจังครับ",
+      "cz": "Ten koberec má krásnou barvu.",
+      "sk": "Ten koberec má krásnu farbu.",
+      "czph": "phrom pú phún sí suaj džang khrap"
+    },
+    {
+      "th": "ช่วยเปิดพัดลมให้หน่อยค่ะ",
+      "cz": "Můžete, prosím, zapnout ventilátor?",
+      "sk": "Môžete, prosím, zapnúť ventilátor?",
+      "czph": "čuaj pöt phat lom haj nój kha"
     }
   ]
 }

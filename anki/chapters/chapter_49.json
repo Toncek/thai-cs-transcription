@@ -1,149 +1,181 @@
 {
   "chapter_id": 49,
-  "title_cz": "Nakupování II",
-  "title_sk": "Nakupovanie II",
-  "title_th": "การช็อปปิ้ง II",
+  "title_cz": "Cestování",
+  "title_sk": "Cestování",
+  "title_th": "Cestování",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ลูกสาวคนรอง",
-      "cz": "dcera (druhorozená)",
-      "sk": "dcéra (druhorodená)",
-      "czph": "lúk sáu khon róng"
+      "cz": "cestování",
+      "sk": "cestovanie",
+      "th": "การท่องเที่ยว",
+      "czph": "kán thóng thýjau",
+      "skph": "kán thóng thýjau"
     },
     {
-      "th": "ลูกคนสุดท้อง",
-      "cz": "dítě (nejmladší)",
-      "sk": "dieťa (najmladšie)",
-      "czph": "lúk khon sut thóng"
+      "cz": "hora",
+      "sk": "hora",
+      "th": "ภูเขา",
+      "czph": "phúkhao",
+      "skph": "phúkhao"
     },
     {
-      "th": "ลูกสาวคนโต",
-      "cz": "dcera (nejstarší)",
-      "sk": "dcéra (najstaršia)",
-      "czph": "lúk sau khontó"
+      "cz": "vodopád",
+      "sk": "vodopád",
+      "th": "นํ้าตก",
+      "czph": "nám tok",
+      "skph": "nám tok"
     },
     {
-      "th": "ลูกชายคนรอง",
-      "cz": "syn (druhorozený)",
-      "sk": "syn (druhorodený)",
-      "czph": "lúk čáj khon róng"
+      "cz": "les",
+      "sk": "les",
+      "th": "ป็า",
+      "czph": "pá",
+      "skph": "pá"
     },
     {
-      "th": "พ่อตา",
-      "cz": "tchán (otec manželky)",
-      "sk": "tchán (otec manželky)",
-      "czph": "phó tá"
+      "cz": "plošina (náhorní)",
+      "sk": "platnica (horská)",
+      "th": "ที่ราบสูง",
+      "czph": "thý ráp súng",
+      "skph": "thý ráp súng"
     },
     {
-      "th": "พ่อสาม ี",
-      "cz": "tchán (otec manžela)",
-      "sk": "tchán (otec manžela)",
-      "czph": "phó sámí"
+      "cz": "řeka",
+      "sk": "rieka",
+      "th": "แม่นํ้า",
+      "czph": "mé nám",
+      "skph": "mé nám"
     },
     {
-      "th": "แม่ยาย",
-      "cz": "tchyně (matka manželky)",
-      "sk": "tchyně (matka manželky)",
-      "czph": "mé jáj"
+      "cz": "pole",
+      "sk": "pole",
+      "th": "ไร่",
+      "czph": "raj",
+      "skph": "raj"
     },
     {
-      "th": "แม่สามี",
-      "cz": "tchyně (matka manžela)",
-      "sk": "tchyně (matka manžela)",
-      "czph": "mé sámí"
+      "cz": "pole rýžové",
+      "sk": "ryžové pole",
+      "th": "ทุงนา",
+      "czph": "thung ná",
+      "skph": "thung ná"
     },
     {
-      "th": "ลูกสะใภ้",
-      "cz": "švagrová",
-      "sk": "švagr (manželka ml. brata)",
-      "czph": "lúk saphaj"
+      "cz": "strom",
+      "sk": "strom",
+      "th": "ต้นไม้",
+      "czph": "ton máj",
+      "skph": "ton máj"
     },
     {
-      "th": "ลูกเขย",
-      "cz": "švagr",
-      "sk": "švagr",
-      "czph": "lúk khej"
+      "cz": "jezero",
+      "sk": "jazero",
+      "th": "ทะเลสาบ",
+      "czph": "thalé sáp",
+      "skph": "thalé sáp"
     },
     {
-      "th": "พี่สะใภ ้",
-      "cz": "švagrová (manželka st.bratra)",
-      "sk": "švagrová (manželka st.bratra)",
-      "czph": "phý saphaj"
+      "cz": "hráz",
+      "sk": "hráz",
+      "th": "เขื่อน",
+      "czph": "khúan",
+      "skph": "khúan"
     },
     {
-      "th": "พี่เขย",
-      "cz": "švagr (manžel st.sestry)",
-      "sk": "švagr (manžel staršej sestry)",
-      "czph": "phý khéj"
+      "cz": "elektrárna",
+      "sk": "elektráreň",
+      "th": "โรงไฟฟา",
+      "czph": "róng faj fá",
+      "skph": "róng faj fá"
     },
     {
-      "th": "น้องสะใภ้",
-      "cz": "švagrová(manželka ml.bratra)",
-      "sk": "švagrová (manželka mladšieho brata)",
-      "czph": "nóng saphaj"
+      "cz": "moře",
+      "sk": "more",
+      "th": "ทะเล",
+      "czph": "thalé",
+      "skph": "thalé"
     },
     {
-      "th": "น้องเขย",
-      "cz": "švagr (manžel ml. sestry)",
-      "sk": "švagr (manžel mladšej sestry)",
-      "czph": "nóng khéj"
+      "cz": "pláž",
+      "sk": "pláž",
+      "th": "หาดทราย",
+      "czph": "hát sáj",
+      "skph": "hát sáj"
     },
     {
-      "th": "กล่องจดหมาย",
-      "cz": "poštovní schránka",
-      "sk": "poštovní schránka",
-      "czph": "klóng džot máj"
+      "cz": "písek",
+      "sk": "písek",
+      "th": "ทราย",
+      "czph": "sáj",
+      "skph": "sáj"
     },
     {
-      "th": "ห้อง",
-      "cz": "pokoj, místnost",
-      "sk": "izba, miestnosť",
-      "czph": "hóng"
+      "cz": "kámen, balvan",
+      "sk": "kameň, balvan",
+      "th": "โขดหิน",
+      "czph": "khót hyn",
+      "skph": "khót hyn"
     },
     {
-      "th": "ห้องรับแขก",
-      "cz": "salón",
-      "sk": "salón",
-      "czph": "hóng rap khék"
+      "cz": "ulita ústřice",
+      "sk": "ulita ústrice",
+      "th": "เปลือกหอย",
+      "czph": "plúak hój",
+      "skph": "plúak hój"
     },
     {
-      "th": "ห้องส้วม",
-      "cz": "záchod",
-      "sk": "záchod",
-      "czph": "hóng súam"
+      "cz": "vlna",
+      "sk": "vlna",
+      "th": "คลื่น",
+      "czph": "khlún",
+      "skph": "khlún"
     },
     {
-      "th": "ห้องสุขา",
-      "cz": "záchod (veřejný)",
-      "sk": "verejný záchod",
-      "czph": "hóng sukhá"
+      "cz": "mořská voda",
+      "sk": "morská voda",
+      "th": "นํ้าทะเล",
+      "czph": "nám thalé",
+      "skph": "nám thalé"
     },
     {
-      "th": "ห้องนํ้",
-      "cz": "toaleta, záchod",
-      "sk": "toaleta, záchod",
-      "czph": "hóng nám"
+      "cz": "útes, skalní stěna",
+      "sk": "útes, skalná stena",
+      "th": "หน้ผา",
+      "czph": "ná phá",
+      "skph": "ná phá"
     }
   ],
   "sentences": [
     {
-      "th": "ลดราคาได้ไหมครับ",
-      "cz": "Můžete mi dát slevu?",
-      "sk": "Môžete mi dať zľavu?",
-      "czph": "lot rá khá daj maj khrap"
+      "th": "ฉันอยากไปเที่ยวทะเลที่ภูเก็ตค่ะ",
+      "cz": "Chci jet na dovolenou k moři na Phuket.",
+      "sk": "Chcem ísť na dovolenku k moru na Phuket.",
+      "czph": "čan ják paj thiau thalé thí phúket kha"
     },
     {
-      "th": "ฉันขอลองใส่เสื้อตัวนี้ได้ไหมคะ",
-      "cz": "Mohu si vyzkoušet toto tričko?",
-      "sk": "Môžem si vyskúšať toto tričko?",
-      "czph": "čan khó lóng saj súa túa ný daj maj kha"
+      "th": "เราจะเดินทางโดยเครื่องบินครับ",
+      "cz": "Budeme cestovat letadlem.",
+      "sk": "Budeme cestovať lietadlom.",
+      "czph": "rao dža dön tháng dój khrúang bin khrap"
     },
     {
-      "th": "จ่ายด้วยบัตรเครดิตได้ไหมครับ",
-      "cz": "Mohu platit kartou?",
-      "sk": "Môžem platiť kartou?",
-      "czph": "džáj dúaj batra khén dyt daj maj khrap"
+      "th": "คุณมีพาสปอร์ตไหมคะ",
+      "cz": "Máte cestovní pas?",
+      "sk": "Máte cestovný pas?",
+      "czph": "khun mí páspórt maj kha"
+    },
+    {
+      "th": "การเดินทางสนุกมากครับ",
+      "cz": "Cesta byla velmi zábavná.",
+      "sk": "Cesta bola veľmi zábavná.",
+      "czph": "kán dön tháng sanuk mák khrap"
+    },
+    {
+      "th": "ฉันทำกระเป๋าเดินทางหายค่ะ",
+      "cz": "Ztratila jsem zavazadlo.",
+      "sk": "Stratila som batožinu.",
+      "czph": "čan tham kona pao dön tháng háj kha"
     }
   ]
 }

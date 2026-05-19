@@ -1,149 +1,181 @@
 {
   "chapter_id": 50,
-  "title_cz": "Cestování II",
-  "title_sk": "Cestovanie II",
-  "title_th": "การเดินทาง II",
+  "title_cz": "Železnice",
+  "title_sk": "Železnice",
+  "title_th": "Železnice",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ชุดว่ายนํ้า",
-      "cz": "plavky",
-      "sk": "plavky",
-      "czph": "čut váj nám"
+      "cz": "železnice",
+      "sk": "železnica",
+      "th": "การรถไฟ",
+      "czph": "kán rot faj",
+      "skph": "kán rot faj"
     },
     {
-      "th": "ผ้าเช็ดตัว",
-      "cz": "ručník",
-      "sk": "ručník",
-      "czph": "phá čet tua"
+      "cz": "nádraží",
+      "sk": "stanica",
+      "th": "สถานีรถไฟ",
+      "czph": "satháný rot faj",
+      "skph": "satháný rot faj"
     },
     {
-      "th": "แว่นตาว่ายนํ้า",
-      "cz": "brýle (plavecké)",
-      "sk": "okuliare (plavecké)",
-      "czph": "véntá váj nám"
+      "cz": "pokladna (na jízdenky)",
+      "sk": "pokladna (na jízdenky)",
+      "th": "ที่ขายตั๋ว",
+      "czph": "thý kháj tua",
+      "skph": "thý kháj tua"
     },
     {
-      "th": "บังกาโล",
-      "cz": "bungalov",
-      "sk": "bungalov",
-      "czph": "bangkáló"
+      "cz": "jízdní řád",
+      "sk": "jazdný poriadok",
+      "th": "ตารางเวลาเดินรถ",
+      "czph": "táráng vélá dén rot",
+      "skph": "táráng vélá dén rot"
     },
     {
-      "th": "ห้องทานข้าว",
-      "cz": "jídelna",
-      "sk": "jedáleň",
-      "czph": "hóng thán kháu"
+      "cz": "východ (brána)",
+      "sk": "východ (brána)",
+      "th": "ทางเข้าชานชลา",
+      "czph": "tháng khao čánčalá",
+      "skph": "tháng khao čánčalá"
     },
     {
-      "th": "ห้องนั่งล่น",
-      "cz": "obývací pokoj",
-      "sk": "obývací pokoj",
-      "czph": "hóng nang len"
+      "cz": "nástupiště",
+      "sk": "nástupište",
+      "th": "ชานชลา",
+      "czph": "čánčalá",
+      "skph": "čánčalá"
     },
     {
-      "th": "ห้องหนังสือ",
-      "cz": "studovna",
-      "sk": "študovňa",
-      "czph": "hóng nangsú"
+      "cz": "kolejnice",
+      "sk": "koľaje",
+      "th": "รางรถไฟ",
+      "czph": "ráng rot faj",
+      "skph": "ráng rot faj"
     },
     {
-      "th": "ห้องสมุด",
-      "cz": "knihovna (místnost)",
-      "sk": "knižnica (miestnosť)",
-      "czph": "hóng samut"
+      "cz": "vlak",
+      "sk": "vlak",
+      "th": "รถไฟ",
+      "czph": "rot faj",
+      "skph": "rot faj"
     },
     {
-      "th": "ห้องด็ก",
-      "cz": "dětský pokoj",
-      "sk": "detská izba",
-      "czph": "hóng dek"
+      "cz": "první třída",
+      "sk": "první třída",
+      "th": "ชั้นหนึ่ง",
+      "czph": "čan núng",
+      "skph": "čan núng"
     },
     {
-      "th": "ห้องนอน",
-      "cz": "ložnice",
-      "sk": "spálňa",
-      "czph": "hóng nón"
+      "cz": "druhá třída",
+      "sk": "druhá trieda",
+      "th": "ชั้นสอง",
+      "czph": "čan sóng",
+      "skph": "čan sóng"
     },
     {
-      "th": "ห้องอาบนํ้า",
-      "cz": "koupelna",
-      "sk": "kúpeľňa",
-      "czph": "hóng ápnám"
+      "cz": "třetí třída",
+      "sk": "tretia trieda",
+      "th": "ชั้นสาม",
+      "czph": "čan sám",
+      "skph": "čan sám"
     },
     {
-      "th": "ทางเดิน",
-      "cz": "chodba",
-      "sk": "chodba",
-      "czph": "tháng dén"
+      "cz": "expres",
+      "sk": "expres",
+      "th": "รถด่วน",
+      "czph": "rot duan",
+      "skph": "rot duan"
     },
     {
-      "th": "ห้องโถง",
-      "cz": "vstupní hala",
-      "sk": "vstupná hala",
-      "czph": "hóng thóng"
+      "cz": "osobní vlak",
+      "sk": "osobný vlak",
+      "th": "รถธรรมดา",
+      "czph": "rot tham madá",
+      "skph": "rot tham madá"
     },
     {
-      "th": "กลอน",
-      "cz": "zástrčka",
-      "sk": "zástrčka",
-      "czph": "klón"
+      "cz": "spací vagón",
+      "sk": "spací vagon",
+      "th": "รถนอน",
+      "czph": "rot nón",
+      "skph": "rot nón"
     },
     {
-      "th": "แม่กุญแง",
-      "cz": "zámek (na klíč)",
-      "sk": "zámok (na kľúč)",
-      "czph": "maé kundžaé"
+      "cz": "jídelní vagón",
+      "sk": "jídelní vagón",
+      "th": "รถเสบียง",
+      "czph": "rot sabijang",
+      "skph": "rot sabijang"
     },
     {
-      "th": "ล็อค",
-      "cz": "zámek (visací)",
-      "sk": "visací zámok",
-      "czph": "lok"
+      "cz": "nákladní vagón",
+      "sk": "nákladný vagon",
+      "th": "รถสินค้า",
+      "czph": "rot sinkhá",
+      "skph": "rot sinkhá"
     },
     {
-      "th": "ลูกบิด",
-      "cz": "klika (kulovitá u dveří)",
-      "sk": "klinka (guľatá pri dverách)",
-      "czph": "lúk bit"
+      "cz": "vlak",
+      "sk": "vlak",
+      "th": "ขบวนรถ",
+      "czph": "khabuan rot",
+      "skph": "khabuan rot"
     },
     {
-      "th": "บานพับ",
-      "cz": "závěs (u dveří)",
-      "sk": "záves (pri dverách)",
-      "czph": "bán phap"
+      "cz": "jízdenka",
+      "sk": "jízdenka",
+      "th": "ตั๋ว",
+      "czph": "tua",
+      "skph": "tua"
     },
     {
-      "th": "กุญแจ",
-      "cz": "klíč",
-      "sk": "kľúč",
-      "czph": "kundžaé"
+      "cz": "sedadlo",
+      "sk": "sedadlo",
+      "th": "ที่นั่ง",
+      "czph": "thý nang",
+      "skph": "thý nang"
     },
     {
-      "th": "สวิตช์ไฟ",
-      "cz": "vypínač",
-      "sk": "vypínač",
-      "czph": "savit faj"
+      "cz": "cestující, pasažér",
+      "sk": "cestujúci, pasažier",
+      "th": "ผู้โดยสาร",
+      "czph": "phú dój sán",
+      "skph": "phú dój sán"
     }
   ],
   "sentences": [
     {
-      "th": "คุณมีพาสปอร์ตไหมครับ",
-      "cz": "Máte pas?",
-      "sk": "Máte pas?",
-      "czph": "khun mí phá spóta maj khrap"
+      "th": "สถานีรถไฟอยู่ไกลไหมครับ",
+      "cz": "Je vlakové nádraží daleko?",
+      "sk": "Je vlaková stanica ďaleko?",
+      "czph": "satháný rot faj jú klaj maj khrap"
     },
     {
-      "th": "ฉันจะไปเที่ยวทะเลพรุ่งนี้ค่ะ",
-      "cz": "Zítra jedu na pláž.",
-      "sk": "Zajtra idem na pláž.",
-      "czph": "čan dža paj thiau tha lé phrung ný kha"
+      "th": "รถไฟจะออกเวลาแปดโมงเช้าค่ะ",
+      "cz": "Vlak odjíždí v osm hodin ráno.",
+      "sk": "Vlak odchádza o ôsmej hodine ráno.",
+      "czph": "rot faj dža aok velá paét móng čau kha"
     },
     {
-      "th": "เที่ยวให้สนุกนะครับ",
-      "cz": "Užijte si výlet.",
-      "sk": "Užite si výlet.",
-      "czph": "thiau haj sanuk na khrap"
+      "th": "ซื้อตั๋วรถไฟที่ช่องไหนครับ",
+      "cz": "U které přepážky mohu koupit jízdenku na vlak?",
+      "sk": "Pri ktorej priehradke môžem kúpiť lístok na vlak?",
+      "czph": "sú tua rot faj thí čóng naj khrap"
+    },
+    {
+      "th": "ชานชาลาที่สามอยู่ทางซ้ายมือ",
+      "cz": "Nástupiště tři je na levé straně.",
+      "sk": "Nástupište tri je na ľavej strane.",
+      "czph": "čán čá lá thí sám jú tháng sáj mü"
+    },
+    {
+      "th": "ฉันชอบนั่งรถไฟตู้นอนค่ะ",
+      "cz": "Ráda jezdím lůžkovým vlakem.",
+      "sk": "Rada cestujem lôžkovým vlakom.",
+      "czph": "čan čóp nang rot faj tú nón kha"
     }
   ]
 }

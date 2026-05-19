@@ -1,149 +1,181 @@
 {
   "chapter_id": 59,
-  "title_cz": "Plány a budoucnost",
-  "title_sk": "Plány a budúcnosť",
-  "title_th": "แผนการและอนาคต",
+  "title_cz": "Zdravotní péče - v ordinaci",
+  "title_sk": "Zdravotní péče - v ordinaci",
+  "title_th": "Zdravotní péče - v ordinaci",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ขวด",
-      "cz": "láhev",
-      "sk": "fľaša",
-      "czph": "khúat"
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "th": "การรักษาพยาบาล",
+      "czph": "kánraksá phajábán",
+      "skph": "kán raksá phajábán"
     },
     {
-      "th": "ถ้งยกระดาษ",
-      "cz": "kelímek (papírový)",
-      "sk": "kelímek (papierový)",
-      "czph": "thuaj kradát"
+      "cz": "v ordinaci",
+      "sk": "v ordinácii",
+      "th": "ในห้องตรวจโรค",
+      "czph": "naj hóng truat rók",
+      "skph": "naj hóng truat rók"
     },
     {
-      "th": "กระติกนํ้าร้อน",
-      "cz": "termoska",
-      "sk": "termoska",
-      "czph": "kratyk nám rón"
+      "cz": "zdravotní sestra",
+      "sk": "zdravotní sestra",
+      "th": "นางพยาบาล",
+      "czph": "náng phajábán",
+      "skph": "náng phajábán"
     },
     {
-      "th": "แร๊ป",
-      "cz": "celofán, mikrotén",
-      "sk": "celofán, mikrotén",
-      "czph": "rép"
+      "cz": "pacient, nemocný",
+      "sk": "pacient, chorý",
+      "th": "ผู้ป็วย / คนไข้",
+      "czph": "phú puaj / khon khaj",
+      "skph": "phú puaj / khon khaj"
     },
     {
-      "th": "กระดาษฟอยล์",
-      "cz": "hliníková fólie",
-      "sk": "hliníková fólia",
-      "czph": "kradát fój"
+      "cz": "doktor, lékař",
+      "sk": "doktor, lekár",
+      "th": "หมอ / นายแพทย์",
+      "czph": "mó / náj phét",
+      "skph": "mó / náj phét"
     },
     {
-      "th": "ตะกร้า",
-      "cz": "koš, košíček",
-      "sk": "kôš, košík",
-      "czph": "takrá"
+      "cz": "sešít ránu",
+      "sk": "zašitou ranu",
+      "th": "การเย็บแผล",
+      "czph": "kán jep phlé",
+      "skph": "kán jep phlé"
     },
     {
-      "th": "ลังไม้",
-      "cz": "přepravka (dřevěná)",
-      "sk": "přepravka (dřevěná)",
-      "czph": "lang máj"
+      "cz": "rána, zranění",
+      "sk": "rana, zranenie",
+      "th": "บาดแผล",
+      "czph": "bát phlé",
+      "skph": "bát phlé"
     },
     {
-      "th": "ถุงช้อปปู๊ง",
-      "cz": "taška (nákupní)",
-      "sk": "taška (nákupná)",
-      "czph": "klóng čóping"
+      "cz": "alkohol",
+      "sk": "alkohol",
+      "th": "แอลกอฮอล์",
+      "czph": "élkóhó",
+      "skph": "élkóhó"
     },
     {
-      "th": "กระเปาเดินทาง",
-      "cz": "kufr",
-      "sk": "kufor",
-      "czph": "krapau déntháng"
+      "cz": "injekční stříkačka",
+      "sk": "injekční stříkačka",
+      "th": "เข็มฉีดยา",
+      "czph": "khem čít já",
+      "skph": "khem čít já"
     },
     {
-      "th": "กระเปาสตางค์",
-      "cz": "peněženka",
-      "sk": "peňaženka",
-      "czph": "krapau satáng"
+      "cz": "skalpel",
+      "sk": "skalpel",
+      "th": "มีดผ่าตัด",
+      "czph": "mít phátat",
+      "skph": "mít phátat"
     },
     {
-      "th": "กระเปาเสึ้อ",
-      "cz": "kapsa (u košile)",
-      "sk": "kapsa (pri košeli)",
-      "czph": "krapau súa"
+      "cz": "obvaz",
+      "sk": "obväz",
+      "th": "ผ้าพันแผล",
+      "czph": "phá phan phlé",
+      "skph": "phá phan phlé"
     },
     {
-      "th": "งานอดิเรก",
-      "cz": "hobby, koníčky",
-      "sk": "hobby, koníčky",
-      "czph": "ngán adýrek"
+      "cz": "gáza",
+      "sk": "gáza",
+      "th": "แผ่นผ้าก็อต",
+      "czph": "phén phákót",
+      "skph": "phén phákót"
     },
     {
-      "th": "สะสมแสตมป",
-      "cz": "sbírat známky (pošt.)",
-      "sk": "zbierať známky (pošt.)",
-      "czph": "sasom satém"
+      "cz": "leukoplast, náplast",
+      "sk": "leukoplast, náplasť",
+      "th": "พลาสเตอร์ปูดแผล",
+      "czph": "phlásté pit phlé",
+      "skph": "phlásté pit phlé"
     },
     {
-      "th": "อ่านหนังสือ",
-      "cz": "číst knihu",
-      "sk": "číst knihu",
-      "czph": "án nangsú"
+      "cz": "vata (mul)",
+      "sk": "vata (mul)",
+      "th": "ก้อนสําลี",
+      "czph": "kón samlí",
+      "skph": "kón samlí"
     },
     {
-      "th": "ฟังดนตรี",
-      "cz": "poslouchat hudbu",
-      "sk": "počúvať hudbu",
-      "czph": "fang dontrý"
+      "cz": "náplast, leukoplast",
+      "sk": "náplast, leukoplast",
+      "th": "เทป",
+      "czph": "thép",
+      "skph": "thép"
     },
     {
-      "th": "ดูภาพยนตร์",
-      "cz": "sledovat film (dívat se)",
-      "sk": "sledovať film (pozerať sa)",
-      "czph": "dú pháphajon"
+      "cz": "zubař",
+      "sk": "zubár",
+      "th": "หมอฟัน / ทันตแพทย์",
+      "czph": "mó fan / thantaphét",
+      "skph": "mó fan / thantaphét"
     },
     {
-      "th": "ทําอาหาร",
-      "cz": "vařit",
-      "sk": "variť",
-      "czph": "tham áhán"
+      "cz": "zubní laborant",
+      "sk": "zubný laborant",
+      "th": "ผู้ช่วยหมอฟัน",
+      "czph": "phú čúaj mó fan",
+      "skph": "phú čúaj mó fan"
     },
     {
-      "th": "เขียนพู่กันจีน",
-      "cz": "psát (kaligraficky)",
-      "sk": "písať (kaligraficky)",
-      "czph": "khýjan phúkan džín"
+      "cz": "zubařské křeslo",
+      "sk": "zubárske kreslo",
+      "th": "เก้าอี้ทําฟัน",
+      "czph": "kau í tham fan",
+      "skph": "kau í tham fan"
     },
     {
-      "th": "จัดดอกไม้",
-      "cz": "aranžovat květiny",
-      "sk": "aranžovať kvety",
-      "czph": "džat dókmáj"
+      "cz": "zubní vrtačka",
+      "sk": "zubná vrtačka",
+      "th": "เครื่องเจาะกรอฟัน",
+      "czph": "khrúang džo kró fan",
+      "skph": "khrúang džo kró fan"
     },
     {
-      "th": "กีฬาทางนํ้า",
-      "cz": "vodní sporty (dělat)",
-      "sk": "vodní sporty (dělat)",
-      "czph": "kýlá tháng nám"
+      "cz": "miska na výplach (med.)",
+      "sk": "miska na výplach (med.)",
+      "th": "อ่างบ้วนปาก",
+      "czph": "áng buan pák",
+      "skph": "áng buan pák"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันจะไปเรียนต่อที่ญี่ปุ่นค่ะ",
-      "cz": "Pojedu studovat do Japonska.",
-      "sk": "Pôjdem študovať do Japonska.",
-      "czph": "čan dža paj rýjan tó thí jí pun kha"
+      "th": "คุณหมอขอวัดความดันหน่อยครับ",
+      "cz": "Lékař chce změřit krevní tlak.",
+      "sk": "Lekár chce zmerať krvný tlak.",
+      "czph": "khun mó khó vat khvám dan nój khrap"
     },
     {
-      "th": "ปีหน้าเราจะแต่งงานกันครับ",
-      "cz": "Příští rok se vezmeme.",
-      "sk": "Budúci rok sa vezmeme.",
-      "czph": "pí ná rao dža téng gán kan khrap"
+      "th": "อ้าปากกว้างๆ นะคะ",
+      "cz": "Otevřete široce ústa.",
+      "sk": "Otvorte doširoka ústa.",
+      "czph": "á pák kváng kváng na kha"
     },
     {
-      "th": "คุณจะทำอะไรเสาร์อาทิตย์นี้ครับ",
-      "cz": "Co budeš dělat tento víkend?",
-      "sk": "Čo budeš robiť tento víkend?",
-      "czph": "khun dža tham a raj sao á thit ný khrap"
+      "th": "พยาบาลจะฉีดยาให้ครับ",
+      "cz": "Sestřička vám dá injekci.",
+      "sk": "Sestrička vám dá injekciu.",
+      "czph": "phajá bán dža čít já haj khrap"
+    },
+    {
+      "th": "รอผลตรวจเลือดข้างนอกค่ะ",
+      "cz": "Počkejte venku na výsledky krevních testů.",
+      "sk": "Počkajte vonku na výsledky krvných testov.",
+      "czph": "ró phon truat lúat kháng nók kha"
+    },
+    {
+      "th": "หายใจเข้าลึกๆ ครับ",
+      "cz": "Zhluboka se nadechněte.",
+      "sk": "Zhlboka sa nadýchnite.",
+      "czph": "háj džaj khao luk luk khrap"
     }
   ]
 }

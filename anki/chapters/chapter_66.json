@@ -1,149 +1,181 @@
 {
   "chapter_id": 66,
-  "title_cz": "Hmyz a malá zvířata",
-  "title_sk": "Hmyz a malé zvieratá",
-  "title_th": "แมลงและสัตว์เล็ก",
+  "title_cz": "Poštovní úřad",
+  "title_sk": "Poštovní úřad",
+  "title_th": "Poštovní úřad",
   "level": "pokročilý",
   "words": [
     {
-      "th": "แมลง",
-      "cz": "hmyz",
-      "sk": "hmyz",
-      "czph": "maléng"
+      "cz": "poštovní úřad",
+      "sk": "poštová úrad",
+      "th": "ที่ไปรษณีย์",
+      "czph": "thý prajsaný",
+      "skph": "thý prajsaný"
     },
     {
-      "th": "ตัวหนอนแมลง",
-      "cz": "larva",
-      "sk": "larva",
-      "czph": "tua nón maléng"
+      "cz": "pošta",
+      "sk": "pošta",
+      "th": "ไปรษณีย ์",
+      "czph": "prajsaný",
+      "skph": "prajsaný"
     },
     {
-      "th": "ปลอกดักแด้",
-      "cz": "kokon, zámotek",
-      "sk": "kokon, zámok",
-      "czph": "plók dak dé"
+      "cz": "úředník (poštovní)",
+      "sk": "úředník (poštovní)",
+      "th": "เจ้าหน้าที่/ไปรษณีย์/",
+      "czph": "džaunáthý (prajsaný)",
+      "skph": "džaunáthý (prajsaný)"
     },
     {
-      "th": "ตัวบุ้ง",
-      "cz": "housenka",
-      "sk": "húsenica",
-      "czph": "tua bung"
+      "cz": "poštovní schránka",
+      "sk": "poštová schránka",
+      "th": "ตู้ไปรษณีย ์",
+      "czph": "tú prajsaný",
+      "skph": "tú prajsaný"
     },
     {
-      "th": "ตัวดักแด้",
-      "cz": "kukla",
-      "sk": "kukla",
-      "czph": "tua dak dé"
+      "cz": "pošťák",
+      "sk": "pošťák",
+      "th": "บุรุษไปรษณยี ์",
+      "czph": "burut prajsaný",
+      "skph": "burut prajsaný"
     },
     {
-      "th": "ตั๊กแตน",
-      "cz": "kobylka (luční)",
-      "sk": "kobylka (lúčna)",
-      "czph": "tak katén"
+      "cz": "dopis",
+      "sk": "list",
+      "th": "จดหมาย",
+      "czph": "džotmáj",
+      "skph": "džotmáj"
     },
     {
-      "th": "จิ้งหรีด",
-      "cz": "cvrček",
-      "sk": "cvrček",
-      "czph": "džing rýt"
+      "cz": "dopis (letecká pošta)",
+      "sk": "list (letecká pošta)",
+      "th": "จดหมายอากาศ",
+      "czph": "džotmáj ákát",
+      "skph": "džotmáj ákát"
     },
     {
-      "th": "ตั๊กแตนยักษ์",
-      "cz": "saranče",
-      "sk": "saranče",
-      "czph": "tak katén jak"
+      "cz": "obálka (dopisní)",
+      "sk": "obalka (listná)",
+      "th": "ซอง",
+      "czph": "sóng",
+      "skph": "sóng"
     },
     {
-      "th": "ตั๊กแตนตําข้าว",
-      "cz": "mantis (zoo)",
-      "sk": "mantis (zoo)",
-      "czph": "tak katén tam khao"
+      "cz": "pohlednice",
+      "sk": "pohlednice",
+      "th": "ไปรษณียบัตร",
+      "czph": "prajsaný jabat",
+      "skph": "prajsaný jabat"
     },
     {
-      "th": "ด้วง",
-      "cz": "brouk",
-      "sk": "brouk",
-      "czph": "duang"
+      "cz": "papír (dopisní)",
+      "sk": "papier (listný)",
+      "th": "กระดาษเขียนจดหมาย",
+      "czph": "kradát khýjan džotmáj",
+      "skph": "kradát khýjan džotmáj"
     },
     {
-      "th": "จักจั่น",
-      "cz": "cikáda",
-      "sk": "cikáda",
-      "czph": "džak kadžan"
+      "cz": "známka (poštovní)",
+      "sk": "známka (poštová)",
+      "th": "แสตมป",
+      "czph": "satém",
+      "skph": "satém"
     },
     {
-      "th": "แมลงสาบ",
-      "cz": "šváb",
-      "sk": "šváb",
-      "czph": "maléng sáp"
+      "cz": "adresát (jméno příjemce)",
+      "sk": "adresát (meno príjemcu)",
+      "th": "ชื่อผู้รับ",
+      "czph": "čú phúrap",
+      "skph": "čú phúrap"
     },
     {
-      "th": "แมลงปอ",
-      "cz": "vážka, šídlo",
-      "sk": "vážka, šídlo",
-      "czph": "maléng pó"
+      "cz": "adresa",
+      "sk": "adresa",
+      "th": "ที่อยู่",
+      "czph": "thý jú",
+      "skph": "thýjú"
     },
     {
-      "th": "ผีเสื้อ",
-      "cz": "motýl",
-      "sk": "motýl",
-      "czph": "phý súa"
+      "cz": "odesílatel",
+      "sk": "odosielateľ",
+      "th": "ผู้ส่ง",
+      "czph": "phú song",
+      "skph": "phú song"
     },
     {
-      "th": "หิ่งห้อย",
-      "cz": "světluška",
-      "sk": "svietluška",
-      "czph": "hyng hój"
+      "cz": "PSČ (pošt.směr.číslo)",
+      "sk": "PSČ (pošt.směr.číslo)",
+      "th": "รหัศไปรษณยี ์",
+      "czph": "rahat prajsaný",
+      "skph": "rahat prajsaný"
     },
     {
-      "th": "ปลวก",
-      "cz": "termit, všekaz",
-      "sk": "termít, všekaz",
-      "czph": "pluak"
+      "cz": "balík",
+      "sk": "balík",
+      "th": "พัสดุไปรษณยี ์",
+      "czph": "phatsadu prajsaný",
+      "skph": "phatsadu prajsaný"
     },
     {
-      "th": "มด",
-      "cz": "mravenec",
-      "sk": "mravenec",
-      "czph": "mot"
+      "cz": "krabice (papírová)",
+      "sk": "krabica (papierová)",
+      "th": "กล่องกระดาษ",
+      "czph": "klóng kradát",
+      "skph": "klóng kradát"
     },
     {
-      "th": "เต่าทอง",
-      "cz": "beruška (zoo)",
-      "sk": "beruška (zoo)",
-      "czph": "tau thóng"
+      "cz": "lepící páska",
+      "sk": "lepiaca páska",
+      "th": "เทปกาว",
+      "czph": "thépkáu",
+      "skph": "thépkáu"
     },
     {
-      "th": "ยุง",
-      "cz": "komár",
-      "sk": "komár",
-      "czph": "jung"
+      "cz": "provázek",
+      "sk": "šnúra",
+      "th": "เชือก",
+      "czph": "čúak",
+      "skph": "čúak"
     },
     {
-      "th": "แมงมุม",
-      "cz": "pavouk",
-      "sk": "pavouk",
-      "czph": "méng mum"
+      "cz": "letecká pošta",
+      "sk": "letecká pošta",
+      "th": "ทางอากาศ",
+      "czph": "tháng ákát",
+      "skph": "tháng ákát"
     }
   ],
   "sentences": [
     {
-      "th": "ยุงกัดฉันค่ะ",
-      "cz": "Kousl mě komár.",
-      "sk": "Uštiopol ma komár.",
-      "czph": "jung kat čan kha"
+      "th": "ฉันอยากส่งพัสดุไปต่างประเทศค่ะ",
+      "cz": "Chci poslat balík do zahraničí.",
+      "sk": "Chcem poslať balík do zahraničia.",
+      "czph": "čan ják song phat du paj táng prathét kha"
     },
     {
-      "th": "ผีเสื้อตัวนั้นสวยจังครับ",
-      "cz": "Tenhle motýl je krásný.",
-      "sk": "Tento motýľ je krásny.",
-      "czph": "phí súa túa nan suaj džang khrap"
+      "th": "ซื้อแสตมป์ได้ที่ช่องไหนครับ",
+      "cz": "U které přepážky mohu koupit známky?",
+      "sk": "Pri ktorej priehradke môžem kúpiť známky?",
+      "czph": "sú sétm daj thí čóng naj khrap"
     },
     {
-      "th": "ฉันกลัวแมงมุมครับ",
-      "cz": "Bojím se pavouků.",
-      "sk": "Bojím sa pavúkov.",
-      "czph": "čan klúa méng mum khrap"
+      "th": "จดหมายฉบับนี้ส่งลงทะเบียน",
+      "cz": "Tento dopis je poslán doporučeně.",
+      "sk": "Tento list je poslaný doporučene.",
+      "czph": "džotmáj čabap ný song long thabijan"
+    },
+    {
+      "th": "ค่าส่งเท่าไหร่ครับ",
+      "cz": "Kolik činí poštovné?",
+      "sk": "Koľko stojí poštovné?",
+      "czph": "khá song thao raj khrap"
+    },
+    {
+      "th": "บุรุษไปรษณีย์มาส่งของแล้วค่ะ",
+      "cz": "Pošťák právě doručil balíček.",
+      "sk": "Poštár práve doručil balíček.",
+      "czph": "bu rut pajn saný má song khóng léu kha"
     }
   ]
 }

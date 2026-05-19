@@ -1,149 +1,181 @@
 {
   "chapter_id": 37,
-  "title_cz": "Vaření",
-  "title_sk": "Varenie",
-  "title_th": "การทำอาหาร",
+  "title_cz": "Sport",
+  "title_sk": "Sport",
+  "title_th": "Sport",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "หนึงทุ่ม",
-      "cz": "devatenáct hodin",
-      "sk": "devätnásť hodín",
-      "czph": "nung thum"
+      "cz": "sport",
+      "sk": "šport",
+      "th": "กีฬา",
+      "czph": "kýlá",
+      "skph": "kýlá"
     },
     {
-      "th": "สองทม ่",
-      "cz": "dvacet hodin",
-      "sk": "dvadsať hodín",
-      "czph": "són thum"
+      "cz": "box (thajský)",
+      "sk": "box (thajský)",
+      "th": "มวยไทย",
+      "czph": "muaj thaj",
+      "skph": "muaj thaj"
     },
     {
-      "th": "สามท ่ม",
-      "cz": "dvacet jedna hodin",
-      "sk": "dvadsať jedna hodín",
-      "czph": "sám thum"
+      "cz": "fotbal (thajský)",
+      "sk": "fotbal (thajský)",
+      "th": "ตะกร้อ",
+      "czph": "takró",
+      "skph": "takró"
     },
     {
-      "th": "สีท ่ม",
-      "cz": "dvacet dva hodin",
-      "sk": "dvadsať dva hodín",
-      "czph": "sí thum"
+      "cz": "závody lodí",
+      "sk": "závody lodí",
+      "th": "แข่งรือ",
+      "czph": "khéng rúa",
+      "skph": "khéng rúa"
     },
     {
-      "th": "ห้าท ่ม",
-      "cz": "dvacet tři hodin",
-      "sk": "dvadsaťtri hodín",
-      "czph": "há thum"
+      "cz": "sumo",
+      "sk": "sumo",
+      "th": "ซูโม่",
+      "czph": "súmó",
+      "skph": "súmó"
     },
     {
-      "th": "เที่ยงคืน",
-      "cz": "půlnoc",
-      "sk": "polnoc",
-      "czph": "thýjang khún"
+      "cz": "judo",
+      "sk": "judo",
+      "th": "ยูโด",
+      "czph": "júdó",
+      "skph": "júdó"
     },
     {
-      "th": "วัน",
-      "cz": "den",
-      "sk": "den",
-      "czph": "van"
+      "cz": "karate",
+      "sk": "karate",
+      "th": "คาราเต้",
+      "czph": "kháráté",
+      "skph": "kháráté"
     },
     {
-      "th": "สัปดาห์",
-      "cz": "týden",
-      "sk": "týždeň",
-      "czph": "sapadá"
+      "cz": "aikido (sport)",
+      "sk": "aikido (šport)",
+      "th": "ไอคิโด",
+      "czph": "aikhydó",
+      "skph": "aikhydó"
     },
     {
-      "th": "อาทิตย์",
-      "cz": "týden (hovor. neděle)",
-      "sk": "týždeň (hovor. nedeľa)",
-      "czph": "áthyt"
+      "cz": "kendo (sport)",
+      "sk": "kendo (sport)",
+      "th": "เคนโด",
+      "czph": "khendó",
+      "skph": "khendó"
     },
     {
-      "th": "เดือน",
-      "cz": "měsíc",
-      "sk": "mesiac",
-      "czph": "dúan"
+      "cz": "závody na koních",
+      "sk": "závody na koňoch",
+      "th": "แข่งม้า",
+      "czph": "khéng má",
+      "skph": "khéng má"
     },
     {
-      "th": "ปฺ",
-      "cz": "rok",
-      "sk": "rok",
-      "czph": "pí"
+      "cz": "volejbal",
+      "sk": "volejbal",
+      "th": "วอลเลย์บอล",
+      "czph": "vonlé bón",
+      "skph": "vonlé bón"
     },
     {
-      "th": "สตวรรษ",
-      "cz": "století",
-      "sk": "storočie",
-      "czph": "satavat"
+      "cz": "basketbal",
+      "sk": "basketbal",
+      "th": "บาสเกตบอล",
+      "czph": "báskét bón",
+      "skph": "báskét bón"
     },
     {
-      "th": "เมือวานนี้",
-      "cz": "včera",
-      "sk": "včera",
-      "czph": "múa ván ný"
+      "cz": "basebal",
+      "sk": "basebal",
+      "th": "เบสบอล",
+      "czph": "bés bón",
+      "skph": "bés bón"
     },
     {
-      "th": "วันนี้",
-      "cz": "dnes",
-      "sk": "dnes",
-      "czph": "van ný"
+      "cz": "házená",
+      "sk": "házená",
+      "th": "แฮนด์บอล",
+      "czph": "hén bón",
+      "skph": "hén bón"
     },
     {
-      "th": "พร ่งนี้",
-      "cz": "zítra",
-      "sk": "zajtra",
-      "czph": "phrung ný"
+      "cz": "badminton",
+      "sk": "badminton",
+      "th": "แบดมินตัน",
+      "czph": "bétmintan",
+      "skph": "bétmintan"
     },
     {
-      "th": "มะรืนนี้",
-      "cz": "pozítří",
-      "sk": "pozajtra",
-      "czph": "marún ný"
+      "cz": "tenis",
+      "sk": "tenis",
+      "th": "เทนนิส",
+      "czph": "thénýs",
+      "skph": "thénýs"
     },
     {
-      "th": "อรุณ",
-      "cz": "ráno (úsvit, svítání)",
-      "sk": "ráno (úsvit, svitanie)",
-      "czph": "arun"
+      "cz": "hokej",
+      "sk": "hokej",
+      "th": "ฮอกกี้",
+      "czph": "hóký",
+      "skph": "hóký"
     },
     {
-      "th": "คืน",
-      "cz": "noc",
-      "sk": "noc",
-      "czph": "khún"
+      "cz": "fotbal (evropský)",
+      "sk": "futbal (európsky)",
+      "th": "ฟุตบอล",
+      "czph": "futbón",
+      "skph": "futbón"
     },
     {
-      "th": "อักขระ",
-      "cz": "abeceda",
-      "sk": "abeceda",
-      "czph": "ak kcha rá"
+      "cz": "fotbal (americký)",
+      "sk": "futbal (americký)",
+      "th": "อเมริกันฟุตบอล",
+      "czph": "amerykan futbón",
+      "skph": "amerykan futbón"
     },
     {
-      "th": "ใ",
-      "cz": "slova s „aj“",
-      "sk": "slová s „aj“",
-      "czph": "aj máj múan"
+      "cz": "plavání, plavat",
+      "sk": "plávanie, plávať",
+      "th": "ว่ยมํ้า",
+      "czph": "váj nám",
+      "skph": "váj nám"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันกำลังทำอาหารเย็นค่ะ",
-      "cz": "Připravuji večeři.",
-      "sk": "Pripravujem večeru.",
-      "czph": "čan kam lang tham á hán jen kha"
+      "th": "ฉันชอบเล่นแบดมินตันค่ะ",
+      "cz": "Ráda hraju badminton.",
+      "sk": "Rada hrám bedminton.",
+      "czph": "čan čóp lén bétmintan kha"
     },
     {
-      "th": "ใส่น้ำตาลนิดหน่อยครับ",
-      "cz": "Přidej trochu cukru.",
-      "sk": "Pridaj trochu cukru.",
-      "czph": "saj nam tán nyt nój khrap"
+      "th": "เขาเป็นนักฟุตบอลที่เก่งมากครับ",
+      "cz": "Je to velmi dobrý fotbalista.",
+      "sk": "Je to veľmi dobrý futbalista.",
+      "czph": "khau pen nak futbón thí kéng mák khrap"
     },
     {
-      "th": "เนื้อหมูยังไม่สุกครับ",
-      "cz": "Vepřové ještě není hotové.",
-      "sk": "Bravčové ešte nie je hotové.",
-      "czph": "núa mú jang maj suk khrap"
+      "th": "พรุ่งนี้เราจะไปว่ายน้ำ",
+      "cz": "Zítra půjdeme plavat.",
+      "sk": "Zajtra pôjdeme plávať.",
+      "czph": "phrung ný rao dža paj váj nam"
+    },
+    {
+      "th": "คุณออกกำลังกายบ่อยไหมคะ",
+      "cz": "Cvičíš často?",
+      "sk": "Cvičíš často?",
+      "czph": "khun aok kam lang káj bój maj kha"
+    },
+    {
+      "th": "ฉันชอบดูการแข่งขันเทนนิสครับ",
+      "cz": "Rád sleduji tenisové zápasy.",
+      "sk": "Rád sledujem tenisové zápasy.",
+      "czph": "čan čóp dú kán khéng khan thénýs khrap"
     }
   ]
 }

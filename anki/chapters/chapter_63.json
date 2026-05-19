@@ -1,149 +1,181 @@
 {
   "chapter_id": 63,
-  "title_cz": "Souhlas a nesouhlas",
-  "title_sk": "Súhlas a nesúhlas",
-  "title_th": "การเห็นด้วยและไม่เห็นด้วย",
+  "title_cz": "Zvířata - ptáci, savci",
+  "title_sk": "Zvířata - ptáci, savci",
+  "title_th": "Zvířata - ptáci, savci",
   "level": "pokročilý",
   "words": [
     {
-      "th": "รองเท้าแตะ",
-      "cz": "sandály",
-      "sk": "sandále",
-      "czph": "róng thau tae"
+      "cz": "zvířata",
+      "sk": "zvieratá",
+      "th": "สัตว์",
+      "czph": "sat",
+      "skph": "sat"
     },
     {
-      "th": "การแต่งกาย",
-      "cz": "oblek",
-      "sk": "oblek",
-      "czph": "kán taéng káj"
+      "cz": "ptáci",
+      "sk": "vtáky",
+      "th": "สัตว์ปฺก",
+      "czph": "sat pik",
+      "skph": "sat pik"
     },
     {
-      "th": "แต่งกายชุดสากถ",
-      "cz": "v obleku (společenském)",
-      "sk": "v obleku (spoločenskom)",
-      "czph": "taéng káj čut sákon"
+      "cz": "orel",
+      "sk": "orel",
+      "th": "นกอินทรี",
+      "czph": "nok insí",
+      "skph": "nok insí"
     },
     {
-      "th": "หมวก",
-      "cz": "čepice",
-      "sk": "čapka",
-      "czph": "múak"
+      "cz": "dráp, pařát",
+      "sk": "dráp, pařát",
+      "th": "อุ้งเล็บ",
+      "czph": "unglep",
+      "skph": "unglep"
     },
     {
-      "th": "หมวกแก๊ป",
-      "cz": "čepice (s kšiltem)",
-      "sk": "čapka (so šiltom)",
-      "czph": "múak kaép"
+      "cz": "zobák",
+      "sk": "zobák",
+      "th": "จะงอยปาก",
+      "czph": "džangój pák",
+      "skph": "džangój pák"
     },
     {
-      "th": "หมวกปฺก",
-      "cz": "klobouk",
-      "sk": "klobúk",
-      "czph": "múak pík"
+      "cz": "křídlo",
+      "sk": "krídlo",
+      "th": "ปฺก",
+      "czph": "pík",
+      "skph": "pík"
     },
     {
-      "th": "งอบ",
-      "cz": "klobouk (bambusový)",
-      "sk": "klobúk (bambusový)",
-      "czph": "ngóp"
+      "cz": "pštros",
+      "sk": "pštros",
+      "th": "นกกระจอกเทศ",
+      "czph": "nok kradžók thét",
+      "skph": "nok kradžók thét"
     },
     {
-      "th": "เครื่องแบบ",
-      "cz": "uniforma",
-      "sk": "uniforma",
-      "czph": "khrúang baéb"
+      "cz": "jestřáb",
+      "sk": "jastrab",
+      "th": "เหยี่ยว",
+      "czph": "íjau",
+      "skph": "íjau"
     },
     {
-      "th": "เสื้อยืด",
-      "cz": "tričko",
-      "sk": "tričko",
-      "czph": "súa jút"
+      "cz": "sova",
+      "sk": "sova",
+      "th": "นกฮูก",
+      "czph": "nok húk",
+      "skph": "nok húk"
     },
     {
-      "th": "กางเกงใน",
-      "cz": "slipy, spodky",
-      "sk": "slipy, spodky",
-      "czph": "káng kéng naj"
+      "cz": "plameňák",
+      "sk": "plameniak",
+      "th": "นกฟลามิงโก้",
+      "czph": "nok flámingkó",
+      "skph": "nok flámingkó"
     },
     {
-      "th": "ถุงน่องเต็มตัว",
-      "cz": "punčochové kalhoty",
-      "sk": "pančuchové nohavice",
-      "czph": "thung nóng tem túa"
+      "cz": "plovací blány",
+      "sk": "plávacie blany",
+      "th": "พังผืดเท้า",
+      "czph": "phangphút tháu",
+      "skph": "phangphút tháu"
     },
     {
-      "th": "ถุงน่อง",
-      "cz": "punčochy (dámské)",
-      "sk": "pančuchy (dámske)",
-      "czph": "thung nóng"
+      "cz": "páv",
+      "sk": "páv",
+      "th": "นกยูง",
+      "czph": "nok júng",
+      "skph": "nok júng"
     },
     {
-      "th": "ยกทรง",
-      "cz": "podprsenka",
-      "sk": "podprsenka",
-      "czph": "jok song"
+      "cz": "hřebínek, chochol",
+      "sk": "hrebienok, chochol",
+      "th": "หงอน",
+      "czph": "ngón",
+      "skph": "ngón"
     },
     {
-      "th": "ถุงท้า",
-      "cz": "ponožky",
-      "sk": "ponožky",
-      "czph": "thung tháu"
+      "cz": "sup, kondor",
+      "sk": "sup, kondor",
+      "th": "นกแร้ง",
+      "czph": "nok réng",
+      "skph": "nok réng"
     },
     {
-      "th": "ถุงท้ายาว",
-      "cz": "punčochy, podkolenky",
-      "sk": "pančuchy, podkolenky",
-      "czph": "thung tháu jáu"
+      "cz": "tučňák",
+      "sk": "tučňák",
+      "th": "นกเพนกวิน",
+      "czph": "nok phenkvin",
+      "skph": "nok phenkvin"
     },
     {
-      "th": "ชุดว่ยมํ้า",
-      "cz": "plavky",
-      "sk": "plavky",
-      "czph": "čut váj nám"
+      "cz": "bažant",
+      "sk": "bažant",
+      "th": "ไก่ฟา",
+      "czph": "kaj fá",
+      "skph": "kaj fá"
     },
     {
-      "th": "สวม",
-      "cz": "obléci",
-      "sk": "obliecť",
-      "czph": "súam"
+      "cz": "krocan",
+      "sk": "krocan",
+      "th": "ไก่งวง",
+      "czph": "kaj nguang",
+      "skph": "kaj nguang"
     },
     {
-      "th": "ถอด",
-      "cz": "svléknout",
-      "sk": "svliecť",
-      "czph": "thót"
+      "cz": "labuť",
+      "sk": "labuť",
+      "th": "หงส์",
+      "czph": "hong",
+      "skph": "hong"
     },
     {
-      "th": "เครื่องแต่งกาย",
-      "cz": "kostým (tradiční)",
-      "sk": "kostým (tradičný)",
-      "czph": "khrúang téng káj"
+      "cz": "kanárek",
+      "sk": "kanárek",
+      "th": "นกคีรีบูน",
+      "czph": "nok khýrýbún",
+      "skph": "nok khýrýbún"
     },
     {
-      "th": "เครื่องแต่งญี่ปุ็น",
-      "cz": "kostým (japonský trad.)",
-      "sk": "kostým (japonský trad.)",
-      "czph": "khrúang téng káj jípun"
+      "cz": "papoušek",
+      "sk": "papagáj",
+      "th": "นกแก้ว",
+      "czph": "nok kaéu",
+      "skph": "nok kaéu"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันเห็นด้วยค่ะ",
-      "cz": "Souhlasím.",
-      "sk": "Súhlasím.",
-      "czph": "čan hen dúaj kha"
+      "th": "นกแก้วพูดได้ด้วยครับ",
+      "cz": "Papoušek umí i mluvit.",
+      "sk": "Papagáj vie aj hovoriť.",
+      "czph": "nok kaéu phút daj dúaj khrap"
     },
     {
-      "th": "ผมไม่คิดอย่างนั้นครับ",
-      "cz": "Já si to nemyslím.",
-      "sk": "Ja si to nemyslím.",
-      "czph": "phom maj khyd jáng nan khrap"
+      "th": "สุนัขของฉันชอบเห่าคนแปลกหน้าค่ะ",
+      "cz": "Můj pes rád štěká na cizince.",
+      "sk": "Môj pes rád šteká na cudzincov.",
+      "czph": "sunak khóng čan čóp hao khon pélk ná kha"
     },
     {
-      "th": "แน่นอนครับ",
-      "cz": "Samozřejmě.",
-      "sk": "Samozrejme.",
-      "czph": "né nón khrap"
+      "th": "แมวชอบนอนบนโซฟา",
+      "cz": "Kočky rády spí na pohovce.",
+      "sk": "Mačky rady spia na pohovke.",
+      "czph": "maéu čóp nón bon sófá"
+    },
+    {
+      "th": "นกกระจอกเทศวิ่งเร็วมากครับ",
+      "cz": "Pštros běží velmi rychle.",
+      "sk": "Pštros beží veľmi rýchlo.",
+      "czph": "nok kradžók thét ving reu mák khrap"
+    },
+    {
+      "th": "โลมาว่ายน้ำเล่นกันค่ะ",
+      "cz": "Delfíni si hrají ve vodě.",
+      "sk": "Delfíny sa hrajú vo vode.",
+      "czph": "ló má váj nam lén kan kha"
     }
   ]
 }

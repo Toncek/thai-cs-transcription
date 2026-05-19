@@ -1,149 +1,181 @@
 {
   "chapter_id": 78,
-  "title_cz": "Učení jazyků",
-  "title_sk": "Učenie sa jazykov",
-  "title_th": "การเรียนภาษา",
+  "title_cz": "Thajsko - provincie",
+  "title_sk": "Thajsko - provincie",
+  "title_th": "Thajsko - provincie",
   "level": "pokročilý",
   "words": [
     {
-      "th": "รถติด",
-      "cz": "dopravní zácpa",
-      "sk": "dopravná zápcha",
-      "czph": "rot tyt"
+      "cz": "provincie",
+      "sk": "provincie",
+      "th": "จังหวัด",
+      "czph": "džang vat",
+      "skph": "džangvat"
     },
     {
-      "th": "การรถไฟ",
-      "cz": "železnice",
-      "sk": "železnica",
-      "czph": "kán rot faj"
+      "cz": "Amnat Charoen",
+      "sk": "Amnat Charoen",
+      "th": "อํานาจเจริญ",
+      "czph": "amnát džarén",
+      "skph": "amnát džarén"
     },
     {
-      "th": "สถานีรถไฟ",
-      "cz": "nádraží",
-      "sk": "stanica",
-      "czph": "satháný rot faj"
+      "cz": "Ang Thong",
+      "sk": "Ang Thong",
+      "th": "อางทอง",
+      "czph": "áng thong",
+      "skph": "áng thong"
     },
     {
-      "th": "ตารางเวลาเดินรถ",
-      "cz": "jízdní řád",
-      "sk": "jazdný poriadok",
-      "czph": "táráng vélá dén rot"
+      "cz": "Ayuthaya",
+      "sk": "Ayuthaya",
+      "th": "อยุธยา",
+      "czph": "ajuthajá",
+      "skph": "ajuthajá"
     },
     {
-      "th": "ทางเข้าชานชลา",
-      "cz": "východ (brána)",
-      "sk": "východ (brána)",
-      "czph": "tháng khao čánčalá"
+      "cz": "Bangkok",
+      "sk": "Bangkok",
+      "th": "กรุงเทพ",
+      "czph": "krung thép",
+      "skph": "krung thép"
     },
     {
-      "th": "ชานชลา",
-      "cz": "nástupiště",
-      "sk": "nástupište",
-      "czph": "čánčalá"
+      "cz": "Buriram",
+      "sk": "Buriram",
+      "th": "บุรีรัมย",
+      "czph": "burý ram",
+      "skph": "burý ram"
     },
     {
-      "th": "รางรถไฟ",
-      "cz": "kolejnice",
-      "sk": "koľaje",
-      "czph": "ráng rot faj"
+      "cz": "Chachoengsao",
+      "sk": "Chachoengsao",
+      "th": "ฉะเชิงเทรา",
+      "czph": "čačengsao",
+      "skph": "čačengsao"
     },
     {
-      "th": "รถไฟ",
-      "cz": "vlak",
-      "sk": "vlak",
-      "czph": "rot faj"
+      "cz": "Chai Nat",
+      "sk": "Chai Nat",
+      "th": "ชัยนาท",
+      "czph": "čaj nát",
+      "skph": "čaj nát"
     },
     {
-      "th": "ชั้นหนึ่ง",
-      "cz": "první třída",
-      "sk": "první třída",
-      "czph": "čan núng"
+      "cz": "Chaiyaphum",
+      "sk": "Chaiyaphum",
+      "th": "ชัยภูมิ",
+      "czph": "čajaphúmi",
+      "skph": "čajaphúmi"
     },
     {
-      "th": "ชั้นสอง",
-      "cz": "druhá třída",
-      "sk": "druhá trieda",
-      "czph": "čan sóng"
+      "cz": "Chanthaburi",
+      "sk": "Chanthaburi",
+      "th": "จันทบุรี",
+      "czph": "džantha burý",
+      "skph": "džantha burý"
     },
     {
-      "th": "ชั้นสาม",
-      "cz": "třetí třída",
-      "sk": "tretia trieda",
-      "czph": "čan sám"
+      "cz": "Chiang Mai",
+      "sk": "Chiang Mai",
+      "th": "เชียงใหม",
+      "czph": "čiang maj",
+      "skph": "čiang maj"
     },
     {
-      "th": "รถด่วน",
-      "cz": "expres",
-      "sk": "expres",
-      "czph": "rot duan"
+      "cz": "Chiang Rai",
+      "sk": "Chiang Rai",
+      "th": "เชียงราย",
+      "czph": "čiang ráj",
+      "skph": "čiang ráj"
     },
     {
-      "th": "รถธรรมดา",
-      "cz": "osobní vlak",
-      "sk": "osobný vlak",
-      "czph": "rot tham madá"
+      "cz": "Chonburi",
+      "sk": "Chonburi",
+      "th": "ชลบุริ",
+      "czph": "čon burý",
+      "skph": "čon burý"
     },
     {
-      "th": "รถนอน",
-      "cz": "spací vagón",
-      "sk": "spací vagon",
-      "czph": "rot nón"
+      "cz": "Chumphon",
+      "sk": "Chumphon",
+      "th": "ชุมพร",
+      "czph": "čum phon",
+      "skph": "čum phon"
     },
     {
-      "th": "รถเสบียง",
-      "cz": "jídelní vagón",
-      "sk": "jídelní vagón",
-      "czph": "rot sabijang"
+      "cz": "Kalasin",
+      "sk": "Kalasin",
+      "th": "กาฬสินธุ",
+      "czph": "kálasinthu",
+      "skph": "kálasinthu"
     },
     {
-      "th": "รถสินค้า",
-      "cz": "nákladní vagón",
-      "sk": "nákladný vagon",
-      "czph": "rot sinkhá"
+      "cz": "Kamphaeng Phet",
+      "sk": "Kamphaeng Phet",
+      "th": "กาํ แพงเพชร",
+      "czph": "kamphéng phét",
+      "skph": "kamphéng phét"
     },
     {
-      "th": "ขบวนรถ",
-      "cz": "vlak",
-      "sk": "vlak",
-      "czph": "khabuan rot"
+      "cz": "Kanchanaburi",
+      "sk": "Kanchanaburi",
+      "th": "กาญจนบุรี",
+      "czph": "kándžana burý",
+      "skph": "kándžana burý"
     },
     {
-      "th": "ที่นั่ง",
-      "cz": "sedadlo",
-      "sk": "sedadlo",
-      "czph": "thý nang"
+      "cz": "Khon Kaen",
+      "sk": "Khon Kaen",
+      "th": "ขอนแกน",
+      "czph": "khon kén",
+      "skph": "khon kén"
     },
     {
-      "th": "ผู้โดยสาร",
-      "cz": "cestující, pasažér",
-      "sk": "cestujúci, pasažier",
-      "czph": "phú dój sán"
+      "cz": "Krabi",
+      "sk": "Krabi",
+      "th": "กระบ ี่",
+      "czph": "krabí",
+      "skph": "krabí"
     },
     {
-      "th": "พนักงานตรวจตั๋ว",
-      "cz": "průvodčí",
-      "sk": "průvodčí",
-      "czph": "phanak ngán truat tua"
+      "cz": "Lampang",
+      "sk": "Lampang",
+      "th": "ลําปาง",
+      "czph": "lampáng",
+      "skph": "lampáng"
     }
   ],
   "sentences": [
     {
-      "th": "ภาษาไทยออกเสียงยากค่ะ",
-      "cz": "Thajská výslovnost je těžká.",
-      "sk": "Thajská výslovnosť je ťažká.",
-      "czph": "phá sá thaj aok siang ják kha"
+      "th": "เชียงใหม่เป็นเมืองที่สวยงามครับ",
+      "cz": "Chiang Mai je krásné město.",
+      "sk": "Chiang Mai je krásne mesto.",
+      "czph": "čiang maj pen múang thí suaj gám khrap"
     },
     {
-      "th": "ฉันกำลังฝึกอ่านครับ",
-      "cz": "Trénuji čtení.",
-      "sk": "Trénujem čítanie.",
-      "czph": "čan kam lang fuk án khrap"
+      "th": "ฉันเกิดที่จังหวัดขอนแก่นค่ะ",
+      "cz": "Narodila jsem se v provincii Khon Kaen.",
+      "sk": "Narodila som sa v provincii Khon Kaen.",
+      "czph": "čan köt thí džang vat khón kén kha"
     },
     {
-      "th": "ช่วยสอนคำนี้หน่อยได้ไหมครับ",
-      "cz": "Mohl byste mě naučit toto slovo?",
-      "sk": "Mohol by ste ma naučiť toto slovo?",
-      "czph": "čuaj són kham ný nój daj maj khrap"
+      "th": "เราจะไปเที่ยวภูเก็ตพรุ่งนี้",
+      "cz": "Zítra jedeme na výlet na Phuket.",
+      "sk": "Zajtra ideme na výlet na Phuket.",
+      "czph": "rao dža paj thiau phúket phrung ný"
+    },
+    {
+      "th": "ขับรถไปชลบุรีใช้เวลาหลายชั่วโมงครับ",
+      "cz": "Cesta autem do Chonburi trvá několik hodin.",
+      "sk": "Cesta autom do Chonburi trvá niekoľko hodín.",
+      "czph": "khap rot paj čon burý čaj velá láj čúa móng khrap"
+    },
+    {
+      "th": "อาหารทะเลที่ระยองอร่อยมากค่ะ",
+      "cz": "Mořské plody v Rayongu jsou velmi chutné.",
+      "sk": "Morské plody v Rayongu sú veľmi chutné.",
+      "czph": "á hán thalé thí rajong arój mák kha"
     }
   ]
 }

@@ -1,149 +1,181 @@
 {
   "chapter_id": 54,
-  "title_cz": "Denní aktivity",
-  "title_sk": "Denné aktivity",
-  "title_th": "กิจกรรมประจำวัน",
+  "title_cz": "Lidské tělo - ruka, noha, orgány",
+  "title_sk": "Lidské tělo - ruka, noha, orgány",
+  "title_th": "Lidské tělo - ruka, noha, orgány",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ตู้ใส่ถ้วยชาม",
-      "cz": "skříňka na nádobí",
-      "sk": "skriňka na riad",
-      "czph": "tú saj thuaj čám"
+      "cz": "lidské tělo",
+      "sk": "ľudské telo",
+      "th": "ร่างกายมนุษย์",
+      "czph": "ráng káj manut",
+      "skph": "ráng káj manut"
     },
     {
-      "th": "เครื่องล้างจาน",
-      "cz": "myčka na nádobí",
-      "sk": "myčka riadu",
-      "czph": "khrúang láng džán"
+      "cz": "ruka, chodidlo",
+      "sk": "ruka, chodidlo",
+      "th": "มือ, เ ทา",
+      "czph": "mú, tháu",
+      "skph": "mú, tháu"
     },
     {
-      "th": "หม้อ",
-      "cz": "hrnec",
-      "sk": "hrniec",
-      "czph": "mó"
+      "cz": "zápěstí",
+      "sk": "zápěstí",
+      "th": "ข้อมือ",
+      "czph": "khó mú",
+      "skph": "khó mú"
     },
     {
-      "th": "กระปอง",
-      "cz": "plechovka",
-      "sk": "plechovka",
-      "czph": "krapóng"
+      "cz": "kotník na ruce",
+      "sk": "kĺb na ruke",
+      "th": "ข้อนิ้วมือ",
+      "czph": "khó njú mú",
+      "skph": "khó njú mú"
     },
     {
-      "th": "ที่เปูดขวด",
-      "cz": "otvírák (na lahve)",
-      "sk": "otvárač (na fľaše)",
-      "czph": "thý pét khuat"
+      "cz": "palec",
+      "sk": "palec",
+      "th": "นิ้วโปง",
+      "czph": "njú póng",
+      "skph": "njú póng"
     },
     {
-      "th": "ตู้เย็น",
-      "cz": "lednička",
-      "sk": "chladnička",
-      "czph": "tú jen"
+      "cz": "ukazovák",
+      "sk": "ukazovák",
+      "th": "นิ้วชี้",
+      "czph": "njú čí",
+      "skph": "njú čí"
     },
     {
-      "th": "หม้อกาแฟ",
-      "cz": "kávovar",
-      "sk": "kávovar",
-      "czph": "mó káfé"
+      "cz": "prostředník",
+      "sk": "prostredník",
+      "th": "นิ้วกลาง",
+      "czph": "njú kláng",
+      "skph": "njú kláng"
     },
     {
-      "th": "ที่ใส่ผ้าเช็ดมือ",
-      "cz": "zásobník na ubrousky",
-      "sk": "zásobník na obrúsky",
-      "czph": "thý saj phá čet mú"
+      "cz": "prsteník",
+      "sk": "prsteno",
+      "th": "นิ้วนาง",
+      "czph": "njú náng",
+      "skph": "njú náng"
     },
     {
-      "th": "ตะกร้าใส่ผลไม้",
-      "cz": "košíček na ovoce",
-      "sk": "košík na ovocie",
-      "czph": "takrá saj phonlamáj"
+      "cz": "malík, malíček",
+      "sk": "malík, malíček",
+      "th": "นิ้วก้อย",
+      "czph": "njú kój",
+      "skph": "njú kój"
     },
     {
-      "th": "ถ้วย",
-      "cz": "šálek",
-      "sk": "šálek",
-      "czph": "thuaj"
+      "cz": "nehet",
+      "sk": "nehet",
+      "th": "เล็บ",
+      "czph": "lep",
+      "skph": "lep"
     },
     {
-      "th": "เคาน์ตอร์ทําอาหาร",
-      "cz": "pult, pracovní stůl",
-      "sk": "pult, pracovný stôl",
-      "czph": "khau té tham áhán"
+      "cz": "nehet na noze",
+      "sk": "nehet na nohe",
+      "th": "เล็บเท้า",
+      "czph": "lep tháu",
+      "skph": "lep tháu"
     },
     {
-      "th": "ที่เปูดกระปอง",
-      "cz": "otvírák na konzervy",
-      "sk": "otvárač na konzervy",
-      "czph": "thý pét krapong"
+      "cz": "palec na noze",
+      "sk": "palec na nohe",
+      "th": "นิ้วหัวแม่เท้า",
+      "czph": "njú hua mé tháu",
+      "skph": "njú hua mé tháu"
     },
     {
-      "th": "ที่ควํ่าจาน",
-      "cz": "stojan na talíře",
-      "sk": "stojan na taniere",
-      "czph": "thý khvam džán"
+      "cz": "prst na noze",
+      "sk": "prst na nohe",
+      "th": "นิ้วเท้า",
+      "czph": "njú tháu",
+      "skph": "njú tháu"
     },
     {
-      "th": "แก้ว",
-      "cz": "sklenice",
-      "sk": "sklenenka",
-      "czph": "kaéu"
+      "cz": "kotník na noze",
+      "sk": "kĺb na nohe",
+      "th": "ข้อเท้า",
+      "czph": "khó tháu",
+      "skph": "khó tháu"
     },
     {
-      "th": "เหยือก",
-      "cz": "džbán",
-      "sk": "džbán",
-      "czph": "júak"
+      "cz": "pata",
+      "sk": "pata",
+      "th": "ส้นเท้า",
+      "czph": "son tháu",
+      "skph": "son tháu"
     },
     {
-      "th": "โถนํ้าตาล",
-      "cz": "sklenice na cukr",
-      "sk": "sklenice na cukr",
-      "czph": "thó námtán"
+      "cz": "klenba nohy",
+      "sk": "klenba nohy",
+      "th": "หลังเท้า",
+      "czph": "lang tháu",
+      "skph": "lang tháu"
     },
     {
-      "th": "ขวดพริกไทย",
-      "cz": "pepřenka",
-      "sk": "korenička",
-      "czph": "khúat phryk thaj"
+      "cz": "chodidlo",
+      "sk": "chodidlo",
+      "th": "ฝ็าเท้า",
+      "czph": "fá tháu",
+      "skph": "fá tháu"
     },
     {
-      "th": "เตียง",
-      "cz": "postel, lůžko",
-      "sk": "posteľ, lôžko",
-      "czph": "týjang"
+      "cz": "vnitřní orgány",
+      "sk": "vnútorné orgány",
+      "th": "อวัยวะภายใน",
+      "czph": "avaj java pháj naj",
+      "skph": "avaj java pháj naj"
     },
     {
-      "th": "หัวเตียง",
-      "cz": "čelo postele",
-      "sk": "čelo postele",
-      "czph": "húa týjang"
+      "cz": "srdce",
+      "sk": "srdce",
+      "th": "หัวใจ",
+      "czph": "húa džaj",
+      "skph": "húa džaj"
     },
     {
-      "th": "หมอน",
-      "cz": "polštář",
-      "sk": "vankúš",
-      "czph": "món"
+      "cz": "plíce",
+      "sk": "plíce",
+      "th": "ปอด",
+      "czph": "pót",
+      "skph": "pót"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันอาบน้ำเสร็จแล้วค่ะ",
-      "cz": "Právě jsem se osprchovala.",
-      "sk": "Práve som sa osprchovala.",
-      "czph": "čan áp nam sérot léu kha"
+      "th": "ฉันเจ็บแขนข้างขวาค่ะ",
+      "cz": "Bolí mě pravá ruka.",
+      "sk": "Bolí ma pravá ruka.",
+      "czph": "čan džep khén kháng khvá kha"
     },
     {
-      "th": "คุณกินข้าวเช้าหรือยังครับ",
-      "cz": "Už jsi snídal?",
-      "sk": "Už si raňajkoval?",
-      "czph": "khun kin kháu čao rú jang khrap"
+      "th": "เขาเตะฟุตบอลจนเจ็บขาครับ",
+      "cz": "Kopal do míče, až ho bolela noha.",
+      "sk": "Kopal do lopty, až ho bolela noha.",
+      "czph": "khau te futbón džon džep khá khrap"
     },
     {
-      "th": "เขาแต่งตัวเร็วมากครับ",
-      "cz": "Obléká se velmi rychle.",
-      "sk": "Oblieka sa veľmi rýchlo.",
-      "czph": "khau téng túa reu mák khrap"
+      "th": "หัวใจเต้นแรงมาก",
+      "cz": "Srdce mi bije velmi silně.",
+      "sk": "Srdce mi bije veľmi silno.",
+      "czph": "húa džaj tén réng mák"
+    },
+    {
+      "th": "กรุณาล้างมือให้สะอาดค่ะ",
+      "cz": "Prosím, umyjte si ruce.",
+      "sk": "Prosím, umyte si ruky.",
+      "czph": "kun ná láng mü haj sa át kha"
+    },
+    {
+      "th": "นิ้วมือของฉันเป็นแผลครับ",
+      "cz": "Mám zranění na prstu.",
+      "sk": "Mám zranenie na prste.",
+      "czph": "nyu mü khóng čan pen phén khrap"
     }
   ]
 }

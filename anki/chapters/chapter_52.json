@@ -1,149 +1,139 @@
 {
   "chapter_id": 52,
-  "title_cz": "Povolání II",
-  "title_sk": "Povolania II",
-  "title_th": "อาชีพ II",
+  "title_cz": "Přístav",
+  "title_sk": "Přístav",
+  "title_th": "Přístav",
   "level": "pokročilý",
   "words": [
     {
-      "th": "อาชีพ",
-      "cz": "povolání",
-      "sk": "povolanie",
-      "czph": "áčíp"
+      "cz": "v přístavu",
+      "sk": "v prístave",
+      "th": "ที่ท่าเรือ",
+      "czph": "thý thá rúa",
+      "skph": "thý thá rúa"
     },
     {
-      "th": "คน",
-      "cz": "člověk, osoba",
-      "sk": "človek, osoba",
-      "czph": "khon"
+      "cz": "loď osobní",
+      "sk": "osobná loď",
+      "th": "เรือโดยสาร",
+      "czph": "rúa dój sán",
+      "skph": "rúa dój sán"
     },
     {
-      "th": "ผู้",
-      "cz": "člověk mající profesi-ve složeninách",
-      "sk": "člověk mající profesi-ve složeninách",
-      "czph": "phú"
+      "cz": "rychlý člun (ferry)",
+      "sk": "rychlý člun (ferry)",
+      "th": "เรือข้ามฟาก",
+      "czph": "rúa khám fák",
+      "skph": "rúa khám fák"
     },
     {
-      "th": "นัก",
-      "cz": "člověk mající znalost-ve složeninách",
-      "sk": "člověk mající znalost-ve složeninách",
-      "czph": "nak"
+      "cz": "loď nákladní",
+      "sk": "nákladná loď",
+      "th": "เรือสินค้า",
+      "czph": "rúa sinkhá",
+      "skph": "rúa sinkhá"
     },
     {
-      "th": "ชาว",
-      "cz": "člověk mající původ- ve složeninách",
-      "sk": "člověk mající původ- ve složeninách",
-      "czph": "čáu"
+      "cz": "lodní taxi",
+      "sk": "lodné taxi",
+      "th": "เรือจ้าง",
+      "czph": "rúa džáng",
+      "skph": "rúa džáng"
     },
     {
-      "th": "ช่าง",
-      "cz": "tvůrce, výrobce",
-      "sk": "tvorca, výrobca",
-      "czph": "čáng"
+      "cz": "přístav",
+      "sk": "prístav",
+      "th": "ท่าเรือ",
+      "czph": "thá rúa",
+      "skph": "thá rúa"
     },
     {
-      "th": "ช่างแต่งผม",
-      "cz": "kadeřník",
-      "sk": "kaderník",
-      "czph": "čáng téng phom"
+      "cz": "molo",
+      "sk": "molo",
+      "th": "ท่าเทียบเรือ",
+      "czph": "thá thyjap rúa",
+      "skph": "thá thyjap rúa"
     },
     {
-      "th": "ช่างตัดเสึ้อ",
-      "cz": "krejčí, švadlena",
-      "sk": "krejčí, švadlena",
-      "czph": "čáng tat súa"
+      "cz": "kotva",
+      "sk": "kotva",
+      "th": "สมอเรือ",
+      "czph": "samó rúa",
+      "skph": "samó rúa"
     },
     {
-      "th": "สถาปนิก",
-      "cz": "architekt",
-      "sk": "architekt",
-      "czph": "satháphanyk"
+      "cz": "nástupiště, můstek",
+      "sk": "nástupiště, můstek",
+      "th": "เทียบท่า",
+      "czph": "thyjap thá",
+      "skph": "thyjap thá"
     },
     {
-      "th": "วิศวกร",
-      "cz": "inženýr (vedoucí pracovník ne titul)",
-      "sk": "inženýr (vedoucí pracovník ne titul)",
-      "czph": "vitsavakón"
+      "cz": "výstup z lodi",
+      "sk": "výstup z lode",
+      "th": "ออกเรือ",
+      "czph": "ók rúa",
+      "skph": "ók rúa"
     },
     {
-      "th": "ช่างไม้",
-      "cz": "truhlář, tesař",
-      "sk": "tesár, stolár",
-      "czph": "čáng máj"
+      "cz": "plovací vesta",
+      "sk": "plávacia vesta",
+      "th": "แพชูชีพ",
+      "czph": "phé čúčíp",
+      "skph": "phé čúčíp"
     },
     {
-      "th": "ช่างถ่ายรูป",
-      "cz": "fotograf (profese)",
-      "sk": "fotograf (povolanie)",
-      "czph": "čáng tháj rúp"
+      "cz": "potápějící se loď",
+      "sk": "potápačská loď",
+      "th": "เรือล่ม",
+      "czph": "rúa lom",
+      "skph": "rúa lom"
     },
     {
-      "th": "คมขายเนึ้อ",
-      "cz": "řezník",
-      "sk": "rezník",
-      "czph": "khon kháj núa"
+      "cz": "kapitán lodi",
+      "sk": "kapitán lode",
+      "th": "กัปตันเรือ",
+      "czph": "kaptan rúa",
+      "skph": "kaptan rúa"
     },
     {
-      "th": "คมขายผัก",
-      "cz": "prodavač zeleniny",
-      "sk": "prodavač zeleniny",
-      "czph": "khon kháj phak"
-    },
-    {
-      "th": "คมขายผลไม้",
-      "cz": "prodavač ovoce",
-      "sk": "predavač ovocia",
-      "czph": "khon kháj phonlamáj"
-    },
-    {
-      "th": "คมขายดอกไม้",
-      "cz": "květinář",
-      "sk": "kvetinár",
-      "czph": "khon kháj dok máj"
-    },
-    {
-      "th": "คมขายขนมปัง",
-      "cz": "pekař, prodavač pečiva",
-      "sk": "pekár, predavač pečiva",
-      "czph": "khon kháj khanom pang"
-    },
-    {
-      "th": "คมขายปลา",
-      "cz": "prodavač ryb",
-      "sk": "predavač rýb",
-      "czph": "khon khaj plá"
-    },
-    {
-      "th": "นักร้อง",
-      "cz": "zpěvák",
-      "sk": "spevák",
-      "czph": "nak róng"
-    },
-    {
-      "th": "นักแสดง",
-      "cz": "herec",
-      "sk": "herec",
-      "czph": "nak sadéng"
+      "cz": "námořník",
+      "sk": "námořník",
+      "th": "ลูกเรือ",
+      "czph": "lúk krúa",
+      "skph": "lúk krúa"
     }
   ],
   "sentences": [
     {
-      "th": "เขาเป็นหมอที่เก่งมากครับ",
-      "cz": "Je velmi dobrý lékař.",
-      "sk": "Je veľmi dobrý lekár.",
-      "czph": "khau pen mó thí kéng mák khrap"
+      "th": "เรือข้ามฟากมาถึงแล้วครับ",
+      "cz": "Trajekt dorazil.",
+      "sk": "Trajekt dorazil.",
+      "czph": "rúa khám fák má thúng léu khrap"
     },
     {
-      "th": "ฉันอยากเป็นวิศวกรค่ะ",
-      "cz": "Chci se stát inženýrkou.",
-      "sk": "Chcem sa stať inžinierkou.",
-      "czph": "čan ják pen vitva kon kha"
+      "th": "ท่าเรืออยู่ที่ไหนคะ",
+      "cz": "Kde se nachází přístav?",
+      "sk": "Kde sa nachádza prístav?",
+      "czph": "thá rúa jú thí naj kha"
     },
     {
-      "th": "เรากำลังหางานใหม่ครับ",
-      "cz": "Hledáme novou práci.",
-      "sk": "Hľadáme novú prácu.",
-      "czph": "rao kam lang há gán maj khrap"
+      "th": "ตั๋วเรือราคาเท่าไหร่ครับ",
+      "cz": "Kolik stojí lodní lístek?",
+      "sk": "Koľko stojí lodný lístok?",
+      "czph": "tua rúa rá khá thao raj khrap"
+    },
+    {
+      "th": "ลมพัดแรงมากที่ท่าเรือ",
+      "cz": "V přístavu fouká velmi silný vítr.",
+      "sk": "V prístave fúka veľmi silný vietor.",
+      "czph": "lom phat réng mák thý thá rúa"
+    },
+    {
+      "th": "ฉันกลัวเมาเรือค่ะ",
+      "cz": "Bojím se, že budu mít mořskou nemoc.",
+      "sk": "Bojím sa, že budem mať morskú chorobu.",
+      "czph": "čan klúa mao rúa kha"
     }
   ]
 }

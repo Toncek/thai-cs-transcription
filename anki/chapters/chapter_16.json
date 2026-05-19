@@ -1,149 +1,181 @@
 {
   "chapter_id": 16,
-  "title_cz": "Cestování a směr",
-  "title_sk": "Cestovanie a smer",
-  "title_th": "การเดินทางและทิศทาง",
+  "title_cz": "Přídavná jména II",
+  "title_sk": "Přídavná jména II",
+  "title_th": "Přídavná jména II",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "การท่องเที่ยว",
-      "cz": "cestování",
-      "sk": "cestovanie",
-      "czph": "kán thóng thýjau"
+      "cz": "lehký (váhou)",
+      "sk": "ľahký (váhou)",
+      "th": "เบา",
+      "czph": "bao",
+      "skph": "bao"
     },
     {
-      "th": "ภูเขา",
-      "cz": "hora",
-      "sk": "hora",
-      "czph": "phúkhao"
+      "cz": "zábavný, příjemný",
+      "sk": "zábavný, příjemný",
+      "th": "สนุก",
+      "czph": "sanuk",
+      "skph": "sanuk"
     },
     {
-      "th": "นํ้าตก",
-      "cz": "vodopád",
-      "sk": "vodopád",
-      "czph": "nám tok"
+      "cz": "volný",
+      "sk": "voľný",
+      "th": "หลวม",
+      "czph": "luam",
+      "skph": "luam"
     },
     {
-      "th": "ป็า",
-      "cz": "les",
-      "sk": "les",
-      "czph": "pá"
+      "cz": "těsný",
+      "sk": "tesný",
+      "th": "คับ",
+      "czph": "khap",
+      "skph": "khap"
     },
     {
-      "th": "ที่ราบสูง",
-      "cz": "plošina (náhorní)",
-      "sk": "platnica (horská)",
-      "czph": "thý ráp súng"
+      "cz": "pálivý",
+      "sk": "pálivý",
+      "th": "เผ็ด",
+      "czph": "phet",
+      "skph": "phet"
     },
     {
-      "th": "แม่นํ้า",
-      "cz": "řeka",
-      "sk": "rieka",
-      "czph": "mé nám"
+      "cz": "kyselý",
+      "sk": "kyselý",
+      "th": "เปรี้ยว",
+      "czph": "pryjao",
+      "skph": "pryjao"
     },
     {
-      "th": "ไร่",
-      "cz": "pole",
-      "sk": "pole",
-      "czph": "raj"
+      "cz": "sladký",
+      "sk": "sladký",
+      "th": "หวาน",
+      "czph": "ván",
+      "skph": "ván"
     },
     {
-      "th": "ทุงนา",
-      "cz": "pole rýžové",
-      "sk": "ryžové pole",
-      "czph": "thung ná"
+      "cz": "slaný",
+      "sk": "slaný",
+      "th": "เค็ม",
+      "czph": "khem",
+      "skph": "khem"
     },
     {
-      "th": "ต้นไม้",
-      "cz": "strom",
-      "sk": "strom",
-      "czph": "ton máj"
+      "cz": "lehký, light",
+      "sk": "ľahký, light",
+      "th": "จืด",
+      "czph": "džút",
+      "skph": "džút"
     },
     {
-      "th": "ทะเลสาบ",
-      "cz": "jezero",
-      "sk": "jazero",
-      "czph": "thalé sáp"
+      "cz": "silný",
+      "sk": "silný",
+      "th": "จัด",
+      "czph": "džat",
+      "skph": "džat"
     },
     {
-      "th": "เขื่อน",
-      "cz": "hráz",
-      "sk": "hráz",
-      "czph": "khúan"
+      "cz": "ošklivý",
+      "sk": "škaredý",
+      "th": "น่ากลียด",
+      "czph": "ná klijat",
+      "skph": "ná klijat"
     },
     {
-      "th": "โรงไฟฟา",
-      "cz": "elektrárna",
-      "sk": "elektráreň",
-      "czph": "róng faj fá"
+      "cz": "hezký, krásný",
+      "sk": "pekný, krásny",
+      "th": "สวย",
+      "czph": "suaj",
+      "skph": "suaj"
     },
     {
-      "th": "ทะเล",
-      "cz": "moře",
-      "sk": "more",
-      "czph": "thalé"
+      "cz": "špinavý",
+      "sk": "špinavý",
+      "th": "สกปรก",
+      "czph": "sok kaprok",
+      "skph": "sok kaprok"
     },
     {
-      "th": "หาดทราย",
-      "cz": "pláž",
-      "sk": "pláž",
-      "czph": "hát sáj"
+      "cz": "čistý",
+      "sk": "čistý",
+      "th": "สะอาด",
+      "czph": "sa át",
+      "skph": "sa át"
     },
     {
-      "th": "ทราย",
-      "cz": "písek",
-      "sk": "písek",
-      "czph": "sáj"
+      "cz": "tichý, klidný",
+      "sk": "tichý, pokojný",
+      "th": "เงียบ",
+      "czph": "ngyjap",
+      "skph": "ngyjap"
     },
     {
-      "th": "โขดหิน",
-      "cz": "kámen, balvan",
-      "sk": "kameň, balvan",
-      "czph": "khót hyn"
+      "cz": "hlučný",
+      "sk": "hlučný",
+      "th": "อึกทึก, จอแจ",
+      "czph": "úk kathúk, džódžé",
+      "skph": "úk kathúk, džódžé"
     },
     {
-      "th": "เปลือกหอย",
-      "cz": "ulita ústřice",
-      "sk": "ulita ústrice",
-      "czph": "plúak hój"
+      "cz": "milý",
+      "sk": "milý",
+      "th": "ชอบ",
+      "czph": "čóp",
+      "skph": "čóp"
     },
     {
-      "th": "คลื่น",
-      "cz": "vlna",
-      "sk": "vlna",
-      "czph": "khlún"
+      "cz": "odporný, nenáviděný",
+      "sk": "odporný, nenávidený",
+      "th": "เกลียด",
+      "czph": "klijat",
+      "skph": "klijat"
     },
     {
-      "th": "นํ้าทะเล",
-      "cz": "mořská voda",
-      "sk": "morská voda",
-      "czph": "nám thalé"
+      "cz": "vynikající, výborný",
+      "sk": "vynikajúci, výborný",
+      "th": "เก่ง",
+      "czph": "kéng",
+      "skph": "kéng"
     },
     {
-      "th": "หน้ผา",
-      "cz": "útes, skalní stěna",
-      "sk": "útes, skalná stena",
-      "czph": "ná phá"
+      "cz": "špatný (výkon)",
+      "sk": "špatný (výkon)",
+      "th": "ไม่เก่ง",
+      "czph": "maj kéng",
+      "skph": "maj kéng"
     }
   ],
   "sentences": [
     {
-      "th": "ไปทางขวาครับ",
-      "cz": "Jeďte doprava.",
-      "sk": "Choďte doprava.",
-      "czph": "paj tháng kháu khrap"
+      "th": "ผู้ชายคนนั้นสูงมากครับ",
+      "cz": "Ten muž je velmi vysoký.",
+      "sk": "Ten muž je veľmi vysoký.",
+      "czph": "phú čáj khon nan súng mák khrap"
     },
     {
-      "th": "สนามบินอยู่ไกลไหมคะ",
-      "cz": "Je letiště daleko?",
-      "sk": "Je letisko ďaleko?",
-      "czph": "sanám bin jú klaj maj kha"
+      "th": "กล่องนี้หนักมาก",
+      "cz": "Tato krabice je velmi těžká.",
+      "sk": "Táto krabica je veľmi ťažká.",
+      "czph": "klóng ný nak mák"
     },
     {
-      "th": "ฉันหลงทางครับ",
-      "cz": "Ztratil jsem se.",
-      "sk": "Stratil som sa.",
-      "czph": "čan long tháng khrap"
+      "th": "ห้องนี้สว่างดีค่ะ",
+      "cz": "Tento pokoj je pěkně světlý.",
+      "sk": "Táto izba je pekne svetlá.",
+      "czph": "hóng ný saváng dý kha"
+    },
+    {
+      "th": "นั่นเป็นเรื่องสำคัญมากครับ",
+      "cz": "To je velmi důležitá věc.",
+      "sk": "To je veľmi dôležitá vec.",
+      "czph": "nan pen rúang sam khan mák khrap"
+    },
+    {
+      "th": "ถนนเส้นนี้แคบจัง",
+      "cz": "Tato ulice je tak úzká.",
+      "sk": "Táto ulica je taká úzka.",
+      "czph": "thanon sén ný khép džang"
     }
   ]
 }

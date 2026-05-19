@@ -1,149 +1,181 @@
 {
   "chapter_id": 25,
-  "title_cz": "Základní slovesa II",
-  "title_sk": "Základné slovesá II",
-  "title_th": "คำกริยาพื้นฐาน II",
+  "title_cz": "Zvěrokruh",
+  "title_sk": "Zvěrokruh",
+  "title_th": "Zvěrokruh",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "หวี",
-      "cz": "česat se",
-      "sk": "česať sa",
-      "czph": "ví"
+      "cz": "zvěrokruh",
+      "sk": "zverokruh",
+      "th": "ราศี",
+      "czph": "rásí",
+      "skph": "rásí"
     },
     {
-      "th": "สีฟัน",
-      "cz": "čistit si zuby",
-      "sk": "čistiť si zuby",
-      "czph": "sí fan"
+      "cz": "jména v 12-ti letém cyklu",
+      "sk": "mená v 12-ročnom cykle",
+      "th": "12 นักษตร",
+      "czph": "sip sóng naksat",
+      "skph": "sip sóng naksat"
     },
     {
-      "th": "โกน",
-      "cz": "holit se",
-      "sk": "holiť sa",
-      "czph": "kón"
+      "cz": "rok",
+      "sk": "rok",
+      "th": "ปฺ",
+      "czph": "pí",
+      "skph": "pí"
     },
     {
-      "th": "ตัด",
-      "cz": "stříhat, řezat, dělit",
-      "sk": "striháť, rezat, deliť",
-      "czph": "tat"
+      "cz": "rok krysy",
+      "sk": "rok potkana",
+      "th": "ปฺชวด",
+      "czph": "pí čuat",
+      "skph": "pí čuat"
     },
     {
-      "th": "เย็บ",
-      "cz": "šít",
-      "sk": "šívať",
-      "czph": "jep"
+      "cz": "rok krávy",
+      "sk": "rok kravy",
+      "th": "ปฺฉลู",
+      "czph": "pí čalú",
+      "skph": "pí čalú"
     },
     {
-      "th": "รีด",
-      "cz": "žehlit",
-      "sk": "žehlit",
-      "czph": "rýt"
+      "cz": "rok tygra",
+      "sk": "rok tigra",
+      "th": "ปฺฃาล",
+      "czph": "pí khán",
+      "skph": "pí khán"
     },
     {
-      "th": "กวาด",
-      "cz": "zametat",
-      "sk": "zametáť",
-      "czph": "kvát"
+      "cz": "rok králíka",
+      "sk": "rok králika",
+      "th": "ปฺเถาะ",
+      "czph": "pí tho",
+      "skph": "pí tho"
     },
     {
-      "th": "ต้ม",
-      "cz": "vařit",
-      "sk": "variť",
-      "czph": "tom"
+      "cz": "rok draka",
+      "sk": "rok draka",
+      "th": "ปฺมะโรง",
+      "czph": "pí maróng",
+      "skph": "pí maróng"
     },
     {
-      "th": "ทอด",
-      "cz": "smažit",
-      "sk": "smažiť",
-      "czph": "thót"
+      "cz": "rok hada",
+      "sk": "rok hada",
+      "th": "ปฺมะเส็ง",
+      "czph": "pí maseng",
+      "skph": "pí maseng"
     },
     {
-      "th": "เปูด",
-      "cz": "otevřít",
-      "sk": "otvoriť",
-      "czph": "pét"
+      "cz": "rok koně",
+      "sk": "rok koňa",
+      "th": "ปฺมะมีย",
+      "czph": "pí mamíja",
+      "skph": "pí mamíja"
     },
     {
-      "th": "ปูด",
-      "cz": "zavřít",
-      "sk": "zavrieť",
-      "czph": "pit"
+      "cz": "rok kozy",
+      "sk": "rok kozy",
+      "th": "ปฺมะแม",
+      "czph": "pí mamaé",
+      "skph": "pí mamaé"
     },
     {
-      "th": "ผลัก",
-      "cz": "tlačit",
-      "sk": "tlačit",
-      "czph": "phlak"
+      "cz": "rok opice",
+      "sk": "rok opice",
+      "th": "ปฺวอก",
+      "czph": "pí vók",
+      "skph": "pí vók"
     },
     {
-      "th": "ขาย",
-      "cz": "prodávat",
-      "sk": "predávať",
-      "czph": "kháj"
+      "cz": "rok kohouta",
+      "sk": "rok kohúta",
+      "th": "ปฺระกา",
+      "czph": "pí raká",
+      "skph": "pí raká"
     },
     {
-      "th": "ซื้อ",
-      "cz": "kupovat",
-      "sk": "kúpiť",
-      "czph": "sú"
+      "cz": "rok psa",
+      "sk": "rok psa",
+      "th": "ปฺจอ",
+      "czph": "pí džó",
+      "skph": "pí džó"
     },
     {
-      "th": "จ่าย",
-      "cz": "platit",
-      "sk": "platiť",
-      "czph": "džáj"
+      "cz": "rok prasete",
+      "sk": "rok prasete",
+      "th": "ปฺกุน",
+      "czph": "pí kun",
+      "skph": "pí kun"
     },
     {
-      "th": "จับ",
-      "cz": "chytit, uchopit",
-      "sk": "chytiť, uchopiť",
-      "czph": "džap"
+      "cz": "znamení zvěrokruhu",
+      "sk": "znamenie zverokruhu",
+      "th": "จักรราศี",
+      "czph": "džaka rásí",
+      "skph": "džaka rásí"
     },
     {
-      "th": "หิ้ว",
-      "cz": "nést",
-      "sk": "niesť",
-      "czph": "hýju"
+      "cz": "znamení berana",
+      "sk": "znamenie barana",
+      "th": "ราศีเมษ",
+      "czph": "rásí mét",
+      "skph": "rásí mét"
     },
     {
-      "th": "ดึง",
-      "cz": "táhnout",
-      "sk": "táhnout",
-      "czph": "dung"
+      "cz": "znamení býka",
+      "sk": "znamenie býka",
+      "th": "ราศีพฦษภ",
+      "czph": "rásí phrút sop",
+      "skph": "rásí phrút sop"
     },
     {
-      "th": "ผูก",
-      "cz": "vázat, svazovat",
-      "sk": "viazať, spájať",
-      "czph": "phúk"
+      "cz": "znamení blíženců",
+      "sk": "znamenie blížencov",
+      "th": "ราศีเมถุน",
+      "czph": "rásí méthun",
+      "skph": "rásí méthun"
     },
     {
-      "th": "เก็บ",
-      "cz": "trhat, sklízet",
-      "sk": "trhať, zbierať",
-      "czph": "kep"
+      "cz": "znamení raka",
+      "sk": "znamení raka",
+      "th": "ราศีกรกฎ",
+      "czph": "rásí kórakot",
+      "skph": "rásí kórakot"
     }
   ],
   "sentences": [
     {
-      "th": "กรุณาฟังฉันพูดค่ะ",
-      "cz": "Prosím, poslouchej mě.",
-      "sk": "Prosím, počúvaj ma.",
-      "czph": "kun ná fang čan phút kha"
+      "th": "คุณเกิดปีอะไรครับ",
+      "cz": "V jakém roce jste se narodil?",
+      "sk": "V akom roku ste sa narodili?",
+      "czph": "khun köt pí a raj khrap"
     },
     {
-      "th": "เขาเขียนจดหมายครับ",
-      "cz": "Píše dopis.",
-      "sk": "Píše list.",
-      "czph": "khau khýjan džot máj khrap"
+      "th": "ฉันเกิดปีมะโรงค่ะ",
+      "cz": "Narodila jsem se v roce draka.",
+      "sk": "Narodila som sa v roku draka.",
+      "czph": "čan köt pí ma róng kha"
     },
     {
-      "th": "ฉันอ่านหนังสือทุกวันค่ะ",
-      "cz": "Čtu knihy každý den.",
-      "sk": "Čítam knihy každý deň.",
-      "czph": "čan án nang sü thuk van kha"
+      "th": "ปีนี้เป็นปีเถาะครับ",
+      "cz": "Tento rok je rok králíka.",
+      "sk": "Tento rok je rok králika.",
+      "czph": "pí ný pen pí thaoa khrap"
+    },
+    {
+      "th": "นักษัตรของคุณคืออะไรคะ",
+      "cz": "Jaké je vaše znamení zvěrokruhu?",
+      "sk": "Aké je vaše znamenie zverokruhu?",
+      "czph": "nak satra khóng khun khü a raj kha"
+    },
+    {
+      "th": "คนเกิดปีวอกใจดีมาก",
+      "cz": "Lidé narození v roce opice jsou velmi milí.",
+      "sk": "Ľudia narodení v roku opice sú veľmi milí.",
+      "czph": "khon köt pí vók džaj dý mák"
     }
   ]
 }

@@ -1,149 +1,181 @@
 {
   "chapter_id": 39,
-  "title_cz": "Budovy",
-  "title_sk": "Budovy",
-  "title_th": "อาคาร",
+  "title_cz": "Počasí",
+  "title_sk": "Počasí",
+  "title_th": "Počasí",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "ใคร",
-      "cz": "kdo, někdo",
-      "sk": "kto, niekto",
-      "czph": "khraj"
+      "cz": "počasí",
+      "sk": "počasie",
+      "th": "อากาศ",
+      "czph": "ákát",
+      "skph": "ákát"
     },
     {
-      "th": "ใคร่",
-      "cz": "chtít, raději",
-      "sk": "chtít, raději",
-      "czph": "khraj"
+      "cz": "jaro",
+      "sk": "jar",
+      "th": "ฦดูใบไม้ผลิ",
+      "czph": "rudú bajmáj phli",
+      "skph": "rudú bajmáj phli"
     },
     {
-      "th": "ใจ",
-      "cz": "srdce, povaha, stav mysli",
-      "sk": "srdce, povaha, stav mysle",
-      "czph": "džaj"
+      "cz": "léto",
+      "sk": "léto",
+      "th": "ฦดูร้อน",
+      "czph": "rudú rón",
+      "skph": "rudú rón"
     },
     {
-      "th": "ใช่",
-      "cz": "ano",
-      "sk": "áno",
-      "czph": "čaj"
+      "cz": "období dešťů",
+      "sk": "dážďové obdobie",
+      "th": "ฦดูฝน",
+      "czph": "rudú fon",
+      "skph": "rudú fon"
     },
     {
-      "th": "ใช้",
-      "cz": "(po) užívat",
-      "sk": "(po) užívať",
-      "czph": "čaj"
+      "cz": "podzim",
+      "sk": "jeseň",
+      "th": "ฦดูใบไม้ร่วง",
+      "czph": "rudú bajmáj ruang",
+      "skph": "rudú bajmáj ruang"
     },
     {
-      "th": "ใด",
-      "cz": "ten, kdo, který",
-      "sk": "ten, kto, ktorý",
-      "czph": "daj"
+      "cz": "zima",
+      "sk": "zima",
+      "th": "ฦดูหนาว",
+      "czph": "rudú náu",
+      "skph": "rudú náu"
     },
     {
-      "th": "ใบ",
-      "cz": "list",
-      "sk": "list",
-      "czph": "baj"
+      "cz": "oblačno",
+      "sk": "oblačno",
+      "th": "มีเมฆ",
+      "czph": "mí mék",
+      "skph": "mí mék"
     },
     {
-      "th": "ใบ้",
-      "cz": "němý",
-      "sk": "neúplný",
-      "czph": "baj"
+      "cz": "deštivo",
+      "sk": "daždivo",
+      "th": "มีฝน",
+      "czph": "mí fon",
+      "skph": "mí fon"
     },
     {
-      "th": "ใฝ็",
-      "cz": "uvažovat",
-      "sk": "uvažovať",
-      "czph": "faj"
+      "cz": "jasno",
+      "sk": "jasno",
+      "th": "ท้องฟาแจ่มใส",
+      "czph": "thóng fá džemsaj",
+      "skph": "thóng fá džemsaj"
     },
     {
-      "th": "ใย",
-      "cz": "vlákno",
-      "sk": "vlákno",
-      "czph": "jaj"
+      "cz": "větrno",
+      "sk": "veterno",
+      "th": "มีลม",
+      "czph": "mí lom",
+      "skph": "mí lom"
     },
     {
-      "th": "สะใภ้",
-      "cz": "přivdaná žena",
-      "sk": "príbraná žena",
-      "czph": "sa phaj"
+      "cz": "sněžení",
+      "sk": "snehové zrážky",
+      "th": "มีหิมะ",
+      "czph": "mí hyma",
+      "skph": "mí hyma"
     },
     {
-      "th": "ใส",
-      "cz": "čirý",
-      "sk": "čirý",
-      "czph": "saj"
+      "cz": "hrom, hromobití",
+      "sk": "hromy",
+      "th": "ฟาร้อง",
+      "czph": "fá róng",
+      "skph": "fá róng"
     },
     {
-      "th": "ใส่",
-      "cz": "dát do, vložit",
-      "sk": "dať do, vložiť",
-      "czph": "saj"
+      "cz": "blesk",
+      "sk": "blesk",
+      "th": "ฟาผ่า",
+      "czph": "fá phá",
+      "skph": "fá phá"
     },
     {
-      "th": "ให้",
-      "cz": "dát, pro, nechat",
-      "sk": "dať, pre, nechať",
-      "czph": "haj"
+      "cz": "bouře",
+      "sk": "búrka",
+      "th": "พาย ุ",
+      "czph": "pháju",
+      "skph": "pháju"
     },
     {
-      "th": "หลงใหล่",
-      "cz": "zamilovat se",
-      "sk": "zamilovat se",
-      "czph": "long laj"
+      "cz": "krupobití",
+      "sk": "krupobití",
+      "th": "ลูกเห็บ",
+      "czph": "lúkhep",
+      "skph": "lúkhep"
     },
     {
-      "th": "ๆ",
-      "cz": "opakování slova",
-      "sk": "opakovanie slova",
-      "czph": "jamok"
+      "cz": "teplota",
+      "sk": "teplota",
+      "th": "อุณหภูนิ",
+      "czph": "unhaphúm",
+      "skph": "unhaphúm"
     },
     {
-      "th": "ฯ",
-      "cz": "zkrácení slova",
-      "sk": "skrátenie slova",
-      "czph": "phaján nój"
+      "cz": "vysoký tlak, tlaková výše",
+      "sk": "vysoký tlak",
+      "th": "ความกดอากาศสูง",
+      "czph": "khvám kot ákát súng",
+      "skph": "khvám kot ákát súng"
     },
     {
-      "th": "ฯลฯ",
-      "cz": "a tak dále (atd.)",
-      "sk": "a tak ďalej (atď.)",
-      "czph": "phaján jaj"
+      "cz": "nízký tlak, tlaková níže",
+      "sk": "nízky tlak",
+      "th": "ความกดอากาศตํ่า",
+      "czph": "khvám kot ákát tam",
+      "skph": "khvám kot ákát tam"
     },
     {
-      "th": "อ์",
-      "cz": "zamlčení písmena",
-      "sk": "zamlčenie písmena",
-      "czph": "káran"
+      "cz": "vlhkost",
+      "sk": "vlhkosť",
+      "th": "ความชื้น",
+      "czph": "khvám čún",
+      "skph": "khvám čún"
     },
     {
-      "th": "อ็",
-      "cz": "zkrácení dlouhé samohlásky",
-      "sk": "zkrácení dlouhé samohlásky",
-      "czph": "máj taj khú"
+      "cz": "vlažný",
+      "sk": "vlažný",
+      "th": "อุ่น",
+      "czph": "un",
+      "skph": "un"
     }
   ],
   "sentences": [
     {
-      "th": "ตึกนี้สูงมากครับ",
-      "cz": "Tato budova je velmi vysoká.",
-      "sk": "Táto budova je veľmi vysoká.",
-      "czph": "tuk ný súng mák khrap"
+      "th": "วันนี้อากาศดีมากเลยครับ",
+      "cz": "Dnes je velmi pěkné počasí.",
+      "sk": "Dnes je veľmi pekné počasie.",
+      "czph": "van ný ákát dý mák loéj khrap"
     },
     {
-      "th": "ทางออกอยู่ทางไหนคะ",
-      "cz": "Kde je východ?",
-      "sk": "Kde je východ?",
-      "czph": "tháng aok jú tháng haj na kha"
+      "th": "ฝนตกหนักมากเมื่อคืนนี้",
+      "cz": "Včera v noci silně pršelo.",
+      "sk": "Včera v noci silno pršalo.",
+      "czph": "fon tok nak mák múa khún ný"
     },
     {
-      "th": "ลิฟต์เสียครับ",
-      "cz": "Výtah je rozbitý.",
-      "sk": "Výťah je pokazený.",
-      "czph": "lyp sia khrap"
+      "th": "ฉันไม่ชอบอากาศหนาวค่ะ",
+      "cz": "Nemám ráda chladné počasí.",
+      "sk": "Nemám rada chladné počasie.",
+      "czph": "čan maj čóp ákát náu kha"
+    },
+    {
+      "th": "แดดร้อนจัดตอนบ่าย",
+      "cz": "Odpoledne pálí slunce.",
+      "sk": "Popoludní páli slnko.",
+      "czph": "dét rón džat tón báj"
+    },
+    {
+      "th": "มีพายุพัดแรงมากครับ",
+      "cz": "Foukal velmi silný vítr od bouře.",
+      "sk": "Fúkal veľmi silný vietor od búrky.",
+      "czph": "mí phá ju phat réng mák khrap"
     }
   ]
 }

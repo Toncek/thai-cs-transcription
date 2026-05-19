@@ -1,149 +1,181 @@
 {
   "chapter_id": 41,
-  "title_cz": "Sport",
-  "title_sk": "Šport",
-  "title_th": "กีฬา",
+  "title_cz": "Tradiční thajský kostým",
+  "title_sk": "Tradiční thajský kostým",
+  "title_th": "Tradiční thajský kostým",
   "level": "pokročilý",
   "words": [
     {
-      "th": "กีฬา",
-      "cz": "sport",
-      "sk": "šport",
-      "czph": "kýlá"
+      "cz": "kostým (tradiční)",
+      "sk": "kostým (tradičný)",
+      "th": "เครื่องแต่งกาย",
+      "czph": "khrúang téng káj",
+      "skph": "khrúang téng káj"
     },
     {
-      "th": "มวยไทย",
-      "cz": "box (thajský)",
-      "sk": "box (thajský)",
-      "czph": "muaj thaj"
+      "cz": "kostým (japonský trad.)",
+      "sk": "kostým (japonský trad.)",
+      "th": "เครื่องแต่งญี่ปุ็น",
+      "czph": "khrúang téng káj jípun",
+      "skph": "khrúang téng káj jípun"
     },
     {
-      "th": "ตะกร้อ",
-      "cz": "fotbal (thajský)",
-      "sk": "fotbal (thajský)",
-      "czph": "takró"
+      "cz": "plášť pánský, kimono",
+      "sk": "plášť pánský, kimono",
+      "th": "เสื้อคลุมกิโมโน",
+      "czph": "súa khlum kymónó",
+      "skph": "súa khlum kymónó"
     },
     {
-      "th": "แข่งรือ",
-      "cz": "závody lodí",
-      "sk": "závody lodí",
-      "czph": "khéng rúa"
+      "cz": "kalhoty pánské (Jap.)",
+      "sk": "pánske nohavice (jap.)",
+      "th": "กางเกงฮากามะ",
+      "czph": "káng kéng hakama",
+      "skph": "káng kéng hakama"
     },
     {
-      "th": "ซูโม่",
-      "cz": "sumo",
-      "sk": "sumo",
-      "czph": "súmó"
+      "cz": "kimono (ženské, Jap.)",
+      "sk": "kimono (ženské, jap.)",
+      "th": "กิโมโน",
+      "czph": "kymónó",
+      "skph": "kymónó"
     },
     {
-      "th": "ยูโด",
-      "cz": "judo",
-      "sk": "judo",
-      "czph": "júdó"
+      "cz": "šerpa ke kimonu",
+      "sk": "šerpa ku kimonu",
+      "th": "ผ้าโอบิ",
+      "czph": "phá óbi",
+      "skph": "phá óbi"
     },
     {
-      "th": "คาราเต้",
-      "cz": "karate",
-      "sk": "karate",
-      "czph": "kháráté"
+      "cz": "stuha na šerpě kimona",
+      "sk": "stuha na šerpe kimona",
+      "th": "สายรัดโอบิ",
+      "czph": "sájrat óbi",
+      "skph": "sájrat óbi"
     },
     {
-      "th": "ไอคิโด",
-      "cz": "aikido (sport)",
-      "sk": "aikido (šport)",
-      "czph": "aikhydó"
+      "cz": "dřeváky",
+      "sk": "drevené topánky",
+      "th": "เกี๊ยะ",
+      "czph": "kýja",
+      "skph": "kýja"
     },
     {
-      "th": "เคนโด",
-      "cz": "kendo (sport)",
-      "sk": "kendo (sport)",
-      "czph": "khendó"
+      "cz": "ponožky (Jap.)",
+      "sk": "ponožky (Jap.)",
+      "th": "ถุงเท้าทะบิ",
+      "czph": "thung tháu thabi",
+      "skph": "thung tháu thabi"
     },
     {
-      "th": "แข่งม้า",
-      "cz": "závody na koních",
-      "sk": "závody na koňoch",
-      "czph": "khéng má"
+      "cz": "sandály (Jap.)",
+      "sk": "sandále (jap.)",
+      "th": "รองเท้าแตะโซริ",
+      "czph": "róng tháu tae sóry",
+      "skph": "róng tháu tae sóry"
     },
     {
-      "th": "วอลเลย์บอล",
-      "cz": "volejbal",
-      "sk": "volejbal",
-      "czph": "vonlé bón"
+      "cz": "kimono (ženské, letní)",
+      "sk": "kimono (ženské, letné)",
+      "th": "กิโมโนหน้าร้อน",
+      "czph": "kymónó ná rón",
+      "skph": "kymónó ná rón"
     },
     {
-      "th": "บาสเกตบอล",
-      "cz": "basketbal",
-      "sk": "basketbal",
-      "czph": "báskét bón"
+      "cz": "šaty taneční (Jap.)",
+      "sk": "tanečné šaty (jap.)",
+      "th": "เสื้อคลุมทันเซ็น",
+      "czph": "súa khlum thansen",
+      "skph": "súa khlum thansen"
     },
     {
-      "th": "เบสบอล",
-      "cz": "basebal",
-      "sk": "basebal",
-      "czph": "bés bón"
+      "cz": "kostým (thajský trad.)",
+      "sk": "kostým (thajský trad.)",
+      "th": "ชุดไทย",
+      "czph": "čut thaj",
+      "skph": "čut thaj"
     },
     {
-      "th": "แฮนด์บอล",
-      "cz": "házená",
-      "sk": "házená",
-      "czph": "hén bón"
+      "cz": "blůza mužská trad. thaj.",
+      "sk": "blůza mužská trad. thaj.",
+      "th": "เสื้อราชปะแตน",
+      "czph": "súa rátčapaten",
+      "skph": "súa rátčapaten"
     },
     {
-      "th": "แบดมินตัน",
-      "cz": "badminton",
-      "sk": "badminton",
-      "czph": "bétmintan"
+      "cz": "kalhoty (k trad.th.oděvu)",
+      "sk": "nohavice (k trad.th.oděvu)",
+      "th": "ผ้าม่วง",
+      "czph": "phá múang",
+      "skph": "phá múang"
     },
     {
-      "th": "เทนนิส",
-      "cz": "tenis",
-      "sk": "tenis",
-      "czph": "thénýs"
+      "cz": "ponožky",
+      "sk": "ponožky",
+      "th": "ถุงท้า",
+      "czph": "thung tháu",
+      "skph": "thung tháu"
     },
     {
-      "th": "ฮอกกี้",
-      "cz": "hokej",
-      "sk": "hokej",
-      "czph": "hóký"
+      "cz": "boty",
+      "sk": "topánky",
+      "th": "รองเท้า",
+      "czph": "róng thau",
+      "skph": "róng thau"
     },
     {
-      "th": "ฟุตบอล",
-      "cz": "fotbal (evropský)",
-      "sk": "futbal (európsky)",
-      "czph": "futbón"
+      "cz": "šaty (ženské, trad. th.)",
+      "sk": "šaty (ženské, trad. th.)",
+      "th": "ผ้าถุง",
+      "czph": "pháthung",
+      "skph": "pháthung"
     },
     {
-      "th": "อเมริกันฟุตบอล",
-      "cz": "fotbal (americký)",
-      "sk": "futbal (americký)",
-      "czph": "amerykan futbón"
+      "cz": "blůza",
+      "sk": "blúzka",
+      "th": "เสื้อ",
+      "czph": "súa",
+      "skph": "súa"
     },
     {
-      "th": "ว่ยมํ้า",
-      "cz": "plavání, plavat",
-      "sk": "plávanie, plávať",
-      "czph": "váj nám"
+      "cz": "sabaj (šerpa k trad.th.oděvu)",
+      "sk": "sabaj (šerpa k trad.th.oděvu)",
+      "th": "สไบ",
+      "czph": "sabaj",
+      "skph": "sabaj"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันชอบว่ายน้ำค่ะ",
-      "cz": "Ráda plavu.",
-      "sk": "Rada plávam.",
-      "czph": "čan čóp váj nam kha"
+      "th": "ชุดไทยสวยงามมากค่ะ",
+      "cz": "Thajský tradiční oděv je velmi krásný.",
+      "sk": "Thajský tradičný odev je veľmi krásny.",
+      "czph": "čut thaj suaj gám mák kha"
     },
     {
-      "th": "เราไปตีแบดมินตันกันเถอะครับ",
-      "cz": "Pojďme hrát badminton.",
-      "sk": "Poďme hrať bedminton.",
-      "czph": "rao paj tý bét min tan kan théóa khrap"
+      "th": "ผู้หญิงใส่ผ้าถุงไปวัดครับ",
+      "cz": "Ženy nosí do chrámu tradiční sukni (pha nung).",
+      "sk": "Ženy nosia do chrámu tradičnú sukňu (pha nung).",
+      "czph": "phú jing saj pháthung paj vat khrap"
     },
     {
-      "th": "เขาเป็นนักฟุตบอลครับ",
-      "cz": "Je fotbalista.",
-      "sk": "Je futbalista.",
-      "czph": "khau pen nak fut bón khrap"
+      "th": "ฉันเช่าชุดไทยไปถ่ายรูปที่อยุธยา",
+      "cz": "Pronajala jsem si thajský oděv na focení v Ayutthayi.",
+      "sk": "Prenajala som si thajský odev na fotenie v Ayutthayi.",
+      "czph": "čan čao čut thaj paj tháj rúp thí ajuthajá"
+    },
+    {
+      "th": "เขาใส่เสื้อราชปะแตนไปงานแต่งงาน",
+      "cz": "Na svatbu si vzal košili Raj Pattern.",
+      "sk": "Na svadbu si obliekol košeľu Raj Pattern.",
+      "czph": "khau saj súa rátčapaten paj gán téng gán"
+    },
+    {
+      "th": "ผ้าไหมไทยมีชื่อเสียงทั่วโลกค่ะ",
+      "cz": "Thajské hedvábí je známé po celém světě.",
+      "sk": "Thajské hodváb je známe po celom svete.",
+      "czph": "phá maj thaj mí čú sijang thúa lók kha"
     }
   ]
 }

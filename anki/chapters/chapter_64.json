@@ -1,149 +1,181 @@
 {
   "chapter_id": 64,
-  "title_cz": "Počasí II",
-  "title_sk": "Počasie II",
-  "title_th": "สภาพอากาศ II",
+  "title_cz": "Povolání, profese",
+  "title_sk": "Povolání, profese",
+  "title_th": "Povolání, profese",
   "level": "pokročilý",
   "words": [
     {
-      "th": "เสื้อคลุมกิโมโน",
-      "cz": "plášť pánský, kimono",
-      "sk": "plášť pánský, kimono",
-      "czph": "súa khlum kymónó"
+      "cz": "povolání",
+      "sk": "povolanie",
+      "th": "อาชีพ",
+      "czph": "áčíp",
+      "skph": "áčíp"
     },
     {
-      "th": "กางเกงฮากามะ",
-      "cz": "kalhoty pánské (Jap.)",
-      "sk": "pánske nohavice (jap.)",
-      "czph": "káng kéng hakama"
+      "cz": "člověk, osoba",
+      "sk": "človek, osoba",
+      "th": "คน",
+      "czph": "khon",
+      "skph": "khon"
     },
     {
-      "th": "กิโมโน",
-      "cz": "kimono (ženské, Jap.)",
-      "sk": "kimono (ženské, jap.)",
-      "czph": "kymónó"
+      "cz": "člověk mající profesi-ve složeninách",
+      "sk": "člověk mající profesi-ve složeninách",
+      "th": "ผู้",
+      "czph": "phú",
+      "skph": "phú"
     },
     {
-      "th": "ผ้าโอบิ",
-      "cz": "šerpa ke kimonu",
-      "sk": "šerpa ku kimonu",
-      "czph": "phá óbi"
+      "cz": "člověk mající znalost-ve složeninách",
+      "sk": "člověk mající znalost-ve složeninách",
+      "th": "นัก",
+      "czph": "nak",
+      "skph": "nak"
     },
     {
-      "th": "สายรัดโอบิ",
-      "cz": "stuha na šerpě kimona",
-      "sk": "stuha na šerpe kimona",
-      "czph": "sájrat óbi"
+      "cz": "člověk mající původ- ve složeninách",
+      "sk": "člověk mající původ- ve složeninách",
+      "th": "ชาว",
+      "czph": "čáu",
+      "skph": "čáu"
     },
     {
-      "th": "เกี๊ยะ",
-      "cz": "dřeváky",
-      "sk": "drevené topánky",
-      "czph": "kýja"
+      "cz": "tvůrce, výrobce",
+      "sk": "tvorca, výrobca",
+      "th": "ช่าง",
+      "czph": "čáng",
+      "skph": "čáng"
     },
     {
-      "th": "ถุงเท้าทะบิ",
-      "cz": "ponožky (Jap.)",
-      "sk": "ponožky (Jap.)",
-      "czph": "thung tháu thabi"
+      "cz": "kadeřník",
+      "sk": "kaderník",
+      "th": "ช่างแต่งผม",
+      "czph": "čáng téng phom",
+      "skph": "čáng téng phom"
     },
     {
-      "th": "รองเท้าแตะโซริ",
-      "cz": "sandály (Jap.)",
-      "sk": "sandále (jap.)",
-      "czph": "róng tháu tae sóry"
+      "cz": "krejčí, švadlena",
+      "sk": "krejčí, švadlena",
+      "th": "ช่างตัดเสึ้อ",
+      "czph": "čáng tat súa",
+      "skph": "čáng tat súa"
     },
     {
-      "th": "กิโมโนหน้าร้อน",
-      "cz": "kimono (ženské, letní)",
-      "sk": "kimono (ženské, letné)",
-      "czph": "kymónó ná rón"
+      "cz": "architekt",
+      "sk": "architekt",
+      "th": "สถาปนิก",
+      "czph": "satháphanyk",
+      "skph": "satháphanyk"
     },
     {
-      "th": "เสื้อคลุมทันเซ็น",
-      "cz": "šaty taneční (Jap.)",
-      "sk": "tanečné šaty (jap.)",
-      "czph": "súa khlum thansen"
+      "cz": "inženýr (vedoucí pracovník ne titul)",
+      "sk": "inženýr (vedoucí pracovník ne titul)",
+      "th": "วิศวกร",
+      "czph": "vitsavakón",
+      "skph": "vitsavakón"
     },
     {
-      "th": "ชุดไทย",
-      "cz": "kostým (thajský trad.)",
-      "sk": "kostým (thajský trad.)",
-      "czph": "čut thaj"
+      "cz": "truhlář, tesař",
+      "sk": "tesár, stolár",
+      "th": "ช่างไม้",
+      "czph": "čáng máj",
+      "skph": "čáng máj"
     },
     {
-      "th": "เสื้อราชปะแตน",
-      "cz": "blůza mužská trad. thaj.",
-      "sk": "blůza mužská trad. thaj.",
-      "czph": "súa rátčapaten"
+      "cz": "fotograf (profese)",
+      "sk": "fotograf (povolanie)",
+      "th": "ช่างถ่ายรูป",
+      "czph": "čáng tháj rúp",
+      "skph": "čáng tháj rúp"
     },
     {
-      "th": "ผ้าม่วง",
-      "cz": "kalhoty (k trad.th.oděvu)",
-      "sk": "nohavice (k trad.th.oděvu)",
-      "czph": "phá múang"
+      "cz": "řezník",
+      "sk": "rezník",
+      "th": "คมขายเนึ้อ",
+      "czph": "khon kháj núa",
+      "skph": "khon kháj núa"
     },
     {
-      "th": "ผ้าถุง",
-      "cz": "šaty (ženské, trad. th.)",
-      "sk": "šaty (ženské, trad. th.)",
-      "czph": "pháthung"
+      "cz": "prodavač zeleniny",
+      "sk": "prodavač zeleniny",
+      "th": "คมขายผัก",
+      "czph": "khon kháj phak",
+      "skph": "khon kháj phak"
     },
     {
-      "th": "เสื้อ",
-      "cz": "blůza",
-      "sk": "blúzka",
-      "czph": "súa"
+      "cz": "prodavač ovoce",
+      "sk": "predavač ovocia",
+      "th": "คมขายผลไม้",
+      "czph": "khon kháj phonlamáj",
+      "skph": "khon kháj phonlamáj"
     },
     {
-      "th": "สไบ",
-      "cz": "sabaj (šerpa k trad.th.oděvu)",
-      "sk": "sabaj (šerpa k trad.th.oděvu)",
-      "czph": "sabaj"
+      "cz": "květinář",
+      "sk": "kvetinár",
+      "th": "คมขายดอกไม้",
+      "czph": "khon kháj dok máj",
+      "skph": "khon kháj dok máj"
     },
     {
-      "th": "มะพร้าว",
-      "cz": "kokosový ořech",
-      "sk": "kokosový ořech",
-      "czph": "maphráu"
+      "cz": "pekař, prodavač pečiva",
+      "sk": "pekár, predavač pečiva",
+      "th": "คมขายขนมปัง",
+      "czph": "khon kháj khanom pang",
+      "skph": "khon kháj khanom pang"
     },
     {
-      "th": "เกรฟฟรุต",
-      "cz": "grapefruit",
-      "sk": "grapefruit",
-      "czph": "krépfrut"
+      "cz": "prodavač ryb",
+      "sk": "predavač rýb",
+      "th": "คมขายปลา",
+      "czph": "khon khaj plá",
+      "skph": "khon khaj plá"
     },
     {
-      "th": "ส้มโอ",
-      "cz": "pomelo",
-      "sk": "pomelo",
-      "czph": "som ó"
+      "cz": "zpěvák",
+      "sk": "spevák",
+      "th": "นักร้อง",
+      "czph": "nak róng",
+      "skph": "nak róng"
     },
     {
-      "th": "อะโวคาโด",
-      "cz": "avokádo",
-      "sk": "avokádo",
-      "czph": "avókhádó"
+      "cz": "herec",
+      "sk": "herec",
+      "th": "นักแสดง",
+      "czph": "nak sadéng",
+      "skph": "nak sadéng"
     }
   ],
   "sentences": [
     {
-      "th": "พายุแรงมากค่ะ",
-      "cz": "Bouře je velmi silná.",
-      "sk": "Búrka je veľmi silná.",
-      "czph": "phá ju réng mák kha"
+      "th": "เขาเป็นวิศวกรสร้างสะพานครับ",
+      "cz": "On je inženýr, který staví mosty.",
+      "sk": "On je inžinier, ktorý stavia mosty.",
+      "czph": "khau pen vitsavakón saráng saphán khrap"
     },
     {
-      "th": "วันนี้แดดออกดีจังเลยครับ",
-      "cz": "Dnes je krásně slunečno.",
-      "sk": "Dnes je krásne slnečno.",
-      "czph": "van ný dét aok dý džang loéj khrap"
+      "th": "ฉันอยากเป็นหมอเพื่อรักษาคนไข้ค่ะ",
+      "cz": "Chci být lékařkou, abych léčila pacienty.",
+      "sk": "Chcem byť lekárkou, aby som liečila pacientov.",
+      "czph": "čan ják pen mó phúa rak sá khon khaj kha"
     },
     {
-      "th": "หิมะตกแล้วครับ",
-      "cz": "Už sněží.",
-      "sk": "Už sneží.",
-      "czph": "hi ma tok léu khrap"
+      "th": "พยาบาลดูแลผู้ป่วยอย่างดี",
+      "cz": "Zdravotní sestra se dobře stará o pacienty.",
+      "sk": "Zdravotná sestra sa dobre stará o pacientov.",
+      "czph": "phajá bán dú lé phú puaj jáng dý"
+    },
+    {
+      "th": "ตำรวจจับโจรผู้ร้ายครับ",
+      "cz": "Policie chytá zločince.",
+      "sk": "Polícia chytá zločincov.",
+      "czph": "tam ruat džap džón phú ráj khrap"
+    },
+    {
+      "th": "ครูสอนหนังสือเด็กๆ ค่ะ",
+      "cz": "Učitel učí děti.",
+      "sk": "Učiteľ učí deti.",
+      "czph": "khrú són nangsú dek dek kha"
     }
   ]
 }

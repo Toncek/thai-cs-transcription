@@ -1,149 +1,181 @@
 {
   "chapter_id": 13,
-  "title_cz": "Ovoce a zelenina",
-  "title_sk": "Ovocie a zelenina",
-  "title_th": "ผลไม้และผัก",
+  "title_cz": "Slovesa I",
+  "title_sk": "Slovesa I",
+  "title_th": "Slovesa I",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "ผลไม้",
-      "cz": "ovoce",
-      "sk": "ovocie",
-      "czph": "phonlamáj"
+      "cz": "slovesa",
+      "sk": "slovesa",
+      "th": "กริยา",
+      "czph": "kryjá",
+      "skph": "kryjá"
     },
     {
-      "th": "แอปเปู๊ล",
-      "cz": "jablko",
-      "sk": "jablko",
-      "czph": "éppen"
+      "cz": "být (něčím, někým)",
+      "sk": "byť (niečím, niekým)",
+      "th": "เป่น",
+      "czph": "pen",
+      "skph": "pen"
     },
     {
-      "th": "แตงโม",
-      "cz": "meloun",
-      "sk": "meloun",
-      "czph": "téngmó"
+      "cz": "být (někde)",
+      "sk": "být (někde)",
+      "th": "อยู่",
+      "czph": "jú",
+      "skph": "jú"
     },
     {
-      "th": "สาลื่",
-      "cz": "hruška",
-      "sk": "hruška",
-      "czph": "sálí"
+      "cz": "mít, vlastnit",
+      "sk": "mať, vlastniť",
+      "th": "มี",
+      "czph": "mí",
+      "skph": "mí"
     },
     {
-      "th": "ส้ม",
-      "cz": "pomeranč",
-      "sk": "pomaranč",
-      "czph": "som"
+      "cz": "mít rád, líbit se",
+      "sk": "mať rád, páčiť sa",
+      "th": "ชอบ / รัก",
+      "czph": "čób, rak",
+      "skph": "čób, rak"
     },
     {
-      "th": "ลูกท้อ",
-      "cz": "broskev",
-      "sk": "broskyňa",
-      "czph": "lúkthó"
+      "cz": "chtít",
+      "sk": "chcieť",
+      "th": "อยาก",
+      "czph": "ják",
+      "skph": "ják"
     },
     {
-      "th": "เมล็ด",
-      "cz": "pecka ovoce",
-      "sk": "jadrovina ovocia",
-      "czph": "malet"
+      "cz": "potřebovat",
+      "sk": "potrebovať",
+      "th": "ขอ",
+      "czph": "khó",
+      "skph": "khó"
     },
     {
-      "th": "องุ่น",
-      "cz": "víno (hroznové)",
-      "sk": "víno (hroznové)",
-      "czph": "angun"
+      "cz": "dělat, pracovat",
+      "sk": "robiť, pracovať",
+      "th": "ทํา (งาน)",
+      "czph": "tham (ngán)",
+      "skph": "tham (ngán)"
     },
     {
-      "th": "กล้วยหอม",
-      "cz": "banán",
-      "sk": "banán",
-      "czph": "kluaj hóm"
+      "cz": "vědět, znát",
+      "sk": "vědět, znát",
+      "th": "รู้จัก",
+      "czph": "rú (džak)",
+      "skph": "rú (džak)"
     },
     {
-      "th": "สับปะรด",
-      "cz": "ananas",
-      "sk": "ananas",
-      "czph": "sapparot"
+      "cz": "myslet",
+      "sk": "myslieť",
+      "th": "คิด",
+      "czph": "khyd",
+      "skph": "khyd"
     },
     {
-      "th": "ลูกบ๊วย",
-      "cz": "švestka",
-      "sk": "slivka",
-      "czph": "lúk buaj"
+      "cz": "hledat",
+      "sk": "hľadať",
+      "th": "หา",
+      "czph": "há",
+      "skph": "há"
     },
     {
-      "th": "มะเดื่อ",
-      "cz": "fík",
-      "sk": "fig",
-      "czph": "madúa"
+      "cz": "jít, jet",
+      "sk": "ísť, jazdiť",
+      "th": "ไป",
+      "czph": "paj",
+      "skph": "paj"
     },
     {
-      "th": "ทับทิม",
-      "cz": "granátové jablko",
-      "sk": "granátové jablko",
-      "czph": "thapthym"
+      "cz": "jít, chodit",
+      "sk": "ísť, chodiť",
+      "th": "เดิน (ไป)",
+      "czph": "doén (paj)",
+      "skph": "doén (paj)"
     },
     {
-      "th": "แอบปริคอต",
-      "cz": "meruňka",
-      "sk": "marhuľa",
-      "czph": "épprykhot"
+      "cz": "přijít, přicházet",
+      "sk": "prísť, prichádzať",
+      "th": "มา",
+      "czph": "má",
+      "skph": "má"
     },
     {
-      "th": "พลับ",
-      "cz": "persimmon",
-      "sk": "persimmon",
-      "czph": "phlap"
+      "cz": "letět",
+      "sk": "letět",
+      "th": "บิน",
+      "czph": "bin",
+      "skph": "bin"
     },
     {
-      "th": "แคนตาลูบ",
-      "cz": "meloun (žlutý)",
-      "sk": "melón (žltý)",
-      "czph": "khéntálúp"
+      "cz": "řídit (auto)",
+      "sk": "riadiť (auto)",
+      "th": "ขับรถ",
+      "czph": "khap rot",
+      "skph": "khap rot"
     },
     {
-      "th": "เลมอน",
-      "cz": "citrón",
-      "sk": "citrón",
-      "czph": "lémon"
+      "cz": "stát",
+      "sk": "stáť",
+      "th": "ยืน",
+      "czph": "jún",
+      "skph": "jún"
     },
     {
-      "th": "มะนาว",
-      "cz": "limeta (citrus)",
-      "sk": "limetka (citrus)",
-      "czph": "manáo"
+      "cz": "sedět",
+      "sk": "sedieť",
+      "th": "นั่ง",
+      "czph": "nang",
+      "skph": "nang"
     },
     {
-      "th": "เชอรี่",
-      "cz": "třešeň",
-      "sk": "čerešňa",
-      "czph": "čérý"
+      "cz": "běžet",
+      "sk": "bežať",
+      "th": "วิ่ง",
+      "czph": "ving",
+      "skph": "ving"
     },
     {
-      "th": "สตรอเบอรี่",
-      "cz": "jahoda",
-      "sk": "jahoda",
-      "czph": "satróbérý"
+      "cz": "ležet",
+      "sk": "ležať",
+      "th": "นอน",
+      "czph": "nón",
+      "skph": "nón"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันชอบกินผลไม้ค่ะ",
-      "cz": "Ráda jím ovoce.",
-      "sk": "Rada jem ovocie.",
-      "czph": "čan čóp kin phon maj kha"
+      "th": "เขาทำงานทุกวันครับ",
+      "cz": "On pracuje každý den.",
+      "sk": "On pracuje každý deň.",
+      "czph": "khau tham gán thuk van khrap"
     },
     {
-      "th": "ผักสดมีประโยชน์ครับ",
-      "cz": "Čerstvá zelenina je zdravá.",
-      "sk": "Čerstvá zelenina je zdravá.",
-      "czph": "phak sot mí pona jót khrap"
+      "th": "คุณอยากกินอะไรครับ",
+      "cz": "Co byste chtěli jíst?",
+      "sk": "Čo by ste chceli jesť?",
+      "czph": "khun ják kin a raj khrap"
     },
     {
-      "th": "แอปเปิ้ลนี้หวานมากครับ",
-      "cz": "Toto jablko je velmi sladké.",
-      "sk": "Toto jablko je veľmi sladké.",
-      "czph": "ép pön ný ván mák khrap"
+      "th": "เราต้องไปแล้วครับ",
+      "cz": "Už musíme jít.",
+      "sk": "Už musíme ísť.",
+      "czph": "rao tóng paj léu khrap"
+    },
+    {
+      "th": "ผมกำลังดูทีวีครับ",
+      "cz": "Dívám se na televizi.",
+      "sk": "Pozerám televíziu.",
+      "czph": "phom kam lang dú thý ví khrap"
+    },
+    {
+      "th": "ฉันอยากเรียนภาษาไทยค่ะ",
+      "cz": "Chci se učit thajsky.",
+      "sk": "Chcem sa učiť po thajsky.",
+      "czph": "čan ják rýjan phá sá thaj kha"
     }
   ]
 }

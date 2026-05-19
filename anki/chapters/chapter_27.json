@@ -1,149 +1,181 @@
 {
   "chapter_id": 27,
-  "title_cz": "Přídavná jména II",
-  "title_sk": "Prídavné mená II",
-  "title_th": "คำคุณศัพท์ II",
+  "title_cz": "Dům",
+  "title_sk": "Dům",
+  "title_th": "Dům",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "มืด",
-      "cz": "tmavý",
-      "sk": "tmavý",
-      "czph": "mút"
+      "cz": "dům",
+      "sk": "dom",
+      "th": "บ้าน",
+      "czph": "bán",
+      "skph": "bán"
     },
     {
-      "th": "ไกล",
-      "cz": "daleko",
-      "sk": "ďalej",
-      "czph": "klaj"
+      "cz": "střecha šikmá",
+      "sk": "šikmá strecha",
+      "th": "หลังคา",
+      "czph": "lang khá",
+      "skph": "lang khá"
     },
     {
-      "th": "ใกล้",
-      "cz": "blízko",
-      "sk": "blízko",
-      "czph": "klaj (vyslov klesající tón)"
+      "cz": "střecha rovná",
+      "sk": "střecha rovná",
+      "th": "ดาดฟา",
+      "czph": "dád fá",
+      "skph": "dád fá"
     },
     {
-      "th": "น่าสนใจ",
-      "cz": "zajímavý",
-      "sk": "zaujímavý",
-      "czph": "ná sondžaj"
+      "cz": "anténa",
+      "sk": "anténa",
+      "th": "เสาอากาศ",
+      "czph": "sau ákát",
+      "skph": "sáu ákát"
     },
     {
-      "th": "น่าเบื่อ",
-      "cz": "nudný",
-      "sk": "nudný",
-      "czph": "ná búa"
+      "cz": "anténa satelitní",
+      "sk": "satelitná anténa",
+      "th": "จานดาวเทียม",
+      "czph": "džán dáu thiam",
+      "skph": "džán dáu thýjam"
     },
     {
-      "th": "แข็ง",
-      "cz": "tvrdý",
-      "sk": "tvrdý",
-      "czph": "khéng"
+      "cz": "okno",
+      "sk": "okno",
+      "th": "หน้าต่าง",
+      "czph": "nátáng",
+      "skph": "nátáng"
     },
     {
-      "th": "นิ่ม",
-      "cz": "měkký",
-      "sk": "mäkký",
-      "czph": "nym"
+      "cz": "balkón",
+      "sk": "balkón",
+      "th": "ระเบียง",
+      "czph": "rabíjang",
+      "skph": "rabíjang"
     },
     {
-      "th": "ดี",
-      "cz": "dobrý",
-      "sk": "dobrý",
-      "czph": "dý"
+      "cz": "dveře",
+      "sk": "dvere",
+      "th": "ประต ู",
+      "czph": "pratú",
+      "skph": "pratú"
     },
     {
-      "th": "ไม่ดี",
-      "cz": "špatný",
-      "sk": "zlý",
-      "czph": "maj dý"
+      "cz": "zahrada",
+      "sk": "zahrada",
+      "th": "สวน",
+      "czph": "suan",
+      "skph": "suan"
     },
     {
-      "th": "เลว",
-      "cz": "špatný",
-      "sk": "zlý",
-      "czph": "léu"
+      "cz": "žebřík",
+      "sk": "rebrík",
+      "th": "บันได",
+      "czph": "bandaj",
+      "skph": "bandaj"
     },
     {
-      "th": "ร้าย",
-      "cz": "zlý",
-      "sk": "zlý",
-      "czph": "ráj"
+      "cz": "garáž",
+      "sk": "garáž",
+      "th": "โรงรถ",
+      "czph": "róng rot",
+      "skph": "róng rot"
     },
     {
-      "th": "แคบ",
-      "cz": "úzký",
-      "sk": "úzký",
-      "czph": "khép"
+      "cz": "sklad, kůlna",
+      "sk": "sklad, stodola",
+      "th": "ห้องเก็บของ",
+      "czph": "hóng kep khong",
+      "skph": "hóng kep khong"
     },
     {
-      "th": "กว้าง",
-      "cz": "široký",
-      "sk": "široký",
-      "czph": "kváng"
+      "cz": "roleta",
+      "sk": "roleta",
+      "th": "ประตูเหล็กม้วน",
+      "czph": "pratú lek muan",
+      "skph": "pratú lek muan"
     },
     {
-      "th": "อ้วน",
-      "cz": "tlustý",
-      "sk": "tučný",
-      "czph": "uan"
+      "cz": "trávník",
+      "sk": "trávnik",
+      "th": "สนามหญา",
+      "czph": "sanám já",
+      "skph": "sanám já"
     },
     {
-      "th": "ผอม",
-      "cz": "hubený",
-      "sk": "štíhly",
-      "czph": "phóm"
+      "cz": "trávník před domem",
+      "sk": "trávník před domem",
+      "th": "ลาน",
+      "czph": "lán",
+      "skph": "lán"
     },
     {
-      "th": "หนัก",
-      "cz": "těžký (váhou)",
-      "sk": "ťažký (váhou)",
-      "czph": "nak"
+      "cz": "plot",
+      "sk": "plot",
+      "th": "รั้ว",
+      "czph": "rúa",
+      "skph": "rúa"
     },
     {
-      "th": "เบา",
-      "cz": "lehký (váhou)",
-      "sk": "ľahký (váhou)",
-      "czph": "bao"
+      "cz": "plot kolem domu",
+      "sk": "plot okolo domu",
+      "th": "รั้วบ้าน",
+      "czph": "rúa bán",
+      "skph": "rúa bán"
     },
     {
-      "th": "สนุก",
-      "cz": "zábavný, příjemný",
-      "sk": "zábavný, příjemný",
-      "czph": "sanuk"
+      "cz": "vrata, brána",
+      "sk": "vráta, brána",
+      "th": "ประตูรั้ว",
+      "czph": "pratú rúa",
+      "skph": "pratú rúa"
     },
     {
-      "th": "หลวม",
-      "cz": "volný",
-      "sk": "voľný",
-      "czph": "luam"
+      "cz": "zvonek (domovní)",
+      "sk": "zvonček (domový)",
+      "th": "ออด",
+      "czph": "ót",
+      "skph": "ót"
     },
     {
-      "th": "คับ",
-      "cz": "těsný",
-      "sk": "tesný",
-      "czph": "khap"
+      "cz": "domovní deska",
+      "sk": "domová doska",
+      "th": "ปายชื่อ",
+      "czph": "páj čú",
+      "skph": "páj čú"
     }
   ],
   "sentences": [
     {
-      "th": "อากาศวันนี้ร้อนมากครับ",
-      "cz": "Dnes je velmi horko.",
-      "sk": "Dnes je veľmi horúco.",
-      "czph": "á kát van ný rón mák khrap"
+      "th": "บ้านของฉันมีหลังคาสีแดงค่ะ",
+      "cz": "Můj dům má červenou střechu.",
+      "sk": "Môj dom má červenú strechu.",
+      "czph": "bán khóng čan mí lang khá sí déng kha"
     },
     {
-      "th": "ฉันชอบสีน้ำเงินอ่อนค่ะ",
-      "cz": "Mám ráda světle modrou barvu.",
-      "sk": "Mám rada svetlomodrú farbu.",
-      "czph": "čan čóp sí nam gön aon kha"
+      "th": "เราต้องทาสีบ้านใหม่ครับ",
+      "cz": "Musíme dům znovu vymalovat.",
+      "sk": "Musíme dom znovu vymaľovať.",
+      "czph": "rao tóng thá sí bán maj khrap"
     },
     {
-      "th": "ชายคนนั้นสูงมากครับ",
-      "cz": "Ten muž je velmi vysoký.",
-      "sk": "Ten muž je veľmi vysoký.",
-      "czph": "čáj khon nan súng mák khrap"
+      "th": "หน้าต่างห้องนี้ใหญ่มาก",
+      "cz": "Okno v tomto pokoji je velmi velké.",
+      "sk": "Okno v tejto izbe je veľmi veľké.",
+      "czph": "nátáng hóng ný jaj mák"
+    },
+    {
+      "th": "ประตูบ้านล็อคอยู่ค่ะ",
+      "cz": "Dveře do domu jsou zamčené.",
+      "sk": "Dvere do domu sú zamknuté.",
+      "czph": "pona tú bán lok jú kha"
+    },
+    {
+      "th": "สวนหน้าบ้านสวยจังครับ",
+      "cz": "Zahrada před domem je krásná.",
+      "sk": "Záhrada pred domom je krásna.",
+      "czph": "suan ná bán suaj džang khrap"
     }
   ]
 }

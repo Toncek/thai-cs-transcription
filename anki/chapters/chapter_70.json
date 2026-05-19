@@ -1,149 +1,181 @@
 {
   "chapter_id": 70,
-  "title_cz": "Restaurace II",
-  "title_sk": "Reštaurácia II",
-  "title_th": "ร้านอาหาร II",
+  "title_cz": "Míry, váhy",
+  "title_sk": "Míry, váhy",
+  "title_th": "Míry, váhy",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ไวน์",
-      "cz": "víno",
-      "sk": "víno",
-      "czph": "váj"
+      "cz": "míry, rozměry",
+      "sk": "miery, rozměry",
+      "th": "ส่วนสัด",
+      "czph": "súan sat",
+      "skph": "súan sat"
     },
     {
-      "th": "แก้งไวน์",
-      "cz": "sklenička na víno",
-      "sk": "sklenenka na víno",
-      "czph": "kéu váj"
+      "cz": "měřit",
+      "sk": "merať",
+      "th": "วัด",
+      "czph": "vat",
+      "skph": "vat"
     },
     {
-      "th": "ที่เปูดไวน์",
-      "cz": "vývrtka",
-      "sk": "otvárač",
-      "czph": "thý pét váj"
+      "cz": "metr (měřidlo)",
+      "sk": "metr (měřidlo)",
+      "th": "มาตร",
+      "czph": "mát",
+      "skph": "mát"
     },
     {
-      "th": "วิสกื้",
-      "cz": "whisky",
-      "sk": "whisky",
-      "czph": "vitsaký"
+      "cz": "metr (krejčovský)",
+      "sk": "meter (krajčírsky)",
+      "th": "สายวัด",
+      "czph": "sáj vat",
+      "skph": "sáj vat"
     },
     {
-      "th": "แขก",
-      "cz": "host",
-      "sk": "hosť",
-      "czph": "khék"
+      "cz": "milimetr",
+      "sk": "milimeter",
+      "th": "มิลลิเมตร",
+      "czph": "mitlimét",
+      "skph": "mitlimét"
     },
     {
-      "th": "ลูกค้า",
-      "cz": "zákazník, klient",
-      "sk": "zákazník, klient",
-      "czph": "lúk khá"
+      "cz": "centimetr",
+      "sk": "centimeter",
+      "th": "เซนติเมตร",
+      "czph": "sén ty mét",
+      "skph": "sén ty mét"
     },
     {
-      "th": "ผ้าปูโต๊ะ",
-      "cz": "ubrus",
-      "sk": "ubrus",
-      "czph": "phá pú to"
+      "cz": "metr (100 cm)",
+      "sk": "meter (100 cm)",
+      "th": "เมตร",
+      "czph": "mét",
+      "skph": "mét"
     },
     {
-      "th": "ไม้จิ้มฟัน",
-      "cz": "párátko",
-      "sk": "vysávač",
-      "czph": "máj džim fan"
+      "cz": "dva metry (th.míra)",
+      "sk": "dva metry (th.míra)",
+      "th": "วา",
+      "czph": "vá",
+      "skph": "vá"
     },
     {
-      "th": "ใบสั่งอาหาร",
-      "cz": "účtenka",
-      "sk": "účtenka",
-      "czph": "baj sang áhán"
+      "cz": "kilometr",
+      "sk": "kilometer",
+      "th": "กิโสเมตร",
+      "czph": "kyló mét",
+      "skph": "kyló mét"
     },
     {
-      "th": "เบียร์ (ขวด)",
-      "cz": "pivo (lahev)",
-      "sk": "pivo (fľaša)",
-      "czph": "bija (khúat)"
+      "cz": "metr čtvereční",
+      "sk": "meter štvorcový",
+      "th": "ตรางเมตร",
+      "czph": "tá ráng mét",
+      "skph": "tá ráng mét"
     },
     {
-      "th": "เบียร์ (กระปอง)",
-      "cz": "pivo (plechovka)",
-      "sk": "pivo (plechovka)",
-      "czph": "bija (krapong)"
+      "cz": "raj (th.plošná míra)",
+      "sk": "raj (th. plošná miera)",
+      "th": "ไร่",
+      "czph": "raj",
+      "skph": "raj"
     },
     {
-      "th": "ภัตตาคาร",
-      "cz": "restaurace",
-      "sk": "reštaurácia",
-      "czph": "phat thákhán"
+      "cz": "váha, hmotnost",
+      "sk": "váha, hmotnosť",
+      "th": "มํ้าหนัก",
+      "czph": "nám nak",
+      "skph": "nám nak"
     },
     {
-      "th": "ภัตตาคารอาหารไทย",
-      "cz": "restaurace (thajská)",
-      "sk": "reštaurácia (thajská)",
-      "czph": "phat thákhán áhán thaj"
+      "cz": "miligram",
+      "sk": "miligram",
+      "th": "มิลลิกรัม",
+      "czph": "mit li kram",
+      "skph": "mit li kram"
     },
     {
-      "th": "ภัตตาคารอาหารจีน",
-      "cz": "restaurace (čínskaá)",
-      "sk": "restaurace (čínskaá)",
-      "czph": "phat thákhán áhán džín"
+      "cz": "gram",
+      "sk": "gram",
+      "th": "กรัม",
+      "czph": "kram",
+      "skph": "kram"
     },
     {
-      "th": "ร้านสุกี้",
-      "cz": "restaurace (sukijaki)",
-      "sk": "reštaurácia (sukijaki)",
-      "czph": "rán suký"
+      "cz": "kilogram",
+      "sk": "kilogram",
+      "th": "กิโล",
+      "czph": "kyló",
+      "skph": "kyló"
     },
     {
-      "th": "ภัตตาคารอาหารทะเล",
-      "cz": "restaurace (seafood)",
-      "sk": "reštaurácia (morské plody)",
-      "czph": "phat thákhán áhán thalé"
+      "cz": "tuna",
+      "sk": "tona",
+      "th": "ตัน",
+      "czph": "tan",
+      "skph": "tan"
     },
     {
-      "th": "ร้านก๋วยเตี๋ยว",
-      "cz": "restaurace (nudlárna)",
-      "sk": "reštaurácia (nudlová)",
-      "czph": "rán kuajtyjao"
+      "cz": "vážit (na váze)",
+      "sk": "vážiť (na váhe)",
+      "th": "ชั่งมํ้าหนัก",
+      "czph": "čáng nám nak",
+      "skph": "čáng nám nak"
     },
     {
-      "th": "ร้านขาวต้ม",
-      "cz": "restaurace (s vař. rýží)",
-      "sk": "reštaurácia (s var. ryžou)",
-      "czph": "rán kháo tom"
+      "cz": "váha (zařízení)",
+      "sk": "váha (zariadenie)",
+      "th": "เครื่องชั่ง",
+      "czph": "khrúang čang",
+      "skph": "khrúang čang"
     },
     {
-      "th": "ไนท์คลับ",
-      "cz": "noční klub",
-      "sk": "nočný klub",
-      "czph": "naj khlab"
+      "cz": "objem, obsah",
+      "sk": "objem, obsah",
+      "th": "ปริมาตร",
+      "czph": "parymát",
+      "skph": "parymát"
     },
     {
-      "th": "ฝา",
-      "cz": "víčko, uzávěr",
-      "sk": "víčko, uzávěr",
-      "czph": "fá"
+      "cz": "mililitr",
+      "sk": "mililiter",
+      "th": "มิลลิลิตร",
+      "czph": "mit li lit",
+      "skph": "mit li lit"
     }
   ],
   "sentences": [
     {
-      "th": "จองโต๊ะไว้สองที่ครับ",
-      "cz": "Mám rezervaci pro dva.",
-      "sk": "Mám rezerváciu pre dvoch.",
-      "czph": "džóng to vaj sóng thí khrap"
+      "th": "กระเป๋าใบนี้หนักห้ากิโลกรัมครับ",
+      "cz": "Tato taška váží pět kilogramů.",
+      "sk": "Táto taška váži päť kilogramov.",
+      "czph": "kona pao baj ný nak há kyló kram khrap"
     },
     {
-      "th": "ขอน้ำแข็งเพิ่มหน่อยค่ะ",
-      "cz": "Mohu poprosit o více ledu?",
-      "sk": "Môžem poprosiť o viac ľadu?",
-      "czph": "khó nam khéng phöm nój kha"
+      "th": "ระยะทางจากที่นี่ไปอีกสองกิโลเมตรค่ะ",
+      "cz": "Vzdálenost odtud je další dva kilometry.",
+      "sk": "Vzdialenosť odtiaľto sú ďalšie dva kilometre.",
+      "czph": "ra ja tháng džák thí ný paj ík sóng kyló mét kha"
     },
     {
-      "th": "ห่อกลับบ้านให้ด้วยครับ",
-      "cz": "Zabalte mi to s sebou, prosím.",
-      "sk": "Zabaľte mi to so sebou, prosím.",
-      "czph": "hó klap bán haj dúaj khrap"
+      "th": "น้ำขวดนี้มีความจุหนึ่งลิตร",
+      "cz": "Tato láhev vody má objem jeden litr.",
+      "sk": "Táto fľaša vody má objem jeden liter.",
+      "czph": "nam khúat ný mí khuaám džu nung lit"
+    },
+    {
+      "th": "โต๊ะตัวนี้ยาวกี่เมตรครับ",
+      "cz": "Kolik metrů je tento stůl dlouhý?",
+      "sk": "Koľko metrov je tento stôl dlhý?",
+      "czph": "to túa ný jáu kí mét khrap"
+    },
+    {
+      "th": "เนื้อหมูครึ่งกิโลราคาเท่าไหร่คะ",
+      "cz": "Kolik stojí půl kila vepřového masa?",
+      "sk": "Koľko stojí pol kila bravčového mäsa?",
+      "czph": "núa mú khrúng kyló rá khá thao raj kha"
     }
   ]
 }

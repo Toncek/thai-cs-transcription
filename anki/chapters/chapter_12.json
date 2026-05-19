@@ -1,149 +1,160 @@
 {
   "chapter_id": 12,
-  "title_cz": "Kuchyně a koupelna",
-  "title_sk": "Kuchyňa a kúpeľňa",
-  "title_th": "ห้องครัวและห้องน้ำ",
+  "title_cz": "Zájména",
+  "title_sk": "Zájména",
+  "title_th": "Zájména",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "ห้องครัว",
-      "cz": "kuchyně",
-      "sk": "kuchyň",
-      "czph": "hóng khrúa"
+      "cz": "zájména",
+      "sk": "zámená",
+      "th": "สรรพนาม",
+      "czph": "sap phanám",
+      "skph": "sap phanám"
     },
     {
-      "th": "เตา",
-      "cz": "sporák",
-      "sk": "sporák",
-      "czph": "tau"
+      "cz": "já, (muž)",
+      "sk": "ja, (muž)",
+      "th": "ผม",
+      "czph": "phom",
+      "skph": "phom"
     },
     {
-      "th": "เตาอบ",
-      "cz": "trouba (u kamen)",
-      "sk": "trouba (u kamen)",
-      "czph": "tau op"
+      "cz": "já, (žena)",
+      "sk": "ja, (žena)",
+      "th": "ฉัน",
+      "czph": "čan",
+      "skph": "čan"
     },
     {
-      "th": "เตาปู๊ง",
-      "cz": "gril (u kamen)",
-      "sk": "gril (pri kameni)",
-      "czph": "tau ping"
+      "cz": "já, (žena)",
+      "sk": "ja, (žena)",
+      "th": "ดิฉัน",
+      "czph": "dy čan",
+      "skph": "dy čan"
     },
     {
-      "th": "ถังขยะ",
-      "cz": "odpadkový koš",
-      "sk": "odpadkový kôš",
-      "czph": "thang khaja"
+      "cz": "ty (tykání i vykání)",
+      "sk": "ty (tykanie i vykání)",
+      "th": "คุณ",
+      "czph": "khun",
+      "skph": "khun"
     },
     {
-      "th": "หัวแก๊ส",
-      "cz": "hořák (u sporáku)",
-      "sk": "horák (pri sporáku)",
-      "czph": "húa két"
+      "cz": "ty,(intimně)",
+      "sk": "ty,(intímne)",
+      "th": "เธอ",
+      "czph": "thé",
+      "skph": "thé"
     },
     {
-      "th": "กาต้มนํ้า",
-      "cz": "konvice",
-      "sk": "konvice",
-      "czph": "ká tom nám"
+      "cz": "vykání, s respektem",
+      "sk": "vykání, s úctou",
+      "th": "ท่าน",
+      "czph": "thán",
+      "skph": "thán"
     },
     {
-      "th": "กระทะ",
-      "cz": "pánev na pečení",
-      "sk": "panvica na pečenie",
-      "czph": "kratha"
+      "cz": "on, ona",
+      "sk": "on, ona",
+      "th": "เขา",
+      "czph": "khau",
+      "skph": "khao"
     },
     {
-      "th": "เตาไมโครเวฟ",
-      "cz": "mikrovlnná trouba",
-      "sk": "mikrovlnná trouba",
-      "czph": "tau majkhró vép"
+      "cz": "on",
+      "sk": "on",
+      "th": "เขาผู้ชาย",
+      "czph": "khao phú čáj",
+      "skph": "khao phú čáj"
     },
     {
-      "th": "ครก",
-      "cz": "moždíř",
-      "sk": "mlynček",
-      "czph": "khrok"
+      "cz": "ona",
+      "sk": "ona",
+      "th": "เขาผู้หญิง",
+      "czph": "khao phú jing",
+      "skph": "khao phú jing"
     },
     {
-      "th": "สาก",
-      "cz": "dřevěný tlouk",
-      "sk": "drevený tlouč",
-      "czph": "sák"
+      "cz": "on, oni, (s respektem)",
+      "sk": "on, oni, (s úctou)",
+      "th": "ท่าน",
+      "czph": "thán",
+      "skph": "thán"
     },
     {
-      "th": "หม้อหุงข้าวไฟฟา",
-      "cz": "el. hrnec na rýži",
-      "sk": "el. hrniec na ryžu",
-      "czph": "mó hung kháu fajfá"
+      "cz": "ono, to",
+      "sk": "ono, to",
+      "th": "มัน",
+      "czph": "man",
+      "skph": "man"
     },
     {
-      "th": "เขียง",
-      "cz": "prkénko na krájení",
-      "sk": "doska na krájanie",
-      "czph": "khyjang"
+      "cz": "my",
+      "sk": "my",
+      "th": "เรา",
+      "czph": "rao",
+      "skph": "rao"
     },
     {
-      "th": "นํ้าส้มสายช ู",
-      "cz": "ocet",
-      "sk": "ocot",
-      "czph": "nám som sájčú"
+      "cz": "my (více osob)",
+      "sk": "my (viac osôb)",
+      "th": "ผวกเรา",
+      "czph": "phúak rao",
+      "skph": "phúak rao"
     },
     {
-      "th": "มํ้าปลา",
-      "cz": "rybí omáčka",
-      "sk": "rybí omáčka",
-      "czph": "nám plá"
+      "cz": "vy",
+      "sk": "vy",
+      "th": "คุณ",
+      "czph": "khun",
+      "skph": "khun"
     },
     {
-      "th": "ซีอวิ๊ ญี่ปุ็น",
-      "cz": "sojová omáčka",
-      "sk": "sójová omáčka",
-      "czph": "sí íju jípun"
+      "cz": "vy (více osob)",
+      "sk": "vy (viac osôb)",
+      "th": "ผวกคุณ",
+      "czph": "phúak khun",
+      "skph": "phúak khun"
     },
     {
-      "th": "ซ้อส",
-      "cz": "omáčka (obecně)",
-      "sk": "omáčka (všeobecne)",
-      "czph": "sót"
-    },
-    {
-      "th": "มีด",
-      "cz": "nůž",
-      "sk": "nôž",
-      "czph": "mít"
-    },
-    {
-      "th": "เตาปู๊งขนมปัง",
-      "cz": "toustovač",
-      "sk": "toastovač",
-      "czph": "tau ping khanom pang"
-    },
-    {
-      "th": "ชั้นวางของ",
-      "cz": "police",
-      "sk": "polica",
-      "czph": "čán váng khóng"
+      "cz": "oni",
+      "sk": "oni",
+      "th": "ผวกเขา",
+      "czph": "phúak khao",
+      "skph": "phúak khao"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันทำอาหารในห้องครัวค่ะ",
-      "cz": "Vařím v kuchyni.",
-      "sk": "Varím v kuchyni.",
-      "czph": "čan tham á hán naj hóng khrúa kha"
+      "th": "คำนี้แปลว่าอะไรครับ",
+      "cz": "Co znamená toto slovo?",
+      "sk": "Čo znamená toto slovo?",
+      "czph": "kham ný pén vá a raj khrap"
     },
     {
-      "th": "ห้องน้ำอยู่ทางไหนครับ",
-      "cz": "Kde je koupelna?",
-      "sk": "Kde je kúpeľňa?",
-      "czph": "hóng nam jú tháng naj khrap"
+      "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
+      "cz": "Učím se thajsky.",
+      "sk": "Učím sa po thajsky.",
+      "czph": "čan kam lang rýjan phá sá thaj kha"
     },
     {
-      "th": "ตู้เย็นเปิดอยู่ครับ",
-      "cz": "Lednice je otevřená.",
-      "sk": "Chladnička je otvorená.",
-      "czph": "tú jen pöt jú khrap"
+      "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
+      "cz": "Thajská výslovnost je trochu těžká.",
+      "sk": "Thajská výslovnosť je trochu ťažká.",
+      "czph": "phá sá thaj aok siang ják nyt nój"
+    },
+    {
+      "th": "ฉันเข้าใจแล้วครับ",
+      "cz": "Už rozumím.",
+      "sk": "Už rozumiem.",
+      "czph": "čan khao džaj léu khrap"
+    },
+    {
+      "th": "ขอบคุณที่สอนฉันค่ะ",
+      "cz": "Děkuji, že mě učíte.",
+      "sk": "Ďakujem, že ma učíte.",
+      "czph": "khóp khun thí són čan kha"
     }
   ]
 }

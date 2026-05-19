@@ -1,149 +1,181 @@
 {
   "chapter_id": 62,
-  "title_cz": "Instrukce a příkazy",
-  "title_sk": "Inštrukcie a príkazy",
-  "title_th": "คำแนะนำและคำสั่ง",
+  "title_cz": "Zvířata - hmyz",
+  "title_sk": "Zvířata - hmyz",
+  "title_th": "Zvířata - hmyz",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ฟาผ่า",
-      "cz": "blesk",
-      "sk": "blesk",
-      "czph": "fá phá"
+      "cz": "zvířata",
+      "sk": "zvieratá",
+      "th": "สัตว์",
+      "czph": "sat",
+      "skph": "sat"
     },
     {
-      "th": "พาย ุ",
-      "cz": "bouře",
-      "sk": "búrka",
-      "czph": "pháju"
+      "cz": "hmyz",
+      "sk": "hmyz",
+      "th": "แมลง",
+      "czph": "maléng",
+      "skph": "maléng"
     },
     {
-      "th": "ลูกเห็บ",
-      "cz": "krupobití",
-      "sk": "krupobití",
-      "czph": "lúkhep"
+      "cz": "larva",
+      "sk": "larva",
+      "th": "ตัวหนอนแมลง",
+      "czph": "tua nón maléng",
+      "skph": "tua nón maléng"
     },
     {
-      "th": "อุณหภูนิ",
-      "cz": "teplota",
-      "sk": "teplota",
-      "czph": "unhaphúm"
+      "cz": "kokon, zámotek",
+      "sk": "kokon, zámok",
+      "th": "ปลอกดักแด้",
+      "czph": "plók dak dé",
+      "skph": "plók dak dé"
     },
     {
-      "th": "ความกดอากาศสูง",
-      "cz": "vysoký tlak, tlaková výše",
-      "sk": "vysoký tlak",
-      "czph": "khvám kot ákát súng"
+      "cz": "housenka",
+      "sk": "húsenica",
+      "th": "ตัวบุ้ง",
+      "czph": "tua bung",
+      "skph": "tua bung"
     },
     {
-      "th": "ความกดอากาศตํ่า",
-      "cz": "nízký tlak, tlaková níže",
-      "sk": "nízky tlak",
-      "czph": "khvám kot ákát tam"
+      "cz": "kukla",
+      "sk": "kukla",
+      "th": "ตัวดักแด้",
+      "czph": "tua dak dé",
+      "skph": "tua dak dé"
     },
     {
-      "th": "ความชื้น",
-      "cz": "vlhkost",
-      "sk": "vlhkosť",
-      "czph": "khvám čún"
+      "cz": "kobylka (luční)",
+      "sk": "kobylka (lúčna)",
+      "th": "ตั๊กแตน",
+      "czph": "tak katén",
+      "skph": "tak katén"
     },
     {
-      "th": "ชุด",
-      "cz": "šaty",
-      "sk": "šaty",
-      "czph": "čut"
+      "cz": "cvrček",
+      "sk": "cvrček",
+      "th": "จิ้งหรีด",
+      "czph": "džing rýt",
+      "skph": "džing rýt"
     },
     {
-      "th": "ชุดแซก",
-      "cz": "šaty dámské (jednodílné)",
-      "sk": "dámske šaty (jednodielové)",
-      "czph": "čut saék"
+      "cz": "saranče",
+      "sk": "saranče",
+      "th": "ตั๊กแตนยักษ์",
+      "czph": "tak katén jak",
+      "skph": "tak katén jak"
     },
     {
-      "th": "ชุดราตรี",
-      "cz": "šaty dámské (večerní, dlouhé)",
-      "sk": "šaty dámské (večerní, dlouhé)",
-      "czph": "čut rátrý"
+      "cz": "mantis (zoo)",
+      "sk": "mantis (zoo)",
+      "th": "ตั๊กแตนตําข้าว",
+      "czph": "tak katén tam khao",
+      "skph": "tak katén tam khao"
     },
     {
-      "th": "ชุดคลุมท้อง",
-      "cz": "šaty (těhotenské)",
-      "sk": "šaty (tehotenské)",
-      "czph": "čut khlum thóng"
+      "cz": "brouk",
+      "sk": "brouk",
+      "th": "ด้วง",
+      "czph": "duang",
+      "skph": "duang"
     },
     {
-      "th": "เสื้อผู้หณิง",
-      "cz": "blůza (dámská)",
-      "sk": "blúzka (dámska)",
-      "czph": "súa phújing"
+      "cz": "cikáda",
+      "sk": "cikáda",
+      "th": "จักจั่น",
+      "czph": "džak kadžan",
+      "skph": "džak kadžan"
     },
     {
-      "th": "กระโปรง",
-      "cz": "sukně",
-      "sk": "sukňa",
-      "czph": "krapróng"
+      "cz": "šváb",
+      "sk": "šváb",
+      "th": "แมลงสาบ",
+      "czph": "maléng sáp",
+      "skph": "maléng sáp"
     },
     {
-      "th": "เสื้อเชิ้ต",
-      "cz": "košile",
-      "sk": "košeľa",
-      "czph": "súa (čoét)"
+      "cz": "vážka, šídlo",
+      "sk": "vážka, šídlo",
+      "th": "แมลงปอ",
+      "czph": "maléng pó",
+      "skph": "maléng pó"
     },
     {
-      "th": "เสื้อเชิ้ตแขนสั้น",
-      "cz": "košile s krátkým rukávem",
-      "sk": "košeľa s krátkym rukávom",
-      "czph": "súa čoét khaén san"
+      "cz": "motýl",
+      "sk": "motýl",
+      "th": "ผีเสื้อ",
+      "czph": "phý súa",
+      "skph": "phý súa"
     },
     {
-      "th": "เนคไท",
-      "cz": "kravata",
-      "sk": "kravata",
-      "czph": "nék thaj"
+      "cz": "světluška",
+      "sk": "svietluška",
+      "th": "หิ่งห้อย",
+      "czph": "hyng hój",
+      "skph": "hyng hój"
     },
     {
-      "th": "เข็มขัด",
-      "cz": "pásek, řemen (u kalhot)",
-      "sk": "pásek, remienok (pri nohaviciach)",
-      "czph": "khem khat"
+      "cz": "termit, všekaz",
+      "sk": "termít, všekaz",
+      "th": "ปลวก",
+      "czph": "pluak",
+      "skph": "pluak"
     },
     {
-      "th": "กางเกง",
-      "cz": "kalhoty",
-      "sk": "nohavice",
-      "czph": "káng kéng"
+      "cz": "mravenec",
+      "sk": "mravenec",
+      "th": "มด",
+      "czph": "mot",
+      "skph": "mot"
     },
     {
-      "th": "กางเกงขาสั้น",
-      "cz": "kalhoty (krátké)",
-      "sk": "krátke nohavice",
-      "czph": "káng kéng khá san"
+      "cz": "beruška (zoo)",
+      "sk": "beruška (zoo)",
+      "th": "เต่าทอง",
+      "czph": "tau thóng",
+      "skph": "tau thóng"
     },
     {
-      "th": "รองเท้า",
-      "cz": "boty",
-      "sk": "topánky",
-      "czph": "róng thau"
+      "cz": "komár",
+      "sk": "komár",
+      "th": "ยุง",
+      "czph": "jung",
+      "skph": "jung"
     }
   ],
   "sentences": [
     {
-      "th": "กรุณาถอดรองเท้าค่ะ",
-      "cz": "Prosím, zujte si boty.",
-      "sk": "Prosím, vyzujte si topánky.",
-      "czph": "kun ná thót róng thao kha"
+      "th": "ยุงกัดฉันที่แขนค่ะ",
+      "cz": "Komár mě kousl do paže.",
+      "sk": "Komár ma uštipol do ruky.",
+      "czph": "jung kat čan thí khén kha"
     },
     {
-      "th": "ห้ามถ่ายรูปที่นี่ครับ",
-      "cz": "Tady se nesmí fotit.",
-      "sk": "Tu sa nesmie fotiť.",
-      "czph": "hám tháj rúp thí ný khrap"
+      "th": "ผีเสื้อสีสันสวยงามมากครับ",
+      "cz": "Motýli jsou velmi pestrobarevní.",
+      "sk": "Motýle sú veľmi pestrofarebné.",
+      "czph": "phý súa sí san suaj gám mák khrap"
     },
     {
-      "th": "รอสักครู่นะครับ",
-      "cz": "Počkejte chvíli, prosím.",
-      "sk": "Počkajte chvíľu, prosím.",
-      "czph": "ró sak khún na khrap"
+      "th": "แมงมุมทำรังที่มุมห้อง",
+      "cz": "Pavouk si udělal pavučinu v rohu pokoje.",
+      "sk": "Pavúk si urobil pavučinu v rohu izby.",
+      "czph": "méng mum tham rang thí mum hóng"
+    },
+    {
+      "th": "มดเดินเป็นแถวเลยค่ะ",
+      "cz": "Mravenci chodí v zástupu.",
+      "sk": "Mravce chodia v zástupe.",
+      "czph": "mot dön pen théu loéj kha"
+    },
+    {
+      "th": "แมลงวันตอมอาหารครับ",
+      "cz": "Moucha létá kolem jídla.",
+      "sk": "Mucha lieta okolo jedla.",
+      "czph": "maléng van tóm á hán khrap"
     }
   ]
 }

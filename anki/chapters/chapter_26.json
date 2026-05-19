@@ -1,149 +1,181 @@
 {
   "chapter_id": 26,
-  "title_cz": "Přídavná jména I",
-  "title_sk": "Prídavné mená I",
-  "title_th": "คำคุณศัพท์ I",
+  "title_cz": "Rodina, příbuzenské vztahy",
+  "title_sk": "Rodina, příbuzenské vztahy",
+  "title_th": "Rodina, příbuzenské vztahy",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "คุณศัพท์",
-      "cz": "přídavná jména",
-      "sk": "prídavné mená",
-      "czph": "khunasap"
+      "cz": "rodina",
+      "sk": "rodina",
+      "th": "ครอบครัว",
+      "czph": "khrób khrúa",
+      "skph": "khrób khrúa"
     },
     {
-      "th": "ใหญ่",
-      "cz": "velký",
-      "sk": "veľký",
-      "czph": "jaj"
+      "cz": "dědeček (z otcovy strany)",
+      "sk": "dedko (z otcovej strany)",
+      "th": "ปู็",
+      "czph": "pú",
+      "skph": "pú"
     },
     {
-      "th": "เล็ก",
-      "cz": "malý",
-      "sk": "malý",
-      "czph": "lek"
+      "cz": "babička (z otcovy strany)",
+      "sk": "babička (z otcovy strany)",
+      "th": "ย่า",
+      "czph": "já",
+      "skph": "já"
     },
     {
-      "th": "แพง",
-      "cz": "drahý",
-      "sk": "drahý",
-      "czph": "phéng"
+      "cz": "dědeček (z matčiny strany)",
+      "sk": "dedko (z matkiny strany)",
+      "th": "ตา",
+      "czph": "tá",
+      "skph": "tá"
     },
     {
-      "th": "ถูก",
-      "cz": "levný",
-      "sk": "lacný",
-      "czph": "thúk"
+      "cz": "babička (z matčiny strany)",
+      "sk": "babička (z matkiny strany)",
+      "th": "ยาย",
+      "czph": "jáj",
+      "skph": "jáj"
     },
     {
-      "th": "ร้อน",
-      "cz": "horký",
-      "sk": "horúci",
-      "czph": "rón"
+      "cz": "strýc (starší bratr rodičů)",
+      "sk": "strýko (starší brat rodičov)",
+      "th": "ลุง",
+      "czph": "lung",
+      "skph": "lung"
     },
     {
-      "th": "หนาว",
-      "cz": "studený",
-      "sk": "studený",
-      "czph": "náu"
+      "cz": "teta (starší sestra rodičů)",
+      "sk": "teta (staršia sestra rodičov)",
+      "th": "ปา",
+      "czph": "pá",
+      "skph": "pá"
     },
     {
-      "th": "เย็น",
-      "cz": "chladný",
-      "sk": "chladný",
-      "czph": "jen"
+      "cz": "teta, strýc (ml.bratr nebo sestra matky)",
+      "sk": "teta, strýc (ml.bratr nebo sestra matky)",
+      "th": "น้า",
+      "czph": "ná",
+      "skph": "ná"
     },
     {
-      "th": "อุ่น",
-      "cz": "teplý, vlažný",
-      "sk": "teplý, vlažný",
-      "czph": "un"
+      "cz": "teta, strýc (ml.bratr nebo sestra otce)",
+      "sk": "teta, strýc (ml.bratr nebo sestra otce)",
+      "th": "อา",
+      "czph": "á",
+      "skph": "á"
     },
     {
-      "th": "สูง",
-      "cz": "vysoký",
-      "sk": "vysoký",
-      "czph": "súng"
+      "cz": "otec",
+      "sk": "otec",
+      "th": "พ่อ",
+      "czph": "phó",
+      "skph": "phó"
     },
     {
-      "th": "เตี้ย",
-      "cz": "nízký",
-      "sk": "nízky",
-      "czph": "tyja"
+      "cz": "matka",
+      "sk": "matka",
+      "th": "แม่",
+      "czph": "mé",
+      "skph": "mé"
     },
     {
-      "th": "ยาว",
-      "cz": "dlouhý",
-      "sk": "dlhý",
-      "czph": "jáu"
+      "cz": "syn",
+      "sk": "syn",
+      "th": "ลูกชาย",
+      "czph": "lúk čáj",
+      "skph": "lúk čáj"
     },
     {
-      "th": "สั้น",
-      "cz": "krátký",
-      "sk": "krátky",
-      "czph": "san"
+      "cz": "dcera",
+      "sk": "dcéra",
+      "th": "ลูกสาว",
+      "czph": "lúk sáu",
+      "skph": "lúk sáu"
     },
     {
-      "th": "เร็ว",
-      "cz": "rychlý",
-      "sk": "rýchly",
-      "czph": "reu"
+      "cz": "bratr (starší)",
+      "sk": "brat (starší)",
+      "th": "พี่ชาย",
+      "czph": "phý čáj",
+      "skph": "phý čáj"
     },
     {
-      "th": "ช้า",
-      "cz": "pomalý",
-      "sk": "pomalý",
-      "czph": "čá"
+      "cz": "sestra (starší)",
+      "sk": "sestra (starší)",
+      "th": "พี่สาว",
+      "czph": "phý sáu",
+      "skph": "phý sáu"
     },
     {
-      "th": "ใหม่",
-      "cz": "nový",
-      "sk": "nový",
-      "czph": "maj"
+      "cz": "bratr (mladší)",
+      "sk": "brat (mladší)",
+      "th": "น้องชาย",
+      "czph": "nóng čáj",
+      "skph": "nóng čáj"
     },
     {
-      "th": "เก่า",
-      "cz": "starý",
-      "sk": "starý",
-      "czph": "kau"
+      "cz": "sestra (mladší)",
+      "sk": "sestra (mladší)",
+      "th": "น้องสาว",
+      "czph": "nóng sáu",
+      "skph": "nóng sáu"
     },
     {
-      "th": "ง่าย",
-      "cz": "snadný",
-      "sk": "ľahký",
-      "czph": "ngáj"
+      "cz": "sestřenice, bratranec",
+      "sk": "sesternica, bratranec",
+      "th": "ลูกพี่ ลูกน้อง",
+      "czph": "lúk phý, lúk nóng",
+      "skph": "lúk phý, lúk nóng"
     },
     {
-      "th": "ยาก",
-      "cz": "těžký, obtížný",
-      "sk": "ťažký, náročný",
-      "czph": "ják"
+      "cz": "vnouče",
+      "sk": "vnuk",
+      "th": "หลาน",
+      "czph": "lán",
+      "skph": "lán"
     },
     {
-      "th": "สว่าง",
-      "cz": "světlý",
-      "sk": "svetlý",
-      "czph": "saváng"
+      "cz": "synovec",
+      "sk": "synovec",
+      "th": "หลานชาย",
+      "czph": "lán čáj",
+      "skph": "lán čáj"
     }
   ],
   "sentences": [
     {
-      "th": "รถคันนี้ราคาแพงมากครับ",
-      "cz": "Toto auto je velmi drahé.",
-      "sk": "Toto auto je veľmi drahé.",
-      "czph": "rot khan ný rá khá phéng mák khrap"
+      "th": "ครอบครัวของฉันมีสี่คนค่ะ",
+      "cz": "Moje rodina má čtyři členy.",
+      "sk": "Moja rodina má štyroch členov.",
+      "czph": "khrób khrúa khóng čan mí sí khon kha"
     },
     {
-      "th": "อาหารจานนี้เผ็ดเกินไปค่ะ",
-      "cz": "Toto jídlo je příliš pálivé.",
-      "sk": "Toto jedlo je príliš pikantné.",
-      "czph": "á hán džán ný phet kön paj kha"
+      "th": "พ่อของเขาเป็นหมอครับ",
+      "cz": "Jeho otec je lékař.",
+      "sk": "Jeho otec je lekár.",
+      "czph": "phó khóng khau pen mó khrap"
     },
     {
-      "th": "บ้านของเขาสวยมากครับ",
-      "cz": "Jeho dům je velmi krásný.",
-      "sk": "Jeho dom je veľmi krásny.",
-      "czph": "bán khóng khau suaj mák khrap"
+      "th": "คุณมีพี่น้องกี่คนคะ",
+      "cz": "Kolik máte sourozenců?",
+      "sk": "Koľko máte súrodencov?",
+      "czph": "khun mí phí nóng kí khon kha"
+    },
+    {
+      "th": "แม่กำลังทำอาหารในครัว",
+      "cz": "Matka vaří v kuchyni.",
+      "sk": "Matka varí v kuchyni.",
+      "czph": "mé kam lang tham á hán naj khrúa"
+    },
+    {
+      "th": "พี่ชายของฉันเรียนอยู่มหาวิทยาลัย",
+      "cz": "Můj starší bratr studuje na univerzitě.",
+      "sk": "Môj starší brat študuje na univerzite.",
+      "czph": "phý čáj khóng čan rýjan jú mahá vit thajálaj"
     }
   ]
 }

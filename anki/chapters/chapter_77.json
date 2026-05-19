@@ -1,149 +1,181 @@
 {
   "chapter_id": 77,
-  "title_cz": "Recenze a názory",
-  "title_sk": "Recenzie a názory",
-  "title_th": "รีวิวและความคิดเห็น",
+  "title_cz": "Svět - hory, řeky, světové strany",
+  "title_sk": "Svět - hory, řeky, světové strany",
+  "title_th": "Svět - hory, řeky, světové strany",
   "level": "pokročilý",
   "words": [
     {
-      "th": "นางเอก",
-      "cz": "hrdinka",
-      "sk": "hrdinka",
-      "czph": "náng ék"
+      "cz": "svět",
+      "sk": "svet",
+      "th": "โลก",
+      "czph": "lók",
+      "skph": "lók"
     },
     {
-      "th": "นักแสดงหญิง",
-      "cz": "herečka",
-      "sk": "herečka",
-      "czph": "nak sadéng jing"
+      "cz": "pohoří",
+      "sk": "pohorie",
+      "th": "เทือกเขา",
+      "czph": "thúak khau",
+      "skph": "thúak khau"
     },
     {
-      "th": "ปายรถเมล์",
-      "cz": "zastávka autobusu",
-      "sk": "zastávka autobusu",
-      "czph": "páj rot mé"
+      "cz": "Rocky Mountains",
+      "sk": "Rocky Mountains",
+      "th": "เทือกเขาร็อคกี้",
+      "czph": "thúak khau rokký",
+      "skph": "thúak khau rokký"
     },
     {
-      "th": "คนเดินถนน",
-      "cz": "chodec",
-      "sk": "chodec",
-      "czph": "khon dén thanon"
+      "cz": "Andy",
+      "sk": "Andy",
+      "th": "เทือกเขาแอนดีส",
+      "czph": "thúak khau éndýs",
+      "skph": "thúak khau éndýs"
     },
     {
-      "th": "ฝาท่อระบายนํ้า",
-      "cz": "kanál (poklop)",
-      "sk": "kanál (výmenný kryt)",
-      "czph": "fá thó rabájnám"
+      "cz": "Alpy",
+      "sk": "Alpy",
+      "th": "เทือกเขาแอลปส",
+      "czph": "thúak khau élp",
+      "skph": "thúak khau élp"
     },
     {
-      "th": "อนุสาวรีย์",
-      "cz": "památník",
-      "sk": "památník",
-      "czph": "anusávarý"
+      "cz": "Ural",
+      "sk": "Urál",
+      "th": "เทือกเขายูราล",
+      "czph": "thúak khau júrán",
+      "skph": "thúak khau júrán"
     },
     {
-      "th": "วงเวียน",
-      "cz": "kruhový objezd",
-      "sk": "kruhový objazd",
-      "czph": "vong vijan"
+      "cz": "Himaláje",
+      "sk": "Himaláje",
+      "th": "เทือกเขาหิมาลัย",
+      "czph": "thúak khau hymálaj",
+      "skph": "thúak khau hymálaj"
     },
     {
-      "th": "รถยนต์",
-      "cz": "automobil osobní",
-      "sk": "osobné auto",
-      "czph": "rot jon"
+      "cz": "pouštˇ",
+      "sk": "púšť",
+      "th": "ทะเลทราย",
+      "czph": "thalé sáj",
+      "skph": "thalé sáj"
     },
     {
-      "th": "รถแท็กซี่",
-      "cz": "taxi",
-      "sk": "taxi",
-      "czph": "rot théksí"
+      "cz": "Sahara",
+      "sk": "Sahara",
+      "th": "ทะเลทรายชาฮาร่า",
+      "czph": "thalé sáj sáhárá",
+      "skph": "thalé sáj sáhárá"
     },
     {
-      "th": "รถตุ๊กตุ๊ก",
-      "cz": "tuk tuk",
-      "sk": "tuk tuk",
-      "czph": "rot tuktuk"
+      "cz": "Rub´al Khali",
+      "sk": "Rub´al Khali",
+      "th": "ทะเลทรายรุบแอลคาลี",
+      "czph": "thalé sáj rúp él khálí",
+      "skph": "thalé sáj rúp él khálí"
     },
     {
-      "th": "รถมอเตอร์ไซด์",
-      "cz": "motocykl",
-      "sk": "motocykl",
-      "czph": "rot mótésaj"
+      "cz": "řeka",
+      "sk": "řeka",
+      "th": "แม่นํ้า",
+      "czph": "mé nám",
+      "skph": "ménám"
     },
     {
-      "th": "รถเมล์",
-      "cz": "autobus městský",
-      "sk": "autobus městský",
-      "czph": "rot mé"
+      "cz": "Mississippi",
+      "sk": "Mississippi",
+      "th": "แม่นํ้ามิสซิสซิปปฺ๊",
+      "czph": "ménám míssíssíppí",
+      "skph": "ménám míssíssíppí"
     },
     {
-      "th": "รถแอร์",
-      "cz": "autobus klimatizovaný",
-      "sk": "klimatizovaný autobus",
-      "czph": "rot é"
+      "cz": "Amazonka",
+      "sk": "Amazonka",
+      "th": "แม่นํ้าอะเมซอน",
+      "czph": "ménám ameson",
+      "skph": "ménám ameson"
     },
     {
-      "th": "รถทัวร์",
-      "cz": "autobus dálkový",
-      "sk": "diaľkový autobus",
-      "czph": "rot thua"
+      "cz": "Dunaj",
+      "sk": "Dunaj",
+      "th": "แม่นํ้าดานูบ",
+      "czph": "ménám dánúp",
+      "skph": "ménám dánúp"
     },
     {
-      "th": "รถจักรยาน",
-      "cz": "bicykl",
-      "sk": "bicykel",
-      "czph": "rot džak kraján"
+      "cz": "Nil",
+      "sk": "Níl",
+      "th": "แม่นํ้าไนล์",
+      "czph": "ménám náj",
+      "skph": "ménám náj"
     },
     {
-      "th": "รถบรรทุก",
-      "cz": "automobil nákladní",
-      "sk": "nákladné auto",
-      "czph": "rot banthuk"
+      "cz": "Niger",
+      "sk": "Niger",
+      "th": "แม่นํ้าไนเจอร์",
+      "czph": "ménám najdžé",
+      "skph": "ménám najdžé"
     },
     {
-      "th": "รถสองแถว",
-      "cz": "minibus (pick up)",
-      "sk": "minibus (pick up)",
-      "czph": "rot sóng théo"
+      "cz": "Kongo",
+      "sk": "Kongo",
+      "th": "แม่นํ้าคองโก",
+      "czph": "ménám khongkó",
+      "skph": "ménám khongkó"
     },
     {
-      "th": "รถพยาบาล",
-      "cz": "ambulance (auto)",
-      "sk": "ambulance (auto)",
-      "czph": "rot phajábán"
+      "cz": "Indus",
+      "sk": "Indus",
+      "th": "แม่นํ้าสินธุ",
+      "czph": "ménám sinthu",
+      "skph": "ménám sinthu"
     },
     {
-      "th": "สะพาน",
-      "cz": "most",
-      "sk": "most",
-      "czph": "saphán"
+      "cz": "Ganga",
+      "sk": "Ganga",
+      "th": "แม่นํ้าคงคา",
+      "czph": "ménám khongkhá",
+      "skph": "ménám khongkhá"
     },
     {
-      "th": "ด่านเก็บค่าผานทาง",
-      "cz": "závora na výběr poplatku",
-      "sk": "závora na výber poplatku",
-      "czph": "dán kep khá phántháng"
+      "cz": "Mekong",
+      "sk": "Mekong",
+      "th": "แม่นํ้าโขง",
+      "czph": "ménám khóng",
+      "skph": "ménám khóng"
     }
   ],
   "sentences": [
     {
-      "th": "หนังเรื่องนี้สนุกมากค่ะ",
-      "cz": "Tento film je velmi zábavný.",
-      "sk": "Tento film je veľmi zábavný.",
-      "czph": "nang rúang ný sanuk mák kha"
+      "th": "เทือกเขาหิมาลัยสูงมากครับ",
+      "cz": "Himaláje jsou velmi vysoké.",
+      "sk": "Himaláje sú veľmi vysoké.",
+      "czph": "thúak khau hymálaj súng mák khrap"
     },
     {
-      "th": "ผมคิดว่าราคาแพงไปครับ",
-      "cz": "Myslím, že je to příliš drahé.",
-      "sk": "Myslím, že je to príliš drahé.",
-      "czph": "phom khyd vá rá khá phéng paj khrap"
+      "th": "พระอาทิตย์ขึ้นทางทิศตะวันออกค่ะ",
+      "cz": "Slunce vychází na východě.",
+      "sk": "Slnko vychádza na východe.",
+      "czph": "phra áthyt khun tháng thyt tavan ók kha"
     },
     {
-      "th": "คุณมีความคิดเห็นอย่างไรบ้างครับ",
-      "cz": "Jaký na to máte názor?",
-      "sk": "Aký na to máte názor?",
-      "czph": "khun mí khuaám khyd hen jáng raj báng khrap"
+      "th": "แม่น้ำโขงไหลผ่านหลายประเทศ",
+      "cz": "Řeka Mekong protéká mnoha zeměmi.",
+      "sk": "Rieka Mekong preteká mnohými krajinami.",
+      "czph": "mé nam khóng laj phán láj prathét"
+    },
+    {
+      "th": "ลมหนาวพัดมาจากทิศเหนือครับ",
+      "cz": "Studený vítr fouká ze severu.",
+      "sk": "Studený vietor fúka zo severu.",
+      "czph": "lom náu phat má džák thyt núa khrap"
+    },
+    {
+      "th": "เรากำลังมุ่งหน้าไปทางทิศใต้ค่ะ",
+      "cz": "Míříme na jih.",
+      "sk": "Mierime na juh.",
+      "czph": "rao kam lang mung ná paj tháng thyt táj kha"
     }
   ]
 }

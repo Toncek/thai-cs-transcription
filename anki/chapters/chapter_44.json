@@ -1,149 +1,181 @@
 {
   "chapter_id": 44,
-  "title_cz": "Svátky a oslavy",
-  "title_sk": "Sviatky a oslavy",
-  "title_th": "วันหยุดและการเฉลิมฉลอง",
+  "title_cz": "Restaurace I",
+  "title_sk": "Restaurace I",
+  "title_th": "Restaurace I",
   "level": "pokročilý",
   "words": [
     {
-      "th": "วันหยุด",
-      "cz": "svátek, pracovní volno",
-      "sk": "sviatok, voľno",
-      "czph": "van jut"
+      "cz": "v restauraci",
+      "sk": "v reštaurácii",
+      "th": "ภายในภัตตาคาร",
+      "czph": "paj naj phat thákhán",
+      "skph": "paj naj phat thákhán"
     },
     {
-      "th": "วันขึ้นปฺใหม่",
-      "cz": "Nový rok",
-      "sk": "Nový rok",
-      "czph": "van khun pí máj"
+      "cz": "jídelní lístek",
+      "sk": "jídelní lístek",
+      "th": "รายการอาหาร",
+      "czph": "rájkán áhán",
+      "skph": "rájkán áhán"
     },
     {
-      "th": "วันมาฆบูชา",
-      "cz": "všichni svatí",
-      "sk": "všichni svatí",
-      "czph": "van má khabúčá"
+      "cz": "menu",
+      "sk": "jedálny lístok",
+      "th": "เมนู",
+      "czph": "ménú",
+      "skph": "ménú"
     },
     {
-      "th": "วันจักรี",
-      "cz": "den dynastie Džakrý",
-      "sk": "deň dynastie Džakrý",
-      "czph": "van džakrí"
+      "cz": "číšník",
+      "sk": "číšnik",
+      "th": "พนักงานเสิร์ฟชาย",
+      "czph": "phanak ngán sép čáj",
+      "skph": "phanak ngán sép čáj"
     },
     {
-      "th": "วันครอบครัว",
-      "cz": "den rodiny",
-      "sk": "deň rodiny",
-      "czph": "van khróp khrúa"
+      "cz": "číšnice",
+      "sk": "číšnica",
+      "th": "พนักงานเสิร์ฟหญง",
+      "czph": "phanak ngán sép jing",
+      "skph": "phanak ngán sép jing"
     },
     {
-      "th": "วันแรงงาน",
-      "cz": "svátek práce",
-      "sk": "sviatok práce",
-      "czph": "van réng ngán"
+      "cz": "zástěra",
+      "sk": "zástera",
+      "th": "ผ้ากันเป฿๊อน",
+      "czph": "phá kan phúan",
+      "skph": "phá kan phúan"
     },
     {
-      "th": "วันฉัตรมงคล",
-      "cz": "den korunovace",
-      "sk": "deň korunovácie",
-      "czph": "van čat mong khon"
+      "cz": "stůl",
+      "sk": "stôl",
+      "th": "โต๊ะ",
+      "czph": "to",
+      "skph": "to"
     },
     {
-      "th": "วันวิสาขบูชา",
-      "cz": "narození, osvícení a",
-      "sk": "narození, osvícení a",
-      "czph": "van visák kha búčá"
+      "cz": "židle",
+      "sk": "židle",
+      "th": "เก้าอี้",
+      "czph": "kau í",
+      "skph": "kau í"
     },
     {
-      "th": "วนั เฉลิมพระราชินิ",
-      "cz": "narozeniny královny",
-      "sk": "narozeniny královny",
-      "czph": "van čaloém phra rá činý"
+      "cz": "ubrousek",
+      "sk": "ubrus",
+      "th": "ผ้าเช็ดปาก",
+      "czph": "phá čet pák",
+      "skph": "phá čet pák"
     },
     {
-      "th": "วันแม่",
-      "cz": "den matky (královna)",
-      "sk": "deň matky (kráľovná)",
-      "czph": "van maé"
+      "cz": "vlhká utěrka",
+      "sk": "vlhká utierka",
+      "th": "ผ้าเช็ดมือ",
+      "czph": "phá čet mú",
+      "skph": "phá čet mú"
     },
     {
-      "th": "วันปูยะมหาราช",
-      "cz": "(výročí úmrtí krále",
-      "sk": "(výročí úmrtí krále",
-      "czph": "van pijamahárát"
+      "cz": "lžíce",
+      "sk": "lyžica",
+      "th": "ช้อน",
+      "czph": "čón",
+      "skph": "čón"
     },
     {
-      "th": "วันเฉลิมพระเจ้าอยู่ทัว",
-      "cz": "narozeniny krále",
-      "sk": "narodeniny kráľa",
-      "czph": "van čaloém phradžau jú húa"
+      "cz": "vidlička",
+      "sk": "vidlička",
+      "th": "ส้อม",
+      "czph": "sóm",
+      "skph": "sóm"
     },
     {
-      "th": "วันพ่อ",
-      "cz": "den otce (krále)",
-      "sk": "deň otca (kráľa)",
-      "czph": "van phó"
+      "cz": "nůž",
+      "sk": "nôž",
+      "th": "มีด",
+      "czph": "mít",
+      "skph": "mít"
     },
     {
-      "th": "วันรัฐธรรมนูญ",
-      "cz": "den ústavy",
-      "sk": "deň ústavy",
-      "czph": "van rat thatham manún"
+      "cz": "chléb",
+      "sk": "chléb",
+      "th": "ขนมปัง",
+      "czph": "khanom pang",
+      "skph": "khanom pang"
     },
     {
-      "th": "วันสิ้นปฺ",
-      "cz": "konec roku (silvestr)",
-      "sk": "konec roku (silvestr)",
-      "czph": "van sin pí"
+      "cz": "šálek",
+      "sk": "šálik",
+      "th": "ถ้งย",
+      "czph": "thuaj",
+      "skph": "thuaj"
     },
     {
-      "th": "เดือนกันยายน",
-      "cz": "září",
-      "sk": "september",
-      "czph": "dúan kanjájon"
+      "cz": "talíř",
+      "sk": "tanier",
+      "th": "จาน",
+      "czph": "džán",
+      "skph": "džán"
     },
     {
-      "th": "เดือนตุลาคม",
-      "cz": "říjen",
-      "sk": "október",
-      "czph": "dúan tulákhom"
+      "cz": "popelník",
+      "sk": "popelník",
+      "th": "ที่เขี่ยบุหรี่",
+      "czph": "thý khyja burý",
+      "skph": "thý khyja burý"
     },
     {
-      "th": "เดือนพฦศจิกายน",
-      "cz": "listopad",
-      "sk": "november",
-      "czph": "dúan phrutsadžikájon"
+      "cz": "zápalky",
+      "sk": "zapaľky",
+      "th": "ไม้ขีดไฟ",
+      "czph": "máj kchýt faj",
+      "skph": "máj kchýt faj"
     },
     {
-      "th": "เดือนธันวาคม",
-      "cz": "prosinec",
-      "sk": "december",
-      "czph": "dúan thanvákhom"
+      "cz": "zapalovač",
+      "sk": "zapaľovač",
+      "th": "ไฟแช็ค",
+      "czph": "fajčék",
+      "skph": "fajčék"
     },
     {
-      "th": "วันอาทิตย์",
-      "cz": "neděle",
-      "sk": "nedeľa",
-      "czph": "van áthyt"
+      "cz": "cigarety",
+      "sk": "cigarety",
+      "th": "บุหรี่",
+      "czph": "burý",
+      "skph": "burý"
     }
   ],
   "sentences": [
     {
-      "th": "สุขสันต์วันเกิดครับ",
-      "cz": "Všechno nejlepší k narozeninám.",
-      "sk": "Všetko najlepšie k narodeninám.",
-      "czph": "suk san van köt khrap"
+      "th": "ขอเมนูหน่อยครับ",
+      "cz": "Mohu poprosit o jídelní lístek?",
+      "sk": "Môžem poprosiť o jedálny lístok?",
+      "czph": "khó ménú nój khrap"
     },
     {
-      "th": "ปีใหม่คุณจะไปไหนคะ",
-      "cz": "Kam jedete na Nový rok?",
-      "sk": "Kam idete na Nový rok?",
-      "czph": "pí maj khun dža paj haj na kha"
+      "th": "อยากสั่งอาหารค่ะ",
+      "cz": "Chtěla bych si objednat.",
+      "sk": "Chcela by som si objednať.",
+      "czph": "ják sang á hán kha"
     },
     {
-      "th": "ขอให้มีความสุขมากๆ ครับ",
-      "cz": "Přeji ti hodně štěstí.",
-      "sk": "Prajem ti veľa šťastia.",
-      "czph": "khó haj mí khuaám suk mák mák khrap"
+      "th": "อาหารไทยจานนี้เผ็ดมาก",
+      "cz": "Tohle thajské jídlo je velmi pálivé.",
+      "sk": "Toto thajské jedlo je veľmi pikantné.",
+      "czph": "á hán thaj džán ný phet mák"
+    },
+    {
+      "th": "มีน้ำแข็งไหมครับ",
+      "cz": "Máte led?",
+      "sk": "Máte ľad?",
+      "czph": "mí nam khéng maj khrap"
+    },
+    {
+      "th": "เก็บเงินด้วยครับ",
+      "cz": "Účet, prosím.",
+      "sk": "Účet, prosím.",
+      "czph": "kep gön dúaj khrap"
     }
   ]
 }

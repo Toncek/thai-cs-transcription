@@ -1,149 +1,181 @@
 {
   "chapter_id": 22,
-  "title_cz": "Zvířata",
-  "title_sk": "Zvieratá",
-  "title_th": "สัตว์",
+  "title_cz": "Abeceda - souhlásky",
+  "title_sk": "Abeceda - souhlásky",
+  "title_th": "Abeceda - souhlásky",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "สัตว์",
-      "cz": "zvířata",
-      "sk": "zvieratá",
-      "czph": "sat"
+      "cz": "abeceda",
+      "sk": "abeceda",
+      "th": "อักขระ",
+      "czph": "ak kcha rá",
+      "skph": "ak kcha rá"
     },
     {
-      "th": "สัตว์เลื้อยคลาน",
-      "cz": "plazi",
-      "sk": "plazy",
-      "czph": "sat luaj khlán"
+      "cz": "souhlásky",
+      "sk": "súhlásky",
+      "th": "อักษร",
+      "czph": "ak son",
+      "skph": "ak son"
     },
     {
-      "th": "จระเข้",
-      "cz": "krokodýl",
-      "sk": "krokodýl",
-      "czph": "džarakhé"
+      "cz": "kó kaj",
+      "sk": "kó kaj",
+      "th": "ก ไก่",
+      "czph": "kuře",
+      "skph": "kuře"
     },
     {
-      "th": "เต่าบก",
-      "cz": "želva (sladkovodní)",
-      "sk": "korytnačka (sladkovodná)",
-      "czph": "tau bok"
+      "cz": "khó khaj",
+      "sk": "khó khaj",
+      "th": "ข ไข่",
+      "czph": "vejce",
+      "skph": "vejce"
     },
     {
-      "th": "เต่าทะเล",
-      "cz": "želva (mořská)",
-      "sk": "korytnačka (morská)",
-      "czph": "tau thalé"
+      "cz": "khó khúat",
+      "sk": "khó khúat",
+      "th": "ฃ ฃวด",
+      "czph": "lahev (neužívá se)",
+      "skph": "lahev (neužívá se)"
     },
     {
-      "th": "กระดอง",
-      "cz": "krunýř, ulita (zoo)",
-      "sk": "krunýř, ulita (zoo)",
-      "czph": "kradóng"
+      "cz": "khó khváj",
+      "sk": "khó khváj",
+      "th": "ค ควาย",
+      "czph": "bůvol",
+      "skph": "bůvol"
     },
     {
-      "th": "ปลาไหล",
-      "cz": "úhoř",
-      "sk": "úhor",
-      "czph": "plálai"
+      "cz": "khó khon",
+      "sk": "khó khon",
+      "th": "ฅ ฅน",
+      "czph": "osoba (neužívá se)",
+      "skph": "osoba (neužívá se)"
     },
     {
-      "th": "งู",
-      "cz": "had",
-      "sk": "had",
-      "czph": "ngú"
+      "cz": "khó rakhang",
+      "sk": "khó rakhang",
+      "th": "ฆ ระฆัง",
+      "czph": "zvon",
+      "skph": "zvon"
     },
     {
-      "th": "งูเห่า",
-      "cz": "kobra",
-      "sk": "kobra",
-      "czph": "ngú háu"
+      "cz": "ngó ngú",
+      "sk": "ngó ngú",
+      "th": "ง งู",
+      "czph": "had",
+      "skph": "had"
     },
     {
-      "th": "กิ้งก่า",
-      "cz": "chameleon",
-      "sk": "chameleon",
-      "czph": "kyng ká"
+      "cz": "džó džán",
+      "sk": "džó džán",
+      "th": "จ จาน",
+      "czph": "talíř",
+      "skph": "talíř"
     },
     {
-      "th": "ตะกวด",
-      "cz": "iguana",
-      "sk": "iguana",
-      "czph": "takuat"
+      "cz": "čó čing",
+      "sk": "čó čing",
+      "th": "ฉ ฉิ่ง",
+      "czph": "činel, zvonky",
+      "skph": "činel, zvonky"
     },
     {
-      "th": "จิ้งจก",
-      "cz": "ještěrka",
-      "sk": "jašterica",
-      "czph": "džingdžok"
+      "cz": "čó čáng",
+      "sk": "čó čáng",
+      "th": "ช ช้าง",
+      "czph": "slon",
+      "skph": "slon"
     },
     {
-      "th": "กบ",
-      "cz": "žába",
-      "sk": "žaba",
-      "czph": "kop"
+      "cz": "só só",
+      "sk": "só só",
+      "th": "ซ โซ่",
+      "czph": "řetěz",
+      "skph": "řetěz"
     },
     {
-      "th": "ลูกอ๊อด",
-      "cz": "pulec",
-      "sk": "pulec",
-      "czph": "lúk ót"
+      "cz": "čó kačé",
+      "sk": "čó kačé",
+      "th": "ฌ กะเฌอ",
+      "czph": "strom, rostlina",
+      "skph": "strom, rostlina"
     },
     {
-      "th": "สัตว์เลี้ยงลกู ด้วยนม",
-      "cz": "savci",
-      "sk": "savce",
-      "czph": "sat líjang lúk duaj nom"
+      "cz": "jó jing",
+      "sk": "jó jing",
+      "th": "ญ หญิง",
+      "czph": "žena",
+      "skph": "žena"
     },
     {
-      "th": "ช้าง",
-      "cz": "slon",
-      "sk": "slon",
-      "czph": "čáng"
+      "cz": "dó čadá",
+      "sk": "dó čadá",
+      "th": "ฎ ชฎา",
+      "czph": "koruna tanečnic",
+      "skph": "koruna tanečnic"
     },
     {
-      "th": "งวง",
-      "cz": "chobot",
-      "sk": "chobot",
-      "czph": "nguang"
+      "cz": "tó patak",
+      "sk": "tó patak",
+      "th": "ฏ ปฏัก (ประตัก)",
+      "czph": "kopí, bodec",
+      "skph": "kopí, bodec"
     },
     {
-      "th": "งา",
-      "cz": "kel (sloní)",
-      "sk": "kel (sloní)",
-      "czph": "ngá"
+      "cz": "tó thán",
+      "sk": "tó thán",
+      "th": "ฐ ฐาน",
+      "czph": "podstavec, základ",
+      "skph": "podstavec, základ"
     },
     {
-      "th": "ยีราฟ",
-      "cz": "žirafa",
-      "sk": "žirafa",
-      "czph": "jíráf"
+      "cz": "thó monthó",
+      "sk": "thó monthó",
+      "th": "ฑ มณโฑ",
+      "czph": "monthó (bájná postava)",
+      "skph": "monthó (bájná postava)"
     },
     {
-      "th": "ม้าลาย",
-      "cz": "zebra",
-      "sk": "zebra",
-      "czph": "má láj"
+      "cz": "thó phú thau",
+      "sk": "thó phú thau",
+      "th": "ฒ ผู้เฒ่า",
+      "czph": "starý muž, vážená osoba",
+      "skph": "starý muž, vážená osoba"
     }
   ],
   "sentences": [
     {
-      "th": "สุนัขของฉันน่ารักครับ",
-      "cz": "Můj pes je roztomilý.",
-      "sk": "Môj pes je roztomilý.",
-      "czph": "sunak khóng čan ná rak khrap"
+      "th": "ก ไก่ เป็นพยัญชนะตัวแรก",
+      "cz": "Kor Kai je první souhláska.",
+      "sk": "Kor Kai je prvá spoluhláska.",
+      "czph": "ka kaj pen phajan čona túa rék"
     },
     {
-      "th": "แมวชอบนอนทั้งวันค่ะ",
-      "cz": "Kočky rády spí celý den.",
-      "sk": "Mačky rady spia celý deň.",
-      "czph": "maéu čóp nón thang van kha"
+      "th": "ข ไข่ เขียนอย่างไรคะ",
+      "cz": "Jak se píše khor khai?",
+      "sk": "Ako sa píše khor khai?",
+      "czph": "kha khaj khýjan jáng raj kha"
     },
     {
-      "th": "นกตัวนั้นสีแดงครับ",
-      "cz": "Ten pták je červený.",
-      "sk": "Ten vták je červený.",
-      "czph": "nok túa nan sí déng khrap"
+      "th": "ภาษาไทยมีสี่สิบสี่พยัญชนะครับ",
+      "cz": "Thajština má 44 souhlásek.",
+      "sk": "Thajčina má 44 spoluhlások.",
+      "czph": "phá sá thaj mí sí sip sí phajan čona khrap"
+    },
+    {
+      "th": "อักษรนี้อ่านว่าอะไร",
+      "cz": "Jak se čte toto písmeno?",
+      "sk": "Ako sa číta toto písmeno?",
+      "czph": "ak son ný án vá a raj"
+    },
+    {
+      "th": "ฉันกำลังเรียนเขียนพยัญชนะไทยค่ะ",
+      "cz": "Učím se psát thajské souhlásky.",
+      "sk": "Učím sa písať thajské spoluhlásky.",
+      "czph": "čan kam lang rýjan khýjan phajan čona thaj kha"
     }
   ]
 }

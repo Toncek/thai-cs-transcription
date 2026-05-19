@@ -1,149 +1,181 @@
 {
   "chapter_id": 40,
-  "title_cz": "Veřejná místa",
-  "title_sk": "Verejné miesta",
-  "title_th": "สถานที่สาธารณะ",
+  "title_cz": "Šaty",
+  "title_sk": "Šaty",
+  "title_th": "Šaty",
   "level": "pokročilý",
   "words": [
     {
-      "th": "วรรณยุกต์",
-      "cz": "tónové značky",
-      "sk": "tónové značky",
-      "czph": "van najuk"
+      "cz": "šaty",
+      "sk": "šaty",
+      "th": "ชุด",
+      "czph": "čut",
+      "skph": "čut"
     },
     {
-      "th": "อ่",
-      "cz": "nízký tón",
-      "sk": "nízky tón",
-      "czph": "máj ék"
+      "cz": "šaty dámské (jednodílné)",
+      "sk": "dámske šaty (jednodielové)",
+      "th": "ชุดแซก",
+      "czph": "čut saék",
+      "skph": "čut saék"
     },
     {
-      "th": "อ้",
-      "cz": "klesavý tón",
-      "sk": "klesavý tón",
-      "czph": "máj thó"
+      "cz": "šaty dámské (večerní, dlouhé)",
+      "sk": "šaty dámské (večerní, dlouhé)",
+      "th": "ชุดราตรี",
+      "czph": "čut rátrý",
+      "skph": "čut rátrý"
     },
     {
-      "th": "อ๊",
-      "cz": "vysoký tón",
-      "sk": "vysoký tón",
-      "czph": "máj trý"
+      "cz": "šaty (těhotenské)",
+      "sk": "šaty (tehotenské)",
+      "th": "ชุดคลุมท้อง",
+      "czph": "čut khlum thóng",
+      "skph": "čut khlum thóng"
     },
     {
-      "th": "อ๋",
-      "cz": "stoupavý tón",
-      "sk": "stúpavý tón",
-      "czph": "máj džat tavá"
+      "cz": "blůza (dámská)",
+      "sk": "blúzka (dámska)",
+      "th": "เสื้อผู้หณิง",
+      "czph": "súa phújing",
+      "skph": "súa phújing"
     },
     {
-      "th": "อักษร",
-      "cz": "souhlásky",
-      "sk": "súhlásky",
-      "czph": "ak son"
+      "cz": "sukně",
+      "sk": "sukňa",
+      "th": "กระโปรง",
+      "czph": "krapróng",
+      "skph": "krapróng"
     },
     {
-      "th": "ก ไก่",
-      "cz": "kó kaj",
-      "sk": "kó kaj",
-      "czph": "kuře"
+      "cz": "košile",
+      "sk": "košeľa",
+      "th": "เสื้อเชิ้ต",
+      "czph": "súa (čoét)",
+      "skph": "súa (čoét)"
     },
     {
-      "th": "ข ไข่",
-      "cz": "khó khaj",
-      "sk": "khó khaj",
-      "czph": "vejce"
+      "cz": "košile s krátkým rukávem",
+      "sk": "košeľa s krátkym rukávom",
+      "th": "เสื้อเชิ้ตแขนสั้น",
+      "czph": "súa čoét khaén san",
+      "skph": "súa čoét khaén san"
     },
     {
-      "th": "ฃ ฃวด",
-      "cz": "khó khúat",
-      "sk": "khó khúat",
-      "czph": "lahev (neužívá se)"
+      "cz": "kravata",
+      "sk": "kravata",
+      "th": "เนคไท",
+      "czph": "nék thaj",
+      "skph": "nék thaj"
     },
     {
-      "th": "ค ควาย",
-      "cz": "khó khváj",
-      "sk": "khó khváj",
-      "czph": "bůvol"
+      "cz": "pásek, řemen (u kalhot)",
+      "sk": "pásek, remienok (pri nohaviciach)",
+      "th": "เข็มขัด",
+      "czph": "khem khat",
+      "skph": "khem khat"
     },
     {
-      "th": "ฅ ฅน",
-      "cz": "khó khon",
-      "sk": "khó khon",
-      "czph": "osoba (neužívá se)"
+      "cz": "kalhoty",
+      "sk": "nohavice",
+      "th": "กางเกง",
+      "czph": "káng kéng",
+      "skph": "káng kéng"
     },
     {
-      "th": "ฆ ระฆัง",
-      "cz": "khó rakhang",
-      "sk": "khó rakhang",
-      "czph": "zvon"
+      "cz": "kalhoty (krátké)",
+      "sk": "krátke nohavice",
+      "th": "กางเกงขาสั้น",
+      "czph": "káng kéng khá san",
+      "skph": "káng kéng khá san"
     },
     {
-      "th": "ง งู",
-      "cz": "ngó ngú",
-      "sk": "ngó ngú",
-      "czph": "had"
+      "cz": "boty",
+      "sk": "topánky",
+      "th": "รองเท้า",
+      "czph": "róng thau",
+      "skph": "róng thau"
     },
     {
-      "th": "จ จาน",
-      "cz": "džó džán",
-      "sk": "džó džán",
-      "czph": "talíř"
+      "cz": "sandály",
+      "sk": "sandále",
+      "th": "รองเท้าแตะ",
+      "czph": "róng thau tae",
+      "skph": "róng thau tae"
     },
     {
-      "th": "ฉ ฉิ่ง",
-      "cz": "čó čing",
-      "sk": "čó čing",
-      "czph": "činel, zvonky"
+      "cz": "oblek",
+      "sk": "oblek",
+      "th": "การแต่งกาย",
+      "czph": "kán taéng káj",
+      "skph": "kán taéng káj"
     },
     {
-      "th": "ช ช้าง",
-      "cz": "čó čáng",
-      "sk": "čó čáng",
-      "czph": "slon"
+      "cz": "v obleku (společenském)",
+      "sk": "v obleku (spoločenskom)",
+      "th": "แต่งกายชุดสากถ",
+      "czph": "taéng káj čut sákon",
+      "skph": "taéng káj čut sákon"
     },
     {
-      "th": "ซ โซ่",
-      "cz": "só só",
-      "sk": "só só",
-      "czph": "řetěz"
+      "cz": "čepice",
+      "sk": "čapka",
+      "th": "หมวก",
+      "czph": "múak",
+      "skph": "múak"
     },
     {
-      "th": "ฌ กะเฌอ",
-      "cz": "čó kačé",
-      "sk": "čó kačé",
-      "czph": "strom, rostlina"
+      "cz": "čepice (s kšiltem)",
+      "sk": "čapka (so šiltom)",
+      "th": "หมวกแก๊ป",
+      "czph": "múak kaép",
+      "skph": "múak kaép"
     },
     {
-      "th": "ญ หญิง",
-      "cz": "jó jing",
-      "sk": "jó jing",
-      "czph": "žena"
+      "cz": "klobouk",
+      "sk": "klobúk",
+      "th": "หมวกปฺก",
+      "czph": "múak pík",
+      "skph": "múak pík"
     },
     {
-      "th": "ฎ ชฎา",
-      "cz": "dó čadá",
-      "sk": "dó čadá",
-      "czph": "koruna tanečnic"
+      "cz": "klobouk (bambusový)",
+      "sk": "klobúk (bambusový)",
+      "th": "งอบ",
+      "czph": "ngóp",
+      "skph": "ngóp"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันชอบเดินเล่นในสวนสาธารณะค่ะ",
-      "cz": "Ráda se procházím v parku.",
-      "sk": "Rada sa prechádzam v parku.",
-      "czph": "čan čóp dön lén naj suan sá thán na kha"
+      "th": "เสื้อตัวนี้สวยมากค่ะ",
+      "cz": "Tato košile je velmi krásná.",
+      "sk": "Táto košeľa je veľmi krásna.",
+      "czph": "súa túa ný suaj mák kha"
     },
     {
-      "th": "ห้ามสูบบุหรี่ที่นี่ครับ",
-      "cz": "Tady je zákaz kouření.",
-      "sk": "Tu je zákaz fajčenia.",
-      "czph": "hám súp bu rí thí ný khrap"
+      "th": "คุณใส่กางเกงไซส์อะไรครับ",
+      "cz": "Jakou velikost kalhot nosíš?",
+      "sk": "Akú veľkosť nohavíc nosíš?",
+      "czph": "khun saj káng kéng saj a raj khrap"
     },
     {
-      "th": "ห้องน้ำสาธารณะอยู่ไหนครับ",
-      "cz": "Kde jsou veřejné záchody?",
-      "sk": "Kde sú verejné záchody?",
-      "czph": "hóng nam sá thán na jú naj khrap"
+      "th": "กระโปรงยาวสีดำตัวนั้นราคาเท่าไหร่",
+      "cz": "Kolik stojí ta dlouhá černá sukně?",
+      "sk": "Koľko stojí tá dlhá čierna sukňa?",
+      "czph": "krapróng jáu sí dam túa nan rá khá thao raj"
+    },
+    {
+      "th": "ฉันอยากซื้อชุดเดรสใหม่ค่ะ",
+      "cz": "Chci si koupit nové šaty.",
+      "sk": "Chcem si kúpiť nové šaty.",
+      "czph": "čan ják sú čut dé rot maj kha"
+    },
+    {
+      "th": "เขาชอบใส่เสื้อยืดในวันหยุดครับ",
+      "cz": "O víkendech rád nosí trička.",
+      "sk": "Cez víkendy rád nosí tričká.",
+      "czph": "khau čóp saj súa jút naj van jut khrap"
     }
   ]
 }

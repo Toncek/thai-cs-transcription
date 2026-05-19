@@ -1,149 +1,181 @@
 {
   "chapter_id": 48,
-  "title_cz": "Doprava II",
-  "title_sk": "Doprava II",
-  "title_th": "การขนส่ง II",
+  "title_cz": "Město",
+  "title_sk": "Město",
+  "title_th": "Město",
   "level": "pokročilý",
   "words": [
     {
-      "th": "น้า",
-      "cz": "teta, strýc (ml.bratr nebo sestra matky)",
-      "sk": "teta, strýc (ml.bratr nebo sestra matky)",
-      "czph": "ná"
+      "cz": "město",
+      "sk": "mesto",
+      "th": "เมือง",
+      "czph": "múang",
+      "skph": "múang"
     },
     {
-      "th": "อา",
-      "cz": "teta, strýc (ml.bratr nebo sestra otce)",
-      "sk": "teta, strýc (ml.bratr nebo sestra otce)",
-      "czph": "á"
+      "cz": "křižovatka (4 cest)",
+      "sk": "krížovatka (4 cesty)",
+      "th": "สี่แยก",
+      "czph": "sí jék",
+      "skph": "sí jék"
     },
     {
-      "th": "พ่อ",
-      "cz": "otec",
-      "sk": "otec",
-      "czph": "phó"
+      "cz": "křižovatka (obecně)",
+      "sk": "křižovatka (obecně)",
+      "th": "ทางแยก",
+      "czph": "tháng jék",
+      "skph": "tháng jék"
     },
     {
-      "th": "แม่",
-      "cz": "matka",
-      "sk": "matka",
-      "czph": "mé"
+      "cz": "semafor",
+      "sk": "semafor",
+      "th": "สัญญาณไฟจราจร",
+      "czph": "sanján faj džarádžon",
+      "skph": "sanján faj džarádžon"
     },
     {
-      "th": "ลูกชาย",
-      "cz": "syn",
-      "sk": "syn",
-      "czph": "lúk čáj"
+      "cz": "silnice, ulice",
+      "sk": "cesta, ulica",
+      "th": "ถนน",
+      "czph": "thanon",
+      "skph": "thanon"
     },
     {
-      "th": "ลูกสาว",
-      "cz": "dcera",
-      "sk": "dcéra",
-      "czph": "lúk sáu"
+      "cz": "chodník",
+      "sk": "chodník",
+      "th": "ทางเดินเท้า",
+      "czph": "tháng dén tháu",
+      "skph": "tháng dén tháu"
     },
     {
-      "th": "พี่ชาย",
-      "cz": "bratr (starší)",
-      "sk": "brat (starší)",
-      "czph": "phý čáj"
+      "cz": "přechod (zebra)",
+      "sk": "prechod (zebra)",
+      "th": "ทางข้าม",
+      "czph": "tháng khám",
+      "skph": "tháng khám"
     },
     {
-      "th": "พี่สาว",
-      "cz": "sestra (starší)",
-      "sk": "sestra (starší)",
-      "czph": "phý sáu"
+      "cz": "světlo pouliční",
+      "sk": "ulicové svetlo",
+      "th": "ไฟถนน",
+      "czph": "faj thanon",
+      "skph": "faj thanon"
     },
     {
-      "th": "น้องชาย",
-      "cz": "bratr (mladší)",
-      "sk": "brat (mladší)",
-      "czph": "nóng čáj"
+      "cz": "sloup elektrický",
+      "sk": "sloup elektrický",
+      "th": "เสาไฟฟา",
+      "czph": "sau faj fá",
+      "skph": "sau faj fá"
     },
     {
-      "th": "น้องสาว",
-      "cz": "sestra (mladší)",
-      "sk": "sestra (mladší)",
-      "czph": "nóng sáu"
+      "cz": "telefonní budka",
+      "sk": "telefonná búdka",
+      "th": "ตู้โทรศัพท์สาธารณะ",
+      "czph": "tú thórasap sáthárana",
+      "skph": "tú thórasap sáthárana"
     },
     {
-      "th": "ลูกพี่ ลูกน้อง",
-      "cz": "sestřenice, bratranec",
-      "sk": "sesternica, bratranec",
-      "czph": "lúk phý, lúk nóng"
+      "cz": "nadchod",
+      "sk": "nadchod",
+      "th": "สะพานลอย (คนข้ม)",
+      "czph": "saphán lój (khon khám)",
+      "skph": "saphán lój (khon khám)"
     },
     {
-      "th": "หลาน",
-      "cz": "vnouče",
-      "sk": "vnuk",
-      "czph": "lán"
+      "cz": "pochod",
+      "sk": "pochod",
+      "th": "สะพานข้ามทางแยก",
+      "czph": "saphán khám tháng jék",
+      "skph": "saphán khám tháng jék"
     },
     {
-      "th": "หลานชาย",
-      "cz": "synovec",
-      "sk": "synovec",
-      "czph": "lán čáj"
+      "cz": "obchodní dům",
+      "sk": "obchodný dom",
+      "th": "ห้างสรรพสินค้า",
+      "czph": "hángsapphasin khá",
+      "skph": "hángsapphasin khá"
     },
     {
-      "th": "หลานสาว",
-      "cz": "neteř",
-      "sk": "neteř",
-      "czph": "lán sáu"
+      "cz": "obchod",
+      "sk": "obchod",
+      "th": "ร้านขายของ",
+      "czph": "rán kháj khóng",
+      "skph": "rán kháj khóng"
     },
     {
-      "th": "สาม ี",
-      "cz": "manžel",
-      "sk": "manžel",
-      "czph": "sámí"
+      "cz": "výkladní skříň",
+      "sk": "výkladní skříň",
+      "th": "ตู้โชว์",
+      "czph": "tú čó",
+      "skph": "tú čó"
     },
     {
-      "th": "ภรรยา",
-      "cz": "manželka",
-      "sk": "manželka",
-      "czph": "phanrajá"
+      "cz": "hotel",
+      "sk": "hotel",
+      "th": "โรงแรม",
+      "czph": "róng rém",
+      "skph": "róng rém"
     },
     {
-      "th": "เมีย",
-      "cz": "manželka",
-      "sk": "manželka",
-      "czph": "míja"
+      "cz": "nemocnice",
+      "sk": "nemocnica",
+      "th": "โรงพยาบาล",
+      "czph": "róng pha já bán",
+      "skph": "róng phajábán"
     },
     {
-      "th": "พ่อแม่",
-      "cz": "rodiče",
-      "sk": "rodičia",
-      "czph": "phó mé"
+      "cz": "poštovní schránka",
+      "sk": "poštová schránka",
+      "th": "ตู้จดหมาย",
+      "czph": "tú džotmáj",
+      "skph": "tú džotmáj"
     },
     {
-      "th": "ลูก",
-      "cz": "dítě",
-      "sk": "dieťa",
-      "czph": "lúk"
+      "cz": "úřad (budova)",
+      "sk": "úrad (budova)",
+      "th": "อาคารสํานักงาน",
+      "czph": "ákhán samnak ngán",
+      "skph": "ákhán samnak ngán"
     },
     {
-      "th": "ลูกชายคนโต",
-      "cz": "syn (nejstarší)",
-      "sk": "syn (najstarší)",
-      "czph": "lúk čáj khontó"
+      "cz": "parkoviště",
+      "sk": "parkovisko",
+      "th": "ที่จอดรถ",
+      "czph": "thý džót rot",
+      "skph": "thý džót rot"
     }
   ],
   "sentences": [
     {
-      "th": "รถเมล์สายนี้ไปสนามบินไหมครับ",
-      "cz": "Jede tento autobus na letiště?",
-      "sk": "Ide tento autobus na letisko?",
-      "czph": "rot mé sáj ný paj sanám bin maj khrap"
+      "th": "กรุงเทพฯ เป็นเมืองที่ใหญ่มากครับ",
+      "cz": "Bangkok je velmi velké město.",
+      "sk": "Bangkok je veľmi veľké mesto.",
+      "czph": "krung thép phaján nój pen múang thí jaj mák khrap"
     },
     {
-      "th": "ฉันอยากเช่ารถยนต์ค่ะ",
-      "cz": "Chci si pronajmout auto.",
-      "sk": "Chcem si prenajať auto.",
-      "czph": "čan ják čao rot jon kha"
+      "th": "รถติดมากบนถนนเส้นนี้ค่ะ",
+      "cz": "Na této ulici je velká dopravní zácpa.",
+      "sk": "Na tejto ulici je veľká dopravná zápcha.",
+      "czph": "rot tyt mák bon thanon sén ný kha"
     },
     {
-      "th": "รถไฟใต้ดินสะดวกมากครับ",
-      "cz": "Metro je velmi pohodlné.",
-      "sk": "Metro je veľmi pohodlné.",
-      "czph": "rot faj táj dyn sa duak mák khrap"
+      "th": "ป้ายรถเมล์อยู่ตรงไหนครับ",
+      "cz": "Kde je autobusová zastávka?",
+      "sk": "Kde je autobusová zastávka?",
+      "czph": "páj rot mé jú trong naj khrap"
+    },
+    {
+      "th": "ตึกสูงในเมืองสวยดีตอนกลางคืน",
+      "cz": "Vysoké budovy ve městě jsou v noci krásné.",
+      "sk": "Vysoké budovy v meste sú v noci krásne.",
+      "czph": "tuk súng naj múang suaj dý tón kláng khún"
+    },
+    {
+      "th": "ฉันชอบเดินในสวนสาธารณะค่ะ",
+      "cz": "Ráda se procházím v parku.",
+      "sk": "Rada sa prechádzam v parku.",
+      "czph": "čan čóp dön naj suan sá thán na kha"
     }
   ]
 }

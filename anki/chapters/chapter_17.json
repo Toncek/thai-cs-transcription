@@ -1,149 +1,181 @@
 {
   "chapter_id": 17,
-  "title_cz": "Práce a povolání",
-  "title_sk": "Práca a povolania",
-  "title_th": "งานและอาชีพ",
+  "title_cz": "Spojky, předložky",
+  "title_sk": "Spojky, předložky",
+  "title_th": "Spojky, předložky",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "ตัวเลข",
-      "cz": "číslice",
-      "sk": "číslice",
-      "czph": "túa lék"
+      "cz": "spojky,předložky",
+      "sk": "spojky,predložky",
+      "th": "สันธาน, บุพบท",
+      "czph": "san thán, bup bot",
+      "skph": "san thán, bup bot"
     },
     {
-      "th": "ศูนย์",
-      "cz": "nula",
-      "sk": "nula",
-      "czph": "sún"
+      "cz": "a",
+      "sk": "a",
+      "th": "และ",
+      "czph": "le",
+      "skph": "le"
     },
     {
-      "th": "หนึ่ง",
-      "cz": "jedna",
-      "sk": "jedna",
-      "czph": "nung"
+      "cz": "s",
+      "sk": "s",
+      "th": "กับ",
+      "czph": "kap",
+      "skph": "kap"
     },
     {
-      "th": "สอง",
-      "cz": "dvě",
-      "sk": "dve",
-      "czph": "sóng"
+      "cz": "ale",
+      "sk": "ale",
+      "th": "แต่",
+      "czph": "té",
+      "skph": "té"
     },
     {
-      "th": "สาม",
-      "cz": "tři",
-      "sk": "tri",
-      "czph": "sám"
+      "cz": "nebo",
+      "sk": "alebo",
+      "th": "หรือ",
+      "czph": "rú",
+      "skph": "rú"
     },
     {
-      "th": "สี่",
-      "cz": "čtyři",
-      "sk": "štyri",
-      "czph": "sí"
+      "cz": "že",
+      "sk": "že",
+      "th": "ว่า",
+      "czph": "vá",
+      "skph": "vá"
     },
     {
-      "th": "ห้า",
-      "cz": "pět",
-      "sk": "päť",
-      "czph": "há"
+      "cz": "bez",
+      "sk": "bez",
+      "th": "โดยไม่",
+      "czph": "dój maj",
+      "skph": "dój maj"
     },
     {
-      "th": "หก",
-      "cz": "šest",
-      "sk": "šesť",
-      "czph": "hok"
+      "cz": "kromě",
+      "sk": "okrem",
+      "th": "เว้น",
+      "czph": "vén",
+      "skph": "vén"
     },
     {
-      "th": "เจ็ด",
-      "cz": "sedm",
-      "sk": "sedm",
-      "czph": "džet"
+      "cz": "kromě",
+      "sk": "okrem",
+      "th": "เว้นแต่",
+      "czph": "vén té",
+      "skph": "vén té"
     },
     {
-      "th": "แปด",
-      "cz": "osm",
-      "sk": "osem",
-      "czph": "paét"
+      "cz": "kromě",
+      "sk": "okrem",
+      "th": "ยกเว้น",
+      "czph": "jok vén",
+      "skph": "jok vén"
     },
     {
-      "th": "เก้า",
-      "cz": "devět",
-      "sk": "deväť",
-      "czph": "kau"
+      "cz": "z (odkud)",
+      "sk": "z (odkiaľ)",
+      "th": "จาก",
+      "czph": "džák",
+      "skph": "džák"
     },
     {
-      "th": "สิบ",
-      "cz": "deset",
-      "sk": "desiat",
-      "czph": "sip"
+      "cz": "v (uvnitř)",
+      "sk": "v (vnútri)",
+      "th": "ใน",
+      "czph": "naj",
+      "skph": "naj"
     },
     {
-      "th": "สิบเอ็ด",
-      "cz": "jedenáct",
-      "sk": "jedenásť",
-      "czph": "sip et"
+      "cz": "v",
+      "sk": "v",
+      "th": "ภายใน",
+      "czph": "pháj naj",
+      "skph": "pháj naj"
     },
     {
-      "th": "สิบสอง",
-      "cz": "dvanáct",
-      "sk": "dvanásť",
-      "czph": "sip sóng"
+      "cz": "na",
+      "sk": "na",
+      "th": "บน",
+      "czph": "bon",
+      "skph": "bon"
     },
     {
-      "th": "สิบสาม",
-      "cz": "třináct",
-      "sk": "třináct",
-      "czph": "sip sám"
+      "cz": "pod",
+      "sk": "pod",
+      "th": "ใต้",
+      "czph": "táj",
+      "skph": "taj"
     },
     {
-      "th": "ยี่สิบ",
-      "cz": "dvacet",
-      "sk": "dvadsať",
-      "czph": "jí sip"
+      "cz": "do (místně)",
+      "sk": "do (miestne)",
+      "th": "ที",
+      "czph": "thý",
+      "skph": "thý"
     },
     {
-      "th": "ยี่สิบเอ็ด",
-      "cz": "dvacet jedna",
-      "sk": "dvadsať jedna",
-      "czph": "jí sip et"
+      "cz": "k (směrem k …)",
+      "sk": "k (smerom k …)",
+      "th": "ทิศ",
+      "czph": "thyt",
+      "skph": "thyt"
     },
     {
-      "th": "ยี่สิบสอง",
-      "cz": "dvacet dva",
-      "sk": "dvadsať dva",
-      "czph": "jí sip sóng"
+      "cz": "podél, po",
+      "sk": "popri, po",
+      "th": "ตาม",
+      "czph": "thám",
+      "skph": "thám"
     },
     {
-      "th": "สามสิบ",
-      "cz": "třicet",
-      "sk": "tridsať",
-      "czph": "sám sip"
+      "cz": "čím, s čím, přes, skrz",
+      "sk": "čím, s čím, cez, skrz",
+      "th": "ทาง",
+      "czph": "tháng",
+      "skph": "tháng"
     },
     {
-      "th": "ร้อย",
-      "cz": "sto",
-      "sk": "sto",
-      "czph": "rój"
+      "cz": "čím (pomocí čeho)",
+      "sk": "čím (pomocou čoho)",
+      "th": "ด้วย",
+      "czph": "dúaj",
+      "skph": "dúaj"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันเป็นครูค่ะ",
-      "cz": "Jsem učitelka.",
-      "sk": "Som učiteľka.",
-      "czph": "čan pen khrú kha"
+      "th": "คำนี้แปลว่าอะไรครับ",
+      "cz": "Co znamená toto slovo?",
+      "sk": "Čo znamená toto slovo?",
+      "czph": "kham ný pén vá a raj khrap"
     },
     {
-      "th": "เขาทำงานที่โรงพยาบาลครับ",
-      "cz": "Pracuje v nemocnici.",
-      "sk": "Pracuje v nemocnici.",
-      "czph": "khau tham gán thí róng phajá bán khrap"
+      "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
+      "cz": "Učím se thajsky.",
+      "sk": "Učím sa po thajsky.",
+      "czph": "čan kam lang rýjan phá sá thaj kha"
     },
     {
-      "th": "งานของฉันน่าสนใจมากครับ",
-      "cz": "Moje práce je velmi zajímavá.",
-      "sk": "Moja práca je veľmi zaujímavá.",
-      "czph": "gán khóng čan ná son džaj mák khrap"
+      "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
+      "cz": "Thajská výslovnost je trochu těžká.",
+      "sk": "Thajská výslovnosť je trochu ťažká.",
+      "czph": "phá sá thaj aok siang ják nyt nój"
+    },
+    {
+      "th": "ฉันเข้าใจแล้วครับ",
+      "cz": "Už rozumím.",
+      "sk": "Už rozumiem.",
+      "czph": "čan khao džaj léu khrap"
+    },
+    {
+      "th": "ขอบคุณที่สอนฉันค่ะ",
+      "cz": "Děkuji, že mě učíte.",
+      "sk": "Ďakujem, že ma učíte.",
+      "czph": "khóp khun thí són čan kha"
     }
   ]
 }

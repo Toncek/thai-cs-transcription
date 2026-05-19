@@ -1,149 +1,181 @@
 {
   "chapter_id": 32,
-  "title_cz": "Kancelář a dokumenty",
-  "title_sk": "Kancelária a dokumenty",
-  "title_th": "สำนักงานและเอกสาร",
+  "title_cz": "Ložnice",
+  "title_sk": "Ložnice",
+  "title_th": "Ložnice",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "ที่ทํางาน",
-      "cz": "kancelář, úřad",
-      "sk": "kancelária, úrad",
-      "czph": "thý tham nán"
+      "cz": "ložnice",
+      "sk": "spálňa",
+      "th": "ห้องนอน",
+      "czph": "hóng nón",
+      "skph": "hóng nón"
     },
     {
-      "th": "ถังผง",
-      "cz": "odpadkový koš",
-      "sk": "odpadkový kôš",
-      "czph": "thangphong"
+      "cz": "postel, lůžko",
+      "sk": "posteľ, lôžko",
+      "th": "เตียง",
+      "czph": "týjang",
+      "skph": "týjang"
     },
     {
-      "th": "โทรศัพ์",
-      "cz": "telefon",
-      "sk": "telefón",
-      "czph": "thórasap"
+      "cz": "čelo postele",
+      "sk": "čelo postele",
+      "th": "หัวเตียง",
+      "czph": "húa týjang",
+      "skph": "húa týjang"
     },
     {
-      "th": "ที่ใส่ดินสอ",
-      "cz": "stojan na tužky",
-      "sk": "stojan na ceruzky",
-      "czph": "thý saj dynsó"
+      "cz": "polštář",
+      "sk": "vankúš",
+      "th": "หมอน",
+      "czph": "món",
+      "skph": "món"
     },
     {
-      "th": "ลิ้นชัก",
-      "cz": "zásuvka (u stolu)",
-      "sk": "zásuvka (pri stole)",
-      "czph": "linčak"
+      "cz": "povlak na polštář",
+      "sk": "povlak na vankúš",
+      "th": "ปลอกหมอน",
+      "czph": "plók món",
+      "skph": "plók món"
     },
     {
-      "th": "ตู้ใส่เอกสาร",
-      "cz": "skříň na spisy",
-      "sk": "skriňa na spisy",
-      "czph": "tú saj ekasán"
+      "cz": "prostěradlo",
+      "sk": "plachtá",
+      "th": "ผ้าปูที่นอน",
+      "czph": "phá phú thýnón",
+      "skph": "phá phú thýnón"
     },
     {
-      "th": "แฟม",
-      "cz": "složka",
-      "sk": "složka",
-      "czph": "fém"
+      "cz": "matrace",
+      "sk": "matrac",
+      "th": "ที่นอน",
+      "czph": "thý nón",
+      "skph": "thý nón"
     },
     {
-      "th": "แฟมกล่อง",
-      "cz": "pořadač, šanon",
-      "sk": "poradca, šanon",
-      "czph": "fém klóng"
+      "cz": "přikrývka",
+      "sk": "prikrývka",
+      "th": "ผ้าห่ม",
+      "czph": "phá hom",
+      "skph": "phá hom"
     },
     {
-      "th": "เทเล็กซ์",
-      "cz": "telex",
-      "sk": "telex",
-      "czph": "thélek"
+      "cz": "přehoz na postel",
+      "sk": "přehoz na postel",
+      "th": "ผ้าคลุมเตียง",
+      "czph": "phá khlum týjang",
+      "skph": "phá khlum týjang"
     },
     {
-      "th": "เครื่องพิมพ์ดีด",
-      "cz": "psací stroj",
-      "sk": "písací stroj",
-      "czph": "khrúang phym dýt"
+      "cz": "noční stolek",
+      "sk": "nočný stolík",
+      "th": "โต๊ะหัวเตียง",
+      "czph": "to hua týjang",
+      "skph": "to hua týjang"
     },
     {
-      "th": "พนักงานพิมพ์ดีด",
-      "cz": "písař (-ka)",
-      "sk": "pisár (-ka)",
-      "czph": "phanak ngán phym dýt"
+      "cz": "budík",
+      "sk": "budík",
+      "th": "นาฬิกาปลุก",
+      "czph": "náliká pluk",
+      "skph": "náliká pluk"
     },
     {
-      "th": "เอกสาร",
-      "cz": "doklad, spis, listina",
-      "sk": "dokument, spis, listina",
-      "czph": "ekasán"
+      "cz": "lampa (stolní)",
+      "sk": "lampa (stolová)",
+      "th": "โคมไฟตั้งโต๊ะ",
+      "czph": "khóm faj tang to",
+      "skph": "khóm faj tang to"
     },
     {
-      "th": "กระดาษโน้ต",
-      "cz": "poznámkový blok",
-      "sk": "poznámkový blok",
-      "czph": "kradát nót"
+      "cz": "skříň na šaty, šatník",
+      "sk": "skriňa na šaty, šatník",
+      "th": "ตู้เสึ้อผ้า",
+      "czph": "tú súa phá",
+      "skph": "tú súa phá"
     },
     {
-      "th": "แฟกซ์ / โทรสาร",
-      "cz": "fax",
-      "sk": "fax",
-      "czph": "féks / thórasán"
+      "cz": "klimatizace",
+      "sk": "klimatizácia",
+      "th": "แอร้",
+      "czph": "é",
+      "skph": "é"
     },
     {
-      "th": "เครื่องถ่ายเอกสาน",
-      "cz": "kopírka",
-      "sk": "kopírka",
-      "czph": "khrúang tháj ekasán"
+      "cz": "stůl",
+      "sk": "stůl",
+      "th": "โต๊ะ",
+      "czph": "to",
+      "skph": "to"
     },
     {
-      "th": "เลขานุการ",
-      "cz": "sekretářka",
-      "sk": "sekretárka",
-      "czph": "lékhánukán"
+      "cz": "toaletní stolek",
+      "sk": "toaletný stolík",
+      "th": "โต๊ะเครื่องแปง",
+      "czph": "to khrúang péng",
+      "skph": "to khrúang péng"
     },
     {
-      "th": "เทปใส",
-      "cz": "lepící páska",
-      "sk": "lepiaca páska",
-      "czph": "thépsaj"
+      "cz": "stolička",
+      "sk": "stolička",
+      "th": "เก้าอี้โต๊ะเครื่องแปง",
+      "czph": "kau í to khrúang péng",
+      "skph": "kau í to khrúang péng"
     },
     {
-      "th": "หนังยาง",
-      "cz": "gumová páska",
-      "sk": "gumená páska",
-      "czph": "nang jáng"
+      "cz": "zrcadlo",
+      "sk": "zrkadlo",
+      "th": "กระจก",
+      "czph": "kradžok",
+      "skph": "kradžok"
     },
     {
-      "th": "แฟมนามบัตร",
-      "cz": "vizitkář",
-      "sk": "vizitkář",
-      "czph": "fém nám bat"
+      "cz": "krabice s papír. ubr.",
+      "sk": "krabica s papierovou úpravou",
+      "th": "กล่องทิชชู",
+      "czph": "klóng thytčú",
+      "skph": "klóng thyt čú"
     },
     {
-      "th": "คลิป /หนีบกระดาษ/",
-      "cz": "sponka (kancelářská)",
-      "sk": "sponka (kancelárska)",
-      "czph": "khlip (nýp kradát)"
+      "cz": "kartáč na vlasy",
+      "sk": "kefa na vlasy",
+      "th": "แปรง",
+      "czph": "préng",
+      "skph": "préng"
     }
   ],
   "sentences": [
     {
-      "th": "เอกสารอยู่บนโต๊ะครับ",
-      "cz": "Dokumenty jsou na stole.",
-      "sk": "Dokumenty sú na stole.",
-      "czph": "ék sán jú bon to khrap"
+      "th": "เตียงนอนของฉันกว้างมากค่ะ",
+      "cz": "Moje postel je velmi široká.",
+      "sk": "Moja posteľ je veľmi široká.",
+      "czph": "týjang nón khóng čan kváng mák kha"
     },
     {
-      "th": "ฉันต้องถ่ายเอกสารนี้ค่ะ",
-      "cz": "Musím toto okopírovat.",
-      "sk": "Musím toto skopírovať.",
-      "czph": "čan tóng tháj ék sán ný kha"
+      "th": "ฉันอยากได้หมอนใบใหม่ครับ",
+      "cz": "Chtěl bych nový polštář.",
+      "sk": "Chcel by som nový vankúš.",
+      "czph": "čan ják daj món baj maj khrap"
     },
     {
-      "th": "หัวหน้าเรียกประชุมครับ",
-      "cz": "Šéf svolal schůzku.",
-      "sk": "Šéf zvolal schôdzku.",
-      "czph": "húa ná riak pona čum khrap"
+      "th": "ผ้าห่มนี้อุ่นมาก",
+      "cz": "Tato přikrývka je velmi teplá.",
+      "sk": "Táto deka je veľmi teplá.",
+      "czph": "phá hom ný un mák"
+    },
+    {
+      "th": "ปิดโคมไฟก่อนนอนนะคะ",
+      "cz": "Před spaním zhasni lampu.",
+      "sk": "Pred spaním zhasni lampu.",
+      "czph": "pit khóm faj kón nón na kha"
+    },
+    {
+      "th": "นาฬิกาปลุกดังตอนหกโมงเช้า",
+      "cz": "Budík zvoní v šest ráno.",
+      "sk": "Budík zvoní o šiestej ráno.",
+      "czph": "náliká pluk dang tón hok móng čau"
     }
   ]
 }

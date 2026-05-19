@@ -1,149 +1,181 @@
 {
   "chapter_id": 42,
-  "title_cz": "Hudba",
-  "title_sk": "Hudba",
-  "title_th": "ดนตรี",
+  "title_cz": "Ovoce",
+  "title_sk": "Ovoce",
+  "title_th": "Ovoce",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ฏ ปฏัก (ประตัก)",
-      "cz": "tó patak",
-      "sk": "tó patak",
-      "czph": "kopí, bodec"
+      "cz": "ovoce",
+      "sk": "ovocie",
+      "th": "ผลไม้",
+      "czph": "phonlamáj",
+      "skph": "phonlamáj"
     },
     {
-      "th": "ฐ ฐาน",
-      "cz": "tó thán",
-      "sk": "tó thán",
-      "czph": "podstavec, základ"
+      "cz": "jablko",
+      "sk": "jablko",
+      "th": "แอปเปู๊ล",
+      "czph": "éppen",
+      "skph": "éppen"
     },
     {
-      "th": "ฑ มณโฑ",
-      "cz": "thó monthó",
-      "sk": "thó monthó",
-      "czph": "monthó (bájná postava)"
+      "cz": "meloun",
+      "sk": "meloun",
+      "th": "แตงโม",
+      "czph": "téngmó",
+      "skph": "téngmó"
     },
     {
-      "th": "ฒ ผู้เฒ่า",
-      "cz": "thó phú thau",
-      "sk": "thó phú thau",
-      "czph": "starý muž, vážená osoba"
+      "cz": "hruška",
+      "sk": "hruška",
+      "th": "สาลื่",
+      "czph": "sálí",
+      "skph": "sálí"
     },
     {
-      "th": "ณ เณร",
-      "cz": "nó nén",
-      "sk": "nó nén",
-      "czph": "novic"
+      "cz": "pomeranč",
+      "sk": "pomaranč",
+      "th": "ส้ม",
+      "czph": "som",
+      "skph": "som"
     },
     {
-      "th": "ด เด็ก",
-      "cz": "dó dek",
-      "sk": "dó dek",
-      "czph": "dítě"
+      "cz": "broskev",
+      "sk": "broskyňa",
+      "th": "ลูกท้อ",
+      "czph": "lúkthó",
+      "skph": "lúkthó"
     },
     {
-      "th": "ต เต่า",
-      "cz": "tó tau",
-      "sk": "tó tau",
-      "czph": "želva"
+      "cz": "pecka ovoce",
+      "sk": "jadrovina ovocia",
+      "th": "เมล็ด",
+      "czph": "malet",
+      "skph": "malet"
     },
     {
-      "th": "ถ ถุง",
-      "cz": "thó thung",
-      "sk": "thó thung",
-      "czph": "pytel"
+      "cz": "víno (hroznové)",
+      "sk": "víno (hroznové)",
+      "th": "องุ่น",
+      "czph": "angun",
+      "skph": "angun"
     },
     {
-      "th": "ท ทหาร",
-      "cz": "thó thahán",
-      "sk": "thó thahán",
-      "czph": "voják"
+      "cz": "banán",
+      "sk": "banán",
+      "th": "กล้วยหอม",
+      "czph": "kluaj hóm",
+      "skph": "kluaj hóm"
     },
     {
-      "th": "ธ ธง",
-      "cz": "thó thong",
-      "sk": "thó thong",
-      "czph": "vlajka"
+      "cz": "ananas",
+      "sk": "ananas",
+      "th": "สับปะรด",
+      "czph": "sapparot",
+      "skph": "sapparot"
     },
     {
-      "th": "น หนู",
-      "cz": "nó nú",
-      "sk": "nó nú",
-      "czph": "myš"
+      "cz": "švestka",
+      "sk": "slivka",
+      "th": "ลูกบ๊วย",
+      "czph": "lúk buaj",
+      "skph": "lúk buaj"
     },
     {
-      "th": "บ ใบไม้",
-      "cz": "bó baj maj",
-      "sk": "bó baj maj",
-      "czph": "list"
+      "cz": "fík",
+      "sk": "fig",
+      "th": "มะเดื่อ",
+      "czph": "madúa",
+      "skph": "madúa"
     },
     {
-      "th": "ป ปลา",
-      "cz": "pó plá",
-      "sk": "pó plá",
-      "czph": "ryba"
+      "cz": "granátové jablko",
+      "sk": "granátové jablko",
+      "th": "ทับทิม",
+      "czph": "thapthym",
+      "skph": "thapthym"
     },
     {
-      "th": "ผ ผึ้ง",
-      "cz": "phó phung",
-      "sk": "phó phung",
-      "czph": "včela"
+      "cz": "meruňka",
+      "sk": "marhuľa",
+      "th": "แอบปริคอต",
+      "czph": "épprykhot",
+      "skph": "épprykhot"
     },
     {
-      "th": "ฝ ฝา",
-      "cz": "fó fá",
-      "sk": "fó fá",
-      "czph": "víko"
+      "cz": "persimmon",
+      "sk": "persimmon",
+      "th": "พลับ",
+      "czph": "phlap",
+      "skph": "phlap"
     },
     {
-      "th": "พ พาน",
-      "cz": "phó phán",
-      "sk": "phó phán",
-      "czph": "miska, tác"
+      "cz": "meloun (žlutý)",
+      "sk": "melón (žltý)",
+      "th": "แคนตาลูบ",
+      "czph": "khéntálúp",
+      "skph": "khéntálúp"
     },
     {
-      "th": "ฟ ฟัน",
-      "cz": "fó fan",
-      "sk": "fó fan",
-      "czph": "zuby"
+      "cz": "citrón",
+      "sk": "citrón",
+      "th": "เลมอน",
+      "czph": "lémon",
+      "skph": "lémon"
     },
     {
-      "th": "ภ สําเเถา",
-      "cz": "phó samphau",
-      "sk": "phó samphau",
-      "czph": "džunka"
+      "cz": "limeta (citrus)",
+      "sk": "limetka (citrus)",
+      "th": "มะนาว",
+      "czph": "manáo",
+      "skph": "manáo"
     },
     {
-      "th": "ม ม้า",
-      "cz": "mó má",
-      "sk": "mó má",
-      "czph": "kůň"
+      "cz": "třešeň",
+      "sk": "čerešňa",
+      "th": "เชอรี่",
+      "czph": "čérý",
+      "skph": "čérý"
     },
     {
-      "th": "ย ยักษ์",
-      "cz": "jó jak",
-      "sk": "jó jak",
-      "czph": "obr"
+      "cz": "jahoda",
+      "sk": "jahoda",
+      "th": "สตรอเบอรี่",
+      "czph": "satróbérý",
+      "skph": "satróbérý"
     }
   ],
   "sentences": [
     {
-      "th": "คุณชอบฟังเพลงแนวไหนครับ",
-      "cz": "Jaký druh hudby rád posloucháš?",
-      "sk": "Aký druh hudby rád počúvaš?",
-      "czph": "khun čóp fang phélng néu naj khrap"
+      "th": "ฉันชอบกินมะม่วงสุกค่ะ",
+      "cz": "Ráda jím zralé mango.",
+      "sk": "Rada jem zrelé mango.",
+      "czph": "čan čóp kin mamuang suk kha"
     },
     {
-      "th": "ฉันเล่นกีตาร์ได้นิดหน่อยค่ะ",
-      "cz": "Umím trochu hrát na kytaru.",
-      "sk": "Viem trochu hrať na gitaru.",
-      "czph": "čan lén kí tá daj nyt nój kha"
+      "th": "ทุเรียนมีกลิ่นแรงแต่รสชาติอร่อย",
+      "cz": "Durian má silný zápach, ale chutná lahodně.",
+      "sk": "Durian má silný zápach, ale chutná lahodne.",
+      "czph": "thuryjan mí klin réng té rot čáty arój"
     },
     {
-      "th": "เพลงนี้เพราะมากครับ",
-      "cz": "Tato píseň je velmi hezká.",
-      "sk": "Táto pieseň je veľmi pekná.",
-      "czph": "phélng ný phro mák khrap"
+      "th": "กล้วยหวีนี้ราคาเท่าไหร่ครับ",
+      "cz": "Kolik stojí tento trs banánů?",
+      "sk": "Koľko stojí tento trs banánov?",
+      "czph": "kluaj ví ný rá khá thao raj khrap"
+    },
+    {
+      "th": "น้ำส้มคั้นสดๆ ดื่มแล้วชื่นใจค่ะ",
+      "cz": "Čerstvě vymačkaný pomerančový džus je osvěžující.",
+      "sk": "Čerstvo vyžmýkaný pomarančový džús je osviežujúci.",
+      "czph": "nam som khan sot sot dúm léu čún džaj kha"
+    },
+    {
+      "th": "แตงโมลูกใหญ่น่ากินมากครับ",
+      "cz": "Ten velký meloun vypadá chutně.",
+      "sk": "Ten veľký melón vyzerá chutne.",
+      "czph": "téngmó lúk jaj ná kin mák khrap"
     }
   ]
 }

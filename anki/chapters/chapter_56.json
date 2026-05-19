@@ -1,149 +1,181 @@
 {
   "chapter_id": 56,
-  "title_cz": "Směr a poloha",
-  "title_sk": "Smer a poloha",
-  "title_th": "ทิศทางและตำแหน่ง",
+  "title_cz": "Zdravotní péče - nemocnice",
+  "title_sk": "Zdravotní péče - nemocnice",
+  "title_th": "Zdravotní péče - nemocnice",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ฝกบัว",
-      "cz": "sprcha (hlavice,tryska)",
-      "sk": "sprcha (hlavice, tryska)",
-      "czph": "fak bua"
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "th": "การรักษาพยาบาล",
+      "czph": "kánraksá phajábán",
+      "skph": "kán raksá phajábán"
     },
     {
-      "th": "สปู็",
-      "cz": "mýdlo",
-      "sk": "mydlo",
-      "czph": "sabú"
+      "cz": "nemocnice",
+      "sk": "nemocnica",
+      "th": "โรงพยาบาล",
+      "czph": "róng pha já bán",
+      "skph": "róng phajábán"
     },
     {
-      "th": "ฟองนํ้า",
-      "cz": "houba (mycí)",
-      "sk": "hubka (čistiaca)",
-      "czph": "fóng nám"
+      "cz": "oční (oddělení)",
+      "sk": "oční (oddělení)",
+      "th": "แผนกตา",
+      "czph": "phanék tá",
+      "skph": "phanék tá"
     },
     {
-      "th": "แปรงขัดเล็บ",
-      "cz": "kartáček (na nehty)",
-      "sk": "kartáček (na nehty)",
-      "czph": "préng khat lep"
+      "cz": "chirurgie",
+      "sk": "chirurgia",
+      "th": "แผนกศัลยกรรม",
+      "czph": "phanék sanjakam",
+      "skph": "phanék sanjakam"
     },
     {
-      "th": "โลชั่น",
-      "cz": "pleťová voda (lotion)",
-      "sk": "pleťová voda (lotion)",
-      "czph": "lóčan"
+      "cz": "vnitřní lék.(interna)",
+      "sk": "vnútorná lek. (interná)",
+      "th": "แผนกอายุรกรรม",
+      "czph": "phanék ájurakam",
+      "skph": "phanék ájurakam"
     },
     {
-      "th": "สบู่หลว",
-      "cz": "mýdlo (tekuté)",
-      "sk": "mydlo (tekuté)",
-      "czph": "sabú léu"
+      "cz": "porodnictví a gynekol.",
+      "sk": "porodníctvo a gynekológia",
+      "th": "แผนกสูตินารีเวช",
+      "czph": "phanék sútynárývét",
+      "skph": "phanék sútynárývét"
     },
     {
-      "th": "ครีมนวดผม",
-      "cz": "kondicionér (na vlasy)",
-      "sk": "kondicionér (na vlasy)",
-      "czph": "khrým nuat phom"
+      "cz": "zubní (oddělení)",
+      "sk": "zubné (oddelenie)",
+      "th": "แผนกทันตกรรม",
+      "czph": "phanék thantakam",
+      "skph": "phanék thantakam"
     },
     {
-      "th": "แชมพู",
-      "cz": "šampón",
-      "sk": "šampón",
-      "czph": "čemphú"
+      "cz": "kožní (oddělení)",
+      "sk": "kožné (oddelenie)",
+      "th": "แผนกโรคผิวหนัง",
+      "czph": "phanék rók phjú nang",
+      "skph": "phanék rók phjú nang"
     },
     {
-      "th": "ม่านห้องนํ้า",
-      "cz": "závěs okolo sprchy",
-      "sk": "záves okolo sprchy",
-      "czph": "mán hóng nám"
+      "cz": "dětské (oddělení)",
+      "sk": "dětské (oddělení)",
+      "th": "แผนกเด็ก",
+      "czph": "phanék dek",
+      "skph": "phanék dek"
     },
     {
-      "th": "ราวผ้าม่าน",
-      "cz": "tyč na závěs",
-      "sk": "tyč na závěs",
-      "czph": "ráu phá mán"
+      "cz": "plastická chirurgie",
+      "sk": "plastická chirurgia",
+      "th": "แผนกศัลยกรรมตกแต่ง",
+      "czph": "phanék sanjakam tokténg",
+      "skph": "phanék sanjakam tokténg"
     },
     {
-      "th": "แปรงโกมหนวด",
-      "cz": "štětka na holení",
-      "sk": "štetka na holenie",
-      "czph": "préng kón nuat"
+      "cz": "ušní, krční, nosní",
+      "sk": "ušné, krčné, nosné",
+      "th": "แผนกหู คอ จมูก",
+      "czph": "phanék hú, khó, džamúk",
+      "skph": "phanék hú, khó, džamúk"
     },
     {
-      "th": "ยาสีฟัน",
-      "cz": "pasta na zuby",
-      "sk": "zubná pasta",
-      "czph": "já sí fan"
+      "cz": "urologie",
+      "sk": "urológia",
+      "th": "แผนกโรคทางเดินปัสสาวะ",
+      "czph": "phanék rókthángdén patsáva",
+      "skph": "phanék rókthángdén patsáva"
     },
     {
-      "th": "แปรงสีฟัน",
-      "cz": "kartáček na zuby",
-      "sk": "zubná kefka",
-      "czph": "préng sí fan"
+      "cz": "neurologie",
+      "sk": "neurológia",
+      "th": "แผนกประสาทวิทยา",
+      "czph": "phanék prasát vythajá",
+      "skph": "phanék prasát vythajá"
     },
     {
-      "th": "มีดโกน",
-      "cz": "holicí strojek",
-      "sk": "holiaci strojček",
-      "czph": "mít kón"
+      "cz": "operace",
+      "sk": "operácia",
+      "th": "การผ่าตัด",
+      "czph": "kánphátat",
+      "skph": "kánphátat"
     },
     {
-      "th": "เครื่องโกนหนวด",
-      "cz": "holicí strojek (elektr.)",
-      "sk": "holicí strojek (elektr.)",
-      "czph": "khrúang kón nuat"
+      "cz": "vyšetřovna",
+      "sk": "vyšetřovna",
+      "th": "ห้องตรวจโรค",
+      "czph": "hong truat rók",
+      "skph": "hong truat rók"
     },
     {
-      "th": "ใบมีดโกน",
-      "cz": "žiletka",
-      "sk": "holiaci stroj",
-      "czph": "baj mít kón"
+      "cz": "klinika",
+      "sk": "klinika",
+      "th": "คลีนิค",
+      "czph": "khlínyk",
+      "skph": "khlínyk"
     },
     {
-      "th": "อ่างล้างหน้า",
-      "cz": "umyvadlo (na zdi)",
-      "sk": "umyvadlo (na stene)",
-      "czph": "áng láng ná"
+      "cz": "zdravotní pojištění",
+      "sk": "zdravotné poistenie",
+      "th": "การประกันสขุ ภาพ",
+      "czph": "kánprakan sukhapháp",
+      "skph": "kánprakan sukhapháp"
     },
     {
-      "th": "ก๊อกนํ้าร้อน",
-      "cz": "kohoutek (horká voda)",
-      "sk": "kohútik (horúca voda)",
-      "czph": "kót nám rón"
+      "cz": "nemocniční léčba",
+      "sk": "nemocničná liečba",
+      "th": "การรักษาพยาบาล",
+      "czph": "kánraksá phajábán",
+      "skph": "kánraksá phajábán"
     },
     {
-      "th": "ก๊อกนํ้าเย็น",
-      "cz": "kohoutek (studená voda)",
-      "sk": "kohútik (studená voda)",
-      "czph": "kót nám jen"
+      "cz": "nemocný",
+      "sk": "chorý",
+      "th": "ป็วย/ไม่สบาย",
+      "czph": "puaj / majsabáj",
+      "skph": "puaj / majsabáj"
     },
     {
-      "th": "ราวแขวนผ้าช็ดตัว",
-      "cz": "věšák na ručníky",
-      "sk": "vešák na uteráky",
-      "czph": "ráu khvén phá čet tua"
+      "cz": "uzdravit",
+      "sk": "vyliečiť",
+      "th": "หายป็วย",
+      "czph": "háj puaj",
+      "skph": "háj puaj"
     }
   ],
   "sentences": [
     {
-      "th": "ห้องน้ำอยู่ทางซ้ายมือครับ",
-      "cz": "Koupelna je nalevo.",
-      "sk": "Kúpeľňa je naľavo.",
-      "czph": "hóng nam jú tháng sáj mü khrap"
+      "th": "โรงพยาบาลอยู่ไกลจากที่นี่ไหมครับ",
+      "cz": "Je nemocnice daleko odsud?",
+      "sk": "Je nemocnica ďaleko odtiaľto?",
+      "czph": "róng pha já bán jú klaj džák thí ný maj khrap"
     },
     {
-      "th": "เดินตรงไปอีกนิดค่ะ",
-      "cz": "Jděte rovně ještě kousek.",
-      "sk": "Choďte rovno ešte kúsok.",
-      "czph": "dön trong paj ík nyt kha"
+      "th": "ฉันจะไปเยี่ยมเพื่อนที่โรงพยาบาลค่ะ",
+      "cz": "Jdu navštívit přítele v nemocnici.",
+      "sk": "Idem navštíviť priateľa v nemocnici.",
+      "czph": "čan dža paj jiam phúan thí róng pha já bán kha"
     },
     {
-      "th": "ธนาคารอยู่ตรงข้ามโรงพยาบาลครับ",
-      "cz": "Banka je naproti nemocnici.",
-      "sk": "Banka je naproti nemocnici.",
-      "czph": "thaná khán jú trong khám róng phajá bán khrap"
+      "th": "หมออยู่ในห้องฉุกเฉินครับ",
+      "cz": "Lékař je na pohotovosti.",
+      "sk": "Lekár je na pohotovosti.",
+      "czph": "mó jú naj hóng čuk čön khrap"
+    },
+    {
+      "th": "พยาบาลใจดีมาก",
+      "cz": "Zdravotní sestra je velmi milá.",
+      "sk": "Zdravotná sestra je veľmi milá.",
+      "czph": "phajá bán džaj dý mák"
+    },
+    {
+      "th": "กรุณากรอกประวัติผู้ป่วยค่ะ",
+      "cz": "Prosím, vyplňte kartu pacienta.",
+      "sk": "Prosím, vyplňte kartu pacienta.",
+      "czph": "kun ná krók pona vaty phú puaj kha"
     }
   ]
 }

@@ -1,4 +1,4 @@
-Regenerated on: 2026-05-08 14:24:19
+Regenerated on: 2026-05-19 09:49:52
 Total Warnings: 1
 
 # Chapters Summary
@@ -15,73 +15,73 @@ Total Warnings: 1
 | 08 | Tělo | 20 | 10 | 0 |
 | 09 | Nakupování | 20 | 10 | 0 |
 | 10 | Příroda a počasí | 20 | 10 | 0 |
-| 11 | Dům a byt | 20 | 3 | 0 |
-| 12 | Kuchyně a koupelna | 20 | 3 | 0 |
-| 13 | Ovoce a zelenina | 20 | 3 | 0 |
-| 14 | Restaurace | 20 | 3 | 0 |
-| 15 | Město a místa | 20 | 3 | 0 |
-| 16 | Cestování a směr | 20 | 3 | 0 |
-| 17 | Práce a povolání | 20 | 3 | 0 |
-| 18 | Škola a studium | 20 | 3 | 0 |
-| 19 | Koníčky a volný čas | 20 | 3 | 0 |
-| 20 | Zdraví a medicína | 20 | 3 | 0 |
-| 21 | Oblečení | 20 | 3 | 0 |
-| 22 | Zvířata | 20 | 3 | 0 |
-| 23 | Emoce | 20 | 3 | 0 |
-| 24 | Základní slovesa I | 20 | 3 | 0 |
-| 25 | Základní slovesa II | 20 | 3 | 0 |
-| 26 | Přídavná jména I | 20 | 3 | 0 |
-| 27 | Přídavná jména II | 20 | 3 | 0 |
-| 28 | Lidé a vztahy | 20 | 3 | 0 |
-| 29 | Komunikace | 20 | 3 | 0 |
-| 30 | Technologie | 20 | 3 | 0 |
-| 31 | Internet a média | 20 | 3 | 0 |
-| 32 | Kancelář a dokumenty | 20 | 3 | 0 |
-| 33 | Peníze a bankovnictví | 20 | 3 | 0 |
-| 34 | Služby | 20 | 3 | 0 |
-| 35 | Pošta a doručování | 20 | 3 | 0 |
-| 36 | Jídlo doma | 20 | 3 | 0 |
-| 37 | Vaření | 20 | 3 | 0 |
-| 38 | Nástroje a opravy | 20 | 3 | 0 |
-| 39 | Budovy | 20 | 3 | 0 |
-| 40 | Veřejná místa | 20 | 3 | 0 |
-| 41 | Sport | 20 | 3 | 0 |
-| 42 | Hudba | 20 | 3 | 0 |
-| 43 | Umění a kultura | 20 | 3 | 1 |
-| 44 | Svátky a oslavy | 20 | 3 | 0 |
-| 45 | Roční období a kalendář | 20 | 3 | 0 |
-| 46 | Zeměpis | 20 | 3 | 0 |
-| 47 | Životní prostředí | 20 | 3 | 0 |
-| 48 | Doprava II | 20 | 3 | 0 |
-| 49 | Nakupování II | 20 | 3 | 0 |
-| 50 | Cestování II | 20 | 3 | 0 |
-| 51 | Vzdělávání II | 20 | 3 | 0 |
-| 52 | Povolání II | 20 | 3 | 0 |
-| 53 | Rutiny | 20 | 3 | 0 |
-| 54 | Denní aktivity | 20 | 3 | 0 |
-| 55 | Domácí práce | 20 | 3 | 0 |
-| 56 | Směr a poloha | 20 | 3 | 0 |
-| 57 | Množství a porovnání | 20 | 3 | 0 |
-| 58 | Frekvence a časové výrazy | 20 | 3 | 0 |
-| 59 | Plány a budoucnost | 20 | 3 | 0 |
-| 60 | Minulé události | 20 | 3 | 0 |
-| 61 | Kladení otázek | 20 | 3 | 0 |
-| 62 | Instrukce a příkazy | 20 | 3 | 0 |
-| 63 | Souhlas a nesouhlas | 20 | 3 | 0 |
-| 64 | Počasí II | 20 | 3 | 0 |
-| 65 | Zemědělství a rostliny | 20 | 3 | 0 |
-| 66 | Hmyz a malá zvířata | 20 | 3 | 0 |
-| 67 | Tělo a zdraví II | 20 | 3 | 0 |
-| 68 | Pocity II | 20 | 3 | 0 |
-| 69 | Jídlo II | 20 | 3 | 0 |
-| 70 | Restaurace II | 20 | 3 | 0 |
-| 71 | Městský život II | 20 | 3 | 0 |
-| 72 | Vesnice a venkov | 20 | 3 | 0 |
-| 73 | Služby II | 20 | 3 | 0 |
-| 74 | Mimořádné události | 20 | 3 | 0 |
-| 75 | Telefon a zprávy | 20 | 3 | 0 |
-| 76 | Formuláře a žádosti | 20 | 3 | 0 |
-| 77 | Recenze a názory | 20 | 3 | 0 |
-| 78 | Učení jazyků | 20 | 3 | 0 |
-| 79 | Konverzační praxe | 20 | 3 | 0 |
-| 80 | Smíšené opakovací kapitoly | 20 | 3 | 0 |
+| 11 | Číslice | 20 | 5 | 0 |
+| 12 | Zájména | 17 | 5 | 0 |
+| 13 | Slovesa I | 20 | 5 | 0 |
+| 14 | Slovesa II | 20 | 5 | 0 |
+| 15 | Přídavná jména I | 20 | 5 | 0 |
+| 16 | Přídavná jména II | 20 | 5 | 0 |
+| 17 | Spojky, předložky | 20 | 5 | 0 |
+| 18 | Příslovce | 20 | 5 | 0 |
+| 19 | Barvy | 20 | 5 | 0 |
+| 20 | Čas | 20 | 5 | 0 |
+| 21 | Slova s aj | 20 | 5 | 0 |
+| 22 | Abeceda - souhlásky | 20 | 5 | 0 |
+| 23 | Abeceda - samohlásky | 2 | 5 | 0 |
+| 24 | Kalendář | 20 | 5 | 1 |
+| 25 | Zvěrokruh | 20 | 5 | 0 |
+| 26 | Rodina, příbuzenské vztahy | 20 | 5 | 0 |
+| 27 | Dům | 20 | 5 | 0 |
+| 28 | Byt | 15 | 5 | 0 |
+| 29 | Vstupní hala | 20 | 5 | 0 |
+| 30 | Obývací pokoj | 20 | 5 | 0 |
+| 31 | Kuchyně | 20 | 5 | 0 |
+| 32 | Ložnice | 20 | 5 | 0 |
+| 33 | Koupelna | 20 | 5 | 0 |
+| 34 | Úklid | 20 | 5 | 0 |
+| 35 | Obaly | 20 | 5 | 0 |
+| 36 | Koníčky, záliby | 20 | 5 | 0 |
+| 37 | Sport | 20 | 5 | 0 |
+| 38 | Hudební nástroje | 20 | 5 | 0 |
+| 39 | Počasí | 20 | 5 | 0 |
+| 40 | Šaty | 20 | 5 | 0 |
+| 41 | Tradiční thajský kostým | 20 | 5 | 0 |
+| 42 | Ovoce | 20 | 5 | 0 |
+| 43 | Zelenina | 20 | 5 | 0 |
+| 44 | Restaurace I | 20 | 5 | 0 |
+| 45 | Restaurace II | 20 | 5 | 0 |
+| 46 | Nákupy, obchod | 20 | 5 | 0 |
+| 47 | Divadlo, kino | 20 | 5 | 0 |
+| 48 | Město | 20 | 5 | 0 |
+| 49 | Cestování | 20 | 5 | 0 |
+| 50 | Železnice | 20 | 5 | 0 |
+| 51 | Letiště | 20 | 5 | 0 |
+| 52 | Přístav | 14 | 5 | 0 |
+| 53 | Lidské tělo - hlava, oko | 20 | 5 | 0 |
+| 54 | Lidské tělo - ruka, noha, orgány | 20 | 5 | 0 |
+| 55 | Lidské tělo - kostra | 20 | 5 | 0 |
+| 56 | Zdravotní péče - nemocnice | 20 | 5 | 0 |
+| 57 | Zdravotní péče - nemoci, choroby | 20 | 5 | 0 |
+| 58 | Zdravotní péče - stavy, příznaky | 20 | 5 | 0 |
+| 59 | Zdravotní péče - v ordinaci | 20 | 5 | 0 |
+| 60 | Zdravotní péče - léky | 17 | 5 | 0 |
+| 61 | Zvířata - plazi, savci | 20 | 5 | 0 |
+| 62 | Zvířata - hmyz | 20 | 5 | 0 |
+| 63 | Zvířata - ptáci, savci | 20 | 5 | 0 |
+| 64 | Povolání, profese | 20 | 5 | 0 |
+| 65 | Škola | 20 | 5 | 0 |
+| 66 | Poštovní úřad | 20 | 5 | 0 |
+| 67 | Banka | 20 | 5 | 0 |
+| 68 | Kancelář | 20 | 5 | 0 |
+| 69 | Úřady | 20 | 5 | 0 |
+| 70 | Míry, váhy | 20 | 5 | 0 |
+| 71 | Automobil - uvnitř | 20 | 5 | 0 |
+| 72 | Automobil - vně | 20 | 5 | 0 |
+| 73 | Automobil - motor | 12 | 5 | 0 |
+| 74 | Kolo, motocykl | 20 | 5 | 0 |
+| 75 | Zeměpis | 20 | 5 | 0 |
+| 76 | Svět - kontinenty, moře, zálivy | 20 | 5 | 0 |
+| 77 | Svět - hory, řeky, světové strany | 20 | 5 | 0 |
+| 78 | Thajsko - provincie | 20 | 5 | 0 |
+| 79 | Thajské národní svátky | 15 | 5 | 0 |
+| 80 | Náboženství | 20 | 5 | 0 |

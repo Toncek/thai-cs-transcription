@@ -1,149 +1,181 @@
 {
   "chapter_id": 72,
-  "title_cz": "Vesnice a venkov",
-  "title_sk": "Dedina a vidiek",
-  "title_th": "หมู่บ้านและชนบท",
+  "title_cz": "Automobil - vně",
+  "title_sk": "Automobil - vně",
+  "title_th": "Automobil - vně",
   "level": "pokročilý",
   "words": [
     {
-      "th": "เก้าอี้หน้าเคาน์เตอร์",
-      "cz": "stolička (barová)",
-      "sk": "stolička (barová)",
-      "czph": "kau í ná kháu té"
+      "cz": "auto",
+      "sk": "auto",
+      "th": "รถยนต์",
+      "czph": "rot jon",
+      "skph": "rot jon"
     },
     {
-      "th": "นํ้าอัดลม",
-      "cz": "soft drink",
-      "sk": "nealkoholický nápoj",
-      "czph": "nám atlom"
+      "cz": "poznávací značka",
+      "sk": "poznávacia značka",
+      "th": "ปายทะเบียนรถ",
+      "czph": "páj thabijan rot",
+      "skph": "páj thabijan rot"
     },
     {
-      "th": "นํ้าผลไม้",
-      "cz": "džus (ovocný)",
-      "sk": "džus (ovocný)",
-      "czph": "nám phonlamáj"
+      "cz": "světla přední",
+      "sk": "světla přední",
+      "th": "ไฟหน้า",
+      "czph": "faj ná",
+      "skph": "faj ná"
     },
     {
-      "th": "นํ้าโซดา",
-      "cz": "soda",
-      "sk": "sóda",
-      "czph": "nam sódá"
+      "cz": "světla směrová",
+      "sk": "smerové svetlá",
+      "th": "ไฟเลี้ยว",
+      "czph": "faj líjao",
+      "skph": "faj líjao"
     },
     {
-      "th": "เหล้าฝรั่ง",
-      "cz": "lihovina, likér",
-      "sk": "liehovina, likér",
-      "czph": "lao farang"
+      "cz": "světla parkovací",
+      "sk": "parkovacie svetlá",
+      "th": "ไฟจอดรถ",
+      "czph": "faj džót rot",
+      "skph": "faj džót rot"
     },
     {
-      "th": "หลอด",
-      "cz": "brčko (na pití)",
-      "sk": "slamka (na pitie)",
-      "czph": "lót"
+      "cz": "nárazník přední",
+      "sk": "predný nárazník",
+      "th": "กันชนหน้า",
+      "czph": "kančon ná",
+      "skph": "kančon ná"
     },
     {
-      "th": "นํ้าแข็ง",
-      "cz": "led",
-      "sk": "ľad",
-      "czph": "nám kheng"
+      "cz": "kapota přední",
+      "sk": "predná kapota",
+      "th": "ฝากระโปรงหน้า",
+      "czph": "fá krapróng ná",
+      "skph": "fá krapróng ná"
     },
     {
-      "th": "สเต็คเนึ้อ",
-      "cz": "biftek",
-      "sk": "biftek",
-      "czph": "saték núa"
+      "cz": "anténa",
+      "sk": "anténa",
+      "th": "เสาอากาศ",
+      "czph": "sau ákát",
+      "skph": "sau ákát"
     },
     {
-      "th": "แฮมเบอร์เกอร์",
-      "cz": "hamburger",
-      "sk": "hamburger",
-      "czph": "hémbéké"
+      "cz": "pneumatika / kolo",
+      "sk": "pneumatika / kolo",
+      "th": "ยางรถยนต์ / ล้อรถ",
+      "czph": "jáng rot jon / ló rot",
+      "skph": "jáng rot jon / ló rot"
     },
     {
-      "th": "สปาเกตตี้",
-      "cz": "špagety",
-      "sk": "špagety",
-      "czph": "sapáket tý"
+      "cz": "disk kola",
+      "sk": "disk kolesa",
+      "th": "ล้อแม็ก",
+      "czph": "ló mék",
+      "skph": "ló mék"
     },
     {
-      "th": "สตูเนึ้อ",
-      "cz": "biftek dušený",
-      "sk": "biftek dusený",
-      "czph": "satú núa"
+      "cz": "světla brzdová",
+      "sk": "brzdové svetlá",
+      "th": "ไฟเบรค",
+      "czph": "faj brék",
+      "skph": "faj brék"
     },
     {
-      "th": "ไข่เจียว",
-      "cz": "omeleta",
-      "sk": "omeleta",
-      "czph": "khaj džijao"
+      "cz": "světla koncová",
+      "sk": "koncové svetlá",
+      "th": "ไฟท้าย",
+      "czph": "faj tháj",
+      "skph": "faj tháj"
     },
     {
-      "th": "สลัด",
-      "cz": "salát",
-      "sk": "šalát",
-      "czph": "salat"
+      "cz": "světla couvací",
+      "sk": "cúvacie svetlá",
+      "th": "ไฟถอยหลัง",
+      "czph": "fai thój lang",
+      "skph": "fai thój lang"
     },
     {
-      "th": "ข้าวแกงกะหรี่",
-      "cz": "rýže s duš.mas. na kari (Jap)",
-      "sk": "ryža s duš. mäsom na kari (Jap)",
-      "czph": "kháo kéng karý"
+      "cz": "nádrž palivová",
+      "sk": "palivová nádrž",
+      "th": "ถงั นํ้ามัน",
+      "czph": "thang nam man",
+      "skph": "thang nam man"
     },
     {
-      "th": "หอยนางรนชุบแปงทอด",
-      "cz": "smažené ústřice",
-      "sk": "smažené ústřice",
-      "czph": "hój náng rom čup péng thót"
+      "cz": "zavazadlový prostor",
+      "sk": "zavazadlový prostor",
+      "th": "ที่เก็บของท้ายรถ",
+      "czph": "thý kep khóng tháj rot",
+      "skph": "thý kep khóng tháj rot"
     },
     {
-      "th": "ไก่ทอด",
-      "cz": "smažené kuře",
-      "sk": "vyprážané kura",
-      "czph": "kaj thót"
+      "cz": "spoiler zadní",
+      "sk": "zadný spoiler",
+      "th": "สปอยเลอร์ท้าย",
+      "czph": "sapójlé tháj",
+      "skph": "sapójlé tháj"
     },
     {
-      "th": "ร้านกาแพ",
-      "cz": "kavárna",
-      "sk": "kaviareň",
-      "czph": "rán káfé"
+      "cz": "výfuk",
+      "sk": "výfuk",
+      "th": "ท่อไอเสีย",
+      "czph": "thó aj sija",
+      "skph": "thó aj sija"
     },
     {
-      "th": "เบียร์การ์เดน",
-      "cz": "pivní zahrada",
-      "sk": "pivná záhrada",
-      "czph": "bija káden"
+      "cz": "auto sportovní",
+      "sk": "sportové auto",
+      "th": "รถสปอร์ต",
+      "czph": "rot sapót",
+      "skph": "rot sapót"
     },
     {
-      "th": "สวนอาหาร",
-      "cz": "zahradní restaurace",
-      "sk": "záhradná reštaurácia",
-      "czph": "suan áhán"
+      "cz": "auto kupé",
+      "sk": "kupé auto",
+      "th": "รถคูเป",
+      "czph": "rot khúpé",
+      "skph": "rot khúpé"
     },
     {
-      "th": "โรงอาหาร",
-      "cz": "jídelna",
-      "sk": "jedáleň",
-      "czph": "róng áhán"
+      "cz": "auto dodávkové, van",
+      "sk": "dodávkové auto, van",
+      "th": "รถแวน",
+      "czph": "rot vén",
+      "skph": "rot vén"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันชอบชีวิตที่เงียบสงบในชนบทค่ะ",
-      "cz": "Mám ráda klidný život na venkově.",
-      "sk": "Mám rada pokojný život na vidieku.",
-      "czph": "čan čóp čí vit thí ngyjap sgp naj čon bot kha"
+      "th": "ฉันต้องไปเติมน้ำมันรถค่ะ",
+      "cz": "Musím jet natankovat auto.",
+      "sk": "Musím ísť natankovať auto.",
+      "czph": "čan tóng paj töm nam man rot kha"
     },
     {
-      "th": "อากาศที่นี่สดชื่นมากครับ",
-      "cz": "Vzduch tady je velmi svěží.",
-      "sk": "Vzduch tu je veľmi svieži.",
-      "czph": "á kát thí ný sot čún mák khrap"
+      "th": "ยางรถยนต์แบนครับ",
+      "cz": "Pneumatika je prázdná.",
+      "sk": "Pneumatika je prázdna.",
+      "czph": "jáng rot jon bén khrap"
     },
     {
-      "th": "ชาวบ้านที่นี่ใจดีครับ",
-      "cz": "Místní lidé jsou velmi milí.",
-      "sk": "Miestni ľudia sú veľmi milí.",
-      "czph": "čáu bán thí ný džaj dý khrap"
+      "th": "ไฟหน้ารถเสียหนึ่งข้าง",
+      "cz": "Jedno přední světlo je rozbité.",
+      "sk": "Jedno predné svetlo je pokazené.",
+      "czph": "faj ná rot sia nung kháng"
+    },
+    {
+      "th": "ช่วยเปิดกระโปรงหลังรถให้หน่อยครับ",
+      "cz": "Můžete, prosím, otevřít kufr?",
+      "sk": "Môžete, prosím, otvoriť kufor?",
+      "czph": "čuaj pöt krapróng lang rot haj nój khrap"
+    },
+    {
+      "th": "สีรถของเขาสวยมากค่ะ",
+      "cz": "Barva jeho auta je velmi hezká.",
+      "sk": "Farba jeho auta je veľmi pekná.",
+      "czph": "sí rot khóng khau suaj mák kha"
     }
   ]
 }

@@ -1,149 +1,146 @@
 {
   "chapter_id": 79,
-  "title_cz": "Konverzační praxe",
-  "title_sk": "Konverzačná prax",
-  "title_th": "ฝึกสนทนา",
+  "title_cz": "Thajské národní svátky",
+  "title_sk": "Thajské národní svátky",
+  "title_th": "Thajské národní svátky",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ที่สนามบิน",
-      "cz": "na letišti",
-      "sk": "na letisku",
-      "czph": "thý sanám bin"
+      "cz": "svátek, pracovní volno",
+      "sk": "sviatok, voľno",
+      "th": "วันหยุด",
+      "czph": "van jut",
+      "skph": "van jut"
     },
     {
-      "th": "ออกเดินทาง",
-      "cz": "odlet",
-      "sk": "odlet",
-      "czph": "ók dént háng"
+      "cz": "Nový rok",
+      "sk": "Nový rok",
+      "th": "วันขึ้นปฺใหม่",
+      "czph": "van khun pí máj",
+      "skph": "van khun pí máj"
     },
     {
-      "th": "ถึง",
-      "cz": "přílet",
-      "sk": "přílet",
-      "czph": "thúng"
+      "cz": "všichni svatí",
+      "sk": "všichni svatí",
+      "th": "วันมาฆบูชา",
+      "czph": "van má khabúčá",
+      "skph": "van má khabúčá"
     },
     {
-      "th": "รับผู้โดยสาร",
-      "cz": "čekat na přílet",
-      "sk": "čakať na prílet",
-      "czph": "rap phú dój sán"
+      "cz": "den dynastie Džakrý",
+      "sk": "deň dynastie Džakrý",
+      "th": "วันจักรี",
+      "czph": "van džakrí",
+      "skph": "van džakrí"
     },
     {
-      "th": "ส่ง",
-      "cz": "vyprovodit",
-      "sk": "odviezť",
-      "czph": "song"
+      "cz": "den rodiny",
+      "sk": "deň rodiny",
+      "th": "วันครอบครัว",
+      "czph": "van khróp khrúa",
+      "skph": "van khróp khrúa"
     },
     {
-      "th": "เครื่องบิน",
-      "cz": "letadlo",
-      "sk": "lietadlo",
-      "czph": "khrúang bin"
+      "cz": "svátek práce",
+      "sk": "sviatok práce",
+      "th": "วันแรงงาน",
+      "czph": "van réng ngán",
+      "skph": "van réng ngán"
     },
     {
-      "th": "เครื่องบินโดยสาร",
-      "cz": "letadlo osobní",
-      "sk": "osobné lietadlo",
-      "czph": "khrúang bin dój sán"
+      "cz": "den korunovace",
+      "sk": "deň korunovácie",
+      "th": "วันฉัตรมงคล",
+      "czph": "van čat mong khon",
+      "skph": "van čat mong khon"
     },
     {
-      "th": "สนามบิน",
-      "cz": "letiště",
-      "sk": "letisko",
-      "czph": "sanám bin"
+      "cz": "narození, osvícení a",
+      "sk": "narození, osvícení a",
+      "th": "วันวิสาขบูชา",
+      "czph": "van visák kha búčá",
+      "skph": "van visák kha búčá"
     },
     {
-      "th": "ลอบบี้ขาออก",
-      "cz": "departure lobby",
-      "sk": "departure lobby",
-      "czph": "lopbí khá ók"
+      "cz": "narozeniny královny",
+      "sk": "narozeniny královny",
+      "th": "วนั เฉลิมพระราชินิ",
+      "czph": "van čaloém phra rá činý",
+      "skph": "van čaloém phra rá činý"
     },
     {
-      "th": "ลอบบี้ขาเข้า",
-      "cz": "arrival lobby",
-      "sk": "arrival lobby",
-      "czph": "lopbí khá khao"
+      "cz": "den matky (královna)",
+      "sk": "deň matky (kráľovná)",
+      "th": "วันแม่",
+      "czph": "van maé",
+      "skph": "van maé"
     },
     {
-      "th": "ตารางการบิน",
-      "cz": "letový řád",
-      "sk": "letový rozpis",
-      "czph": "taráng kán bin"
+      "cz": "(výročí úmrtí krále",
+      "sk": "(výročí úmrtí krále",
+      "th": "วันปูยะมหาราช",
+      "czph": "van pijamahárát",
+      "skph": "van pijamahárát"
     },
     {
-      "th": "สายการบิน",
-      "cz": "letecká linka",
-      "sk": "letecká linka",
-      "czph": "sáj kán bin"
+      "cz": "narozeniny krále",
+      "sk": "narodeniny kráľa",
+      "th": "วันเฉลิมพระเจ้าอยู่ทัว",
+      "czph": "van čaloém phradžau jú húa",
+      "skph": "van čaloém phradžau jú húa"
     },
     {
-      "th": "กราวนดํโฮสเตส",
-      "cz": "letuška",
-      "sk": "letuška",
-      "czph": "kráu hóstes"
+      "cz": "den otce (krále)",
+      "sk": "deň otca (kráľa)",
+      "th": "วันพ่อ",
+      "czph": "van phó",
+      "skph": "van phó"
     },
     {
-      "th": "แอรํโฮสเตส",
-      "cz": "stevardka",
-      "sk": "stevardka",
-      "czph": "éhóstét"
+      "cz": "den ústavy",
+      "sk": "deň ústavy",
+      "th": "วันรัฐธรรมนูญ",
+      "czph": "van rat thatham manún",
+      "skph": "van rat thatham manún"
     },
     {
-      "th": "สจ๊วต",
-      "cz": "stevard",
-      "sk": "stevard",
-      "czph": "sadžuat"
-    },
-    {
-      "th": "กัปตัน",
-      "cz": "pilot, kapitán",
-      "sk": "pilot, kapitán",
-      "czph": "kaptan"
-    },
-    {
-      "th": "ตั๋วเครื่องบิน",
-      "cz": "letenka",
-      "sk": "letenka",
-      "czph": "tua khrúang bin"
-    },
-    {
-      "th": "บัตรขึ้นเครื่อง",
-      "cz": "palubní lístek",
-      "sk": "palubný lístok",
-      "czph": "bat khun khrúang"
-    },
-    {
-      "th": "ลานบิน",
-      "cz": "přistávací dráha",
-      "sk": "pristávacia dráha",
-      "czph": "lán bin"
-    },
-    {
-      "th": "ร่อนลง",
-      "cz": "přistání",
-      "sk": "přistání",
-      "czph": "ron long"
+      "cz": "konec roku (silvestr)",
+      "sk": "konec roku (silvestr)",
+      "th": "วันสิ้นปฺ",
+      "czph": "van sin pí",
+      "skph": "van sin pí"
     }
   ],
   "sentences": [
     {
-      "th": "วันนี้คุณทำอะไรบ้างคะ",
-      "cz": "Co jste dnes dělal?",
-      "sk": "Čo ste dnes robili?",
-      "czph": "van ný khun tham a raj báng kha"
+      "th": "วันสงกรานต์เป็นวันปีใหม่ไทยครับ",
+      "cz": "Songkran je thajský Nový rok.",
+      "sk": "Songkran je thajský Nový rok.",
+      "czph": "van song krán pen van pí maj thaj khrap"
     },
     {
-      "th": "คุยด้วยแล้วสนุกดีครับ",
-      "cz": "Je zábava s vámi mluvit.",
-      "sk": "Je zábava s vami hovoriť.",
-      "czph": "khuj dúaj léu sanuk dý khrap"
+      "th": "วันลอยกระทงสนุกมากค่ะ",
+      "cz": "Svátky Loy Krathong jsou velmi zábavné.",
+      "sk": "Sviatok Loy Krathong je veľmi zábavný.",
+      "czph": "van lój kona thong sanuk mák kha"
     },
     {
-      "th": "ไว้เจอกันใหม่นะครับ",
-      "cz": "Uvidíme se příště.",
-      "sk": "Uvidíme sa nabudúce.",
-      "czph": "vaj džéó kan maj na khrap"
+      "th": "วันพ่อแห่งชาติคือวันที่ห้าธันวาคม",
+      "cz": "Národní den otců je 5. prosince.",
+      "sk": "Národný deň otcov je 5. decembra.",
+      "czph": "van phó héng čáty khü van thí há than vá khom"
+    },
+    {
+      "th": "วันหยุดนี้คุณจะไปไหนครับ",
+      "cz": "Kam pojedete během tohoto svátku?",
+      "sk": "Kam pôjdete počas tohto sviatku?",
+      "czph": "van jut ný khun dža paj naj khrap"
+    },
+    {
+      "th": "เราไปทำบุญที่วัดวันวิสาขบูชาค่ะ",
+      "cz": "Na svátek Visakha Bucha jdeme dělat zásluhy do chrámu.",
+      "sk": "Na sviatok Visakha Bucha ideme robiť zásluhy do chrámu.",
+      "czph": "rao paj tham bun thí vat van visák kha búčá kha"
     }
   ]
 }

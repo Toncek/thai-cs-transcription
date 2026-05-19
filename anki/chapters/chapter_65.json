@@ -1,149 +1,181 @@
 {
   "chapter_id": 65,
-  "title_cz": "Zemědělství a rostliny",
-  "title_sk": "Poľnohospodárstvo a rastliny",
-  "title_th": "เกษตรกรรมและพืช",
+  "title_cz": "Škola",
+  "title_sk": "Škola",
+  "title_th": "Škola",
   "level": "pokročilý",
   "words": [
     {
-      "th": "มะละกอ",
-      "cz": "papája",
-      "sk": "papája",
-      "czph": "malakó"
+      "cz": "škola",
+      "sk": "škola",
+      "th": "โรงเรียน",
+      "czph": "róng rýjan",
+      "skph": "róng rýjan"
     },
     {
-      "th": "ทุเรียน",
-      "cz": "durian",
-      "sk": "durian",
-      "czph": "thuryjan"
+      "cz": "učitel",
+      "sk": "učiteľ",
+      "th": "ครู",
+      "czph": "khrú",
+      "skph": "khrú"
     },
     {
-      "th": "มังคุด",
-      "cz": "mangosten",
-      "sk": "mangosten",
-      "czph": "mangkhut"
+      "cz": "učitel, profesor",
+      "sk": "učitel, profesor",
+      "th": "อาจารย์",
+      "czph": "ádžán",
+      "skph": "ádžán"
     },
     {
-      "th": "เงาะ",
-      "cz": "rambutan",
-      "sk": "rambutan",
-      "czph": "ngo"
+      "cz": "žák, student",
+      "sk": "žiak, študent",
+      "th": "นักเรียน",
+      "czph": "nak rýjan",
+      "skph": "nak rýjan"
     },
     {
-      "th": "ลําไย",
-      "cz": "longan",
-      "sk": "longan",
-      "czph": "lamjaj"
+      "cz": "student, vysokoškolák",
+      "sk": "študent, vysokoškolák",
+      "th": "นักศึกษา",
+      "czph": "nak suksá",
+      "skph": "nak suksá"
     },
     {
-      "th": "ลางสาด",
-      "cz": "lansat",
-      "sk": "lansat",
-      "czph": "lángsát"
+      "cz": "třída (ve škole)",
+      "sk": "trieda (vo škole)",
+      "th": "ท้องเรียน",
+      "czph": "hóng rýjan",
+      "skph": "hóng rýjan"
     },
     {
-      "th": "ลิ้นจี่",
-      "cz": "linčí",
-      "sk": "linčí",
-      "czph": "lindží"
+      "cz": "tabule (školní, černá)",
+      "sk": "tabuľa (školská, čierna)",
+      "th": "กระดานดํา",
+      "czph": "kradán dam",
+      "skph": "kradán dam"
     },
     {
-      "th": "ละมุด",
-      "cz": "sapodilla",
-      "sk": "sapodilla",
-      "czph": "lamut"
+      "cz": "křída",
+      "sk": "krieda",
+      "th": "ชอล์ก",
+      "czph": "čók",
+      "skph": "čók"
     },
     {
-      "th": "น้อยหน่า",
-      "cz": "custard apple",
-      "sk": "custard apple",
-      "czph": "nójná"
+      "cz": "houba (na tabuli)",
+      "sk": "houba (na tabuli)",
+      "th": "แปรงลบกระดาน",
+      "czph": "préng lop kradán",
+      "skph": "préng lop kradán"
     },
     {
-      "th": "ชมพู่",
-      "cz": "rose apple",
-      "sk": "rose apple",
-      "czph": "čompú"
+      "cz": "nástěnka",
+      "sk": "nástenka",
+      "th": "บอร์ดประกาศ",
+      "czph": "bót prakát",
+      "skph": "bót prakát"
     },
     {
-      "th": "ขนุน",
-      "cz": "jack fruit",
-      "sk": "jack fruit",
-      "czph": "khanun"
+      "cz": "sešit",
+      "sk": "zošit",
+      "th": "สมุด",
+      "czph": "samut",
+      "skph": "samut"
     },
     {
-      "th": "ลูกบัว",
-      "cz": "lotosové semeno",
-      "sk": "lotusové semeno",
-      "czph": "lúk bua"
+      "cz": "kniha",
+      "sk": "kniha",
+      "th": "หนังสือ",
+      "czph": "nangsú",
+      "skph": "nangsú"
     },
     {
-      "th": "มะม่วง",
-      "cz": "mango",
-      "sk": "mango",
-      "czph": "mamuang"
+      "cz": "učebnice",
+      "sk": "učebnica",
+      "th": "ตํารา /เรียน/",
+      "czph": "tamrá (rýjan)",
+      "skph": "tamrá (rýjan)"
     },
     {
-      "th": "ลูกตาล",
-      "cz": "palmyra",
-      "sk": "palmyra",
-      "czph": "lúk tán"
+      "cz": "pero (plnící)",
+      "sk": "pero (plniaci)",
+      "th": "ปากกาหมึกซึน",
+      "czph": "pák ká múksún",
+      "skph": "pák ká múksún"
     },
     {
-      "th": "สาเก",
-      "cz": "chlebovník",
-      "sk": "chlebovník",
-      "czph": "sáké"
+      "cz": "pero (kuličkové)",
+      "sk": "pero (kuličkové)",
+      "th": "ปากกาลูกลื่น",
+      "czph": "pák ká lúk lún",
+      "skph": "pák ká lúk lún"
     },
     {
-      "th": "มะยม",
-      "cz": "star gooseberry",
-      "sk": "star gooseberry",
-      "czph": "majom"
+      "cz": "inkoust",
+      "sk": "inkoust",
+      "th": "นํ้าหมึก",
+      "czph": "nám múk",
+      "skph": "nám múk"
     },
     {
-      "th": "เสาวรส",
-      "cz": "passion fruit",
-      "sk": "passion fruit",
-      "czph": "sauvarot"
+      "cz": "tužka",
+      "sk": "ceruzka",
+      "th": "ดินสอ",
+      "czph": "dynsó",
+      "skph": "dynsó"
     },
     {
-      "th": "กีวี",
-      "cz": "kiwi",
-      "sk": "kiwi",
-      "czph": "kýví"
+      "cz": "krajon (tužka)",
+      "sk": "krajón (ceruzka)",
+      "th": "ปากกาดินสอ",
+      "czph": "pák ká dynsó",
+      "skph": "pák ká dynsó"
     },
     {
-      "th": "ก้าน",
-      "cz": "stopka",
-      "sk": "stopka",
-      "czph": "kán"
+      "cz": "guma (školní)",
+      "sk": "guma (školská)",
+      "th": "ยางลบ",
+      "czph": "jáng lop",
+      "skph": "jáng lop"
     },
     {
-      "th": "เปลือก",
-      "cz": "kůra (ovoce)",
-      "sk": "kůra (ovoce)",
-      "czph": "plúak"
+      "cz": "pravítko",
+      "sk": "pravidlo",
+      "th": "ไม้บรรทัด",
+      "czph": "máj banthat",
+      "skph": "máj banthat"
     }
   ],
   "sentences": [
     {
-      "th": "ชาวนากำลังปลูกข้าวครับ",
-      "cz": "Zemědělci sázejí rýži.",
-      "sk": "Poľnohospodári sadia ryžu.",
-      "czph": "čá vaná kam lang plúk kháu khrap"
+      "th": "นักเรียนกำลังทำการบ้านครับ",
+      "cz": "Studenti si dělají domácí úkoly.",
+      "sk": "Študenti si robia domáce úlohy.",
+      "czph": "nak rýjan kam lang tham kán bán khrap"
     },
     {
-      "th": "ดอกไม้ดอกนี้หอมมากค่ะ",
-      "cz": "Tato květina krásně voní.",
-      "sk": "Táto kvetina krásne vonia.",
-      "czph": "dók maj dók ný hó ma mák kha"
+      "th": "ฉันชอบวิชาคณิตศาสตร์ค่ะ",
+      "cz": "Mám ráda matematiku.",
+      "sk": "Mám rada matematiku.",
+      "czph": "čan čóp vi čá khanyt sátta kha"
     },
     {
-      "th": "ต้นไม้ใหญ่ร่มรื่นดีครับ",
-      "cz": "Ten velký strom dává příjemný stín.",
-      "sk": "Ten veľký strom dáva príjemný tieň.",
-      "czph": "ton maj jaj rom rún dý khrap"
+      "th": "ห้องสมุดปิดกี่โมงคะ",
+      "cz": "V kolik hodin zavírá knihovna?",
+      "sk": "O koľkej hodine zatvára knižnica?",
+      "czph": "hóng samut pit kí móng kha"
+    },
+    {
+      "th": "พรุ่งนี้มีสอบภาษาไทยครับ",
+      "cz": "Zítra máme zkoušku z thajštiny.",
+      "sk": "Zajtra máme skúšku z thajčiny.",
+      "czph": "phrung ný mí sóp phá sá thaj khrap"
+    },
+    {
+      "th": "ครูประจำชั้นใจดีมาก",
+      "cz": "Třídní učitel je velmi milý.",
+      "sk": "Triedny učiteľ je veľmi milý.",
+      "czph": "khrú pona džam čan džaj dý mák"
     }
   ]
 }

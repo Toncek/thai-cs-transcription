@@ -1,149 +1,181 @@
 {
   "chapter_id": 76,
-  "title_cz": "Formuláře a žádosti",
-  "title_sk": "Formuláre a žiadosti",
-  "title_th": "แบบฟอร์มและใบสมัคร",
+  "title_cz": "Svět - kontinenty, moře, zálivy",
+  "title_sk": "Svět - kontinenty, moře, zálivy",
+  "title_th": "Svět - kontinenty, moře, zálivy",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ตั๋ว",
-      "cz": "vstupenka",
-      "sk": "vstupenka",
-      "czph": "tua"
+      "cz": "svět",
+      "sk": "svet",
+      "th": "โลก",
+      "czph": "lók",
+      "skph": "lók"
     },
     {
-      "th": "เวที",
-      "cz": "jeviště",
-      "sk": "javisko",
-      "czph": "véthý"
+      "cz": "severní pól",
+      "sk": "severný pól",
+      "th": "ขั้วโลกเหนือ",
+      "czph": "khua lók núa",
+      "skph": "khua lók núa"
     },
     {
-      "th": "ผู้ชม",
-      "cz": "publikum",
-      "sk": "publikum",
-      "czph": "phú čom"
+      "cz": "jižní pól",
+      "sk": "jižní pól",
+      "th": "ขั้วโลกใต้",
+      "czph": "khua lók táj",
+      "skph": "khua lók táj"
     },
     {
-      "th": "แสงสว่าง",
-      "cz": "světlo",
-      "sk": "svetlo",
-      "czph": "séngsaváng"
+      "cz": "rovník",
+      "sk": "rovník",
+      "th": "เส้นศูนย์สูตร",
+      "czph": "sén sún sút",
+      "skph": "sén sún sút"
     },
     {
-      "th": "ไฟ",
-      "cz": "světlo (svítilna)",
-      "sk": "svetlo (baterka)",
-      "czph": "faj"
+      "cz": "kontinent",
+      "sk": "kontinent",
+      "th": "ทวีป",
+      "czph": "thvíp",
+      "skph": "thvíp"
     },
     {
-      "th": "ที่นั่งชม",
-      "cz": "křeslo",
-      "sk": "křeslo",
-      "czph": "thý nang čom"
+      "cz": "Severní Amerika",
+      "sk": "Severná Amerika",
+      "th": "ทวีปอเมริกาหนือ",
+      "czph": "thvíp améryká núa",
+      "skph": "thvíp améryká núa"
     },
     {
-      "th": "ดารา",
-      "cz": "herečka (hvězda)",
-      "sk": "herečka (hviezda)",
-      "czph": "dárá"
+      "cz": "Jižní Amerika",
+      "sk": "Južná Amerika",
+      "th": "ทวีปอเมริกาใต้",
+      "czph": "thvíp améryká táj",
+      "skph": "thvíp améryká táj"
     },
     {
-      "th": "โรงหนัง",
-      "cz": "kino",
-      "sk": "kino",
-      "czph": "róng nang"
+      "cz": "Evropa",
+      "sk": "Evropa",
+      "th": "ทวีปยุโรป",
+      "czph": "thvíp juróp",
+      "skph": "thvíp juróp"
     },
     {
-      "th": "โรงภาพยนตร ์",
-      "cz": "kino",
-      "sk": "kino",
-      "czph": "róng pháp phajon"
+      "cz": "Afrika",
+      "sk": "Afrika",
+      "th": "ทวีปอัฟริกา",
+      "czph": "thvíp afryká",
+      "skph": "thvíp afryká"
     },
     {
-      "th": "ที่ขายตั๋ว",
-      "cz": "pokladna",
-      "sk": "pokladna",
-      "czph": "thý kháj tua"
+      "cz": "Asie",
+      "sk": "Ázia",
+      "th": "ทวีปเอเชย",
+      "czph": "thvíp ésíja",
+      "skph": "thvíp ésíja"
     },
     {
-      "th": "จอหนัง",
-      "cz": "filmové plátno",
-      "sk": "filmové plátno",
-      "czph": "džó nang"
+      "cz": "Austrálie",
+      "sk": "Austrália",
+      "th": "ทวีปออศเตรเลีย",
+      "czph": "thvíp óstrélija",
+      "skph": "thvíp óstrélija"
     },
     {
-      "th": "ผู้กํากับ",
-      "cz": "režisér",
-      "sk": "režisér",
-      "czph": "phú kampak"
+      "cz": "Antarktida",
+      "sk": "Antarktída",
+      "th": "ทวีปแอนตาร์กติกา",
+      "czph": "thvíp éntáktiká",
+      "skph": "thvíp éntáktiká"
     },
     {
-      "th": "เครืองฉายหนัง",
-      "cz": "filmový projektor",
-      "sk": "filmový projektor",
-      "czph": "khrúang čáj nang"
+      "cz": "oceán",
+      "sk": "oceán",
+      "th": "มหาสมุทร",
+      "czph": "mahásamút",
+      "skph": "mahásamút"
     },
     {
-      "th": "ห้องฉายหนัง",
-      "cz": "projekční místnost",
-      "sk": "projekčná miestnosť",
-      "czph": "hóng čáj nang"
+      "cz": "Pacifik",
+      "sk": "Pacifik",
+      "th": "มหาสมุทรแปชิฟูก",
+      "czph": "mahásamút pésifik",
+      "skph": "mahásamút pésifik"
     },
     {
-      "th": "หนัง",
-      "cz": "film (představení)",
-      "sk": "film (predstavenie)",
-      "czph": "nang"
+      "cz": "Atlantik",
+      "sk": "Atlantik",
+      "th": "มหาสมุทรแอตแลนติก",
+      "czph": "mahásamút étléntik",
+      "skph": "mahásamút étléntik"
     },
     {
-      "th": "ภาพยนตร์",
-      "cz": "film (představení)",
-      "sk": "film (predstavenie)",
-      "czph": "pháp phajon"
+      "cz": "Indický oceán",
+      "sk": "Indický oceán",
+      "th": "มหาสมุทรอนิ เดีย",
+      "czph": "mahásamút indíja",
+      "skph": "mahásamút indíja"
     },
     {
-      "th": "พนักงานเดินตั๋ว",
-      "cz": "uvaděč",
-      "sk": "uvádzač",
-      "czph": "phanak ngán dén tua"
+      "cz": "moře",
+      "sk": "more",
+      "th": "ทะเล",
+      "czph": "thalé",
+      "skph": "thalé"
     },
     {
-      "th": "ฉากละคร",
-      "cz": "obraz, výjev (film.)",
-      "sk": "obraz, výjav (filmový)",
-      "czph": "čák lakhón"
+      "cz": "Středozemní moře",
+      "sk": "Středozemní moře",
+      "th": "ทะเลเมดิเตอรเรเนียน์",
+      "czph": "thalé médytérénýjan",
+      "skph": "thalé médytérénýjan"
     },
     {
-      "th": "ฟูล์มหนัง",
-      "cz": "film (pásek)",
-      "sk": "film (pás)",
-      "czph": "fím nang"
+      "cz": "Černé moře",
+      "sk": "Čierne more",
+      "th": "ทะเลดํา",
+      "czph": "thalé dam",
+      "skph": "thalé dam"
     },
     {
-      "th": "พระเอก",
-      "cz": "hrdina",
-      "sk": "hrdina",
-      "czph": "phra ék"
+      "cz": "Kaspické moře",
+      "sk": "Kaspijské more",
+      "th": "ทะเลศาบแคสเปฺ๊ยน",
+      "czph": "thalésáp khéspijan",
+      "skph": "thalésáp khéspijan"
     }
   ],
   "sentences": [
     {
-      "th": "กรุณากรอกแบบฟอร์มนี้ค่ะ",
-      "cz": "Vyplňte, prosím, tento formulář.",
-      "sk": "Vyplňte, prosím, tento formulár.",
-      "czph": "kun ná krók bép fóma ný kha"
+      "th": "เขาเคยเดินทางไปทวีปยุโรปครับ",
+      "cz": "Cestoval do Evropy.",
+      "sk": "Cestoval do Európy.",
+      "czph": "khau khéj dön tháng paj thvíp juróp khrap"
     },
     {
-      "th": "เซ็นชื่อตรงนี้ครับ",
-      "cz": "Podepište se zde.",
-      "sk": "Podpíšte sa tu.",
-      "czph": "sen čü trong ný khrap"
+      "th": "มหาสมุทรแปซิฟิกใหญ่ที่สุดในโลกค่ะ",
+      "cz": "Tichý oceán je největší na světě.",
+      "sk": "Tichý oceán je najväčší na svete.",
+      "czph": "mahásamút pé si fik jaj thí sut naj lók kha"
     },
     {
-      "th": "ต้องใช้รูปถ่ายสองใบครับ",
-      "cz": "Budete potřebovat dvě fotografie.",
-      "sk": "Budete potrebovať dve fotografie.",
-      "czph": "tóng čaj rúp tháj sóng baj khrap"
+      "th": "อ่าวไทยมีปลามากมาย",
+      "cz": "Thajský záliv má spoustu ryb.",
+      "sk": "Thajský záliv má veľa rýb.",
+      "czph": "áu thaj mí plá mák máj"
+    },
+    {
+      "th": "เราอยากไปเที่ยวแอฟริกาครับ",
+      "cz": "Chceme jet na výlet do Afriky.",
+      "sk": "Chceme ísť na výlet do Afriky.",
+      "czph": "rao ják paj thiau ép ri ká khrap"
+    },
+    {
+      "th": "ทวีปอเมริกาใต้มีธรรมชาติสวยงามค่ะ",
+      "cz": "Jižní Amerika má krásnou přírodu.",
+      "sk": "Južná Amerika má krásnu prírodu.",
+      "czph": "thvíp améryká táj mí tham čáty suaj gám kha"
     }
   ]
 }

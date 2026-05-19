@@ -1,149 +1,181 @@
 {
   "chapter_id": 18,
-  "title_cz": "Škola a studium",
-  "title_sk": "Škola a štúdium",
-  "title_th": "โรงเรียนและการเรียน",
+  "title_cz": "Příslovce",
+  "title_sk": "Příslovce",
+  "title_th": "Příslovce",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "โรงเรียน",
-      "cz": "škola",
-      "sk": "škola",
-      "czph": "róng rýjan"
+      "cz": "příslovce",
+      "sk": "príslovky",
+      "th": "กริยาวิเศษณ์",
+      "czph": "kryjá visét",
+      "skph": "kryjá visét"
     },
     {
-      "th": "ครู",
-      "cz": "učitel",
-      "sk": "učiteľ",
-      "czph": "khrú"
+      "cz": "venku",
+      "sk": "vonku",
+      "th": "ข้างนอก",
+      "czph": "kháng nók",
+      "skph": "kháng nók"
     },
     {
-      "th": "อาจารย์",
-      "cz": "učitel, profesor",
-      "sk": "učitel, profesor",
-      "czph": "ádžán"
+      "cz": "uvnitř",
+      "sk": "uvnitř",
+      "th": "ข้างใน",
+      "czph": "kháng naj",
+      "skph": "kháng naj"
     },
     {
-      "th": "นักเรียน",
-      "cz": "žák, student",
-      "sk": "žiak, študent",
-      "czph": "nak rýjan"
+      "cz": "na (nahoře)",
+      "sk": "na (hore)",
+      "th": "ข้างบน",
+      "czph": "kháng bon",
+      "skph": "kháng bon"
     },
     {
-      "th": "นักศึกษา",
-      "cz": "student, vysokoškolák",
-      "sk": "študent, vysokoškolák",
-      "czph": "nak suksá"
+      "cz": "pod",
+      "sk": "pod",
+      "th": "ข้างใต้",
+      "czph": "kháng táj",
+      "skph": "kháng táj"
     },
     {
-      "th": "ท้องเรียน",
-      "cz": "třída (ve škole)",
-      "sk": "trieda (vo škole)",
-      "czph": "hóng rýjan"
+      "cz": "vpředu",
+      "sk": "vpredu",
+      "th": "ข้างหน้า",
+      "czph": "kháng ná",
+      "skph": "kháng ná"
     },
     {
-      "th": "กระดานดํา",
-      "cz": "tabule (školní, černá)",
-      "sk": "tabuľa (školská, čierna)",
-      "czph": "kradán dam"
+      "cz": "vzadu",
+      "sk": "vzadu",
+      "th": "ข้างหลัง",
+      "czph": "kháng lang",
+      "skph": "kháng lang"
     },
     {
-      "th": "ชอล์ก",
-      "cz": "křída",
-      "sk": "krieda",
-      "czph": "čók"
+      "cz": "vedle",
+      "sk": "vedľa",
+      "th": "ข้าง ๆ",
+      "czph": "khang kháng",
+      "skph": "khang kháng"
     },
     {
-      "th": "แปรงลบกระดาน",
-      "cz": "houba (na tabuli)",
-      "sk": "houba (na tabuli)",
-      "czph": "préng lop kradán"
+      "cz": "vlevo (od)",
+      "sk": "vlevo (od)",
+      "th": "ข้างซ้าย",
+      "czph": "kháng sáj",
+      "skph": "kháng sáj"
     },
     {
-      "th": "บอร์ดประกาศ",
-      "cz": "nástěnka",
-      "sk": "nástenka",
-      "czph": "bót prakát"
+      "cz": "vpravo (od)",
+      "sk": "vpravo (od)",
+      "th": "ข้างขวา",
+      "czph": "kháng khvá",
+      "skph": "kháng khvá"
     },
     {
-      "th": "สมุด",
-      "cz": "sešit",
-      "sk": "zošit",
-      "czph": "samut"
+      "cz": "zde",
+      "sk": "tu",
+      "th": "ที่มี้",
+      "czph": "thý ný",
+      "skph": "thý ný"
     },
     {
-      "th": "หนังสือ",
-      "cz": "kniha",
-      "sk": "kniha",
-      "czph": "nangsú"
+      "cz": "právě zde, přesně",
+      "sk": "presne tu, presne",
+      "th": "ตรงนี้",
+      "czph": "trong ný",
+      "skph": "trong ný"
     },
     {
-      "th": "ตํารา /เรียน/",
-      "cz": "učebnice",
-      "sk": "učebnica",
-      "czph": "tamrá (rýjan)"
+      "cz": "tam",
+      "sk": "tam",
+      "th": "ที่นั่น",
+      "czph": "thý nan",
+      "skph": "thý nan"
     },
     {
-      "th": "ปากกาหมึกซึน",
-      "cz": "pero (plnící)",
-      "sk": "pero (plniaci)",
-      "czph": "pák ká múksún"
+      "cz": "tamhle",
+      "sk": "tamto",
+      "th": "ที่โน่น",
+      "czph": "thý nón",
+      "skph": "thý nón"
     },
     {
-      "th": "ปากกาลูกลื่น",
-      "cz": "pero (kuličkové)",
-      "sk": "pero (kuličkové)",
-      "czph": "pák ká lúk lún"
+      "cz": "vedle sebe, těsně",
+      "sk": "vedle sebe, těsně",
+      "th": "ติดข้าง",
+      "czph": "tyt kháng",
+      "skph": "tyt kháng"
     },
     {
-      "th": "นํ้าหมึก",
-      "cz": "inkoust",
-      "sk": "inkoust",
-      "czph": "nám múk"
+      "cz": "přes (co, něco)",
+      "sk": "cez (čo, niečo)",
+      "th": "ข้าม",
+      "czph": "khám",
+      "skph": "khám"
     },
     {
-      "th": "ดินสอ",
-      "cz": "tužka",
-      "sk": "ceruzka",
-      "czph": "dynsó"
+      "cz": "přímo, rovně",
+      "sk": "priamo, rovno",
+      "th": "ตรง",
+      "czph": "trong",
+      "skph": "trong"
     },
     {
-      "th": "ปากกาดินสอ",
-      "cz": "krajon (tužka)",
-      "sk": "krajón (ceruzka)",
-      "czph": "pák ká dynsó"
+      "cz": "na druhé straně",
+      "sk": "na druhej strane",
+      "th": "ฝั้งโน้น",
+      "czph": "fang nón",
+      "skph": "fang nón"
     },
     {
-      "th": "ยางลบ",
-      "cz": "guma (školní)",
-      "sk": "guma (školská)",
-      "czph": "jáng lop"
+      "cz": "na rohu",
+      "sk": "na rohu",
+      "th": "ตรงมุม",
+      "czph": "trongmum",
+      "skph": "trongmum"
     },
     {
-      "th": "ไม้บรรทัด",
-      "cz": "pravítko",
-      "sk": "pravidlo",
-      "czph": "máj banthat"
+      "cz": "před",
+      "sk": "pred",
+      "th": "ดา้ นหม้า",
+      "czph": "dán ná",
+      "skph": "dán ná"
     }
   ],
   "sentences": [
     {
-      "th": "นักเรียนกำลังเรียนหนังสือครับ",
-      "cz": "Studenti se učí.",
-      "sk": "Študenti sa učia.",
-      "czph": "nak rýjan kam lang rýjan nang sü khrap"
+      "th": "คำนี้แปลว่าอะไรครับ",
+      "cz": "Co znamená toto slovo?",
+      "sk": "Čo znamená toto slovo?",
+      "czph": "kham ný pén vá a raj khrap"
     },
     {
-      "th": "ฉันชอบวิชาภาษาไทยค่ะ",
-      "cz": "Mám ráda thajštinu.",
-      "sk": "Mám rada thajčinu.",
-      "czph": "čan čóp vi čá phá sá thaj kha"
+      "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
+      "cz": "Učím se thajsky.",
+      "sk": "Učím sa po thajsky.",
+      "czph": "čan kam lang rýjan phá sá thaj kha"
     },
     {
-      "th": "มหาวิทยาลัยนี้ใหญ่มากครับ",
-      "cz": "Tato univerzita je velmi velká.",
-      "sk": "Táto univerzita je veľmi veľká.",
-      "czph": "mahá vitjá laj ný jaj mák khrap"
+      "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
+      "cz": "Thajská výslovnost je trochu těžká.",
+      "sk": "Thajská výslovnosť je trochu ťažká.",
+      "czph": "phá sá thaj aok siang ják nyt nój"
+    },
+    {
+      "th": "ฉันเข้าใจแล้วครับ",
+      "cz": "Už rozumím.",
+      "sk": "Už rozumiem.",
+      "czph": "čan khao džaj léu khrap"
+    },
+    {
+      "th": "ขอบคุณที่สอนฉันค่ะ",
+      "cz": "Děkuji, že mě učíte.",
+      "sk": "Ďakujem, že ma učíte.",
+      "czph": "khóp khun thí són čan kha"
     }
   ]
 }

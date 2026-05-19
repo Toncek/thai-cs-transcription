@@ -1,149 +1,160 @@
 {
   "chapter_id": 60,
-  "title_cz": "Minulé události",
-  "title_sk": "Minulé udalosti",
-  "title_th": "เหตุการณ์ในอดีต",
+  "title_cz": "Zdravotní péče - léky",
+  "title_sk": "Zdravotní péče - léky",
+  "title_th": "Zdravotní péče - léky",
   "level": "pokročilý",
   "words": [
     {
-      "th": "หมากล้อม",
-      "cz": "hrát go",
-      "sk": "hrať go",
-      "czph": "mák lóm"
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "th": "การรักษาพยาบาล",
+      "czph": "kánraksá phajábán",
+      "skph": "kán raksá phajábán"
     },
     {
-      "th": "หมากรุก",
-      "cz": "hrát šachy",
-      "sk": "hrať šachy",
-      "czph": "mák ruk"
+      "cz": "nemocniční lůžko",
+      "sk": "nemocničné lôžko",
+      "th": "เตียงคนไข้",
+      "czph": "týjang khon khaj",
+      "skph": "týjang khon khaj"
     },
     {
-      "th": "หมากฮอส",
-      "cz": "hrát dámu",
-      "sk": "hrať dámy",
-      "czph": "mák hót"
+      "cz": "páska, závěs (med.)",
+      "sk": "páska, závěs (med.)",
+      "th": "ผ้าคล้องแขน",
+      "czph": "phá khlóng khén",
+      "skph": "phá khlóng khén"
     },
     {
-      "th": "ดํานํ้า",
-      "cz": "potápět se",
-      "sk": "potápať sa",
-      "czph": "dam nám"
+      "cz": "berle",
+      "sk": "berle",
+      "th": "ไม้คํ้ายัน",
+      "czph": "máj kham jan",
+      "skph": "máj kham jan"
     },
     {
-      "th": "กระดานโต้คลื่น",
-      "cz": "surfovat",
-      "sk": "surfovať",
-      "czph": "kradán tó khlún"
+      "cz": "sádra (med.)",
+      "sk": "sadra (med.)",
+      "th": "เฝัอก",
+      "czph": "fúak",
+      "skph": "fúak"
     },
     {
-      "th": "สะสมเหรียญ",
-      "cz": "sbírat mince",
-      "sk": "sbírat mince",
-      "czph": "sasom rýjan"
+      "cz": "lék",
+      "sk": "liek",
+      "th": "ยา",
+      "czph": "já",
+      "skph": "já"
     },
     {
-      "th": "ดูโทรทัศน์",
-      "cz": "sledovat TV (dívat se)",
-      "sk": "sledovať TV (pozerať sa)",
-      "czph": "dú thórathat"
+      "cz": "lék na nachlazení",
+      "sk": "liek na nachladnutie",
+      "th": "ยาแก้หวัด",
+      "czph": "já ké vat",
+      "skph": "já ké vat"
     },
     {
-      "th": "ตกปลา",
-      "cz": "rybařit",
-      "sk": "rybárčiť",
-      "czph": "tok plá"
+      "cz": "oční kapky",
+      "sk": "očné kvapky",
+      "th": "ยาหยอดตา",
+      "czph": "já jót tá",
+      "skph": "já jót tá"
     },
     {
-      "th": "ปลูกต้นไม้",
-      "cz": "zahradničit",
-      "sk": "záhradkárčiť",
-      "czph": "plúk tonmáj"
+      "cz": "vitamín",
+      "sk": "vitamín",
+      "th": "วิตามิน",
+      "czph": "vitamin",
+      "skph": "vitamin"
     },
     {
-      "th": "เลี้ยงสัตว์",
-      "cz": "chovat zvířata",
-      "sk": "chovať zvieratá",
-      "czph": "líjang sat"
+      "cz": "tobolka, tableta",
+      "sk": "tabletka",
+      "th": "แคปซูล",
+      "czph": "khépsún",
+      "skph": "khépsún"
     },
     {
-      "th": "ท่องเที่ยว",
-      "cz": "cestovat",
-      "sk": "cestovať",
-      "czph": "thóng thýjau"
+      "cz": "tableta",
+      "sk": "tabletka",
+      "th": "ยาเม็ด",
+      "czph": "já met",
+      "skph": "já met"
     },
     {
-      "th": "ถ่ายรูป",
-      "cz": "fotografovat",
-      "sk": "fotografovat",
-      "czph": "tháj rúp"
+      "cz": "mast (med.)",
+      "sk": "mast (med.)",
+      "th": "ยาทา",
+      "czph": "já thá",
+      "skph": "já thá"
     },
     {
-      "th": "สะสมของเก่า",
-      "cz": "sbírat starožitnosti",
-      "sk": "zbierať starožitnosti",
-      "czph": "sasom khong kau"
+      "cz": "antibiotika",
+      "sk": "antibiotiká",
+      "th": "ยาปฏิชีวนะ",
+      "czph": "já pathyčívaná",
+      "skph": "já pathyčívaná"
     },
     {
-      "th": "วาดรูป",
-      "cz": "kreslit",
-      "sk": "kresliť",
-      "czph": "vát rúp"
+      "cz": "lék proti horečce",
+      "sk": "liek proti horúčke",
+      "th": "ยาลดไข้",
+      "czph": "já lot khaj",
+      "skph": "já lot khaj"
     },
     {
-      "th": "ขี่จักรยาน",
-      "cz": "jezdit na kole",
-      "sk": "jazdiť na bicykli",
-      "czph": "khý džakraján"
+      "cz": "lék tišící bolest",
+      "sk": "lék tišící bolest",
+      "th": "ยาแก้ปวด",
+      "czph": "já ké puat",
+      "skph": "já ké puat"
     },
     {
-      "th": "กอล์ฟ",
-      "cz": "golf",
-      "sk": "golf",
-      "czph": "kóp"
+      "cz": "lék na zažívání",
+      "sk": "liek na trávenie",
+      "th": "ยาช่วยย่อย",
+      "czph": "já čúaj jój",
+      "skph": "já čúaj jój"
     },
     {
-      "th": "รักบี้",
-      "cz": "ragby",
-      "sk": "rugby",
-      "czph": "rakbí"
-    },
-    {
-      "th": "ปูงปอง",
-      "cz": "ping pong, stolní tenis",
-      "sk": "ping pong, stolný tenis",
-      "czph": "ping pong"
-    },
-    {
-      "th": "แข่งจักรยาน",
-      "cz": "závody na kole",
-      "sk": "závody na bicykli",
-      "czph": "khéng džakraján"
-    },
-    {
-      "th": "โบว์ลิ่ง",
-      "cz": "bowling, kuželky",
-      "sk": "bowling, kuželky",
-      "czph": "bóling"
+      "cz": "čínská medicína (přírod.)",
+      "sk": "čínská medicína (přírod.)",
+      "th": "ยาจีน",
+      "czph": "já džín",
+      "skph": "já džín"
     }
   ],
   "sentences": [
     {
-      "th": "เมื่อวานนี้ฝนตกหนักมากค่ะ",
-      "cz": "Včera silně pršelo.",
-      "sk": "Včera silno pršalo.",
-      "czph": "múa ván ný fon tok nak mák kha"
+      "th": "ต้องกินยาแก้อักเสบให้หมดนะครับ",
+      "cz": "Musíte dobrat antibiotika.",
+      "sk": "Musíte dobrať antibiotiká.",
+      "czph": "tóng kin já ké aksép haj mot na khrap"
     },
     {
-      "th": "ฉันเคยไปเชียงใหม่แล้วครับ",
-      "cz": "Už jsem byl v Chiang Mai.",
-      "sk": "Už som bol v Chiang Mai.",
-      "czph": "čan khéj paj čiang maj léu khrap"
+      "th": "มียาแก้ปวดไหมคะ",
+      "cz": "Máte léky proti bolesti?",
+      "sk": "Máte lieky proti bolesti?",
+      "czph": "mí já ké puat maj kha"
     },
     {
-      "th": "เขาลาออกไปแล้วครับ",
-      "cz": "Už dal výpověď.",
-      "sk": "Už dal výpoveď.",
-      "czph": "khau lá aok paj léu khrap"
+      "th": "ทายานี้วันละสองครั้ง",
+      "cz": "Aplikujte tuto mast dvakrát denně.",
+      "sk": "Aplikujte túto masť dvakrát denne.",
+      "czph": "thá já ný van la sóng khrang"
+    },
+    {
+      "th": "ยานี้กินก่อนอาหารเช้าค่ะ",
+      "cz": "Tento lék užívejte před snídaní.",
+      "sk": "Tento liek užívajte pred raňajkami.",
+      "czph": "já ný kin kón áhán čáo kha"
+    },
+    {
+      "th": "ร้านขายยาอยู่ตรงไหนครับ",
+      "cz": "Kde je lékárna?",
+      "sk": "Kde je lekáreň?",
+      "czph": "rán kháj já jú trong naj khrap"
     }
   ]
 }

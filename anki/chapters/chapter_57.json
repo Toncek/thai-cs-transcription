@@ -1,149 +1,181 @@
 {
   "chapter_id": 57,
-  "title_cz": "Množství a porovnání",
-  "title_sk": "Množstvo a porovnanie",
-  "title_th": "ปริมาณและการเปรียบเทียบ",
+  "title_cz": "Zdravotní péče - nemoci, choroby",
+  "title_sk": "Zdravotní péče - nemoci, choroby",
+  "title_th": "Zdravotní péče - nemoci, choroby",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ผ้าช็ดตัว",
-      "cz": "ručník",
-      "sk": "uterák",
-      "czph": "phá čet tua"
+      "cz": "zdravotní péče",
+      "sk": "zdravotná starostlivosť",
+      "th": "การรักษาพยาบาล",
+      "czph": "kánraksá phajábán",
+      "skph": "kán raksá phajábán"
     },
     {
-      "th": "ผ้าขนหนูเช็ดหน้า",
-      "cz": "osuška",
-      "sk": "osuška",
-      "czph": "phá khon nú čet ná"
+      "cz": "nemoc, choroba",
+      "sk": "choroba",
+      "th": "การเจ็บป็วย / โรค",
+      "czph": "kán džep púaj / rók",
+      "skph": "kán džep púaj / rók"
     },
     {
-      "th": "กระดาษชําระ",
-      "cz": "papír (toaletní)",
-      "sk": "papier (toaletný)",
-      "czph": "kradát čam rá"
+      "cz": "přenosná nemoc",
+      "sk": "přenosná nemoc",
+      "th": "โรคติดต่อ",
+      "czph": "rók tyt tó",
+      "skph": "rók tyt tó"
     },
     {
-      "th": "โถส้วม",
-      "cz": "mísa (záchodová)",
-      "sk": "miska (záchodová)",
-      "czph": "thó suam"
+      "cz": "bakterie",
+      "sk": "baktérie",
+      "th": "เชื้อโรค",
+      "czph": "čúa rók",
+      "skph": "čúa rók"
     },
     {
-      "th": "ปุ็มกดนํ้าชักโครก",
-      "cz": "splachovadlo",
-      "sk": "splachovadlo",
-      "czph": "pum kot nám čak khrók"
+      "cz": "plíseň (med.)",
+      "sk": "pleseň (med.)",
+      "th": "เชื้อรา",
+      "czph": "čúa rá",
+      "skph": "čúa rá"
     },
     {
-      "th": "กระบึ้อง",
-      "cz": "dlaždice, kachlík",
-      "sk": "dlažba, dlaždica",
-      "czph": "krabúang"
+      "cz": "virus",
+      "sk": "vírus",
+      "th": "เชื้อไวรัส",
+      "czph": "čúa vajras",
+      "skph": "čúa vajras"
     },
     {
-      "th": "เครื่องชั่งนํ่าหนัก",
-      "cz": "váha (osobní)",
-      "sk": "váha (osobná)",
-      "czph": "khrúang čang nám nak"
+      "cz": "jedovatý",
+      "sk": "jedovatý",
+      "th": "พิษ (มีพิษ)",
+      "czph": "phyt (mí phyt)",
+      "skph": "phyt (mí phyt)"
     },
     {
-      "th": "พรมเช็ดเท้า",
-      "cz": "koupelnová rohož",
-      "sk": "kúpeľňová rohož",
-      "czph": "phrom četháu"
+      "cz": "rakovina",
+      "sk": "rakovina",
+      "th": "มะเร็ง",
+      "czph": "mareng",
+      "skph": "mareng"
     },
     {
-      "th": "ตะกร้าใส่เสอึ้ ผ้า",
-      "cz": "koš (prádelní)",
-      "sk": "kôš (prádelný)",
-      "czph": "takrá saj súa phá"
+      "cz": "mrtvola",
+      "sk": "mrtvola",
+      "th": "ศพ",
+      "czph": "sop",
+      "skph": "sop"
     },
     {
-      "th": "ชําระล้าง",
-      "cz": "úklid, praní",
-      "sk": "upratovanie, pranie",
-      "czph": "čam ra láng"
+      "cz": "chřipka",
+      "sk": "chrípka",
+      "th": "ไข้หวัดใหญ่",
+      "czph": "khaj vat jaj",
+      "skph": "khaj vat jaj"
     },
     {
-      "th": "ที่รองรีด",
-      "cz": "žehlící prkno",
-      "sk": "žehliaca doska",
-      "czph": "thý róng rýt"
+      "cz": "angína",
+      "sk": "angína",
+      "th": "ต่อมทอลซิลอักเสบ",
+      "czph": "tomthónsin aksép",
+      "skph": "tomthónsin aksép"
     },
     {
-      "th": "เครื่องซักผ้า",
-      "cz": "pračka",
-      "sk": "pračka",
-      "czph": "khrúang sak phá"
+      "cz": "zápal plic",
+      "sk": "zápal pľúc",
+      "th": "ปอดอักเสบ",
+      "czph": "pót aksép",
+      "skph": "pót aksép"
     },
     {
-      "th": "เครื่องอบผ้า",
-      "cz": "ždímačka",
-      "sk": "šťavač",
-      "czph": "khrúang op phá"
+      "cz": "vysoký krevní tlak",
+      "sk": "vysoký krvný tlak",
+      "th": "ความดันโลหิตสูง",
+      "czph": "khvám dan lóhyt súng",
+      "skph": "khvám dan lóhyt súng"
     },
     {
-      "th": "ถังนํ้า",
-      "cz": "vědro, kbelík",
-      "sk": "vedro, kýbeľ",
-      "czph": "tháng nám"
+      "cz": "nízký krevní tlak",
+      "sk": "nízky krvný tlak",
+      "th": "ความดันโลหิตตํ่า",
+      "czph": "khvám dan lóhyt tam",
+      "skph": "khvám dan lóhyt tam"
     },
     {
-      "th": "ไม้กวาด",
-      "cz": "koště, smeták",
-      "sk": "metla, zametač",
-      "czph": "máj kvát"
+      "cz": "infarkt",
+      "sk": "infarkt",
+      "th": "หัวใจวาย",
+      "czph": "húa džaj váj",
+      "skph": "húa džaj váj"
     },
     {
-      "th": "ไม้ฦ๊พึ้น",
-      "cz": "mop (hadrový smeták)",
-      "sk": "mop (handrový zametač)",
-      "czph": "máj thú phún"
+      "cz": "cukrovka",
+      "sk": "cukrovka",
+      "th": "โรคเบาหวาน",
+      "czph": "rók báu ván",
+      "skph": "rók báu ván"
     },
     {
-      "th": "ไม้ขนไก่",
-      "cz": "smeták z peří",
-      "sk": "zametač z pier",
-      "czph": "máj khon kaj"
+      "cz": "leukémie",
+      "sk": "leukémia",
+      "th": "โรคมะเร็งในเม็ดโลหิต",
+      "czph": "rók maréng naj metlóhyt",
+      "skph": "rók maréng naj metlóhyt"
     },
     {
-      "th": "เตารีด",
-      "cz": "žehlička",
-      "sk": "žehlička",
-      "czph": "tau rýt"
+      "cz": "alergie",
+      "sk": "alergia",
+      "th": "โรคภูมิแพ้",
+      "czph": "rók phúm phé",
+      "skph": "rók phúm phé"
     },
     {
-      "th": "ผ้าขี้ริ้ว",
-      "cz": "hadr (na mytí)",
-      "sk": "handra (na umývanie)",
-      "czph": "phá khý ryu"
+      "cz": "neštovice",
+      "sk": "kiahne",
+      "th": "ไข้ทรพิษ",
+      "czph": "khaj thóraphyt",
+      "skph": "khaj thóraphyt"
     },
     {
-      "th": "ไม้หนีบผ้า",
-      "cz": "kolík na prádlo",
-      "sk": "špendlík na prádlo",
-      "czph": "máj nýp phá"
+      "cz": "obrna",
+      "sk": " obrna",
+      "th": "โรคโปลิโอ",
+      "czph": "rók pólió",
+      "skph": "rók pólió"
     }
   ],
   "sentences": [
     {
-      "th": "อันนี้ใหญ่กว่าครับ",
-      "cz": "Tento je větší.",
-      "sk": "Tento je väčší.",
-      "czph": "an ný jaj káu khrap"
+      "th": "เขาเป็นไข้หวัดใหญ่ครับ",
+      "cz": "Má chřipku.",
+      "sk": "Má chrípku.",
+      "czph": "khau pen khaj vat jaj khrap"
     },
     {
-      "th": "ฉันมีเงินน้อยมากค่ะ",
-      "cz": "Mám velmi málo peněz.",
-      "sk": "Mám veľmi málo peňazí.",
-      "czph": "čan mí gön nój mák kha"
+      "th": "ฉันมีอาการแพ้อาหารทะเลค่ะ",
+      "cz": "Mám alergii na mořské plody.",
+      "sk": "Mám alergiu na morské plody.",
+      "czph": "čan mí á kán phé á hán thalé kha"
     },
     {
-      "th": "กระเป๋าใบนี้หนักที่สุดครับ",
-      "cz": "Tato taška je nejtěžší.",
-      "sk": "Táto taška je najťažšia.",
-      "czph": "kona pao baj ný nak thí sut khrap"
+      "th": "โรคเบาหวานต้องควบคุมอาหาร",
+      "cz": "Při cukrovce musíte kontrolovat stravu.",
+      "sk": "Pri cukrovke musíte kontrolovať stravu.",
+      "czph": "rók báu ván tóng khuap khum á hán"
+    },
+    {
+      "th": "เขาปวดท้องเพราะอาหารเป็นพิษครับ",
+      "cz": "Bolí ho břicho z otravy jídlem.",
+      "sk": "Bolí ho brucho z otravy jedlom.",
+      "czph": "khau puat thóng phro á hán pen phit khrap"
+    },
+    {
+      "th": "ไอและเจ็บคอมากค่ะ",
+      "cz": "Mám kašel a velmi mě bolí v krku.",
+      "sk": "Mám kašeľ a veľmi ma bolí v krku.",
+      "czph": "aj le džep khó mák kha"
     }
   ]
 }

@@ -1,149 +1,181 @@
 {
   "chapter_id": 15,
-  "title_cz": "Město a místa",
-  "title_sk": "Mesto a miesta",
-  "title_th": "เมืองและสถานที่",
+  "title_cz": "Přídavná jména I",
+  "title_sk": "Přídavná jména I",
+  "title_th": "Přídavná jména I",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "เมือง",
-      "cz": "město",
-      "sk": "mesto",
-      "czph": "múang"
+      "cz": "přídavná jména",
+      "sk": "prídavné mená",
+      "th": "คุณศัพท์",
+      "czph": "khunasap",
+      "skph": "khunasap"
     },
     {
-      "th": "สี่แยก",
-      "cz": "křižovatka (4 cest)",
-      "sk": "krížovatka (4 cesty)",
-      "czph": "sí jék"
+      "cz": "velký",
+      "sk": "veľký",
+      "th": "ใหญ่",
+      "czph": "jaj",
+      "skph": "jaj"
     },
     {
-      "th": "ทางแยก",
-      "cz": "křižovatka (obecně)",
-      "sk": "křižovatka (obecně)",
-      "czph": "tháng jék"
+      "cz": "malý",
+      "sk": "malý",
+      "th": "เล็ก",
+      "czph": "lek",
+      "skph": "lek"
     },
     {
-      "th": "สัญญาณไฟจราจร",
-      "cz": "semafor",
-      "sk": "semafor",
-      "czph": "sanján faj džarádžon"
+      "cz": "drahý",
+      "sk": "drahý",
+      "th": "แพง",
+      "czph": "phéng",
+      "skph": "phéng"
     },
     {
-      "th": "ถนน",
-      "cz": "silnice, ulice",
-      "sk": "cesta, ulica",
-      "czph": "thanon"
+      "cz": "levný",
+      "sk": "lacný",
+      "th": "ถูก",
+      "czph": "thúk",
+      "skph": "thúk"
     },
     {
-      "th": "ทางเดินเท้า",
-      "cz": "chodník",
-      "sk": "chodník",
-      "czph": "tháng dén tháu"
+      "cz": "horký",
+      "sk": "horúci",
+      "th": "ร้อน",
+      "czph": "rón",
+      "skph": "rón"
     },
     {
-      "th": "ทางข้าม",
-      "cz": "přechod (zebra)",
-      "sk": "prechod (zebra)",
-      "czph": "tháng khám"
+      "cz": "studený",
+      "sk": "studený",
+      "th": "หนาว",
+      "czph": "náu",
+      "skph": "náu"
     },
     {
-      "th": "ไฟถนน",
-      "cz": "světlo pouliční",
-      "sk": "ulicové svetlo",
-      "czph": "faj thanon"
+      "cz": "chladný",
+      "sk": "chladný",
+      "th": "เย็น",
+      "czph": "jen",
+      "skph": "jen"
     },
     {
-      "th": "เสาไฟฟา",
-      "cz": "sloup elektrický",
-      "sk": "sloup elektrický",
-      "czph": "sau faj fá"
+      "cz": "teplý, vlažný",
+      "sk": "teplý, vlažný",
+      "th": "อุ่น",
+      "czph": "un",
+      "skph": "un"
     },
     {
-      "th": "ตู้โทรศัพท์สาธารณะ",
-      "cz": "telefonní budka",
-      "sk": "telefonná búdka",
-      "czph": "tú thórasap sáthárana"
+      "cz": "vysoký",
+      "sk": "vysoký",
+      "th": "สูง",
+      "czph": "súng",
+      "skph": "súng"
     },
     {
-      "th": "สะพานลอย (คนข้ม)",
-      "cz": "nadchod",
-      "sk": "nadchod",
-      "czph": "saphán lój (khon khám)"
+      "cz": "nízký",
+      "sk": "nízky",
+      "th": "เตี้ย",
+      "czph": "tyja",
+      "skph": "tyja"
     },
     {
-      "th": "สะพานข้ามทางแยก",
-      "cz": "pochod",
-      "sk": "pochod",
-      "czph": "saphán khám tháng jék"
+      "cz": "dlouhý",
+      "sk": "dlhý",
+      "th": "ยาว",
+      "czph": "jáu",
+      "skph": "jáu"
     },
     {
-      "th": "ห้างสรรพสินค้า",
-      "cz": "obchodní dům",
-      "sk": "obchodný dom",
-      "czph": "hángsapphasin khá"
+      "cz": "krátký",
+      "sk": "krátky",
+      "th": "สั้น",
+      "czph": "san",
+      "skph": "san"
     },
     {
-      "th": "ร้านขายของ",
-      "cz": "obchod",
-      "sk": "obchod",
-      "czph": "rán kháj khóng"
+      "cz": "rychlý",
+      "sk": "rýchly",
+      "th": "เร็ว",
+      "czph": "reu",
+      "skph": "reu"
     },
     {
-      "th": "ตู้โชว์",
-      "cz": "výkladní skříň",
-      "sk": "výkladní skříň",
-      "czph": "tú čó"
+      "cz": "pomalý",
+      "sk": "pomalý",
+      "th": "ช้า",
+      "czph": "čá",
+      "skph": "čá"
     },
     {
-      "th": "โรงแรม",
-      "cz": "hotel",
-      "sk": "hotel",
-      "czph": "róng rém"
+      "cz": "nový",
+      "sk": "nový",
+      "th": "ใหม่",
+      "czph": "maj",
+      "skph": "maj"
     },
     {
-      "th": "โรงพยาบาล",
-      "cz": "nemocnice",
-      "sk": "nemocnica",
-      "czph": "róng pha já bán"
+      "cz": "starý",
+      "sk": "starý",
+      "th": "เก่า",
+      "czph": "kau",
+      "skph": "kau"
     },
     {
-      "th": "ตู้จดหมาย",
-      "cz": "poštovní schránka",
-      "sk": "poštová schránka",
-      "czph": "tú džotmáj"
+      "cz": "snadný",
+      "sk": "ľahký",
+      "th": "ง่าย",
+      "czph": "ngáj",
+      "skph": "ngáj"
     },
     {
-      "th": "อาคารสํานักงาน",
-      "cz": "úřad (budova)",
-      "sk": "úrad (budova)",
-      "czph": "ákhán samnak ngán"
+      "cz": "těžký, obtížný",
+      "sk": "ťažký, náročný",
+      "th": "ยาก",
+      "czph": "ják",
+      "skph": "ják"
     },
     {
-      "th": "ที่จอดรถ",
-      "cz": "parkoviště",
-      "sk": "parkovisko",
-      "czph": "thý džót rot"
+      "cz": "světlý",
+      "sk": "svetlý",
+      "th": "สว่าง",
+      "czph": "saváng",
+      "skph": "saváng"
     }
   ],
   "sentences": [
     {
-      "th": "เมืองนี้สวยมากครับ",
-      "cz": "Toto město je velmi krásné.",
-      "sk": "Toto mesto je veľmi krásne.",
-      "czph": "múang ný suaj mák khrap"
+      "th": "บ้านของเขาสวยมากครับ",
+      "cz": "Jeho dům je velmi krásný.",
+      "sk": "Jeho dom je veľmi krásny.",
+      "czph": "bán khóng khau suaj mák khrap"
     },
     {
-      "th": "ฉันอยากไปเที่ยวที่นั่นค่ะ",
-      "cz": "Chci tam jet na výlet.",
-      "sk": "Chcem tam ísť na výlet.",
-      "czph": "čan ják paj thiau thí nan kha"
+      "th": "อาหารร้านนี้อร่อยที่สุด",
+      "cz": "Jídlo v této restauraci je nejchutnější.",
+      "sk": "Jedlo v tejto reštaurácii je najchutnejšie.",
+      "czph": "á hán rán ný arój thí sut"
     },
     {
-      "th": "โรงแรมอยู่ใกล้ตลาดครับ",
-      "cz": "Hotel je blízko trhu.",
-      "sk": "Hotel je blízko trhu.",
-      "czph": "róng rém jú klaj (vyslov klesající tón) talát khrap"
+      "th": "วันนี้อากาศร้อนมากค่ะ",
+      "cz": "Dnes je velmi horké počasí.",
+      "sk": "Dnes je veľmi horúce počasie.",
+      "czph": "van ný ákát rón mák kha"
+    },
+    {
+      "th": "แมวตัวนั้นน่ารักจัง",
+      "cz": "Ta kočka je tak roztomilá.",
+      "sk": "Tá mačka je taká roztomilá.",
+      "czph": "maéu túa nan ná rak džang"
+    },
+    {
+      "th": "กระเป๋าใบนี้ราคาแพงเกินไปครับ",
+      "cz": "Tato taška je příliš drahá.",
+      "sk": "Táto taška je príliš drahá.",
+      "czph": "kona pao baj ný rá khá phéng kön paj khrap"
     }
   ]
 }

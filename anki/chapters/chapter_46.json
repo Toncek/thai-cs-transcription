@@ -1,149 +1,181 @@
 {
   "chapter_id": 46,
-  "title_cz": "Zeměpis",
-  "title_sk": "Zemepis",
-  "title_th": "ภูมิศาสตร์",
+  "title_cz": "Nákupy, obchod",
+  "title_sk": "Nákupy, obchod",
+  "title_th": "Nákupy, obchod",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ภูมิศาสตร์",
-      "cz": "zeměpis",
-      "sk": "geografia",
-      "czph": "phúmisásat"
+      "cz": "nákupy",
+      "sk": "nákupy",
+      "th": "ซื้อของ",
+      "czph": "sú khóng",
+      "skph": "sú khóng"
     },
     {
-      "th": "แผนที่",
-      "cz": "mapa",
-      "sk": "mapa",
-      "czph": "phén thý"
+      "cz": "zaměstnanec obchodu",
+      "sk": "zamestnanec obchodu",
+      "th": "พนักงานขายของ",
+      "czph": "phanak ngán kháj khóng",
+      "skph": "phanak ngán kháj khóng"
     },
     {
-      "th": "สมุดแผนที่",
-      "cz": "atlas",
-      "sk": "atlas",
-      "czph": "samut phén thý"
+      "cz": "pokladní",
+      "sk": "pokladní",
+      "th": "แคชเชียร์",
+      "czph": "khétčíja",
+      "skph": "khétčíja"
     },
     {
-      "th": "ลูกกลม",
-      "cz": "globus",
-      "sk": "guľa",
-      "czph": "lúk klom"
+      "cz": "zákazník",
+      "sk": "zákazník",
+      "th": "ลูกค้า",
+      "czph": "lúk khá",
+      "skph": "lúk khá"
     },
     {
-      "th": "ประเทศ",
-      "cz": "stát, země",
-      "sk": "štát, krajina",
-      "czph": "prathét"
+      "cz": "taška (nákupní)",
+      "sk": "taška (nákupná)",
+      "th": "ถุง",
+      "czph": "thung",
+      "skph": "thung"
     },
     {
-      "th": "เมืองหลวง",
-      "cz": "město, hlavní",
-      "sk": "mesto, hlavné",
-      "czph": "múang lúang"
+      "cz": "košík (nákupní)",
+      "sk": "košík (nákupný)",
+      "th": "ตะกร้า",
+      "czph": "takrá",
+      "skph": "takrá"
     },
     {
-      "th": "กรุง",
-      "cz": "město, metropole",
-      "sk": "město, metropole",
-      "czph": "krung"
+      "cz": "vozík (nákupní)",
+      "sk": "vozík (nákupný)",
+      "th": "รถเข็น",
+      "czph": "rot khen",
+      "skph": "rot khen"
     },
     {
-      "th": "นคร",
-      "cz": "město (samosprávní)",
-      "sk": "mesto (samosprávne)",
-      "czph": "nakhon"
+      "cz": "chléb",
+      "sk": "chlieb",
+      "th": "ขนมปัง",
+      "czph": "khanom pang",
+      "skph": "khanom pang"
     },
     {
-      "th": "บุรี",
-      "cz": "město (velké)",
-      "sk": "mesto (veľké)",
-      "czph": "burý"
+      "cz": "pečivo",
+      "sk": "pečivo",
+      "th": "คุ้กกี้",
+      "czph": "khuk ký",
+      "skph": "khuk ký"
     },
     {
-      "th": "หมู่บ้าน",
-      "cz": "vesnice",
-      "sk": "dedina",
-      "czph": "mú bán"
+      "cz": "moučník",
+      "sk": "múčník",
+      "th": "เค้ก",
+      "czph": "khék",
+      "skph": "khék"
     },
     {
-      "th": "จังหวัด",
-      "cz": "kraj, provincie",
-      "sk": "kraj, provincia",
-      "czph": "džang vat"
+      "cz": "sušenky",
+      "sk": "sušienky",
+      "th": "ขนมปังกรอบ",
+      "czph": "khanom pang króp",
+      "skph": "khanom pang króp"
     },
     {
-      "th": "อําเภอ",
-      "cz": "okres",
-      "sk": "okres",
-      "czph": "amphé"
+      "cz": "šunka",
+      "sk": "šunka",
+      "th": "แฮม",
+      "czph": "hém",
+      "skph": "hém"
     },
     {
-      "th": "เขตแดน",
-      "cz": "hranice",
-      "sk": "hranice",
-      "czph": "khét dén"
+      "cz": "slanina",
+      "sk": "slanina",
+      "th": "เบคอน",
+      "czph": "békhón",
+      "skph": "békhón"
     },
     {
-      "th": "ทางด่วน",
-      "cz": "dálnice",
-      "sk": "diaľnica",
-      "czph": "tháng duan"
+      "cz": "klobása",
+      "sk": "klobása",
+      "th": "ไส้กรอก",
+      "czph": "sajkrók",
+      "skph": "sajkrók"
     },
     {
-      "th": "ทางหลวง",
-      "cz": "dálnice, výpadovka",
-      "sk": "diaľnica, výjazd",
-      "czph": "tháng lúang"
+      "cz": "marmeláda",
+      "sk": "marmeláda",
+      "th": "แยม",
+      "czph": "jém",
+      "skph": "jém"
     },
     {
-      "th": "ทางรถไฟ",
-      "cz": "železnice",
-      "sk": "železnice",
-      "czph": "tháng rot faj"
+      "cz": "máslo",
+      "sk": "maslo",
+      "th": "เนย",
+      "czph": "néj",
+      "skph": "néj"
     },
     {
-      "th": "ลําธาร",
-      "cz": "potok",
-      "sk": "potok",
-      "czph": "lam thán"
+      "cz": "sýr",
+      "sk": "syr",
+      "th": "เนยแข็ง",
+      "czph": "néj khéng",
+      "skph": "néj khéng"
     },
     {
-      "th": "บ่อเสี้ยงปสา",
-      "cz": "rybník (chovný)",
-      "sk": "rybník (chovný)",
-      "czph": "bó líjang plá"
+      "cz": "džus",
+      "sk": "džús",
+      "th": "นํ้าผลไม้",
+      "czph": "nám phonlamáj",
+      "skph": "nám phonlamáj"
     },
     {
-      "th": "บึง",
-      "cz": "vodní nádrž (větší)",
-      "sk": "vodná nádrž (väčšia)",
-      "czph": "bung"
+      "cz": "mléko",
+      "sk": "mlieko",
+      "th": "นม",
+      "czph": "nom",
+      "skph": "nom"
     },
     {
-      "th": "(ภู)เขา",
-      "cz": "hora",
-      "sk": "hora",
-      "czph": "(phú) khao"
+      "cz": "zmrzlina",
+      "sk": "zmrzlina",
+      "th": "ไอศกรีม",
+      "czph": "ajskrým",
+      "skph": "ajskrým"
     }
   ],
   "sentences": [
     {
-      "th": "ประเทศไทยอยู่ในเอเชียครับ",
-      "cz": "Thajsko je v Asii.",
-      "sk": "Thajsko je v Ázii.",
-      "czph": "pona thét thaj jú naj é čia khrap"
+      "th": "ฉันอยากไปเดินห้างสรรพสินค้าค่ะ",
+      "cz": "Chci se projít po nákupním centru.",
+      "sk": "Chcem sa prejsť po nákupnom centre.",
+      "czph": "čan ják paj dön hángsapphasin khá kha"
     },
     {
-      "th": "ทะเลที่นี่สวยมากค่ะ",
-      "cz": "Moře tady je velmi krásné.",
-      "sk": "More tu je veľmi krásne.",
-      "czph": "tha lé thí ný suaj mák kha"
+      "th": "เสื้อตัวนี้ลดราคาไหมครับ",
+      "cz": "Je tato košile ve slevě?",
+      "sk": "Je táto košeľa v zľave?",
+      "czph": "súa túa ný lot rákhá maj khrap"
     },
     {
-      "th": "ภูเขาสูงมากครับ",
-      "cz": "Hora je velmi vysoká.",
-      "sk": "Hora je veľmi vysoká.",
-      "czph": "phú khau súng mák khrap"
+      "th": "ตะกร้าช้อปปิ้งอยู่ตรงไหนคะ",
+      "cz": "Kde jsou nákupní košíky?",
+      "sk": "Kde sú nákupné košíky?",
+      "czph": "takrá čóp ping jú trong naj kha"
+    },
+    {
+      "th": "จ่ายด้วยบัตรเครดิตได้ไหมครับ",
+      "cz": "Mohu platit kreditní kartou?",
+      "sk": "Môžem platiť kreditnou kartou?",
+      "czph": "džáj dúaj bat khrédyt daj maj khrap"
+    },
+    {
+      "th": "ขอใบเสร็จรับเงินด้วยค่ะ",
+      "cz": "Prosím, dejte mi účtenku.",
+      "sk": "Prosím, dajte mi účtenku.",
+      "czph": "khó baj set rap ngen dúaj kha"
     }
   ]
 }

@@ -1,149 +1,181 @@
 {
   "chapter_id": 31,
-  "title_cz": "Internet a média",
-  "title_sk": "Internet a médiá",
-  "title_th": "อินเทอร์เน็ตและสื่อ",
+  "title_cz": "Kuchyně",
+  "title_sk": "Kuchyně",
+  "title_th": "Kuchyně",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "เว้นแต่",
-      "cz": "kromě",
-      "sk": "okrem",
-      "czph": "vén té"
+      "cz": "kuchyně",
+      "sk": "kuchyň",
+      "th": "ห้องครัว",
+      "czph": "hóng khrúa",
+      "skph": "hóng khrúa"
     },
     {
-      "th": "ยกเว้น",
-      "cz": "kromě",
-      "sk": "okrem",
-      "czph": "jok vén"
+      "cz": "sporák",
+      "sk": "sporák",
+      "th": "เตา",
+      "czph": "tau",
+      "skph": "tau"
     },
     {
-      "th": "จาก",
-      "cz": "z (odkud)",
-      "sk": "z (odkiaľ)",
-      "czph": "džák"
+      "cz": "trouba (u kamen)",
+      "sk": "trouba (u kamen)",
+      "th": "เตาอบ",
+      "czph": "tau op",
+      "skph": "tau op"
     },
     {
-      "th": "ใน",
-      "cz": "v (uvnitř)",
-      "sk": "v (vnútri)",
-      "czph": "naj"
+      "cz": "gril (u kamen)",
+      "sk": "gril (pri kameni)",
+      "th": "เตาปู๊ง",
+      "czph": "tau ping",
+      "skph": "tau ping"
     },
     {
-      "th": "ภายใน",
-      "cz": "v",
-      "sk": "v",
-      "czph": "pháj naj"
+      "cz": "odpadkový koš",
+      "sk": "odpadkový kôš",
+      "th": "ถังขยะ",
+      "czph": "thang khaja",
+      "skph": "thang khaja"
     },
     {
-      "th": "บน",
-      "cz": "na",
-      "sk": "na",
-      "czph": "bon"
+      "cz": "hořák (u sporáku)",
+      "sk": "horák (pri sporáku)",
+      "th": "หัวแก๊ส",
+      "czph": "húa két",
+      "skph": "húa két"
     },
     {
-      "th": "ใต้",
-      "cz": "pod",
-      "sk": "pod",
-      "czph": "táj"
+      "cz": "konvice",
+      "sk": "konvice",
+      "th": "กาต้มนํ้า",
+      "czph": "ká tom nám",
+      "skph": "ká tom nám"
     },
     {
-      "th": "ที",
-      "cz": "do (místně)",
-      "sk": "do (miestne)",
-      "czph": "thý"
+      "cz": "pánev na pečení",
+      "sk": "panvica na pečenie",
+      "th": "กระทะ",
+      "czph": "kratha",
+      "skph": "kratha"
     },
     {
-      "th": "ทิศ",
-      "cz": "k (směrem k …)",
-      "sk": "k (smerom k …)",
-      "czph": "thyt"
+      "cz": "mikrovlnná trouba",
+      "sk": "mikrovlnná trouba",
+      "th": "เตาไมโครเวฟ",
+      "czph": "tau majkhró vép",
+      "skph": "tau majkhró vép"
     },
     {
-      "th": "ตาม",
-      "cz": "podél, po",
-      "sk": "popri, po",
-      "czph": "thám"
+      "cz": "moždíř",
+      "sk": "mlynček",
+      "th": "ครก",
+      "czph": "khrok",
+      "skph": "khrok"
     },
     {
-      "th": "ทาง",
-      "cz": "čím, s čím, přes, skrz",
-      "sk": "čím, s čím, cez, skrz",
-      "czph": "tháng"
+      "cz": "dřevěný tlouk",
+      "sk": "drevený tlouč",
+      "th": "สาก",
+      "czph": "sák",
+      "skph": "sák"
     },
     {
-      "th": "ด้วย",
-      "cz": "čím (pomocí čeho)",
-      "sk": "čím (pomocou čoho)",
-      "czph": "dúaj"
+      "cz": "el. hrnec na rýži",
+      "sk": "el. hrniec na ryžu",
+      "th": "หม้อหุงข้าวไฟฟา",
+      "czph": "mó hung kháu fajfá",
+      "skph": "mó hung kháu fajfá"
     },
     {
-      "th": "ทําด้วย",
-      "cz": "vyrobeno z čeho",
-      "sk": "vyrobeno z čeho",
-      "czph": "tham dúaj"
+      "cz": "prkénko na krájení",
+      "sk": "doska na krájanie",
+      "th": "เขียง",
+      "czph": "khyjang",
+      "skph": "khyjang"
     },
     {
-      "th": "เพือ",
-      "cz": "aby, proto aby",
-      "sk": "aby, preto aby",
-      "czph": "phúa"
+      "cz": "ocet",
+      "sk": "ocot",
+      "th": "นํ้าส้มสายช ู",
+      "czph": "nám som sájčú",
+      "skph": "nám som sáj čú"
     },
     {
-      "th": "ให",
-      "cz": "aby, proto aby",
-      "sk": "aby, preto aby",
-      "czph": "haj"
+      "cz": "rybí omáčka",
+      "sk": "rybí omáčka",
+      "th": "มํ้าปลา",
+      "czph": "nám plá",
+      "skph": "nám plá"
     },
     {
-      "th": "เพือว่า",
-      "cz": "aby, proto aby",
-      "sk": "aby, preto aby",
-      "czph": "phúa vá"
+      "cz": "sojová omáčka",
+      "sk": "sójová omáčka",
+      "th": "ซีอวิ๊ ญี่ปุ็น",
+      "czph": "sí íju jípun",
+      "skph": "sí íju jípun"
     },
     {
-      "th": "เพือให",
-      "cz": "aby, proto aby",
-      "sk": "aby, preto aby",
-      "czph": "phúa haj"
+      "cz": "omáčka (obecně)",
+      "sk": "omáčka (všeobecne)",
+      "th": "ซ้อส",
+      "czph": "sót",
+      "skph": "sót"
     },
     {
-      "th": "เพราะ",
-      "cz": "proto",
-      "sk": "preto",
-      "czph": "phro"
+      "cz": "nůž",
+      "sk": "nôž",
+      "th": "มีด",
+      "czph": "mít",
+      "skph": "mít"
     },
     {
-      "th": "เพราะฉะนั้น",
-      "cz": "proto",
-      "sk": "preto",
-      "czph": "phro ča nan"
+      "cz": "toustovač",
+      "sk": "toastovač",
+      "th": "เตาปู๊งขนมปัง",
+      "czph": "tau ping khanom pang",
+      "skph": "tau ping khanom pang"
     },
     {
-      "th": "เพราะว่า",
-      "cz": "protože",
-      "sk": "pretože",
-      "czph": "phro vá"
+      "cz": "police",
+      "sk": "polica",
+      "th": "ชั้นวางของ",
+      "czph": "čán váng khóng",
+      "skph": "čán váng khóng"
     }
   ],
   "sentences": [
     {
-      "th": "มีอินเทอร์เน็ตไหมครับ",
-      "cz": "Máte tu internet?",
-      "sk": "Máte tu internet?",
-      "czph": "mí in théó net maj khrap"
+      "th": "ฉันกำลังทำอาหารในห้องครัวค่ะ",
+      "cz": "Právě vařím v kuchyni.",
+      "sk": "Práve varím v kuchyni.",
+      "czph": "čan kam lang tham á hán naj hóng khrúa kha"
     },
     {
-      "th": "ฉันชอบดูข่าวตอนเช้าค่ะ",
-      "cz": "Ráda sleduji ranní zprávy.",
-      "sk": "Rada sledujem ranné správy.",
-      "czph": "čan čóp dú kháu tón čao kha"
+      "th": "ตู้เย็นมีน้ำเย็นไหมครับ",
+      "cz": "Je v lednici studená voda?",
+      "sk": "Je v chladničke studená voda?",
+      "czph": "tú jen mí nam jen maj khrap"
     },
     {
-      "th": "ส่งอีเมลมาให้ฉันนะ",
-      "cz": "Pošli mi email.",
-      "sk": "Pošli mi email.",
-      "czph": "song í mén má haj čan na"
+      "th": "จานอยู่บนโต๊ะกินข้าว",
+      "cz": "Talíře jsou na jídelním stole.",
+      "sk": "Taniere sú na jedálenskom stole.",
+      "czph": "džán jú bon to kin kháu"
+    },
+    {
+      "th": "ช่วยล้างแก้วให้หน่อยค่ะ",
+      "cz": "Prosím, umyj sklenice.",
+      "sk": "Prosím, umy poháre.",
+      "czph": "čuaj láng kaéu haj nój kha"
+    },
+    {
+      "th": "เตาแก๊สใช้งานได้ดีครับ",
+      "cz": "Plynový sporák funguje dobře.",
+      "sk": "Plynový sporák funguje dobre.",
+      "czph": "tau két čaj gán daj dý khrap"
     }
   ]
 }

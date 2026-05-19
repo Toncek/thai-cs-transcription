@@ -1,149 +1,181 @@
 {
   "chapter_id": 35,
-  "title_cz": "Pošta a doručování",
-  "title_sk": "Pošta a doručovanie",
-  "title_th": "ไปรษณีย์และการจัดส่ง",
+  "title_cz": "Obaly",
+  "title_sk": "Obaly",
+  "title_th": "Obaly",
   "level": "mírně pokročilý",
   "words": [
     {
-      "th": "ก่อนถึง",
-      "cz": "dříve",
-      "sk": "skôr",
-      "czph": "kón thúng"
+      "cz": "obaly",
+      "sk": "obaly",
+      "th": "ภาชนะ",
+      "czph": "pháčana",
+      "skph": "pháčana"
     },
     {
-      "th": "เลยไป",
-      "cz": "napřed",
-      "sk": "napred",
-      "czph": "lé paj"
+      "cz": "krabice",
+      "sk": "krabice",
+      "th": "กล่องกระดาษ",
+      "czph": "klóng kradát",
+      "skph": "klóng kradát"
     },
     {
-      "th": "หลัง (จาก)",
-      "cz": "potom",
-      "sk": "potom",
-      "czph": "lang (džák)"
+      "cz": "taška (papírová)",
+      "sk": "taška (papírová)",
+      "th": "ถุงกระดาษ",
+      "czph": "thung kradát",
+      "skph": "thung kradát"
     },
     {
-      "th": "เสมอ",
-      "cz": "vždy",
-      "sk": "vždy",
-      "czph": "samoé"
+      "cz": "taška (plastiková)",
+      "sk": "taška (plastová)",
+      "th": "ถุงพลาสติก",
+      "czph": "thung phlástyk",
+      "skph": "thung phlástyk"
     },
     {
-      "th": "บ่อย",
-      "cz": "často",
-      "sk": "často",
-      "czph": "bój"
+      "cz": "láhev",
+      "sk": "fľaša",
+      "th": "ขวด",
+      "czph": "khúat",
+      "skph": "khúat"
     },
     {
-      "th": "ปกติ",
-      "cz": "obvykle",
-      "sk": "zvyčajne",
-      "czph": "pokaty"
+      "cz": "plechovka",
+      "sk": "plechovka",
+      "th": "กระปอง",
+      "czph": "krapóng",
+      "skph": "krapóng"
     },
     {
-      "th": "ประจํา",
-      "cz": "stále (opakovaně)",
-      "sk": "stále (opakovane)",
-      "czph": "pradžam"
+      "cz": "kelímek (papírový)",
+      "sk": "kelímek (papierový)",
+      "th": "ถ้งยกระดาษ",
+      "czph": "thuaj kradát",
+      "skph": "thuaj kradát"
     },
     {
-      "th": "บางครั้ง",
-      "cz": "někdy",
-      "sk": "niekedy",
-      "czph": "báng khrang"
+      "cz": "termoska",
+      "sk": "termoska",
+      "th": "กระติกนํ้าร้อน",
+      "czph": "kratyk nám rón",
+      "skph": "kratyk nám rón"
     },
     {
-      "th": "ไม่เคย",
-      "cz": "nikdy",
-      "sk": "nikdy",
-      "czph": "maj khoéj"
+      "cz": "celofán, mikrotén",
+      "sk": "celofán, mikrotén",
+      "th": "แร๊ป",
+      "czph": "rép",
+      "skph": "rép"
     },
     {
-      "th": "สี",
-      "cz": "barvy",
-      "sk": "farby",
-      "czph": "sí"
+      "cz": "hliníková fólie",
+      "sk": "hliníková fólia",
+      "th": "กระดาษฟอยล์",
+      "czph": "kradát fój",
+      "skph": "kradát fój"
     },
     {
-      "th": "สีขาว",
-      "cz": "bílý",
-      "sk": "biely",
-      "czph": "sí kháu"
+      "cz": "odpadkový koš",
+      "sk": "odpadkový kôš",
+      "th": "ถังขยะ",
+      "czph": "thang khaja",
+      "skph": "thang khaja"
     },
     {
-      "th": "สีเหลือง",
-      "cz": "žlutý",
-      "sk": "žltý",
-      "czph": "sí lúang"
+      "cz": "vědro, kbelík",
+      "sk": "vedro, kýbel",
+      "th": "ถังนํ้า",
+      "czph": "tháng nám",
+      "skph": "tháng nám"
     },
     {
-      "th": "สีกากี",
-      "cz": "béžový",
-      "sk": "béžový",
-      "czph": "sí káký"
+      "cz": "koš, košíček",
+      "sk": "kôš, košík",
+      "th": "ตะกร้า",
+      "czph": "takrá",
+      "skph": "takrá"
     },
     {
-      "th": "สีส้ม",
-      "cz": "oranžový, pomeranč.",
-      "sk": "oranžový, pomarančový",
-      "czph": "sí som"
+      "cz": "zás. na papír.ubrousky",
+      "sk": "zás. na papierové obrúsky",
+      "th": "กล่องทิชชู",
+      "czph": "klóng thytčú",
+      "skph": "klóng thytčú"
     },
     {
-      "th": "สีชมพ ู",
-      "cz": "růžový",
-      "sk": "ružový",
-      "czph": "sí čomphú"
+      "cz": "přepravka (dřevěná)",
+      "sk": "přepravka (dřevěná)",
+      "th": "ลังไม้",
+      "czph": "lang máj",
+      "skph": "lang máj"
     },
     {
-      "th": "สีแดง",
-      "cz": "červený",
-      "sk": "červený",
-      "czph": "sí déng"
+      "cz": "taška (nákupní)",
+      "sk": "taška (nákupná)",
+      "th": "ถุงช้อปปู๊ง",
+      "czph": "klóng čóping",
+      "skph": "klóng čóping"
     },
     {
-      "th": "สีม่วง",
-      "cz": "fialový, purpurový",
-      "sk": "fialový, purpurový",
-      "czph": "sí muang"
+      "cz": "kufr",
+      "sk": "kufor",
+      "th": "กระเปาเดินทาง",
+      "czph": "krapau déntháng",
+      "skph": "krapau déntháng"
     },
     {
-      "th": "สีนํ้า",
-      "cz": "modrý, světle",
-      "sk": "modrý, svetlý",
-      "czph": "sí nám"
+      "cz": "peněženka",
+      "sk": "peňaženka",
+      "th": "กระเปาสตางค์",
+      "czph": "krapau satáng",
+      "skph": "krapau satáng"
     },
     {
-      "th": "สีฟา",
-      "cz": "modrý",
-      "sk": "modrý",
-      "czph": "sí fá"
+      "cz": "kapsa (u košile)",
+      "sk": "kapsa (pri košeli)",
+      "th": "กระเปาเสึ้อ",
+      "czph": "krapau súa",
+      "skph": "krapau súa"
     },
     {
-      "th": "สีนํ้าเงิน",
-      "cz": "modrý, tmavě",
-      "sk": "modrý, tmavý",
-      "czph": "sí nám ngoén"
+      "cz": "šálek, hrnek",
+      "sk": "šálka, hrnček",
+      "th": "ถ้วย",
+      "czph": "thuaj",
+      "skph": "thuaj"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันอยากส่งพัสดุครับ",
-      "cz": "Chci poslat balík.",
-      "sk": "Chcem poslať balík.",
-      "czph": "čan ják song phat du khrap"
+      "th": "ฉันอยากได้กล่องกระดาษหนึ่งใบค่ะ",
+      "cz": "Potřebuji jednu kartonovou krabici.",
+      "sk": "Potrebujem jednu kartónovú krabicu.",
+      "czph": "čan ják daj klóng kradát nung baj kha"
     },
     {
-      "th": "จดหมายมาถึงแล้วค่ะ",
-      "cz": "Dopis už dorazil.",
-      "sk": "List už dorazil.",
-      "czph": "džot máj má thúng léu kha"
+      "th": "ถุงพลาสติกมีประโยชน์แต่ทำลายสิ่งแวดล้อม",
+      "cz": "Plastové tašky jsou užitečné, ale ničí životní prostředí.",
+      "sk": "Plastové tašky sú užitočné, ale ničia životné prostredie.",
+      "czph": "thung phlástyk mí pona jót té tham láj sing vét lóm"
     },
     {
-      "th": "ค่าส่งเท่าไหร่ครับ",
-      "cz": "Kolik stojí poštovné?",
-      "sk": "Koľko stojí poštovné?",
-      "czph": "khá song thao raj khrap"
+      "th": "ใส่ขวดแก้วในตะกร้าครับ",
+      "cz": "Dej skleněné lahve do košíku.",
+      "sk": "Daj sklenené fľaše do košíka.",
+      "czph": "saj khúat kaéu naj takrá khrap"
+    },
+    {
+      "th": "ซองจดหมายอยู่บนโต๊ะ",
+      "cz": "Obálky jsou na stole.",
+      "sk": "Obálky sú na stole.",
+      "czph": "sóng džotmáj jú bon to"
+    },
+    {
+      "th": "ฉันใช้ถุงผ้าไปซื้อของค่ะ",
+      "cz": "Na nákupy používám plátěnou tašku.",
+      "sk": "Na nákupy používam plátennú tašku.",
+      "czph": "čan čaj thung phá paj sú khóng kha"
     }
   ]
 }

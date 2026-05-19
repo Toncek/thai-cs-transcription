@@ -131,13 +131,13 @@
       "th": "วันนี้วันจันทร์",
       "cz": "Dnes je pondělí.",
       "sk": "Dnes je pondelok.",
-      "czph": "van ný van džantha"
+      "czph": "van ný van džan"
     },
     {
       "th": "พรุ่งนี้วันอังคาร",
       "cz": "Zítra je úterý.",
       "sk": "Zajtra je utorok.",
-      "czph": "phrung ný van ang khán"
+      "czph": "phrung ný van anghán"
     },
     {
       "th": "ตอนเช้า",
@@ -161,7 +161,7 @@
       "th": "ตอนนี้เวลาเท่าไหร่",
       "cz": "Kolik je teď hodin?",
       "sk": "Koľko je teraz hodín?",
-      "czph": "tón ný vé lá thao raj"
+      "czph": "tón ný velá thao raj"
     },
     {
       "th": "สามชั่วโมง",

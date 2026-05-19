@@ -1,149 +1,181 @@
 {
   "chapter_id": 53,
-  "title_cz": "Rutiny",
-  "title_sk": "Rutiny",
-  "title_th": "กิจวัตรประจำวัน",
+  "title_cz": "Lidské tělo - hlava, oko",
+  "title_sk": "Lidské tělo - hlava, oko",
+  "title_th": "Lidské tělo - hlava, oko",
   "level": "pokročilý",
   "words": [
     {
-      "th": "ชั้นหนังสือ",
-      "cz": "knihovna (skříň)",
-      "sk": "knižnica (skrinka)",
-      "czph": "čan nangsú"
+      "cz": "lidské tělo",
+      "sk": "ľudské telo",
+      "th": "ร่างกายมนุษย์",
+      "czph": "ráng káj manut",
+      "skph": "ráng káj manut"
     },
     {
-      "th": "ที่วางนิตยสาร",
-      "cz": "stojan na časopisy",
-      "sk": "stojan na časopisy",
-      "czph": "thý váng nytajasán"
+      "cz": "obličej",
+      "sk": "tvár",
+      "th": "ใบหน้า",
+      "czph": "baj ná",
+      "skph": "baj ná"
     },
     {
-      "th": "นิตยสาร",
-      "cz": "časopis",
-      "sk": "časopis",
-      "czph": "nytajasán"
+      "cz": "oko",
+      "sk": "oko",
+      "th": "ตา",
+      "czph": "tá",
+      "skph": "tá"
     },
     {
-      "th": "โซฟา",
-      "cz": "pohovka, sofa",
-      "sk": "pohovka, sofa",
-      "czph": "sófá"
+      "cz": "kotlety (vlasy)",
+      "sk": "kotelky (vlasy)",
+      "th": "จอน",
+      "czph": "džón",
+      "skph": "džón"
     },
     {
-      "th": "หมอนอิง",
-      "cz": "polštář, poduška",
-      "sk": "vankúš, vankúšik",
-      "czph": "món ing"
+      "cz": "pěšinka",
+      "sk": "čelo",
+      "th": "แสกผม",
+      "czph": "sék phom",
+      "skph": "sék phom"
     },
     {
-      "th": "เก้าอี้เท้าแขน",
-      "cz": "křeslo s opěradly",
-      "sk": "stolička s opierkou",
-      "czph": "kau í tháu khén"
+      "cz": "ucho",
+      "sk": "ucho",
+      "th": "หู",
+      "czph": "hú",
+      "skph": "hú"
     },
     {
-      "th": "หนังสือพิมพ ์",
-      "cz": "noviny",
-      "sk": "noviny",
-      "czph": "nangsú phym"
+      "cz": "nos",
+      "sk": "nos",
+      "th": "จมูก",
+      "czph": "džamúk",
+      "skph": "džamúk"
     },
     {
-      "th": "ชั้น",
-      "cz": "police",
-      "sk": "polica",
-      "czph": "čan"
+      "cz": "tvář, líc",
+      "sk": "tvár, líca",
+      "th": "แก้ม",
+      "czph": "kém",
+      "skph": "kém"
     },
     {
-      "th": "โทรทัศน์",
-      "cz": "televize (přístroj)",
-      "sk": "televize (přístroj)",
-      "czph": "thórathat"
+      "cz": "nosní dírka",
+      "sk": "nosní dírka",
+      "th": "รูจมูก",
+      "czph": "rú džamúk",
+      "skph": "rú džamúk"
     },
     {
-      "th": "วีดีโอ",
-      "cz": "video (obecně)",
-      "sk": "video (všeobecne)",
-      "czph": "vídýó"
+      "cz": "čelist",
+      "sk": "čelist",
+      "th": "ขากรรไกร",
+      "czph": "khá kankraj",
+      "skph": "khá kankraj"
     },
     {
-      "th": "เครื่องเล่นวีดีโอ",
-      "cz": "videopřehrávač",
-      "sk": "videoprehrávač",
-      "czph": "khrúang len vídýó"
+      "cz": "knír",
+      "sk": "brk",
+      "th": "หนวด",
+      "czph": "nuat",
+      "skph": "nuat"
     },
     {
-      "th": "สเตอริโอ",
-      "cz": "stereo",
-      "sk": "stereo",
-      "czph": "satéryó"
+      "cz": "bradka",
+      "sk": "bradka",
+      "th": "เครา",
+      "czph": "khrau",
+      "skph": "khrau"
     },
     {
-      "th": "เครื่องขยายเสียง",
-      "cz": "zesilovač",
-      "sk": "zosilňovač",
-      "czph": "khrúang khajáj síjang"
+      "cz": "čelo",
+      "sk": "čelo",
+      "th": "หน้าผาก",
+      "czph": "ná phák",
+      "skph": "ná phák"
     },
     {
-      "th": "เครื่องเล่นเทป",
-      "cz": "magnetofon, tape deck",
-      "sk": "magnetofon, tape deck",
-      "czph": "khrúang len thép"
+      "cz": "jazyk",
+      "sk": "jazyk",
+      "th": "ลิ้น",
+      "czph": "lin",
+      "skph": "lin"
     },
     {
-      "th": "เครื่องเล่นซีดี",
-      "cz": "CD přehrávač",
-      "sk": "CD prehrávač",
-      "czph": "khrúang len sídý"
+      "cz": "zub, zuby",
+      "sk": "zub, zuby",
+      "th": "ฟัน",
+      "czph": "fan",
+      "skph": "fan"
     },
     {
-      "th": "ลําโพง",
-      "cz": "reproduktor",
-      "sk": "reproduktor",
-      "czph": "lamphong"
+      "cz": "rty, ret",
+      "sk": "pery, ret",
+      "th": "ริมฝฺปาก",
+      "czph": "rym fí pák",
+      "skph": "rym fí pák"
     },
     {
-      "th": "วิทยุเทป",
-      "cz": "radiomagnetofon",
-      "sk": "radiomagnetofón",
-      "czph": "víthaju thép"
+      "cz": "obočí",
+      "sk": "obočie",
+      "th": "คิ้ว",
+      "czph": "khýu",
+      "skph": "khýu"
     },
     {
-      "th": "โคมไฟตั้งโต๊ะ",
-      "cz": "lampa (stolní)",
-      "sk": "lampa (stolní)",
-      "czph": "khóm faj tang to"
+      "cz": "oční víčko",
+      "sk": "očná viečko",
+      "th": "เปลือกตา",
+      "czph": "plúak tá",
+      "skph": "plúak tá"
     },
     {
-      "th": "ชาม",
-      "cz": "miska (jídelní)",
-      "sk": "miska (jedálenská)",
-      "czph": "čám"
+      "cz": "řasa (oční)",
+      "sk": "řasa (oční)",
+      "th": "ขนตา",
+      "czph": "khon tá",
+      "skph": "khon tá"
     },
     {
-      "th": "อ่างล้าง",
-      "cz": "umyvadlo (na nádobí)",
-      "sk": "umyvadlo (na riad)",
-      "czph": "áng láng"
+      "cz": "duhovka (oční)",
+      "sk": "duhovka (očná)",
+      "th": "ม่านตา",
+      "czph": "mán tá",
+      "skph": "mán tá"
     }
   ],
   "sentences": [
     {
-      "th": "ฉันตื่นนอนตอนหกโมงเช้าค่ะ",
-      "cz": "Vstávám v šest ráno.",
-      "sk": "Vstávam o šiestej ráno.",
-      "czph": "čan tún nón tón hok móng čao kha"
+      "th": "เขาปวดหัวมากครับ",
+      "cz": "Velmi ho bolí hlava.",
+      "sk": "Veľmi ho bolí hlava.",
+      "czph": "khau puat hua mák khrap"
     },
     {
-      "th": "เขาดื่มกาแฟทุกเช้าครับ",
-      "cz": "Každé ráno pije kávu.",
-      "sk": "Každé ráno pije kávu.",
-      "czph": "khau dúm ká fé thuk čao khrap"
+      "th": "ดวงตาของเธอสวยงามมากค่ะ",
+      "cz": "Její oči jsou velmi krásné.",
+      "sk": "Jej oči sú veľmi krásne.",
+      "czph": "duang tá khóng thé suaj gám mák kha"
     },
     {
-      "th": "ผมออกกำลังกายตอนเย็นครับ",
-      "cz": "Cvičím večer.",
-      "sk": "Cvičím večer.",
-      "czph": "phom aok kam lang káj tón jen khrap"
+      "th": "จมูกคัดหายใจไม่ออกครับ",
+      "cz": "Mám ucpaný nos a nemohu dýchat.",
+      "sk": "Mám upchatý nos a nemôžem dýchať.",
+      "czph": "džamúk khat háj džaj maj aok khrap"
+    },
+    {
+      "th": "ผมยาวแล้วต้องไปตัดค่ะ",
+      "cz": "Vlasy už mám dlouhé, musím se nechat ostříhat.",
+      "sk": "Vlasy už mám dlhé, musím sa dať ostrihať.",
+      "czph": "phom jáu léu tóng paj tat kha"
+    },
+    {
+      "th": "ช่วยเปิดหูฟังหน่อยครับ",
+      "cz": "Otevřete uši a poslouchejte.",
+      "sk": "Otvorte uši a počúvajte.",
+      "czph": "čuaj pöt hú fang nój khrap"
     }
   ]
 }

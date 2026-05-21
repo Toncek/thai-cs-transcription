@@ -53,8 +53,10 @@ def detect_flags(word, phonetic, syllables, rules):
 
     return flags
 
-def main():
-    with open("data/corpus_test.json", "r", encoding="utf-8") as f:
+import argparse
+
+def main(input_path, output_path):
+    with open(input_path, "r", encoding="utf-8") as f:
         corpus = json.load(f)
 
     rules = load_rules()
@@ -87,12 +89,15 @@ def main():
             "flags": flags
         })
 
-    with open("data/corpus_test_results.json", "w", encoding="utf-8") as f:
+    with open(output_path, "w", encoding="utf-8") as f:
         json.dump(results, f, ensure_ascii=False, indent=2)
 
     # Transcribe paragraph
-    with open("data/natural_paragraph.txt", "r", encoding="utf-8") as f:
-        paragraph = f.read()
+    try:
+        with open("data/natural_paragraph.txt", "r", encoding="utf-8") as f:
+            paragraph = f.read()
+    except FileNotFoundError:
+        paragraph = ""
 
     # Tokenize preserving spaces/punctuation
     tokens = word_tokenize(paragraph, engine='newmm', keep_whitespace=True)
@@ -121,9 +126,15 @@ def main():
 {reading}
 """
 
-    os.makedirs("reports", exist_ok=True)
-    with open("reports/paragraph_transcription.md", "w", encoding="utf-8") as f:
-        f.write(report_content)
+    if paragraph:
+        os.makedirs("reports", exist_ok=True)
+        with open("reports/paragraph_transcription.md", "w", encoding="utf-8") as f:
+            f.write(report_content)
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description="Transcribe the generated test corpus and natural text paragraphs.")
+    parser.add_argument("--input", default="data/corpus_test.json", help="Path to input corpus test JSON (default: data/corpus_test.json)")
+    parser.add_argument("--output", default="data/corpus_test_results.json", help="Path to output corpus test results (default: data/corpus_test_results.json)")
+    args = parser.parse_args()
+
+    main(args.input, args.output)

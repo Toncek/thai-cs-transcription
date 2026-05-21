@@ -1,8 +1,9 @@
 import json
 import re
+import argparse
 
-def analyze_results():
-    with open("data/corpus_test_results.json", "r", encoding="utf-8") as f:
+def analyze_results(input_path):
+    with open(input_path, "r", encoding="utf-8") as f:
         results = json.load(f)
 
     total_words = len(results)
@@ -72,4 +73,8 @@ def analyze_results():
         f.write(report)
 
 if __name__ == "__main__":
-    analyze_results()
+    parser = argparse.ArgumentParser(description="Analyze corpus test results to find unknown characters and errors.")
+    parser.add_argument("--input", default="data/corpus_test_results.json", help="Path to corpus test results (default: data/corpus_test_results.json)")
+    args = parser.parse_args()
+
+    analyze_results(args.input)

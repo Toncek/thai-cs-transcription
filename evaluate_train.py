@@ -2,8 +2,10 @@ import json
 import sys
 from src.transcriber import transcribe, load_rules, _LOOKUP_CACHE
 
-def evaluate():
-    with open('data/train.json', 'r', encoding='utf-8') as f:
+import argparse
+
+def evaluate(input_path):
+    with open(input_path, 'r', encoding='utf-8') as f:
         train_data = json.load(f)
 
     rules = load_rules()
@@ -34,4 +36,8 @@ def evaluate():
     print(f"Accuracy: {correct/total*100:.2f}%")
 
 if __name__ == '__main__':
-    evaluate()
+    parser = argparse.ArgumentParser(description="Evaluate transcription accuracy against training data.")
+    parser.add_argument("--input", default="data/train.json", help="Path to training data (default: data/train.json)")
+    args = parser.parse_args()
+
+    evaluate(args.input)

@@ -14,8 +14,10 @@ def get_method_used(thai_word, rules, lookup):
         return "lookup (exception)"
     return "rules"
 
-def main():
-    with open("data/test200_thai.json", "r", encoding="utf-8") as f:
+import argparse
+
+def main(input_path, output_path):
+    with open(input_path, "r", encoding="utf-8") as f:
         test_words = json.load(f)
 
     rules = load_rules()
@@ -45,8 +47,13 @@ def main():
         }
         results.append(result_item)
 
-    with open("data/test200_thai_cs.json", "w", encoding="utf-8") as f:
+    with open(output_path, "w", encoding="utf-8") as f:
         json.dump(results, f, ensure_ascii=False, indent=2)
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description="Generate phonetic output for the top 200 Thai test words.")
+    parser.add_argument("--input", default="data/test200_thai.json", help="Path to input test words (default: data/test200_thai.json)")
+    parser.add_argument("--output", default="data/test200_thai_cs.json", help="Path to output transcribed test data (default: data/test200_thai_cs.json)")
+    args = parser.parse_args()
+
+    main(args.input, args.output)

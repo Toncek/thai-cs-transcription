@@ -11,78 +11,101 @@ def is_valid_thai_word(word):
         return False
     return True
 
-# 1. Tokenize wiki source
-with open('data/wiki_source_raw.txt', 'r', encoding='utf-8') as f:
-    text = f.read()
+import argparse
 
-tokens = word_tokenize(text, engine='newmm')
-wiki_words_set = set()
-wiki_words_list = []
+def main(input_raw, output_corpus):
+    # 1. Tokenize wiki source
+    try:
+        with open(input_raw, 'r', encoding='utf-8') as f:
+            text = f.read()
+    except FileNotFoundError:
+        text = ""
 
-for token in tokens:
-    token = token.strip()
-    if is_valid_thai_word(token) and token not in wiki_words_set:
-        wiki_words_set.add(token)
-        wiki_words_list.append({
-            "thai": token,
-            "source": "wikipedia"
-        })
+    tokens = word_tokenize(text, engine='newmm')
+    wiki_words_set = set()
+    wiki_words_list = []
 
-with open('data/wiki_words.json', 'w', encoding='utf-8') as f:
-    json.dump(wiki_words_list, f, ensure_ascii=False, indent=2)
+    for token in tokens:
+        token = token.strip()
+        if is_valid_thai_word(token) and token not in wiki_words_set:
+            wiki_words_set.add(token)
+            wiki_words_list.append({
+                "thai": token,
+                "source": "wikipedia"
+            })
 
-# 2. Merge with extended vocab
-with open('data/extended_vocab.json', 'r', encoding='utf-8') as f:
-    extended_vocab = json.load(f)
+    with open('data/wiki_words.json', 'w', encoding='utf-8') as f:
+        json.dump(wiki_words_list, f, ensure_ascii=False, indent=2)
 
-# Load train and test sets to avoid leakage
-existing_words = set()
+    # 2. Merge with extended vocab
+    try:
+        with open('data/extended_vocab.json', 'r', encoding='utf-8') as f:
+            extended_vocab = json.load(f)
+    except FileNotFoundError:
+        extended_vocab = []
 
-# Get train words
-with open('data/train.json', 'r', encoding='utf-8') as f:
-    train_data = json.load(f)
-    if "chapters" in train_data:
-        for chapter in train_data["chapters"]:
-            for word in chapter.get("words", []):
-                if "th" in word:
-                    existing_words.add(word["th"])
-    elif isinstance(train_data, list):
-        for item in train_data:
-            if "thai" in item:
+    # Load train and test sets to avoid leakage
+    existing_words = set()
+
+    # Get train words
+    try:
+        with open('data/train.json', 'r', encoding='utf-8') as f:
+            train_data = json.load(f)
+            if "chapters" in train_data:
+                for chapter in train_data["chapters"]:
+                    for word in chapter.get("words", []):
+                        if "th" in word:
+                            existing_words.add(word["th"])
+            elif isinstance(train_data, list):
+                for item in train_data:
+                    if "thai" in item:
+                        existing_words.add(item["thai"])
+                    elif "th" in item:
+                        existing_words.add(item["th"])
+    except FileNotFoundError:
+        pass
+
+    # Get test200 words
+    try:
+        with open('data/test200_thai.json', 'r', encoding='utf-8') as f:
+            test_data = json.load(f)
+            for item in test_data:
                 existing_words.add(item["thai"])
-            elif "th" in item:
-                existing_words.add(item["th"])
+    except FileNotFoundError:
+        pass
 
-# Get test200 words
-with open('data/test200_thai.json', 'r', encoding='utf-8') as f:
-    test_data = json.load(f)
-    for item in test_data:
-        existing_words.add(item["thai"])
+    corpus_test = []
+    corpus_words = set()
 
-corpus_test = []
-corpus_words = set()
+    for item in wiki_words_list:
+        word = item["thai"]
+        if word not in existing_words and word not in corpus_words:
+            corpus_words.add(word)
+            corpus_test.append(item)
+            if len(corpus_test) >= 300: # try to balance sources
+                break
 
-for item in wiki_words_list:
-    word = item["thai"]
-    if word not in existing_words and word not in corpus_words:
-        corpus_words.add(word)
-        corpus_test.append(item)
-        if len(corpus_test) >= 300: # try to balance sources
-            break
+    for item in extended_vocab:
+        word = item["thai"]
+        if word not in existing_words and word not in corpus_words:
+            corpus_words.add(word)
+            corpus_test.append({
+                "thai": word,
+                "source": "extended_vocab",
+                "meaning_en": item.get("meaning_en", "")
+            })
+            if len(corpus_test) >= 600:
+                break
 
-for item in extended_vocab:
-    word = item["thai"]
-    if word not in existing_words and word not in corpus_words:
-        corpus_words.add(word)
-        corpus_test.append({
-            "thai": word,
-            "source": "extended_vocab",
-            "meaning_en": item.get("meaning_en", "")
-        })
-        if len(corpus_test) >= 600:
-            break
+    with open(output_corpus, 'w', encoding='utf-8') as f:
+        json.dump(corpus_test, f, ensure_ascii=False, indent=2)
 
-with open('data/corpus_test.json', 'w', encoding='utf-8') as f:
-    json.dump(corpus_test, f, ensure_ascii=False, indent=2)
+    print(f"Prepared {output_corpus} with {len(corpus_test)} words.")
 
-print(f"Prepared corpus_test.json with {len(corpus_test)} words.")
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Tokenize and prepare Thai source material for tests.")
+    parser.add_argument("--input", default="data/wiki_source_raw.txt", help="Path to raw wiki source text (default: data/wiki_source_raw.txt)")
+    parser.add_argument("--output", default="data/corpus_test.json", help="Path to output corpus JSON (default: data/corpus_test.json)")
+    args = parser.parse_args()
+
+    main(args.input, args.output)

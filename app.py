@@ -7,10 +7,11 @@ from src.transcriber import transcribe, load_rules
 def main():
     parser = argparse.ArgumentParser(description="Transcribe Thai text to Czech phonetics.")
     parser.add_argument("text", nargs="*", help="Thai text to transcribe. If not provided, reads from stdin.")
+    parser.add_argument("--rules", default="spec/rules.json", help="Path to rules.json file (default: spec/rules.json)")
 
     args = parser.parse_args()
 
-    rules = load_rules()
+    rules = load_rules(args.rules)
 
     if args.text:
         # Text provided as command line arguments

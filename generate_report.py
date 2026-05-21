@@ -1,7 +1,8 @@
 import json
+import argparse
 
-def main():
-    with open("data/test200_thai_cs.json", "r", encoding="utf-8") as f:
+def main(input_path, table_output, analysis_output):
+    with open(input_path, "r", encoding="utf-8") as f:
         data = json.load(f)
 
     # Calculate statistics
@@ -33,7 +34,7 @@ def main():
     for item in data:
         table_lines.append(f"| {item['thai']} | {item['meaning_en']} | {item['phonetic_cs']} | {item['method_used']} |")
 
-    with open("reports/test200_table.md", "w", encoding="utf-8") as f:
+    with open(table_output, "w", encoding="utf-8") as f:
         f.write("\n".join(table_lines) + "\n")
 
     # Generate analysis
@@ -100,8 +101,14 @@ About 70% of the outputs look reasonably natural for a Czech reader. Single-syll
   3. Refine 'อ' handling, particularly when it acts as a vowel vs an initial consonant vs a silent carrier.
 """
 
-    with open("reports/test200_analysis.md", "w", encoding="utf-8") as f:
+    with open(analysis_output, "w", encoding="utf-8") as f:
         f.write(analysis)
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description="Generates Markdown analytical reports from the test outputs.")
+    parser.add_argument("--input", default="data/test200_thai_cs.json", help="Path to input transcribed test data (default: data/test200_thai_cs.json)")
+    parser.add_argument("--output-table", default="reports/test200_table.md", help="Path to output markdown table (default: reports/test200_table.md)")
+    parser.add_argument("--output-analysis", default="reports/test200_analysis.md", help="Path to output markdown analysis (default: reports/test200_analysis.md)")
+    args = parser.parse_args()
+
+    main(args.input, args.output_table, args.output_analysis)

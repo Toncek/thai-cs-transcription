@@ -6,6 +6,11 @@ Build a rule-based transcription system that converts arbitrary Thai script word
 This is NOT English romanization. This is NOT standard RTGS output.
 Output must follow Czech reading conventions.
 
+## Environment and Testing
+- **Sanity check**: Run `python3 -c "import pythainlp; print(pythainlp.__version__)"` to verify `pythainlp` is active in your current environment before running tests or regenerating chapters.
+- **Execution rule**: All tests and scripts MUST be executed via `python3 -m pytest` (or `PYTHONPATH=. python3 -m pytest tests/`) and `python3 <script.py>` (e.g., `python3 anki/generate_chapters.py`) rather than a bare `pytest` command.
+- **Reason**: A bare `pytest` may invoke a global interpreter without `pythainlp` installed. If `pythainlp` is missing, `subword_tokenize` fails to import and the transcriber silently falls back to omitting spaces between words, causing unexpected transcription bugs (e.g., producing `araj` instead of `a raj`).
+
 ## Input
 - Training data: `data/train.json`
 - Each item is a JSON object with at minimum:

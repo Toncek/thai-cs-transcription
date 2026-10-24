@@ -10,6 +10,11 @@ Before running the application, make sure you have the required dependencies ins
 pip install -r requirements.txt
 ```
 
+**Environment Notes:**
+It is extremely important to run tests and scripts using the correct Python environment where `pythainlp` is installed. Running a bare `pytest` command may invoke a global interpreter that lacks `pythainlp`, causing the transcriber to silently fall back to character-level processing without spaces (e.g., producing `araj` instead of `a raj`).
+
+Always use `python3 -m pytest` or `PYTHONPATH=. python3 -m pytest tests/` for running tests, and `python3 <script_name>` for scripts.
+
 ## Main Usage
 
 You can use the application via `app.py`. It accepts Thai text either as command-line arguments or via standard input (`stdin`).

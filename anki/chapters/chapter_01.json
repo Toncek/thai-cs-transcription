@@ -1,191 +1,250 @@
 {
-  "chapter_id": 1,
-  "title_cz": "Pozdravy",
-  "title_sk": "Pozdravy",
-  "title_th": "การทักทาย",
-  "level": "začátečník",
+  "id": 1,
+  "blockId": 1,
+  "name": "Pozdravy",
+  "orderIndex": 0,
   "words": [
     {
+      "id": "w_1_0",
       "th": "สวัสดี",
       "cz": "dobrý den",
       "sk": "dobrý deň",
-      "czph": "savat dý"
+      "czph": "savat dý",
+      "skph": "savat dý"
     },
     {
+      "id": "w_1_1",
       "th": "ครับ",
       "cz": "ano / částice (muži)",
       "sk": "áno / častica (muži)",
-      "czph": "khrap"
+      "czph": "khrap",
+      "skph": "khrap"
     },
     {
+      "id": "w_1_2",
       "th": "ค่ะ",
       "cz": "ano / částice (ženy)",
       "sk": "áno / častica (ženy)",
-      "czph": "kha"
+      "czph": "kha",
+      "skph": "kha"
     },
     {
+      "id": "w_1_3",
       "th": "ขอบคุณ",
       "cz": "děkuji",
       "sk": "ďakujem",
-      "czph": "khóp khun"
+      "czph": "khóp khun",
+      "skph": "khóp khun"
     },
     {
+      "id": "w_1_4",
       "th": "ขอโทษ",
       "cz": "promiňte",
       "sk": "prepáčte",
-      "czph": "khó thót"
+      "czph": "khó thót",
+      "skph": "khó thót"
     },
     {
+      "id": "w_1_5",
       "th": "ไม่เป็นไร",
       "cz": "to nic, není zač",
       "sk": "to nič, niet za čo",
-      "czph": "maj pen raj"
+      "czph": "maj pen raj",
+      "skph": "maj pen raj"
     },
     {
+      "id": "w_1_6",
       "th": "ลาก่อน",
       "cz": "na shledanou",
       "sk": "dovidenia",
-      "czph": "lá kón"
+      "czph": "lá kón",
+      "skph": "lá kón"
     },
     {
+      "id": "w_1_7",
       "th": "สบายดีไหม",
       "cz": "jak se máte?",
       "sk": "ako sa máte?",
-      "czph": "sabáj dý maj"
+      "czph": "sabáj dý maj",
+      "skph": "sabáj dý maj"
     },
     {
+      "id": "w_1_8",
       "th": "สบายดี",
       "cz": "mám se dobře",
       "sk": "mám sa dobre",
-      "czph": "sabáj dý"
+      "czph": "sabáj dý",
+      "skph": "sabáj dý"
     },
     {
+      "id": "w_1_9",
       "th": "ยินดีที่ได้รู้จัก",
       "cz": "těší mě",
       "sk": "teší ma",
-      "czph": "jin dý thí daj rú (džak)"
+      "czph": "jin dý thí daj rú (džak)",
+      "skph": "jin dý thí daj rú (džak)"
     },
     {
+      "id": "w_1_10",
       "th": "ใช่",
       "cz": "ano",
       "sk": "áno",
-      "czph": "čaj"
+      "czph": "čaj",
+      "skph": "čaj"
     },
     {
+      "id": "w_1_11",
       "th": "ไม่ใช่",
       "cz": "ne",
       "sk": "nie",
-      "czph": "maj čaj"
+      "czph": "maj čaj",
+      "skph": "maj čaj"
     },
     {
+      "id": "w_1_12",
       "th": "พบกันใหม่",
       "cz": "na viděnou",
       "sk": "do videnia",
-      "czph": "phop kan maj"
+      "czph": "phop kan maj",
+      "skph": "phop kan maj"
     },
     {
+      "id": "w_1_13",
       "th": "โชคดี",
       "cz": "hodně štěstí",
       "sk": "veľa šťastia",
-      "czph": "čó khadý"
+      "czph": "čó khadý",
+      "skph": "čó khadý"
     },
     {
+      "id": "w_1_14",
       "th": "ฉัน",
       "cz": "já (ženy)",
       "sk": "ja (ženy)",
-      "czph": "čan"
+      "czph": "čan",
+      "skph": "čan"
     },
     {
+      "id": "w_1_15",
       "th": "ผม",
       "cz": "já (muži)",
       "sk": "ja (muži)",
-      "czph": "phom"
+      "czph": "phom",
+      "skph": "phom"
     },
     {
+      "id": "w_1_16",
       "th": "คุณ",
       "cz": "vy / ty",
       "sk": "vy / ty",
-      "czph": "khun"
+      "czph": "khun",
+      "skph": "khun"
     },
     {
+      "id": "w_1_17",
       "th": "เขา",
       "cz": "on / ona",
       "sk": "on / ona",
-      "czph": "khau"
+      "czph": "khau",
+      "skph": "khau"
     },
     {
+      "id": "w_1_18",
       "th": "เรา",
       "cz": "my",
       "sk": "my",
-      "czph": "rao"
+      "czph": "rao",
+      "skph": "rao"
     },
     {
+      "id": "w_1_19",
       "th": "พบ",
       "cz": "potkat",
       "sk": "stretnúť",
-      "czph": "phop"
+      "czph": "phop",
+      "skph": "phop"
     }
   ],
   "sentences": [
     {
+      "id": "s_1_0",
       "th": "สวัสดีครับ",
       "cz": "Dobrý den (říká muž).",
       "sk": "Dobrý deň (hovorí muž).",
-      "czph": "savat dý khrap"
+      "czph": "savat dý khrap",
+      "skph": "savat dý khrap"
     },
     {
+      "id": "s_1_1",
       "th": "สวัสดีค่ะ",
       "cz": "Dobrý den (říká žena).",
       "sk": "Dobrý deň (hovorí žena).",
-      "czph": "savat dý kha"
+      "czph": "savat dý kha",
+      "skph": "savat dý kha"
     },
     {
+      "id": "s_1_2",
       "th": "ขอบคุณครับ",
       "cz": "Děkuji (říká muž).",
       "sk": "Ďakujem (hovorí muž).",
-      "czph": "khóp khun khrap"
+      "czph": "khóp khun khrap",
+      "skph": "khóp khun khrap"
     },
     {
+      "id": "s_1_3",
       "th": "สบายดีไหมครับ",
       "cz": "Jak se máte?",
       "sk": "Ako sa máte?",
-      "czph": "sabáj dý maj khrap"
+      "czph": "sabáj dý maj khrap",
+      "skph": "sabáj dý maj khrap"
     },
     {
+      "id": "s_1_4",
       "th": "ฉันสบายดีค่ะ",
       "cz": "Mám se dobře (říká žena).",
       "sk": "Mám sa dobre (hovorí žena).",
-      "czph": "čan sabáj dý kha"
+      "czph": "čan sabáj dý kha",
+      "skph": "čan sabáj dý kha"
     },
     {
+      "id": "s_1_5",
       "th": "ผมสบายดีครับ",
       "cz": "Mám se dobře (říká muž).",
       "sk": "Mám sa dobre (hovorí muž).",
-      "czph": "phom sabáj dý khrap"
+      "czph": "phom sabáj dý khrap",
+      "skph": "phom sabáj dý khrap"
     },
     {
+      "id": "s_1_6",
       "th": "ยินดีที่ได้รู้จักครับ",
       "cz": "Těší mě.",
       "sk": "Teší ma.",
-      "czph": "jin dý thí daj rú (džak) khrap"
+      "czph": "jin dý thí daj rú (džak) khrap",
+      "skph": "jin dý thí daj rú (džak) khrap"
     },
     {
+      "id": "s_1_7",
       "th": "ขอโทษค่ะ",
       "cz": "Promiňte (říká žena).",
       "sk": "Prepáčte (hovorí žena).",
-      "czph": "khó thót kha"
+      "czph": "khó thót kha",
+      "skph": "khó thót kha"
     },
     {
+      "id": "s_1_8",
       "th": "ไม่เป็นไรครับ",
       "cz": "To nic (říká muž).",
       "sk": "To nič (hovorí muž).",
-      "czph": "maj pen raj khrap"
+      "czph": "maj pen raj khrap",
+      "skph": "maj pen raj khrap"
     },
     {
+      "id": "s_1_9",
       "th": "พบกันใหม่ค่ะ",
       "cz": "Na viděnou.",
       "sk": "Do videnia.",
-      "czph": "phop kan maj kha"
+      "czph": "phop kan maj kha",
+      "skph": "phop kan maj kha"
     }
   ]
 }

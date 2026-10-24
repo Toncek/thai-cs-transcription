@@ -1,181 +1,210 @@
 {
-  "chapter_id": 22,
-  "title_cz": "Abeceda - souhlásky",
-  "title_sk": "Abeceda - souhlásky",
-  "title_th": "Abeceda - souhlásky",
-  "level": "mírně pokročilý",
+  "id": 22,
+  "blockId": 3,
+  "name": "Abeceda - souhlásky",
+  "orderIndex": 21,
   "words": [
     {
+      "id": "w_22_0",
+      "th": "อักขระ",
       "cz": "abeceda",
       "sk": "abeceda",
-      "th": "อักขระ",
       "czph": "ak kcha rá",
       "skph": "ak kcha rá"
     },
     {
+      "id": "w_22_1",
+      "th": "อักษร",
       "cz": "souhlásky",
       "sk": "súhlásky",
-      "th": "อักษร",
       "czph": "ak son",
       "skph": "ak son"
     },
     {
+      "id": "w_22_2",
+      "th": "ก ไก่",
       "cz": "kó kaj",
       "sk": "kó kaj",
-      "th": "ก ไก่",
       "czph": "kuře",
       "skph": "kuře"
     },
     {
+      "id": "w_22_3",
+      "th": "ข ไข่",
       "cz": "khó khaj",
       "sk": "khó khaj",
-      "th": "ข ไข่",
       "czph": "vejce",
       "skph": "vejce"
     },
     {
+      "id": "w_22_4",
+      "th": "ฃ ฃวด",
       "cz": "khó khúat",
       "sk": "khó khúat",
-      "th": "ฃ ฃวด",
       "czph": "lahev (neužívá se)",
       "skph": "lahev (neužívá se)"
     },
     {
+      "id": "w_22_5",
+      "th": "ค ควาย",
       "cz": "khó khváj",
       "sk": "khó khváj",
-      "th": "ค ควาย",
       "czph": "bůvol",
       "skph": "bůvol"
     },
     {
+      "id": "w_22_6",
+      "th": "ฅ ฅน",
       "cz": "khó khon",
       "sk": "khó khon",
-      "th": "ฅ ฅน",
       "czph": "osoba (neužívá se)",
       "skph": "osoba (neužívá se)"
     },
     {
+      "id": "w_22_7",
+      "th": "ฆ ระฆัง",
       "cz": "khó rakhang",
       "sk": "khó rakhang",
-      "th": "ฆ ระฆัง",
       "czph": "zvon",
       "skph": "zvon"
     },
     {
+      "id": "w_22_8",
+      "th": "ง งู",
       "cz": "ngó ngú",
       "sk": "ngó ngú",
-      "th": "ง งู",
       "czph": "had",
       "skph": "had"
     },
     {
+      "id": "w_22_9",
+      "th": "จ จาน",
       "cz": "džó džán",
       "sk": "džó džán",
-      "th": "จ จาน",
       "czph": "talíř",
       "skph": "talíř"
     },
     {
+      "id": "w_22_10",
+      "th": "ฉ ฉิ่ง",
       "cz": "čó čing",
       "sk": "čó čing",
-      "th": "ฉ ฉิ่ง",
       "czph": "činel, zvonky",
       "skph": "činel, zvonky"
     },
     {
+      "id": "w_22_11",
+      "th": "ช ช้าง",
       "cz": "čó čáng",
       "sk": "čó čáng",
-      "th": "ช ช้าง",
       "czph": "slon",
       "skph": "slon"
     },
     {
+      "id": "w_22_12",
+      "th": "ซ โซ่",
       "cz": "só só",
       "sk": "só só",
-      "th": "ซ โซ่",
       "czph": "řetěz",
       "skph": "řetěz"
     },
     {
+      "id": "w_22_13",
+      "th": "ฌ กะเฌอ",
       "cz": "čó kačé",
       "sk": "čó kačé",
-      "th": "ฌ กะเฌอ",
       "czph": "strom, rostlina",
       "skph": "strom, rostlina"
     },
     {
+      "id": "w_22_14",
+      "th": "ญ หญิง",
       "cz": "jó jing",
       "sk": "jó jing",
-      "th": "ญ หญิง",
       "czph": "žena",
       "skph": "žena"
     },
     {
+      "id": "w_22_15",
+      "th": "ฎ ชฎา",
       "cz": "dó čadá",
       "sk": "dó čadá",
-      "th": "ฎ ชฎา",
       "czph": "koruna tanečnic",
       "skph": "koruna tanečnic"
     },
     {
+      "id": "w_22_16",
+      "th": "ฏ ปฏัก (ประตัก)",
       "cz": "tó patak",
       "sk": "tó patak",
-      "th": "ฏ ปฏัก (ประตัก)",
       "czph": "kopí, bodec",
       "skph": "kopí, bodec"
     },
     {
+      "id": "w_22_17",
+      "th": "ฐ ฐาน",
       "cz": "tó thán",
       "sk": "tó thán",
-      "th": "ฐ ฐาน",
       "czph": "podstavec, základ",
       "skph": "podstavec, základ"
     },
     {
+      "id": "w_22_18",
+      "th": "ฑ มณโฑ",
       "cz": "thó monthó",
       "sk": "thó monthó",
-      "th": "ฑ มณโฑ",
       "czph": "monthó (bájná postava)",
       "skph": "monthó (bájná postava)"
     },
     {
+      "id": "w_22_19",
+      "th": "ฒ ผู้เฒ่า",
       "cz": "thó phú thau",
       "sk": "thó phú thau",
-      "th": "ฒ ผู้เฒ่า",
       "czph": "starý muž, vážená osoba",
       "skph": "starý muž, vážená osoba"
     }
   ],
   "sentences": [
     {
+      "id": "s_22_0",
       "th": "ก ไก่ เป็นพยัญชนะตัวแรก",
       "cz": "Kor Kai je první souhláska.",
       "sk": "Kor Kai je prvá spoluhláska.",
-      "czph": "ka kaj pen phajan čona túa rék"
+      "czph": "ka kaj pen phajan čona túa rék",
+      "skph": "ka kaj pen phajan čona túa rék"
     },
     {
+      "id": "s_22_1",
       "th": "ข ไข่ เขียนอย่างไรคะ",
       "cz": "Jak se píše khor khai?",
       "sk": "Ako sa píše khor khai?",
-      "czph": "kha khaj khýjan jáng raj kha"
+      "czph": "kha khaj khýjan jáng raj kha",
+      "skph": "kha khaj khýjan jáng raj kha"
     },
     {
+      "id": "s_22_2",
       "th": "ภาษาไทยมีสี่สิบสี่พยัญชนะครับ",
       "cz": "Thajština má 44 souhlásek.",
       "sk": "Thajčina má 44 spoluhlások.",
-      "czph": "phá sá thaj mí sí sip sí phajan čona khrap"
+      "czph": "phá sá thaj mí sí sip sí phajan čona khrap",
+      "skph": "phá sá thaj mí sí sip sí phajan čona khrap"
     },
     {
+      "id": "s_22_3",
       "th": "อักษรนี้อ่านว่าอะไร",
       "cz": "Jak se čte toto písmeno?",
       "sk": "Ako sa číta toto písmeno?",
-      "czph": "ak son ný án vá a raj"
+      "czph": "ak son ný án vá a raj",
+      "skph": "ak son ný án vá a raj"
     },
     {
+      "id": "s_22_4",
       "th": "ฉันกำลังเรียนเขียนพยัญชนะไทยค่ะ",
       "cz": "Učím se psát thajské souhlásky.",
       "sk": "Učím sa písať thajské spoluhlásky.",
-      "czph": "čan kam lang rýjan khýjan phajan čona thaj kha"
+      "czph": "čan kam lang rýjan khýjan phajan čona thaj kha",
+      "skph": "čan kam lang rýjan khýjan phajan čona thaj kha"
     }
   ]
 }

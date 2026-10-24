@@ -1,181 +1,210 @@
 {
-  "chapter_id": 74,
-  "title_cz": "Kolo, motocykl",
-  "title_sk": "Kolo, motocykl",
-  "title_th": "Kolo, motocykl",
-  "level": "pokročilý",
+  "id": 74,
+  "blockId": 8,
+  "name": "Kolo, motocykl",
+  "orderIndex": 73,
   "words": [
     {
+      "id": "w_74_0",
+      "th": "รถจักรยาน,มอเตอร์ไซด์",
       "cz": "kolo, motocykl",
       "sk": "bicykel, motocykl",
-      "th": "รถจักรยาน,มอเตอร์ไซด์",
       "czph": "rot džakkraján, mótósaj",
       "skph": "rot džakkraján, mótósaj"
     },
     {
+      "id": "w_74_1",
+      "th": "รถจักรยาน",
       "cz": "kolo, bicykl",
       "sk": "bicykel, bicykel",
-      "th": "รถจักรยาน",
       "czph": "rot džak kraján",
       "skph": "rot džak kraján"
     },
     {
+      "id": "w_74_2",
+      "th": "กระดิ่ง",
       "cz": "zvonek (kola)",
       "sk": "zvonek (kola)",
-      "th": "กระดิ่ง",
       "czph": "kradyng",
       "skph": "kradyng"
     },
     {
+      "id": "w_74_3",
+      "th": "สายเบรค",
       "cz": "bovden, lanko",
       "sk": "bovden, lanko",
-      "th": "สายเบรค",
       "czph": "sáj brék",
       "skph": "sáj brék"
     },
     {
+      "id": "w_74_4",
+      "th": "กระจกนองหลัง",
       "cz": "zrcátko (zpětné)",
       "sk": "zrkadlo (spätné)",
-      "th": "กระจกนองหลัง",
       "czph": "kradžok móng lang",
       "skph": "kradžok móng lang"
     },
     {
+      "id": "w_74_5",
+      "th": "อานรถ",
       "cz": "sedlo, sedačka",
       "sk": "sedlo, sedadlo",
-      "th": "อานรถ",
       "czph": "án rot",
       "skph": "án rot"
     },
     {
+      "id": "w_74_6",
+      "th": "ไฟหน้า",
       "cz": "světlo přední",
       "sk": "predné svetlo",
-      "th": "ไฟหน้า",
       "czph": "faj ná",
       "skph": "faj ná"
     },
     {
+      "id": "w_74_7",
+      "th": "แฮนรถ",
       "cz": "řídítka",
       "sk": "riadiace rukoväte",
-      "th": "แฮนรถ",
       "czph": "hén rot",
       "skph": "hén rot"
     },
     {
+      "id": "w_74_8",
+      "th": "ก้านบรค",
       "cz": "brzda",
       "sk": "brzda",
-      "th": "ก้านบรค",
       "czph": "kán brék",
       "skph": "kán brék"
     },
     {
+      "id": "w_74_9",
+      "th": "บันไดรถ",
       "cz": "pedály",
       "sk": "pedále",
-      "th": "บันไดรถ",
       "czph": "bandaj rot",
       "skph": "bandaj rot"
     },
     {
+      "id": "w_74_10",
+      "th": "โซ่",
       "cz": "řetěz",
       "sk": "reťaz",
-      "th": "โซ่",
       "czph": "só",
       "skph": "só"
     },
     {
+      "id": "w_74_11",
+      "th": "ล้อรถ",
       "cz": "kolo",
       "sk": "bicykel",
-      "th": "ล้อรถ",
       "czph": "ló rot",
       "skph": "ló rot"
     },
     {
+      "id": "w_74_12",
+      "th": "ซี่ล้อ",
       "cz": "drát kola",
       "sk": "dráty bicykla",
-      "th": "ซี่ล้อ",
       "czph": "sí ló",
       "skph": "sí ló"
     },
     {
+      "id": "w_74_13",
+      "th": "ยางรถ",
       "cz": "pneumatika",
       "sk": "pneumatika",
-      "th": "ยางรถ",
       "czph": "jáng rot",
       "skph": "jáng rot"
     },
     {
+      "id": "w_74_14",
+      "th": "หัวสูบลม",
       "cz": "ventilek",
       "sk": "ventilek",
-      "th": "หัวสูบลม",
       "czph": "húa súp lom",
       "skph": "húa súp lom"
     },
     {
+      "id": "w_74_15",
+      "th": "ไฟสะท้อนแสง",
       "cz": "odrazové sklo",
       "sk": "odrazové sklo",
-      "th": "ไฟสะท้อนแสง",
       "czph": "faj sathón séng",
       "skph": "faj sathón séng"
     },
     {
+      "id": "w_74_16",
+      "th": "บังโคลนหน้า",
       "cz": "blatník přední",
       "sk": "predný blatník",
-      "th": "บังโคลนหน้า",
       "czph": "bangkhlón ná",
       "skph": "bangkhlón ná"
     },
     {
+      "id": "w_74_17",
+      "th": "คันเกียร์",
       "cz": "řadicí páka motocyklu",
       "sk": "prehadzovacia páka motocyklu",
-      "th": "คันเกียร์",
       "czph": "khan kyja",
       "skph": "khan kyja"
     },
     {
+      "id": "w_74_18",
+      "th": "เบรกมือ",
       "cz": "brzda ruční",
       "sk": "ručná brzda",
-      "th": "เบรกมือ",
       "czph": "brék mú",
       "skph": "brék mú"
     },
     {
+      "id": "w_74_19",
+      "th": "บังโคลนหลัง",
       "cz": "blatník zadní",
       "sk": "zadný blatník",
-      "th": "บังโคลนหลัง",
       "czph": "bangkhlón lang",
       "skph": "bangkhlón lang"
     }
   ],
   "sentences": [
     {
+      "id": "s_74_0",
       "th": "ฉันขี่จักรยานไปโรงเรียนทุกวันค่ะ",
       "cz": "Každý den jezdím do školy na kole.",
       "sk": "Každý deň jazdím do školy na bicykli.",
-      "czph": "čan khý džakraján paj róng rýjan thuk van kha"
+      "czph": "čan khý džakraján paj róng rýjan thuk van kha",
+      "skph": "čan khý džakraján paj róng rýjan thuk van kha"
     },
     {
+      "id": "s_74_1",
       "th": "ต้องใส่หมวกกันน็อกเวลาขี่มอเตอร์ไซค์ครับ",
       "cz": "Při jízdě na motorce musíte nosit helmu.",
       "sk": "Pri jazde na motorke musíte nosiť prilbu.",
-      "czph": "tóng saj múak kan nok velá khí mó téó saj khrap"
+      "czph": "tóng saj múak kan nok velá khí mó téó saj khrap",
+      "skph": "tóng saj múak kan nok velá khí mó téó saj khrap"
     },
     {
+      "id": "s_74_2",
       "th": "ยางรถจักรยานรั่ว",
       "cz": "Pneumatika na kole je píchlá.",
       "sk": "Pneumatika na bicykli je deravá.",
-      "czph": "jáng rot džakra ján rúa"
+      "czph": "jáng rot džakra ján rúa",
+      "skph": "jáng rot džakra ján rúa"
     },
     {
+      "id": "s_74_3",
       "th": "รถมอเตอร์ไซค์คันนี้วิ่งเร็วมากครับ",
       "cz": "Tato motorka jezdí velmi rychle.",
       "sk": "Táto motorka jazdí veľmi rýchlo.",
-      "czph": "rot mó téó saj khan ný ving reu mák khrap"
+      "czph": "rot mó téó saj khan ný ving reu mák khrap",
+      "skph": "rot mó téó saj khan ný ving reu mák khrap"
     },
     {
+      "id": "s_74_4",
       "th": "ค่าเช่าจักรยานวันละเท่าไหร่คะ",
       "cz": "Kolik stojí pronájem kola na den?",
       "sk": "Koľko stojí prenájom bicykla na deň?",
-      "czph": "khá čao džakra ján van la thao raj kha"
+      "czph": "khá čao džakra ján van la thao raj kha",
+      "skph": "khá čao džakra ján van la thao raj kha"
     }
   ]
 }

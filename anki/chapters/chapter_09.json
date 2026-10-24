@@ -1,191 +1,250 @@
 {
-  "chapter_id": 9,
-  "title_cz": "Nakupování",
-  "title_sk": "Nakupovanie",
-  "title_th": "การช้อปปิ้ง",
-  "level": "mírně pokročilý",
+  "id": 9,
+  "blockId": 1,
+  "name": "Nakupování",
+  "orderIndex": 8,
   "words": [
     {
+      "id": "w_9_0",
       "th": "ซื้อ",
       "cz": "koupit",
       "sk": "kúpiť",
-      "czph": "sú"
+      "czph": "sú",
+      "skph": "sú"
     },
     {
+      "id": "w_9_1",
       "th": "ขาย",
       "cz": "prodat",
       "sk": "predať",
-      "czph": "kháj"
+      "czph": "kháj",
+      "skph": "kháj"
     },
     {
+      "id": "w_9_2",
       "th": "เงิน",
       "cz": "peníze",
       "sk": "peniaze",
-      "czph": "gön"
+      "czph": "gön",
+      "skph": "gön"
     },
     {
+      "id": "w_9_3",
       "th": "บาท",
       "cz": "baht",
       "sk": "baht",
-      "czph": "bát"
+      "czph": "bát",
+      "skph": "bát"
     },
     {
+      "id": "w_9_4",
       "th": "แพง",
       "cz": "drahý",
       "sk": "drahý",
-      "czph": "phéng"
+      "czph": "phéng",
+      "skph": "phéng"
     },
     {
+      "id": "w_9_5",
       "th": "ถูก",
       "cz": "levný",
       "sk": "lacný",
-      "czph": "thúk"
+      "czph": "thúk",
+      "skph": "thúk"
     },
     {
+      "id": "w_9_6",
       "th": "ราคา",
       "cz": "cena",
       "sk": "cena",
-      "czph": "rá khá"
+      "czph": "rá khá",
+      "skph": "rá khá"
     },
     {
+      "id": "w_9_7",
       "th": "เท่าไหร่",
       "cz": "kolik",
       "sk": "koľko",
-      "czph": "thao raj"
+      "czph": "thao raj",
+      "skph": "thao raj"
     },
     {
+      "id": "w_9_8",
       "th": "ลดราคา",
       "cz": "sleva",
       "sk": "zľava",
-      "czph": "lot rákhá"
+      "czph": "lot rákhá",
+      "skph": "lot rákhá"
     },
     {
+      "id": "w_9_9",
       "th": "ร้านค้า",
       "cz": "obchod",
       "sk": "obchod",
-      "czph": "rán khá"
+      "czph": "rán khá",
+      "skph": "rán khá"
     },
     {
+      "id": "w_9_10",
       "th": "ตลาด",
       "cz": "trh",
       "sk": "trh",
-      "czph": "talát"
+      "czph": "talát",
+      "skph": "talát"
     },
     {
+      "id": "w_9_11",
       "th": "กระเป๋า",
       "cz": "taška",
       "sk": "taška",
-      "czph": "kona pao"
+      "czph": "krapau",
+      "skph": "krapau"
     },
     {
+      "id": "w_9_12",
       "th": "รองเท้า",
       "cz": "boty",
       "sk": "topánky",
-      "czph": "róng thau"
+      "czph": "róng thau",
+      "skph": "róng thau"
     },
     {
+      "id": "w_9_13",
       "th": "เสื้อผ้า",
       "cz": "oblečení",
       "sk": "oblečenie",
-      "czph": "súa phá"
+      "czph": "súa phá",
+      "skph": "súa phá"
     },
     {
+      "id": "w_9_14",
       "th": "กางเกง",
       "cz": "kalhoty",
       "sk": "nohavice",
-      "czph": "káng kéng"
+      "czph": "káng kéng",
+      "skph": "káng kéng"
     },
     {
+      "id": "w_9_15",
       "th": "จ่าย",
       "cz": "platit",
       "sk": "platiť",
-      "czph": "džáj"
+      "czph": "džáj",
+      "skph": "džáj"
     },
     {
+      "id": "w_9_16",
       "th": "ใบ",
       "cz": "klasifikátor (věci)",
       "sk": "klasifikátor (veci)",
-      "czph": "baj"
+      "czph": "baj",
+      "skph": "baj"
     },
     {
+      "id": "w_9_17",
       "th": "ตัว",
       "cz": "klasifikátor (oblečení, zvířata)",
       "sk": "klasifikátor (oblečenie, zvieratá)",
-      "czph": "túa"
+      "czph": "túa",
+      "skph": "túa"
     },
     {
+      "id": "w_9_18",
       "th": "อยากได้",
       "cz": "chtít (věc)",
       "sk": "chcieť (vec)",
-      "czph": "ják daj"
+      "czph": "ják daj",
+      "skph": "ják daj"
     },
     {
+      "id": "w_9_19",
       "th": "สวย",
       "cz": "krásný",
       "sk": "krásny",
-      "czph": "suaj"
+      "czph": "suaj",
+      "skph": "suaj"
     }
   ],
   "sentences": [
     {
+      "id": "s_9_0",
       "th": "ราคาเท่าไหร่ครับ",
       "cz": "Kolik to stojí?",
       "sk": "Koľko to stojí?",
-      "czph": "rá khá thao raj khrap"
+      "czph": "rá khá thao raj khrap",
+      "skph": "rá khá thao raj khrap"
     },
     {
+      "id": "s_9_1",
       "th": "แพงมาก",
       "cz": "Velmi drahé.",
       "sk": "Veľmi drahé.",
-      "czph": "phéng mák"
+      "czph": "phéng mák",
+      "skph": "phéng mák"
     },
     {
+      "id": "s_9_2",
       "th": "ลดราคาได้ไหม",
       "cz": "Můžete dát slevu?",
       "sk": "Môžete dať zľavu?",
-      "czph": "lot rákhá daj maj"
+      "czph": "lot rákhá daj maj",
+      "skph": "lot rákhá daj maj"
     },
     {
+      "id": "s_9_3",
       "th": "อันนี้ถูก",
       "cz": "Tohle je levné.",
       "sk": "Toto je lacné.",
-      "czph": "an ný thúk"
+      "czph": "an ný thúk",
+      "skph": "an ný thúk"
     },
     {
+      "id": "s_9_4",
       "th": "ฉันอยากได้กระเป๋า",
       "cz": "Chci tašku.",
       "sk": "Chcem tašku.",
-      "czph": "čan ják daj kona pao"
+      "czph": "čan ják daj krapau",
+      "skph": "čan ják daj krapau"
     },
     {
+      "id": "s_9_5",
       "th": "ซื้อเสื้อผ้าที่ตลาด",
       "cz": "Kupovat oblečení na trhu.",
       "sk": "Kupovať oblečenie na trhu.",
-      "czph": "sú súa phá thí talát"
+      "czph": "sú súa phá thí talát",
+      "skph": "sú súa phá thí talát"
     },
     {
+      "id": "s_9_6",
       "th": "รองเท้าสวย",
       "cz": "Krásné boty.",
       "sk": "Krásne topánky.",
-      "czph": "róng thau suaj"
+      "czph": "róng thau suaj",
+      "skph": "róng thau suaj"
     },
     {
+      "id": "s_9_7",
       "th": "จ่ายเงินที่ไหน",
       "cz": "Kde mohu zaplatit?",
       "sk": "Kde môžem zaplatiť?",
-      "czph": "džáj gön thí naj"
+      "czph": "džáj gön thí naj",
+      "skph": "džáj gön thí naj"
     },
     {
+      "id": "s_9_8",
       "th": "มีเงินร้อยบาท",
       "cz": "Mám sto bahtů.",
       "sk": "Mám sto bahtov.",
-      "czph": "mí gön rój bát"
+      "czph": "mí gön rój bát",
+      "skph": "mí gön rój bát"
     },
     {
+      "id": "s_9_9",
       "th": "ขายดีไหม",
       "cz": "Prodává se to dobře?",
       "sk": "Predáva sa to dobre?",
-      "czph": "kháj dý maj"
+      "czph": "kháj dý maj",
+      "skph": "kháj dý maj"
     }
   ]
 }

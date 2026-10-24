@@ -1,181 +1,210 @@
 {
-  "chapter_id": 34,
-  "title_cz": "Úklid",
-  "title_sk": "Úklid",
-  "title_th": "Úklid",
-  "level": "mírně pokročilý",
+  "id": 34,
+  "blockId": 4,
+  "name": "Úklid",
+  "orderIndex": 33,
   "words": [
     {
+      "id": "w_34_0",
+      "th": "ชําระล้าง",
       "cz": "úklid, praní",
       "sk": "upratovanie, pranie",
-      "th": "ชําระล้าง",
       "czph": "čam ra láng",
       "skph": "čam ra láng"
     },
     {
+      "id": "w_34_1",
+      "th": "ที่รองรีด",
       "cz": "žehlící prkno",
       "sk": "žehliaca doska",
-      "th": "ที่รองรีด",
       "czph": "thý róng rýt",
       "skph": "thý róng rýt"
     },
     {
+      "id": "w_34_2",
+      "th": "เครื่องซักผ้า",
       "cz": "pračka",
       "sk": "pračka",
-      "th": "เครื่องซักผ้า",
       "czph": "khrúang sak phá",
       "skph": "khrúang sak phá"
     },
     {
+      "id": "w_34_3",
+      "th": "เครื่องอบผ้า",
       "cz": "ždímačka",
       "sk": "šťavač",
-      "th": "เครื่องอบผ้า",
       "czph": "khrúang op phá",
       "skph": "khrúang op phá"
     },
     {
+      "id": "w_34_4",
+      "th": "ถังนํ้า",
       "cz": "vědro, kbelík",
       "sk": "vedro, kýbeľ",
-      "th": "ถังนํ้า",
       "czph": "tháng nám",
-      "skph": "thang nám"
+      "skph": "tháng nám"
     },
     {
+      "id": "w_34_5",
+      "th": "ไม้กวาด",
       "cz": "koště, smeták",
       "sk": "metla, zametač",
-      "th": "ไม้กวาด",
       "czph": "máj kvát",
       "skph": "máj kvát"
     },
     {
+      "id": "w_34_6",
+      "th": "ไม้ฦ๊พึ้น",
       "cz": "mop (hadrový smeták)",
       "sk": "mop (handrový zametač)",
-      "th": "ไม้ฦ๊พึ้น",
       "czph": "máj thú phún",
       "skph": "máj thú phún"
     },
     {
+      "id": "w_34_7",
+      "th": "ไม้ขนไก่",
       "cz": "smeták z peří",
       "sk": "zametač z pier",
-      "th": "ไม้ขนไก่",
       "czph": "máj khon kaj",
       "skph": "máj khon kaj"
     },
     {
+      "id": "w_34_8",
+      "th": "เตารีด",
       "cz": "žehlička",
       "sk": "žehlička",
-      "th": "เตารีด",
       "czph": "tau rýt",
       "skph": "tau rýt"
     },
     {
+      "id": "w_34_9",
+      "th": "แปรง",
       "cz": "kartáč",
       "sk": "kefa",
-      "th": "แปรง",
       "czph": "préng",
       "skph": "préng"
     },
     {
+      "id": "w_34_10",
+      "th": "ผ้าขี้ริ้ว",
       "cz": "hadr (na mytí)",
       "sk": "handra (na umývanie)",
-      "th": "ผ้าขี้ริ้ว",
       "czph": "phá khý ryu",
       "skph": "phá khý ryu"
     },
     {
+      "id": "w_34_11",
+      "th": "ไม้หนีบผ้า",
       "cz": "kolík na prádlo",
       "sk": "špendlík na prádlo",
-      "th": "ไม้หนีบผ้า",
       "czph": "máj nýp phá",
       "skph": "máj nýp phá"
     },
     {
+      "id": "w_34_12",
+      "th": "เครื่องดูดฝุ็น",
       "cz": "vysavač",
       "sk": "vysávač",
-      "th": "เครื่องดูดฝุ็น",
       "czph": "khrúang dút fun",
       "skph": "khrúang dút fun"
     },
     {
+      "id": "w_34_13",
+      "th": "ที่ตักผง",
       "cz": "lopatka na smetí",
       "sk": "lopatka na smetí",
-      "th": "ที่ตักผง",
       "czph": "thý tak phong",
       "skph": "thý tak phong"
     },
     {
+      "id": "w_34_14",
+      "th": "สายยาง",
       "cz": "hadice",
       "sk": "hadice",
-      "th": "สายยาง",
       "czph": "sáj jáng",
       "skph": "sáj jáng"
     },
     {
+      "id": "w_34_15",
+      "th": "นํ้ายาฟอกขาว",
       "cz": "bělicí prostředek",
       "sk": "bieliaci prostriedok",
-      "th": "นํ้ายาฟอกขาว",
       "czph": "nám já fók kháu",
       "skph": "nám já fók kháu"
     },
     {
+      "id": "w_34_16",
+      "th": "สเปรย์อัดกลีบ",
       "cz": "rozprašovač",
       "sk": "rozprašovač",
-      "th": "สเปรย์อัดกลีบ",
       "czph": "sapré at klíp",
       "skph": "sapré at klíp"
     },
     {
+      "id": "w_34_17",
+      "th": "นํ้ายาซักแห้ง",
       "cz": "suchý čistič (chem.)",
       "sk": "suchý čistič (chem.)",
-      "th": "นํ้ายาซักแห้ง",
       "czph": "nám já sak héng",
       "skph": "nám já sak héng"
     },
     {
+      "id": "w_34_18",
+      "th": "นํ้ายาเช็ดกระจก",
       "cz": "čistič oken (chem.)",
       "sk": "čistič okien (chem.)",
-      "th": "นํ้ายาเช็ดกระจก",
       "czph": "nám já čet kradžok",
       "skph": "nám já čet kradžok"
     },
     {
+      "id": "w_34_19",
+      "th": "นํ้ายาปรับผ้านุ่ม",
       "cz": "změkčovadlo (chem.)",
       "sk": "zmierňovač (chem.)",
-      "th": "นํ้ายาปรับผ้านุ่ม",
       "czph": "nam já prap phá num",
-      "skph": "nám já prap phá num"
+      "skph": "nam já prap phá num"
     }
   ],
   "sentences": [
     {
+      "id": "s_34_0",
       "th": "ฉันกำลังกวาดพื้นอยู่ค่ะ",
       "cz": "Právě zametám podlahu.",
       "sk": "Práve zametám podlahu.",
-      "czph": "čan kam lang kvát phún jú kha"
+      "czph": "čan kam lang kvát phún jú kha",
+      "skph": "čan kam lang kvát phún jú kha"
     },
     {
+      "id": "s_34_1",
       "th": "คุณช่วยถูบ้านหน่อยได้ไหมครับ",
       "cz": "Můžeš, prosím, vytřít dům?",
       "sk": "Môžeš, prosím, zotrieť dom?",
-      "czph": "khun čuaj thú bán nój daj maj khrap"
+      "czph": "khun čuaj thú bán nój daj maj khrap",
+      "skph": "khun čuaj thú bán nój daj maj khrap"
     },
     {
+      "id": "s_34_2",
       "th": "ถังขยะเต็มแล้ว",
       "cz": "Odpadkový koš je plný.",
       "sk": "Odpadkový kôš je plný.",
-      "czph": "thang khaja tem léu"
+      "czph": "thang khaja tem léu",
+      "skph": "thang khaja tem léu"
     },
     {
+      "id": "s_34_3",
       "th": "ไม้กวาดอยู่หลังประตูค่ะ",
       "cz": "Koště je za dveřmi.",
       "sk": "Metla je za dverami.",
-      "czph": "máj kvát jú lang pona tú kha"
+      "czph": "máj kvát jú lang pona tú kha",
+      "skph": "máj kvát jú lang pona tú kha"
     },
     {
+      "id": "s_34_4",
       "th": "เราต้องล้างจานทุกวันครับ",
       "cz": "Musíme mýt nádobí každý den.",
       "sk": "Musíme umývať riad každý deň.",
-      "czph": "rao tóng láng džán thuk van khrap"
+      "czph": "rao tóng láng džán thuk van khrap",
+      "skph": "rao tóng láng džán thuk van khrap"
     }
   ]
 }

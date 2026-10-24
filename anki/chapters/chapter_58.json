@@ -1,181 +1,210 @@
 {
-  "chapter_id": 58,
-  "title_cz": "Zdravotní péče - stavy, příznaky",
-  "title_sk": "Zdravotní péče - stavy, příznaky",
-  "title_th": "Zdravotní péče - stavy, příznaky",
-  "level": "pokročilý",
+  "id": 58,
+  "blockId": 6,
+  "name": "Zdravotní péče - stavy, příznaky",
+  "orderIndex": 57,
   "words": [
     {
+      "id": "w_58_0",
+      "th": "การรักษาพยาบาล",
       "cz": "zdravotní péče",
       "sk": "zdravotná starostlivosť",
-      "th": "การรักษาพยาบาล",
       "czph": "kánraksá phajábán",
-      "skph": "kán raksá phajábán"
+      "skph": "kánraksá phajábán"
     },
     {
+      "id": "w_58_1",
+      "th": "อาการป็วย",
       "cz": "stavy, pocity (med.)",
       "sk": "stavy, pocity (med.)",
-      "th": "อาการป็วย",
       "czph": "ákán puaj",
       "skph": "ákán puaj"
     },
     {
+      "id": "w_58_2",
+      "th": "เหนื่อย",
       "cz": "unavený",
       "sk": "unavený",
-      "th": "เหนื่อย",
       "czph": "núaj",
       "skph": "núaj"
     },
     {
+      "id": "w_58_3",
+      "th": "อ่อนเพลีย",
       "cz": "vyčerpaný",
       "sk": "vyčerpaný",
-      "th": "อ่อนเพลีย",
       "czph": "ón plíja",
       "skph": "ón plíja"
     },
     {
+      "id": "w_58_4",
+      "th": "หน้าซีด",
       "cz": "bledý",
       "sk": "bledý",
-      "th": "หน้าซีด",
       "czph": "ná sít",
       "skph": "ná sít"
     },
     {
+      "id": "w_58_5",
+      "th": "ปวดหัว",
       "cz": "bolest hlavy",
       "sk": "bolesť hlavy",
-      "th": "ปวดหัว",
       "czph": "puat hua",
       "skph": "puat hua"
     },
     {
+      "id": "w_58_6",
+      "th": "ปวดท้อง",
       "cz": "bolest břicha (žaludku)",
       "sk": "bolesť brucha (žalúdka)",
-      "th": "ปวดท้อง",
       "czph": "puat thóng",
       "skph": "puat thóng"
     },
     {
+      "id": "w_58_7",
+      "th": "หน้ามืด",
       "cz": "mdloby",
       "sk": "mdloby",
-      "th": "หน้ามืด",
       "czph": "ná mút",
       "skph": "ná mút"
     },
     {
+      "id": "w_58_8",
+      "th": "หูอื้อ",
       "cz": "zvonit v uších",
       "sk": "zvonit v uších",
-      "th": "หูอื้อ",
       "czph": "hú ú",
       "skph": "hú ú"
     },
     {
+      "id": "w_58_9",
+      "th": "คลื่นไส้",
       "cz": "nevolno, mdlo",
       "sk": "nevoľno, mdlá",
-      "th": "คลื่นไส้",
       "czph": "khlún saj",
       "skph": "khlún saj"
     },
     {
+      "id": "w_58_10",
+      "th": "อาเจียน",
       "cz": "zvracet",
       "sk": "vrátiť",
-      "th": "อาเจียน",
       "czph": "ádžijan",
       "skph": "ádžijan"
     },
     {
+      "id": "w_58_11",
+      "th": "อาหารไม่ย่อย",
       "cz": "trávicí potíže",
       "sk": "tráviace ťažkosti",
-      "th": "อาหารไม่ย่อย",
       "czph": "áhán maj jój",
       "skph": "áhán maj jój"
     },
     {
+      "id": "w_58_12",
+      "th": "หมดสต ิ",
       "cz": "ztratit vědomí",
       "sk": "stratiť vedomie",
-      "th": "หมดสต ิ",
       "czph": "mot saty",
       "skph": "mot saty"
     },
     {
+      "id": "w_58_13",
+      "th": "ได้สติ / ฟั๊น",
       "cz": "probrat se z bezvědomí",
       "sk": "prebudiť sa z bezvedomia",
-      "th": "ได้สติ / ฟั๊น",
       "czph": "dáj saty / fún",
       "skph": "dáj saty / fún"
     },
     {
+      "id": "w_58_14",
+      "th": "อึดอัด / แน่นหน้าอก",
       "cz": "tlak na prsou",
       "sk": "tlak na prsou",
-      "th": "อึดอัด / แน่นหน้าอก",
       "czph": "út at / nén náok",
       "skph": "út at / nén náok"
     },
     {
+      "id": "w_58_15",
+      "th": "เบื่ออาหาร",
       "cz": "nechutenství",
       "sk": "nechutenstvo",
-      "th": "เบื่ออาหาร",
       "czph": "búa áhán",
       "skph": "búa áhán"
     },
     {
+      "id": "w_58_16",
+      "th": "ท้องผูก",
       "cz": "zácpa",
       "sk": "zácpa",
-      "th": "ท้องผูก",
       "czph": "thóng phúk",
       "skph": "thóng phúk"
     },
     {
+      "id": "w_58_17",
+      "th": "ท้องร่วง",
       "cz": "průjem",
       "sk": "průjem",
-      "th": "ท้องร่วง",
       "czph": "thóng ruang",
       "skph": "thóng ruang"
     },
     {
+      "id": "w_58_18",
+      "th": "หนาวสั่น",
       "cz": "třást se, chvět",
       "sk": "trasieť sa, chvet",
-      "th": "หนาวสั่น",
       "czph": "náu san",
       "skph": "náu san"
     },
     {
+      "id": "w_58_19",
+      "th": "คัน",
       "cz": "svědět",
       "sk": "svedieť",
-      "th": "คัน",
       "czph": "khan",
       "skph": "khan"
     }
   ],
   "sentences": [
     {
+      "id": "s_58_0",
       "th": "ฉันรู้สึกหน้ามืดและเวียนหัวค่ะ",
       "cz": "Cítím závrať a točí se mi hlava.",
       "sk": "Cítim závrat a točí sa mi hlava.",
-      "czph": "čan rú suk ná mút le vian húa kha"
+      "czph": "čan rú suk ná mút le vian húa kha",
+      "skph": "čan rú suk ná mút le vian húa kha"
     },
     {
+      "id": "s_58_1",
       "th": "เขามีไข้สูงมากครับ",
       "cz": "Má vysokou horečku.",
       "sk": "Má vysokú horúčku.",
-      "czph": "khau mí khaj súng mák khrap"
+      "czph": "khau mí khaj súng mák khrap",
+      "skph": "khau mí khaj súng mák khrap"
     },
     {
+      "id": "s_58_2",
       "th": "ปวดหลังจังเลย",
       "cz": "Hrozně mě bolí záda.",
       "sk": "Hrozne ma bolí chrbát.",
-      "czph": "puat lang džang loéj"
+      "czph": "puat lang džang loéj",
+      "skph": "puat lang džang loéj"
     },
     {
+      "id": "s_58_3",
       "th": "ร่างกายอ่อนเพลียไม่มีแรงค่ะ",
       "cz": "Mé tělo je vyčerpané a bez síly.",
       "sk": "Moje telo je vyčerpané a bez sily.",
-      "czph": "ráng káj ón plíja maj mí réng kha"
+      "czph": "ráng káj ón plíja maj mí réng kha",
+      "skph": "ráng káj ón plíja maj mí réng kha"
     },
     {
+      "id": "s_58_4",
       "th": "มีผื่นแดงขึ้นตามแขนครับ",
       "cz": "Na pažích se objevila červená vyrážka.",
       "sk": "Na rukách sa objavila červená vyrážka.",
-      "czph": "mí phún déng khun thám khén khrap"
+      "czph": "mí phún déng khun thám khén khrap",
+      "skph": "mí phún déng khun thám khén khrap"
     }
   ]
 }

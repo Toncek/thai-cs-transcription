@@ -1,181 +1,210 @@
 {
-  "chapter_id": 65,
-  "title_cz": "Škola",
-  "title_sk": "Škola",
-  "title_th": "Škola",
-  "level": "pokročilý",
+  "id": 65,
+  "blockId": 7,
+  "name": "Škola",
+  "orderIndex": 64,
   "words": [
     {
+      "id": "w_65_0",
+      "th": "โรงเรียน",
       "cz": "škola",
       "sk": "škola",
-      "th": "โรงเรียน",
       "czph": "róng rýjan",
       "skph": "róng rýjan"
     },
     {
+      "id": "w_65_1",
+      "th": "ครู",
       "cz": "učitel",
       "sk": "učiteľ",
-      "th": "ครู",
       "czph": "khrú",
       "skph": "khrú"
     },
     {
+      "id": "w_65_2",
+      "th": "อาจารย์",
       "cz": "učitel, profesor",
       "sk": "učitel, profesor",
-      "th": "อาจารย์",
       "czph": "ádžán",
       "skph": "ádžán"
     },
     {
+      "id": "w_65_3",
+      "th": "นักเรียน",
       "cz": "žák, student",
       "sk": "žiak, študent",
-      "th": "นักเรียน",
       "czph": "nak rýjan",
       "skph": "nak rýjan"
     },
     {
+      "id": "w_65_4",
+      "th": "นักศึกษา",
       "cz": "student, vysokoškolák",
       "sk": "študent, vysokoškolák",
-      "th": "นักศึกษา",
       "czph": "nak suksá",
       "skph": "nak suksá"
     },
     {
+      "id": "w_65_5",
+      "th": "ท้องเรียน",
       "cz": "třída (ve škole)",
       "sk": "trieda (vo škole)",
-      "th": "ท้องเรียน",
       "czph": "hóng rýjan",
       "skph": "hóng rýjan"
     },
     {
+      "id": "w_65_6",
+      "th": "กระดานดํา",
       "cz": "tabule (školní, černá)",
       "sk": "tabuľa (školská, čierna)",
-      "th": "กระดานดํา",
       "czph": "kradán dam",
       "skph": "kradán dam"
     },
     {
+      "id": "w_65_7",
+      "th": "ชอล์ก",
       "cz": "křída",
       "sk": "krieda",
-      "th": "ชอล์ก",
       "czph": "čók",
       "skph": "čók"
     },
     {
+      "id": "w_65_8",
+      "th": "แปรงลบกระดาน",
       "cz": "houba (na tabuli)",
       "sk": "houba (na tabuli)",
-      "th": "แปรงลบกระดาน",
       "czph": "préng lop kradán",
       "skph": "préng lop kradán"
     },
     {
+      "id": "w_65_9",
+      "th": "บอร์ดประกาศ",
       "cz": "nástěnka",
       "sk": "nástenka",
-      "th": "บอร์ดประกาศ",
       "czph": "bót prakát",
       "skph": "bót prakát"
     },
     {
+      "id": "w_65_10",
+      "th": "สมุด",
       "cz": "sešit",
       "sk": "zošit",
-      "th": "สมุด",
       "czph": "samut",
       "skph": "samut"
     },
     {
+      "id": "w_65_11",
+      "th": "หนังสือ",
       "cz": "kniha",
       "sk": "kniha",
-      "th": "หนังสือ",
       "czph": "nangsú",
       "skph": "nangsú"
     },
     {
+      "id": "w_65_12",
+      "th": "ตํารา /เรียน/",
       "cz": "učebnice",
       "sk": "učebnica",
-      "th": "ตํารา /เรียน/",
       "czph": "tamrá (rýjan)",
       "skph": "tamrá (rýjan)"
     },
     {
+      "id": "w_65_13",
+      "th": "ปากกาหมึกซึน",
       "cz": "pero (plnící)",
       "sk": "pero (plniaci)",
-      "th": "ปากกาหมึกซึน",
       "czph": "pák ká múksún",
       "skph": "pák ká múksún"
     },
     {
+      "id": "w_65_14",
+      "th": "ปากกาลูกลื่น",
       "cz": "pero (kuličkové)",
       "sk": "pero (kuličkové)",
-      "th": "ปากกาลูกลื่น",
       "czph": "pák ká lúk lún",
       "skph": "pák ká lúk lún"
     },
     {
+      "id": "w_65_15",
+      "th": "นํ้าหมึก",
       "cz": "inkoust",
       "sk": "inkoust",
-      "th": "นํ้าหมึก",
       "czph": "nám múk",
       "skph": "nám múk"
     },
     {
+      "id": "w_65_16",
+      "th": "ดินสอ",
       "cz": "tužka",
       "sk": "ceruzka",
-      "th": "ดินสอ",
       "czph": "dynsó",
       "skph": "dynsó"
     },
     {
+      "id": "w_65_17",
+      "th": "ปากกาดินสอ",
       "cz": "krajon (tužka)",
       "sk": "krajón (ceruzka)",
-      "th": "ปากกาดินสอ",
       "czph": "pák ká dynsó",
       "skph": "pák ká dynsó"
     },
     {
+      "id": "w_65_18",
+      "th": "ยางลบ",
       "cz": "guma (školní)",
       "sk": "guma (školská)",
-      "th": "ยางลบ",
       "czph": "jáng lop",
       "skph": "jáng lop"
     },
     {
+      "id": "w_65_19",
+      "th": "ไม้บรรทัด",
       "cz": "pravítko",
       "sk": "pravidlo",
-      "th": "ไม้บรรทัด",
       "czph": "máj banthat",
       "skph": "máj banthat"
     }
   ],
   "sentences": [
     {
+      "id": "s_65_0",
       "th": "นักเรียนกำลังทำการบ้านครับ",
       "cz": "Studenti si dělají domácí úkoly.",
       "sk": "Študenti si robia domáce úlohy.",
-      "czph": "nak rýjan kam lang tham kán bán khrap"
+      "czph": "nak rýjan kam lang tham kán bán khrap",
+      "skph": "nak rýjan kam lang tham kán bán khrap"
     },
     {
+      "id": "s_65_1",
       "th": "ฉันชอบวิชาคณิตศาสตร์ค่ะ",
       "cz": "Mám ráda matematiku.",
       "sk": "Mám rada matematiku.",
-      "czph": "čan čóp vi čá khanyt sátta kha"
+      "czph": "čan čóp vi čá khanyt sátta kha",
+      "skph": "čan čóp vi čá khanyt sátta kha"
     },
     {
+      "id": "s_65_2",
       "th": "ห้องสมุดปิดกี่โมงคะ",
       "cz": "V kolik hodin zavírá knihovna?",
       "sk": "O koľkej hodine zatvára knižnica?",
-      "czph": "hóng samut pit kí móng kha"
+      "czph": "hóng samut pit kí móng kha",
+      "skph": "hóng samut pit kí móng kha"
     },
     {
+      "id": "s_65_3",
       "th": "พรุ่งนี้มีสอบภาษาไทยครับ",
       "cz": "Zítra máme zkoušku z thajštiny.",
       "sk": "Zajtra máme skúšku z thajčiny.",
-      "czph": "phrung ný mí sóp phá sá thaj khrap"
+      "czph": "phrung ný mí sóp phá sá thaj khrap",
+      "skph": "phrung ný mí sóp phá sá thaj khrap"
     },
     {
+      "id": "s_65_4",
       "th": "ครูประจำชั้นใจดีมาก",
       "cz": "Třídní učitel je velmi milý.",
       "sk": "Triedny učiteľ je veľmi milý.",
-      "czph": "khrú pona džam čan džaj dý mák"
+      "czph": "khrú pona džam čan džaj dý mák",
+      "skph": "khrú pona džam čan džaj dý mák"
     }
   ]
 }

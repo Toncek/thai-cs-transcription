@@ -1,181 +1,210 @@
 {
-  "chapter_id": 13,
-  "title_cz": "Slovesa I",
-  "title_sk": "Slovesa I",
-  "title_th": "Slovesa I",
-  "level": "mírně pokročilý",
+  "id": 13,
+  "blockId": 2,
+  "name": "Slovesa I",
+  "orderIndex": 12,
   "words": [
     {
+      "id": "w_13_0",
+      "th": "กริยา",
       "cz": "slovesa",
       "sk": "slovesa",
-      "th": "กริยา",
       "czph": "kryjá",
       "skph": "kryjá"
     },
     {
+      "id": "w_13_1",
+      "th": "เป่น",
       "cz": "být (něčím, někým)",
       "sk": "byť (niečím, niekým)",
-      "th": "เป่น",
       "czph": "pen",
       "skph": "pen"
     },
     {
+      "id": "w_13_2",
+      "th": "อยู่",
       "cz": "být (někde)",
       "sk": "být (někde)",
-      "th": "อยู่",
       "czph": "jú",
       "skph": "jú"
     },
     {
+      "id": "w_13_3",
+      "th": "มี",
       "cz": "mít, vlastnit",
       "sk": "mať, vlastniť",
-      "th": "มี",
       "czph": "mí",
       "skph": "mí"
     },
     {
+      "id": "w_13_4",
+      "th": "ชอบ / รัก",
       "cz": "mít rád, líbit se",
       "sk": "mať rád, páčiť sa",
-      "th": "ชอบ / รัก",
       "czph": "čób, rak",
       "skph": "čób, rak"
     },
     {
+      "id": "w_13_5",
+      "th": "อยาก",
       "cz": "chtít",
       "sk": "chcieť",
-      "th": "อยาก",
       "czph": "ják",
       "skph": "ják"
     },
     {
+      "id": "w_13_6",
+      "th": "ขอ",
       "cz": "potřebovat",
       "sk": "potrebovať",
-      "th": "ขอ",
       "czph": "khó",
       "skph": "khó"
     },
     {
+      "id": "w_13_7",
+      "th": "ทํา (งาน)",
       "cz": "dělat, pracovat",
       "sk": "robiť, pracovať",
-      "th": "ทํา (งาน)",
       "czph": "tham (ngán)",
       "skph": "tham (ngán)"
     },
     {
+      "id": "w_13_8",
+      "th": "รู้จัก",
       "cz": "vědět, znát",
       "sk": "vědět, znát",
-      "th": "รู้จัก",
       "czph": "rú (džak)",
       "skph": "rú (džak)"
     },
     {
+      "id": "w_13_9",
+      "th": "คิด",
       "cz": "myslet",
       "sk": "myslieť",
-      "th": "คิด",
       "czph": "khyd",
       "skph": "khyd"
     },
     {
+      "id": "w_13_10",
+      "th": "หา",
       "cz": "hledat",
       "sk": "hľadať",
-      "th": "หา",
       "czph": "há",
       "skph": "há"
     },
     {
+      "id": "w_13_11",
+      "th": "ไป",
       "cz": "jít, jet",
       "sk": "ísť, jazdiť",
-      "th": "ไป",
       "czph": "paj",
       "skph": "paj"
     },
     {
+      "id": "w_13_12",
+      "th": "เดิน (ไป)",
       "cz": "jít, chodit",
       "sk": "ísť, chodiť",
-      "th": "เดิน (ไป)",
       "czph": "doén (paj)",
       "skph": "doén (paj)"
     },
     {
+      "id": "w_13_13",
+      "th": "มา",
       "cz": "přijít, přicházet",
       "sk": "prísť, prichádzať",
-      "th": "มา",
       "czph": "má",
       "skph": "má"
     },
     {
+      "id": "w_13_14",
+      "th": "บิน",
       "cz": "letět",
       "sk": "letět",
-      "th": "บิน",
       "czph": "bin",
       "skph": "bin"
     },
     {
+      "id": "w_13_15",
+      "th": "ขับรถ",
       "cz": "řídit (auto)",
       "sk": "riadiť (auto)",
-      "th": "ขับรถ",
       "czph": "khap rot",
       "skph": "khap rot"
     },
     {
+      "id": "w_13_16",
+      "th": "ยืน",
       "cz": "stát",
       "sk": "stáť",
-      "th": "ยืน",
       "czph": "jún",
       "skph": "jún"
     },
     {
+      "id": "w_13_17",
+      "th": "นั่ง",
       "cz": "sedět",
       "sk": "sedieť",
-      "th": "นั่ง",
       "czph": "nang",
       "skph": "nang"
     },
     {
+      "id": "w_13_18",
+      "th": "วิ่ง",
       "cz": "běžet",
       "sk": "bežať",
-      "th": "วิ่ง",
       "czph": "ving",
       "skph": "ving"
     },
     {
+      "id": "w_13_19",
+      "th": "นอน",
       "cz": "ležet",
       "sk": "ležať",
-      "th": "นอน",
       "czph": "nón",
       "skph": "nón"
     }
   ],
   "sentences": [
     {
+      "id": "s_13_0",
       "th": "เขาทำงานทุกวันครับ",
       "cz": "On pracuje každý den.",
       "sk": "On pracuje každý deň.",
-      "czph": "khau tham gán thuk van khrap"
+      "czph": "khau tham gán thuk van khrap",
+      "skph": "khau tham gán thuk van khrap"
     },
     {
+      "id": "s_13_1",
       "th": "คุณอยากกินอะไรครับ",
       "cz": "Co byste chtěli jíst?",
       "sk": "Čo by ste chceli jesť?",
-      "czph": "khun ják kin a raj khrap"
+      "czph": "khun ják kin a raj khrap",
+      "skph": "khun ják kin a raj khrap"
     },
     {
+      "id": "s_13_2",
       "th": "เราต้องไปแล้วครับ",
       "cz": "Už musíme jít.",
       "sk": "Už musíme ísť.",
-      "czph": "rao tóng paj léu khrap"
+      "czph": "rao tóng paj léu khrap",
+      "skph": "rao tóng paj léu khrap"
     },
     {
+      "id": "s_13_3",
       "th": "ผมกำลังดูทีวีครับ",
       "cz": "Dívám se na televizi.",
       "sk": "Pozerám televíziu.",
-      "czph": "phom kam lang dú thý ví khrap"
+      "czph": "phom kam lang dú thý ví khrap",
+      "skph": "phom kam lang dú thý ví khrap"
     },
     {
+      "id": "s_13_4",
       "th": "ฉันอยากเรียนภาษาไทยค่ะ",
       "cz": "Chci se učit thajsky.",
       "sk": "Chcem sa učiť po thajsky.",
-      "czph": "čan ják rýjan phá sá thaj kha"
+      "czph": "čan ják rýjan phá sá thaj kha",
+      "skph": "čan ják rýjan phá sá thaj kha"
     }
   ]
 }

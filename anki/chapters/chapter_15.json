@@ -1,181 +1,210 @@
 {
-  "chapter_id": 15,
-  "title_cz": "Přídavná jména I",
-  "title_sk": "Přídavná jména I",
-  "title_th": "Přídavná jména I",
-  "level": "mírně pokročilý",
+  "id": 15,
+  "blockId": 2,
+  "name": "Přídavná jména I",
+  "orderIndex": 14,
   "words": [
     {
+      "id": "w_15_0",
+      "th": "คุณศัพท์",
       "cz": "přídavná jména",
       "sk": "prídavné mená",
-      "th": "คุณศัพท์",
       "czph": "khunasap",
       "skph": "khunasap"
     },
     {
+      "id": "w_15_1",
+      "th": "ใหญ่",
       "cz": "velký",
       "sk": "veľký",
-      "th": "ใหญ่",
       "czph": "jaj",
       "skph": "jaj"
     },
     {
+      "id": "w_15_2",
+      "th": "เล็ก",
       "cz": "malý",
       "sk": "malý",
-      "th": "เล็ก",
       "czph": "lek",
       "skph": "lek"
     },
     {
+      "id": "w_15_3",
+      "th": "แพง",
       "cz": "drahý",
       "sk": "drahý",
-      "th": "แพง",
       "czph": "phéng",
       "skph": "phéng"
     },
     {
+      "id": "w_15_4",
+      "th": "ถูก",
       "cz": "levný",
       "sk": "lacný",
-      "th": "ถูก",
       "czph": "thúk",
       "skph": "thúk"
     },
     {
+      "id": "w_15_5",
+      "th": "ร้อน",
       "cz": "horký",
       "sk": "horúci",
-      "th": "ร้อน",
       "czph": "rón",
       "skph": "rón"
     },
     {
+      "id": "w_15_6",
+      "th": "หนาว",
       "cz": "studený",
       "sk": "studený",
-      "th": "หนาว",
       "czph": "náu",
       "skph": "náu"
     },
     {
+      "id": "w_15_7",
+      "th": "เย็น",
       "cz": "chladný",
       "sk": "chladný",
-      "th": "เย็น",
       "czph": "jen",
       "skph": "jen"
     },
     {
+      "id": "w_15_8",
+      "th": "อุ่น",
       "cz": "teplý, vlažný",
       "sk": "teplý, vlažný",
-      "th": "อุ่น",
       "czph": "un",
       "skph": "un"
     },
     {
+      "id": "w_15_9",
+      "th": "สูง",
       "cz": "vysoký",
       "sk": "vysoký",
-      "th": "สูง",
       "czph": "súng",
       "skph": "súng"
     },
     {
+      "id": "w_15_10",
+      "th": "เตี้ย",
       "cz": "nízký",
       "sk": "nízky",
-      "th": "เตี้ย",
       "czph": "tyja",
       "skph": "tyja"
     },
     {
+      "id": "w_15_11",
+      "th": "ยาว",
       "cz": "dlouhý",
       "sk": "dlhý",
-      "th": "ยาว",
       "czph": "jáu",
       "skph": "jáu"
     },
     {
+      "id": "w_15_12",
+      "th": "สั้น",
       "cz": "krátký",
       "sk": "krátky",
-      "th": "สั้น",
       "czph": "san",
       "skph": "san"
     },
     {
+      "id": "w_15_13",
+      "th": "เร็ว",
       "cz": "rychlý",
       "sk": "rýchly",
-      "th": "เร็ว",
       "czph": "reu",
       "skph": "reu"
     },
     {
+      "id": "w_15_14",
+      "th": "ช้า",
       "cz": "pomalý",
       "sk": "pomalý",
-      "th": "ช้า",
       "czph": "čá",
       "skph": "čá"
     },
     {
+      "id": "w_15_15",
+      "th": "ใหม่",
       "cz": "nový",
       "sk": "nový",
-      "th": "ใหม่",
       "czph": "maj",
       "skph": "maj"
     },
     {
+      "id": "w_15_16",
+      "th": "เก่า",
       "cz": "starý",
       "sk": "starý",
-      "th": "เก่า",
       "czph": "kau",
       "skph": "kau"
     },
     {
+      "id": "w_15_17",
+      "th": "ง่าย",
       "cz": "snadný",
       "sk": "ľahký",
-      "th": "ง่าย",
       "czph": "ngáj",
       "skph": "ngáj"
     },
     {
+      "id": "w_15_18",
+      "th": "ยาก",
       "cz": "těžký, obtížný",
       "sk": "ťažký, náročný",
-      "th": "ยาก",
       "czph": "ják",
       "skph": "ják"
     },
     {
+      "id": "w_15_19",
+      "th": "สว่าง",
       "cz": "světlý",
       "sk": "svetlý",
-      "th": "สว่าง",
       "czph": "saváng",
       "skph": "saváng"
     }
   ],
   "sentences": [
     {
+      "id": "s_15_0",
       "th": "บ้านของเขาสวยมากครับ",
       "cz": "Jeho dům je velmi krásný.",
       "sk": "Jeho dom je veľmi krásny.",
-      "czph": "bán khóng khau suaj mák khrap"
+      "czph": "bán khóng khau suaj mák khrap",
+      "skph": "bán khóng khau suaj mák khrap"
     },
     {
+      "id": "s_15_1",
       "th": "อาหารร้านนี้อร่อยที่สุด",
       "cz": "Jídlo v této restauraci je nejchutnější.",
       "sk": "Jedlo v tejto reštaurácii je najchutnejšie.",
-      "czph": "á hán rán ný arój thí sut"
+      "czph": "á hán rán ný arój thí sut",
+      "skph": "á hán rán ný arój thí sut"
     },
     {
+      "id": "s_15_2",
       "th": "วันนี้อากาศร้อนมากค่ะ",
       "cz": "Dnes je velmi horké počasí.",
       "sk": "Dnes je veľmi horúce počasie.",
-      "czph": "van ný ákát rón mák kha"
+      "czph": "van ný ákát rón mák kha",
+      "skph": "van ný ákát rón mák kha"
     },
     {
+      "id": "s_15_3",
       "th": "แมวตัวนั้นน่ารักจัง",
       "cz": "Ta kočka je tak roztomilá.",
       "sk": "Tá mačka je taká roztomilá.",
-      "czph": "maéu túa nan ná rak džang"
+      "czph": "maéu túa nan ná rak džang",
+      "skph": "maéu túa nan ná rak džang"
     },
     {
+      "id": "s_15_4",
       "th": "กระเป๋าใบนี้ราคาแพงเกินไปครับ",
       "cz": "Tato taška je příliš drahá.",
       "sk": "Táto taška je príliš drahá.",
-      "czph": "kona pao baj ný rá khá phéng kön paj khrap"
+      "czph": "krapau baj ný rá khá phéng kön paj khrap",
+      "skph": "krapau baj ný rá khá phéng kön paj khrap"
     }
   ]
 }

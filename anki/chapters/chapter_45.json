@@ -1,181 +1,210 @@
 {
-  "chapter_id": 45,
-  "title_cz": "Restaurace II",
-  "title_sk": "Restaurace II",
-  "title_th": "Restaurace II",
-  "level": "pokročilý",
+  "id": 45,
+  "blockId": 5,
+  "name": "Restaurace II",
+  "orderIndex": 44,
   "words": [
     {
+      "id": "w_45_0",
+      "th": "ไนท์คลับ",
       "cz": "noční klub",
       "sk": "nočný klub",
-      "th": "ไนท์คลับ",
       "czph": "naj khlab",
       "skph": "naj khlab"
     },
     {
+      "id": "w_45_1",
+      "th": "ฝา",
       "cz": "víčko, uzávěr",
       "sk": "víčko, uzávěr",
-      "th": "ฝา",
       "czph": "fá",
       "skph": "fá"
     },
     {
+      "id": "w_45_2",
+      "th": "เบียร์สด",
       "cz": "pivo (točené)",
       "sk": "pivo (čapované)",
-      "th": "เบียร์สด",
       "czph": "bija sot",
       "skph": "bija sot"
     },
     {
+      "id": "w_45_3",
+      "th": "บาร์เทนเดอร์",
       "cz": "barman",
       "sk": "barman",
-      "th": "บาร์เทนเดอร์",
       "czph": "báthendé",
       "skph": "báthendé"
     },
     {
+      "id": "w_45_4",
+      "th": "เคาน์เตอร์",
       "cz": "barový pult",
       "sk": "barový pult",
-      "th": "เคาน์เตอร์",
       "czph": "kháu té",
       "skph": "kháu té"
     },
     {
+      "id": "w_45_5",
+      "th": "เก้าอี้หน้าเคาน์เตอร์",
       "cz": "stolička (barová)",
       "sk": "stolička (barová)",
-      "th": "เก้าอี้หน้าเคาน์เตอร์",
       "czph": "kau í ná kháu té",
       "skph": "kau í ná kháu té"
     },
     {
+      "id": "w_45_6",
+      "th": "นํ้าอัดลม",
       "cz": "soft drink",
       "sk": "nealkoholický nápoj",
-      "th": "นํ้าอัดลม",
       "czph": "nám atlom",
       "skph": "nám atlom"
     },
     {
+      "id": "w_45_7",
+      "th": "นํ้าผลไม้",
       "cz": "džus (ovocný)",
       "sk": "džus (ovocný)",
-      "th": "นํ้าผลไม้",
       "czph": "nám phonlamáj",
       "skph": "nám phonlamáj"
     },
     {
+      "id": "w_45_8",
+      "th": "นํ้าโซดา",
       "cz": "soda",
       "sk": "sóda",
-      "th": "นํ้าโซดา",
       "czph": "nam sódá",
       "skph": "nam sódá"
     },
     {
+      "id": "w_45_9",
+      "th": "เหล้าฝรั่ง",
       "cz": "lihovina, likér",
       "sk": "liehovina, likér",
-      "th": "เหล้าฝรั่ง",
       "czph": "lao farang",
       "skph": "lao farang"
     },
     {
+      "id": "w_45_10",
+      "th": "หลอด",
       "cz": "brčko (na pití)",
       "sk": "slamka (na pitie)",
-      "th": "หลอด",
       "czph": "lót",
       "skph": "lót"
     },
     {
+      "id": "w_45_11",
+      "th": "นํ้าแข็ง",
       "cz": "led",
       "sk": "ľad",
-      "th": "นํ้าแข็ง",
       "czph": "nám kheng",
       "skph": "nám kheng"
     },
     {
+      "id": "w_45_12",
+      "th": "สเต็คเนึ้อ",
       "cz": "biftek",
       "sk": "biftek",
-      "th": "สเต็คเนึ้อ",
       "czph": "saték núa",
       "skph": "saték núa"
     },
     {
+      "id": "w_45_13",
+      "th": "แฮมเบอร์เกอร์",
       "cz": "hamburger",
       "sk": "hamburger",
-      "th": "แฮมเบอร์เกอร์",
       "czph": "hémbéké",
       "skph": "hémbéké"
     },
     {
+      "id": "w_45_14",
+      "th": "สปาเกตตี้",
       "cz": "špagety",
       "sk": "špagety",
-      "th": "สปาเกตตี้",
       "czph": "sapáket tý",
       "skph": "sapáket tý"
     },
     {
+      "id": "w_45_15",
+      "th": "สตูเนึ้อ",
       "cz": "biftek dušený",
       "sk": "biftek dusený",
-      "th": "สตูเนึ้อ",
       "czph": "satú núa",
       "skph": "satú núa"
     },
     {
+      "id": "w_45_16",
+      "th": "ไข่เจียว",
       "cz": "omeleta",
       "sk": "omeleta",
-      "th": "ไข่เจียว",
       "czph": "khaj džijao",
       "skph": "khaj džijao"
     },
     {
+      "id": "w_45_17",
+      "th": "สลัด",
       "cz": "salát",
       "sk": "šalát",
-      "th": "สลัด",
       "czph": "salat",
       "skph": "salat"
     },
     {
+      "id": "w_45_18",
+      "th": "ข้าวแกงกะหรี่",
       "cz": "rýže s duš.mas. na kari (Jap)",
       "sk": "ryža s duš. mäsom na kari (Jap)",
-      "th": "ข้าวแกงกะหรี่",
       "czph": "kháo kéng karý",
       "skph": "kháo kéng karý"
     },
     {
+      "id": "w_45_19",
+      "th": "หอยนางรนชุบแปงทอด",
       "cz": "smažené ústřice",
       "sk": "smažené ústřice",
-      "th": "หอยนางรนชุบแปงทอด",
       "czph": "hój náng rom čup péng thót",
       "skph": "hój náng rom čup péng thót"
     }
   ],
   "sentences": [
     {
+      "id": "s_45_0",
       "th": "จองโต๊ะสำหรับสองที่ครับ",
       "cz": "Mám rezervaci pro dva.",
       "sk": "Mám rezerváciu pre dvoch.",
-      "czph": "džóng to sam rap sóng thí khrap"
+      "czph": "džóng to sam rap sóng thí khrap",
+      "skph": "džóng to sam rap sóng thí khrap"
     },
     {
+      "id": "s_45_1",
       "th": "มีโต๊ะว่างไหมคะ",
       "cz": "Máte volný stůl?",
       "sk": "Máte voľný stôl?",
-      "czph": "mí to váng maj kha"
+      "czph": "mí to váng maj kha",
+      "skph": "mí to váng maj kha"
     },
     {
+      "id": "s_45_2",
       "th": "ห้องน้ำอยู่ทางไหนครับ",
       "cz": "Kde je toaleta?",
       "sk": "Kde je toaleta?",
-      "czph": "hóng nam jú tháng naj khrap"
+      "czph": "hóng nam jú tháng naj khrap",
+      "skph": "hóng nam jú tháng naj khrap"
     },
     {
+      "id": "s_45_3",
       "th": "ขอส้อมและมีดเพิ่มได้ไหมคะ",
       "cz": "Mohu dostat další nůž a vidličku?",
       "sk": "Môžem dostať ďalší nôž a vidličku?",
-      "czph": "khó sóm le mít phöm daj maj kha"
+      "czph": "khó sóm le mít phöm daj maj kha",
+      "skph": "khó sóm le mít phöm daj maj kha"
     },
     {
+      "id": "s_45_4",
       "th": "อาหารอร่อยมาก ขอบคุณครับ",
       "cz": "Jídlo bylo výborné, děkuji.",
       "sk": "Jedlo bolo výborné, ďakujem.",
-      "czph": "á hán arój mák khóp khun khrap"
+      "czph": "á hán arój mák khóp khun khrap",
+      "skph": "á hán arój mák khóp khun khrap"
     }
   ]
 }

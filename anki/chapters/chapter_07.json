@@ -1,191 +1,250 @@
 {
-  "chapter_id": 7,
-  "title_cz": "Doprava",
-  "title_sk": "Doprava",
-  "title_th": "การคมนาคม",
-  "level": "mírně pokročilý",
+  "id": 7,
+  "blockId": 1,
+  "name": "Doprava",
+  "orderIndex": 6,
   "words": [
     {
+      "id": "w_7_0",
       "th": "รถ",
       "cz": "auto",
       "sk": "auto",
-      "czph": "rot"
+      "czph": "rot",
+      "skph": "rot"
     },
     {
+      "id": "w_7_1",
       "th": "รถเมล์",
       "cz": "autobus",
       "sk": "autobus",
-      "czph": "rot mé"
+      "czph": "rot mé",
+      "skph": "rot mé"
     },
     {
+      "id": "w_7_2",
       "th": "รถไฟ",
       "cz": "vlak",
       "sk": "vlak",
-      "czph": "rot faj"
+      "czph": "rot faj",
+      "skph": "rot faj"
     },
     {
+      "id": "w_7_3",
       "th": "แท็กซี่",
       "cz": "taxi",
       "sk": "taxi",
-      "czph": "thek sí"
+      "czph": "thek sí",
+      "skph": "thek sí"
     },
     {
+      "id": "w_7_4",
       "th": "เครื่องบิน",
       "cz": "letadlo",
       "sk": "lietadlo",
-      "czph": "khrúang bin"
+      "czph": "khrúang bin",
+      "skph": "khrúang bin"
     },
     {
+      "id": "w_7_5",
       "th": "ไป",
       "cz": "jít / jet",
       "sk": "ísť",
-      "czph": "paj"
+      "czph": "paj",
+      "skph": "paj"
     },
     {
+      "id": "w_7_6",
       "th": "มา",
       "cz": "přijít",
       "sk": "prísť",
-      "czph": "má"
+      "czph": "má",
+      "skph": "má"
     },
     {
+      "id": "w_7_7",
       "th": "ซ้าย",
       "cz": "vlevo",
       "sk": "vľavo",
-      "czph": "sáj"
+      "czph": "sáj",
+      "skph": "sáj"
     },
     {
+      "id": "w_7_8",
       "th": "ขวา",
       "cz": "vpravo",
       "sk": "vpravo",
-      "czph": "kháu"
+      "czph": "kháu",
+      "skph": "kháu"
     },
     {
+      "id": "w_7_9",
       "th": "ตรงไป",
       "cz": "rovně",
       "sk": "rovno",
-      "czph": "trong paj"
+      "czph": "trong paj",
+      "skph": "trong paj"
     },
     {
+      "id": "w_7_10",
       "th": "ใกล้",
       "cz": "blízko",
       "sk": "blízko",
-      "czph": "klaj (vyslov klesající tón)"
+      "czph": "klaj (vyslov klesající tón)",
+      "skph": "klaj (vyslov klesající tón)"
     },
     {
+      "id": "w_7_11",
       "th": "ไกล",
       "cz": "daleko",
       "sk": "ďaleko",
-      "czph": "klaj"
+      "czph": "klaj",
+      "skph": "klaj"
     },
     {
+      "id": "w_7_12",
       "th": "ที่ไหน",
       "cz": "kde",
       "sk": "kde",
-      "czph": "thí naj"
+      "czph": "thí naj",
+      "skph": "thí naj"
     },
     {
+      "id": "w_7_13",
       "th": "ถนน",
       "cz": "ulice",
       "sk": "ulica",
-      "czph": "thanon"
+      "czph": "thanon",
+      "skph": "thanon"
     },
     {
+      "id": "w_7_14",
       "th": "สถานี",
       "cz": "stanice",
       "sk": "stanica",
-      "czph": "sathá ný"
+      "czph": "sathá ný",
+      "skph": "sathá ný"
     },
     {
+      "id": "w_7_15",
       "th": "สนามบิน",
       "cz": "letiště",
       "sk": "letisko",
-      "czph": "sanám bin"
+      "czph": "sanám bin",
+      "skph": "sanám bin"
     },
     {
+      "id": "w_7_16",
       "th": "ขับรถ",
       "cz": "řídit",
       "sk": "šoférovať",
-      "czph": "khap rot"
+      "czph": "khap rot",
+      "skph": "khap rot"
     },
     {
+      "id": "w_7_17",
       "th": "เดิน",
       "cz": "chodit pěšky",
       "sk": "kráčať",
-      "czph": "dön"
+      "czph": "dön",
+      "skph": "dön"
     },
     {
+      "id": "w_7_18",
       "th": "จอด",
       "cz": "zastavit",
       "sk": "zastaviť",
-      "czph": "džót"
+      "czph": "džót",
+      "skph": "džót"
     },
     {
+      "id": "w_7_19",
       "th": "ทาง",
       "cz": "cesta",
       "sk": "cesta",
-      "czph": "tháng"
+      "czph": "tháng",
+      "skph": "tháng"
     }
   ],
   "sentences": [
     {
+      "id": "s_7_0",
       "th": "รถไฟไปที่ไหน",
       "cz": "Kam jede vlak?",
       "sk": "Kam ide vlak?",
-      "czph": "rot faj paj thí naj"
+      "czph": "rot faj paj thí naj",
+      "skph": "rot faj paj thí naj"
     },
     {
+      "id": "s_7_1",
       "th": "สนามบินอยู่ไกลไหม",
       "cz": "Je letiště daleko?",
       "sk": "Je letisko ďaleko?",
-      "czph": "sanám bin jú klaj maj"
+      "czph": "sanám bin jú klaj maj",
+      "skph": "sanám bin jú klaj maj"
     },
     {
+      "id": "s_7_2",
       "th": "สถานีอยู่ใกล้",
       "cz": "Stanice je blízko.",
       "sk": "Stanica je blízko.",
-      "czph": "sathá ný jú klaj (vyslov klesající tón)"
+      "czph": "sathá ný jú klaj (vyslov klesající tón)",
+      "skph": "sathá ný jú klaj (vyslov klesající tón)"
     },
     {
+      "id": "s_7_3",
       "th": "เลี้ยวซ้าย",
       "cz": "Zahněte doleva.",
       "sk": "Odbočte doľava.",
-      "czph": "lyau sáj"
+      "czph": "lyau sáj",
+      "skph": "lyau sáj"
     },
     {
+      "id": "s_7_4",
       "th": "เลี้ยวขวา",
       "cz": "Zahněte doprava.",
       "sk": "Odbočte doprava.",
-      "czph": "lyau kháu"
+      "czph": "lyau kháu",
+      "skph": "lyau kháu"
     },
     {
+      "id": "s_7_5",
       "th": "เดินตรงไป",
       "cz": "Jděte rovně.",
       "sk": "Choďte rovno.",
-      "czph": "dön trong paj"
+      "czph": "dön trong paj",
+      "skph": "dön trong paj"
     },
     {
+      "id": "s_7_6",
       "th": "ผมขับรถ",
       "cz": "Řídím auto.",
       "sk": "Šoférujem auto.",
-      "czph": "phom khap rot"
+      "czph": "phom khap rot",
+      "skph": "phom khap rot"
     },
     {
+      "id": "s_7_7",
       "th": "แท็กซี่มาแล้ว",
       "cz": "Taxík už přijel.",
       "sk": "Taxík už prišiel.",
-      "czph": "thek sí má léu"
+      "czph": "thek sí má léu",
+      "skph": "thek sí má léu"
     },
     {
+      "id": "s_7_8",
       "th": "จอดที่นี่ครับ",
       "cz": "Zastavte tady, prosím.",
       "sk": "Zastavte tu, prosím.",
-      "czph": "džót thí ný khrap"
+      "czph": "džót thí ný khrap",
+      "skph": "džót thí ný khrap"
     },
     {
+      "id": "s_7_9",
       "th": "ไปรถเมล์",
       "cz": "Jet autobusem.",
       "sk": "Ísť autobusom.",
-      "czph": "paj rot mé"
+      "czph": "paj rot mé",
+      "skph": "paj rot mé"
     }
   ]
 }

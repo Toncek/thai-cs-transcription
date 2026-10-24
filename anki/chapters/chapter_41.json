@@ -1,181 +1,210 @@
 {
-  "chapter_id": 41,
-  "title_cz": "Tradiční thajský kostým",
-  "title_sk": "Tradiční thajský kostým",
-  "title_th": "Tradiční thajský kostým",
-  "level": "pokročilý",
+  "id": 41,
+  "blockId": 5,
+  "name": "Tradiční thajský kostým",
+  "orderIndex": 40,
   "words": [
     {
+      "id": "w_41_0",
+      "th": "เครื่องแต่งกาย",
       "cz": "kostým (tradiční)",
       "sk": "kostým (tradičný)",
-      "th": "เครื่องแต่งกาย",
       "czph": "khrúang téng káj",
       "skph": "khrúang téng káj"
     },
     {
+      "id": "w_41_1",
+      "th": "เครื่องแต่งญี่ปุ็น",
       "cz": "kostým (japonský trad.)",
       "sk": "kostým (japonský trad.)",
-      "th": "เครื่องแต่งญี่ปุ็น",
       "czph": "khrúang téng káj jípun",
       "skph": "khrúang téng káj jípun"
     },
     {
+      "id": "w_41_2",
+      "th": "เสื้อคลุมกิโมโน",
       "cz": "plášť pánský, kimono",
       "sk": "plášť pánský, kimono",
-      "th": "เสื้อคลุมกิโมโน",
       "czph": "súa khlum kymónó",
       "skph": "súa khlum kymónó"
     },
     {
+      "id": "w_41_3",
+      "th": "กางเกงฮากามะ",
       "cz": "kalhoty pánské (Jap.)",
       "sk": "pánske nohavice (jap.)",
-      "th": "กางเกงฮากามะ",
       "czph": "káng kéng hakama",
       "skph": "káng kéng hakama"
     },
     {
+      "id": "w_41_4",
+      "th": "กิโมโน",
       "cz": "kimono (ženské, Jap.)",
       "sk": "kimono (ženské, jap.)",
-      "th": "กิโมโน",
       "czph": "kymónó",
       "skph": "kymónó"
     },
     {
+      "id": "w_41_5",
+      "th": "ผ้าโอบิ",
       "cz": "šerpa ke kimonu",
       "sk": "šerpa ku kimonu",
-      "th": "ผ้าโอบิ",
       "czph": "phá óbi",
       "skph": "phá óbi"
     },
     {
+      "id": "w_41_6",
+      "th": "สายรัดโอบิ",
       "cz": "stuha na šerpě kimona",
       "sk": "stuha na šerpe kimona",
-      "th": "สายรัดโอบิ",
       "czph": "sájrat óbi",
       "skph": "sájrat óbi"
     },
     {
+      "id": "w_41_7",
+      "th": "เกี๊ยะ",
       "cz": "dřeváky",
       "sk": "drevené topánky",
-      "th": "เกี๊ยะ",
       "czph": "kýja",
       "skph": "kýja"
     },
     {
+      "id": "w_41_8",
+      "th": "ถุงเท้าทะบิ",
       "cz": "ponožky (Jap.)",
       "sk": "ponožky (Jap.)",
-      "th": "ถุงเท้าทะบิ",
       "czph": "thung tháu thabi",
       "skph": "thung tháu thabi"
     },
     {
+      "id": "w_41_9",
+      "th": "รองเท้าแตะโซริ",
       "cz": "sandály (Jap.)",
       "sk": "sandále (jap.)",
-      "th": "รองเท้าแตะโซริ",
       "czph": "róng tháu tae sóry",
       "skph": "róng tháu tae sóry"
     },
     {
+      "id": "w_41_10",
+      "th": "กิโมโนหน้าร้อน",
       "cz": "kimono (ženské, letní)",
       "sk": "kimono (ženské, letné)",
-      "th": "กิโมโนหน้าร้อน",
       "czph": "kymónó ná rón",
       "skph": "kymónó ná rón"
     },
     {
+      "id": "w_41_11",
+      "th": "เสื้อคลุมทันเซ็น",
       "cz": "šaty taneční (Jap.)",
       "sk": "tanečné šaty (jap.)",
-      "th": "เสื้อคลุมทันเซ็น",
       "czph": "súa khlum thansen",
       "skph": "súa khlum thansen"
     },
     {
+      "id": "w_41_12",
+      "th": "ชุดไทย",
       "cz": "kostým (thajský trad.)",
       "sk": "kostým (thajský trad.)",
-      "th": "ชุดไทย",
       "czph": "čut thaj",
       "skph": "čut thaj"
     },
     {
+      "id": "w_41_13",
+      "th": "เสื้อราชปะแตน",
       "cz": "blůza mužská trad. thaj.",
       "sk": "blůza mužská trad. thaj.",
-      "th": "เสื้อราชปะแตน",
       "czph": "súa rátčapaten",
       "skph": "súa rátčapaten"
     },
     {
+      "id": "w_41_14",
+      "th": "ผ้าม่วง",
       "cz": "kalhoty (k trad.th.oděvu)",
       "sk": "nohavice (k trad.th.oděvu)",
-      "th": "ผ้าม่วง",
       "czph": "phá múang",
       "skph": "phá múang"
     },
     {
+      "id": "w_41_15",
+      "th": "ถุงท้า",
       "cz": "ponožky",
       "sk": "ponožky",
-      "th": "ถุงท้า",
       "czph": "thung tháu",
       "skph": "thung tháu"
     },
     {
+      "id": "w_41_16",
+      "th": "รองเท้า",
       "cz": "boty",
       "sk": "topánky",
-      "th": "รองเท้า",
       "czph": "róng thau",
       "skph": "róng thau"
     },
     {
+      "id": "w_41_17",
+      "th": "ผ้าถุง",
       "cz": "šaty (ženské, trad. th.)",
       "sk": "šaty (ženské, trad. th.)",
-      "th": "ผ้าถุง",
       "czph": "pháthung",
       "skph": "pháthung"
     },
     {
+      "id": "w_41_18",
+      "th": "เสื้อ",
       "cz": "blůza",
       "sk": "blúzka",
-      "th": "เสื้อ",
       "czph": "súa",
       "skph": "súa"
     },
     {
+      "id": "w_41_19",
+      "th": "สไบ",
       "cz": "sabaj (šerpa k trad.th.oděvu)",
       "sk": "sabaj (šerpa k trad.th.oděvu)",
-      "th": "สไบ",
       "czph": "sabaj",
       "skph": "sabaj"
     }
   ],
   "sentences": [
     {
+      "id": "s_41_0",
       "th": "ชุดไทยสวยงามมากค่ะ",
       "cz": "Thajský tradiční oděv je velmi krásný.",
       "sk": "Thajský tradičný odev je veľmi krásny.",
-      "czph": "čut thaj suaj gám mák kha"
+      "czph": "čut thaj suaj gám mák kha",
+      "skph": "čut thaj suaj gám mák kha"
     },
     {
+      "id": "s_41_1",
       "th": "ผู้หญิงใส่ผ้าถุงไปวัดครับ",
       "cz": "Ženy nosí do chrámu tradiční sukni (pha nung).",
       "sk": "Ženy nosia do chrámu tradičnú sukňu (pha nung).",
-      "czph": "phú jing saj pháthung paj vat khrap"
+      "czph": "phú jing saj pháthung paj vat khrap",
+      "skph": "phú jing saj pháthung paj vat khrap"
     },
     {
+      "id": "s_41_2",
       "th": "ฉันเช่าชุดไทยไปถ่ายรูปที่อยุธยา",
       "cz": "Pronajala jsem si thajský oděv na focení v Ayutthayi.",
       "sk": "Prenajala som si thajský odev na fotenie v Ayutthayi.",
-      "czph": "čan čao čut thaj paj tháj rúp thí ajuthajá"
+      "czph": "čan čao čut thaj paj tháj rúp thí ajuthajá",
+      "skph": "čan čao čut thaj paj tháj rúp thí ajuthajá"
     },
     {
+      "id": "s_41_3",
       "th": "เขาใส่เสื้อราชปะแตนไปงานแต่งงาน",
       "cz": "Na svatbu si vzal košili Raj Pattern.",
       "sk": "Na svadbu si obliekol košeľu Raj Pattern.",
-      "czph": "khau saj súa rátčapaten paj gán téng gán"
+      "czph": "khau saj súa rátčapaten paj gán téng gán",
+      "skph": "khau saj súa rátčapaten paj gán téng gán"
     },
     {
+      "id": "s_41_4",
       "th": "ผ้าไหมไทยมีชื่อเสียงทั่วโลกค่ะ",
       "cz": "Thajské hedvábí je známé po celém světě.",
       "sk": "Thajské hodváb je známe po celom svete.",
-      "czph": "phá maj thaj mí čú sijang thúa lók kha"
+      "czph": "phá maj thaj mí čú sijang thúa lók kha",
+      "skph": "phá maj thaj mí čú sijang thúa lók kha"
     }
   ]
 }

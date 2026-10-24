@@ -1,181 +1,210 @@
 {
-  "chapter_id": 77,
-  "title_cz": "Svět - hory, řeky, světové strany",
-  "title_sk": "Svět - hory, řeky, světové strany",
-  "title_th": "Svět - hory, řeky, světové strany",
-  "level": "pokročilý",
+  "id": 77,
+  "blockId": 8,
+  "name": "Svět - hory, řeky, světové strany",
+  "orderIndex": 76,
   "words": [
     {
+      "id": "w_77_0",
+      "th": "โลก",
       "cz": "svět",
       "sk": "svet",
-      "th": "โลก",
       "czph": "lók",
       "skph": "lók"
     },
     {
+      "id": "w_77_1",
+      "th": "เทือกเขา",
       "cz": "pohoří",
       "sk": "pohorie",
-      "th": "เทือกเขา",
       "czph": "thúak khau",
       "skph": "thúak khau"
     },
     {
+      "id": "w_77_2",
+      "th": "เทือกเขาร็อคกี้",
       "cz": "Rocky Mountains",
       "sk": "Rocky Mountains",
-      "th": "เทือกเขาร็อคกี้",
       "czph": "thúak khau rokký",
       "skph": "thúak khau rokký"
     },
     {
+      "id": "w_77_3",
+      "th": "เทือกเขาแอนดีส",
       "cz": "Andy",
       "sk": "Andy",
-      "th": "เทือกเขาแอนดีส",
       "czph": "thúak khau éndýs",
       "skph": "thúak khau éndýs"
     },
     {
+      "id": "w_77_4",
+      "th": "เทือกเขาแอลปส",
       "cz": "Alpy",
       "sk": "Alpy",
-      "th": "เทือกเขาแอลปส",
       "czph": "thúak khau élp",
       "skph": "thúak khau élp"
     },
     {
+      "id": "w_77_5",
+      "th": "เทือกเขายูราล",
       "cz": "Ural",
       "sk": "Urál",
-      "th": "เทือกเขายูราล",
       "czph": "thúak khau júrán",
       "skph": "thúak khau júrán"
     },
     {
+      "id": "w_77_6",
+      "th": "เทือกเขาหิมาลัย",
       "cz": "Himaláje",
       "sk": "Himaláje",
-      "th": "เทือกเขาหิมาลัย",
       "czph": "thúak khau hymálaj",
       "skph": "thúak khau hymálaj"
     },
     {
+      "id": "w_77_7",
+      "th": "ทะเลทราย",
       "cz": "pouštˇ",
       "sk": "púšť",
-      "th": "ทะเลทราย",
       "czph": "thalé sáj",
       "skph": "thalé sáj"
     },
     {
+      "id": "w_77_8",
+      "th": "ทะเลทรายชาฮาร่า",
       "cz": "Sahara",
       "sk": "Sahara",
-      "th": "ทะเลทรายชาฮาร่า",
       "czph": "thalé sáj sáhárá",
       "skph": "thalé sáj sáhárá"
     },
     {
+      "id": "w_77_9",
+      "th": "ทะเลทรายรุบแอลคาลี",
       "cz": "Rub´al Khali",
       "sk": "Rub´al Khali",
-      "th": "ทะเลทรายรุบแอลคาลี",
       "czph": "thalé sáj rúp él khálí",
       "skph": "thalé sáj rúp él khálí"
     },
     {
+      "id": "w_77_10",
+      "th": "แม่นํ้า",
       "cz": "řeka",
       "sk": "řeka",
-      "th": "แม่นํ้า",
       "czph": "mé nám",
-      "skph": "ménám"
+      "skph": "mé nám"
     },
     {
+      "id": "w_77_11",
+      "th": "แม่นํ้ามิสซิสซิปปฺ๊",
       "cz": "Mississippi",
       "sk": "Mississippi",
-      "th": "แม่นํ้ามิสซิสซิปปฺ๊",
       "czph": "ménám míssíssíppí",
       "skph": "ménám míssíssíppí"
     },
     {
+      "id": "w_77_12",
+      "th": "แม่นํ้าอะเมซอน",
       "cz": "Amazonka",
       "sk": "Amazonka",
-      "th": "แม่นํ้าอะเมซอน",
       "czph": "ménám ameson",
       "skph": "ménám ameson"
     },
     {
+      "id": "w_77_13",
+      "th": "แม่นํ้าดานูบ",
       "cz": "Dunaj",
       "sk": "Dunaj",
-      "th": "แม่นํ้าดานูบ",
       "czph": "ménám dánúp",
       "skph": "ménám dánúp"
     },
     {
+      "id": "w_77_14",
+      "th": "แม่นํ้าไนล์",
       "cz": "Nil",
       "sk": "Níl",
-      "th": "แม่นํ้าไนล์",
       "czph": "ménám náj",
       "skph": "ménám náj"
     },
     {
+      "id": "w_77_15",
+      "th": "แม่นํ้าไนเจอร์",
       "cz": "Niger",
       "sk": "Niger",
-      "th": "แม่นํ้าไนเจอร์",
       "czph": "ménám najdžé",
       "skph": "ménám najdžé"
     },
     {
+      "id": "w_77_16",
+      "th": "แม่นํ้าคองโก",
       "cz": "Kongo",
       "sk": "Kongo",
-      "th": "แม่นํ้าคองโก",
       "czph": "ménám khongkó",
       "skph": "ménám khongkó"
     },
     {
+      "id": "w_77_17",
+      "th": "แม่นํ้าสินธุ",
       "cz": "Indus",
       "sk": "Indus",
-      "th": "แม่นํ้าสินธุ",
       "czph": "ménám sinthu",
       "skph": "ménám sinthu"
     },
     {
+      "id": "w_77_18",
+      "th": "แม่นํ้าคงคา",
       "cz": "Ganga",
       "sk": "Ganga",
-      "th": "แม่นํ้าคงคา",
       "czph": "ménám khongkhá",
       "skph": "ménám khongkhá"
     },
     {
+      "id": "w_77_19",
+      "th": "แม่นํ้าโขง",
       "cz": "Mekong",
       "sk": "Mekong",
-      "th": "แม่นํ้าโขง",
       "czph": "ménám khóng",
       "skph": "ménám khóng"
     }
   ],
   "sentences": [
     {
+      "id": "s_77_0",
       "th": "เทือกเขาหิมาลัยสูงมากครับ",
       "cz": "Himaláje jsou velmi vysoké.",
       "sk": "Himaláje sú veľmi vysoké.",
-      "czph": "thúak khau hymálaj súng mák khrap"
+      "czph": "thúak khau hymálaj súng mák khrap",
+      "skph": "thúak khau hymálaj súng mák khrap"
     },
     {
+      "id": "s_77_1",
       "th": "พระอาทิตย์ขึ้นทางทิศตะวันออกค่ะ",
       "cz": "Slunce vychází na východě.",
       "sk": "Slnko vychádza na východe.",
-      "czph": "phra áthyt khun tháng thyt tavan ók kha"
+      "czph": "phra áthyt khun tháng thyt tavan ók kha",
+      "skph": "phra áthyt khun tháng thyt tavan ók kha"
     },
     {
+      "id": "s_77_2",
       "th": "แม่น้ำโขงไหลผ่านหลายประเทศ",
       "cz": "Řeka Mekong protéká mnoha zeměmi.",
       "sk": "Rieka Mekong preteká mnohými krajinami.",
-      "czph": "mé nam khóng laj phán láj prathét"
+      "czph": "mé nam khóng laj phán láj prathét",
+      "skph": "mé nam khóng laj phán láj prathét"
     },
     {
+      "id": "s_77_3",
       "th": "ลมหนาวพัดมาจากทิศเหนือครับ",
       "cz": "Studený vítr fouká ze severu.",
       "sk": "Studený vietor fúka zo severu.",
-      "czph": "lom náu phat má džák thyt núa khrap"
+      "czph": "lom náu phat má džák thyt núa khrap",
+      "skph": "lom náu phat má džák thyt núa khrap"
     },
     {
+      "id": "s_77_4",
       "th": "เรากำลังมุ่งหน้าไปทางทิศใต้ค่ะ",
       "cz": "Míříme na jih.",
       "sk": "Mierime na juh.",
-      "czph": "rao kam lang mung ná paj tháng thyt táj kha"
+      "czph": "rao kam lang mung ná paj tháng thyt táj kha",
+      "skph": "rao kam lang mung ná paj tháng thyt táj kha"
     }
   ]
 }

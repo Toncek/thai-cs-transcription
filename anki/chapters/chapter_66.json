@@ -1,181 +1,210 @@
 {
-  "chapter_id": 66,
-  "title_cz": "Poštovní úřad",
-  "title_sk": "Poštovní úřad",
-  "title_th": "Poštovní úřad",
-  "level": "pokročilý",
+  "id": 66,
+  "blockId": 7,
+  "name": "Poštovní úřad",
+  "orderIndex": 65,
   "words": [
     {
+      "id": "w_66_0",
+      "th": "ที่ไปรษณีย์",
       "cz": "poštovní úřad",
       "sk": "poštová úrad",
-      "th": "ที่ไปรษณีย์",
       "czph": "thý prajsaný",
       "skph": "thý prajsaný"
     },
     {
+      "id": "w_66_1",
+      "th": "ไปรษณีย ์",
       "cz": "pošta",
       "sk": "pošta",
-      "th": "ไปรษณีย ์",
       "czph": "prajsaný",
       "skph": "prajsaný"
     },
     {
+      "id": "w_66_2",
+      "th": "เจ้าหน้าที่/ไปรษณีย์/",
       "cz": "úředník (poštovní)",
       "sk": "úředník (poštovní)",
-      "th": "เจ้าหน้าที่/ไปรษณีย์/",
       "czph": "džaunáthý (prajsaný)",
       "skph": "džaunáthý (prajsaný)"
     },
     {
+      "id": "w_66_3",
+      "th": "ตู้ไปรษณีย ์",
       "cz": "poštovní schránka",
       "sk": "poštová schránka",
-      "th": "ตู้ไปรษณีย ์",
       "czph": "tú prajsaný",
       "skph": "tú prajsaný"
     },
     {
+      "id": "w_66_4",
+      "th": "บุรุษไปรษณยี ์",
       "cz": "pošťák",
       "sk": "pošťák",
-      "th": "บุรุษไปรษณยี ์",
       "czph": "burut prajsaný",
       "skph": "burut prajsaný"
     },
     {
+      "id": "w_66_5",
+      "th": "จดหมาย",
       "cz": "dopis",
       "sk": "list",
-      "th": "จดหมาย",
       "czph": "džotmáj",
       "skph": "džotmáj"
     },
     {
+      "id": "w_66_6",
+      "th": "จดหมายอากาศ",
       "cz": "dopis (letecká pošta)",
       "sk": "list (letecká pošta)",
-      "th": "จดหมายอากาศ",
       "czph": "džotmáj ákát",
       "skph": "džotmáj ákát"
     },
     {
+      "id": "w_66_7",
+      "th": "ซอง",
       "cz": "obálka (dopisní)",
       "sk": "obalka (listná)",
-      "th": "ซอง",
       "czph": "sóng",
       "skph": "sóng"
     },
     {
+      "id": "w_66_8",
+      "th": "ไปรษณียบัตร",
       "cz": "pohlednice",
       "sk": "pohlednice",
-      "th": "ไปรษณียบัตร",
       "czph": "prajsaný jabat",
       "skph": "prajsaný jabat"
     },
     {
+      "id": "w_66_9",
+      "th": "กระดาษเขียนจดหมาย",
       "cz": "papír (dopisní)",
       "sk": "papier (listný)",
-      "th": "กระดาษเขียนจดหมาย",
       "czph": "kradát khýjan džotmáj",
       "skph": "kradát khýjan džotmáj"
     },
     {
+      "id": "w_66_10",
+      "th": "แสตมป",
       "cz": "známka (poštovní)",
       "sk": "známka (poštová)",
-      "th": "แสตมป",
       "czph": "satém",
       "skph": "satém"
     },
     {
+      "id": "w_66_11",
+      "th": "ชื่อผู้รับ",
       "cz": "adresát (jméno příjemce)",
       "sk": "adresát (meno príjemcu)",
-      "th": "ชื่อผู้รับ",
       "czph": "čú phúrap",
       "skph": "čú phúrap"
     },
     {
+      "id": "w_66_12",
+      "th": "ที่อยู่",
       "cz": "adresa",
       "sk": "adresa",
-      "th": "ที่อยู่",
       "czph": "thý jú",
-      "skph": "thýjú"
+      "skph": "thý jú"
     },
     {
+      "id": "w_66_13",
+      "th": "ผู้ส่ง",
       "cz": "odesílatel",
       "sk": "odosielateľ",
-      "th": "ผู้ส่ง",
       "czph": "phú song",
       "skph": "phú song"
     },
     {
+      "id": "w_66_14",
+      "th": "รหัศไปรษณยี ์",
       "cz": "PSČ (pošt.směr.číslo)",
       "sk": "PSČ (pošt.směr.číslo)",
-      "th": "รหัศไปรษณยี ์",
       "czph": "rahat prajsaný",
       "skph": "rahat prajsaný"
     },
     {
+      "id": "w_66_15",
+      "th": "พัสดุไปรษณยี ์",
       "cz": "balík",
       "sk": "balík",
-      "th": "พัสดุไปรษณยี ์",
       "czph": "phatsadu prajsaný",
       "skph": "phatsadu prajsaný"
     },
     {
+      "id": "w_66_16",
+      "th": "กล่องกระดาษ",
       "cz": "krabice (papírová)",
       "sk": "krabica (papierová)",
-      "th": "กล่องกระดาษ",
       "czph": "klóng kradát",
       "skph": "klóng kradát"
     },
     {
+      "id": "w_66_17",
+      "th": "เทปกาว",
       "cz": "lepící páska",
       "sk": "lepiaca páska",
-      "th": "เทปกาว",
       "czph": "thépkáu",
       "skph": "thépkáu"
     },
     {
+      "id": "w_66_18",
+      "th": "เชือก",
       "cz": "provázek",
       "sk": "šnúra",
-      "th": "เชือก",
       "czph": "čúak",
       "skph": "čúak"
     },
     {
+      "id": "w_66_19",
+      "th": "ทางอากาศ",
       "cz": "letecká pošta",
       "sk": "letecká pošta",
-      "th": "ทางอากาศ",
       "czph": "tháng ákát",
       "skph": "tháng ákát"
     }
   ],
   "sentences": [
     {
+      "id": "s_66_0",
       "th": "ฉันอยากส่งพัสดุไปต่างประเทศค่ะ",
       "cz": "Chci poslat balík do zahraničí.",
       "sk": "Chcem poslať balík do zahraničia.",
-      "czph": "čan ják song phat du paj táng prathét kha"
+      "czph": "čan ják song phat du paj táng prathét kha",
+      "skph": "čan ják song phat du paj táng prathét kha"
     },
     {
+      "id": "s_66_1",
       "th": "ซื้อแสตมป์ได้ที่ช่องไหนครับ",
       "cz": "U které přepážky mohu koupit známky?",
       "sk": "Pri ktorej priehradke môžem kúpiť známky?",
-      "czph": "sú sétm daj thí čóng naj khrap"
+      "czph": "sú sétm daj thí čóng naj khrap",
+      "skph": "sú sétm daj thí čóng naj khrap"
     },
     {
+      "id": "s_66_2",
       "th": "จดหมายฉบับนี้ส่งลงทะเบียน",
       "cz": "Tento dopis je poslán doporučeně.",
       "sk": "Tento list je poslaný doporučene.",
-      "czph": "džotmáj čabap ný song long thabijan"
+      "czph": "džotmáj čabap ný song long thabijan",
+      "skph": "džotmáj čabap ný song long thabijan"
     },
     {
+      "id": "s_66_3",
       "th": "ค่าส่งเท่าไหร่ครับ",
       "cz": "Kolik činí poštovné?",
       "sk": "Koľko stojí poštovné?",
-      "czph": "khá song thao raj khrap"
+      "czph": "khá song thao raj khrap",
+      "skph": "khá song thao raj khrap"
     },
     {
+      "id": "s_66_4",
       "th": "บุรุษไปรษณีย์มาส่งของแล้วค่ะ",
       "cz": "Pošťák právě doručil balíček.",
       "sk": "Poštár práve doručil balíček.",
-      "czph": "bu rut pajn saný má song khóng léu kha"
+      "czph": "bu rut pajn saný má song khóng léu kha",
+      "skph": "bu rut pajn saný má song khóng léu kha"
     }
   ]
 }

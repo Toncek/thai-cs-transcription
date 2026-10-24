@@ -1,191 +1,250 @@
 {
-  "chapter_id": 8,
-  "title_cz": "Tělo",
-  "title_sk": "Telo",
-  "title_th": "ร่างกาย",
-  "level": "mírně pokročilý",
+  "id": 8,
+  "blockId": 1,
+  "name": "Tělo",
+  "orderIndex": 7,
   "words": [
     {
+      "id": "w_8_0",
       "th": "ร่างกาย",
       "cz": "tělo",
       "sk": "telo",
-      "czph": "ráng káj"
+      "czph": "ráng káj",
+      "skph": "ráng káj"
     },
     {
+      "id": "w_8_1",
       "th": "หัว",
       "cz": "hlava",
       "sk": "hlava",
-      "czph": "húa"
+      "czph": "húa",
+      "skph": "húa"
     },
     {
+      "id": "w_8_2",
       "th": "ตา",
       "cz": "oko",
       "sk": "oko",
-      "czph": "tá"
+      "czph": "tá",
+      "skph": "tá"
     },
     {
+      "id": "w_8_3",
       "th": "หู",
       "cz": "ucho",
       "sk": "ucho",
-      "czph": "hú"
+      "czph": "hú",
+      "skph": "hú"
     },
     {
+      "id": "w_8_4",
       "th": "จมูก",
       "cz": "nos",
       "sk": "nos",
-      "czph": "džamúk"
+      "czph": "džamúk",
+      "skph": "džamúk"
     },
     {
+      "id": "w_8_5",
       "th": "ปาก",
       "cz": "ústa",
       "sk": "ústa",
-      "czph": "pák"
+      "czph": "pák",
+      "skph": "pák"
     },
     {
+      "id": "w_8_6",
       "th": "ฟัน",
       "cz": "zub",
       "sk": "zub",
-      "czph": "fan"
+      "czph": "fan",
+      "skph": "fan"
     },
     {
+      "id": "w_8_7",
       "th": "ผม",
       "cz": "vlasy",
       "sk": "vlasy",
-      "czph": "phom"
+      "czph": "phom",
+      "skph": "phom"
     },
     {
+      "id": "w_8_8",
       "th": "มือ",
       "cz": "ruka",
       "sk": "ruka",
-      "czph": "mü"
+      "czph": "mü",
+      "skph": "mü"
     },
     {
+      "id": "w_8_9",
       "th": "แขน",
       "cz": "paže",
       "sk": "paže",
-      "czph": "khén"
+      "czph": "khén",
+      "skph": "khén"
     },
     {
+      "id": "w_8_10",
       "th": "ขา",
       "cz": "noha",
       "sk": "noha",
-      "czph": "khá"
+      "czph": "khá",
+      "skph": "khá"
     },
     {
+      "id": "w_8_11",
       "th": "เท้า",
       "cz": "chodidlo",
       "sk": "chodidlo",
-      "czph": "thao"
+      "czph": "thao",
+      "skph": "thao"
     },
     {
+      "id": "w_8_12",
       "th": "เจ็บ",
       "cz": "bolet",
       "sk": "bolieť",
-      "czph": "džep"
+      "czph": "džep",
+      "skph": "džep"
     },
     {
+      "id": "w_8_13",
       "th": "ป่วย",
       "cz": "být nemocný",
       "sk": "byť chorý",
-      "czph": "puaj"
+      "czph": "puaj",
+      "skph": "puaj"
     },
     {
+      "id": "w_8_14",
       "th": "ยา",
       "cz": "lék",
       "sk": "liek",
-      "czph": "já"
+      "czph": "já",
+      "skph": "já"
     },
     {
+      "id": "w_8_15",
       "th": "หมอ",
       "cz": "doktor",
       "sk": "doktor",
-      "czph": "mó"
+      "czph": "mó",
+      "skph": "mó"
     },
     {
+      "id": "w_8_16",
       "th": "โรงพยาบาล",
       "cz": "nemocnice",
       "sk": "nemocnica",
-      "czph": "róng pha já bán"
+      "czph": "róng pha já bán",
+      "skph": "róng pha já bán"
     },
     {
+      "id": "w_8_17",
       "th": "เหนื่อย",
       "cz": "unavený",
       "sk": "unavený",
-      "czph": "núaj"
+      "czph": "núaj",
+      "skph": "núaj"
     },
     {
+      "id": "w_8_18",
       "th": "พักผ่อน",
       "cz": "odpočívat",
       "sk": "odpočívať",
-      "czph": "phak phón"
+      "czph": "phak phón",
+      "skph": "phak phón"
     },
     {
+      "id": "w_8_19",
       "th": "ดีขึ้น",
       "cz": "zlepšit se",
       "sk": "zlepšiť sa",
-      "czph": "dý khun"
+      "czph": "dý khun",
+      "skph": "dý khun"
     }
   ],
   "sentences": [
     {
+      "id": "s_8_0",
       "th": "ผมเจ็บหัว",
       "cz": "Bolí mě hlava.",
       "sk": "Bolí ma hlava.",
-      "czph": "phom džep húa"
+      "czph": "phom džep húa",
+      "skph": "phom džep húa"
     },
     {
+      "id": "s_8_1",
       "th": "ฉันป่วย",
       "cz": "Jsem nemocná.",
       "sk": "Som chorá.",
-      "czph": "čan puaj"
+      "czph": "čan puaj",
+      "skph": "čan puaj"
     },
     {
+      "id": "s_8_2",
       "th": "ไปหาหมอ",
       "cz": "Jít k doktorovi.",
       "sk": "Ísť k doktorovi.",
-      "czph": "paj há mó"
+      "czph": "paj há mó",
+      "skph": "paj há mó"
     },
     {
+      "id": "s_8_3",
       "th": "โรงพยาบาลอยู่ไหน",
       "cz": "Kde je nemocnice?",
       "sk": "Kde je nemocnica?",
-      "czph": "róng pha já bán jú naj"
+      "czph": "róng pha já bán jú naj",
+      "skph": "róng pha já bán jú naj"
     },
     {
+      "id": "s_8_4",
       "th": "กินยา",
       "cz": "Vzít si lék.",
       "sk": "Vziať si liek.",
-      "czph": "kin já"
+      "czph": "kin já",
+      "skph": "kin já"
     },
     {
+      "id": "s_8_5",
       "th": "ตาของเขา",
       "cz": "Jeho oči.",
       "sk": "Jeho oči.",
-      "czph": "tá khóng khau"
+      "czph": "tá khóng khau",
+      "skph": "tá khóng khau"
     },
     {
+      "id": "s_8_6",
       "th": "เจ็บฟัน",
       "cz": "Bolí mě zub.",
       "sk": "Bolí ma zub.",
-      "czph": "džep fan"
+      "czph": "džep fan",
+      "skph": "džep fan"
     },
     {
+      "id": "s_8_7",
       "th": "ผมเหนื่อยมาก",
       "cz": "Jsem velmi unavený.",
       "sk": "Som veľmi unavený.",
-      "czph": "phom núaj mák"
+      "czph": "phom núaj mák",
+      "skph": "phom núaj mák"
     },
     {
+      "id": "s_8_8",
       "th": "พักผ่อนหน่อย",
       "cz": "Trochu si odpočiň.",
       "sk": "Trochu si odpočiň.",
-      "czph": "phak phón nój"
+      "czph": "phak phón nój",
+      "skph": "phak phón nój"
     },
     {
+      "id": "s_8_9",
       "th": "ดีขึ้นไหม",
       "cz": "Je to lepší?",
       "sk": "Je to lepšie?",
-      "czph": "dý khun maj"
+      "czph": "dý khun maj",
+      "skph": "dý khun maj"
     }
   ]
 }

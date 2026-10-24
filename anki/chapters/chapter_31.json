@@ -1,181 +1,210 @@
 {
-  "chapter_id": 31,
-  "title_cz": "Kuchyně",
-  "title_sk": "Kuchyně",
-  "title_th": "Kuchyně",
-  "level": "mírně pokročilý",
+  "id": 31,
+  "blockId": 4,
+  "name": "Kuchyně",
+  "orderIndex": 30,
   "words": [
     {
+      "id": "w_31_0",
+      "th": "ห้องครัว",
       "cz": "kuchyně",
       "sk": "kuchyň",
-      "th": "ห้องครัว",
       "czph": "hóng khrúa",
       "skph": "hóng khrúa"
     },
     {
+      "id": "w_31_1",
+      "th": "เตา",
       "cz": "sporák",
       "sk": "sporák",
-      "th": "เตา",
       "czph": "tau",
       "skph": "tau"
     },
     {
+      "id": "w_31_2",
+      "th": "เตาอบ",
       "cz": "trouba (u kamen)",
       "sk": "trouba (u kamen)",
-      "th": "เตาอบ",
       "czph": "tau op",
       "skph": "tau op"
     },
     {
+      "id": "w_31_3",
+      "th": "เตาปู๊ง",
       "cz": "gril (u kamen)",
       "sk": "gril (pri kameni)",
-      "th": "เตาปู๊ง",
       "czph": "tau ping",
       "skph": "tau ping"
     },
     {
+      "id": "w_31_4",
+      "th": "ถังขยะ",
       "cz": "odpadkový koš",
       "sk": "odpadkový kôš",
-      "th": "ถังขยะ",
       "czph": "thang khaja",
       "skph": "thang khaja"
     },
     {
+      "id": "w_31_5",
+      "th": "หัวแก๊ส",
       "cz": "hořák (u sporáku)",
       "sk": "horák (pri sporáku)",
-      "th": "หัวแก๊ส",
       "czph": "húa két",
       "skph": "húa két"
     },
     {
+      "id": "w_31_6",
+      "th": "กาต้มนํ้า",
       "cz": "konvice",
       "sk": "konvice",
-      "th": "กาต้มนํ้า",
       "czph": "ká tom nám",
       "skph": "ká tom nám"
     },
     {
+      "id": "w_31_7",
+      "th": "กระทะ",
       "cz": "pánev na pečení",
       "sk": "panvica na pečenie",
-      "th": "กระทะ",
       "czph": "kratha",
       "skph": "kratha"
     },
     {
+      "id": "w_31_8",
+      "th": "เตาไมโครเวฟ",
       "cz": "mikrovlnná trouba",
       "sk": "mikrovlnná trouba",
-      "th": "เตาไมโครเวฟ",
       "czph": "tau majkhró vép",
       "skph": "tau majkhró vép"
     },
     {
+      "id": "w_31_9",
+      "th": "ครก",
       "cz": "moždíř",
       "sk": "mlynček",
-      "th": "ครก",
       "czph": "khrok",
       "skph": "khrok"
     },
     {
+      "id": "w_31_10",
+      "th": "สาก",
       "cz": "dřevěný tlouk",
       "sk": "drevený tlouč",
-      "th": "สาก",
       "czph": "sák",
       "skph": "sák"
     },
     {
+      "id": "w_31_11",
+      "th": "หม้อหุงข้าวไฟฟา",
       "cz": "el. hrnec na rýži",
       "sk": "el. hrniec na ryžu",
-      "th": "หม้อหุงข้าวไฟฟา",
       "czph": "mó hung kháu fajfá",
       "skph": "mó hung kháu fajfá"
     },
     {
+      "id": "w_31_12",
+      "th": "เขียง",
       "cz": "prkénko na krájení",
       "sk": "doska na krájanie",
-      "th": "เขียง",
       "czph": "khyjang",
       "skph": "khyjang"
     },
     {
+      "id": "w_31_13",
+      "th": "นํ้าส้มสายช ู",
       "cz": "ocet",
       "sk": "ocot",
-      "th": "นํ้าส้มสายช ู",
       "czph": "nám som sájčú",
-      "skph": "nám som sáj čú"
+      "skph": "nám som sájčú"
     },
     {
+      "id": "w_31_14",
+      "th": "มํ้าปลา",
       "cz": "rybí omáčka",
       "sk": "rybí omáčka",
-      "th": "มํ้าปลา",
       "czph": "nám plá",
       "skph": "nám plá"
     },
     {
+      "id": "w_31_15",
+      "th": "ซีอวิ๊ ญี่ปุ็น",
       "cz": "sojová omáčka",
       "sk": "sójová omáčka",
-      "th": "ซีอวิ๊ ญี่ปุ็น",
       "czph": "sí íju jípun",
       "skph": "sí íju jípun"
     },
     {
+      "id": "w_31_16",
+      "th": "ซ้อส",
       "cz": "omáčka (obecně)",
       "sk": "omáčka (všeobecne)",
-      "th": "ซ้อส",
       "czph": "sót",
       "skph": "sót"
     },
     {
+      "id": "w_31_17",
+      "th": "มีด",
       "cz": "nůž",
       "sk": "nôž",
-      "th": "มีด",
       "czph": "mít",
       "skph": "mít"
     },
     {
+      "id": "w_31_18",
+      "th": "เตาปู๊งขนมปัง",
       "cz": "toustovač",
       "sk": "toastovač",
-      "th": "เตาปู๊งขนมปัง",
       "czph": "tau ping khanom pang",
       "skph": "tau ping khanom pang"
     },
     {
+      "id": "w_31_19",
+      "th": "ชั้นวางของ",
       "cz": "police",
       "sk": "polica",
-      "th": "ชั้นวางของ",
       "czph": "čán váng khóng",
       "skph": "čán váng khóng"
     }
   ],
   "sentences": [
     {
+      "id": "s_31_0",
       "th": "ฉันกำลังทำอาหารในห้องครัวค่ะ",
       "cz": "Právě vařím v kuchyni.",
       "sk": "Práve varím v kuchyni.",
-      "czph": "čan kam lang tham á hán naj hóng khrúa kha"
+      "czph": "čan kam lang tham á hán naj hóng khrúa kha",
+      "skph": "čan kam lang tham á hán naj hóng khrúa kha"
     },
     {
+      "id": "s_31_1",
       "th": "ตู้เย็นมีน้ำเย็นไหมครับ",
       "cz": "Je v lednici studená voda?",
       "sk": "Je v chladničke studená voda?",
-      "czph": "tú jen mí nam jen maj khrap"
+      "czph": "tú jen mí nam jen maj khrap",
+      "skph": "tú jen mí nam jen maj khrap"
     },
     {
+      "id": "s_31_2",
       "th": "จานอยู่บนโต๊ะกินข้าว",
       "cz": "Talíře jsou na jídelním stole.",
       "sk": "Taniere sú na jedálenskom stole.",
-      "czph": "džán jú bon to kin kháu"
+      "czph": "džán jú bon to kin kháu",
+      "skph": "džán jú bon to kin kháu"
     },
     {
+      "id": "s_31_3",
       "th": "ช่วยล้างแก้วให้หน่อยค่ะ",
       "cz": "Prosím, umyj sklenice.",
       "sk": "Prosím, umy poháre.",
-      "czph": "čuaj láng kaéu haj nój kha"
+      "czph": "čuaj láng kaéu haj nój kha",
+      "skph": "čuaj láng kaéu haj nój kha"
     },
     {
+      "id": "s_31_4",
       "th": "เตาแก๊สใช้งานได้ดีครับ",
       "cz": "Plynový sporák funguje dobře.",
       "sk": "Plynový sporák funguje dobre.",
-      "czph": "tau két čaj gán daj dý khrap"
+      "czph": "tau két čaj gán daj dý khrap",
+      "skph": "tau két čaj gán daj dý khrap"
     }
   ]
 }

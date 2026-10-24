@@ -32,7 +32,8 @@ def test_regression_cases():
         "คือ": "khü",
             "ทำให้": "tham haj",
         "กฎหมาย": "kot máj",
-            "ทำงาน": "tham gán"
+            "ทำงาน": "tham gán",
+        "เดือนพฦษภาคม": "dúan phrútsaphákhom"
     }
 
     for case in cases:
@@ -56,6 +57,12 @@ def test_multiword_transcription():
         out = transcribe(thai, rules)
         assert " " in out, f"Multiword failed, expected space in {thai}: got {out}"
         assert out == expected, f"Expected {expected}, got {out}"
+
+def test_rare_and_pua_characters():
+    rules = load_rules()
+    assert transcribe('ปฺน', rules) == 'pín'
+    assert transcribe('หม้อหุงข้าวไฟฟา', rules) == 'mó hung kháu faj fá'
+    assert transcribe('กระปอง', rules) == 'krapóng'
 
 def test_special_chars():
     rules = load_rules()

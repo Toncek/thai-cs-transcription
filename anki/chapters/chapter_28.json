@@ -1,146 +1,170 @@
 {
-  "chapter_id": 28,
-  "title_cz": "Byt",
-  "title_sk": "Byt",
-  "title_th": "Byt",
-  "level": "mírně pokročilý",
+  "id": 28,
+  "blockId": 3,
+  "name": "Byt",
+  "orderIndex": 27,
   "words": [
     {
+      "id": "w_28_0",
+      "th": "ห้อง",
       "cz": "pokoj, místnost",
       "sk": "izba, miestnosť",
-      "th": "ห้อง",
       "czph": "hóng",
       "skph": "hóng"
     },
     {
+      "id": "w_28_1",
+      "th": "ห้องรับแขก",
       "cz": "salón",
       "sk": "salón",
-      "th": "ห้องรับแขก",
       "czph": "hóng rap khék",
       "skph": "hóng rap khék"
     },
     {
+      "id": "w_28_2",
+      "th": "ห้องส้วม",
       "cz": "záchod",
       "sk": "záchod",
-      "th": "ห้องส้วม",
       "czph": "hóng súam",
       "skph": "hóng súam"
     },
     {
+      "id": "w_28_3",
+      "th": "ห้องสุขา",
       "cz": "záchod (veřejný)",
       "sk": "verejný záchod",
-      "th": "ห้องสุขา",
       "czph": "hóng sukhá",
       "skph": "hóng sukhá"
     },
     {
+      "id": "w_28_4",
+      "th": "ห้องนํ้",
       "cz": "toaleta, záchod",
       "sk": "toaleta, záchod",
-      "th": "ห้องนํ้",
       "czph": "hóng nám",
       "skph": "hóng nám"
     },
     {
+      "id": "w_28_5",
+      "th": "ห้องทานข้าว",
       "cz": "jídelna",
       "sk": "jedáleň",
-      "th": "ห้องทานข้าว",
       "czph": "hóng thán kháu",
       "skph": "hóng thán kháu"
     },
     {
+      "id": "w_28_6",
+      "th": "ห้องครัว",
       "cz": "kuchyně",
       "sk": "kuchyňa",
-      "th": "ห้องครัว",
       "czph": "hóng khrúa",
       "skph": "hóng khrúa"
     },
     {
+      "id": "w_28_7",
+      "th": "ห้องเก็บของ",
       "cz": "komora",
       "sk": "komora",
-      "th": "ห้องเก็บของ",
       "czph": "hóng kep khong",
       "skph": "hóng kep khong"
     },
     {
+      "id": "w_28_8",
+      "th": "ห้องนั่งล่น",
       "cz": "obývací pokoj",
       "sk": "obývací pokoj",
-      "th": "ห้องนั่งล่น",
       "czph": "hóng nang len",
       "skph": "hóng nang len"
     },
     {
+      "id": "w_28_9",
+      "th": "ห้องหนังสือ",
       "cz": "studovna",
       "sk": "študovňa",
-      "th": "ห้องหนังสือ",
       "czph": "hóng nangsú",
       "skph": "hóng nangsú"
     },
     {
+      "id": "w_28_10",
+      "th": "ห้องสมุด",
       "cz": "knihovna (místnost)",
       "sk": "knižnica (miestnosť)",
-      "th": "ห้องสมุด",
       "czph": "hóng samut",
       "skph": "hóng samut"
     },
     {
+      "id": "w_28_11",
+      "th": "ห้องด็ก",
       "cz": "dětský pokoj",
       "sk": "detská izba",
-      "th": "ห้องด็ก",
       "czph": "hóng dek",
       "skph": "hóng dek"
     },
     {
+      "id": "w_28_12",
+      "th": "ห้องนอน",
       "cz": "ložnice",
       "sk": "spálňa",
-      "th": "ห้องนอน",
       "czph": "hóng nón",
       "skph": "hóng nón"
     },
     {
+      "id": "w_28_13",
+      "th": "ห้องอาบนํ้า",
       "cz": "koupelna",
       "sk": "kúpeľňa",
-      "th": "ห้องอาบนํ้า",
       "czph": "hóng ápnám",
       "skph": "hóng ápnám"
     },
     {
+      "id": "w_28_14",
+      "th": "ทางเดิน",
       "cz": "chodba",
       "sk": "chodba",
-      "th": "ทางเดิน",
       "czph": "tháng dén",
       "skph": "tháng dén"
     }
   ],
   "sentences": [
     {
+      "id": "s_28_0",
       "th": "ฉันเช่าอพาร์ตเมนต์อยู่ค่ะ",
       "cz": "Pronajímám si byt.",
       "sk": "Prenajímam si byt.",
-      "czph": "čan čao apháta mén jú kha"
+      "czph": "čan čao apháta mén jú kha",
+      "skph": "čan čao apháta mén jú kha"
     },
     {
+      "id": "s_28_1",
       "th": "ห้องพักของฉันอยู่ชั้นห้าครับ",
       "cz": "Můj byt je v pátém patře.",
       "sk": "Môj byt je na piatom poschodí.",
-      "czph": "hóng phak khóng čan jú čan há khrap"
+      "czph": "hóng phak khóng čan jú čan há khrap",
+      "skph": "hóng phak khóng čan jú čan há khrap"
     },
     {
+      "id": "s_28_2",
       "th": "ลิฟต์ในตึกนี้เสียบ่อย",
       "cz": "Výtah v této budově se často rozbíjí.",
       "sk": "Výťah v tejto budove sa často kazí.",
-      "czph": "lyp naj tuk ný sia bój"
+      "czph": "lyp naj tuk ný sia bój",
+      "skph": "lyp naj tuk ný sia bój"
     },
     {
+      "id": "s_28_3",
       "th": "ระเบียงห้องฉันกว้างมากค่ะ",
       "cz": "Balkon mého bytu je velmi široký.",
       "sk": "Balkón môjho bytu je veľmi široký.",
-      "czph": "rabíjang hóng čan kváng mák kha"
+      "czph": "rabíjang hóng čan kváng mák kha",
+      "skph": "rabíjang hóng čan kváng mák kha"
     },
     {
+      "id": "s_28_4",
       "th": "ค่าเช่าห้องเดือนละเท่าไหร่ครับ",
       "cz": "Kolik činí měsíční nájem?",
       "sk": "Koľko je mesačný nájom?",
-      "czph": "khá čao hóng dúan la thao raj khrap"
+      "czph": "khá čao hóng dúan la thao raj khrap",
+      "skph": "khá čao hóng dúan la thao raj khrap"
     }
   ]
 }

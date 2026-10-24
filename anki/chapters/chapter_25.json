@@ -1,181 +1,210 @@
 {
-  "chapter_id": 25,
-  "title_cz": "Zvěrokruh",
-  "title_sk": "Zvěrokruh",
-  "title_th": "Zvěrokruh",
-  "level": "mírně pokročilý",
+  "id": 25,
+  "blockId": 3,
+  "name": "Zvěrokruh",
+  "orderIndex": 24,
   "words": [
     {
+      "id": "w_25_0",
+      "th": "ราศี",
       "cz": "zvěrokruh",
       "sk": "zverokruh",
-      "th": "ราศี",
       "czph": "rásí",
       "skph": "rásí"
     },
     {
+      "id": "w_25_1",
+      "th": "12 นักษตร",
       "cz": "jména v 12-ti letém cyklu",
       "sk": "mená v 12-ročnom cykle",
-      "th": "12 นักษตร",
       "czph": "sip sóng naksat",
       "skph": "sip sóng naksat"
     },
     {
+      "id": "w_25_2",
+      "th": "ปฺ",
       "cz": "rok",
       "sk": "rok",
-      "th": "ปฺ",
       "czph": "pí",
       "skph": "pí"
     },
     {
+      "id": "w_25_3",
+      "th": "ปฺชวด",
       "cz": "rok krysy",
       "sk": "rok potkana",
-      "th": "ปฺชวด",
       "czph": "pí čuat",
       "skph": "pí čuat"
     },
     {
+      "id": "w_25_4",
+      "th": "ปฺฉลู",
       "cz": "rok krávy",
       "sk": "rok kravy",
-      "th": "ปฺฉลู",
       "czph": "pí čalú",
       "skph": "pí čalú"
     },
     {
+      "id": "w_25_5",
+      "th": "ปฺฃาล",
       "cz": "rok tygra",
       "sk": "rok tigra",
-      "th": "ปฺฃาล",
       "czph": "pí khán",
       "skph": "pí khán"
     },
     {
+      "id": "w_25_6",
+      "th": "ปฺเถาะ",
       "cz": "rok králíka",
       "sk": "rok králika",
-      "th": "ปฺเถาะ",
       "czph": "pí tho",
       "skph": "pí tho"
     },
     {
+      "id": "w_25_7",
+      "th": "ปฺมะโรง",
       "cz": "rok draka",
       "sk": "rok draka",
-      "th": "ปฺมะโรง",
       "czph": "pí maróng",
       "skph": "pí maróng"
     },
     {
+      "id": "w_25_8",
+      "th": "ปฺมะเส็ง",
       "cz": "rok hada",
       "sk": "rok hada",
-      "th": "ปฺมะเส็ง",
       "czph": "pí maseng",
       "skph": "pí maseng"
     },
     {
+      "id": "w_25_9",
+      "th": "ปฺมะมีย",
       "cz": "rok koně",
       "sk": "rok koňa",
-      "th": "ปฺมะมีย",
       "czph": "pí mamíja",
       "skph": "pí mamíja"
     },
     {
+      "id": "w_25_10",
+      "th": "ปฺมะแม",
       "cz": "rok kozy",
       "sk": "rok kozy",
-      "th": "ปฺมะแม",
       "czph": "pí mamaé",
       "skph": "pí mamaé"
     },
     {
+      "id": "w_25_11",
+      "th": "ปฺวอก",
       "cz": "rok opice",
       "sk": "rok opice",
-      "th": "ปฺวอก",
       "czph": "pí vók",
       "skph": "pí vók"
     },
     {
+      "id": "w_25_12",
+      "th": "ปฺระกา",
       "cz": "rok kohouta",
       "sk": "rok kohúta",
-      "th": "ปฺระกา",
       "czph": "pí raká",
       "skph": "pí raká"
     },
     {
+      "id": "w_25_13",
+      "th": "ปฺจอ",
       "cz": "rok psa",
       "sk": "rok psa",
-      "th": "ปฺจอ",
       "czph": "pí džó",
       "skph": "pí džó"
     },
     {
+      "id": "w_25_14",
+      "th": "ปฺกุน",
       "cz": "rok prasete",
       "sk": "rok prasete",
-      "th": "ปฺกุน",
       "czph": "pí kun",
       "skph": "pí kun"
     },
     {
+      "id": "w_25_15",
+      "th": "จักรราศี",
       "cz": "znamení zvěrokruhu",
       "sk": "znamenie zverokruhu",
-      "th": "จักรราศี",
       "czph": "džaka rásí",
       "skph": "džaka rásí"
     },
     {
+      "id": "w_25_16",
+      "th": "ราศีเมษ",
       "cz": "znamení berana",
       "sk": "znamenie barana",
-      "th": "ราศีเมษ",
       "czph": "rásí mét",
       "skph": "rásí mét"
     },
     {
+      "id": "w_25_17",
+      "th": "ราศีพฦษภ",
       "cz": "znamení býka",
       "sk": "znamenie býka",
-      "th": "ราศีพฦษภ",
       "czph": "rásí phrút sop",
       "skph": "rásí phrút sop"
     },
     {
+      "id": "w_25_18",
+      "th": "ราศีเมถุน",
       "cz": "znamení blíženců",
       "sk": "znamenie blížencov",
-      "th": "ราศีเมถุน",
       "czph": "rásí méthun",
       "skph": "rásí méthun"
     },
     {
+      "id": "w_25_19",
+      "th": "ราศีกรกฎ",
       "cz": "znamení raka",
       "sk": "znamení raka",
-      "th": "ราศีกรกฎ",
       "czph": "rásí kórakot",
       "skph": "rásí kórakot"
     }
   ],
   "sentences": [
     {
+      "id": "s_25_0",
       "th": "คุณเกิดปีอะไรครับ",
       "cz": "V jakém roce jste se narodil?",
       "sk": "V akom roku ste sa narodili?",
-      "czph": "khun köt pí a raj khrap"
+      "czph": "khun köt pí a raj khrap",
+      "skph": "khun köt pí a raj khrap"
     },
     {
+      "id": "s_25_1",
       "th": "ฉันเกิดปีมะโรงค่ะ",
       "cz": "Narodila jsem se v roce draka.",
       "sk": "Narodila som sa v roku draka.",
-      "czph": "čan köt pí ma róng kha"
+      "czph": "čan köt pí ma róng kha",
+      "skph": "čan köt pí ma róng kha"
     },
     {
+      "id": "s_25_2",
       "th": "ปีนี้เป็นปีเถาะครับ",
       "cz": "Tento rok je rok králíka.",
       "sk": "Tento rok je rok králika.",
-      "czph": "pí ný pen pí thaoa khrap"
+      "czph": "pí ný pen pí thaoa khrap",
+      "skph": "pí ný pen pí thaoa khrap"
     },
     {
+      "id": "s_25_3",
       "th": "นักษัตรของคุณคืออะไรคะ",
       "cz": "Jaké je vaše znamení zvěrokruhu?",
       "sk": "Aké je vaše znamenie zverokruhu?",
-      "czph": "nak satra khóng khun khü a raj kha"
+      "czph": "nak satra khóng khun khü a raj kha",
+      "skph": "nak satra khóng khun khü a raj kha"
     },
     {
+      "id": "s_25_4",
       "th": "คนเกิดปีวอกใจดีมาก",
       "cz": "Lidé narození v roce opice jsou velmi milí.",
       "sk": "Ľudia narodení v roku opice sú veľmi milí.",
-      "czph": "khon köt pí vók džaj dý mák"
+      "czph": "khon köt pí vók džaj dý mák",
+      "skph": "khon köt pí vók džaj dý mák"
     }
   ]
 }

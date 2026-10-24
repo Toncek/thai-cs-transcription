@@ -1,181 +1,210 @@
 {
-  "chapter_id": 33,
-  "title_cz": "Koupelna",
-  "title_sk": "Koupelna",
-  "title_th": "Koupelna",
-  "level": "mírně pokročilý",
+  "id": 33,
+  "blockId": 4,
+  "name": "Koupelna",
+  "orderIndex": 32,
   "words": [
     {
+      "id": "w_33_0",
+      "th": "ห้องนํ้า",
       "cz": "koupelna",
       "sk": "kúpeľňa",
-      "th": "ห้องนํ้า",
       "czph": "hóng nám",
       "skph": "hóng nám"
     },
     {
+      "id": "w_33_1",
+      "th": "อ่างอาบนํ้า",
       "cz": "vana",
       "sk": "vaňa",
-      "th": "อ่างอาบนํ้า",
       "czph": "áng ápnám",
       "skph": "áng ápnám"
     },
     {
+      "id": "w_33_2",
+      "th": "ก๊อกปรับทางนํ้า",
       "cz": "kohoutek (vodovodní)",
       "sk": "kohoutek (vodovodní)",
-      "th": "ก๊อกปรับทางนํ้า",
       "czph": "kók phrap thang nám",
       "skph": "kók phrap thang nám"
     },
     {
+      "id": "w_33_3",
+      "th": "จุก",
       "cz": "zátka, špunt",
       "sk": "zátka, kolík",
-      "th": "จุก",
       "czph": "džuk",
       "skph": "džuk"
     },
     {
+      "id": "w_33_4",
+      "th": "ท่อนํ้าทิ้ง",
       "cz": "odpad (např. u vany)",
       "sk": "odpad (napr. pri vani)",
-      "th": "ท่อนํ้าทิ้ง",
       "czph": "thó nám thyg",
       "skph": "thó nám thyg"
     },
     {
+      "id": "w_33_5",
+      "th": "ฝกบัว",
       "cz": "sprcha (hlavice,tryska)",
       "sk": "sprcha (hlavice, tryska)",
-      "th": "ฝกบัว",
       "czph": "fak bua",
       "skph": "fak bua"
     },
     {
+      "id": "w_33_6",
+      "th": "สปู็",
       "cz": "mýdlo",
       "sk": "mydlo",
-      "th": "สปู็",
       "czph": "sabú",
       "skph": "sabú"
     },
     {
+      "id": "w_33_7",
+      "th": "ฟองนํ้า",
       "cz": "houba (mycí)",
       "sk": "hubka (čistiaca)",
-      "th": "ฟองนํ้า",
       "czph": "fóng nám",
       "skph": "fóng nám"
     },
     {
+      "id": "w_33_8",
+      "th": "แปรงขัดเล็บ",
       "cz": "kartáček (na nehty)",
       "sk": "kartáček (na nehty)",
-      "th": "แปรงขัดเล็บ",
       "czph": "préng khat lep",
       "skph": "préng khat lep"
     },
     {
+      "id": "w_33_9",
+      "th": "โลชั่น",
       "cz": "pleťová voda (lotion)",
       "sk": "pleťová voda (lotion)",
-      "th": "โลชั่น",
       "czph": "lóčan",
       "skph": "lóčan"
     },
     {
+      "id": "w_33_10",
+      "th": "สบู่หลว",
       "cz": "mýdlo (tekuté)",
       "sk": "mydlo (tekuté)",
-      "th": "สบู่หลว",
       "czph": "sabú léu",
       "skph": "sabú léu"
     },
     {
+      "id": "w_33_11",
+      "th": "ครีมนวดผม",
       "cz": "kondicionér (na vlasy)",
       "sk": "kondicionér (na vlasy)",
-      "th": "ครีมนวดผม",
       "czph": "khrým nuat phom",
       "skph": "khrým nuat phom"
     },
     {
+      "id": "w_33_12",
+      "th": "แชมพู",
       "cz": "šampón",
       "sk": "šampón",
-      "th": "แชมพู",
       "czph": "čemphú",
       "skph": "čemphú"
     },
     {
+      "id": "w_33_13",
+      "th": "ม่านห้องนํ้า",
       "cz": "závěs okolo sprchy",
       "sk": "záves okolo sprchy",
-      "th": "ม่านห้องนํ้า",
       "czph": "mán hóng nám",
       "skph": "mán hóng nám"
     },
     {
+      "id": "w_33_14",
+      "th": "ราวผ้าม่าน",
       "cz": "tyč na závěs",
       "sk": "tyč na závěs",
-      "th": "ราวผ้าม่าน",
       "czph": "ráu phá mán",
       "skph": "ráu phá mán"
     },
     {
+      "id": "w_33_15",
+      "th": "กระจก",
       "cz": "zrcadlo",
       "sk": "zrkadlo",
-      "th": "กระจก",
       "czph": "kradžok",
       "skph": "kradžok"
     },
     {
+      "id": "w_33_16",
+      "th": "แปรงโกมหนวด",
       "cz": "štětka na holení",
       "sk": "štetka na holenie",
-      "th": "แปรงโกมหนวด",
       "czph": "préng kón nuat",
       "skph": "préng kón nuat"
     },
     {
+      "id": "w_33_17",
+      "th": "ยาสีฟัน",
       "cz": "pasta na zuby",
       "sk": "zubná pasta",
-      "th": "ยาสีฟัน",
       "czph": "já sí fan",
       "skph": "já sí fan"
     },
     {
+      "id": "w_33_18",
+      "th": "แปรงสีฟัน",
       "cz": "kartáček na zuby",
       "sk": "zubná kefka",
-      "th": "แปรงสีฟัน",
       "czph": "préng sí fan",
       "skph": "préng sí fan"
     },
     {
+      "id": "w_33_19",
+      "th": "มีดโกน",
       "cz": "holicí strojek",
       "sk": "holiaci strojček",
-      "th": "มีดโกน",
       "czph": "mít kón",
       "skph": "mít kón"
     }
   ],
   "sentences": [
     {
+      "id": "s_33_0",
       "th": "ห้องน้ำอยู่ทางไหนครับ",
       "cz": "Kde je koupelna?",
       "sk": "Kde je kúpeľňa?",
-      "czph": "hóng nam jú tháng naj khrap"
+      "czph": "hóng nam jú tháng naj khrap",
+      "skph": "hóng nam jú tháng naj khrap"
     },
     {
+      "id": "s_33_1",
       "th": "ฉันกำลังจะไปอาบน้ำค่ะ",
       "cz": "Jdu se osprchovat.",
       "sk": "Idem sa osprchovať.",
-      "czph": "čan kam lang dža paj áp nam kha"
+      "czph": "čan kam lang dža paj áp nam kha",
+      "skph": "čan kam lang dža paj áp nam kha"
     },
     {
+      "id": "s_33_2",
       "th": "สบู่อยู่ในตู้ครับ",
       "cz": "Mýdlo je ve skříňce.",
       "sk": "Mydlo je v skrinke.",
-      "czph": "sabú jú naj tú khrap"
+      "czph": "sabú jú naj tú khrap",
+      "skph": "sabú jú naj tú khrap"
     },
     {
+      "id": "s_33_3",
       "th": "ขอยืมผ้าเช็ดตัวหน่อยได้ไหม",
       "cz": "Mohu si půjčit ručník?",
       "sk": "Môžem si požičať uterák?",
-      "czph": "khó júm phá čet tua nój daj maj"
+      "czph": "khó júm phá čet tua nój daj maj",
+      "skph": "khó júm phá čet tua nój daj maj"
     },
     {
+      "id": "s_33_4",
       "th": "ยาสีฟันหมดแล้วค่ะ",
       "cz": "Zubní pasta došla.",
       "sk": "Zubná pasta došla.",
-      "czph": "já sí fan mot léu kha"
+      "czph": "já sí fan mot léu kha",
+      "skph": "já sí fan mot léu kha"
     }
   ]
 }

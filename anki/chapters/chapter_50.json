@@ -1,181 +1,210 @@
 {
-  "chapter_id": 50,
-  "title_cz": "Železnice",
-  "title_sk": "Železnice",
-  "title_th": "Železnice",
-  "level": "pokročilý",
+  "id": 50,
+  "blockId": 5,
+  "name": "Železnice",
+  "orderIndex": 49,
   "words": [
     {
+      "id": "w_50_0",
+      "th": "การรถไฟ",
       "cz": "železnice",
       "sk": "železnica",
-      "th": "การรถไฟ",
       "czph": "kán rot faj",
       "skph": "kán rot faj"
     },
     {
+      "id": "w_50_1",
+      "th": "สถานีรถไฟ",
       "cz": "nádraží",
       "sk": "stanica",
-      "th": "สถานีรถไฟ",
       "czph": "satháný rot faj",
       "skph": "satháný rot faj"
     },
     {
+      "id": "w_50_2",
+      "th": "ที่ขายตั๋ว",
       "cz": "pokladna (na jízdenky)",
       "sk": "pokladna (na jízdenky)",
-      "th": "ที่ขายตั๋ว",
       "czph": "thý kháj tua",
       "skph": "thý kháj tua"
     },
     {
+      "id": "w_50_3",
+      "th": "ตารางเวลาเดินรถ",
       "cz": "jízdní řád",
       "sk": "jazdný poriadok",
-      "th": "ตารางเวลาเดินรถ",
       "czph": "táráng vélá dén rot",
       "skph": "táráng vélá dén rot"
     },
     {
+      "id": "w_50_4",
+      "th": "ทางเข้าชานชลา",
       "cz": "východ (brána)",
       "sk": "východ (brána)",
-      "th": "ทางเข้าชานชลา",
       "czph": "tháng khao čánčalá",
       "skph": "tháng khao čánčalá"
     },
     {
+      "id": "w_50_5",
+      "th": "ชานชลา",
       "cz": "nástupiště",
       "sk": "nástupište",
-      "th": "ชานชลา",
       "czph": "čánčalá",
       "skph": "čánčalá"
     },
     {
+      "id": "w_50_6",
+      "th": "รางรถไฟ",
       "cz": "kolejnice",
       "sk": "koľaje",
-      "th": "รางรถไฟ",
       "czph": "ráng rot faj",
       "skph": "ráng rot faj"
     },
     {
+      "id": "w_50_7",
+      "th": "รถไฟ",
       "cz": "vlak",
       "sk": "vlak",
-      "th": "รถไฟ",
       "czph": "rot faj",
       "skph": "rot faj"
     },
     {
+      "id": "w_50_8",
+      "th": "ชั้นหนึ่ง",
       "cz": "první třída",
       "sk": "první třída",
-      "th": "ชั้นหนึ่ง",
       "czph": "čan núng",
       "skph": "čan núng"
     },
     {
+      "id": "w_50_9",
+      "th": "ชั้นสอง",
       "cz": "druhá třída",
       "sk": "druhá trieda",
-      "th": "ชั้นสอง",
       "czph": "čan sóng",
       "skph": "čan sóng"
     },
     {
+      "id": "w_50_10",
+      "th": "ชั้นสาม",
       "cz": "třetí třída",
       "sk": "tretia trieda",
-      "th": "ชั้นสาม",
       "czph": "čan sám",
       "skph": "čan sám"
     },
     {
+      "id": "w_50_11",
+      "th": "รถด่วน",
       "cz": "expres",
       "sk": "expres",
-      "th": "รถด่วน",
       "czph": "rot duan",
       "skph": "rot duan"
     },
     {
+      "id": "w_50_12",
+      "th": "รถธรรมดา",
       "cz": "osobní vlak",
       "sk": "osobný vlak",
-      "th": "รถธรรมดา",
       "czph": "rot tham madá",
       "skph": "rot tham madá"
     },
     {
+      "id": "w_50_13",
+      "th": "รถนอน",
       "cz": "spací vagón",
       "sk": "spací vagon",
-      "th": "รถนอน",
       "czph": "rot nón",
       "skph": "rot nón"
     },
     {
+      "id": "w_50_14",
+      "th": "รถเสบียง",
       "cz": "jídelní vagón",
       "sk": "jídelní vagón",
-      "th": "รถเสบียง",
       "czph": "rot sabijang",
       "skph": "rot sabijang"
     },
     {
+      "id": "w_50_15",
+      "th": "รถสินค้า",
       "cz": "nákladní vagón",
       "sk": "nákladný vagon",
-      "th": "รถสินค้า",
       "czph": "rot sinkhá",
       "skph": "rot sinkhá"
     },
     {
+      "id": "w_50_16",
+      "th": "ขบวนรถ",
       "cz": "vlak",
       "sk": "vlak",
-      "th": "ขบวนรถ",
       "czph": "khabuan rot",
       "skph": "khabuan rot"
     },
     {
+      "id": "w_50_17",
+      "th": "ตั๋ว",
       "cz": "jízdenka",
       "sk": "jízdenka",
-      "th": "ตั๋ว",
       "czph": "tua",
       "skph": "tua"
     },
     {
+      "id": "w_50_18",
+      "th": "ที่นั่ง",
       "cz": "sedadlo",
       "sk": "sedadlo",
-      "th": "ที่นั่ง",
       "czph": "thý nang",
       "skph": "thý nang"
     },
     {
+      "id": "w_50_19",
+      "th": "ผู้โดยสาร",
       "cz": "cestující, pasažér",
       "sk": "cestujúci, pasažier",
-      "th": "ผู้โดยสาร",
       "czph": "phú dój sán",
       "skph": "phú dój sán"
     }
   ],
   "sentences": [
     {
+      "id": "s_50_0",
       "th": "สถานีรถไฟอยู่ไกลไหมครับ",
       "cz": "Je vlakové nádraží daleko?",
       "sk": "Je vlaková stanica ďaleko?",
-      "czph": "satháný rot faj jú klaj maj khrap"
+      "czph": "satháný rot faj jú klaj maj khrap",
+      "skph": "satháný rot faj jú klaj maj khrap"
     },
     {
+      "id": "s_50_1",
       "th": "รถไฟจะออกเวลาแปดโมงเช้าค่ะ",
       "cz": "Vlak odjíždí v osm hodin ráno.",
       "sk": "Vlak odchádza o ôsmej hodine ráno.",
-      "czph": "rot faj dža aok velá paét móng čau kha"
+      "czph": "rot faj dža aok velá paét móng čau kha",
+      "skph": "rot faj dža aok velá paét móng čau kha"
     },
     {
+      "id": "s_50_2",
       "th": "ซื้อตั๋วรถไฟที่ช่องไหนครับ",
       "cz": "U které přepážky mohu koupit jízdenku na vlak?",
       "sk": "Pri ktorej priehradke môžem kúpiť lístok na vlak?",
-      "czph": "sú tua rot faj thí čóng naj khrap"
+      "czph": "sú tua rot faj thí čóng naj khrap",
+      "skph": "sú tua rot faj thí čóng naj khrap"
     },
     {
+      "id": "s_50_3",
       "th": "ชานชาลาที่สามอยู่ทางซ้ายมือ",
       "cz": "Nástupiště tři je na levé straně.",
       "sk": "Nástupište tri je na ľavej strane.",
-      "czph": "čán čá lá thí sám jú tháng sáj mü"
+      "czph": "čán čá lá thí sám jú tháng sáj mü",
+      "skph": "čán čá lá thí sám jú tháng sáj mü"
     },
     {
+      "id": "s_50_4",
       "th": "ฉันชอบนั่งรถไฟตู้นอนค่ะ",
       "cz": "Ráda jezdím lůžkovým vlakem.",
       "sk": "Rada cestujem lôžkovým vlakom.",
-      "czph": "čan čóp nang rot faj tú nón kha"
+      "czph": "čan čóp nang rot faj tú nón kha",
+      "skph": "čan čóp nang rot faj tú nón kha"
     }
   ]
 }

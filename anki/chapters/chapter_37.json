@@ -1,181 +1,210 @@
 {
-  "chapter_id": 37,
-  "title_cz": "Sport",
-  "title_sk": "Sport",
-  "title_th": "Sport",
-  "level": "mírně pokročilý",
+  "id": 37,
+  "blockId": 4,
+  "name": "Sport",
+  "orderIndex": 36,
   "words": [
     {
+      "id": "w_37_0",
+      "th": "กีฬา",
       "cz": "sport",
       "sk": "šport",
-      "th": "กีฬา",
       "czph": "kýlá",
       "skph": "kýlá"
     },
     {
+      "id": "w_37_1",
+      "th": "มวยไทย",
       "cz": "box (thajský)",
       "sk": "box (thajský)",
-      "th": "มวยไทย",
       "czph": "muaj thaj",
       "skph": "muaj thaj"
     },
     {
+      "id": "w_37_2",
+      "th": "ตะกร้อ",
       "cz": "fotbal (thajský)",
       "sk": "fotbal (thajský)",
-      "th": "ตะกร้อ",
       "czph": "takró",
       "skph": "takró"
     },
     {
+      "id": "w_37_3",
+      "th": "แข่งรือ",
       "cz": "závody lodí",
       "sk": "závody lodí",
-      "th": "แข่งรือ",
       "czph": "khéng rúa",
       "skph": "khéng rúa"
     },
     {
+      "id": "w_37_4",
+      "th": "ซูโม่",
       "cz": "sumo",
       "sk": "sumo",
-      "th": "ซูโม่",
       "czph": "súmó",
       "skph": "súmó"
     },
     {
+      "id": "w_37_5",
+      "th": "ยูโด",
       "cz": "judo",
       "sk": "judo",
-      "th": "ยูโด",
       "czph": "júdó",
       "skph": "júdó"
     },
     {
+      "id": "w_37_6",
+      "th": "คาราเต้",
       "cz": "karate",
       "sk": "karate",
-      "th": "คาราเต้",
       "czph": "kháráté",
       "skph": "kháráté"
     },
     {
+      "id": "w_37_7",
+      "th": "ไอคิโด",
       "cz": "aikido (sport)",
       "sk": "aikido (šport)",
-      "th": "ไอคิโด",
       "czph": "aikhydó",
       "skph": "aikhydó"
     },
     {
+      "id": "w_37_8",
+      "th": "เคนโด",
       "cz": "kendo (sport)",
       "sk": "kendo (sport)",
-      "th": "เคนโด",
       "czph": "khendó",
       "skph": "khendó"
     },
     {
+      "id": "w_37_9",
+      "th": "แข่งม้า",
       "cz": "závody na koních",
       "sk": "závody na koňoch",
-      "th": "แข่งม้า",
       "czph": "khéng má",
       "skph": "khéng má"
     },
     {
+      "id": "w_37_10",
+      "th": "วอลเลย์บอล",
       "cz": "volejbal",
       "sk": "volejbal",
-      "th": "วอลเลย์บอล",
       "czph": "vonlé bón",
       "skph": "vonlé bón"
     },
     {
+      "id": "w_37_11",
+      "th": "บาสเกตบอล",
       "cz": "basketbal",
       "sk": "basketbal",
-      "th": "บาสเกตบอล",
       "czph": "báskét bón",
       "skph": "báskét bón"
     },
     {
+      "id": "w_37_12",
+      "th": "เบสบอล",
       "cz": "basebal",
       "sk": "basebal",
-      "th": "เบสบอล",
       "czph": "bés bón",
       "skph": "bés bón"
     },
     {
+      "id": "w_37_13",
+      "th": "แฮนด์บอล",
       "cz": "házená",
       "sk": "házená",
-      "th": "แฮนด์บอล",
       "czph": "hén bón",
       "skph": "hén bón"
     },
     {
+      "id": "w_37_14",
+      "th": "แบดมินตัน",
       "cz": "badminton",
       "sk": "badminton",
-      "th": "แบดมินตัน",
       "czph": "bétmintan",
       "skph": "bétmintan"
     },
     {
+      "id": "w_37_15",
+      "th": "เทนนิส",
       "cz": "tenis",
       "sk": "tenis",
-      "th": "เทนนิส",
       "czph": "thénýs",
       "skph": "thénýs"
     },
     {
+      "id": "w_37_16",
+      "th": "ฮอกกี้",
       "cz": "hokej",
       "sk": "hokej",
-      "th": "ฮอกกี้",
       "czph": "hóký",
       "skph": "hóký"
     },
     {
+      "id": "w_37_17",
+      "th": "ฟุตบอล",
       "cz": "fotbal (evropský)",
       "sk": "futbal (európsky)",
-      "th": "ฟุตบอล",
       "czph": "futbón",
       "skph": "futbón"
     },
     {
+      "id": "w_37_18",
+      "th": "อเมริกันฟุตบอล",
       "cz": "fotbal (americký)",
       "sk": "futbal (americký)",
-      "th": "อเมริกันฟุตบอล",
       "czph": "amerykan futbón",
       "skph": "amerykan futbón"
     },
     {
+      "id": "w_37_19",
+      "th": "ว่ยมํ้า",
       "cz": "plavání, plavat",
       "sk": "plávanie, plávať",
-      "th": "ว่ยมํ้า",
       "czph": "váj nám",
       "skph": "váj nám"
     }
   ],
   "sentences": [
     {
+      "id": "s_37_0",
       "th": "ฉันชอบเล่นแบดมินตันค่ะ",
       "cz": "Ráda hraju badminton.",
       "sk": "Rada hrám bedminton.",
-      "czph": "čan čóp lén bétmintan kha"
+      "czph": "čan čóp lén bétmintan kha",
+      "skph": "čan čóp lén bétmintan kha"
     },
     {
+      "id": "s_37_1",
       "th": "เขาเป็นนักฟุตบอลที่เก่งมากครับ",
       "cz": "Je to velmi dobrý fotbalista.",
       "sk": "Je to veľmi dobrý futbalista.",
-      "czph": "khau pen nak futbón thí kéng mák khrap"
+      "czph": "khau pen nak futbón thí kéng mák khrap",
+      "skph": "khau pen nak futbón thí kéng mák khrap"
     },
     {
+      "id": "s_37_2",
       "th": "พรุ่งนี้เราจะไปว่ายน้ำ",
       "cz": "Zítra půjdeme plavat.",
       "sk": "Zajtra pôjdeme plávať.",
-      "czph": "phrung ný rao dža paj váj nam"
+      "czph": "phrung ný rao dža paj váj nam",
+      "skph": "phrung ný rao dža paj váj nam"
     },
     {
+      "id": "s_37_3",
       "th": "คุณออกกำลังกายบ่อยไหมคะ",
       "cz": "Cvičíš často?",
       "sk": "Cvičíš často?",
-      "czph": "khun aok kam lang káj bój maj kha"
+      "czph": "khun aok kam lang káj bój maj kha",
+      "skph": "khun aok kam lang káj bój maj kha"
     },
     {
+      "id": "s_37_4",
       "th": "ฉันชอบดูการแข่งขันเทนนิสครับ",
       "cz": "Rád sleduji tenisové zápasy.",
       "sk": "Rád sledujem tenisové zápasy.",
-      "czph": "čan čóp dú kán khéng khan thénýs khrap"
+      "czph": "čan čóp dú kán khéng khan thénýs khrap",
+      "skph": "čan čóp dú kán khéng khan thénýs khrap"
     }
   ]
 }

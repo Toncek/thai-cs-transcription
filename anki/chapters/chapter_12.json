@@ -1,160 +1,186 @@
 {
-  "chapter_id": 12,
-  "title_cz": "Zájména",
-  "title_sk": "Zájména",
-  "title_th": "Zájména",
-  "level": "mírně pokročilý",
+  "id": 12,
+  "blockId": 2,
+  "name": "Zájména",
+  "orderIndex": 11,
   "words": [
     {
+      "id": "w_12_0",
+      "th": "สรรพนาม",
       "cz": "zájména",
       "sk": "zámená",
-      "th": "สรรพนาม",
       "czph": "sap phanám",
       "skph": "sap phanám"
     },
     {
+      "id": "w_12_1",
+      "th": "ผม",
       "cz": "já, (muž)",
       "sk": "ja, (muž)",
-      "th": "ผม",
       "czph": "phom",
       "skph": "phom"
     },
     {
+      "id": "w_12_2",
+      "th": "ฉัน",
       "cz": "já, (žena)",
       "sk": "ja, (žena)",
-      "th": "ฉัน",
       "czph": "čan",
       "skph": "čan"
     },
     {
+      "id": "w_12_3",
+      "th": "ดิฉัน",
       "cz": "já, (žena)",
       "sk": "ja, (žena)",
-      "th": "ดิฉัน",
       "czph": "dy čan",
       "skph": "dy čan"
     },
     {
+      "id": "w_12_4",
+      "th": "คุณ",
       "cz": "ty (tykání i vykání)",
       "sk": "ty (tykanie i vykání)",
-      "th": "คุณ",
       "czph": "khun",
       "skph": "khun"
     },
     {
+      "id": "w_12_5",
+      "th": "เธอ",
       "cz": "ty,(intimně)",
       "sk": "ty,(intímne)",
-      "th": "เธอ",
       "czph": "thé",
       "skph": "thé"
     },
     {
+      "id": "w_12_6",
+      "th": "ท่าน",
       "cz": "vykání, s respektem",
       "sk": "vykání, s úctou",
-      "th": "ท่าน",
       "czph": "thán",
       "skph": "thán"
     },
     {
+      "id": "w_12_7",
+      "th": "เขา",
       "cz": "on, ona",
       "sk": "on, ona",
-      "th": "เขา",
       "czph": "khau",
-      "skph": "khao"
+      "skph": "khau"
     },
     {
+      "id": "w_12_8",
+      "th": "เขาผู้ชาย",
       "cz": "on",
       "sk": "on",
-      "th": "เขาผู้ชาย",
       "czph": "khao phú čáj",
       "skph": "khao phú čáj"
     },
     {
+      "id": "w_12_9",
+      "th": "เขาผู้หญิง",
       "cz": "ona",
       "sk": "ona",
-      "th": "เขาผู้หญิง",
       "czph": "khao phú jing",
       "skph": "khao phú jing"
     },
     {
+      "id": "w_12_10",
+      "th": "ท่าน",
       "cz": "on, oni, (s respektem)",
       "sk": "on, oni, (s úctou)",
-      "th": "ท่าน",
       "czph": "thán",
       "skph": "thán"
     },
     {
+      "id": "w_12_11",
+      "th": "มัน",
       "cz": "ono, to",
       "sk": "ono, to",
-      "th": "มัน",
       "czph": "man",
       "skph": "man"
     },
     {
+      "id": "w_12_12",
+      "th": "เรา",
       "cz": "my",
       "sk": "my",
-      "th": "เรา",
       "czph": "rao",
       "skph": "rao"
     },
     {
+      "id": "w_12_13",
+      "th": "ผวกเรา",
       "cz": "my (více osob)",
       "sk": "my (viac osôb)",
-      "th": "ผวกเรา",
       "czph": "phúak rao",
       "skph": "phúak rao"
     },
     {
+      "id": "w_12_14",
+      "th": "คุณ",
       "cz": "vy",
       "sk": "vy",
-      "th": "คุณ",
       "czph": "khun",
       "skph": "khun"
     },
     {
+      "id": "w_12_15",
+      "th": "ผวกคุณ",
       "cz": "vy (více osob)",
       "sk": "vy (viac osôb)",
-      "th": "ผวกคุณ",
       "czph": "phúak khun",
       "skph": "phúak khun"
     },
     {
+      "id": "w_12_16",
+      "th": "ผวกเขา",
       "cz": "oni",
       "sk": "oni",
-      "th": "ผวกเขา",
       "czph": "phúak khao",
       "skph": "phúak khao"
     }
   ],
   "sentences": [
     {
+      "id": "s_12_0",
       "th": "คำนี้แปลว่าอะไรครับ",
       "cz": "Co znamená toto slovo?",
       "sk": "Čo znamená toto slovo?",
-      "czph": "kham ný pén vá a raj khrap"
+      "czph": "kham ný pén vá a raj khrap",
+      "skph": "kham ný pén vá a raj khrap"
     },
     {
+      "id": "s_12_1",
       "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
       "cz": "Učím se thajsky.",
       "sk": "Učím sa po thajsky.",
-      "czph": "čan kam lang rýjan phá sá thaj kha"
+      "czph": "čan kam lang rýjan phá sá thaj kha",
+      "skph": "čan kam lang rýjan phá sá thaj kha"
     },
     {
+      "id": "s_12_2",
       "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
       "cz": "Thajská výslovnost je trochu těžká.",
       "sk": "Thajská výslovnosť je trochu ťažká.",
-      "czph": "phá sá thaj aok siang ják nyt nój"
+      "czph": "phá sá thaj aok siang ják nyt nój",
+      "skph": "phá sá thaj aok siang ják nyt nój"
     },
     {
+      "id": "s_12_3",
       "th": "ฉันเข้าใจแล้วครับ",
       "cz": "Už rozumím.",
       "sk": "Už rozumiem.",
-      "czph": "čan khao džaj léu khrap"
+      "czph": "čan khao džaj léu khrap",
+      "skph": "čan khao džaj léu khrap"
     },
     {
+      "id": "s_12_4",
       "th": "ขอบคุณที่สอนฉันค่ะ",
       "cz": "Děkuji, že mě učíte.",
       "sk": "Ďakujem, že ma učíte.",
-      "czph": "khóp khun thí són čan kha"
+      "czph": "khóp khun thí són čan kha",
+      "skph": "khóp khun thí són čan kha"
     }
   ]
 }

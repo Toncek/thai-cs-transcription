@@ -1,181 +1,210 @@
 {
-  "chapter_id": 78,
-  "title_cz": "Thajsko - provincie",
-  "title_sk": "Thajsko - provincie",
-  "title_th": "Thajsko - provincie",
-  "level": "pokročilý",
+  "id": 78,
+  "blockId": 8,
+  "name": "Thajsko - provincie",
+  "orderIndex": 77,
   "words": [
     {
+      "id": "w_78_0",
+      "th": "จังหวัด",
       "cz": "provincie",
       "sk": "provincie",
-      "th": "จังหวัด",
       "czph": "džang vat",
-      "skph": "džangvat"
+      "skph": "džang vat"
     },
     {
+      "id": "w_78_1",
+      "th": "อํานาจเจริญ",
       "cz": "Amnat Charoen",
       "sk": "Amnat Charoen",
-      "th": "อํานาจเจริญ",
       "czph": "amnát džarén",
       "skph": "amnát džarén"
     },
     {
+      "id": "w_78_2",
+      "th": "อางทอง",
       "cz": "Ang Thong",
       "sk": "Ang Thong",
-      "th": "อางทอง",
       "czph": "áng thong",
       "skph": "áng thong"
     },
     {
+      "id": "w_78_3",
+      "th": "อยุธยา",
       "cz": "Ayuthaya",
       "sk": "Ayuthaya",
-      "th": "อยุธยา",
       "czph": "ajuthajá",
       "skph": "ajuthajá"
     },
     {
+      "id": "w_78_4",
+      "th": "กรุงเทพ",
       "cz": "Bangkok",
       "sk": "Bangkok",
-      "th": "กรุงเทพ",
       "czph": "krung thép",
       "skph": "krung thép"
     },
     {
+      "id": "w_78_5",
+      "th": "บุรีรัมย",
       "cz": "Buriram",
       "sk": "Buriram",
-      "th": "บุรีรัมย",
       "czph": "burý ram",
       "skph": "burý ram"
     },
     {
+      "id": "w_78_6",
+      "th": "ฉะเชิงเทรา",
       "cz": "Chachoengsao",
       "sk": "Chachoengsao",
-      "th": "ฉะเชิงเทรา",
       "czph": "čačengsao",
       "skph": "čačengsao"
     },
     {
+      "id": "w_78_7",
+      "th": "ชัยนาท",
       "cz": "Chai Nat",
       "sk": "Chai Nat",
-      "th": "ชัยนาท",
       "czph": "čaj nát",
       "skph": "čaj nát"
     },
     {
+      "id": "w_78_8",
+      "th": "ชัยภูมิ",
       "cz": "Chaiyaphum",
       "sk": "Chaiyaphum",
-      "th": "ชัยภูมิ",
       "czph": "čajaphúmi",
       "skph": "čajaphúmi"
     },
     {
+      "id": "w_78_9",
+      "th": "จันทบุรี",
       "cz": "Chanthaburi",
       "sk": "Chanthaburi",
-      "th": "จันทบุรี",
       "czph": "džantha burý",
       "skph": "džantha burý"
     },
     {
+      "id": "w_78_10",
+      "th": "เชียงใหม",
       "cz": "Chiang Mai",
       "sk": "Chiang Mai",
-      "th": "เชียงใหม",
       "czph": "čiang maj",
       "skph": "čiang maj"
     },
     {
+      "id": "w_78_11",
+      "th": "เชียงราย",
       "cz": "Chiang Rai",
       "sk": "Chiang Rai",
-      "th": "เชียงราย",
       "czph": "čiang ráj",
       "skph": "čiang ráj"
     },
     {
+      "id": "w_78_12",
+      "th": "ชลบุริ",
       "cz": "Chonburi",
       "sk": "Chonburi",
-      "th": "ชลบุริ",
       "czph": "čon burý",
       "skph": "čon burý"
     },
     {
+      "id": "w_78_13",
+      "th": "ชุมพร",
       "cz": "Chumphon",
       "sk": "Chumphon",
-      "th": "ชุมพร",
       "czph": "čum phon",
       "skph": "čum phon"
     },
     {
+      "id": "w_78_14",
+      "th": "กาฬสินธุ",
       "cz": "Kalasin",
       "sk": "Kalasin",
-      "th": "กาฬสินธุ",
       "czph": "kálasinthu",
       "skph": "kálasinthu"
     },
     {
+      "id": "w_78_15",
+      "th": "กาํ แพงเพชร",
       "cz": "Kamphaeng Phet",
       "sk": "Kamphaeng Phet",
-      "th": "กาํ แพงเพชร",
       "czph": "kamphéng phét",
       "skph": "kamphéng phét"
     },
     {
+      "id": "w_78_16",
+      "th": "กาญจนบุรี",
       "cz": "Kanchanaburi",
       "sk": "Kanchanaburi",
-      "th": "กาญจนบุรี",
       "czph": "kándžana burý",
       "skph": "kándžana burý"
     },
     {
+      "id": "w_78_17",
+      "th": "ขอนแกน",
       "cz": "Khon Kaen",
       "sk": "Khon Kaen",
-      "th": "ขอนแกน",
       "czph": "khon kén",
       "skph": "khon kén"
     },
     {
+      "id": "w_78_18",
+      "th": "กระบ ี่",
       "cz": "Krabi",
       "sk": "Krabi",
-      "th": "กระบ ี่",
       "czph": "krabí",
       "skph": "krabí"
     },
     {
+      "id": "w_78_19",
+      "th": "ลําปาง",
       "cz": "Lampang",
       "sk": "Lampang",
-      "th": "ลําปาง",
       "czph": "lampáng",
       "skph": "lampáng"
     }
   ],
   "sentences": [
     {
+      "id": "s_78_0",
       "th": "เชียงใหม่เป็นเมืองที่สวยงามครับ",
       "cz": "Chiang Mai je krásné město.",
       "sk": "Chiang Mai je krásne mesto.",
-      "czph": "čiang maj pen múang thí suaj gám khrap"
+      "czph": "čiang maj pen múang thí suaj gám khrap",
+      "skph": "čiang maj pen múang thí suaj gám khrap"
     },
     {
+      "id": "s_78_1",
       "th": "ฉันเกิดที่จังหวัดขอนแก่นค่ะ",
       "cz": "Narodila jsem se v provincii Khon Kaen.",
       "sk": "Narodila som sa v provincii Khon Kaen.",
-      "czph": "čan köt thí džang vat khón kén kha"
+      "czph": "čan köt thí džang vat khón kén kha",
+      "skph": "čan köt thí džang vat khón kén kha"
     },
     {
+      "id": "s_78_2",
       "th": "เราจะไปเที่ยวภูเก็ตพรุ่งนี้",
       "cz": "Zítra jedeme na výlet na Phuket.",
       "sk": "Zajtra ideme na výlet na Phuket.",
-      "czph": "rao dža paj thiau phúket phrung ný"
+      "czph": "rao dža paj thiau phúket phrung ný",
+      "skph": "rao dža paj thiau phúket phrung ný"
     },
     {
+      "id": "s_78_3",
       "th": "ขับรถไปชลบุรีใช้เวลาหลายชั่วโมงครับ",
       "cz": "Cesta autem do Chonburi trvá několik hodin.",
       "sk": "Cesta autom do Chonburi trvá niekoľko hodín.",
-      "czph": "khap rot paj čon burý čaj velá láj čúa móng khrap"
+      "czph": "khap rot paj čon burý čaj velá láj čúa móng khrap",
+      "skph": "khap rot paj čon burý čaj velá láj čúa móng khrap"
     },
     {
+      "id": "s_78_4",
       "th": "อาหารทะเลที่ระยองอร่อยมากค่ะ",
       "cz": "Mořské plody v Rayongu jsou velmi chutné.",
       "sk": "Morské plody v Rayongu sú veľmi chutné.",
-      "czph": "á hán thalé thí rajong arój mák kha"
+      "czph": "á hán thalé thí rajong arój mák kha",
+      "skph": "á hán thalé thí rajong arój mák kha"
     }
   ]
 }

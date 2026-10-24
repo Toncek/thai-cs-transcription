@@ -1,181 +1,210 @@
 {
-  "chapter_id": 51,
-  "title_cz": "Letiště",
-  "title_sk": "Letiště",
-  "title_th": "Letiště",
-  "level": "pokročilý",
+  "id": 51,
+  "blockId": 6,
+  "name": "Letiště",
+  "orderIndex": 50,
   "words": [
     {
+      "id": "w_51_0",
+      "th": "ที่สนามบิน",
       "cz": "na letišti",
       "sk": "na letisku",
-      "th": "ที่สนามบิน",
       "czph": "thý sanám bin",
       "skph": "thý sanám bin"
     },
     {
+      "id": "w_51_1",
+      "th": "ออกเดินทาง",
       "cz": "odlet",
       "sk": "odlet",
-      "th": "ออกเดินทาง",
       "czph": "ók dént háng",
       "skph": "ók dént háng"
     },
     {
+      "id": "w_51_2",
+      "th": "ถึง",
       "cz": "přílet",
       "sk": "přílet",
-      "th": "ถึง",
       "czph": "thúng",
       "skph": "thúng"
     },
     {
+      "id": "w_51_3",
+      "th": "รับผู้โดยสาร",
       "cz": "čekat na přílet",
       "sk": "čakať na prílet",
-      "th": "รับผู้โดยสาร",
       "czph": "rap phú dój sán",
       "skph": "rap phú dój sán"
     },
     {
+      "id": "w_51_4",
+      "th": "ส่ง",
       "cz": "vyprovodit",
       "sk": "odviezť",
-      "th": "ส่ง",
       "czph": "song",
       "skph": "song"
     },
     {
+      "id": "w_51_5",
+      "th": "เครื่องบิน",
       "cz": "letadlo",
       "sk": "lietadlo",
-      "th": "เครื่องบิน",
       "czph": "khrúang bin",
       "skph": "khrúang bin"
     },
     {
+      "id": "w_51_6",
+      "th": "เครื่องบินโดยสาร",
       "cz": "letadlo osobní",
       "sk": "osobné lietadlo",
-      "th": "เครื่องบินโดยสาร",
       "czph": "khrúang bin dój sán",
       "skph": "khrúang bin dój sán"
     },
     {
+      "id": "w_51_7",
+      "th": "สนามบิน",
       "cz": "letiště",
       "sk": "letisko",
-      "th": "สนามบิน",
       "czph": "sanám bin",
       "skph": "sanám bin"
     },
     {
+      "id": "w_51_8",
+      "th": "ลอบบี้ขาออก",
       "cz": "departure lobby",
       "sk": "departure lobby",
-      "th": "ลอบบี้ขาออก",
       "czph": "lopbí khá ók",
       "skph": "lopbí khá ók"
     },
     {
+      "id": "w_51_9",
+      "th": "ลอบบี้ขาเข้า",
       "cz": "arrival lobby",
       "sk": "arrival lobby",
-      "th": "ลอบบี้ขาเข้า",
       "czph": "lopbí khá khao",
       "skph": "lopbí khá khao"
     },
     {
+      "id": "w_51_10",
+      "th": "ตารางการบิน",
       "cz": "letový řád",
       "sk": "letový rozpis",
-      "th": "ตารางการบิน",
       "czph": "taráng kán bin",
       "skph": "taráng kán bin"
     },
     {
+      "id": "w_51_11",
+      "th": "บิน",
       "cz": "let, letět",
       "sk": "let, lietať",
-      "th": "บิน",
       "czph": "bin",
       "skph": "bin"
     },
     {
+      "id": "w_51_12",
+      "th": "สายการบิน",
       "cz": "letecká linka",
       "sk": "letecká linka",
-      "th": "สายการบิน",
       "czph": "sáj kán bin",
       "skph": "sáj kán bin"
     },
     {
+      "id": "w_51_13",
+      "th": "กราวนดํโฮสเตส",
       "cz": "letuška",
       "sk": "letuška",
-      "th": "กราวนดํโฮสเตส",
       "czph": "kráu hóstes",
       "skph": "kráu hóstes"
     },
     {
+      "id": "w_51_14",
+      "th": "แอรํโฮสเตส",
       "cz": "stevardka",
       "sk": "stevardka",
-      "th": "แอรํโฮสเตส",
       "czph": "éhóstét",
       "skph": "éhóstét"
     },
     {
+      "id": "w_51_15",
+      "th": "สจ๊วต",
       "cz": "stevard",
       "sk": "stevard",
-      "th": "สจ๊วต",
       "czph": "sadžuat",
       "skph": "sadžuat"
     },
     {
+      "id": "w_51_16",
+      "th": "กัปตัน",
       "cz": "pilot, kapitán",
       "sk": "pilot, kapitán",
-      "th": "กัปตัน",
       "czph": "kaptan",
       "skph": "kaptan"
     },
     {
+      "id": "w_51_17",
+      "th": "ตั๋วเครื่องบิน",
       "cz": "letenka",
       "sk": "letenka",
-      "th": "ตั๋วเครื่องบิน",
       "czph": "tua khrúang bin",
       "skph": "tua khrúang bin"
     },
     {
+      "id": "w_51_18",
+      "th": "บัตรขึ้นเครื่อง",
       "cz": "palubní lístek",
       "sk": "palubný lístok",
-      "th": "บัตรขึ้นเครื่อง",
       "czph": "bat khun khrúang",
       "skph": "bat khun khrúang"
     },
     {
+      "id": "w_51_19",
+      "th": "ลานบิน",
       "cz": "přistávací dráha",
       "sk": "pristávacia dráha",
-      "th": "ลานบิน",
       "czph": "lán bin",
       "skph": "lán bin"
     }
   ],
   "sentences": [
     {
+      "id": "s_51_0",
       "th": "สนามบินสุวรรณภูมิใหญ่มากครับ",
       "cz": "Letiště Suvarnabhumi je velmi velké.",
       "sk": "Letisko Suvarnabhumi je veľmi veľké.",
-      "czph": "sanám bin su van phúmi jaj mák khrap"
+      "czph": "sanám bin su van phúmi jaj mák khrap",
+      "skph": "sanám bin su van phúmi jaj mák khrap"
     },
     {
+      "id": "s_51_1",
       "th": "กรุณาแสดงหนังสือเดินทางค่ะ",
       "cz": "Prosím, ukažte svůj cestovní pas.",
       "sk": "Prosím, ukážte svoj cestovný pas.",
-      "czph": "kun ná sédng nangsú dön tháng kha"
+      "czph": "kun ná sédng nangsú dön tháng kha",
+      "skph": "kun ná sédng nangsú dön tháng kha"
     },
     {
+      "id": "s_51_2",
       "th": "เครื่องบินจะลงจอดเวลาไหนครับ",
       "cz": "V kolik hodin letadlo přistane?",
       "sk": "O koľkej hodine lietadlo pristane?",
-      "czph": "khrúang bin dža long džót velá naj khrap"
+      "czph": "khrúang bin dža long džót velá naj khrap",
+      "skph": "khrúang bin dža long džót velá naj khrap"
     },
     {
+      "id": "s_51_3",
       "th": "กระเป๋าใบนี้หนักเกินไปค่ะ",
       "cz": "Toto zavazadlo má nadváhu.",
       "sk": "Táto batožina má nadváhu.",
-      "czph": "kona pao baj ný nak kön paj kha"
+      "czph": "krapau baj ný nak kön paj kha",
+      "skph": "krapau baj ný nak kön paj kha"
     },
     {
+      "id": "s_51_4",
       "th": "เราต้องไปรอที่ประตูทางออกครับ",
       "cz": "Musíme jít čekat k odletové bráně.",
       "sk": "Musíme ísť čakať k odletovej bráne.",
-      "czph": "rao tóng paj ró thí pratú thángók khrap"
+      "czph": "rao tóng paj ró thí pratú thángók khrap",
+      "skph": "rao tóng paj ró thí pratú thángók khrap"
     }
   ]
 }

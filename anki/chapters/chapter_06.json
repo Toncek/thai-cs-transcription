@@ -1,191 +1,250 @@
 {
-  "chapter_id": 6,
-  "title_cz": "Čas a dny",
-  "title_sk": "Čas a dni",
-  "title_th": "เวลาและวัน",
-  "level": "mírně pokročilý",
+  "id": 6,
+  "blockId": 1,
+  "name": "Čas a dny",
+  "orderIndex": 5,
   "words": [
     {
+      "id": "w_6_0",
       "th": "เวลา",
       "cz": "čas",
       "sk": "čas",
-      "czph": "velá"
+      "czph": "velá",
+      "skph": "velá"
     },
     {
+      "id": "w_6_1",
       "th": "วัน",
       "cz": "den",
       "sk": "deň",
-      "czph": "van"
+      "czph": "van",
+      "skph": "van"
     },
     {
+      "id": "w_6_2",
       "th": "เดือน",
       "cz": "měsíc",
       "sk": "mesiac",
-      "czph": "dúan"
+      "czph": "dúan",
+      "skph": "dúan"
     },
     {
+      "id": "w_6_3",
       "th": "วันนี้",
       "cz": "dnes",
       "sk": "dnes",
-      "czph": "van ný"
+      "czph": "van ný",
+      "skph": "van ný"
     },
     {
+      "id": "w_6_4",
       "th": "พรุ่งนี้",
       "cz": "zítra",
       "sk": "zajtra",
-      "czph": "phrung ný"
+      "czph": "phrung ný",
+      "skph": "phrung ný"
     },
     {
+      "id": "w_6_5",
       "th": "เมื่อวาน",
       "cz": "včera",
       "sk": "včera",
-      "czph": "múa ván"
+      "czph": "múa ván",
+      "skph": "múa ván"
     },
     {
+      "id": "w_6_6",
       "th": "เช้า",
       "cz": "ráno",
       "sk": "ráno",
-      "czph": "čao"
+      "czph": "čao",
+      "skph": "čao"
     },
     {
+      "id": "w_6_7",
       "th": "บ่าย",
       "cz": "odpoledne",
       "sk": "poobedie",
-      "czph": "báj"
+      "czph": "báj",
+      "skph": "báj"
     },
     {
+      "id": "w_6_8",
       "th": "เย็น",
       "cz": "večer",
       "sk": "večer",
-      "czph": "jen"
+      "czph": "jen",
+      "skph": "jen"
     },
     {
+      "id": "w_6_9",
       "th": "คืน",
       "cz": "noc",
       "sk": "noc",
-      "czph": "khún"
+      "czph": "khún",
+      "skph": "khún"
     },
     {
+      "id": "w_6_10",
       "th": "วันจันทร์",
       "cz": "pondělí",
       "sk": "pondelok",
-      "czph": "van džan"
+      "czph": "van džan",
+      "skph": "van džan"
     },
     {
+      "id": "w_6_11",
       "th": "วันอังคาร",
       "cz": "úterý",
       "sk": "utorok",
-      "czph": "van anghán"
+      "czph": "van anghán",
+      "skph": "van anghán"
     },
     {
+      "id": "w_6_12",
       "th": "วันพุธ",
       "cz": "středa",
       "sk": "streda",
-      "czph": "van phut"
+      "czph": "van phut",
+      "skph": "van phut"
     },
     {
+      "id": "w_6_13",
       "th": "วันพฤหัสบดี",
       "cz": "čtvrtek",
       "sk": "štvrtok",
-      "czph": "van phin hat bodý"
+      "czph": "van phin hat bodý",
+      "skph": "van phin hat bodý"
     },
     {
+      "id": "w_6_14",
       "th": "วันศุกร์",
       "cz": "pátek",
       "sk": "piatok",
-      "czph": "van suk"
+      "czph": "van suk",
+      "skph": "van suk"
     },
     {
+      "id": "w_6_15",
       "th": "วันเสาร์",
       "cz": "sobota",
       "sk": "sobota",
-      "czph": "van sao"
+      "czph": "van sao",
+      "skph": "van sao"
     },
     {
+      "id": "w_6_16",
       "th": "วันอาทิตย์",
       "cz": "neděle",
       "sk": "nedeľa",
-      "czph": "van áthyt"
+      "czph": "van áthyt",
+      "skph": "van áthyt"
     },
     {
+      "id": "w_6_17",
       "th": "ชั่วโมง",
       "cz": "hodina",
       "sk": "hodina",
-      "czph": "čúa móng"
+      "czph": "čúa móng",
+      "skph": "čúa móng"
     },
     {
+      "id": "w_6_18",
       "th": "นาที",
       "cz": "minuta",
       "sk": "minúta",
-      "czph": "náthý"
+      "czph": "náthý",
+      "skph": "náthý"
     },
     {
+      "id": "w_6_19",
       "th": "ตอนนี้",
       "cz": "teď",
       "sk": "teraz",
-      "czph": "tón ný"
+      "czph": "tón ný",
+      "skph": "tón ný"
     }
   ],
   "sentences": [
     {
+      "id": "s_6_0",
       "th": "วันนี้วันจันทร์",
       "cz": "Dnes je pondělí.",
       "sk": "Dnes je pondelok.",
-      "czph": "van ný van džan"
+      "czph": "van ný van džan",
+      "skph": "van ný van džan"
     },
     {
+      "id": "s_6_1",
       "th": "พรุ่งนี้วันอังคาร",
       "cz": "Zítra je úterý.",
       "sk": "Zajtra je utorok.",
-      "czph": "phrung ný van anghán"
+      "czph": "phrung ný van anghán",
+      "skph": "phrung ný van anghán"
     },
     {
+      "id": "s_6_2",
       "th": "ตอนเช้า",
       "cz": "Ráno.",
       "sk": "Ráno.",
-      "czph": "tón čao"
+      "czph": "tón čao",
+      "skph": "tón čao"
     },
     {
+      "id": "s_6_3",
       "th": "เจอกันตอนบ่าย",
       "cz": "Uvidíme se odpoledne.",
       "sk": "Uvidíme sa poobede.",
-      "czph": "džéó kan tón báj"
+      "czph": "džéó kan tón báj",
+      "skph": "džéó kan tón báj"
     },
     {
+      "id": "s_6_4",
       "th": "เมื่อวานสนุกมาก",
       "cz": "Včera to byla zábava.",
       "sk": "Včera to bola zábava.",
-      "czph": "múa ván sanuk mák"
+      "czph": "múa ván sanuk mák",
+      "skph": "múa ván sanuk mák"
     },
     {
+      "id": "s_6_5",
       "th": "ตอนนี้เวลาเท่าไหร่",
       "cz": "Kolik je teď hodin?",
       "sk": "Koľko je teraz hodín?",
-      "czph": "tón ný velá thao raj"
+      "czph": "tón ný velá thao raj",
+      "skph": "tón ný velá thao raj"
     },
     {
+      "id": "s_6_6",
       "th": "สามชั่วโมง",
       "cz": "Tři hodiny.",
       "sk": "Tri hodiny.",
-      "czph": "sám čúa móng"
+      "czph": "sám čúa móng",
+      "skph": "sám čúa móng"
     },
     {
+      "id": "s_6_7",
       "th": "เจอกันวันศุกร์",
       "cz": "Uvidíme se v pátek.",
       "sk": "Uvidíme sa v piatok.",
-      "czph": "džéó kan van suk"
+      "czph": "džéó kan van suk",
+      "skph": "džéó kan van suk"
     },
     {
+      "id": "s_6_8",
       "th": "ตอนเย็นกินข้าว",
       "cz": "Večer jím jídlo.",
       "sk": "Večer jem jedlo.",
-      "czph": "tón jen kin kháu"
+      "czph": "tón jen kin kháu",
+      "skph": "tón jen kin kháu"
     },
     {
+      "id": "s_6_9",
       "th": "เดือนนี้",
       "cz": "Tento měsíc.",
       "sk": "Tento mesiac.",
-      "czph": "dúan ný"
+      "czph": "dúan ný",
+      "skph": "dúan ný"
     }
   ]
 }

@@ -1,181 +1,210 @@
 {
-  "chapter_id": 59,
-  "title_cz": "Zdravotní péče - v ordinaci",
-  "title_sk": "Zdravotní péče - v ordinaci",
-  "title_th": "Zdravotní péče - v ordinaci",
-  "level": "pokročilý",
+  "id": 59,
+  "blockId": 6,
+  "name": "Zdravotní péče - v ordinaci",
+  "orderIndex": 58,
   "words": [
     {
+      "id": "w_59_0",
+      "th": "การรักษาพยาบาล",
       "cz": "zdravotní péče",
       "sk": "zdravotná starostlivosť",
-      "th": "การรักษาพยาบาล",
       "czph": "kánraksá phajábán",
-      "skph": "kán raksá phajábán"
+      "skph": "kánraksá phajábán"
     },
     {
+      "id": "w_59_1",
+      "th": "ในห้องตรวจโรค",
       "cz": "v ordinaci",
       "sk": "v ordinácii",
-      "th": "ในห้องตรวจโรค",
       "czph": "naj hóng truat rók",
       "skph": "naj hóng truat rók"
     },
     {
+      "id": "w_59_2",
+      "th": "นางพยาบาล",
       "cz": "zdravotní sestra",
       "sk": "zdravotní sestra",
-      "th": "นางพยาบาล",
       "czph": "náng phajábán",
       "skph": "náng phajábán"
     },
     {
+      "id": "w_59_3",
+      "th": "ผู้ป็วย / คนไข้",
       "cz": "pacient, nemocný",
       "sk": "pacient, chorý",
-      "th": "ผู้ป็วย / คนไข้",
       "czph": "phú puaj / khon khaj",
       "skph": "phú puaj / khon khaj"
     },
     {
+      "id": "w_59_4",
+      "th": "หมอ / นายแพทย์",
       "cz": "doktor, lékař",
       "sk": "doktor, lekár",
-      "th": "หมอ / นายแพทย์",
       "czph": "mó / náj phét",
       "skph": "mó / náj phét"
     },
     {
+      "id": "w_59_5",
+      "th": "การเย็บแผล",
       "cz": "sešít ránu",
       "sk": "zašitou ranu",
-      "th": "การเย็บแผล",
       "czph": "kán jep phlé",
       "skph": "kán jep phlé"
     },
     {
+      "id": "w_59_6",
+      "th": "บาดแผล",
       "cz": "rána, zranění",
       "sk": "rana, zranenie",
-      "th": "บาดแผล",
       "czph": "bát phlé",
       "skph": "bát phlé"
     },
     {
+      "id": "w_59_7",
+      "th": "แอลกอฮอล์",
       "cz": "alkohol",
       "sk": "alkohol",
-      "th": "แอลกอฮอล์",
       "czph": "élkóhó",
       "skph": "élkóhó"
     },
     {
+      "id": "w_59_8",
+      "th": "เข็มฉีดยา",
       "cz": "injekční stříkačka",
       "sk": "injekční stříkačka",
-      "th": "เข็มฉีดยา",
       "czph": "khem čít já",
       "skph": "khem čít já"
     },
     {
+      "id": "w_59_9",
+      "th": "มีดผ่าตัด",
       "cz": "skalpel",
       "sk": "skalpel",
-      "th": "มีดผ่าตัด",
       "czph": "mít phátat",
       "skph": "mít phátat"
     },
     {
+      "id": "w_59_10",
+      "th": "ผ้าพันแผล",
       "cz": "obvaz",
       "sk": "obväz",
-      "th": "ผ้าพันแผล",
       "czph": "phá phan phlé",
       "skph": "phá phan phlé"
     },
     {
+      "id": "w_59_11",
+      "th": "แผ่นผ้าก็อต",
       "cz": "gáza",
       "sk": "gáza",
-      "th": "แผ่นผ้าก็อต",
       "czph": "phén phákót",
       "skph": "phén phákót"
     },
     {
+      "id": "w_59_12",
+      "th": "พลาสเตอร์ปูดแผล",
       "cz": "leukoplast, náplast",
       "sk": "leukoplast, náplasť",
-      "th": "พลาสเตอร์ปูดแผล",
       "czph": "phlásté pit phlé",
       "skph": "phlásté pit phlé"
     },
     {
+      "id": "w_59_13",
+      "th": "ก้อนสําลี",
       "cz": "vata (mul)",
       "sk": "vata (mul)",
-      "th": "ก้อนสําลี",
       "czph": "kón samlí",
       "skph": "kón samlí"
     },
     {
+      "id": "w_59_14",
+      "th": "เทป",
       "cz": "náplast, leukoplast",
       "sk": "náplast, leukoplast",
-      "th": "เทป",
       "czph": "thép",
       "skph": "thép"
     },
     {
+      "id": "w_59_15",
+      "th": "หมอฟัน / ทันตแพทย์",
       "cz": "zubař",
       "sk": "zubár",
-      "th": "หมอฟัน / ทันตแพทย์",
       "czph": "mó fan / thantaphét",
       "skph": "mó fan / thantaphét"
     },
     {
+      "id": "w_59_16",
+      "th": "ผู้ช่วยหมอฟัน",
       "cz": "zubní laborant",
       "sk": "zubný laborant",
-      "th": "ผู้ช่วยหมอฟัน",
       "czph": "phú čúaj mó fan",
       "skph": "phú čúaj mó fan"
     },
     {
+      "id": "w_59_17",
+      "th": "เก้าอี้ทําฟัน",
       "cz": "zubařské křeslo",
       "sk": "zubárske kreslo",
-      "th": "เก้าอี้ทําฟัน",
       "czph": "kau í tham fan",
       "skph": "kau í tham fan"
     },
     {
+      "id": "w_59_18",
+      "th": "เครื่องเจาะกรอฟัน",
       "cz": "zubní vrtačka",
       "sk": "zubná vrtačka",
-      "th": "เครื่องเจาะกรอฟัน",
       "czph": "khrúang džo kró fan",
       "skph": "khrúang džo kró fan"
     },
     {
+      "id": "w_59_19",
+      "th": "อ่างบ้วนปาก",
       "cz": "miska na výplach (med.)",
       "sk": "miska na výplach (med.)",
-      "th": "อ่างบ้วนปาก",
       "czph": "áng buan pák",
       "skph": "áng buan pák"
     }
   ],
   "sentences": [
     {
+      "id": "s_59_0",
       "th": "คุณหมอขอวัดความดันหน่อยครับ",
       "cz": "Lékař chce změřit krevní tlak.",
       "sk": "Lekár chce zmerať krvný tlak.",
-      "czph": "khun mó khó vat khvám dan nój khrap"
+      "czph": "khun mó khó vat khvám dan nój khrap",
+      "skph": "khun mó khó vat khvám dan nój khrap"
     },
     {
+      "id": "s_59_1",
       "th": "อ้าปากกว้างๆ นะคะ",
       "cz": "Otevřete široce ústa.",
       "sk": "Otvorte doširoka ústa.",
-      "czph": "á pák kváng kváng na kha"
+      "czph": "á pák kváng kváng na kha",
+      "skph": "á pák kváng kváng na kha"
     },
     {
+      "id": "s_59_2",
       "th": "พยาบาลจะฉีดยาให้ครับ",
       "cz": "Sestřička vám dá injekci.",
       "sk": "Sestrička vám dá injekciu.",
-      "czph": "phajá bán dža čít já haj khrap"
+      "czph": "phajá bán dža čít já haj khrap",
+      "skph": "phajá bán dža čít já haj khrap"
     },
     {
+      "id": "s_59_3",
       "th": "รอผลตรวจเลือดข้างนอกค่ะ",
       "cz": "Počkejte venku na výsledky krevních testů.",
       "sk": "Počkajte vonku na výsledky krvných testov.",
-      "czph": "ró phon truat lúat kháng nók kha"
+      "czph": "ró phon truat lúat kháng nók kha",
+      "skph": "ró phon truat lúat kháng nók kha"
     },
     {
+      "id": "s_59_4",
       "th": "หายใจเข้าลึกๆ ครับ",
       "cz": "Zhluboka se nadechněte.",
       "sk": "Zhlboka sa nadýchnite.",
-      "czph": "háj džaj khao luk luk khrap"
+      "czph": "háj džaj khao luk luk khrap",
+      "skph": "háj džaj khao luk luk khrap"
     }
   ]
 }

@@ -1,125 +1,146 @@
 {
-  "chapter_id": 73,
-  "title_cz": "Automobil - motor",
-  "title_sk": "Automobil - motor",
-  "title_th": "Automobil - motor",
-  "level": "pokročilý",
+  "id": 73,
+  "blockId": 8,
+  "name": "Automobil - motor",
+  "orderIndex": 72,
   "words": [
     {
+      "id": "w_73_0",
+      "th": "รถยนต์",
       "cz": "auto",
       "sk": "auto",
-      "th": "รถยนต์",
       "czph": "rot jon",
       "skph": "rot jon"
     },
     {
+      "id": "w_73_1",
+      "th": "เครื่องยนต ์",
       "cz": "motor",
       "sk": "motor",
-      "th": "เครื่องยนต ์",
       "czph": "khrúang jon",
       "skph": "khrúang jon"
     },
     {
+      "id": "w_73_2",
+      "th": "หม้อกรองอากาศ",
       "cz": "filtr vzduchu",
       "sk": "filtr vzduchu",
-      "th": "หม้อกรองอากาศ",
       "czph": "mók róng ákát",
       "skph": "mók róng ákát"
     },
     {
+      "id": "w_73_3",
+      "th": "จานจ่าย",
       "cz": "rozdělovač",
       "sk": "rozdelovač",
-      "th": "จานจ่าย",
       "czph": "džán džáj",
       "skph": "džán džáj"
     },
     {
+      "id": "w_73_4",
+      "th": "หัวเทียน",
       "cz": "zapalovací svíčka",
       "sk": "zapaľovacia sviečka",
-      "th": "หัวเทียน",
       "czph": "húa thyjan",
       "skph": "húa thyjan"
     },
     {
+      "id": "w_73_5",
+      "th": "แบตเตอรี่",
       "cz": "baterie",
       "sk": "batéria",
-      "th": "แบตเตอรี่",
       "czph": "béttérý",
       "skph": "béttérý"
     },
     {
+      "id": "w_73_6",
+      "th": "คาร์บูเรเตอร์",
       "cz": "karburátor",
       "sk": "karburátor",
-      "th": "คาร์บูเรเตอร์",
       "czph": "khábúrété",
       "skph": "khábúrété"
     },
     {
+      "id": "w_73_7",
+      "th": "สายพาน",
       "cz": "řemen (motor)",
       "sk": "remien (motor)",
-      "th": "สายพาน",
       "czph": "sáj phán",
       "skph": "sáj phán"
     },
     {
+      "id": "w_73_8",
+      "th": "ฝาสูบ",
       "cz": "hlava válce",
       "sk": "hlava válce",
-      "th": "ฝาสูบ",
       "czph": "fá súp",
       "skph": "fá súp"
     },
     {
+      "id": "w_73_9",
+      "th": "หม้อนํ้า",
       "cz": "chladič (auta)",
       "sk": "chladič (autá)",
-      "th": "หม้อนํ้า",
       "czph": "mó nám",
       "skph": "mó nám"
     },
     {
+      "id": "w_73_10",
+      "th": "ฝาหม้อนํ้า",
       "cz": "víčko chladiče",
       "sk": "kryt chladiča",
-      "th": "ฝาหม้อนํ้า",
       "czph": "fá mó nám",
       "skph": "fá mó nám"
     },
     {
+      "id": "w_73_11",
+      "th": "สายวัดนํ้ามันเครื่อง",
       "cz": "měrka oleje",
       "sk": "merka oleja",
-      "th": "สายวัดนํ้ามันเครื่อง",
       "czph": "sáj vát nám man khrúang",
       "skph": "sáj vát nám man khrúang"
     }
   ],
   "sentences": [
     {
+      "id": "s_73_0",
       "th": "เครื่องยนต์มีปัญหาครับ",
       "cz": "Motor má problém.",
       "sk": "Motor má problém.",
-      "czph": "khrúang jon mí pan há khrap"
+      "czph": "khrúang jon mí pan há khrap",
+      "skph": "khrúang jon mí pan há khrap"
     },
     {
+      "id": "s_73_1",
       "th": "ต้องเปลี่ยนน้ำมันเครื่องแล้วค่ะ",
       "cz": "Je nutné vyměnit motorový olej.",
       "sk": "Je nutné vymeniť motorový olej.",
-      "czph": "tóng pélíjn nam man khérüng léu kha"
+      "czph": "tóng pélíjn nam man khérüng léu kha",
+      "skph": "tóng pélíjn nam man khérüng léu kha"
     },
     {
+      "id": "s_73_2",
       "th": "หม้อน้ำรถยนต์รั่ว",
       "cz": "Chladič auta teče.",
       "sk": "Chladič auta tečie.",
-      "czph": "mó nam rot jon rúa"
+      "czph": "mó nam rot jon rúa",
+      "skph": "mó nam rot jon rúa"
     },
     {
+      "id": "s_73_3",
       "th": "สตาร์ทรถไม่ติดครับ",
       "cz": "Auto nechce nastartovat.",
       "sk": "Auto nechce naštartovať.",
-      "czph": "satá tha rot maj tyt khrap"
+      "czph": "satá tha rot maj tyt khrap",
+      "skph": "satá tha rot maj tyt khrap"
     },
     {
+      "id": "s_73_4",
       "th": "แบตเตอรี่รถหมดไฟค่ะ",
       "cz": "Baterie v autě je vybitá.",
       "sk": "Batéria v aute je vybitá.",
-      "czph": "béttérý rot mot faj kha"
+      "czph": "béttérý rot mot faj kha",
+      "skph": "béttérý rot mot faj kha"
     }
   ]
 }

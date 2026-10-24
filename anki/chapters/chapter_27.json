@@ -1,181 +1,210 @@
 {
-  "chapter_id": 27,
-  "title_cz": "Dům",
-  "title_sk": "Dům",
-  "title_th": "Dům",
-  "level": "mírně pokročilý",
+  "id": 27,
+  "blockId": 3,
+  "name": "Dům",
+  "orderIndex": 26,
   "words": [
     {
+      "id": "w_27_0",
+      "th": "บ้าน",
       "cz": "dům",
       "sk": "dom",
-      "th": "บ้าน",
       "czph": "bán",
       "skph": "bán"
     },
     {
+      "id": "w_27_1",
+      "th": "หลังคา",
       "cz": "střecha šikmá",
       "sk": "šikmá strecha",
-      "th": "หลังคา",
       "czph": "lang khá",
       "skph": "lang khá"
     },
     {
+      "id": "w_27_2",
+      "th": "ดาดฟา",
       "cz": "střecha rovná",
       "sk": "střecha rovná",
-      "th": "ดาดฟา",
       "czph": "dád fá",
       "skph": "dád fá"
     },
     {
+      "id": "w_27_3",
+      "th": "เสาอากาศ",
       "cz": "anténa",
       "sk": "anténa",
-      "th": "เสาอากาศ",
       "czph": "sau ákát",
-      "skph": "sáu ákát"
+      "skph": "sau ákát"
     },
     {
+      "id": "w_27_4",
+      "th": "จานดาวเทียม",
       "cz": "anténa satelitní",
       "sk": "satelitná anténa",
-      "th": "จานดาวเทียม",
       "czph": "džán dáu thiam",
-      "skph": "džán dáu thýjam"
+      "skph": "džán dáu thiam"
     },
     {
+      "id": "w_27_5",
+      "th": "หน้าต่าง",
       "cz": "okno",
       "sk": "okno",
-      "th": "หน้าต่าง",
       "czph": "nátáng",
       "skph": "nátáng"
     },
     {
+      "id": "w_27_6",
+      "th": "ระเบียง",
       "cz": "balkón",
       "sk": "balkón",
-      "th": "ระเบียง",
       "czph": "rabíjang",
       "skph": "rabíjang"
     },
     {
+      "id": "w_27_7",
+      "th": "ประต ู",
       "cz": "dveře",
       "sk": "dvere",
-      "th": "ประต ู",
       "czph": "pratú",
       "skph": "pratú"
     },
     {
+      "id": "w_27_8",
+      "th": "สวน",
       "cz": "zahrada",
       "sk": "zahrada",
-      "th": "สวน",
       "czph": "suan",
       "skph": "suan"
     },
     {
+      "id": "w_27_9",
+      "th": "บันได",
       "cz": "žebřík",
       "sk": "rebrík",
-      "th": "บันได",
       "czph": "bandaj",
       "skph": "bandaj"
     },
     {
+      "id": "w_27_10",
+      "th": "โรงรถ",
       "cz": "garáž",
       "sk": "garáž",
-      "th": "โรงรถ",
       "czph": "róng rot",
       "skph": "róng rot"
     },
     {
+      "id": "w_27_11",
+      "th": "ห้องเก็บของ",
       "cz": "sklad, kůlna",
       "sk": "sklad, stodola",
-      "th": "ห้องเก็บของ",
       "czph": "hóng kep khong",
       "skph": "hóng kep khong"
     },
     {
+      "id": "w_27_12",
+      "th": "ประตูเหล็กม้วน",
       "cz": "roleta",
       "sk": "roleta",
-      "th": "ประตูเหล็กม้วน",
       "czph": "pratú lek muan",
       "skph": "pratú lek muan"
     },
     {
+      "id": "w_27_13",
+      "th": "สนามหญา",
       "cz": "trávník",
       "sk": "trávnik",
-      "th": "สนามหญา",
       "czph": "sanám já",
       "skph": "sanám já"
     },
     {
+      "id": "w_27_14",
+      "th": "ลาน",
       "cz": "trávník před domem",
       "sk": "trávník před domem",
-      "th": "ลาน",
       "czph": "lán",
       "skph": "lán"
     },
     {
+      "id": "w_27_15",
+      "th": "รั้ว",
       "cz": "plot",
       "sk": "plot",
-      "th": "รั้ว",
       "czph": "rúa",
       "skph": "rúa"
     },
     {
+      "id": "w_27_16",
+      "th": "รั้วบ้าน",
       "cz": "plot kolem domu",
       "sk": "plot okolo domu",
-      "th": "รั้วบ้าน",
       "czph": "rúa bán",
       "skph": "rúa bán"
     },
     {
+      "id": "w_27_17",
+      "th": "ประตูรั้ว",
       "cz": "vrata, brána",
       "sk": "vráta, brána",
-      "th": "ประตูรั้ว",
       "czph": "pratú rúa",
       "skph": "pratú rúa"
     },
     {
+      "id": "w_27_18",
+      "th": "ออด",
       "cz": "zvonek (domovní)",
       "sk": "zvonček (domový)",
-      "th": "ออด",
       "czph": "ót",
       "skph": "ót"
     },
     {
+      "id": "w_27_19",
+      "th": "ปายชื่อ",
       "cz": "domovní deska",
       "sk": "domová doska",
-      "th": "ปายชื่อ",
       "czph": "páj čú",
       "skph": "páj čú"
     }
   ],
   "sentences": [
     {
+      "id": "s_27_0",
       "th": "บ้านของฉันมีหลังคาสีแดงค่ะ",
       "cz": "Můj dům má červenou střechu.",
       "sk": "Môj dom má červenú strechu.",
-      "czph": "bán khóng čan mí lang khá sí déng kha"
+      "czph": "bán khóng čan mí lang khá sí déng kha",
+      "skph": "bán khóng čan mí lang khá sí déng kha"
     },
     {
+      "id": "s_27_1",
       "th": "เราต้องทาสีบ้านใหม่ครับ",
       "cz": "Musíme dům znovu vymalovat.",
       "sk": "Musíme dom znovu vymaľovať.",
-      "czph": "rao tóng thá sí bán maj khrap"
+      "czph": "rao tóng thá sí bán maj khrap",
+      "skph": "rao tóng thá sí bán maj khrap"
     },
     {
+      "id": "s_27_2",
       "th": "หน้าต่างห้องนี้ใหญ่มาก",
       "cz": "Okno v tomto pokoji je velmi velké.",
       "sk": "Okno v tejto izbe je veľmi veľké.",
-      "czph": "nátáng hóng ný jaj mák"
+      "czph": "nátáng hóng ný jaj mák",
+      "skph": "nátáng hóng ný jaj mák"
     },
     {
+      "id": "s_27_3",
       "th": "ประตูบ้านล็อคอยู่ค่ะ",
       "cz": "Dveře do domu jsou zamčené.",
       "sk": "Dvere do domu sú zamknuté.",
-      "czph": "pona tú bán lok jú kha"
+      "czph": "pona tú bán lok jú kha",
+      "skph": "pona tú bán lok jú kha"
     },
     {
+      "id": "s_27_4",
       "th": "สวนหน้าบ้านสวยจังครับ",
       "cz": "Zahrada před domem je krásná.",
       "sk": "Záhrada pred domom je krásna.",
-      "czph": "suan ná bán suaj džang khrap"
+      "czph": "suan ná bán suaj džang khrap",
+      "skph": "suan ná bán suaj džang khrap"
     }
   ]
 }

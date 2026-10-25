@@ -10,7 +10,17 @@
       "cz": "pokoj, místnost",
       "sk": "izba, miestnosť",
       "czph": "hóng",
-      "skph": "hóng"
+      "skph": "hóng",
+      "syllables": [
+        {
+          "raw_syllable": "ห้อง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hóng"
+        }
+      ]
     },
     {
       "id": "w_28_1",
@@ -18,7 +28,33 @@
       "cz": "salón",
       "sk": "salón",
       "czph": "hóng rap khék",
-      "skph": "hóng rap khék"
+      "skph": "hóng rap khék",
+      "syllables": [
+        {
+          "raw_syllable": "ห้อง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hóng"
+        },
+        {
+          "raw_syllable": "รับ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "rap"
+        },
+        {
+          "raw_syllable": "แขก",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "khék"
+        }
+      ]
     },
     {
       "id": "w_28_2",
@@ -26,7 +62,25 @@
       "cz": "záchod",
       "sk": "záchod",
       "czph": "hóng súam",
-      "skph": "hóng súam"
+      "skph": "hóng súam",
+      "syllables": [
+        {
+          "raw_syllable": "ห้อง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hóng"
+        },
+        {
+          "raw_syllable": "ส้วม",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ว (ua)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "้",
+          "transcribed_syllable": "suam"
+        }
+      ]
     },
     {
       "id": "w_28_3",
@@ -34,7 +88,33 @@
       "cz": "záchod (veřejný)",
       "sk": "verejný záchod",
       "czph": "hóng sukhá",
-      "skph": "hóng sukhá"
+      "skph": "hóng sukhá",
+      "syllables": [
+        {
+          "raw_syllable": "ห้อง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hóng"
+        },
+        {
+          "raw_syllable": "สุ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "su"
+        },
+        {
+          "raw_syllable": "ขา",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khá"
+        }
+      ]
     },
     {
       "id": "w_28_4",
@@ -42,7 +122,25 @@
       "cz": "toaleta, záchod",
       "sk": "toaleta, záchod",
       "czph": "hóng nám",
-      "skph": "hóng nám"
+      "skph": "hóng nám",
+      "syllables": [
+        {
+          "raw_syllable": "ห้อง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hóng"
+        },
+        {
+          "raw_syllable": "นํ้",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ํ (am)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "nam"
+        }
+      ]
     },
     {
       "id": "w_28_5",
@@ -50,7 +148,33 @@
       "cz": "jídelna",
       "sk": "jedáleň",
       "czph": "hóng thán kháu",
-      "skph": "hóng thán kháu"
+      "skph": "hóng thán kháu",
+      "syllables": [
+        {
+          "raw_syllable": "ห้อง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hóng"
+        },
+        {
+          "raw_syllable": "ทาน",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "thán"
+        },
+        {
+          "raw_syllable": "ข้าว",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ว (u)",
+          "tone_mark": "้",
+          "transcribed_syllable": "kháu"
+        }
+      ]
     },
     {
       "id": "w_28_6",
@@ -58,7 +182,25 @@
       "cz": "kuchyně",
       "sk": "kuchyňa",
       "czph": "hóng khrúa",
-      "skph": "hóng khrúa"
+      "skph": "hóng khrúa",
+      "syllables": [
+        {
+          "raw_syllable": "ห้อง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hóng"
+        },
+        {
+          "raw_syllable": "ครัว",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "รัว (rúa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khrúa"
+        }
+      ]
     },
     {
       "id": "w_28_7",
@@ -66,7 +208,33 @@
       "cz": "komora",
       "sk": "komora",
       "czph": "hóng kep khong",
-      "skph": "hóng kep khong"
+      "skph": "hóng kep khong",
+      "syllables": [
+        {
+          "raw_syllable": "ห้อง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hóng"
+        },
+        {
+          "raw_syllable": "เก็บ",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "kep"
+        },
+        {
+          "raw_syllable": "ของ",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "khóng"
+        }
+      ]
     },
     {
       "id": "w_28_8",
@@ -74,7 +242,33 @@
       "cz": "obývací pokoj",
       "sk": "obývací pokoj",
       "czph": "hóng nang len",
-      "skph": "hóng nang len"
+      "skph": "hóng nang len",
+      "syllables": [
+        {
+          "raw_syllable": "ห้อง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hóng"
+        },
+        {
+          "raw_syllable": "นั่ง",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "nang"
+        },
+        {
+          "raw_syllable": "ล่น",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "น (n)",
+          "tone_mark": "่",
+          "transcribed_syllable": "lon"
+        }
+      ]
     },
     {
       "id": "w_28_9",
@@ -82,7 +276,33 @@
       "cz": "studovna",
       "sk": "študovňa",
       "czph": "hóng nangsú",
-      "skph": "hóng nangsú"
+      "skph": "hóng nangsú",
+      "syllables": [
+        {
+          "raw_syllable": "ห้อง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hóng"
+        },
+        {
+          "raw_syllable": "หนัง",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "nang"
+        },
+        {
+          "raw_syllable": "สือ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ือ (ü)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sü"
+        }
+      ]
     },
     {
       "id": "w_28_10",
@@ -90,7 +310,33 @@
       "cz": "knihovna (místnost)",
       "sk": "knižnica (miestnosť)",
       "czph": "hóng samut",
-      "skph": "hóng samut"
+      "skph": "hóng samut",
+      "syllables": [
+        {
+          "raw_syllable": "ห้อง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hóng"
+        },
+        {
+          "raw_syllable": "ส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "มุด",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "mut"
+        }
+      ]
     },
     {
       "id": "w_28_11",
@@ -98,7 +344,25 @@
       "cz": "dětský pokoj",
       "sk": "detská izba",
       "czph": "hóng dek",
-      "skph": "hóng dek"
+      "skph": "hóng dek",
+      "syllables": [
+        {
+          "raw_syllable": "ห้อง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hóng"
+        },
+        {
+          "raw_syllable": "ด็ก",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "็ ()",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "dk"
+        }
+      ]
     },
     {
       "id": "w_28_12",
@@ -106,7 +370,25 @@
       "cz": "ložnice",
       "sk": "spálňa",
       "czph": "hóng nón",
-      "skph": "hóng nón"
+      "skph": "hóng nón",
+      "syllables": [
+        {
+          "raw_syllable": "ห้อง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hóng"
+        },
+        {
+          "raw_syllable": "นอน",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "nón"
+        }
+      ]
     },
     {
       "id": "w_28_13",
@@ -114,7 +396,41 @@
       "cz": "koupelna",
       "sk": "kúpeľňa",
       "czph": "hóng ápnám",
-      "skph": "hóng ápnám"
+      "skph": "hóng ápnám",
+      "syllables": [
+        {
+          "raw_syllable": "ห้อง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hóng"
+        },
+        {
+          "raw_syllable": "อา",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "á"
+        },
+        {
+          "raw_syllable": "บน",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bon"
+        },
+        {
+          "raw_syllable": "ํ้า",
+          "initial_consonant": "",
+          "vowel_pattern": "ํา",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "amá"
+        }
+      ]
     },
     {
       "id": "w_28_14",
@@ -122,7 +438,25 @@
       "cz": "chodba",
       "sk": "chodba",
       "czph": "tháng dén",
-      "skph": "tháng dén"
+      "skph": "tháng dén",
+      "syllables": [
+        {
+          "raw_syllable": "ทาง",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "tháng"
+        },
+        {
+          "raw_syllable": "เดิน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "เิ (ö)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dön"
+        }
+      ]
     }
   ],
   "sentences": [

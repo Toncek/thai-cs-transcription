@@ -4,9 +4,9 @@ import json
 import datetime
 
 # Add parent directory to path so we can import src.transcriber
-sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
-from src.transcriber import transcribe, load_rules
+from src.transcriber import transcribe, explain_word_structure, load_rules
 from anki.chapters_definitions import CHAPTERS
 
 def main():
@@ -39,13 +39,15 @@ def main():
                 # Fallback: remove the '?' so the raw output does not contain it
                 czph = czph.replace("?", "")
 
+            syllables_breakdown = explain_word_structure(word["th"], rules)
             flutter_word = {
                 "id": f"w_{chapter_id_int}_{w_idx}",
                 "th": word["th"],
                 "cz": word["cz"],
                 "sk": word["sk"],
                 "czph": czph,
-                "skph": czph # Set skph equal to czph
+                "skph": czph, # Set skph equal to czph
+                "syllables": syllables_breakdown
             }
             flutter_chapter["words"].append(flutter_word)
 

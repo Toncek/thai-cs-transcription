@@ -502,3 +502,273 @@ def transcribe(thai_word, rules):
         res.append(out_word)
         
     return " ".join(res)
+
+def explain_word_structure(thai_word, rules):
+    thai_word = thai_word.strip()
+
+    # Clean unknown characters mapped to similar standard ones or silently ignored before tokenization
+    cleaned_word = thai_word.replace('', '้')
+    cleaned_word = cleaned_word.replace('', '๋')
+    cleaned_word = cleaned_word.replace('ฺ', '')
+
+    thai_word_spaced = cleaned_word.replace('ๆ', ' ๆ ')
+    spaced_words = thai_word_spaced.split()
+
+    tokens = []
+    for sw in spaced_words:
+        if sw == 'ๆ':
+            tokens.append(sw)
+        else:
+            if subword_tokenize:
+                tokens.extend(subword_tokenize(sw, engine="dict"))
+            else:
+                tokens.append(sw)
+
+    initials = rules.get("initials", {})
+    finals = rules.get("finals", {})
+    vowels = rules.get("vowels", {})
+    compound_vowels = rules.get("compound_vowels", {})
+
+    all_vowels = {**compound_vowels}
+    for k, v in vowels.items():
+        if len(k) > 1:
+            all_vowels[k] = v
+    sorted_all_vowels = sorted(all_vowels.items(), key=lambda x: len(x[0]), reverse=True)
+
+    breakdown = []
+
+    for word_token in tokens:
+        if word_token.strip() == '':
+            continue
+        if word_token == 'ๆ':
+            breakdown.append({
+                "raw_syllable": "ๆ",
+                "initial_consonant": "",
+                "vowel_pattern": "",
+                "final_consonant": "",
+                "tone_mark": "",
+                "transcribed_syllable": "jamok"
+            })
+            continue
+
+        syllables = parse_syllables(word_token)
+
+        for syl_idx, syllable in enumerate(syllables):
+            if not syllable.strip():
+                continue
+
+            clean_syl = syllable.replace('์', '')
+            for tm in TONE_MARKS:
+                clean_syl = clean_syl.replace(tm, '')
+
+            tone_mark = ""
+            for char in syllable:
+                if char in TONE_MARKS or char == '์':
+                    tone_mark += char
+
+            cons = [c for c in clean_syl if c in CONSONANTS]
+
+            syl_breakdown = {
+                "raw_syllable": syllable,
+                "initial_consonant": "",
+                "vowel_pattern": "",
+                "final_consonant": "",
+                "tone_mark": tone_mark,
+                "transcribed_syllable": ""
+            }
+
+            if not cons:
+                # E.g. punctuation, non-thai
+                v_str = clean_syl
+                for v_match, v_rep in sorted_all_vowels:
+                    if v_match in v_str:
+                        v_str = v_str.replace(v_match, v_rep)
+
+                out_word = ""
+                for c in v_str:
+                    if c in vowels:
+                        out_word += vowels[c]
+                    elif c in ALLOWED_CHARS:
+                        out_word += c
+                    else:
+                        out_word += "?"
+
+                out_word = out_word.replace('อ', 'ó').replace('ว', 'u').replace('ย', 'j').replace('ร', 'ó').replace('óó', 'ó').replace('aa', 'a')
+                if len(out_word) > 1 and out_word.startswith('ó') and out_word[1] in 'aáeéiíoóuúýy':
+                    out_word = out_word[1:]
+
+                syl_breakdown["vowel_pattern"] = clean_syl
+                syl_breakdown["transcribed_syllable"] = out_word
+                breakdown.append(syl_breakdown)
+                continue
+
+            initial_char = cons[0]
+            if initial_char == 'ห' and len(cons) > 1 and cons[1] in 'งญนมยรลว':
+                is_final = False
+                idx_h_orig = syllable.find('ห')
+                idx_c1_orig = syllable.find(cons[1])
+                between_orig = syllable[idx_h_orig+1:idx_c1_orig]
+                if any(c in FOLLOWING_VOWELS or c in TONE_MARKS for c in between_orig):
+                    is_final = True
+
+                has_any_vowel = any(c in LEADING_VOWELS or c in FOLLOWING_VOWELS for c in clean_syl)
+                if not has_any_vowel and len(cons) == 2:
+                    is_final = True
+
+                idx_c1 = clean_syl.find(cons[1])
+                if idx_c1 == len(clean_syl) - 1:
+                    if 'เ' in clean_syl and not any(c in FOLLOWING_VOWELS for c in clean_syl) and '็' not in syllable:
+                        is_final = True
+
+                if not is_final:
+                    initial_char = cons[1]
+                    clean_syl = clean_syl.replace('ห', '', 1)
+
+            prefix = ""
+            if 'อ' in clean_syl and clean_syl.find('อ') == 0 and len(cons) > 1 and cons[1] == 'ย':
+                initial_char = 'ย'
+                clean_syl = clean_syl.replace('อ', '', 1)
+            elif 'อ' in clean_syl and clean_syl.find('อ') == 0 and initial_char == 'อ' and len(cons) > 1:
+                idx_h = clean_syl.find('อ')
+                idx_c1 = clean_syl.find(cons[1])
+                is_o_final = False
+                if idx_c1 == len(clean_syl) - 1:
+                    between = clean_syl[idx_h+1:idx_c1]
+                    if any(c in FOLLOWING_VOWELS or c in LEADING_VOWELS or c in vowels for c in between) or 'า' in clean_syl:
+                        is_o_final = True
+
+                if not is_o_final:
+                    initial_char = cons[1]
+                    prefix = "a"
+                    clean_syl = clean_syl.replace('อ', '', 1)
+
+            final_char = None
+            if len(cons) > 1 and cons[-1] != 'อ':
+                is_compound_vowel_part = False
+                if cons[-1] == 'ย' and 'เ' in clean_syl and 'ี' in clean_syl:
+                    is_compound_vowel_part = True
+                elif cons[-1] == 'ว' and 'ั' in clean_syl:
+                    is_compound_vowel_part = True
+
+                if not is_compound_vowel_part:
+                    last_c_idx = clean_syl.rfind(cons[-1])
+                    if last_c_idx == len(clean_syl) - 1 or len(cons) == 2:
+                        if cons[-1] != initial_char or clean_syl.count(cons[-1]) > 1:
+                            final_char = cons[-1]
+
+            v_str = clean_syl.replace(initial_char, '', 1)
+            if final_char:
+                v_str = v_str[::-1].replace(final_char, '', 1)[::-1]
+
+            orig_v_str = v_str
+
+            v_snd = ""
+            vowel_pattern = orig_v_str
+            if not v_str and final_char:
+                if syl_idx + 1 < len(syllables):
+                    if initial_char == 'ม' and final_char == 'ก':
+                        v_snd = "a"
+                v_snd = "o"
+                vowel_pattern = "(implicit 'o')"
+
+                if syl_idx + 1 < len(syllables) and not any(c in v_str for c in vowels) and not any(c in syllable for c in LEADING_VOWELS | FOLLOWING_VOWELS | TONE_MARKS):
+                    if final_char in initials:
+                        if len(syllable) == 2 and syllable[0] == 'ม' and syllable[1] == 'ก':
+                            v_snd = "a" + initials[final_char] + "a"
+                            final_char = None
+                            vowel_pattern = "(implicit 'a')"
+            elif not v_str and not final_char:
+                if initial_char == 'บ':
+                    v_snd = "o"
+                    vowel_pattern = "(implicit 'o')"
+                elif initial_char == 'ป':
+                    v_snd = "a"
+                    vowel_pattern = "(implicit 'a')"
+                else:
+                    v_snd = "a"
+                    vowel_pattern = "(implicit 'a')"
+            else:
+                if 'เ' in v_str and 'า' in v_str:
+                    idx_e = v_str.find('เ')
+                    idx_a = v_str.find('า')
+                    if idx_e < idx_a:
+                        v_str = v_str.replace('เ', '', 1).replace('า', 'เา', 1)
+
+                if 'ํ' in v_str and 'า' in v_str:
+                    v_str = v_str.replace('ํ', '').replace('า', 'ำ')
+
+                vowel_pattern = v_str
+                v_str = v_str.replace('็', '')
+                v_str = v_str.replace('็', '')
+
+                for v_match, v_rep in sorted_all_vowels:
+                    if v_match in v_str:
+                        v_str = v_str.replace(v_match, v_rep)
+
+                for c in v_str:
+                    if c in vowels:
+                        v_snd += vowels[c]
+                    elif c in ALLOWED_CHARS:
+                        v_snd += c
+                    elif c in initials:
+                        v_snd += initials[c]
+                    else:
+                        v_snd += "?"
+
+            ini_str = ""
+            if initial_char in initials:
+                ini_str = initials[initial_char]
+            else:
+                ini_str = "?"
+
+            v_snd = v_snd.replace('อ', 'ó').replace('ว', 'u').replace('ย', 'j').replace('ร', 'ó').replace('óó', 'ó').replace('aa', 'a')
+
+            if v_snd.startswith('ó'):
+                if len(v_snd) > 1 and v_snd[1] in 'aáeéiíoóuúýy':
+                    v_snd = v_snd[1:]
+
+            if initial_char == 'อ' and v_snd.startswith('ó'):
+                if len(v_snd) > 1:
+                    v_snd = v_snd[1:]
+
+            if '็' in syllable:
+                short_map = {'á': 'a', 'é': 'e', 'í': 'i', 'ó': 'o', 'ú': 'u', 'ý': 'y'}
+                for long_v, short_v in short_map.items():
+                    v_snd = v_snd.replace(long_v, short_v)
+
+            if ini_str in ["d", "t", "n", "l"]:
+                if v_snd.startswith("i"):
+                    v_snd = "y" + v_snd[1:]
+                elif v_snd.startswith("í"):
+                    v_snd = "ý" + v_snd[1:]
+
+            out_word = prefix + ini_str + v_snd
+
+            final_snd = ""
+            if final_char:
+                if final_char == initial_char and v_snd == "o" and not any(c in orig_v_str for c in vowels):
+                    if final_char in initials:
+                        final_snd = initials[final_char]
+                    else:
+                        final_snd = "?"
+                elif final_char in finals:
+                    final_snd = finals[final_char]
+                    if v_snd.endswith("j") and final_snd == "j":
+                        final_snd = ""
+                elif final_char in initials:
+                    final_snd = initials[final_char]
+                    if v_snd.endswith("j") and final_snd == "j":
+                        final_snd = ""
+                else:
+                    final_snd = "?"
+
+                out_word += final_snd
+
+            syl_breakdown["initial_consonant"] = f"{initial_char} ({ini_str})"
+            syl_breakdown["vowel_pattern"] = f"{vowel_pattern} ({v_snd})"
+            if final_char:
+                syl_breakdown["final_consonant"] = f"{final_char} ({final_snd})"
+            syl_breakdown["transcribed_syllable"] = out_word
+            breakdown.append(syl_breakdown)
+
+    return breakdown

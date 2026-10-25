@@ -10,7 +10,33 @@
       "cz": "náboženství",
       "sk": "náboženstvo",
       "czph": "sátsaná",
-      "skph": "sátsaná"
+      "skph": "sátsaná",
+      "syllables": [
+        {
+          "raw_syllable": "ศา",
+          "initial_consonant": "ศ (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sá"
+        },
+        {
+          "raw_syllable": "ส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "นา",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ná"
+        }
+      ]
     },
     {
       "id": "w_80_1",
@@ -18,7 +44,33 @@
       "cz": "modlit se",
       "sk": "modliť sa",
       "czph": "súat mon",
-      "skph": "súat mon"
+      "skph": "súat mon",
+      "syllables": [
+        {
+          "raw_syllable": "สวด",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ว (ua)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "suat"
+        },
+        {
+          "raw_syllable": "มน",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "mon"
+        },
+        {
+          "raw_syllable": "ต์",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "์",
+          "transcribed_syllable": "ta"
+        }
+      ]
     },
     {
       "id": "w_80_2",
@@ -26,7 +78,17 @@
       "cz": "věřit (obecně)",
       "sk": "věřit (obecně)",
       "czph": "čúa",
-      "skph": "čúa"
+      "skph": "čúa",
+      "syllables": [
+        {
+          "raw_syllable": "เชื่อ",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "čúa"
+        }
+      ]
     },
     {
       "id": "w_80_3",
@@ -34,7 +96,25 @@
       "cz": "milodar (církvi)",
       "sk": "milodar (cirkev)",
       "czph": "tham bun",
-      "skph": "tham bun"
+      "skph": "tham bun",
+      "syllables": [
+        {
+          "raw_syllable": "ทํา",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ำ (am)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tham"
+        },
+        {
+          "raw_syllable": "บุญ",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ญ (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bun"
+        }
+      ]
     },
     {
       "id": "w_80_4",
@@ -42,7 +122,33 @@
       "cz": "dar (almužna buddh. mnichovi)",
       "sk": "dar (almužna buddh. mnichovi)",
       "czph": "tak bát",
-      "skph": "tak bát"
+      "skph": "tak bát",
+      "syllables": [
+        {
+          "raw_syllable": "ตัก",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "tak"
+        },
+        {
+          "raw_syllable": "บาต",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "bát"
+        },
+        {
+          "raw_syllable": "ร",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ra"
+        }
+      ]
     },
     {
       "id": "w_80_5",
@@ -50,7 +156,25 @@
       "cz": "dar (peněžní, církvi, mnichům)",
       "sk": "dar (peněžní, církvi, mnichům)",
       "czph": "pat džaj",
-      "skph": "pat džaj"
+      "skph": "pat džaj",
+      "syllables": [
+        {
+          "raw_syllable": "ปัจ",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "จ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "pat"
+        },
+        {
+          "raw_syllable": "จัย",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "džaj"
+        }
+      ]
     },
     {
       "id": "w_80_6",
@@ -58,7 +182,25 @@
       "cz": "obětovat (dát dary na oltář)",
       "sk": "obětovat (dát dary na oltář)",
       "czph": "búang súang",
-      "skph": "búang súang"
+      "skph": "búang súang",
+      "syllables": [
+        {
+          "raw_syllable": "บวง",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "ว (ua)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "buang"
+        },
+        {
+          "raw_syllable": "สรวง",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "รว (rua)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "sruang"
+        }
+      ]
     },
     {
       "id": "w_80_7",
@@ -66,7 +208,25 @@
       "cz": "obětovat (dát dary mnichům)",
       "sk": "obětovat (dát dary mnichům)",
       "czph": "tha váj",
-      "skph": "tha váj"
+      "skph": "tha váj",
+      "syllables": [
+        {
+          "raw_syllable": "ถ",
+          "initial_consonant": "ถ (th)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tha"
+        },
+        {
+          "raw_syllable": "วาย",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "váj"
+        }
+      ]
     },
     {
       "id": "w_80_8",
@@ -74,7 +234,49 @@
       "cz": "Mahajana (nábož.)",
       "sk": "Mahajana (nábož.)",
       "czph": "nykáj maháján",
-      "skph": "nykáj maháján"
+      "skph": "nykáj maháján",
+      "syllables": [
+        {
+          "raw_syllable": "นิ",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ny"
+        },
+        {
+          "raw_syllable": "กาย",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "káj"
+        },
+        {
+          "raw_syllable": "ม",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ma"
+        },
+        {
+          "raw_syllable": "หา",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "há"
+        },
+        {
+          "raw_syllable": "ยาน",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "ján"
+        }
+      ]
     },
     {
       "id": "w_80_9",
@@ -82,7 +284,41 @@
       "cz": "Hinajana (nábož.)",
       "sk": "Hinajana (nábož.)",
       "czph": "nykáj hynaján",
-      "skph": "nykáj hynaján"
+      "skph": "nykáj hynaján",
+      "syllables": [
+        {
+          "raw_syllable": "นิ",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ny"
+        },
+        {
+          "raw_syllable": "กาย",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "káj"
+        },
+        {
+          "raw_syllable": "หิน",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "hin"
+        },
+        {
+          "raw_syllable": "ยาน",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "ján"
+        }
+      ]
     },
     {
       "id": "w_80_10",
@@ -90,7 +326,57 @@
       "cz": "protestantství",
       "sk": "protestantizmus",
       "czph": "nykáj prótéstén",
-      "skph": "nykáj prótéstén"
+      "skph": "nykáj prótéstén",
+      "syllables": [
+        {
+          "raw_syllable": "นิ",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ny"
+        },
+        {
+          "raw_syllable": "กาย",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "káj"
+        },
+        {
+          "raw_syllable": "โปร",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "pón"
+        },
+        {
+          "raw_syllable": "แตส",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ส (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "tét"
+        },
+        {
+          "raw_syllable": "แตน",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "tén"
+        },
+        {
+          "raw_syllable": "ท์",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "์",
+          "transcribed_syllable": "tha"
+        }
+      ]
     },
     {
       "id": "w_80_11",
@@ -98,7 +384,57 @@
       "cz": "katolicismus",
       "sk": "katolicizmus",
       "czph": "nykáj khéthólik",
-      "skph": "nykáj khéthólik"
+      "skph": "nykáj khéthólik",
+      "syllables": [
+        {
+          "raw_syllable": "นิ",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ny"
+        },
+        {
+          "raw_syllable": "กาย",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "káj"
+        },
+        {
+          "raw_syllable": "แค",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khé"
+        },
+        {
+          "raw_syllable": "ธอ",
+          "initial_consonant": "ธ (th)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "thó"
+        },
+        {
+          "raw_syllable": "ลิ",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ly"
+        },
+        {
+          "raw_syllable": "ก",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ka"
+        }
+      ]
     },
     {
       "id": "w_80_12",
@@ -106,7 +442,49 @@
       "cz": "buddhismus",
       "sk": "buddhizmus",
       "czph": "sátsaná phut",
-      "skph": "sátsaná phut"
+      "skph": "sátsaná phut",
+      "syllables": [
+        {
+          "raw_syllable": "ศา",
+          "initial_consonant": "ศ (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sá"
+        },
+        {
+          "raw_syllable": "ส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "นา",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ná"
+        },
+        {
+          "raw_syllable": "พุท",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ท (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "phut"
+        },
+        {
+          "raw_syllable": "ธ",
+          "initial_consonant": "ธ (th)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tha"
+        }
+      ]
     },
     {
       "id": "w_80_13",
@@ -114,7 +492,17 @@
       "cz": "chrám",
       "sk": "chrám",
       "czph": "vat",
-      "skph": "vat"
+      "skph": "vat",
+      "syllables": [
+        {
+          "raw_syllable": "วัด",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "vat"
+        }
+      ]
     },
     {
       "id": "w_80_14",
@@ -122,7 +510,25 @@
       "cz": "mnich",
       "sk": "mnich",
       "czph": "phra",
-      "skph": "phra"
+      "skph": "phra",
+      "syllables": [
+        {
+          "raw_syllable": "พร",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "phon"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        }
+      ]
     },
     {
       "id": "w_80_15",
@@ -130,7 +536,17 @@
       "cz": "mniška",
       "sk": "mníška",
       "czph": "čí",
-      "skph": "čí"
+      "skph": "čí",
+      "syllables": [
+        {
+          "raw_syllable": "ชี",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "čí"
+        }
+      ]
     },
     {
       "id": "w_80_16",
@@ -138,7 +554,33 @@
       "cz": "oltář, svatyně",
       "sk": "oltár, svätyňa",
       "czph": "hyng phra",
-      "skph": "hyng phra"
+      "skph": "hyng phra",
+      "syllables": [
+        {
+          "raw_syllable": "หิ้ง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hing"
+        },
+        {
+          "raw_syllable": "พร",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "phon"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        }
+      ]
     },
     {
       "id": "w_80_17",
@@ -146,7 +588,17 @@
       "cz": "svíčka",
       "sk": "sviečka",
       "czph": "thýjan",
-      "skph": "thýjan"
+      "skph": "thýjan",
+      "syllables": [
+        {
+          "raw_syllable": "เทียน",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "เีย (ia)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "thian"
+        }
+      ]
     },
     {
       "id": "w_80_18",
@@ -154,7 +606,17 @@
       "cz": "tyčinka (vonná)",
       "sk": "tyčinka (voňavá)",
       "czph": "thúp",
-      "skph": "thúp"
+      "skph": "thúp",
+      "syllables": [
+        {
+          "raw_syllable": "ธูป",
+          "initial_consonant": "ธ (th)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "ป (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "thúp"
+        }
+      ]
     },
     {
       "id": "w_80_19",
@@ -162,7 +624,49 @@
       "cz": "obraz Buddhy",
       "sk": "obraz Buddhu",
       "czph": "phra phut tha rúp",
-      "skph": "phra phut tha rúp"
+      "skph": "phra phut tha rúp",
+      "syllables": [
+        {
+          "raw_syllable": "พร",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "phon"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "พุท",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ท (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "phut"
+        },
+        {
+          "raw_syllable": "ธ",
+          "initial_consonant": "ธ (th)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tha"
+        },
+        {
+          "raw_syllable": "รูป",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "ป (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "rúp"
+        }
+      ]
     }
   ],
   "sentences": [

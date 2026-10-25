@@ -10,7 +10,33 @@
       "cz": "abeceda",
       "sk": "abeceda",
       "czph": "ak kcha rá",
-      "skph": "ak kcha rá"
+      "skph": "ak kcha rá",
+      "syllables": [
+        {
+          "raw_syllable": "อัก",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "ak"
+        },
+        {
+          "raw_syllable": "ขร",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "khon"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        }
+      ]
     },
     {
       "id": "w_22_1",
@@ -18,7 +44,25 @@
       "cz": "souhlásky",
       "sk": "súhlásky",
       "czph": "ak son",
-      "skph": "ak son"
+      "skph": "ak son",
+      "syllables": [
+        {
+          "raw_syllable": "อัก",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "ak"
+        },
+        {
+          "raw_syllable": "ษร",
+          "initial_consonant": "ษ (s)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "son"
+        }
+      ]
     },
     {
       "id": "w_22_2",
@@ -26,7 +70,25 @@
       "cz": "kó kaj",
       "sk": "kó kaj",
       "czph": "kuře",
-      "skph": "kuře"
+      "skph": "kuře",
+      "syllables": [
+        {
+          "raw_syllable": "ก",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ka"
+        },
+        {
+          "raw_syllable": "ไก่",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "kaj"
+        }
+      ]
     },
     {
       "id": "w_22_3",
@@ -34,7 +96,25 @@
       "cz": "khó khaj",
       "sk": "khó khaj",
       "czph": "vejce",
-      "skph": "vejce"
+      "skph": "vejce",
+      "syllables": [
+        {
+          "raw_syllable": "ข",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "kha"
+        },
+        {
+          "raw_syllable": "ไข่",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "khaj"
+        }
+      ]
     },
     {
       "id": "w_22_4",
@@ -42,7 +122,25 @@
       "cz": "khó khúat",
       "sk": "khó khúat",
       "czph": "lahev (neužívá se)",
-      "skph": "lahev (neužívá se)"
+      "skph": "lahev (neužívá se)",
+      "syllables": [
+        {
+          "raw_syllable": "ฃ",
+          "initial_consonant": "ฃ (kh)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "kha"
+        },
+        {
+          "raw_syllable": "ฃวด",
+          "initial_consonant": "ฃ (kh)",
+          "vowel_pattern": "ว (ua)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "khuat"
+        }
+      ]
     },
     {
       "id": "w_22_5",
@@ -50,7 +148,25 @@
       "cz": "khó khváj",
       "sk": "khó khváj",
       "czph": "bůvol",
-      "skph": "bůvol"
+      "skph": "bůvol",
+      "syllables": [
+        {
+          "raw_syllable": "ค",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "kha"
+        },
+        {
+          "raw_syllable": "ควาย",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "วา (uaá)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "khuaáj"
+        }
+      ]
     },
     {
       "id": "w_22_6",
@@ -58,7 +174,25 @@
       "cz": "khó khon",
       "sk": "khó khon",
       "czph": "osoba (neužívá se)",
-      "skph": "osoba (neužívá se)"
+      "skph": "osoba (neužívá se)",
+      "syllables": [
+        {
+          "raw_syllable": "ฅ",
+          "initial_consonant": "ฅ (kh)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "kha"
+        },
+        {
+          "raw_syllable": "ฅน",
+          "initial_consonant": "ฅ (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "khon"
+        }
+      ]
     },
     {
       "id": "w_22_7",
@@ -66,7 +200,41 @@
       "cz": "khó rakhang",
       "sk": "khó rakhang",
       "czph": "zvon",
-      "skph": "zvon"
+      "skph": "zvon",
+      "syllables": [
+        {
+          "raw_syllable": "ฆ",
+          "initial_consonant": "ฆ (kh)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "kha"
+        },
+        {
+          "raw_syllable": "ร",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ra"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "ฆัง",
+          "initial_consonant": "ฆ (kh)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "khang"
+        }
+      ]
     },
     {
       "id": "w_22_8",
@@ -74,7 +242,25 @@
       "cz": "ngó ngú",
       "sk": "ngó ngú",
       "czph": "had",
-      "skph": "had"
+      "skph": "had",
+      "syllables": [
+        {
+          "raw_syllable": "ง",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ga"
+        },
+        {
+          "raw_syllable": "งู",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "gú"
+        }
+      ]
     },
     {
       "id": "w_22_9",
@@ -82,7 +268,25 @@
       "cz": "džó džán",
       "sk": "džó džán",
       "czph": "talíř",
-      "skph": "talíř"
+      "skph": "talíř",
+      "syllables": [
+        {
+          "raw_syllable": "จ",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dža"
+        },
+        {
+          "raw_syllable": "จาน",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "džán"
+        }
+      ]
     },
     {
       "id": "w_22_10",
@@ -90,7 +294,25 @@
       "cz": "čó čing",
       "sk": "čó čing",
       "czph": "činel, zvonky",
-      "skph": "činel, zvonky"
+      "skph": "činel, zvonky",
+      "syllables": [
+        {
+          "raw_syllable": "ฉ",
+          "initial_consonant": "ฉ (č)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ča"
+        },
+        {
+          "raw_syllable": "ฉิ่ง",
+          "initial_consonant": "ฉ (č)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "čing"
+        }
+      ]
     },
     {
       "id": "w_22_11",
@@ -98,7 +320,25 @@
       "cz": "čó čáng",
       "sk": "čó čáng",
       "czph": "slon",
-      "skph": "slon"
+      "skph": "slon",
+      "syllables": [
+        {
+          "raw_syllable": "ช",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ča"
+        },
+        {
+          "raw_syllable": "ช้าง",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "čáng"
+        }
+      ]
     },
     {
       "id": "w_22_12",
@@ -106,7 +346,25 @@
       "cz": "só só",
       "sk": "só só",
       "czph": "řetěz",
-      "skph": "řetěz"
+      "skph": "řetěz",
+      "syllables": [
+        {
+          "raw_syllable": "ซ",
+          "initial_consonant": "ซ (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "โซ่",
+          "initial_consonant": "ซ (s)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "só"
+        }
+      ]
     },
     {
       "id": "w_22_13",
@@ -114,7 +372,41 @@
       "cz": "čó kačé",
       "sk": "čó kačé",
       "czph": "strom, rostlina",
-      "skph": "strom, rostlina"
+      "skph": "strom, rostlina",
+      "syllables": [
+        {
+          "raw_syllable": "ฌ",
+          "initial_consonant": "ฌ (č)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ča"
+        },
+        {
+          "raw_syllable": "ก",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ka"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "เฌอ",
+          "initial_consonant": "ฌ (č)",
+          "vowel_pattern": "เอ (éó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "čéó"
+        }
+      ]
     },
     {
       "id": "w_22_14",
@@ -122,7 +414,25 @@
       "cz": "jó jing",
       "sk": "jó jing",
       "czph": "žena",
-      "skph": "žena"
+      "skph": "žena",
+      "syllables": [
+        {
+          "raw_syllable": "ญ",
+          "initial_consonant": "ญ (j)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ja"
+        },
+        {
+          "raw_syllable": "หญิง",
+          "initial_consonant": "ญ (j)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "jing"
+        }
+      ]
     },
     {
       "id": "w_22_15",
@@ -130,7 +440,33 @@
       "cz": "dó čadá",
       "sk": "dó čadá",
       "czph": "koruna tanečnic",
-      "skph": "koruna tanečnic"
+      "skph": "koruna tanečnic",
+      "syllables": [
+        {
+          "raw_syllable": "ฎ",
+          "initial_consonant": "ฎ (d)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "da"
+        },
+        {
+          "raw_syllable": "ช",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ča"
+        },
+        {
+          "raw_syllable": "ฎา",
+          "initial_consonant": "ฎ (d)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dá"
+        }
+      ]
     },
     {
       "id": "w_22_16",
@@ -138,7 +474,73 @@
       "cz": "tó patak",
       "sk": "tó patak",
       "czph": "kopí, bodec",
-      "skph": "kopí, bodec"
+      "skph": "kopí, bodec",
+      "syllables": [
+        {
+          "raw_syllable": "ฏ",
+          "initial_consonant": "ฏ (t)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ta"
+        },
+        {
+          "raw_syllable": "ป",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "pa"
+        },
+        {
+          "raw_syllable": "ฏัก",
+          "initial_consonant": "ฏ (t)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "tak"
+        },
+        {
+          "raw_syllable": "(",
+          "initial_consonant": "",
+          "vowel_pattern": "(",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "("
+        },
+        {
+          "raw_syllable": "ปร",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "pon"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "ตัก",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "tak"
+        },
+        {
+          "raw_syllable": ")",
+          "initial_consonant": "",
+          "vowel_pattern": ")",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": ")"
+        }
+      ]
     },
     {
       "id": "w_22_17",
@@ -146,7 +548,25 @@
       "cz": "tó thán",
       "sk": "tó thán",
       "czph": "podstavec, základ",
-      "skph": "podstavec, základ"
+      "skph": "podstavec, základ",
+      "syllables": [
+        {
+          "raw_syllable": "ฐ",
+          "initial_consonant": "ฐ (th)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tha"
+        },
+        {
+          "raw_syllable": "ฐาน",
+          "initial_consonant": "ฐ (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "thán"
+        }
+      ]
     },
     {
       "id": "w_22_18",
@@ -154,7 +574,33 @@
       "cz": "thó monthó",
       "sk": "thó monthó",
       "czph": "monthó (bájná postava)",
-      "skph": "monthó (bájná postava)"
+      "skph": "monthó (bájná postava)",
+      "syllables": [
+        {
+          "raw_syllable": "ฑ",
+          "initial_consonant": "ฑ (th)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tha"
+        },
+        {
+          "raw_syllable": "มณ",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ณ (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "mon"
+        },
+        {
+          "raw_syllable": "โฑ",
+          "initial_consonant": "ฑ (th)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "thó"
+        }
+      ]
     },
     {
       "id": "w_22_19",
@@ -162,7 +608,33 @@
       "cz": "thó phú thau",
       "sk": "thó phú thau",
       "czph": "starý muž, vážená osoba",
-      "skph": "starý muž, vážená osoba"
+      "skph": "starý muž, vážená osoba",
+      "syllables": [
+        {
+          "raw_syllable": "ฒ",
+          "initial_consonant": "ฒ (th)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tha"
+        },
+        {
+          "raw_syllable": "ผู้",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "phú"
+        },
+        {
+          "raw_syllable": "เฒ่า",
+          "initial_consonant": "ฒ (th)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "thao"
+        }
+      ]
     }
   ],
   "sentences": [

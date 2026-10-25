@@ -10,7 +10,17 @@
       "cz": "kreslit, malovat",
       "sk": "kresliť, maľovať",
       "czph": "vát",
-      "skph": "vát"
+      "skph": "vát",
+      "syllables": [
+        {
+          "raw_syllable": "วาด",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "vát"
+        }
+      ]
     },
     {
       "id": "w_14_1",
@@ -18,7 +28,17 @@
       "cz": "mýt",
       "sk": "umývať",
       "czph": "láng",
-      "skph": "láng"
+      "skph": "láng",
+      "syllables": [
+        {
+          "raw_syllable": "ล้าง",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "láng"
+        }
+      ]
     },
     {
       "id": "w_14_2",
@@ -26,7 +46,33 @@
       "cz": "sprchovat se",
       "sk": "sprchovat se",
       "czph": "áp nám",
-      "skph": "áp nám"
+      "skph": "áp nám",
+      "syllables": [
+        {
+          "raw_syllable": "อา",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "á"
+        },
+        {
+          "raw_syllable": "บน",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bon"
+        },
+        {
+          "raw_syllable": "ํ้า",
+          "initial_consonant": "",
+          "vowel_pattern": "ํา",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "amá"
+        }
+      ]
     },
     {
       "id": "w_14_3",
@@ -34,7 +80,17 @@
       "cz": "česat se",
       "sk": "česať sa",
       "czph": "ví",
-      "skph": "ví"
+      "skph": "ví",
+      "syllables": [
+        {
+          "raw_syllable": "หวี",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ví"
+        }
+      ]
     },
     {
       "id": "w_14_4",
@@ -42,7 +98,25 @@
       "cz": "čistit si zuby",
       "sk": "čistiť si zuby",
       "czph": "sí fan",
-      "skph": "sí fan"
+      "skph": "sí fan",
+      "syllables": [
+        {
+          "raw_syllable": "สี",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sí"
+        },
+        {
+          "raw_syllable": "ฟัน",
+          "initial_consonant": "ฟ (f)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "fan"
+        }
+      ]
     },
     {
       "id": "w_14_5",
@@ -50,7 +124,17 @@
       "cz": "holit se",
       "sk": "holiť sa",
       "czph": "kón",
-      "skph": "kón"
+      "skph": "kón",
+      "syllables": [
+        {
+          "raw_syllable": "โกน",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "kón"
+        }
+      ]
     },
     {
       "id": "w_14_6",
@@ -58,7 +142,17 @@
       "cz": "stříhat, řezat, dělit",
       "sk": "striháť, rezat, deliť",
       "czph": "tat",
-      "skph": "tat"
+      "skph": "tat",
+      "syllables": [
+        {
+          "raw_syllable": "ตัด",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "tat"
+        }
+      ]
     },
     {
       "id": "w_14_7",
@@ -66,7 +160,17 @@
       "cz": "šít",
       "sk": "šívať",
       "czph": "jep",
-      "skph": "jep"
+      "skph": "jep",
+      "syllables": [
+        {
+          "raw_syllable": "เย็บ",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "jep"
+        }
+      ]
     },
     {
       "id": "w_14_8",
@@ -74,7 +178,17 @@
       "cz": "žehlit",
       "sk": "žehlit",
       "czph": "rýt",
-      "skph": "rýt"
+      "skph": "rýt",
+      "syllables": [
+        {
+          "raw_syllable": "รีด",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "rít"
+        }
+      ]
     },
     {
       "id": "w_14_9",
@@ -82,7 +196,17 @@
       "cz": "zametat",
       "sk": "zametáť",
       "czph": "kvát",
-      "skph": "kvát"
+      "skph": "kvát",
+      "syllables": [
+        {
+          "raw_syllable": "กวาด",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "วา (uaá)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "kuaát"
+        }
+      ]
     },
     {
       "id": "w_14_10",
@@ -90,7 +214,17 @@
       "cz": "vařit",
       "sk": "variť",
       "czph": "tom",
-      "skph": "tom"
+      "skph": "tom",
+      "syllables": [
+        {
+          "raw_syllable": "ต้ม",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "้",
+          "transcribed_syllable": "tom"
+        }
+      ]
     },
     {
       "id": "w_14_11",
@@ -98,7 +232,17 @@
       "cz": "smažit",
       "sk": "smažiť",
       "czph": "thót",
-      "skph": "thót"
+      "skph": "thót",
+      "syllables": [
+        {
+          "raw_syllable": "ทอด",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "thót"
+        }
+      ]
     },
     {
       "id": "w_14_12",
@@ -106,7 +250,25 @@
       "cz": "otevřít",
       "sk": "otvoriť",
       "czph": "pét",
-      "skph": "pét"
+      "skph": "pét",
+      "syllables": [
+        {
+          "raw_syllable": "เป",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "pé"
+        },
+        {
+          "raw_syllable": "ูด",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dú"
+        }
+      ]
     },
     {
       "id": "w_14_13",
@@ -114,7 +276,17 @@
       "cz": "zavřít",
       "sk": "zavrieť",
       "czph": "pit",
-      "skph": "pit"
+      "skph": "pit",
+      "syllables": [
+        {
+          "raw_syllable": "ปูด",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "pút"
+        }
+      ]
     },
     {
       "id": "w_14_14",
@@ -122,7 +294,17 @@
       "cz": "tlačit",
       "sk": "tlačit",
       "czph": "phlak",
-      "skph": "phlak"
+      "skph": "phlak",
+      "syllables": [
+        {
+          "raw_syllable": "ผลัก",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "ลั (la)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "phlak"
+        }
+      ]
     },
     {
       "id": "w_14_15",
@@ -130,7 +312,17 @@
       "cz": "prodávat",
       "sk": "predávať",
       "czph": "kháj",
-      "skph": "kháj"
+      "skph": "kháj",
+      "syllables": [
+        {
+          "raw_syllable": "ขาย",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "kháj"
+        }
+      ]
     },
     {
       "id": "w_14_16",
@@ -138,7 +330,17 @@
       "cz": "kupovat",
       "sk": "kúpiť",
       "czph": "sú",
-      "skph": "sú"
+      "skph": "sú",
+      "syllables": [
+        {
+          "raw_syllable": "ซื้อ",
+          "initial_consonant": "ซ (s)",
+          "vowel_pattern": "ือ (ü)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "sü"
+        }
+      ]
     },
     {
       "id": "w_14_17",
@@ -146,7 +348,17 @@
       "cz": "platit",
       "sk": "platiť",
       "czph": "džáj",
-      "skph": "džáj"
+      "skph": "džáj",
+      "syllables": [
+        {
+          "raw_syllable": "จ่าย",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "่",
+          "transcribed_syllable": "džáj"
+        }
+      ]
     },
     {
       "id": "w_14_18",
@@ -154,7 +366,17 @@
       "cz": "chytit, uchopit",
       "sk": "chytiť, uchopiť",
       "czph": "džap",
-      "skph": "džap"
+      "skph": "džap",
+      "syllables": [
+        {
+          "raw_syllable": "จับ",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "džap"
+        }
+      ]
     },
     {
       "id": "w_14_19",
@@ -162,7 +384,17 @@
       "cz": "nést",
       "sk": "niesť",
       "czph": "hýju",
-      "skph": "hýju"
+      "skph": "hýju",
+      "syllables": [
+        {
+          "raw_syllable": "หิ้ว",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ว (u)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hiu"
+        }
+      ]
     }
   ],
   "sentences": [

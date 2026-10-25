@@ -10,7 +10,33 @@
       "cz": "v přístavu",
       "sk": "v prístave",
       "czph": "thý thá rúa",
-      "skph": "thý thá rúa"
+      "skph": "thý thá rúa",
+      "syllables": [
+        {
+          "raw_syllable": "ที่",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "thí"
+        },
+        {
+          "raw_syllable": "ท่า",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "thá"
+        },
+        {
+          "raw_syllable": "เรือ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rúa"
+        }
+      ]
     },
     {
       "id": "w_52_1",
@@ -18,7 +44,33 @@
       "cz": "loď osobní",
       "sk": "osobná loď",
       "czph": "rúa dój sán",
-      "skph": "rúa dój sán"
+      "skph": "rúa dój sán",
+      "syllables": [
+        {
+          "raw_syllable": "เรือ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rúa"
+        },
+        {
+          "raw_syllable": "โดย",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "dój"
+        },
+        {
+          "raw_syllable": "สาร",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "sán"
+        }
+      ]
     },
     {
       "id": "w_52_2",
@@ -26,7 +78,33 @@
       "cz": "rychlý člun (ferry)",
       "sk": "rychlý člun (ferry)",
       "czph": "rúa khám fák",
-      "skph": "rúa khám fák"
+      "skph": "rúa khám fák",
+      "syllables": [
+        {
+          "raw_syllable": "เรือ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rúa"
+        },
+        {
+          "raw_syllable": "ข้าม",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "้",
+          "transcribed_syllable": "khám"
+        },
+        {
+          "raw_syllable": "ฟาก",
+          "initial_consonant": "ฟ (f)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "fák"
+        }
+      ]
     },
     {
       "id": "w_52_3",
@@ -34,7 +112,33 @@
       "cz": "loď nákladní",
       "sk": "nákladná loď",
       "czph": "rúa sinkhá",
-      "skph": "rúa sinkhá"
+      "skph": "rúa sinkhá",
+      "syllables": [
+        {
+          "raw_syllable": "เรือ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rúa"
+        },
+        {
+          "raw_syllable": "สิน",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "sin"
+        },
+        {
+          "raw_syllable": "ค้า",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "khá"
+        }
+      ]
     },
     {
       "id": "w_52_4",
@@ -42,7 +146,25 @@
       "cz": "lodní taxi",
       "sk": "lodné taxi",
       "czph": "rúa džáng",
-      "skph": "rúa džáng"
+      "skph": "rúa džáng",
+      "syllables": [
+        {
+          "raw_syllable": "เรือ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rúa"
+        },
+        {
+          "raw_syllable": "จ้าง",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "džáng"
+        }
+      ]
     },
     {
       "id": "w_52_5",
@@ -50,7 +172,25 @@
       "cz": "přístav",
       "sk": "prístav",
       "czph": "thá rúa",
-      "skph": "thá rúa"
+      "skph": "thá rúa",
+      "syllables": [
+        {
+          "raw_syllable": "ท่า",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "thá"
+        },
+        {
+          "raw_syllable": "เรือ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rúa"
+        }
+      ]
     },
     {
       "id": "w_52_6",
@@ -58,7 +198,33 @@
       "cz": "molo",
       "sk": "molo",
       "czph": "thá thyjap rúa",
-      "skph": "thá thyjap rúa"
+      "skph": "thá thyjap rúa",
+      "syllables": [
+        {
+          "raw_syllable": "ท่า",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "thá"
+        },
+        {
+          "raw_syllable": "เทียบ",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "เีย (ia)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "thiap"
+        },
+        {
+          "raw_syllable": "เรือ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rúa"
+        }
+      ]
     },
     {
       "id": "w_52_7",
@@ -66,7 +232,25 @@
       "cz": "kotva",
       "sk": "kotva",
       "czph": "samó rúa",
-      "skph": "samó rúa"
+      "skph": "samó rúa",
+      "syllables": [
+        {
+          "raw_syllable": "สมอ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "มอ (mó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "smó"
+        },
+        {
+          "raw_syllable": "เรือ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rúa"
+        }
+      ]
     },
     {
       "id": "w_52_8",
@@ -74,7 +258,25 @@
       "cz": "nástupiště, můstek",
       "sk": "nástupiště, můstek",
       "czph": "thyjap thá",
-      "skph": "thyjap thá"
+      "skph": "thyjap thá",
+      "syllables": [
+        {
+          "raw_syllable": "เทียบ",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "เีย (ia)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "thiap"
+        },
+        {
+          "raw_syllable": "ท่า",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "thá"
+        }
+      ]
     },
     {
       "id": "w_52_9",
@@ -82,7 +284,25 @@
       "cz": "výstup z lodi",
       "sk": "výstup z lode",
       "czph": "ók rúa",
-      "skph": "ók rúa"
+      "skph": "ók rúa",
+      "syllables": [
+        {
+          "raw_syllable": "ออก",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "aok"
+        },
+        {
+          "raw_syllable": "เรือ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rúa"
+        }
+      ]
     },
     {
       "id": "w_52_10",
@@ -90,7 +310,33 @@
       "cz": "plovací vesta",
       "sk": "plávacia vesta",
       "czph": "phé čúčíp",
-      "skph": "phé čúčíp"
+      "skph": "phé čúčíp",
+      "syllables": [
+        {
+          "raw_syllable": "แพ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "phé"
+        },
+        {
+          "raw_syllable": "ชู",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "čú"
+        },
+        {
+          "raw_syllable": "ชีพ",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "พ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "číp"
+        }
+      ]
     },
     {
       "id": "w_52_11",
@@ -98,7 +344,25 @@
       "cz": "potápějící se loď",
       "sk": "potápačská loď",
       "czph": "rúa lom",
-      "skph": "rúa lom"
+      "skph": "rúa lom",
+      "syllables": [
+        {
+          "raw_syllable": "เรือ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rúa"
+        },
+        {
+          "raw_syllable": "ล่ม",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "่",
+          "transcribed_syllable": "lom"
+        }
+      ]
     },
     {
       "id": "w_52_12",
@@ -106,7 +370,33 @@
       "cz": "kapitán lodi",
       "sk": "kapitán lode",
       "czph": "kaptan rúa",
-      "skph": "kaptan rúa"
+      "skph": "kaptan rúa",
+      "syllables": [
+        {
+          "raw_syllable": "กัป",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ป (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "kap"
+        },
+        {
+          "raw_syllable": "ตัน",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "tan"
+        },
+        {
+          "raw_syllable": "เรือ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rúa"
+        }
+      ]
     },
     {
       "id": "w_52_13",
@@ -114,7 +404,25 @@
       "cz": "námořník",
       "sk": "námořník",
       "czph": "lúk krúa",
-      "skph": "lúk krúa"
+      "skph": "lúk krúa",
+      "syllables": [
+        {
+          "raw_syllable": "ลูก",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "lúk"
+        },
+        {
+          "raw_syllable": "เรือ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rúa"
+        }
+      ]
     }
   ],
   "sentences": [

@@ -10,7 +10,25 @@
       "cz": "rodina",
       "sk": "rodina",
       "czph": "khrób khrúa",
-      "skph": "khrób khrúa"
+      "skph": "khrób khrúa",
+      "syllables": [
+        {
+          "raw_syllable": "ครอบ",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "รอ (ró)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "khróp"
+        },
+        {
+          "raw_syllable": "ครัว",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "รัว (rúa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khrúa"
+        }
+      ]
     },
     {
       "id": "w_4_1",
@@ -18,7 +36,17 @@
       "cz": "otec",
       "sk": "otec",
       "czph": "phó",
-      "skph": "phó"
+      "skph": "phó",
+      "syllables": [
+        {
+          "raw_syllable": "พ่อ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "phó"
+        }
+      ]
     },
     {
       "id": "w_4_2",
@@ -26,7 +54,17 @@
       "cz": "matka",
       "sk": "matka",
       "czph": "mé",
-      "skph": "mé"
+      "skph": "mé",
+      "syllables": [
+        {
+          "raw_syllable": "แม่",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "mé"
+        }
+      ]
     },
     {
       "id": "w_4_3",
@@ -34,7 +72,17 @@
       "cz": "dítě",
       "sk": "dieťa",
       "czph": "lúk",
-      "skph": "lúk"
+      "skph": "lúk",
+      "syllables": [
+        {
+          "raw_syllable": "ลูก",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "lúk"
+        }
+      ]
     },
     {
       "id": "w_4_4",
@@ -42,7 +90,25 @@
       "cz": "syn",
       "sk": "syn",
       "czph": "lúk čáj",
-      "skph": "lúk čáj"
+      "skph": "lúk čáj",
+      "syllables": [
+        {
+          "raw_syllable": "ลูก",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "lúk"
+        },
+        {
+          "raw_syllable": "ชาย",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "čáj"
+        }
+      ]
     },
     {
       "id": "w_4_5",
@@ -50,7 +116,25 @@
       "cz": "dcera",
       "sk": "dcéra",
       "czph": "lúk sáu",
-      "skph": "lúk sáu"
+      "skph": "lúk sáu",
+      "syllables": [
+        {
+          "raw_syllable": "ลูก",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "lúk"
+        },
+        {
+          "raw_syllable": "สาว",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ว (u)",
+          "tone_mark": "",
+          "transcribed_syllable": "sáu"
+        }
+      ]
     },
     {
       "id": "w_4_6",
@@ -58,7 +142,25 @@
       "cz": "starší bratr",
       "sk": "starší brat",
       "czph": "phý čáj",
-      "skph": "phý čáj"
+      "skph": "phý čáj",
+      "syllables": [
+        {
+          "raw_syllable": "พี่",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "phí"
+        },
+        {
+          "raw_syllable": "ชาย",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "čáj"
+        }
+      ]
     },
     {
       "id": "w_4_7",
@@ -66,7 +168,25 @@
       "cz": "mladší bratr",
       "sk": "mladší brat",
       "czph": "nóng čáj",
-      "skph": "nóng čáj"
+      "skph": "nóng čáj",
+      "syllables": [
+        {
+          "raw_syllable": "น้อง",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "nóng"
+        },
+        {
+          "raw_syllable": "ชาย",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "čáj"
+        }
+      ]
     },
     {
       "id": "w_4_8",
@@ -74,7 +194,25 @@
       "cz": "starší sestra",
       "sk": "staršia sestra",
       "czph": "phý sáu",
-      "skph": "phý sáu"
+      "skph": "phý sáu",
+      "syllables": [
+        {
+          "raw_syllable": "พี่",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "phí"
+        },
+        {
+          "raw_syllable": "สาว",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ว (u)",
+          "tone_mark": "",
+          "transcribed_syllable": "sáu"
+        }
+      ]
     },
     {
       "id": "w_4_9",
@@ -82,7 +220,25 @@
       "cz": "mladší sestra",
       "sk": "mladšia sestra",
       "czph": "nóng sáu",
-      "skph": "nóng sáu"
+      "skph": "nóng sáu",
+      "syllables": [
+        {
+          "raw_syllable": "น้อง",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "nóng"
+        },
+        {
+          "raw_syllable": "สาว",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ว (u)",
+          "tone_mark": "",
+          "transcribed_syllable": "sáu"
+        }
+      ]
     },
     {
       "id": "w_4_10",
@@ -90,7 +246,17 @@
       "cz": "dědeček (z otcovy strany)",
       "sk": "dedko (z otcovej strany)",
       "czph": "pú",
-      "skph": "pú"
+      "skph": "pú",
+      "syllables": [
+        {
+          "raw_syllable": "ปู่",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "pú"
+        }
+      ]
     },
     {
       "id": "w_4_11",
@@ -98,7 +264,17 @@
       "cz": "babička (z otcovy strany)",
       "sk": "babka (z otcovej strany)",
       "czph": "já",
-      "skph": "já"
+      "skph": "já",
+      "syllables": [
+        {
+          "raw_syllable": "ย่า",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "já"
+        }
+      ]
     },
     {
       "id": "w_4_12",
@@ -106,7 +282,17 @@
       "cz": "dědeček (z matčiny strany)",
       "sk": "dedko (z matkinej strany)",
       "czph": "tá",
-      "skph": "tá"
+      "skph": "tá",
+      "syllables": [
+        {
+          "raw_syllable": "ตา",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tá"
+        }
+      ]
     },
     {
       "id": "w_4_13",
@@ -114,7 +300,17 @@
       "cz": "babička (z matčiny strany)",
       "sk": "babka (z matkinej strany)",
       "czph": "jáj",
-      "skph": "jáj"
+      "skph": "jáj",
+      "syllables": [
+        {
+          "raw_syllable": "ยาย",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "jáj"
+        }
+      ]
     },
     {
       "id": "w_4_14",
@@ -122,7 +318,25 @@
       "cz": "manžel",
       "sk": "manžel",
       "czph": "sá mí",
-      "skph": "sá mí"
+      "skph": "sá mí",
+      "syllables": [
+        {
+          "raw_syllable": "สา",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sá"
+        },
+        {
+          "raw_syllable": "มี",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "mí"
+        }
+      ]
     },
     {
       "id": "w_4_15",
@@ -130,7 +344,25 @@
       "cz": "manželka",
       "sk": "manželka",
       "czph": "phanrajá",
-      "skph": "phanrajá"
+      "skph": "phanrajá",
+      "syllables": [
+        {
+          "raw_syllable": "ภรร",
+          "initial_consonant": "ภ (ph)",
+          "vowel_pattern": "ร (r)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "phrn"
+        },
+        {
+          "raw_syllable": "ยา",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "já"
+        }
+      ]
     },
     {
       "id": "w_4_16",
@@ -138,7 +370,17 @@
       "cz": "přítel / přítelkyně",
       "sk": "priateľ / priateľka",
       "czph": "fén",
-      "skph": "fén"
+      "skph": "fén",
+      "syllables": [
+        {
+          "raw_syllable": "แฟน",
+          "initial_consonant": "ฟ (f)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "fén"
+        }
+      ]
     },
     {
       "id": "w_4_17",
@@ -146,7 +388,17 @@
       "cz": "kamarád",
       "sk": "kamarát",
       "czph": "phúan",
-      "skph": "phúan"
+      "skph": "phúan",
+      "syllables": [
+        {
+          "raw_syllable": "เพื่อน",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "น (n)",
+          "tone_mark": "่",
+          "transcribed_syllable": "phúan"
+        }
+      ]
     },
     {
       "id": "w_4_18",
@@ -154,7 +406,17 @@
       "cz": "mít",
       "sk": "mať",
       "czph": "mí",
-      "skph": "mí"
+      "skph": "mí",
+      "syllables": [
+        {
+          "raw_syllable": "มี",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "mí"
+        }
+      ]
     },
     {
       "id": "w_4_19",
@@ -162,7 +424,17 @@
       "cz": "milovat",
       "sk": "milovať",
       "czph": "rak",
-      "skph": "rak"
+      "skph": "rak",
+      "syllables": [
+        {
+          "raw_syllable": "รัก",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "rak"
+        }
+      ]
     }
   ],
   "sentences": [

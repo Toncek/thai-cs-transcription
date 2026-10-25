@@ -10,7 +10,25 @@
       "cz": "číslice",
       "sk": "číslice",
       "czph": "túa lék",
-      "skph": "túa lék"
+      "skph": "túa lék",
+      "syllables": [
+        {
+          "raw_syllable": "ตัว",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ัว (úa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "túa"
+        },
+        {
+          "raw_syllable": "เลข",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "ข (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "lék"
+        }
+      ]
     },
     {
       "id": "w_11_1",
@@ -18,7 +36,25 @@
       "cz": "nula",
       "sk": "nula",
       "czph": "sún",
-      "skph": "sún"
+      "skph": "sún",
+      "syllables": [
+        {
+          "raw_syllable": "ศูน",
+          "initial_consonant": "ศ (s)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "sún"
+        },
+        {
+          "raw_syllable": "ย์",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "์",
+          "transcribed_syllable": "ja"
+        }
+      ]
     },
     {
       "id": "w_11_2",
@@ -26,7 +62,17 @@
       "cz": "jedna",
       "sk": "jedna",
       "czph": "nung",
-      "skph": "nung"
+      "skph": "nung",
+      "syllables": [
+        {
+          "raw_syllable": "หนึ่ง",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ึ (u)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "nung"
+        }
+      ]
     },
     {
       "id": "w_11_3",
@@ -34,7 +80,17 @@
       "cz": "dvě",
       "sk": "dve",
       "czph": "sóng",
-      "skph": "sóng"
+      "skph": "sóng",
+      "syllables": [
+        {
+          "raw_syllable": "สอง",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "sóng"
+        }
+      ]
     },
     {
       "id": "w_11_4",
@@ -42,7 +98,17 @@
       "cz": "tři",
       "sk": "tri",
       "czph": "sám",
-      "skph": "sám"
+      "skph": "sám",
+      "syllables": [
+        {
+          "raw_syllable": "สาม",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "sám"
+        }
+      ]
     },
     {
       "id": "w_11_5",
@@ -50,7 +116,17 @@
       "cz": "čtyři",
       "sk": "štyri",
       "czph": "sí",
-      "skph": "sí"
+      "skph": "sí",
+      "syllables": [
+        {
+          "raw_syllable": "สี่",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "sí"
+        }
+      ]
     },
     {
       "id": "w_11_6",
@@ -58,7 +134,17 @@
       "cz": "pět",
       "sk": "päť",
       "czph": "há",
-      "skph": "há"
+      "skph": "há",
+      "syllables": [
+        {
+          "raw_syllable": "ห้า",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "há"
+        }
+      ]
     },
     {
       "id": "w_11_7",
@@ -66,7 +152,17 @@
       "cz": "šest",
       "sk": "šesť",
       "czph": "hok",
-      "skph": "hok"
+      "skph": "hok",
+      "syllables": [
+        {
+          "raw_syllable": "หก",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "hok"
+        }
+      ]
     },
     {
       "id": "w_11_8",
@@ -74,7 +170,17 @@
       "cz": "sedm",
       "sk": "sedm",
       "czph": "džet",
-      "skph": "džet"
+      "skph": "džet",
+      "syllables": [
+        {
+          "raw_syllable": "เจ็ด",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "džet"
+        }
+      ]
     },
     {
       "id": "w_11_9",
@@ -82,7 +188,17 @@
       "cz": "osm",
       "sk": "osem",
       "czph": "paét",
-      "skph": "paét"
+      "skph": "paét",
+      "syllables": [
+        {
+          "raw_syllable": "แปด",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "pét"
+        }
+      ]
     },
     {
       "id": "w_11_10",
@@ -90,7 +206,17 @@
       "cz": "devět",
       "sk": "deväť",
       "czph": "kau",
-      "skph": "kau"
+      "skph": "kau",
+      "syllables": [
+        {
+          "raw_syllable": "เก้า",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "kao"
+        }
+      ]
     },
     {
       "id": "w_11_11",
@@ -98,7 +224,17 @@
       "cz": "deset",
       "sk": "desiat",
       "czph": "sip",
-      "skph": "sip"
+      "skph": "sip",
+      "syllables": [
+        {
+          "raw_syllable": "สิบ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "sip"
+        }
+      ]
     },
     {
       "id": "w_11_12",
@@ -106,7 +242,25 @@
       "cz": "jedenáct",
       "sk": "jedenásť",
       "czph": "sip et",
-      "skph": "sip et"
+      "skph": "sip et",
+      "syllables": [
+        {
+          "raw_syllable": "สิบ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "sip"
+        },
+        {
+          "raw_syllable": "เอ็ด",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "et"
+        }
+      ]
     },
     {
       "id": "w_11_13",
@@ -114,7 +268,25 @@
       "cz": "dvanáct",
       "sk": "dvanásť",
       "czph": "sip sóng",
-      "skph": "sip sóng"
+      "skph": "sip sóng",
+      "syllables": [
+        {
+          "raw_syllable": "สิบ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "sip"
+        },
+        {
+          "raw_syllable": "สอง",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "sóng"
+        }
+      ]
     },
     {
       "id": "w_11_14",
@@ -122,7 +294,25 @@
       "cz": "třináct",
       "sk": "třináct",
       "czph": "sip sám",
-      "skph": "sip sám"
+      "skph": "sip sám",
+      "syllables": [
+        {
+          "raw_syllable": "สิบ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "sip"
+        },
+        {
+          "raw_syllable": "สาม",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "sám"
+        }
+      ]
     },
     {
       "id": "w_11_15",
@@ -130,7 +320,25 @@
       "cz": "dvacet",
       "sk": "dvadsať",
       "czph": "jí sip",
-      "skph": "jí sip"
+      "skph": "jí sip",
+      "syllables": [
+        {
+          "raw_syllable": "ยี่",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "jí"
+        },
+        {
+          "raw_syllable": "สิบ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "sip"
+        }
+      ]
     },
     {
       "id": "w_11_16",
@@ -138,7 +346,33 @@
       "cz": "dvacet jedna",
       "sk": "dvadsať jedna",
       "czph": "jí sip et",
-      "skph": "jí sip et"
+      "skph": "jí sip et",
+      "syllables": [
+        {
+          "raw_syllable": "ยี่",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "jí"
+        },
+        {
+          "raw_syllable": "สิบ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "sip"
+        },
+        {
+          "raw_syllable": "เอ็ด",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "et"
+        }
+      ]
     },
     {
       "id": "w_11_17",
@@ -146,7 +380,33 @@
       "cz": "dvacet dva",
       "sk": "dvadsať dva",
       "czph": "jí sip sóng",
-      "skph": "jí sip sóng"
+      "skph": "jí sip sóng",
+      "syllables": [
+        {
+          "raw_syllable": "ยี่",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "jí"
+        },
+        {
+          "raw_syllable": "สิบ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "sip"
+        },
+        {
+          "raw_syllable": "สอง",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "sóng"
+        }
+      ]
     },
     {
       "id": "w_11_18",
@@ -154,7 +414,25 @@
       "cz": "třicet",
       "sk": "tridsať",
       "czph": "sám sip",
-      "skph": "sám sip"
+      "skph": "sám sip",
+      "syllables": [
+        {
+          "raw_syllable": "สาม",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "sám"
+        },
+        {
+          "raw_syllable": "สิบ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "sip"
+        }
+      ]
     },
     {
       "id": "w_11_19",
@@ -162,7 +440,17 @@
       "cz": "sto",
       "sk": "sto",
       "czph": "rój",
-      "skph": "rój"
+      "skph": "rój",
+      "syllables": [
+        {
+          "raw_syllable": "ร้อย",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "้",
+          "transcribed_syllable": "rój"
+        }
+      ]
     }
   ],
   "sentences": [

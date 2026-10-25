@@ -10,7 +10,25 @@
       "cz": "sport",
       "sk": "šport",
       "czph": "kýlá",
-      "skph": "kýlá"
+      "skph": "kýlá",
+      "syllables": [
+        {
+          "raw_syllable": "กี",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "kí"
+        },
+        {
+          "raw_syllable": "ฬา",
+          "initial_consonant": "ฬ (l)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "lá"
+        }
+      ]
     },
     {
       "id": "w_37_1",
@@ -18,7 +36,25 @@
       "cz": "box (thajský)",
       "sk": "box (thajský)",
       "czph": "muaj thaj",
-      "skph": "muaj thaj"
+      "skph": "muaj thaj",
+      "syllables": [
+        {
+          "raw_syllable": "มวย",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ว (ua)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "muaj"
+        },
+        {
+          "raw_syllable": "ไทย",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "ย ()",
+          "tone_mark": "",
+          "transcribed_syllable": "thaj"
+        }
+      ]
     },
     {
       "id": "w_37_2",
@@ -26,7 +62,33 @@
       "cz": "fotbal (thajský)",
       "sk": "fotbal (thajský)",
       "czph": "takró",
-      "skph": "takró"
+      "skph": "takró",
+      "syllables": [
+        {
+          "raw_syllable": "ต",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ta"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "กร้อ",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "รอ (ró)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "kró"
+        }
+      ]
     },
     {
       "id": "w_37_3",
@@ -34,7 +96,25 @@
       "cz": "závody lodí",
       "sk": "závody lodí",
       "czph": "khéng rúa",
-      "skph": "khéng rúa"
+      "skph": "khéng rúa",
+      "syllables": [
+        {
+          "raw_syllable": "แข่ง",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "khéng"
+        },
+        {
+          "raw_syllable": "รือ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ือ (ü)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rü"
+        }
+      ]
     },
     {
       "id": "w_37_4",
@@ -42,7 +122,25 @@
       "cz": "sumo",
       "sk": "sumo",
       "czph": "súmó",
-      "skph": "súmó"
+      "skph": "súmó",
+      "syllables": [
+        {
+          "raw_syllable": "ซู",
+          "initial_consonant": "ซ (s)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sú"
+        },
+        {
+          "raw_syllable": "โม่",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "mó"
+        }
+      ]
     },
     {
       "id": "w_37_5",
@@ -50,7 +148,25 @@
       "cz": "judo",
       "sk": "judo",
       "czph": "júdó",
-      "skph": "júdó"
+      "skph": "júdó",
+      "syllables": [
+        {
+          "raw_syllable": "ยู",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "jú"
+        },
+        {
+          "raw_syllable": "โด",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dó"
+        }
+      ]
     },
     {
       "id": "w_37_6",
@@ -58,7 +174,33 @@
       "cz": "karate",
       "sk": "karate",
       "czph": "kháráté",
-      "skph": "kháráté"
+      "skph": "kháráté",
+      "syllables": [
+        {
+          "raw_syllable": "คา",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khá"
+        },
+        {
+          "raw_syllable": "รา",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rá"
+        },
+        {
+          "raw_syllable": "เต้",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "té"
+        }
+      ]
     },
     {
       "id": "w_37_7",
@@ -66,7 +208,33 @@
       "cz": "aikido (sport)",
       "sk": "aikido (šport)",
       "czph": "aikhydó",
-      "skph": "aikhydó"
+      "skph": "aikhydó",
+      "syllables": [
+        {
+          "raw_syllable": "ไอ",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "aj"
+        },
+        {
+          "raw_syllable": "คิ",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khi"
+        },
+        {
+          "raw_syllable": "โด",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dó"
+        }
+      ]
     },
     {
       "id": "w_37_8",
@@ -74,7 +242,25 @@
       "cz": "kendo (sport)",
       "sk": "kendo (sport)",
       "czph": "khendó",
-      "skph": "khendó"
+      "skph": "khendó",
+      "syllables": [
+        {
+          "raw_syllable": "เคน",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "khén"
+        },
+        {
+          "raw_syllable": "โด",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dó"
+        }
+      ]
     },
     {
       "id": "w_37_9",
@@ -82,7 +268,25 @@
       "cz": "závody na koních",
       "sk": "závody na koňoch",
       "czph": "khéng má",
-      "skph": "khéng má"
+      "skph": "khéng má",
+      "syllables": [
+        {
+          "raw_syllable": "แข่ง",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "khéng"
+        },
+        {
+          "raw_syllable": "ม้า",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "má"
+        }
+      ]
     },
     {
       "id": "w_37_10",
@@ -90,7 +294,33 @@
       "cz": "volejbal",
       "sk": "volejbal",
       "czph": "vonlé bón",
-      "skph": "vonlé bón"
+      "skph": "vonlé bón",
+      "syllables": [
+        {
+          "raw_syllable": "วอล",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "vón"
+        },
+        {
+          "raw_syllable": "เลย์",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "์",
+          "transcribed_syllable": "léj"
+        },
+        {
+          "raw_syllable": "บอล",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bón"
+        }
+      ]
     },
     {
       "id": "w_37_11",
@@ -98,7 +328,41 @@
       "cz": "basketbal",
       "sk": "basketbal",
       "czph": "báskét bón",
-      "skph": "báskét bón"
+      "skph": "báskét bón",
+      "syllables": [
+        {
+          "raw_syllable": "บา",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "bá"
+        },
+        {
+          "raw_syllable": "ส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "เกต",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "két"
+        },
+        {
+          "raw_syllable": "บอล",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bón"
+        }
+      ]
     },
     {
       "id": "w_37_12",
@@ -106,7 +370,25 @@
       "cz": "basebal",
       "sk": "basebal",
       "czph": "bés bón",
-      "skph": "bés bón"
+      "skph": "bés bón",
+      "syllables": [
+        {
+          "raw_syllable": "เบส",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "ส (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "bét"
+        },
+        {
+          "raw_syllable": "บอล",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bón"
+        }
+      ]
     },
     {
       "id": "w_37_13",
@@ -114,7 +396,33 @@
       "cz": "házená",
       "sk": "házená",
       "czph": "hén bón",
-      "skph": "hén bón"
+      "skph": "hén bón",
+      "syllables": [
+        {
+          "raw_syllable": "แฮน",
+          "initial_consonant": "ฮ (h)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "hén"
+        },
+        {
+          "raw_syllable": "ด์",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "์",
+          "transcribed_syllable": "da"
+        },
+        {
+          "raw_syllable": "บอล",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bón"
+        }
+      ]
     },
     {
       "id": "w_37_14",
@@ -122,7 +430,33 @@
       "cz": "badminton",
       "sk": "badminton",
       "czph": "bétmintan",
-      "skph": "bétmintan"
+      "skph": "bétmintan",
+      "syllables": [
+        {
+          "raw_syllable": "แบด",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "bét"
+        },
+        {
+          "raw_syllable": "มิน",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "min"
+        },
+        {
+          "raw_syllable": "ตัน",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "tan"
+        }
+      ]
     },
     {
       "id": "w_37_15",
@@ -130,7 +464,25 @@
       "cz": "tenis",
       "sk": "tenis",
       "czph": "thénýs",
-      "skph": "thénýs"
+      "skph": "thénýs",
+      "syllables": [
+        {
+          "raw_syllable": "เทน",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "thén"
+        },
+        {
+          "raw_syllable": "นิส",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "ส (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "nyt"
+        }
+      ]
     },
     {
       "id": "w_37_16",
@@ -138,7 +490,25 @@
       "cz": "hokej",
       "sk": "hokej",
       "czph": "hóký",
-      "skph": "hóký"
+      "skph": "hóký",
+      "syllables": [
+        {
+          "raw_syllable": "ฮอก",
+          "initial_consonant": "ฮ (h)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "hók"
+        },
+        {
+          "raw_syllable": "กี้",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "kí"
+        }
+      ]
     },
     {
       "id": "w_37_17",
@@ -146,7 +516,25 @@
       "cz": "fotbal (evropský)",
       "sk": "futbal (európsky)",
       "czph": "futbón",
-      "skph": "futbón"
+      "skph": "futbón",
+      "syllables": [
+        {
+          "raw_syllable": "ฟุต",
+          "initial_consonant": "ฟ (f)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "fut"
+        },
+        {
+          "raw_syllable": "บอล",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bón"
+        }
+      ]
     },
     {
       "id": "w_37_18",
@@ -154,7 +542,57 @@
       "cz": "fotbal (americký)",
       "sk": "futbal (americký)",
       "czph": "amerykan futbón",
-      "skph": "amerykan futbón"
+      "skph": "amerykan futbón",
+      "syllables": [
+        {
+          "raw_syllable": "อ",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "เม",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "mé"
+        },
+        {
+          "raw_syllable": "ริ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ri"
+        },
+        {
+          "raw_syllable": "กัน",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "kan"
+        },
+        {
+          "raw_syllable": "ฟุต",
+          "initial_consonant": "ฟ (f)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "fut"
+        },
+        {
+          "raw_syllable": "บอล",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bón"
+        }
+      ]
     },
     {
       "id": "w_37_19",
@@ -162,7 +600,25 @@
       "cz": "plavání, plavat",
       "sk": "plávanie, plávať",
       "czph": "váj nám",
-      "skph": "váj nám"
+      "skph": "váj nám",
+      "syllables": [
+        {
+          "raw_syllable": "ว่ย",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "่",
+          "transcribed_syllable": "voj"
+        },
+        {
+          "raw_syllable": "มํ้า",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ำ (am)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "mam"
+        }
+      ]
     }
   ],
   "sentences": [

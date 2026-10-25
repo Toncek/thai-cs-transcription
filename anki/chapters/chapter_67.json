@@ -10,7 +10,33 @@
       "cz": "banka",
       "sk": "banka",
       "czph": "thanákhán",
-      "skph": "thanákhán"
+      "skph": "thanákhán",
+      "syllables": [
+        {
+          "raw_syllable": "ธ",
+          "initial_consonant": "ธ (th)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tha"
+        },
+        {
+          "raw_syllable": "นา",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ná"
+        },
+        {
+          "raw_syllable": "คาร",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "khán"
+        }
+      ]
     },
     {
       "id": "w_67_1",
@@ -18,7 +44,57 @@
       "cz": "přepážka, pult",
       "sk": "prepážka, pult",
       "czph": "kháuté, čóng",
-      "skph": "kháuté, čóng"
+      "skph": "kháuté, čóng",
+      "syllables": [
+        {
+          "raw_syllable": "เคา",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khao"
+        },
+        {
+          "raw_syllable": "น์",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "์",
+          "transcribed_syllable": "na"
+        },
+        {
+          "raw_syllable": "เตอ",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "เอ (éó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "téó"
+        },
+        {
+          "raw_syllable": "ร์",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "์",
+          "transcribed_syllable": "ra"
+        },
+        {
+          "raw_syllable": "/",
+          "initial_consonant": "",
+          "vowel_pattern": "/",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "/"
+        },
+        {
+          "raw_syllable": "ช่อง",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "čóng"
+        }
+      ]
     },
     {
       "id": "w_67_2",
@@ -26,7 +102,57 @@
       "cz": "bankovní úředník",
       "sk": "bankovní úředník",
       "czph": "phanak ngán thanákhán",
-      "skph": "phanak ngán thanákhán"
+      "skph": "phanak ngán thanákhán",
+      "syllables": [
+        {
+          "raw_syllable": "พ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "pha"
+        },
+        {
+          "raw_syllable": "นัก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nak"
+        },
+        {
+          "raw_syllable": "งาน",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "gán"
+        },
+        {
+          "raw_syllable": "ธ",
+          "initial_consonant": "ธ (th)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tha"
+        },
+        {
+          "raw_syllable": "นา",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ná"
+        },
+        {
+          "raw_syllable": "คาร",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "khán"
+        }
+      ]
     },
     {
       "id": "w_67_3",
@@ -34,7 +160,41 @@
       "cz": "vkladní knížka",
       "sk": "vkladová knižka",
       "czph": "samut fák ngén",
-      "skph": "samut fák ngén"
+      "skph": "samut fák ngén",
+      "syllables": [
+        {
+          "raw_syllable": "ส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "มุด",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "mut"
+        },
+        {
+          "raw_syllable": "ฝาก",
+          "initial_consonant": "ฝ (f)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "fák"
+        },
+        {
+          "raw_syllable": "เงิน",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "เิ (ö)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "gön"
+        }
+      ]
     },
     {
       "id": "w_67_4",
@@ -42,7 +202,41 @@
       "cz": "vkladní knížka",
       "sk": "vkladová knižka",
       "czph": "samut bančí",
-      "skph": "samut bančí"
+      "skph": "samut bančí",
+      "syllables": [
+        {
+          "raw_syllable": "ส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "มุด",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "mut"
+        },
+        {
+          "raw_syllable": "บัญ",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ญ (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "ban"
+        },
+        {
+          "raw_syllable": "ชี",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "čí"
+        }
+      ]
     },
     {
       "id": "w_67_5",
@@ -50,7 +244,33 @@
       "cz": "jméno účtu",
       "sk": "názov účtu",
       "czph": "čú bančí",
-      "skph": "čú bančí"
+      "skph": "čú bančí",
+      "syllables": [
+        {
+          "raw_syllable": "ชื่อ",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "ือ (ü)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "čü"
+        },
+        {
+          "raw_syllable": "บัญ",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ญ (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "ban"
+        },
+        {
+          "raw_syllable": "ชี",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "čí"
+        }
+      ]
     },
     {
       "id": "w_67_6",
@@ -58,7 +278,25 @@
       "cz": "filiálka, expozitura",
       "sk": "pobočka, výdaj",
       "czph": "sákhá",
-      "skph": "sákhá"
+      "skph": "sákhá",
+      "syllables": [
+        {
+          "raw_syllable": "สา",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sá"
+        },
+        {
+          "raw_syllable": "ขา",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khá"
+        }
+      ]
     },
     {
       "id": "w_67_7",
@@ -66,7 +304,41 @@
       "cz": "číslo účtu",
       "sk": "číslo účtu",
       "czph": "lékthý bančí",
-      "skph": "lékthý bančí"
+      "skph": "lékthý bančí",
+      "syllables": [
+        {
+          "raw_syllable": "เลข",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "ข (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "lék"
+        },
+        {
+          "raw_syllable": "ที่",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "thí"
+        },
+        {
+          "raw_syllable": "บัญ",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ญ (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "ban"
+        },
+        {
+          "raw_syllable": "ชี",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "čí"
+        }
+      ]
     },
     {
       "id": "w_67_8",
@@ -74,7 +346,25 @@
       "cz": "adresa",
       "sk": "adresa",
       "czph": "thý jú",
-      "skph": "thý jú"
+      "skph": "thý jú",
+      "syllables": [
+        {
+          "raw_syllable": "ที่",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "thí"
+        },
+        {
+          "raw_syllable": "อยู่",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "jú"
+        }
+      ]
     },
     {
       "id": "w_67_9",
@@ -82,7 +372,25 @@
       "cz": "vklad (peněz)",
       "sk": "vklad (peňazí)",
       "czph": "fák ngén",
-      "skph": "fák ngén"
+      "skph": "fák ngén",
+      "syllables": [
+        {
+          "raw_syllable": "ฝาก",
+          "initial_consonant": "ฝ (f)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "fák"
+        },
+        {
+          "raw_syllable": "เงิน",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "เิ (ö)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "gön"
+        }
+      ]
     },
     {
       "id": "w_67_10",
@@ -90,7 +398,25 @@
       "cz": "výběr (peněz)",
       "sk": "výber (peňazí)",
       "czph": "thón ngén",
-      "skph": "thón ngén"
+      "skph": "thón ngén",
+      "syllables": [
+        {
+          "raw_syllable": "ถอน",
+          "initial_consonant": "ถ (th)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "thón"
+        },
+        {
+          "raw_syllable": "เงิน",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "เิ (ö)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "gön"
+        }
+      ]
     },
     {
       "id": "w_67_11",
@@ -98,7 +424,57 @@
       "cz": "zůstatek na účtu",
       "sk": "zostatok na účte",
       "czph": "jót khong lúa naj bančí",
-      "skph": "jót khong lúa naj bančí"
+      "skph": "jót khong lúa naj bančí",
+      "syllables": [
+        {
+          "raw_syllable": "ยอด",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "jót"
+        },
+        {
+          "raw_syllable": "คง",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "khong"
+        },
+        {
+          "raw_syllable": "เหลือ",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "lúa"
+        },
+        {
+          "raw_syllable": "ใน",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ใ (aj)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "naj"
+        },
+        {
+          "raw_syllable": "บัญ",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ญ (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "ban"
+        },
+        {
+          "raw_syllable": "ชี",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "čí"
+        }
+      ]
     },
     {
       "id": "w_67_12",
@@ -106,7 +482,49 @@
       "cz": "kreditní karta ATM",
       "sk": "kreditná karta ATM",
       "czph": "bat é thý em",
-      "skph": "bat é thý em"
+      "skph": "bat é thý em",
+      "syllables": [
+        {
+          "raw_syllable": "บัต",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "bat"
+        },
+        {
+          "raw_syllable": "ร",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ra"
+        },
+        {
+          "raw_syllable": "เอ",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "é"
+        },
+        {
+          "raw_syllable": "ที",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "thí"
+        },
+        {
+          "raw_syllable": "เอ็ม",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "em"
+        }
+      ]
     },
     {
       "id": "w_67_13",
@@ -114,7 +532,41 @@
       "cz": "bankomat ATM",
       "sk": "bankomat ATM",
       "czph": "tú é thý em",
-      "skph": "tú é thý em"
+      "skph": "tú é thý em",
+      "syllables": [
+        {
+          "raw_syllable": "ตู้",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "tú"
+        },
+        {
+          "raw_syllable": "เอ",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "é"
+        },
+        {
+          "raw_syllable": "ที",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "thí"
+        },
+        {
+          "raw_syllable": "เอ็ม",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "em"
+        }
+      ]
     },
     {
       "id": "w_67_14",
@@ -122,7 +574,41 @@
       "cz": "bankomat ATM",
       "sk": "bankomat ATM",
       "czph": "khrúang é thý em",
-      "skph": "khrúang é thý em"
+      "skph": "khrúang é thý em",
+      "syllables": [
+        {
+          "raw_syllable": "เครื่อง",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "เรือ (érü)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "khérüng"
+        },
+        {
+          "raw_syllable": "เอ",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "é"
+        },
+        {
+          "raw_syllable": "ที",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "thí"
+        },
+        {
+          "raw_syllable": "เอ็ม",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "em"
+        }
+      ]
     },
     {
       "id": "w_67_15",
@@ -130,7 +616,41 @@
       "cz": "kreditní karta",
       "sk": "kreditná karta",
       "czph": "bat khrédyt",
-      "skph": "bat khrédyt"
+      "skph": "bat khrédyt",
+      "syllables": [
+        {
+          "raw_syllable": "บัต",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "bat"
+        },
+        {
+          "raw_syllable": "ร",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ra"
+        },
+        {
+          "raw_syllable": "เคร",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "khén"
+        },
+        {
+          "raw_syllable": "ดิต",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "dyt"
+        }
+      ]
     },
     {
       "id": "w_67_16",
@@ -138,7 +658,25 @@
       "cz": "podpis",
       "sk": "podpis",
       "czph": "láj sen",
-      "skph": "láj sen"
+      "skph": "láj sen",
+      "syllables": [
+        {
+          "raw_syllable": "ลาย",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "láj"
+        },
+        {
+          "raw_syllable": "เซ็น",
+          "initial_consonant": "ซ (s)",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "sen"
+        }
+      ]
     },
     {
       "id": "w_67_17",
@@ -146,7 +684,17 @@
       "cz": "šek",
       "sk": "šek",
       "czph": "čék",
-      "skph": "čék"
+      "skph": "čék",
+      "syllables": [
+        {
+          "raw_syllable": "เช็ค",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "ค (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "ček"
+        }
+      ]
     },
     {
       "id": "w_67_18",
@@ -154,7 +702,33 @@
       "cz": "trezor",
       "sk": "trezor",
       "czph": "tú nyraphaj",
-      "skph": "tú nyraphaj"
+      "skph": "tú nyraphaj",
+      "syllables": [
+        {
+          "raw_syllable": "ตู้",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "tú"
+        },
+        {
+          "raw_syllable": "นิร",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "nyn"
+        },
+        {
+          "raw_syllable": "ภัย",
+          "initial_consonant": "ภ (ph)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "phaj"
+        }
+      ]
     },
     {
       "id": "w_67_19",
@@ -162,7 +736,25 @@
       "cz": "hotovost, peníze",
       "sk": "hotovosť, peniaze",
       "czph": "ngén sot",
-      "skph": "ngén sot"
+      "skph": "ngén sot",
+      "syllables": [
+        {
+          "raw_syllable": "เงิน",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "เิ (ö)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "gön"
+        },
+        {
+          "raw_syllable": "สด",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "sot"
+        }
+      ]
     }
   ],
   "sentences": [

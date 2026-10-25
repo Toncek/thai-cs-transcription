@@ -10,7 +10,25 @@
       "cz": "povolání",
       "sk": "povolanie",
       "czph": "áčíp",
-      "skph": "áčíp"
+      "skph": "áčíp",
+      "syllables": [
+        {
+          "raw_syllable": "อา",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "á"
+        },
+        {
+          "raw_syllable": "ชีพ",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "พ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "číp"
+        }
+      ]
     },
     {
       "id": "w_64_1",
@@ -18,7 +36,17 @@
       "cz": "člověk, osoba",
       "sk": "človek, osoba",
       "czph": "khon",
-      "skph": "khon"
+      "skph": "khon",
+      "syllables": [
+        {
+          "raw_syllable": "คน",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "khon"
+        }
+      ]
     },
     {
       "id": "w_64_2",
@@ -26,7 +54,17 @@
       "cz": "člověk mající profesi-ve složeninách",
       "sk": "člověk mající profesi-ve složeninách",
       "czph": "phú",
-      "skph": "phú"
+      "skph": "phú",
+      "syllables": [
+        {
+          "raw_syllable": "ผู้",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "phú"
+        }
+      ]
     },
     {
       "id": "w_64_3",
@@ -34,7 +72,17 @@
       "cz": "člověk mající znalost-ve složeninách",
       "sk": "člověk mající znalost-ve složeninách",
       "czph": "nak",
-      "skph": "nak"
+      "skph": "nak",
+      "syllables": [
+        {
+          "raw_syllable": "นัก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nak"
+        }
+      ]
     },
     {
       "id": "w_64_4",
@@ -42,7 +90,17 @@
       "cz": "člověk mající původ- ve složeninách",
       "sk": "člověk mající původ- ve složeninách",
       "czph": "čáu",
-      "skph": "čáu"
+      "skph": "čáu",
+      "syllables": [
+        {
+          "raw_syllable": "ชาว",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ว (u)",
+          "tone_mark": "",
+          "transcribed_syllable": "čáu"
+        }
+      ]
     },
     {
       "id": "w_64_5",
@@ -50,7 +108,17 @@
       "cz": "tvůrce, výrobce",
       "sk": "tvorca, výrobca",
       "czph": "čáng",
-      "skph": "čáng"
+      "skph": "čáng",
+      "syllables": [
+        {
+          "raw_syllable": "ช่าง",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "čáng"
+        }
+      ]
     },
     {
       "id": "w_64_6",
@@ -58,7 +126,33 @@
       "cz": "kadeřník",
       "sk": "kaderník",
       "czph": "čáng téng phom",
-      "skph": "čáng téng phom"
+      "skph": "čáng téng phom",
+      "syllables": [
+        {
+          "raw_syllable": "ช่าง",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "čáng"
+        },
+        {
+          "raw_syllable": "แต่ง",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "téng"
+        },
+        {
+          "raw_syllable": "ผม",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "phom"
+        }
+      ]
     },
     {
       "id": "w_64_7",
@@ -66,7 +160,41 @@
       "cz": "krejčí, švadlena",
       "sk": "krejčí, švadlena",
       "czph": "čáng tat súa",
-      "skph": "čáng tat súa"
+      "skph": "čáng tat súa",
+      "syllables": [
+        {
+          "raw_syllable": "ช่าง",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "čáng"
+        },
+        {
+          "raw_syllable": "ตัด",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "tat"
+        },
+        {
+          "raw_syllable": "เส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sé"
+        },
+        {
+          "raw_syllable": "ึ้อ",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "ึ (u)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "u"
+        }
+      ]
     },
     {
       "id": "w_64_8",
@@ -74,7 +202,41 @@
       "cz": "architekt",
       "sk": "architekt",
       "czph": "satháphanyk",
-      "skph": "satháphanyk"
+      "skph": "satháphanyk",
+      "syllables": [
+        {
+          "raw_syllable": "ส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "ถา",
+          "initial_consonant": "ถ (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "thá"
+        },
+        {
+          "raw_syllable": "ป",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "pa"
+        },
+        {
+          "raw_syllable": "นิก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nyk"
+        }
+      ]
     },
     {
       "id": "w_64_9",
@@ -82,7 +244,33 @@
       "cz": "inženýr (vedoucí pracovník ne titul)",
       "sk": "inženýr (vedoucí pracovník ne titul)",
       "czph": "vitsavakón",
-      "skph": "vitsavakón"
+      "skph": "vitsavakón",
+      "syllables": [
+        {
+          "raw_syllable": "วิศ",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ศ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "vit"
+        },
+        {
+          "raw_syllable": "ว",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "va"
+        },
+        {
+          "raw_syllable": "กร",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "kon"
+        }
+      ]
     },
     {
       "id": "w_64_10",
@@ -90,7 +278,25 @@
       "cz": "truhlář, tesař",
       "sk": "tesár, stolár",
       "czph": "čáng máj",
-      "skph": "čáng máj"
+      "skph": "čáng máj",
+      "syllables": [
+        {
+          "raw_syllable": "ช่าง",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "čáng"
+        },
+        {
+          "raw_syllable": "ไม้",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "maj"
+        }
+      ]
     },
     {
       "id": "w_64_11",
@@ -98,7 +304,33 @@
       "cz": "fotograf (profese)",
       "sk": "fotograf (povolanie)",
       "czph": "čáng tháj rúp",
-      "skph": "čáng tháj rúp"
+      "skph": "čáng tháj rúp",
+      "syllables": [
+        {
+          "raw_syllable": "ช่าง",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "čáng"
+        },
+        {
+          "raw_syllable": "ถ่าย",
+          "initial_consonant": "ถ (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "่",
+          "transcribed_syllable": "tháj"
+        },
+        {
+          "raw_syllable": "รูป",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "ป (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "rúp"
+        }
+      ]
     },
     {
       "id": "w_64_12",
@@ -106,7 +338,41 @@
       "cz": "řezník",
       "sk": "rezník",
       "czph": "khon kháj núa",
-      "skph": "khon kháj núa"
+      "skph": "khon kháj núa",
+      "syllables": [
+        {
+          "raw_syllable": "คม",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khom"
+        },
+        {
+          "raw_syllable": "ขาย",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "kháj"
+        },
+        {
+          "raw_syllable": "เน",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "né"
+        },
+        {
+          "raw_syllable": "ึ้อ",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "ึ (u)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "u"
+        }
+      ]
     },
     {
       "id": "w_64_13",
@@ -114,7 +380,33 @@
       "cz": "prodavač zeleniny",
       "sk": "prodavač zeleniny",
       "czph": "khon kháj phak",
-      "skph": "khon kháj phak"
+      "skph": "khon kháj phak",
+      "syllables": [
+        {
+          "raw_syllable": "คม",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khom"
+        },
+        {
+          "raw_syllable": "ขาย",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "kháj"
+        },
+        {
+          "raw_syllable": "ผัก",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "phak"
+        }
+      ]
     },
     {
       "id": "w_64_14",
@@ -122,7 +414,41 @@
       "cz": "prodavač ovoce",
       "sk": "predavač ovocia",
       "czph": "khon kháj phonlamáj",
-      "skph": "khon kháj phonlamáj"
+      "skph": "khon kháj phonlamáj",
+      "syllables": [
+        {
+          "raw_syllable": "คม",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khom"
+        },
+        {
+          "raw_syllable": "ขาย",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "kháj"
+        },
+        {
+          "raw_syllable": "ผล",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "phon"
+        },
+        {
+          "raw_syllable": "ไม้",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "maj"
+        }
+      ]
     },
     {
       "id": "w_64_15",
@@ -130,7 +456,41 @@
       "cz": "květinář",
       "sk": "kvetinár",
       "czph": "khon kháj dok máj",
-      "skph": "khon kháj dok máj"
+      "skph": "khon kháj dok máj",
+      "syllables": [
+        {
+          "raw_syllable": "คม",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khom"
+        },
+        {
+          "raw_syllable": "ขาย",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "kháj"
+        },
+        {
+          "raw_syllable": "ดอก",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "dók"
+        },
+        {
+          "raw_syllable": "ไม้",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "maj"
+        }
+      ]
     },
     {
       "id": "w_64_16",
@@ -138,7 +498,41 @@
       "cz": "pekař, prodavač pečiva",
       "sk": "pekár, predavač pečiva",
       "czph": "khon kháj khanom pang",
-      "skph": "khon kháj khanom pang"
+      "skph": "khon kháj khanom pang",
+      "syllables": [
+        {
+          "raw_syllable": "คม",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khom"
+        },
+        {
+          "raw_syllable": "ขาย",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "kháj"
+        },
+        {
+          "raw_syllable": "ขนม",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "น (n)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khnm"
+        },
+        {
+          "raw_syllable": "ปัง",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "pang"
+        }
+      ]
     },
     {
       "id": "w_64_17",
@@ -146,7 +540,33 @@
       "cz": "prodavač ryb",
       "sk": "predavač rýb",
       "czph": "khon khaj plá",
-      "skph": "khon khaj plá"
+      "skph": "khon khaj plá",
+      "syllables": [
+        {
+          "raw_syllable": "คม",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khom"
+        },
+        {
+          "raw_syllable": "ขาย",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "kháj"
+        },
+        {
+          "raw_syllable": "ปลา",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "pán"
+        }
+      ]
     },
     {
       "id": "w_64_18",
@@ -154,7 +574,25 @@
       "cz": "zpěvák",
       "sk": "spevák",
       "czph": "nak róng",
-      "skph": "nak róng"
+      "skph": "nak róng",
+      "syllables": [
+        {
+          "raw_syllable": "นัก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nak"
+        },
+        {
+          "raw_syllable": "ร้อง",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "róng"
+        }
+      ]
     },
     {
       "id": "w_64_19",
@@ -162,7 +600,25 @@
       "cz": "herec",
       "sk": "herec",
       "czph": "nak sadéng",
-      "skph": "nak sadéng"
+      "skph": "nak sadéng",
+      "syllables": [
+        {
+          "raw_syllable": "นัก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nak"
+        },
+        {
+          "raw_syllable": "แสดง",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "แด (éd)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "sédng"
+        }
+      ]
     }
   ],
   "sentences": [

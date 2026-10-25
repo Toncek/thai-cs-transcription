@@ -10,7 +10,17 @@
       "cz": "koupit",
       "sk": "kúpiť",
       "czph": "sú",
-      "skph": "sú"
+      "skph": "sú",
+      "syllables": [
+        {
+          "raw_syllable": "ซื้อ",
+          "initial_consonant": "ซ (s)",
+          "vowel_pattern": "ือ (ü)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "sü"
+        }
+      ]
     },
     {
       "id": "w_9_1",
@@ -18,7 +28,17 @@
       "cz": "prodat",
       "sk": "predať",
       "czph": "kháj",
-      "skph": "kháj"
+      "skph": "kháj",
+      "syllables": [
+        {
+          "raw_syllable": "ขาย",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "kháj"
+        }
+      ]
     },
     {
       "id": "w_9_2",
@@ -26,7 +46,17 @@
       "cz": "peníze",
       "sk": "peniaze",
       "czph": "gön",
-      "skph": "gön"
+      "skph": "gön",
+      "syllables": [
+        {
+          "raw_syllable": "เงิน",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "เิ (ö)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "gön"
+        }
+      ]
     },
     {
       "id": "w_9_3",
@@ -34,7 +64,17 @@
       "cz": "baht",
       "sk": "baht",
       "czph": "bát",
-      "skph": "bát"
+      "skph": "bát",
+      "syllables": [
+        {
+          "raw_syllable": "บาท",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ท (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "bát"
+        }
+      ]
     },
     {
       "id": "w_9_4",
@@ -42,7 +82,17 @@
       "cz": "drahý",
       "sk": "drahý",
       "czph": "phéng",
-      "skph": "phéng"
+      "skph": "phéng",
+      "syllables": [
+        {
+          "raw_syllable": "แพง",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "phéng"
+        }
+      ]
     },
     {
       "id": "w_9_5",
@@ -50,7 +100,17 @@
       "cz": "levný",
       "sk": "lacný",
       "czph": "thúk",
-      "skph": "thúk"
+      "skph": "thúk",
+      "syllables": [
+        {
+          "raw_syllable": "ถูก",
+          "initial_consonant": "ถ (th)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "thúk"
+        }
+      ]
     },
     {
       "id": "w_9_6",
@@ -58,7 +118,25 @@
       "cz": "cena",
       "sk": "cena",
       "czph": "rá khá",
-      "skph": "rá khá"
+      "skph": "rá khá",
+      "syllables": [
+        {
+          "raw_syllable": "รา",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rá"
+        },
+        {
+          "raw_syllable": "คา",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khá"
+        }
+      ]
     },
     {
       "id": "w_9_7",
@@ -66,7 +144,25 @@
       "cz": "kolik",
       "sk": "koľko",
       "czph": "thao raj",
-      "skph": "thao raj"
+      "skph": "thao raj",
+      "syllables": [
+        {
+          "raw_syllable": "เท่า",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "thao"
+        },
+        {
+          "raw_syllable": "ไหร่",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "raj"
+        }
+      ]
     },
     {
       "id": "w_9_8",
@@ -74,7 +170,33 @@
       "cz": "sleva",
       "sk": "zľava",
       "czph": "lot rákhá",
-      "skph": "lot rákhá"
+      "skph": "lot rákhá",
+      "syllables": [
+        {
+          "raw_syllable": "ลด",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "lot"
+        },
+        {
+          "raw_syllable": "รา",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rá"
+        },
+        {
+          "raw_syllable": "คา",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khá"
+        }
+      ]
     },
     {
       "id": "w_9_9",
@@ -82,7 +204,25 @@
       "cz": "obchod",
       "sk": "obchod",
       "czph": "rán khá",
-      "skph": "rán khá"
+      "skph": "rán khá",
+      "syllables": [
+        {
+          "raw_syllable": "ร้าน",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "้",
+          "transcribed_syllable": "rán"
+        },
+        {
+          "raw_syllable": "ค้า",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "khá"
+        }
+      ]
     },
     {
       "id": "w_9_10",
@@ -90,7 +230,17 @@
       "cz": "trh",
       "sk": "trh",
       "czph": "talát",
-      "skph": "talát"
+      "skph": "talát",
+      "syllables": [
+        {
+          "raw_syllable": "ตลาด",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ลา (lá)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "tlát"
+        }
+      ]
     },
     {
       "id": "w_9_11",
@@ -98,7 +248,33 @@
       "cz": "taška",
       "sk": "taška",
       "czph": "krapau",
-      "skph": "krapau"
+      "skph": "krapau",
+      "syllables": [
+        {
+          "raw_syllable": "กร",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "kon"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "เป๋า",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "๋",
+          "transcribed_syllable": "pao"
+        }
+      ]
     },
     {
       "id": "w_9_12",
@@ -106,7 +282,25 @@
       "cz": "boty",
       "sk": "topánky",
       "czph": "róng thau",
-      "skph": "róng thau"
+      "skph": "róng thau",
+      "syllables": [
+        {
+          "raw_syllable": "รอง",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "róng"
+        },
+        {
+          "raw_syllable": "เท้า",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "thao"
+        }
+      ]
     },
     {
       "id": "w_9_13",
@@ -114,7 +308,25 @@
       "cz": "oblečení",
       "sk": "oblečenie",
       "czph": "súa phá",
-      "skph": "súa phá"
+      "skph": "súa phá",
+      "syllables": [
+        {
+          "raw_syllable": "เสื้อ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "súa"
+        },
+        {
+          "raw_syllable": "ผ้า",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "phá"
+        }
+      ]
     },
     {
       "id": "w_9_14",
@@ -122,7 +334,25 @@
       "cz": "kalhoty",
       "sk": "nohavice",
       "czph": "káng kéng",
-      "skph": "káng kéng"
+      "skph": "káng kéng",
+      "syllables": [
+        {
+          "raw_syllable": "กาง",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "káng"
+        },
+        {
+          "raw_syllable": "เกง",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "kéng"
+        }
+      ]
     },
     {
       "id": "w_9_15",
@@ -130,7 +360,17 @@
       "cz": "platit",
       "sk": "platiť",
       "czph": "džáj",
-      "skph": "džáj"
+      "skph": "džáj",
+      "syllables": [
+        {
+          "raw_syllable": "จ่าย",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "่",
+          "transcribed_syllable": "džáj"
+        }
+      ]
     },
     {
       "id": "w_9_16",
@@ -138,7 +378,17 @@
       "cz": "klasifikátor (věci)",
       "sk": "klasifikátor (veci)",
       "czph": "baj",
-      "skph": "baj"
+      "skph": "baj",
+      "syllables": [
+        {
+          "raw_syllable": "ใบ",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "ใ (aj)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "baj"
+        }
+      ]
     },
     {
       "id": "w_9_17",
@@ -146,7 +396,17 @@
       "cz": "klasifikátor (oblečení, zvířata)",
       "sk": "klasifikátor (oblečenie, zvieratá)",
       "czph": "túa",
-      "skph": "túa"
+      "skph": "túa",
+      "syllables": [
+        {
+          "raw_syllable": "ตัว",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ัว (úa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "túa"
+        }
+      ]
     },
     {
       "id": "w_9_18",
@@ -154,7 +414,25 @@
       "cz": "chtít (věc)",
       "sk": "chcieť (vec)",
       "czph": "ják daj",
-      "skph": "ják daj"
+      "skph": "ják daj",
+      "syllables": [
+        {
+          "raw_syllable": "อยาก",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "ják"
+        },
+        {
+          "raw_syllable": "ได้",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "daj"
+        }
+      ]
     },
     {
       "id": "w_9_19",
@@ -162,7 +440,17 @@
       "cz": "krásný",
       "sk": "krásny",
       "czph": "suaj",
-      "skph": "suaj"
+      "skph": "suaj",
+      "syllables": [
+        {
+          "raw_syllable": "สวย",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ว (ua)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "suaj"
+        }
+      ]
     }
   ],
   "sentences": [

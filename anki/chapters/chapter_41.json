@@ -10,7 +10,33 @@
       "cz": "kostým (tradiční)",
       "sk": "kostým (tradičný)",
       "czph": "khrúang téng káj",
-      "skph": "khrúang téng káj"
+      "skph": "khrúang téng káj",
+      "syllables": [
+        {
+          "raw_syllable": "เครื่อง",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "เรือ (érü)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "khérüng"
+        },
+        {
+          "raw_syllable": "แต่ง",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "téng"
+        },
+        {
+          "raw_syllable": "กาย",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "káj"
+        }
+      ]
     },
     {
       "id": "w_41_1",
@@ -18,7 +44,49 @@
       "cz": "kostým (japonský trad.)",
       "sk": "kostým (japonský trad.)",
       "czph": "khrúang téng káj jípun",
-      "skph": "khrúang téng káj jípun"
+      "skph": "khrúang téng káj jípun",
+      "syllables": [
+        {
+          "raw_syllable": "เครื่อง",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "เรือ (érü)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "khérüng"
+        },
+        {
+          "raw_syllable": "แต่ง",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "téng"
+        },
+        {
+          "raw_syllable": "ญี่",
+          "initial_consonant": "ญ (j)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "jí"
+        },
+        {
+          "raw_syllable": "ปุ",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "pu"
+        },
+        {
+          "raw_syllable": "็น",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "็ ()",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "n"
+        }
+      ]
     },
     {
       "id": "w_41_2",
@@ -26,7 +94,49 @@
       "cz": "plášť pánský, kimono",
       "sk": "plášť pánský, kimono",
       "czph": "súa khlum kymónó",
-      "skph": "súa khlum kymónó"
+      "skph": "súa khlum kymónó",
+      "syllables": [
+        {
+          "raw_syllable": "เสื้อ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "súa"
+        },
+        {
+          "raw_syllable": "คลุม",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "ลุ (lu)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khlum"
+        },
+        {
+          "raw_syllable": "กิ",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ki"
+        },
+        {
+          "raw_syllable": "โม",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "mó"
+        },
+        {
+          "raw_syllable": "โน",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "nó"
+        }
+      ]
     },
     {
       "id": "w_41_3",
@@ -34,7 +144,57 @@
       "cz": "kalhoty pánské (Jap.)",
       "sk": "pánske nohavice (jap.)",
       "czph": "káng kéng hakama",
-      "skph": "káng kéng hakama"
+      "skph": "káng kéng hakama",
+      "syllables": [
+        {
+          "raw_syllable": "กาง",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "káng"
+        },
+        {
+          "raw_syllable": "เกง",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "kéng"
+        },
+        {
+          "raw_syllable": "ฮา",
+          "initial_consonant": "ฮ (h)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "há"
+        },
+        {
+          "raw_syllable": "กา",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ká"
+        },
+        {
+          "raw_syllable": "ม",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ma"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        }
+      ]
     },
     {
       "id": "w_41_4",
@@ -42,7 +202,33 @@
       "cz": "kimono (ženské, Jap.)",
       "sk": "kimono (ženské, jap.)",
       "czph": "kymónó",
-      "skph": "kymónó"
+      "skph": "kymónó",
+      "syllables": [
+        {
+          "raw_syllable": "กิ",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ki"
+        },
+        {
+          "raw_syllable": "โม",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "mó"
+        },
+        {
+          "raw_syllable": "โน",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "nó"
+        }
+      ]
     },
     {
       "id": "w_41_5",
@@ -50,7 +236,33 @@
       "cz": "šerpa ke kimonu",
       "sk": "šerpa ku kimonu",
       "czph": "phá óbi",
-      "skph": "phá óbi"
+      "skph": "phá óbi",
+      "syllables": [
+        {
+          "raw_syllable": "ผ้า",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "phá"
+        },
+        {
+          "raw_syllable": "โอ",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ó"
+        },
+        {
+          "raw_syllable": "บิ",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "bi"
+        }
+      ]
     },
     {
       "id": "w_41_6",
@@ -58,7 +270,41 @@
       "cz": "stuha na šerpě kimona",
       "sk": "stuha na šerpe kimona",
       "czph": "sájrat óbi",
-      "skph": "sájrat óbi"
+      "skph": "sájrat óbi",
+      "syllables": [
+        {
+          "raw_syllable": "สาย",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "sáj"
+        },
+        {
+          "raw_syllable": "รัด",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "rat"
+        },
+        {
+          "raw_syllable": "โอ",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ó"
+        },
+        {
+          "raw_syllable": "บิ",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "bi"
+        }
+      ]
     },
     {
       "id": "w_41_7",
@@ -66,7 +312,25 @@
       "cz": "dřeváky",
       "sk": "drevené topánky",
       "czph": "kýja",
-      "skph": "kýja"
+      "skph": "kýja",
+      "syllables": [
+        {
+          "raw_syllable": "เกี๊ย",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "เีย (ia)",
+          "final_consonant": "",
+          "tone_mark": "๊",
+          "transcribed_syllable": "kia"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        }
+      ]
     },
     {
       "id": "w_41_8",
@@ -74,7 +338,49 @@
       "cz": "ponožky (Jap.)",
       "sk": "ponožky (Jap.)",
       "czph": "thung tháu thabi",
-      "skph": "thung tháu thabi"
+      "skph": "thung tháu thabi",
+      "syllables": [
+        {
+          "raw_syllable": "ถุง",
+          "initial_consonant": "ถ (th)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "thung"
+        },
+        {
+          "raw_syllable": "เท้า",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "thao"
+        },
+        {
+          "raw_syllable": "ท",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tha"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "บิ",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "bi"
+        }
+      ]
     },
     {
       "id": "w_41_9",
@@ -82,7 +388,57 @@
       "cz": "sandály (Jap.)",
       "sk": "sandále (jap.)",
       "czph": "róng tháu tae sóry",
-      "skph": "róng tháu tae sóry"
+      "skph": "róng tháu tae sóry",
+      "syllables": [
+        {
+          "raw_syllable": "รอง",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "róng"
+        },
+        {
+          "raw_syllable": "เท้า",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "thao"
+        },
+        {
+          "raw_syllable": "แต",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "té"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "โซ",
+          "initial_consonant": "ซ (s)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "só"
+        },
+        {
+          "raw_syllable": "ริ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ri"
+        }
+      ]
     },
     {
       "id": "w_41_10",
@@ -90,7 +446,49 @@
       "cz": "kimono (ženské, letní)",
       "sk": "kimono (ženské, letné)",
       "czph": "kymónó ná rón",
-      "skph": "kymónó ná rón"
+      "skph": "kymónó ná rón",
+      "syllables": [
+        {
+          "raw_syllable": "กิ",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ki"
+        },
+        {
+          "raw_syllable": "โม",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "mó"
+        },
+        {
+          "raw_syllable": "โน",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "nó"
+        },
+        {
+          "raw_syllable": "หน้า",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "ná"
+        },
+        {
+          "raw_syllable": "ร้อน",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "น (n)",
+          "tone_mark": "้",
+          "transcribed_syllable": "rón"
+        }
+      ]
     },
     {
       "id": "w_41_11",
@@ -98,7 +496,41 @@
       "cz": "šaty taneční (Jap.)",
       "sk": "tanečné šaty (jap.)",
       "czph": "súa khlum thansen",
-      "skph": "súa khlum thansen"
+      "skph": "súa khlum thansen",
+      "syllables": [
+        {
+          "raw_syllable": "เสื้อ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "súa"
+        },
+        {
+          "raw_syllable": "คลุม",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "ลุ (lu)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khlum"
+        },
+        {
+          "raw_syllable": "ทัน",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "than"
+        },
+        {
+          "raw_syllable": "เซ็น",
+          "initial_consonant": "ซ (s)",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "sen"
+        }
+      ]
     },
     {
       "id": "w_41_12",
@@ -106,7 +538,25 @@
       "cz": "kostým (thajský trad.)",
       "sk": "kostým (thajský trad.)",
       "czph": "čut thaj",
-      "skph": "čut thaj"
+      "skph": "čut thaj",
+      "syllables": [
+        {
+          "raw_syllable": "ชุด",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "čut"
+        },
+        {
+          "raw_syllable": "ไทย",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "ย ()",
+          "tone_mark": "",
+          "transcribed_syllable": "thaj"
+        }
+      ]
     },
     {
       "id": "w_41_13",
@@ -114,7 +564,49 @@
       "cz": "blůza mužská trad. thaj.",
       "sk": "blůza mužská trad. thaj.",
       "czph": "súa rátčapaten",
-      "skph": "súa rátčapaten"
+      "skph": "súa rátčapaten",
+      "syllables": [
+        {
+          "raw_syllable": "เสื้อ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "súa"
+        },
+        {
+          "raw_syllable": "ราช",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ช (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "rát"
+        },
+        {
+          "raw_syllable": "ป",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "pa"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "แตน",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "tén"
+        }
+      ]
     },
     {
       "id": "w_41_14",
@@ -122,7 +614,25 @@
       "cz": "kalhoty (k trad.th.oděvu)",
       "sk": "nohavice (k trad.th.oděvu)",
       "czph": "phá múang",
-      "skph": "phá múang"
+      "skph": "phá múang",
+      "syllables": [
+        {
+          "raw_syllable": "ผ้า",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "phá"
+        },
+        {
+          "raw_syllable": "ม่วง",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ว (ua)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "muang"
+        }
+      ]
     },
     {
       "id": "w_41_15",
@@ -130,7 +640,25 @@
       "cz": "ponožky",
       "sk": "ponožky",
       "czph": "thung tháu",
-      "skph": "thung tháu"
+      "skph": "thung tháu",
+      "syllables": [
+        {
+          "raw_syllable": "ถุง",
+          "initial_consonant": "ถ (th)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "thung"
+        },
+        {
+          "raw_syllable": "ท้า",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "thá"
+        }
+      ]
     },
     {
       "id": "w_41_16",
@@ -138,7 +666,25 @@
       "cz": "boty",
       "sk": "topánky",
       "czph": "róng thau",
-      "skph": "róng thau"
+      "skph": "róng thau",
+      "syllables": [
+        {
+          "raw_syllable": "รอง",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "róng"
+        },
+        {
+          "raw_syllable": "เท้า",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "thao"
+        }
+      ]
     },
     {
       "id": "w_41_17",
@@ -146,7 +692,25 @@
       "cz": "šaty (ženské, trad. th.)",
       "sk": "šaty (ženské, trad. th.)",
       "czph": "pháthung",
-      "skph": "pháthung"
+      "skph": "pháthung",
+      "syllables": [
+        {
+          "raw_syllable": "ผ้า",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "phá"
+        },
+        {
+          "raw_syllable": "ถุง",
+          "initial_consonant": "ถ (th)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "thung"
+        }
+      ]
     },
     {
       "id": "w_41_18",
@@ -154,7 +718,17 @@
       "cz": "blůza",
       "sk": "blúzka",
       "czph": "súa",
-      "skph": "súa"
+      "skph": "súa",
+      "syllables": [
+        {
+          "raw_syllable": "เสื้อ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "súa"
+        }
+      ]
     },
     {
       "id": "w_41_19",
@@ -162,7 +736,25 @@
       "cz": "sabaj (šerpa k trad.th.oděvu)",
       "sk": "sabaj (šerpa k trad.th.oděvu)",
       "czph": "sabaj",
-      "skph": "sabaj"
+      "skph": "sabaj",
+      "syllables": [
+        {
+          "raw_syllable": "ส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "ไบ",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "baj"
+        }
+      ]
     }
   ],
   "sentences": [

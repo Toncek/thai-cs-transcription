@@ -10,7 +10,65 @@
       "cz": "na úřadech",
       "sk": "na úradoch",
       "czph": "tyt tó sathán thý ráčakán",
-      "skph": "tyt tó sathán thý ráčakán"
+      "skph": "tyt tó sathán thý ráčakán",
+      "syllables": [
+        {
+          "raw_syllable": "ติด",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "tyt"
+        },
+        {
+          "raw_syllable": "ต่อ",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "tó"
+        },
+        {
+          "raw_syllable": "ส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "ถาน",
+          "initial_consonant": "ถ (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "thán"
+        },
+        {
+          "raw_syllable": "ที่",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "thí"
+        },
+        {
+          "raw_syllable": "ราช",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ช (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "rát"
+        },
+        {
+          "raw_syllable": "การ",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "kán"
+        }
+      ]
     },
     {
       "id": "w_69_1",
@@ -18,7 +76,49 @@
       "cz": "obecní úřad",
       "sk": "obecný úrad",
       "czph": "sálá kláng džangvat",
-      "skph": "sálá kláng džangvat"
+      "skph": "sálá kláng džangvat",
+      "syllables": [
+        {
+          "raw_syllable": "ศา",
+          "initial_consonant": "ศ (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sá"
+        },
+        {
+          "raw_syllable": "ลา",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "lá"
+        },
+        {
+          "raw_syllable": "กลาง",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ลา (lá)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "kláng"
+        },
+        {
+          "raw_syllable": "จัง",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "džang"
+        },
+        {
+          "raw_syllable": "หวัด",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "vat"
+        }
+      ]
     },
     {
       "id": "w_69_2",
@@ -26,7 +126,41 @@
       "cz": "okrskový úřad",
       "sk": "okrskový úřad",
       "czph": "samnák ngán khét",
-      "skph": "samnák ngán khét"
+      "skph": "samnák ngán khét",
+      "syllables": [
+        {
+          "raw_syllable": "สํา",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ำ (am)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sam"
+        },
+        {
+          "raw_syllable": "นัก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nak"
+        },
+        {
+          "raw_syllable": "งาน",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "gán"
+        },
+        {
+          "raw_syllable": "เขต",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "khét"
+        }
+      ]
     },
     {
       "id": "w_69_3",
@@ -34,7 +168,57 @@
       "cz": "městský (okres.) úřad",
       "sk": "mestský (okresný) úrad",
       "czph": "thý vákán amphé",
-      "skph": "thý vákán amphé"
+      "skph": "thý vákán amphé",
+      "syllables": [
+        {
+          "raw_syllable": "ที่",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "thí"
+        },
+        {
+          "raw_syllable": "ว่า",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "vá"
+        },
+        {
+          "raw_syllable": "กา",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ká"
+        },
+        {
+          "raw_syllable": "รอ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ró"
+        },
+        {
+          "raw_syllable": "ํา",
+          "initial_consonant": "",
+          "vowel_pattern": "ํา",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "amá"
+        },
+        {
+          "raw_syllable": "เภอ",
+          "initial_consonant": "ภ (ph)",
+          "vowel_pattern": "เอ (éó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "phéó"
+        }
+      ]
     },
     {
       "id": "w_69_4",
@@ -42,7 +226,41 @@
       "cz": "nemocnice",
       "sk": "nemocnica",
       "czph": "róng pha já bán",
-      "skph": "róng pha já bán"
+      "skph": "róng pha já bán",
+      "syllables": [
+        {
+          "raw_syllable": "โรง",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "róng"
+        },
+        {
+          "raw_syllable": "พ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "pha"
+        },
+        {
+          "raw_syllable": "ยา",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "já"
+        },
+        {
+          "raw_syllable": "บาล",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bán"
+        }
+      ]
     },
     {
       "id": "w_69_5",
@@ -50,7 +268,41 @@
       "cz": "ambulance",
       "sk": "ambulancia",
       "czph": "rot phajábán",
-      "skph": "rot phajábán"
+      "skph": "rot phajábán",
+      "syllables": [
+        {
+          "raw_syllable": "รถ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ถ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "rot"
+        },
+        {
+          "raw_syllable": "พ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "pha"
+        },
+        {
+          "raw_syllable": "ยา",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "já"
+        },
+        {
+          "raw_syllable": "บาล",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bán"
+        }
+      ]
     },
     {
       "id": "w_69_6",
@@ -58,7 +310,33 @@
       "cz": "doktor",
       "sk": "doktor",
       "czph": "mó / phét",
-      "skph": "mó / phét"
+      "skph": "mó / phét",
+      "syllables": [
+        {
+          "raw_syllable": "หมอ",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "mó"
+        },
+        {
+          "raw_syllable": "/",
+          "initial_consonant": "",
+          "vowel_pattern": "/",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "/"
+        },
+        {
+          "raw_syllable": "แพทย์",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "แท (éth)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "์",
+          "transcribed_syllable": "phéthj"
+        }
+      ]
     },
     {
       "id": "w_69_7",
@@ -66,7 +344,41 @@
       "cz": "ošetřovatel, sestra",
       "sk": "ošetrovateľ, sestra",
       "czph": "náng phajábán",
-      "skph": "náng phajábán"
+      "skph": "náng phajábán",
+      "syllables": [
+        {
+          "raw_syllable": "นาง",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "náng"
+        },
+        {
+          "raw_syllable": "พ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "pha"
+        },
+        {
+          "raw_syllable": "ยา",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "já"
+        },
+        {
+          "raw_syllable": "บาล",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bán"
+        }
+      ]
     },
     {
       "id": "w_69_8",
@@ -74,7 +386,41 @@
       "cz": "lékařská zpráva",
       "sk": "lékařská zpráva",
       "czph": "bat truat rók",
-      "skph": "bat truat rók"
+      "skph": "bat truat rók",
+      "syllables": [
+        {
+          "raw_syllable": "บัต",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "bat"
+        },
+        {
+          "raw_syllable": "ร",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ra"
+        },
+        {
+          "raw_syllable": "ตรวจ",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "รว (rua)",
+          "final_consonant": "จ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "truat"
+        },
+        {
+          "raw_syllable": "โรค",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ค (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "rók"
+        }
+      ]
     },
     {
       "id": "w_69_9",
@@ -82,7 +428,25 @@
       "cz": "pacient",
       "sk": "pacient",
       "czph": "phú puaj",
-      "skph": "phú puaj"
+      "skph": "phú puaj",
+      "syllables": [
+        {
+          "raw_syllable": "ผู้",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "phú"
+        },
+        {
+          "raw_syllable": "ป็วย",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "็ว (ua)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "puaj"
+        }
+      ]
     },
     {
       "id": "w_69_10",
@@ -90,7 +454,49 @@
       "cz": "hospitalizace",
       "sk": "hospitalizácia",
       "czph": "kháu róng pha já bán",
-      "skph": "kháu róng pha já bán"
+      "skph": "kháu róng pha já bán",
+      "syllables": [
+        {
+          "raw_syllable": "เข้า",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "khao"
+        },
+        {
+          "raw_syllable": "โรง",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "róng"
+        },
+        {
+          "raw_syllable": "พ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "pha"
+        },
+        {
+          "raw_syllable": "ยา",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "já"
+        },
+        {
+          "raw_syllable": "บาล",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bán"
+        }
+      ]
     },
     {
       "id": "w_69_11",
@@ -98,7 +504,57 @@
       "cz": "propuštění z nemoc.",
       "sk": "prepustenie z nemocnice",
       "czph": "ók džák róng pha já bán",
-      "skph": "ók džák róng pha já bán"
+      "skph": "ók džák róng pha já bán",
+      "syllables": [
+        {
+          "raw_syllable": "ออก",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "aok"
+        },
+        {
+          "raw_syllable": "จาก",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "džák"
+        },
+        {
+          "raw_syllable": "โรง",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "róng"
+        },
+        {
+          "raw_syllable": "พ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "pha"
+        },
+        {
+          "raw_syllable": "ยา",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "já"
+        },
+        {
+          "raw_syllable": "บาล",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bán"
+        }
+      ]
     },
     {
       "id": "w_69_12",
@@ -106,7 +562,33 @@
       "cz": "ordinace",
       "sk": "ordinácia",
       "czph": "hong truat rók",
-      "skph": "hong truat rók"
+      "skph": "hong truat rók",
+      "syllables": [
+        {
+          "raw_syllable": "ห้อง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hóng"
+        },
+        {
+          "raw_syllable": "ตรวจ",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "รว (rua)",
+          "final_consonant": "จ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "truat"
+        },
+        {
+          "raw_syllable": "โรค",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ค (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "rók"
+        }
+      ]
     },
     {
       "id": "w_69_13",
@@ -114,7 +596,33 @@
       "cz": "nemocniční pokoj",
       "sk": "nemocničná izba",
       "czph": "hóng phú puaj",
-      "skph": "hóng phú puaj"
+      "skph": "hóng phú puaj",
+      "syllables": [
+        {
+          "raw_syllable": "ห้อง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "hóng"
+        },
+        {
+          "raw_syllable": "พู้",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "phú"
+        },
+        {
+          "raw_syllable": "ป็วย",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "็ว (ua)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "puaj"
+        }
+      ]
     },
     {
       "id": "w_69_14",
@@ -122,7 +630,25 @@
       "cz": "návštěva nemocného",
       "sk": "návštěva nemocného",
       "czph": "jijam khaj",
-      "skph": "jijam khaj"
+      "skph": "jijam khaj",
+      "syllables": [
+        {
+          "raw_syllable": "เยี่ยม",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "เีย (ia)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "่",
+          "transcribed_syllable": "jiam"
+        },
+        {
+          "raw_syllable": "ไข้",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "khaj"
+        }
+      ]
     },
     {
       "id": "w_69_15",
@@ -130,7 +656,25 @@
       "cz": "dát injekci",
       "sk": "dať injekciu",
       "czph": "čít já",
-      "skph": "čít já"
+      "skph": "čít já",
+      "syllables": [
+        {
+          "raw_syllable": "ฉีด",
+          "initial_consonant": "ฉ (č)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "čít"
+        },
+        {
+          "raw_syllable": "ยา",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "já"
+        }
+      ]
     },
     {
       "id": "w_69_16",
@@ -138,7 +682,25 @@
       "cz": "krevní zkouška",
       "sk": "krvný test",
       "czph": "truat lúat",
-      "skph": "truat lúat"
+      "skph": "truat lúat",
+      "syllables": [
+        {
+          "raw_syllable": "ตรวจ",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "รว (rua)",
+          "final_consonant": "จ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "truat"
+        },
+        {
+          "raw_syllable": "เลือด",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "lúat"
+        }
+      ]
     },
     {
       "id": "w_69_17",
@@ -146,7 +708,49 @@
       "cz": "rozbor moči",
       "sk": "rozbor moču",
       "czph": "truat patsava",
-      "skph": "truat patsava"
+      "skph": "truat patsava",
+      "syllables": [
+        {
+          "raw_syllable": "ตรวจ",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "รว (rua)",
+          "final_consonant": "จ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "truat"
+        },
+        {
+          "raw_syllable": "ปัส",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ส (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "pat"
+        },
+        {
+          "raw_syllable": "สา",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sá"
+        },
+        {
+          "raw_syllable": "ว",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "va"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        }
+      ]
     },
     {
       "id": "w_69_18",
@@ -154,7 +758,49 @@
       "cz": "policejní stanice",
       "sk": "policajná stanica",
       "czph": "satháný tamruat",
-      "skph": "satháný tamruat"
+      "skph": "satháný tamruat",
+      "syllables": [
+        {
+          "raw_syllable": "ส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "ถา",
+          "initial_consonant": "ถ (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "thá"
+        },
+        {
+          "raw_syllable": "นี",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ี (ý)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ný"
+        },
+        {
+          "raw_syllable": "ตํา",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ำ (am)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tam"
+        },
+        {
+          "raw_syllable": "รวจ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ว (ua)",
+          "final_consonant": "จ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "ruat"
+        }
+      ]
     },
     {
       "id": "w_69_19",
@@ -162,7 +808,41 @@
       "cz": "policejní hlásič",
       "sk": "policajný hlásič",
       "czph": "póm tamruat",
-      "skph": "póm tamruat"
+      "skph": "póm tamruat",
+      "syllables": [
+        {
+          "raw_syllable": "ป้อ",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "pó"
+        },
+        {
+          "raw_syllable": "มต",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "mot"
+        },
+        {
+          "raw_syllable": "ํา",
+          "initial_consonant": "",
+          "vowel_pattern": "ํา",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "amá"
+        },
+        {
+          "raw_syllable": "รวจ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ว (ua)",
+          "final_consonant": "จ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "ruat"
+        }
+      ]
     }
   ],
   "sentences": [

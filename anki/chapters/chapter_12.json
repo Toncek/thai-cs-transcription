@@ -10,7 +10,33 @@
       "cz": "zájména",
       "sk": "zámená",
       "czph": "sap phanám",
-      "skph": "sap phanám"
+      "skph": "sap phanám",
+      "syllables": [
+        {
+          "raw_syllable": "สรร",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ร (r)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "srn"
+        },
+        {
+          "raw_syllable": "พ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "pha"
+        },
+        {
+          "raw_syllable": "นาม",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "nám"
+        }
+      ]
     },
     {
       "id": "w_12_1",
@@ -18,7 +44,17 @@
       "cz": "já, (muž)",
       "sk": "ja, (muž)",
       "czph": "phom",
-      "skph": "phom"
+      "skph": "phom",
+      "syllables": [
+        {
+          "raw_syllable": "ผม",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "phom"
+        }
+      ]
     },
     {
       "id": "w_12_2",
@@ -26,7 +62,17 @@
       "cz": "já, (žena)",
       "sk": "ja, (žena)",
       "czph": "čan",
-      "skph": "čan"
+      "skph": "čan",
+      "syllables": [
+        {
+          "raw_syllable": "ฉัน",
+          "initial_consonant": "ฉ (č)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "čan"
+        }
+      ]
     },
     {
       "id": "w_12_3",
@@ -34,7 +80,25 @@
       "cz": "já, (žena)",
       "sk": "ja, (žena)",
       "czph": "dy čan",
-      "skph": "dy čan"
+      "skph": "dy čan",
+      "syllables": [
+        {
+          "raw_syllable": "ดิ",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dy"
+        },
+        {
+          "raw_syllable": "ฉัน",
+          "initial_consonant": "ฉ (č)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "čan"
+        }
+      ]
     },
     {
       "id": "w_12_4",
@@ -42,7 +106,17 @@
       "cz": "ty (tykání i vykání)",
       "sk": "ty (tykanie i vykání)",
       "czph": "khun",
-      "skph": "khun"
+      "skph": "khun",
+      "syllables": [
+        {
+          "raw_syllable": "คุณ",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ณ (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "khun"
+        }
+      ]
     },
     {
       "id": "w_12_5",
@@ -50,7 +124,17 @@
       "cz": "ty,(intimně)",
       "sk": "ty,(intímne)",
       "czph": "thé",
-      "skph": "thé"
+      "skph": "thé",
+      "syllables": [
+        {
+          "raw_syllable": "เธอ",
+          "initial_consonant": "ธ (th)",
+          "vowel_pattern": "เอ (éó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "théó"
+        }
+      ]
     },
     {
       "id": "w_12_6",
@@ -58,7 +142,17 @@
       "cz": "vykání, s respektem",
       "sk": "vykání, s úctou",
       "czph": "thán",
-      "skph": "thán"
+      "skph": "thán",
+      "syllables": [
+        {
+          "raw_syllable": "ท่าน",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "่",
+          "transcribed_syllable": "thán"
+        }
+      ]
     },
     {
       "id": "w_12_7",
@@ -66,7 +160,17 @@
       "cz": "on, ona",
       "sk": "on, ona",
       "czph": "khau",
-      "skph": "khau"
+      "skph": "khau",
+      "syllables": [
+        {
+          "raw_syllable": "เขา",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khao"
+        }
+      ]
     },
     {
       "id": "w_12_8",
@@ -74,7 +178,33 @@
       "cz": "on",
       "sk": "on",
       "czph": "khao phú čáj",
-      "skph": "khao phú čáj"
+      "skph": "khao phú čáj",
+      "syllables": [
+        {
+          "raw_syllable": "เขา",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khao"
+        },
+        {
+          "raw_syllable": "ผู้",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "phú"
+        },
+        {
+          "raw_syllable": "ชาย",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "čáj"
+        }
+      ]
     },
     {
       "id": "w_12_9",
@@ -82,7 +212,33 @@
       "cz": "ona",
       "sk": "ona",
       "czph": "khao phú jing",
-      "skph": "khao phú jing"
+      "skph": "khao phú jing",
+      "syllables": [
+        {
+          "raw_syllable": "เขา",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khao"
+        },
+        {
+          "raw_syllable": "ผู้",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "phú"
+        },
+        {
+          "raw_syllable": "หญิง",
+          "initial_consonant": "ญ (j)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "jing"
+        }
+      ]
     },
     {
       "id": "w_12_10",
@@ -90,7 +246,17 @@
       "cz": "on, oni, (s respektem)",
       "sk": "on, oni, (s úctou)",
       "czph": "thán",
-      "skph": "thán"
+      "skph": "thán",
+      "syllables": [
+        {
+          "raw_syllable": "ท่าน",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "่",
+          "transcribed_syllable": "thán"
+        }
+      ]
     },
     {
       "id": "w_12_11",
@@ -98,7 +264,17 @@
       "cz": "ono, to",
       "sk": "ono, to",
       "czph": "man",
-      "skph": "man"
+      "skph": "man",
+      "syllables": [
+        {
+          "raw_syllable": "มัน",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "man"
+        }
+      ]
     },
     {
       "id": "w_12_12",
@@ -106,7 +282,17 @@
       "cz": "my",
       "sk": "my",
       "czph": "rao",
-      "skph": "rao"
+      "skph": "rao",
+      "syllables": [
+        {
+          "raw_syllable": "เรา",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rao"
+        }
+      ]
     },
     {
       "id": "w_12_13",
@@ -114,7 +300,25 @@
       "cz": "my (více osob)",
       "sk": "my (viac osôb)",
       "czph": "phúak rao",
-      "skph": "phúak rao"
+      "skph": "phúak rao",
+      "syllables": [
+        {
+          "raw_syllable": "ผวก",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "ว (ua)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "phuak"
+        },
+        {
+          "raw_syllable": "เรา",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rao"
+        }
+      ]
     },
     {
       "id": "w_12_14",
@@ -122,7 +326,17 @@
       "cz": "vy",
       "sk": "vy",
       "czph": "khun",
-      "skph": "khun"
+      "skph": "khun",
+      "syllables": [
+        {
+          "raw_syllable": "คุณ",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ณ (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "khun"
+        }
+      ]
     },
     {
       "id": "w_12_15",
@@ -130,7 +344,25 @@
       "cz": "vy (více osob)",
       "sk": "vy (viac osôb)",
       "czph": "phúak khun",
-      "skph": "phúak khun"
+      "skph": "phúak khun",
+      "syllables": [
+        {
+          "raw_syllable": "ผวก",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "ว (ua)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "phuak"
+        },
+        {
+          "raw_syllable": "คุณ",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ณ (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "khun"
+        }
+      ]
     },
     {
       "id": "w_12_16",
@@ -138,7 +370,25 @@
       "cz": "oni",
       "sk": "oni",
       "czph": "phúak khao",
-      "skph": "phúak khao"
+      "skph": "phúak khao",
+      "syllables": [
+        {
+          "raw_syllable": "ผวก",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "ว (ua)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "phuak"
+        },
+        {
+          "raw_syllable": "เขา",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khao"
+        }
+      ]
     }
   ],
   "sentences": [

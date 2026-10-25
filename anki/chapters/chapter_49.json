@@ -1,181 +1,210 @@
 {
-  "chapter_id": 49,
-  "title_cz": "Cestování",
-  "title_sk": "Cestování",
-  "title_th": "Cestování",
-  "level": "pokročilý",
+  "id": 49,
+  "blockId": 5,
+  "name": "Cestování",
+  "orderIndex": 48,
   "words": [
     {
+      "id": "w_49_0",
+      "th": "การท่องเที่ยว",
       "cz": "cestování",
       "sk": "cestovanie",
-      "th": "การท่องเที่ยว",
       "czph": "kán thóng thýjau",
       "skph": "kán thóng thýjau"
     },
     {
+      "id": "w_49_1",
+      "th": "ภูเขา",
       "cz": "hora",
       "sk": "hora",
-      "th": "ภูเขา",
       "czph": "phúkhao",
       "skph": "phúkhao"
     },
     {
+      "id": "w_49_2",
+      "th": "นํ้าตก",
       "cz": "vodopád",
       "sk": "vodopád",
-      "th": "นํ้าตก",
       "czph": "nám tok",
       "skph": "nám tok"
     },
     {
+      "id": "w_49_3",
+      "th": "ป็า",
       "cz": "les",
       "sk": "les",
-      "th": "ป็า",
       "czph": "pá",
       "skph": "pá"
     },
     {
+      "id": "w_49_4",
+      "th": "ที่ราบสูง",
       "cz": "plošina (náhorní)",
       "sk": "platnica (horská)",
-      "th": "ที่ราบสูง",
       "czph": "thý ráp súng",
       "skph": "thý ráp súng"
     },
     {
+      "id": "w_49_5",
+      "th": "แม่นํ้า",
       "cz": "řeka",
       "sk": "rieka",
-      "th": "แม่นํ้า",
       "czph": "mé nám",
       "skph": "mé nám"
     },
     {
+      "id": "w_49_6",
+      "th": "ไร่",
       "cz": "pole",
       "sk": "pole",
-      "th": "ไร่",
       "czph": "raj",
       "skph": "raj"
     },
     {
+      "id": "w_49_7",
+      "th": "ทุงนา",
       "cz": "pole rýžové",
       "sk": "ryžové pole",
-      "th": "ทุงนา",
       "czph": "thung ná",
       "skph": "thung ná"
     },
     {
+      "id": "w_49_8",
+      "th": "ต้นไม้",
       "cz": "strom",
       "sk": "strom",
-      "th": "ต้นไม้",
       "czph": "ton máj",
       "skph": "ton máj"
     },
     {
+      "id": "w_49_9",
+      "th": "ทะเลสาบ",
       "cz": "jezero",
       "sk": "jazero",
-      "th": "ทะเลสาบ",
       "czph": "thalé sáp",
       "skph": "thalé sáp"
     },
     {
+      "id": "w_49_10",
+      "th": "เขื่อน",
       "cz": "hráz",
       "sk": "hráz",
-      "th": "เขื่อน",
       "czph": "khúan",
       "skph": "khúan"
     },
     {
+      "id": "w_49_11",
+      "th": "โรงไฟฟา",
       "cz": "elektrárna",
       "sk": "elektráreň",
-      "th": "โรงไฟฟา",
       "czph": "róng faj fá",
       "skph": "róng faj fá"
     },
     {
+      "id": "w_49_12",
+      "th": "ทะเล",
       "cz": "moře",
       "sk": "more",
-      "th": "ทะเล",
       "czph": "thalé",
       "skph": "thalé"
     },
     {
+      "id": "w_49_13",
+      "th": "หาดทราย",
       "cz": "pláž",
       "sk": "pláž",
-      "th": "หาดทราย",
       "czph": "hát sáj",
       "skph": "hát sáj"
     },
     {
+      "id": "w_49_14",
+      "th": "ทราย",
       "cz": "písek",
       "sk": "písek",
-      "th": "ทราย",
       "czph": "sáj",
       "skph": "sáj"
     },
     {
+      "id": "w_49_15",
+      "th": "โขดหิน",
       "cz": "kámen, balvan",
       "sk": "kameň, balvan",
-      "th": "โขดหิน",
       "czph": "khót hyn",
       "skph": "khót hyn"
     },
     {
+      "id": "w_49_16",
+      "th": "เปลือกหอย",
       "cz": "ulita ústřice",
       "sk": "ulita ústrice",
-      "th": "เปลือกหอย",
       "czph": "plúak hój",
       "skph": "plúak hój"
     },
     {
+      "id": "w_49_17",
+      "th": "คลื่น",
       "cz": "vlna",
       "sk": "vlna",
-      "th": "คลื่น",
       "czph": "khlún",
       "skph": "khlún"
     },
     {
+      "id": "w_49_18",
+      "th": "นํ้าทะเล",
       "cz": "mořská voda",
       "sk": "morská voda",
-      "th": "นํ้าทะเล",
       "czph": "nám thalé",
       "skph": "nám thalé"
     },
     {
+      "id": "w_49_19",
+      "th": "หน้ผา",
       "cz": "útes, skalní stěna",
       "sk": "útes, skalná stena",
-      "th": "หน้ผา",
       "czph": "ná phá",
       "skph": "ná phá"
     }
   ],
   "sentences": [
     {
+      "id": "s_49_0",
       "th": "ฉันอยากไปเที่ยวทะเลที่ภูเก็ตค่ะ",
       "cz": "Chci jet na dovolenou k moři na Phuket.",
       "sk": "Chcem ísť na dovolenku k moru na Phuket.",
-      "czph": "čan ják paj thiau thalé thí phúket kha"
+      "czph": "čan ják paj thiau thalé thí phúket kha",
+      "skph": "čan ják paj thiau thalé thí phúket kha"
     },
     {
+      "id": "s_49_1",
       "th": "เราจะเดินทางโดยเครื่องบินครับ",
       "cz": "Budeme cestovat letadlem.",
       "sk": "Budeme cestovať lietadlom.",
-      "czph": "rao dža dön tháng dój khrúang bin khrap"
+      "czph": "rao dža dön tháng dój khrúang bin khrap",
+      "skph": "rao dža dön tháng dój khrúang bin khrap"
     },
     {
+      "id": "s_49_2",
       "th": "คุณมีพาสปอร์ตไหมคะ",
       "cz": "Máte cestovní pas?",
       "sk": "Máte cestovný pas?",
-      "czph": "khun mí páspórt maj kha"
+      "czph": "khun mí páspórt maj kha",
+      "skph": "khun mí páspórt maj kha"
     },
     {
+      "id": "s_49_3",
       "th": "การเดินทางสนุกมากครับ",
       "cz": "Cesta byla velmi zábavná.",
       "sk": "Cesta bola veľmi zábavná.",
-      "czph": "kán dön tháng sanuk mák khrap"
+      "czph": "kán dön tháng sanuk mák khrap",
+      "skph": "kán dön tháng sanuk mák khrap"
     },
     {
+      "id": "s_49_4",
       "th": "ฉันทำกระเป๋าเดินทางหายค่ะ",
       "cz": "Ztratila jsem zavazadlo.",
       "sk": "Stratila som batožinu.",
-      "czph": "čan tham kona pao dön tháng háj kha"
+      "czph": "čan tham krapau dön tháng háj kha",
+      "skph": "čan tham krapau dön tháng háj kha"
     }
   ]
 }

@@ -1,181 +1,210 @@
 {
-  "chapter_id": 54,
-  "title_cz": "Lidské tělo - ruka, noha, orgány",
-  "title_sk": "Lidské tělo - ruka, noha, orgány",
-  "title_th": "Lidské tělo - ruka, noha, orgány",
-  "level": "pokročilý",
+  "id": 54,
+  "blockId": 6,
+  "name": "Lidské tělo - ruka, noha, orgány",
+  "orderIndex": 53,
   "words": [
     {
+      "id": "w_54_0",
+      "th": "ร่างกายมนุษย์",
       "cz": "lidské tělo",
       "sk": "ľudské telo",
-      "th": "ร่างกายมนุษย์",
       "czph": "ráng káj manut",
       "skph": "ráng káj manut"
     },
     {
+      "id": "w_54_1",
+      "th": "มือ, เ ทา",
       "cz": "ruka, chodidlo",
       "sk": "ruka, chodidlo",
-      "th": "มือ, เ ทา",
       "czph": "mú, tháu",
       "skph": "mú, tháu"
     },
     {
+      "id": "w_54_2",
+      "th": "ข้อมือ",
       "cz": "zápěstí",
       "sk": "zápěstí",
-      "th": "ข้อมือ",
       "czph": "khó mú",
       "skph": "khó mú"
     },
     {
+      "id": "w_54_3",
+      "th": "ข้อนิ้วมือ",
       "cz": "kotník na ruce",
       "sk": "kĺb na ruke",
-      "th": "ข้อนิ้วมือ",
       "czph": "khó njú mú",
       "skph": "khó njú mú"
     },
     {
+      "id": "w_54_4",
+      "th": "นิ้วโปง",
       "cz": "palec",
       "sk": "palec",
-      "th": "นิ้วโปง",
       "czph": "njú póng",
       "skph": "njú póng"
     },
     {
+      "id": "w_54_5",
+      "th": "นิ้วชี้",
       "cz": "ukazovák",
       "sk": "ukazovák",
-      "th": "นิ้วชี้",
       "czph": "njú čí",
       "skph": "njú čí"
     },
     {
+      "id": "w_54_6",
+      "th": "นิ้วกลาง",
       "cz": "prostředník",
       "sk": "prostredník",
-      "th": "นิ้วกลาง",
       "czph": "njú kláng",
       "skph": "njú kláng"
     },
     {
+      "id": "w_54_7",
+      "th": "นิ้วนาง",
       "cz": "prsteník",
       "sk": "prsteno",
-      "th": "นิ้วนาง",
       "czph": "njú náng",
       "skph": "njú náng"
     },
     {
+      "id": "w_54_8",
+      "th": "นิ้วก้อย",
       "cz": "malík, malíček",
       "sk": "malík, malíček",
-      "th": "นิ้วก้อย",
       "czph": "njú kój",
       "skph": "njú kój"
     },
     {
+      "id": "w_54_9",
+      "th": "เล็บ",
       "cz": "nehet",
       "sk": "nehet",
-      "th": "เล็บ",
       "czph": "lep",
       "skph": "lep"
     },
     {
+      "id": "w_54_10",
+      "th": "เล็บเท้า",
       "cz": "nehet na noze",
       "sk": "nehet na nohe",
-      "th": "เล็บเท้า",
       "czph": "lep tháu",
       "skph": "lep tháu"
     },
     {
+      "id": "w_54_11",
+      "th": "นิ้วหัวแม่เท้า",
       "cz": "palec na noze",
       "sk": "palec na nohe",
-      "th": "นิ้วหัวแม่เท้า",
       "czph": "njú hua mé tháu",
       "skph": "njú hua mé tháu"
     },
     {
+      "id": "w_54_12",
+      "th": "นิ้วเท้า",
       "cz": "prst na noze",
       "sk": "prst na nohe",
-      "th": "นิ้วเท้า",
       "czph": "njú tháu",
       "skph": "njú tháu"
     },
     {
+      "id": "w_54_13",
+      "th": "ข้อเท้า",
       "cz": "kotník na noze",
       "sk": "kĺb na nohe",
-      "th": "ข้อเท้า",
       "czph": "khó tháu",
       "skph": "khó tháu"
     },
     {
+      "id": "w_54_14",
+      "th": "ส้นเท้า",
       "cz": "pata",
       "sk": "pata",
-      "th": "ส้นเท้า",
       "czph": "son tháu",
       "skph": "son tháu"
     },
     {
+      "id": "w_54_15",
+      "th": "หลังเท้า",
       "cz": "klenba nohy",
       "sk": "klenba nohy",
-      "th": "หลังเท้า",
       "czph": "lang tháu",
       "skph": "lang tháu"
     },
     {
+      "id": "w_54_16",
+      "th": "ฝ็าเท้า",
       "cz": "chodidlo",
       "sk": "chodidlo",
-      "th": "ฝ็าเท้า",
       "czph": "fá tháu",
       "skph": "fá tháu"
     },
     {
+      "id": "w_54_17",
+      "th": "อวัยวะภายใน",
       "cz": "vnitřní orgány",
       "sk": "vnútorné orgány",
-      "th": "อวัยวะภายใน",
       "czph": "avaj java pháj naj",
       "skph": "avaj java pháj naj"
     },
     {
+      "id": "w_54_18",
+      "th": "หัวใจ",
       "cz": "srdce",
       "sk": "srdce",
-      "th": "หัวใจ",
       "czph": "húa džaj",
       "skph": "húa džaj"
     },
     {
+      "id": "w_54_19",
+      "th": "ปอด",
       "cz": "plíce",
       "sk": "plíce",
-      "th": "ปอด",
       "czph": "pót",
       "skph": "pót"
     }
   ],
   "sentences": [
     {
+      "id": "s_54_0",
       "th": "ฉันเจ็บแขนข้างขวาค่ะ",
       "cz": "Bolí mě pravá ruka.",
       "sk": "Bolí ma pravá ruka.",
-      "czph": "čan džep khén kháng khvá kha"
+      "czph": "čan džep khén kháng khvá kha",
+      "skph": "čan džep khén kháng khvá kha"
     },
     {
+      "id": "s_54_1",
       "th": "เขาเตะฟุตบอลจนเจ็บขาครับ",
       "cz": "Kopal do míče, až ho bolela noha.",
       "sk": "Kopal do lopty, až ho bolela noha.",
-      "czph": "khau te futbón džon džep khá khrap"
+      "czph": "khau te futbón džon džep khá khrap",
+      "skph": "khau te futbón džon džep khá khrap"
     },
     {
+      "id": "s_54_2",
       "th": "หัวใจเต้นแรงมาก",
       "cz": "Srdce mi bije velmi silně.",
       "sk": "Srdce mi bije veľmi silno.",
-      "czph": "húa džaj tén réng mák"
+      "czph": "húa džaj tén réng mák",
+      "skph": "húa džaj tén réng mák"
     },
     {
+      "id": "s_54_3",
       "th": "กรุณาล้างมือให้สะอาดค่ะ",
       "cz": "Prosím, umyjte si ruce.",
       "sk": "Prosím, umyte si ruky.",
-      "czph": "kun ná láng mü haj sa át kha"
+      "czph": "kun ná láng mü haj sa át kha",
+      "skph": "kun ná láng mü haj sa át kha"
     },
     {
+      "id": "s_54_4",
       "th": "นิ้วมือของฉันเป็นแผลครับ",
       "cz": "Mám zranění na prstu.",
       "sk": "Mám zranenie na prste.",
-      "czph": "nyu mü khóng čan pen phén khrap"
+      "czph": "nyu mü khóng čan pen phén khrap",
+      "skph": "nyu mü khóng čan pen phén khrap"
     }
   ]
 }

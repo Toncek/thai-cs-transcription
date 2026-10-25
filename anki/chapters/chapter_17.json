@@ -1,181 +1,210 @@
 {
-  "chapter_id": 17,
-  "title_cz": "Spojky, předložky",
-  "title_sk": "Spojky, předložky",
-  "title_th": "Spojky, předložky",
-  "level": "mírně pokročilý",
+  "id": 17,
+  "blockId": 2,
+  "name": "Spojky, předložky",
+  "orderIndex": 16,
   "words": [
     {
+      "id": "w_17_0",
+      "th": "สันธาน, บุพบท",
       "cz": "spojky,předložky",
       "sk": "spojky,predložky",
-      "th": "สันธาน, บุพบท",
       "czph": "san thán, bup bot",
       "skph": "san thán, bup bot"
     },
     {
+      "id": "w_17_1",
+      "th": "และ",
       "cz": "a",
       "sk": "a",
-      "th": "และ",
       "czph": "le",
       "skph": "le"
     },
     {
+      "id": "w_17_2",
+      "th": "กับ",
       "cz": "s",
       "sk": "s",
-      "th": "กับ",
       "czph": "kap",
       "skph": "kap"
     },
     {
+      "id": "w_17_3",
+      "th": "แต่",
       "cz": "ale",
       "sk": "ale",
-      "th": "แต่",
       "czph": "té",
       "skph": "té"
     },
     {
+      "id": "w_17_4",
+      "th": "หรือ",
       "cz": "nebo",
       "sk": "alebo",
-      "th": "หรือ",
       "czph": "rú",
       "skph": "rú"
     },
     {
+      "id": "w_17_5",
+      "th": "ว่า",
       "cz": "že",
       "sk": "že",
-      "th": "ว่า",
       "czph": "vá",
       "skph": "vá"
     },
     {
+      "id": "w_17_6",
+      "th": "โดยไม่",
       "cz": "bez",
       "sk": "bez",
-      "th": "โดยไม่",
       "czph": "dój maj",
       "skph": "dój maj"
     },
     {
+      "id": "w_17_7",
+      "th": "เว้น",
       "cz": "kromě",
       "sk": "okrem",
-      "th": "เว้น",
       "czph": "vén",
       "skph": "vén"
     },
     {
+      "id": "w_17_8",
+      "th": "เว้นแต่",
       "cz": "kromě",
       "sk": "okrem",
-      "th": "เว้นแต่",
       "czph": "vén té",
       "skph": "vén té"
     },
     {
+      "id": "w_17_9",
+      "th": "ยกเว้น",
       "cz": "kromě",
       "sk": "okrem",
-      "th": "ยกเว้น",
       "czph": "jok vén",
       "skph": "jok vén"
     },
     {
+      "id": "w_17_10",
+      "th": "จาก",
       "cz": "z (odkud)",
       "sk": "z (odkiaľ)",
-      "th": "จาก",
       "czph": "džák",
       "skph": "džák"
     },
     {
+      "id": "w_17_11",
+      "th": "ใน",
       "cz": "v (uvnitř)",
       "sk": "v (vnútri)",
-      "th": "ใน",
       "czph": "naj",
       "skph": "naj"
     },
     {
+      "id": "w_17_12",
+      "th": "ภายใน",
       "cz": "v",
       "sk": "v",
-      "th": "ภายใน",
       "czph": "pháj naj",
       "skph": "pháj naj"
     },
     {
+      "id": "w_17_13",
+      "th": "บน",
       "cz": "na",
       "sk": "na",
-      "th": "บน",
       "czph": "bon",
       "skph": "bon"
     },
     {
+      "id": "w_17_14",
+      "th": "ใต้",
       "cz": "pod",
       "sk": "pod",
-      "th": "ใต้",
       "czph": "táj",
-      "skph": "taj"
+      "skph": "táj"
     },
     {
+      "id": "w_17_15",
+      "th": "ที",
       "cz": "do (místně)",
       "sk": "do (miestne)",
-      "th": "ที",
       "czph": "thý",
       "skph": "thý"
     },
     {
+      "id": "w_17_16",
+      "th": "ทิศ",
       "cz": "k (směrem k …)",
       "sk": "k (smerom k …)",
-      "th": "ทิศ",
       "czph": "thyt",
       "skph": "thyt"
     },
     {
+      "id": "w_17_17",
+      "th": "ตาม",
       "cz": "podél, po",
       "sk": "popri, po",
-      "th": "ตาม",
       "czph": "thám",
       "skph": "thám"
     },
     {
+      "id": "w_17_18",
+      "th": "ทาง",
       "cz": "čím, s čím, přes, skrz",
       "sk": "čím, s čím, cez, skrz",
-      "th": "ทาง",
       "czph": "tháng",
       "skph": "tháng"
     },
     {
+      "id": "w_17_19",
+      "th": "ด้วย",
       "cz": "čím (pomocí čeho)",
       "sk": "čím (pomocou čoho)",
-      "th": "ด้วย",
       "czph": "dúaj",
       "skph": "dúaj"
     }
   ],
   "sentences": [
     {
+      "id": "s_17_0",
       "th": "คำนี้แปลว่าอะไรครับ",
       "cz": "Co znamená toto slovo?",
       "sk": "Čo znamená toto slovo?",
-      "czph": "kham ný pén vá a raj khrap"
+      "czph": "kham ný pén vá a raj khrap",
+      "skph": "kham ný pén vá a raj khrap"
     },
     {
+      "id": "s_17_1",
       "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
       "cz": "Učím se thajsky.",
       "sk": "Učím sa po thajsky.",
-      "czph": "čan kam lang rýjan phá sá thaj kha"
+      "czph": "čan kam lang rýjan phá sá thaj kha",
+      "skph": "čan kam lang rýjan phá sá thaj kha"
     },
     {
+      "id": "s_17_2",
       "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
       "cz": "Thajská výslovnost je trochu těžká.",
       "sk": "Thajská výslovnosť je trochu ťažká.",
-      "czph": "phá sá thaj aok siang ják nyt nój"
+      "czph": "phá sá thaj aok siang ják nyt nój",
+      "skph": "phá sá thaj aok siang ják nyt nój"
     },
     {
+      "id": "s_17_3",
       "th": "ฉันเข้าใจแล้วครับ",
       "cz": "Už rozumím.",
       "sk": "Už rozumiem.",
-      "czph": "čan khao džaj léu khrap"
+      "czph": "čan khao džaj léu khrap",
+      "skph": "čan khao džaj léu khrap"
     },
     {
+      "id": "s_17_4",
       "th": "ขอบคุณที่สอนฉันค่ะ",
       "cz": "Děkuji, že mě učíte.",
       "sk": "Ďakujem, že ma učíte.",
-      "czph": "khóp khun thí són čan kha"
+      "czph": "khóp khun thí són čan kha",
+      "skph": "khóp khun thí són čan kha"
     }
   ]
 }

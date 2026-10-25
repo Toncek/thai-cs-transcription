@@ -1,181 +1,210 @@
 {
-  "chapter_id": 67,
-  "title_cz": "Banka",
-  "title_sk": "Banka",
-  "title_th": "Banka",
-  "level": "pokročilý",
+  "id": 67,
+  "blockId": 7,
+  "name": "Banka",
+  "orderIndex": 66,
   "words": [
     {
+      "id": "w_67_0",
+      "th": "ธนาคาร",
       "cz": "banka",
       "sk": "banka",
-      "th": "ธนาคาร",
       "czph": "thanákhán",
       "skph": "thanákhán"
     },
     {
+      "id": "w_67_1",
+      "th": "เคาน์เตอร์ / ช่อง",
       "cz": "přepážka, pult",
       "sk": "prepážka, pult",
-      "th": "เคาน์เตอร์ / ช่อง",
       "czph": "kháuté, čóng",
       "skph": "kháuté, čóng"
     },
     {
+      "id": "w_67_2",
+      "th": "พนักงานธนาคาร",
       "cz": "bankovní úředník",
       "sk": "bankovní úředník",
-      "th": "พนักงานธนาคาร",
       "czph": "phanak ngán thanákhán",
       "skph": "phanak ngán thanákhán"
     },
     {
+      "id": "w_67_3",
+      "th": "สมุดฝากเงิน",
       "cz": "vkladní knížka",
       "sk": "vkladová knižka",
-      "th": "สมุดฝากเงิน",
       "czph": "samut fák ngén",
       "skph": "samut fák ngén"
     },
     {
+      "id": "w_67_4",
+      "th": "สมุดบัญชี",
       "cz": "vkladní knížka",
       "sk": "vkladová knižka",
-      "th": "สมุดบัญชี",
       "czph": "samut bančí",
       "skph": "samut bančí"
     },
     {
+      "id": "w_67_5",
+      "th": "ชื่อบัญชี",
       "cz": "jméno účtu",
       "sk": "názov účtu",
-      "th": "ชื่อบัญชี",
       "czph": "čú bančí",
       "skph": "čú bančí"
     },
     {
+      "id": "w_67_6",
+      "th": "สาขา",
       "cz": "filiálka, expozitura",
       "sk": "pobočka, výdaj",
-      "th": "สาขา",
       "czph": "sákhá",
       "skph": "sákhá"
     },
     {
+      "id": "w_67_7",
+      "th": "เลขที่บัญชี",
       "cz": "číslo účtu",
       "sk": "číslo účtu",
-      "th": "เลขที่บัญชี",
       "czph": "lékthý bančí",
       "skph": "lékthý bančí"
     },
     {
+      "id": "w_67_8",
+      "th": "ที่อยู่",
       "cz": "adresa",
       "sk": "adresa",
-      "th": "ที่อยู่",
       "czph": "thý jú",
       "skph": "thý jú"
     },
     {
+      "id": "w_67_9",
+      "th": "ฝากเงิน",
       "cz": "vklad (peněz)",
       "sk": "vklad (peňazí)",
-      "th": "ฝากเงิน",
       "czph": "fák ngén",
       "skph": "fák ngén"
     },
     {
+      "id": "w_67_10",
+      "th": "ถอนเงิน",
       "cz": "výběr (peněz)",
       "sk": "výber (peňazí)",
-      "th": "ถอนเงิน",
       "czph": "thón ngén",
       "skph": "thón ngén"
     },
     {
+      "id": "w_67_11",
+      "th": "ยอดคงเหลือในบัญชี",
       "cz": "zůstatek na účtu",
       "sk": "zostatok na účte",
-      "th": "ยอดคงเหลือในบัญชี",
       "czph": "jót khong lúa naj bančí",
       "skph": "jót khong lúa naj bančí"
     },
     {
+      "id": "w_67_12",
+      "th": "บัตรเอทีเอ็ม",
       "cz": "kreditní karta ATM",
       "sk": "kreditná karta ATM",
-      "th": "บัตรเอทีเอ็ม",
       "czph": "bat é thý em",
       "skph": "bat é thý em"
     },
     {
+      "id": "w_67_13",
+      "th": "ตู้เอทีเอ็ม",
       "cz": "bankomat ATM",
       "sk": "bankomat ATM",
-      "th": "ตู้เอทีเอ็ม",
       "czph": "tú é thý em",
       "skph": "tú é thý em"
     },
     {
+      "id": "w_67_14",
+      "th": "เครื่องเอทีเอ็ม",
       "cz": "bankomat ATM",
       "sk": "bankomat ATM",
-      "th": "เครื่องเอทีเอ็ม",
       "czph": "khrúang é thý em",
       "skph": "khrúang é thý em"
     },
     {
+      "id": "w_67_15",
+      "th": "บัตรเครดิต",
       "cz": "kreditní karta",
       "sk": "kreditná karta",
-      "th": "บัตรเครดิต",
       "czph": "bat khrédyt",
       "skph": "bat khrédyt"
     },
     {
+      "id": "w_67_16",
+      "th": "ลายเซ็น",
       "cz": "podpis",
       "sk": "podpis",
-      "th": "ลายเซ็น",
       "czph": "láj sen",
       "skph": "láj sen"
     },
     {
+      "id": "w_67_17",
+      "th": "เช็ค",
       "cz": "šek",
       "sk": "šek",
-      "th": "เช็ค",
       "czph": "čék",
       "skph": "čék"
     },
     {
+      "id": "w_67_18",
+      "th": "ตู้นิรภัย",
       "cz": "trezor",
       "sk": "trezor",
-      "th": "ตู้นิรภัย",
       "czph": "tú nyraphaj",
       "skph": "tú nyraphaj"
     },
     {
+      "id": "w_67_19",
+      "th": "เงินสด",
       "cz": "hotovost, peníze",
       "sk": "hotovosť, peniaze",
-      "th": "เงินสด",
       "czph": "ngén sot",
       "skph": "ngén sot"
     }
   ],
   "sentences": [
     {
+      "id": "s_67_0",
       "th": "ฉันต้องการเปิดบัญชีใหม่ค่ะ",
       "cz": "Chtěla bych si otevřít nový účet.",
       "sk": "Chcela by som si otvoriť nový účet.",
-      "czph": "čan tóng kán pöt ban čí maj kha"
+      "czph": "čan tóng kán pöt ban čí maj kha",
+      "skph": "čan tóng kán pöt ban čí maj kha"
     },
     {
+      "id": "s_67_1",
       "th": "ตู้เอทีเอ็มอยู่ข้างนอกครับ",
       "cz": "Bankomat je venku.",
       "sk": "Bankomat je vonku.",
-      "czph": "tú é thý em jú kháng nók khrap"
+      "czph": "tú é thý em jú kháng nók khrap",
+      "skph": "tú é thý em jú kháng nók khrap"
     },
     {
+      "id": "s_67_2",
       "th": "ขอถอนเงินสองพันบาทนะคะ",
       "cz": "Chtěla bych vybrat dva tisíce bahtů.",
       "sk": "Chcela by som vybrať dvetisíc bahtov.",
-      "czph": "khó thón ngén sóng phan bát na kha"
+      "czph": "khó thón ngén sóng phan bát na kha",
+      "skph": "khó thón ngén sóng phan bát na kha"
     },
     {
+      "id": "s_67_3",
       "th": "อัตราแลกเปลี่ยนวันนี้เท่าไหร่ครับ",
       "cz": "Jaký je dnešní směnný kurz?",
       "sk": "Aký je dnešný výmenný kurz?",
-      "czph": "atrá lék plíjan van ný thao raj khrap"
+      "czph": "atrá lék plíjan van ný thao raj khrap",
+      "skph": "atrá lék plíjan van ný thao raj khrap"
     },
     {
+      "id": "s_67_4",
       "th": "รับบัตรเครดิตไหมคะ",
       "cz": "Přijímáte kreditní karty?",
       "sk": "Prijímate kreditné karty?",
-      "czph": "rap bat khrédyt maj kha"
+      "czph": "rap bat khrédyt maj kha",
+      "skph": "rap bat khrédyt maj kha"
     }
   ]
 }

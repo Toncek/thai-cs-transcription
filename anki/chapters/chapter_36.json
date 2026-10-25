@@ -1,181 +1,210 @@
 {
-  "chapter_id": 36,
-  "title_cz": "Koníčky, záliby",
-  "title_sk": "Koníčky, záliby",
-  "title_th": "Koníčky, záliby",
-  "level": "mírně pokročilý",
+  "id": 36,
+  "blockId": 4,
+  "name": "Koníčky, záliby",
+  "orderIndex": 35,
   "words": [
     {
+      "id": "w_36_0",
+      "th": "งานอดิเรก",
       "cz": "hobby, koníčky",
       "sk": "hobby, koníčky",
-      "th": "งานอดิเรก",
       "czph": "ngán adýrek",
       "skph": "ngán adýrek"
     },
     {
+      "id": "w_36_1",
+      "th": "สะสมแสตมป",
       "cz": "sbírat známky (pošt.)",
       "sk": "zbierať známky (pošt.)",
-      "th": "สะสมแสตมป",
       "czph": "sasom satém",
       "skph": "sasom satém"
     },
     {
+      "id": "w_36_2",
+      "th": "อ่านหนังสือ",
       "cz": "číst knihu",
       "sk": "číst knihu",
-      "th": "อ่านหนังสือ",
       "czph": "án nangsú",
       "skph": "án nangsú"
     },
     {
+      "id": "w_36_3",
+      "th": "ฟังดนตรี",
       "cz": "poslouchat hudbu",
       "sk": "počúvať hudbu",
-      "th": "ฟังดนตรี",
       "czph": "fang dontrý",
       "skph": "fang dontrý"
     },
     {
+      "id": "w_36_4",
+      "th": "ดูภาพยนตร์",
       "cz": "sledovat film (dívat se)",
       "sk": "sledovať film (pozerať sa)",
-      "th": "ดูภาพยนตร์",
       "czph": "dú pháphajon",
       "skph": "dú pháphajon"
     },
     {
+      "id": "w_36_5",
+      "th": "ทําอาหาร",
       "cz": "vařit",
       "sk": "variť",
-      "th": "ทําอาหาร",
       "czph": "tham áhán",
       "skph": "tham áhán"
     },
     {
+      "id": "w_36_6",
+      "th": "เขียนพู่กันจีน",
       "cz": "psát (kaligraficky)",
       "sk": "písať (kaligraficky)",
-      "th": "เขียนพู่กันจีน",
       "czph": "khýjan phúkan džín",
       "skph": "khýjan phúkan džín"
     },
     {
+      "id": "w_36_7",
+      "th": "จัดดอกไม้",
       "cz": "aranžovat květiny",
       "sk": "aranžovať kvety",
-      "th": "จัดดอกไม้",
       "czph": "džat dókmáj",
       "skph": "džat dókmáj"
     },
     {
+      "id": "w_36_8",
+      "th": "กีฬาทางนํ้า",
       "cz": "vodní sporty (dělat)",
       "sk": "vodní sporty (dělat)",
-      "th": "กีฬาทางนํ้า",
       "czph": "kýlá tháng nám",
       "skph": "kýlá tháng nám"
     },
     {
+      "id": "w_36_9",
+      "th": "หมากล้อม",
       "cz": "hrát go",
       "sk": "hrať go",
-      "th": "หมากล้อม",
       "czph": "mák lóm",
       "skph": "mák lóm"
     },
     {
+      "id": "w_36_10",
+      "th": "หมากรุก",
       "cz": "hrát šachy",
       "sk": "hrať šachy",
-      "th": "หมากรุก",
       "czph": "mák ruk",
       "skph": "mák ruk"
     },
     {
+      "id": "w_36_11",
+      "th": "หมากฮอส",
       "cz": "hrát dámu",
       "sk": "hrať dámy",
-      "th": "หมากฮอส",
       "czph": "mák hót",
       "skph": "mák hót"
     },
     {
+      "id": "w_36_12",
+      "th": "ดํานํ้า",
       "cz": "potápět se",
       "sk": "potápať sa",
-      "th": "ดํานํ้า",
       "czph": "dam nám",
       "skph": "dam nám"
     },
     {
+      "id": "w_36_13",
+      "th": "กระดานโต้คลื่น",
       "cz": "surfovat",
       "sk": "surfovať",
-      "th": "กระดานโต้คลื่น",
       "czph": "kradán tó khlún",
       "skph": "kradán tó khlún"
     },
     {
+      "id": "w_36_14",
+      "th": "สะสมเหรียญ",
       "cz": "sbírat mince",
       "sk": "sbírat mince",
-      "th": "สะสมเหรียญ",
       "czph": "sasom rýjan",
       "skph": "sasom rýjan"
     },
     {
+      "id": "w_36_15",
+      "th": "ดูโทรทัศน์",
       "cz": "sledovat TV (dívat se)",
       "sk": "sledovať TV (pozerať sa)",
-      "th": "ดูโทรทัศน์",
       "czph": "dú thórathat",
       "skph": "dú thórathat"
     },
     {
+      "id": "w_36_16",
+      "th": "ตกปลา",
       "cz": "rybařit",
       "sk": "rybárčiť",
-      "th": "ตกปลา",
       "czph": "tok plá",
       "skph": "tok plá"
     },
     {
+      "id": "w_36_17",
+      "th": "ปลูกต้นไม้",
       "cz": "zahradničit",
       "sk": "záhradkárčiť",
-      "th": "ปลูกต้นไม้",
       "czph": "plúk tonmáj",
       "skph": "plúk tonmáj"
     },
     {
+      "id": "w_36_18",
+      "th": "เลี้ยงสัตว์",
       "cz": "chovat zvířata",
       "sk": "chovať zvieratá",
-      "th": "เลี้ยงสัตว์",
       "czph": "líjang sat",
       "skph": "líjang sat"
     },
     {
+      "id": "w_36_19",
+      "th": "ท่องเที่ยว",
       "cz": "cestovat",
       "sk": "cestovať",
-      "th": "ท่องเที่ยว",
       "czph": "thóng thýjau",
       "skph": "thóng thýjau"
     }
   ],
   "sentences": [
     {
+      "id": "s_36_0",
       "th": "งานอดิเรกของฉันคือการวาดภาพค่ะ",
       "cz": "Mým koníčkem je malování.",
       "sk": "Mojím koníčkom je maľovanie.",
-      "czph": "ngán adýrek khóng čan khü kán vát pháp kha"
+      "czph": "ngán adýrek khóng čan khü kán vát pháp kha",
+      "skph": "ngán adýrek khóng čan khü kán vát pháp kha"
     },
     {
+      "id": "s_36_1",
       "th": "เขาชอบอ่านหนังสือเวลาว่างครับ",
       "cz": "Ve volném čase rád čte knihy.",
       "sk": "Vo voľnom čase rád číta knihy.",
-      "czph": "khau čóp án nangsú velá váng khrap"
+      "czph": "khau čóp án nangsú velá váng khrap",
+      "skph": "khau čóp án nangsú velá váng khrap"
     },
     {
+      "id": "s_36_2",
       "th": "ฉันชอบถ่ายรูปวิวสวยๆ",
       "cz": "Ráda fotím krásné scenérie.",
       "sk": "Rada fotím krásne scenérie.",
-      "czph": "čan čóp tháj rúp viu suaj suaj"
+      "czph": "čan čóp tháj rúp viu suaj suaj",
+      "skph": "čan čóp tháj rúp viu suaj suaj"
     },
     {
+      "id": "s_36_3",
       "th": "เราไปตกปลากันวันหยุดครับ",
       "cz": "Ve svátek jezdíme na ryby.",
       "sk": "Cez sviatok chodíme na ryby.",
-      "czph": "rao paj tok plá kan van jut khrap"
+      "czph": "rao paj tok plá kan van jut khrap",
+      "skph": "rao paj tok plá kan van jut khrap"
     },
     {
+      "id": "s_36_4",
       "th": "คุณชอบทำสวนไหมคะ",
       "cz": "Baví tě zahradničení?",
       "sk": "Baví ťa záhradníčenie?",
-      "czph": "khun čóp tham suan maj kha"
+      "czph": "khun čóp tham suan maj kha",
+      "skph": "khun čóp tham suan maj kha"
     }
   ]
 }

@@ -1,181 +1,210 @@
 {
-  "chapter_id": 40,
-  "title_cz": "Šaty",
-  "title_sk": "Šaty",
-  "title_th": "Šaty",
-  "level": "pokročilý",
+  "id": 40,
+  "blockId": 4,
+  "name": "Šaty",
+  "orderIndex": 39,
   "words": [
     {
+      "id": "w_40_0",
+      "th": "ชุด",
       "cz": "šaty",
       "sk": "šaty",
-      "th": "ชุด",
       "czph": "čut",
       "skph": "čut"
     },
     {
+      "id": "w_40_1",
+      "th": "ชุดแซก",
       "cz": "šaty dámské (jednodílné)",
       "sk": "dámske šaty (jednodielové)",
-      "th": "ชุดแซก",
       "czph": "čut saék",
       "skph": "čut saék"
     },
     {
+      "id": "w_40_2",
+      "th": "ชุดราตรี",
       "cz": "šaty dámské (večerní, dlouhé)",
       "sk": "šaty dámské (večerní, dlouhé)",
-      "th": "ชุดราตรี",
       "czph": "čut rátrý",
       "skph": "čut rátrý"
     },
     {
+      "id": "w_40_3",
+      "th": "ชุดคลุมท้อง",
       "cz": "šaty (těhotenské)",
       "sk": "šaty (tehotenské)",
-      "th": "ชุดคลุมท้อง",
       "czph": "čut khlum thóng",
       "skph": "čut khlum thóng"
     },
     {
+      "id": "w_40_4",
+      "th": "เสื้อผู้หณิง",
       "cz": "blůza (dámská)",
       "sk": "blúzka (dámska)",
-      "th": "เสื้อผู้หณิง",
       "czph": "súa phújing",
       "skph": "súa phújing"
     },
     {
+      "id": "w_40_5",
+      "th": "กระโปรง",
       "cz": "sukně",
       "sk": "sukňa",
-      "th": "กระโปรง",
       "czph": "krapróng",
       "skph": "krapróng"
     },
     {
+      "id": "w_40_6",
+      "th": "เสื้อเชิ้ต",
       "cz": "košile",
       "sk": "košeľa",
-      "th": "เสื้อเชิ้ต",
       "czph": "súa (čoét)",
       "skph": "súa (čoét)"
     },
     {
+      "id": "w_40_7",
+      "th": "เสื้อเชิ้ตแขนสั้น",
       "cz": "košile s krátkým rukávem",
       "sk": "košeľa s krátkym rukávom",
-      "th": "เสื้อเชิ้ตแขนสั้น",
       "czph": "súa čoét khaén san",
       "skph": "súa čoét khaén san"
     },
     {
+      "id": "w_40_8",
+      "th": "เนคไท",
       "cz": "kravata",
       "sk": "kravata",
-      "th": "เนคไท",
       "czph": "nék thaj",
       "skph": "nék thaj"
     },
     {
+      "id": "w_40_9",
+      "th": "เข็มขัด",
       "cz": "pásek, řemen (u kalhot)",
       "sk": "pásek, remienok (pri nohaviciach)",
-      "th": "เข็มขัด",
       "czph": "khem khat",
       "skph": "khem khat"
     },
     {
+      "id": "w_40_10",
+      "th": "กางเกง",
       "cz": "kalhoty",
       "sk": "nohavice",
-      "th": "กางเกง",
       "czph": "káng kéng",
       "skph": "káng kéng"
     },
     {
+      "id": "w_40_11",
+      "th": "กางเกงขาสั้น",
       "cz": "kalhoty (krátké)",
       "sk": "krátke nohavice",
-      "th": "กางเกงขาสั้น",
       "czph": "káng kéng khá san",
       "skph": "káng kéng khá san"
     },
     {
+      "id": "w_40_12",
+      "th": "รองเท้า",
       "cz": "boty",
       "sk": "topánky",
-      "th": "รองเท้า",
       "czph": "róng thau",
       "skph": "róng thau"
     },
     {
+      "id": "w_40_13",
+      "th": "รองเท้าแตะ",
       "cz": "sandály",
       "sk": "sandále",
-      "th": "รองเท้าแตะ",
       "czph": "róng thau tae",
       "skph": "róng thau tae"
     },
     {
+      "id": "w_40_14",
+      "th": "การแต่งกาย",
       "cz": "oblek",
       "sk": "oblek",
-      "th": "การแต่งกาย",
       "czph": "kán taéng káj",
       "skph": "kán taéng káj"
     },
     {
+      "id": "w_40_15",
+      "th": "แต่งกายชุดสากถ",
       "cz": "v obleku (společenském)",
       "sk": "v obleku (spoločenskom)",
-      "th": "แต่งกายชุดสากถ",
       "czph": "taéng káj čut sákon",
       "skph": "taéng káj čut sákon"
     },
     {
+      "id": "w_40_16",
+      "th": "หมวก",
       "cz": "čepice",
       "sk": "čapka",
-      "th": "หมวก",
       "czph": "múak",
       "skph": "múak"
     },
     {
+      "id": "w_40_17",
+      "th": "หมวกแก๊ป",
       "cz": "čepice (s kšiltem)",
       "sk": "čapka (so šiltom)",
-      "th": "หมวกแก๊ป",
       "czph": "múak kaép",
       "skph": "múak kaép"
     },
     {
+      "id": "w_40_18",
+      "th": "หมวกปฺก",
       "cz": "klobouk",
       "sk": "klobúk",
-      "th": "หมวกปฺก",
       "czph": "múak pík",
       "skph": "múak pík"
     },
     {
+      "id": "w_40_19",
+      "th": "งอบ",
       "cz": "klobouk (bambusový)",
       "sk": "klobúk (bambusový)",
-      "th": "งอบ",
       "czph": "ngóp",
       "skph": "ngóp"
     }
   ],
   "sentences": [
     {
+      "id": "s_40_0",
       "th": "เสื้อตัวนี้สวยมากค่ะ",
       "cz": "Tato košile je velmi krásná.",
       "sk": "Táto košeľa je veľmi krásna.",
-      "czph": "súa túa ný suaj mák kha"
+      "czph": "súa túa ný suaj mák kha",
+      "skph": "súa túa ný suaj mák kha"
     },
     {
+      "id": "s_40_1",
       "th": "คุณใส่กางเกงไซส์อะไรครับ",
       "cz": "Jakou velikost kalhot nosíš?",
       "sk": "Akú veľkosť nohavíc nosíš?",
-      "czph": "khun saj káng kéng saj a raj khrap"
+      "czph": "khun saj káng kéng saj a raj khrap",
+      "skph": "khun saj káng kéng saj a raj khrap"
     },
     {
+      "id": "s_40_2",
       "th": "กระโปรงยาวสีดำตัวนั้นราคาเท่าไหร่",
       "cz": "Kolik stojí ta dlouhá černá sukně?",
       "sk": "Koľko stojí tá dlhá čierna sukňa?",
-      "czph": "krapróng jáu sí dam túa nan rá khá thao raj"
+      "czph": "krapróng jáu sí dam túa nan rá khá thao raj",
+      "skph": "krapróng jáu sí dam túa nan rá khá thao raj"
     },
     {
+      "id": "s_40_3",
       "th": "ฉันอยากซื้อชุดเดรสใหม่ค่ะ",
       "cz": "Chci si koupit nové šaty.",
       "sk": "Chcem si kúpiť nové šaty.",
-      "czph": "čan ják sú čut dé rot maj kha"
+      "czph": "čan ják sú čut dé rot maj kha",
+      "skph": "čan ják sú čut dé rot maj kha"
     },
     {
+      "id": "s_40_4",
       "th": "เขาชอบใส่เสื้อยืดในวันหยุดครับ",
       "cz": "O víkendech rád nosí trička.",
       "sk": "Cez víkendy rád nosí tričká.",
-      "czph": "khau čóp saj súa jút naj van jut khrap"
+      "czph": "khau čóp saj súa jút naj van jut khrap",
+      "skph": "khau čóp saj súa jút naj van jut khrap"
     }
   ]
 }

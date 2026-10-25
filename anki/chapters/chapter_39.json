@@ -1,181 +1,210 @@
 {
-  "chapter_id": 39,
-  "title_cz": "Počasí",
-  "title_sk": "Počasí",
-  "title_th": "Počasí",
-  "level": "mírně pokročilý",
+  "id": 39,
+  "blockId": 4,
+  "name": "Počasí",
+  "orderIndex": 38,
   "words": [
     {
+      "id": "w_39_0",
+      "th": "อากาศ",
       "cz": "počasí",
       "sk": "počasie",
-      "th": "อากาศ",
       "czph": "ákát",
       "skph": "ákát"
     },
     {
+      "id": "w_39_1",
+      "th": "ฦดูใบไม้ผลิ",
       "cz": "jaro",
       "sk": "jar",
-      "th": "ฦดูใบไม้ผลิ",
       "czph": "rudú bajmáj phli",
       "skph": "rudú bajmáj phli"
     },
     {
+      "id": "w_39_2",
+      "th": "ฦดูร้อน",
       "cz": "léto",
       "sk": "léto",
-      "th": "ฦดูร้อน",
       "czph": "rudú rón",
       "skph": "rudú rón"
     },
     {
+      "id": "w_39_3",
+      "th": "ฦดูฝน",
       "cz": "období dešťů",
       "sk": "dážďové obdobie",
-      "th": "ฦดูฝน",
       "czph": "rudú fon",
       "skph": "rudú fon"
     },
     {
+      "id": "w_39_4",
+      "th": "ฦดูใบไม้ร่วง",
       "cz": "podzim",
       "sk": "jeseň",
-      "th": "ฦดูใบไม้ร่วง",
       "czph": "rudú bajmáj ruang",
       "skph": "rudú bajmáj ruang"
     },
     {
+      "id": "w_39_5",
+      "th": "ฦดูหนาว",
       "cz": "zima",
       "sk": "zima",
-      "th": "ฦดูหนาว",
       "czph": "rudú náu",
       "skph": "rudú náu"
     },
     {
+      "id": "w_39_6",
+      "th": "มีเมฆ",
       "cz": "oblačno",
       "sk": "oblačno",
-      "th": "มีเมฆ",
       "czph": "mí mék",
       "skph": "mí mék"
     },
     {
+      "id": "w_39_7",
+      "th": "มีฝน",
       "cz": "deštivo",
       "sk": "daždivo",
-      "th": "มีฝน",
       "czph": "mí fon",
       "skph": "mí fon"
     },
     {
+      "id": "w_39_8",
+      "th": "ท้องฟาแจ่มใส",
       "cz": "jasno",
       "sk": "jasno",
-      "th": "ท้องฟาแจ่มใส",
       "czph": "thóng fá džemsaj",
       "skph": "thóng fá džemsaj"
     },
     {
+      "id": "w_39_9",
+      "th": "มีลม",
       "cz": "větrno",
       "sk": "veterno",
-      "th": "มีลม",
       "czph": "mí lom",
       "skph": "mí lom"
     },
     {
+      "id": "w_39_10",
+      "th": "มีหิมะ",
       "cz": "sněžení",
       "sk": "snehové zrážky",
-      "th": "มีหิมะ",
       "czph": "mí hyma",
       "skph": "mí hyma"
     },
     {
+      "id": "w_39_11",
+      "th": "ฟาร้อง",
       "cz": "hrom, hromobití",
       "sk": "hromy",
-      "th": "ฟาร้อง",
       "czph": "fá róng",
       "skph": "fá róng"
     },
     {
+      "id": "w_39_12",
+      "th": "ฟาผ่า",
       "cz": "blesk",
       "sk": "blesk",
-      "th": "ฟาผ่า",
       "czph": "fá phá",
       "skph": "fá phá"
     },
     {
+      "id": "w_39_13",
+      "th": "พาย ุ",
       "cz": "bouře",
       "sk": "búrka",
-      "th": "พาย ุ",
       "czph": "pháju",
       "skph": "pháju"
     },
     {
+      "id": "w_39_14",
+      "th": "ลูกเห็บ",
       "cz": "krupobití",
       "sk": "krupobití",
-      "th": "ลูกเห็บ",
       "czph": "lúkhep",
       "skph": "lúkhep"
     },
     {
+      "id": "w_39_15",
+      "th": "อุณหภูนิ",
       "cz": "teplota",
       "sk": "teplota",
-      "th": "อุณหภูนิ",
       "czph": "unhaphúm",
       "skph": "unhaphúm"
     },
     {
+      "id": "w_39_16",
+      "th": "ความกดอากาศสูง",
       "cz": "vysoký tlak, tlaková výše",
       "sk": "vysoký tlak",
-      "th": "ความกดอากาศสูง",
       "czph": "khvám kot ákát súng",
       "skph": "khvám kot ákát súng"
     },
     {
+      "id": "w_39_17",
+      "th": "ความกดอากาศตํ่า",
       "cz": "nízký tlak, tlaková níže",
       "sk": "nízky tlak",
-      "th": "ความกดอากาศตํ่า",
       "czph": "khvám kot ákát tam",
       "skph": "khvám kot ákát tam"
     },
     {
+      "id": "w_39_18",
+      "th": "ความชื้น",
       "cz": "vlhkost",
       "sk": "vlhkosť",
-      "th": "ความชื้น",
       "czph": "khvám čún",
       "skph": "khvám čún"
     },
     {
+      "id": "w_39_19",
+      "th": "อุ่น",
       "cz": "vlažný",
       "sk": "vlažný",
-      "th": "อุ่น",
       "czph": "un",
       "skph": "un"
     }
   ],
   "sentences": [
     {
+      "id": "s_39_0",
       "th": "วันนี้อากาศดีมากเลยครับ",
       "cz": "Dnes je velmi pěkné počasí.",
       "sk": "Dnes je veľmi pekné počasie.",
-      "czph": "van ný ákát dý mák loéj khrap"
+      "czph": "van ný ákát dý mák loéj khrap",
+      "skph": "van ný ákát dý mák loéj khrap"
     },
     {
+      "id": "s_39_1",
       "th": "ฝนตกหนักมากเมื่อคืนนี้",
       "cz": "Včera v noci silně pršelo.",
       "sk": "Včera v noci silno pršalo.",
-      "czph": "fon tok nak mák múa khún ný"
+      "czph": "fon tok nak mák múa khún ný",
+      "skph": "fon tok nak mák múa khún ný"
     },
     {
+      "id": "s_39_2",
       "th": "ฉันไม่ชอบอากาศหนาวค่ะ",
       "cz": "Nemám ráda chladné počasí.",
       "sk": "Nemám rada chladné počasie.",
-      "czph": "čan maj čóp ákát náu kha"
+      "czph": "čan maj čóp ákát náu kha",
+      "skph": "čan maj čóp ákát náu kha"
     },
     {
+      "id": "s_39_3",
       "th": "แดดร้อนจัดตอนบ่าย",
       "cz": "Odpoledne pálí slunce.",
       "sk": "Popoludní páli slnko.",
-      "czph": "dét rón džat tón báj"
+      "czph": "dét rón džat tón báj",
+      "skph": "dét rón džat tón báj"
     },
     {
+      "id": "s_39_4",
       "th": "มีพายุพัดแรงมากครับ",
       "cz": "Foukal velmi silný vítr od bouře.",
       "sk": "Fúkal veľmi silný vietor od búrky.",
-      "czph": "mí phá ju phat réng mák khrap"
+      "czph": "mí phá ju phat réng mák khrap",
+      "skph": "mí phá ju phat réng mák khrap"
     }
   ]
 }

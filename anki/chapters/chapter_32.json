@@ -1,181 +1,210 @@
 {
-  "chapter_id": 32,
-  "title_cz": "Ložnice",
-  "title_sk": "Ložnice",
-  "title_th": "Ložnice",
-  "level": "mírně pokročilý",
+  "id": 32,
+  "blockId": 4,
+  "name": "Ložnice",
+  "orderIndex": 31,
   "words": [
     {
+      "id": "w_32_0",
+      "th": "ห้องนอน",
       "cz": "ložnice",
       "sk": "spálňa",
-      "th": "ห้องนอน",
       "czph": "hóng nón",
       "skph": "hóng nón"
     },
     {
+      "id": "w_32_1",
+      "th": "เตียง",
       "cz": "postel, lůžko",
       "sk": "posteľ, lôžko",
-      "th": "เตียง",
       "czph": "týjang",
       "skph": "týjang"
     },
     {
+      "id": "w_32_2",
+      "th": "หัวเตียง",
       "cz": "čelo postele",
       "sk": "čelo postele",
-      "th": "หัวเตียง",
       "czph": "húa týjang",
       "skph": "húa týjang"
     },
     {
+      "id": "w_32_3",
+      "th": "หมอน",
       "cz": "polštář",
       "sk": "vankúš",
-      "th": "หมอน",
       "czph": "món",
       "skph": "món"
     },
     {
+      "id": "w_32_4",
+      "th": "ปลอกหมอน",
       "cz": "povlak na polštář",
       "sk": "povlak na vankúš",
-      "th": "ปลอกหมอน",
       "czph": "plók món",
       "skph": "plók món"
     },
     {
+      "id": "w_32_5",
+      "th": "ผ้าปูที่นอน",
       "cz": "prostěradlo",
       "sk": "plachtá",
-      "th": "ผ้าปูที่นอน",
       "czph": "phá phú thýnón",
       "skph": "phá phú thýnón"
     },
     {
+      "id": "w_32_6",
+      "th": "ที่นอน",
       "cz": "matrace",
       "sk": "matrac",
-      "th": "ที่นอน",
       "czph": "thý nón",
       "skph": "thý nón"
     },
     {
+      "id": "w_32_7",
+      "th": "ผ้าห่ม",
       "cz": "přikrývka",
       "sk": "prikrývka",
-      "th": "ผ้าห่ม",
       "czph": "phá hom",
       "skph": "phá hom"
     },
     {
+      "id": "w_32_8",
+      "th": "ผ้าคลุมเตียง",
       "cz": "přehoz na postel",
       "sk": "přehoz na postel",
-      "th": "ผ้าคลุมเตียง",
       "czph": "phá khlum týjang",
       "skph": "phá khlum týjang"
     },
     {
+      "id": "w_32_9",
+      "th": "โต๊ะหัวเตียง",
       "cz": "noční stolek",
       "sk": "nočný stolík",
-      "th": "โต๊ะหัวเตียง",
       "czph": "to hua týjang",
       "skph": "to hua týjang"
     },
     {
+      "id": "w_32_10",
+      "th": "นาฬิกาปลุก",
       "cz": "budík",
       "sk": "budík",
-      "th": "นาฬิกาปลุก",
       "czph": "náliká pluk",
       "skph": "náliká pluk"
     },
     {
+      "id": "w_32_11",
+      "th": "โคมไฟตั้งโต๊ะ",
       "cz": "lampa (stolní)",
       "sk": "lampa (stolová)",
-      "th": "โคมไฟตั้งโต๊ะ",
       "czph": "khóm faj tang to",
       "skph": "khóm faj tang to"
     },
     {
+      "id": "w_32_12",
+      "th": "ตู้เสึ้อผ้า",
       "cz": "skříň na šaty, šatník",
       "sk": "skriňa na šaty, šatník",
-      "th": "ตู้เสึ้อผ้า",
       "czph": "tú súa phá",
       "skph": "tú súa phá"
     },
     {
+      "id": "w_32_13",
+      "th": "แอร้",
       "cz": "klimatizace",
       "sk": "klimatizácia",
-      "th": "แอร้",
       "czph": "é",
       "skph": "é"
     },
     {
+      "id": "w_32_14",
+      "th": "โต๊ะ",
       "cz": "stůl",
       "sk": "stůl",
-      "th": "โต๊ะ",
       "czph": "to",
       "skph": "to"
     },
     {
+      "id": "w_32_15",
+      "th": "โต๊ะเครื่องแปง",
       "cz": "toaletní stolek",
       "sk": "toaletný stolík",
-      "th": "โต๊ะเครื่องแปง",
       "czph": "to khrúang péng",
       "skph": "to khrúang péng"
     },
     {
+      "id": "w_32_16",
+      "th": "เก้าอี้โต๊ะเครื่องแปง",
       "cz": "stolička",
       "sk": "stolička",
-      "th": "เก้าอี้โต๊ะเครื่องแปง",
       "czph": "kau í to khrúang péng",
       "skph": "kau í to khrúang péng"
     },
     {
+      "id": "w_32_17",
+      "th": "กระจก",
       "cz": "zrcadlo",
       "sk": "zrkadlo",
-      "th": "กระจก",
       "czph": "kradžok",
       "skph": "kradžok"
     },
     {
+      "id": "w_32_18",
+      "th": "กล่องทิชชู",
       "cz": "krabice s papír. ubr.",
       "sk": "krabica s papierovou úpravou",
-      "th": "กล่องทิชชู",
       "czph": "klóng thytčú",
-      "skph": "klóng thyt čú"
+      "skph": "klóng thytčú"
     },
     {
+      "id": "w_32_19",
+      "th": "แปรง",
       "cz": "kartáč na vlasy",
       "sk": "kefa na vlasy",
-      "th": "แปรง",
       "czph": "préng",
       "skph": "préng"
     }
   ],
   "sentences": [
     {
+      "id": "s_32_0",
       "th": "เตียงนอนของฉันกว้างมากค่ะ",
       "cz": "Moje postel je velmi široká.",
       "sk": "Moja posteľ je veľmi široká.",
-      "czph": "týjang nón khóng čan kváng mák kha"
+      "czph": "týjang nón khóng čan kváng mák kha",
+      "skph": "týjang nón khóng čan kváng mák kha"
     },
     {
+      "id": "s_32_1",
       "th": "ฉันอยากได้หมอนใบใหม่ครับ",
       "cz": "Chtěl bych nový polštář.",
       "sk": "Chcel by som nový vankúš.",
-      "czph": "čan ják daj món baj maj khrap"
+      "czph": "čan ják daj món baj maj khrap",
+      "skph": "čan ják daj món baj maj khrap"
     },
     {
+      "id": "s_32_2",
       "th": "ผ้าห่มนี้อุ่นมาก",
       "cz": "Tato přikrývka je velmi teplá.",
       "sk": "Táto deka je veľmi teplá.",
-      "czph": "phá hom ný un mák"
+      "czph": "phá hom ný un mák",
+      "skph": "phá hom ný un mák"
     },
     {
+      "id": "s_32_3",
       "th": "ปิดโคมไฟก่อนนอนนะคะ",
       "cz": "Před spaním zhasni lampu.",
       "sk": "Pred spaním zhasni lampu.",
-      "czph": "pit khóm faj kón nón na kha"
+      "czph": "pit khóm faj kón nón na kha",
+      "skph": "pit khóm faj kón nón na kha"
     },
     {
+      "id": "s_32_4",
       "th": "นาฬิกาปลุกดังตอนหกโมงเช้า",
       "cz": "Budík zvoní v šest ráno.",
       "sk": "Budík zvoní o šiestej ráno.",
-      "czph": "náliká pluk dang tón hok móng čau"
+      "czph": "náliká pluk dang tón hok móng čau",
+      "skph": "náliká pluk dang tón hok móng čau"
     }
   ]
 }

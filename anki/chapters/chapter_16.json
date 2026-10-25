@@ -1,181 +1,210 @@
 {
-  "chapter_id": 16,
-  "title_cz": "Přídavná jména II",
-  "title_sk": "Přídavná jména II",
-  "title_th": "Přídavná jména II",
-  "level": "mírně pokročilý",
+  "id": 16,
+  "blockId": 2,
+  "name": "Přídavná jména II",
+  "orderIndex": 15,
   "words": [
     {
+      "id": "w_16_0",
+      "th": "เบา",
       "cz": "lehký (váhou)",
       "sk": "ľahký (váhou)",
-      "th": "เบา",
       "czph": "bao",
       "skph": "bao"
     },
     {
+      "id": "w_16_1",
+      "th": "สนุก",
       "cz": "zábavný, příjemný",
       "sk": "zábavný, příjemný",
-      "th": "สนุก",
       "czph": "sanuk",
       "skph": "sanuk"
     },
     {
+      "id": "w_16_2",
+      "th": "หลวม",
       "cz": "volný",
       "sk": "voľný",
-      "th": "หลวม",
       "czph": "luam",
       "skph": "luam"
     },
     {
+      "id": "w_16_3",
+      "th": "คับ",
       "cz": "těsný",
       "sk": "tesný",
-      "th": "คับ",
       "czph": "khap",
       "skph": "khap"
     },
     {
+      "id": "w_16_4",
+      "th": "เผ็ด",
       "cz": "pálivý",
       "sk": "pálivý",
-      "th": "เผ็ด",
       "czph": "phet",
       "skph": "phet"
     },
     {
+      "id": "w_16_5",
+      "th": "เปรี้ยว",
       "cz": "kyselý",
       "sk": "kyselý",
-      "th": "เปรี้ยว",
       "czph": "pryjao",
       "skph": "pryjao"
     },
     {
+      "id": "w_16_6",
+      "th": "หวาน",
       "cz": "sladký",
       "sk": "sladký",
-      "th": "หวาน",
       "czph": "ván",
       "skph": "ván"
     },
     {
+      "id": "w_16_7",
+      "th": "เค็ม",
       "cz": "slaný",
       "sk": "slaný",
-      "th": "เค็ม",
       "czph": "khem",
       "skph": "khem"
     },
     {
+      "id": "w_16_8",
+      "th": "จืด",
       "cz": "lehký, light",
       "sk": "ľahký, light",
-      "th": "จืด",
       "czph": "džút",
       "skph": "džút"
     },
     {
+      "id": "w_16_9",
+      "th": "จัด",
       "cz": "silný",
       "sk": "silný",
-      "th": "จัด",
       "czph": "džat",
       "skph": "džat"
     },
     {
+      "id": "w_16_10",
+      "th": "น่ากลียด",
       "cz": "ošklivý",
       "sk": "škaredý",
-      "th": "น่ากลียด",
       "czph": "ná klijat",
       "skph": "ná klijat"
     },
     {
+      "id": "w_16_11",
+      "th": "สวย",
       "cz": "hezký, krásný",
       "sk": "pekný, krásny",
-      "th": "สวย",
       "czph": "suaj",
       "skph": "suaj"
     },
     {
+      "id": "w_16_12",
+      "th": "สกปรก",
       "cz": "špinavý",
       "sk": "špinavý",
-      "th": "สกปรก",
       "czph": "sok kaprok",
       "skph": "sok kaprok"
     },
     {
+      "id": "w_16_13",
+      "th": "สะอาด",
       "cz": "čistý",
       "sk": "čistý",
-      "th": "สะอาด",
       "czph": "sa át",
       "skph": "sa át"
     },
     {
+      "id": "w_16_14",
+      "th": "เงียบ",
       "cz": "tichý, klidný",
       "sk": "tichý, pokojný",
-      "th": "เงียบ",
       "czph": "ngyjap",
       "skph": "ngyjap"
     },
     {
+      "id": "w_16_15",
+      "th": "อึกทึก, จอแจ",
       "cz": "hlučný",
       "sk": "hlučný",
-      "th": "อึกทึก, จอแจ",
       "czph": "úk kathúk, džódžé",
       "skph": "úk kathúk, džódžé"
     },
     {
+      "id": "w_16_16",
+      "th": "ชอบ",
       "cz": "milý",
       "sk": "milý",
-      "th": "ชอบ",
       "czph": "čóp",
       "skph": "čóp"
     },
     {
+      "id": "w_16_17",
+      "th": "เกลียด",
       "cz": "odporný, nenáviděný",
       "sk": "odporný, nenávidený",
-      "th": "เกลียด",
       "czph": "klijat",
       "skph": "klijat"
     },
     {
+      "id": "w_16_18",
+      "th": "เก่ง",
       "cz": "vynikající, výborný",
       "sk": "vynikajúci, výborný",
-      "th": "เก่ง",
       "czph": "kéng",
       "skph": "kéng"
     },
     {
+      "id": "w_16_19",
+      "th": "ไม่เก่ง",
       "cz": "špatný (výkon)",
       "sk": "špatný (výkon)",
-      "th": "ไม่เก่ง",
       "czph": "maj kéng",
       "skph": "maj kéng"
     }
   ],
   "sentences": [
     {
+      "id": "s_16_0",
       "th": "ผู้ชายคนนั้นสูงมากครับ",
       "cz": "Ten muž je velmi vysoký.",
       "sk": "Ten muž je veľmi vysoký.",
-      "czph": "phú čáj khon nan súng mák khrap"
+      "czph": "phú čáj khon nan súng mák khrap",
+      "skph": "phú čáj khon nan súng mák khrap"
     },
     {
+      "id": "s_16_1",
       "th": "กล่องนี้หนักมาก",
       "cz": "Tato krabice je velmi těžká.",
       "sk": "Táto krabica je veľmi ťažká.",
-      "czph": "klóng ný nak mák"
+      "czph": "klóng ný nak mák",
+      "skph": "klóng ný nak mák"
     },
     {
+      "id": "s_16_2",
       "th": "ห้องนี้สว่างดีค่ะ",
       "cz": "Tento pokoj je pěkně světlý.",
       "sk": "Táto izba je pekne svetlá.",
-      "czph": "hóng ný saváng dý kha"
+      "czph": "hóng ný saváng dý kha",
+      "skph": "hóng ný saváng dý kha"
     },
     {
+      "id": "s_16_3",
       "th": "นั่นเป็นเรื่องสำคัญมากครับ",
       "cz": "To je velmi důležitá věc.",
       "sk": "To je veľmi dôležitá vec.",
-      "czph": "nan pen rúang sam khan mák khrap"
+      "czph": "nan pen rúang sam khan mák khrap",
+      "skph": "nan pen rúang sam khan mák khrap"
     },
     {
+      "id": "s_16_4",
       "th": "ถนนเส้นนี้แคบจัง",
       "cz": "Tato ulice je tak úzká.",
       "sk": "Táto ulica je taká úzka.",
-      "czph": "thanon sén ný khép džang"
+      "czph": "thanon sén ný khép džang",
+      "skph": "thanon sén ný khép džang"
     }
   ]
 }

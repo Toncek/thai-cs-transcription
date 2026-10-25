@@ -1,5 +1,5 @@
-Regenerated on: 2026-05-19 09:49:52
-Total Warnings: 1
+Regenerated on: 2026-10-24 12:41:57
+Total Warnings: 0
 
 # Chapters Summary
 
@@ -28,7 +28,7 @@ Total Warnings: 1
 | 21 | Slova s aj | 20 | 5 | 0 |
 | 22 | Abeceda - souhlásky | 20 | 5 | 0 |
 | 23 | Abeceda - samohlásky | 2 | 5 | 0 |
-| 24 | Kalendář | 20 | 5 | 1 |
+| 24 | Kalendář | 20 | 5 | 0 |
 | 25 | Zvěrokruh | 20 | 5 | 0 |
 | 26 | Rodina, příbuzenské vztahy | 20 | 5 | 0 |
 | 27 | Dům | 20 | 5 | 0 |

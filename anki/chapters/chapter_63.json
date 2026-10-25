@@ -1,181 +1,210 @@
 {
-  "chapter_id": 63,
-  "title_cz": "Zvířata - ptáci, savci",
-  "title_sk": "Zvířata - ptáci, savci",
-  "title_th": "Zvířata - ptáci, savci",
-  "level": "pokročilý",
+  "id": 63,
+  "blockId": 7,
+  "name": "Zvířata - ptáci, savci",
+  "orderIndex": 62,
   "words": [
     {
+      "id": "w_63_0",
+      "th": "สัตว์",
       "cz": "zvířata",
       "sk": "zvieratá",
-      "th": "สัตว์",
       "czph": "sat",
       "skph": "sat"
     },
     {
+      "id": "w_63_1",
+      "th": "สัตว์ปฺก",
       "cz": "ptáci",
       "sk": "vtáky",
-      "th": "สัตว์ปฺก",
       "czph": "sat pik",
       "skph": "sat pik"
     },
     {
+      "id": "w_63_2",
+      "th": "นกอินทรี",
       "cz": "orel",
       "sk": "orel",
-      "th": "นกอินทรี",
       "czph": "nok insí",
       "skph": "nok insí"
     },
     {
+      "id": "w_63_3",
+      "th": "อุ้งเล็บ",
       "cz": "dráp, pařát",
       "sk": "dráp, pařát",
-      "th": "อุ้งเล็บ",
       "czph": "unglep",
       "skph": "unglep"
     },
     {
+      "id": "w_63_4",
+      "th": "จะงอยปาก",
       "cz": "zobák",
       "sk": "zobák",
-      "th": "จะงอยปาก",
       "czph": "džangój pák",
       "skph": "džangój pák"
     },
     {
+      "id": "w_63_5",
+      "th": "ปฺก",
       "cz": "křídlo",
       "sk": "krídlo",
-      "th": "ปฺก",
       "czph": "pík",
       "skph": "pík"
     },
     {
+      "id": "w_63_6",
+      "th": "นกกระจอกเทศ",
       "cz": "pštros",
       "sk": "pštros",
-      "th": "นกกระจอกเทศ",
       "czph": "nok kradžók thét",
       "skph": "nok kradžók thét"
     },
     {
+      "id": "w_63_7",
+      "th": "เหยี่ยว",
       "cz": "jestřáb",
       "sk": "jastrab",
-      "th": "เหยี่ยว",
       "czph": "íjau",
       "skph": "íjau"
     },
     {
+      "id": "w_63_8",
+      "th": "นกฮูก",
       "cz": "sova",
       "sk": "sova",
-      "th": "นกฮูก",
       "czph": "nok húk",
       "skph": "nok húk"
     },
     {
+      "id": "w_63_9",
+      "th": "นกฟลามิงโก้",
       "cz": "plameňák",
       "sk": "plameniak",
-      "th": "นกฟลามิงโก้",
       "czph": "nok flámingkó",
       "skph": "nok flámingkó"
     },
     {
+      "id": "w_63_10",
+      "th": "พังผืดเท้า",
       "cz": "plovací blány",
       "sk": "plávacie blany",
-      "th": "พังผืดเท้า",
       "czph": "phangphút tháu",
       "skph": "phangphút tháu"
     },
     {
+      "id": "w_63_11",
+      "th": "นกยูง",
       "cz": "páv",
       "sk": "páv",
-      "th": "นกยูง",
       "czph": "nok júng",
       "skph": "nok júng"
     },
     {
+      "id": "w_63_12",
+      "th": "หงอน",
       "cz": "hřebínek, chochol",
       "sk": "hrebienok, chochol",
-      "th": "หงอน",
       "czph": "ngón",
       "skph": "ngón"
     },
     {
+      "id": "w_63_13",
+      "th": "นกแร้ง",
       "cz": "sup, kondor",
       "sk": "sup, kondor",
-      "th": "นกแร้ง",
       "czph": "nok réng",
       "skph": "nok réng"
     },
     {
+      "id": "w_63_14",
+      "th": "นกเพนกวิน",
       "cz": "tučňák",
       "sk": "tučňák",
-      "th": "นกเพนกวิน",
       "czph": "nok phenkvin",
       "skph": "nok phenkvin"
     },
     {
+      "id": "w_63_15",
+      "th": "ไก่ฟา",
       "cz": "bažant",
       "sk": "bažant",
-      "th": "ไก่ฟา",
       "czph": "kaj fá",
       "skph": "kaj fá"
     },
     {
+      "id": "w_63_16",
+      "th": "ไก่งวง",
       "cz": "krocan",
       "sk": "krocan",
-      "th": "ไก่งวง",
       "czph": "kaj nguang",
       "skph": "kaj nguang"
     },
     {
+      "id": "w_63_17",
+      "th": "หงส์",
       "cz": "labuť",
       "sk": "labuť",
-      "th": "หงส์",
       "czph": "hong",
       "skph": "hong"
     },
     {
+      "id": "w_63_18",
+      "th": "นกคีรีบูน",
       "cz": "kanárek",
       "sk": "kanárek",
-      "th": "นกคีรีบูน",
       "czph": "nok khýrýbún",
       "skph": "nok khýrýbún"
     },
     {
+      "id": "w_63_19",
+      "th": "นกแก้ว",
       "cz": "papoušek",
       "sk": "papagáj",
-      "th": "นกแก้ว",
       "czph": "nok kaéu",
       "skph": "nok kaéu"
     }
   ],
   "sentences": [
     {
+      "id": "s_63_0",
       "th": "นกแก้วพูดได้ด้วยครับ",
       "cz": "Papoušek umí i mluvit.",
       "sk": "Papagáj vie aj hovoriť.",
-      "czph": "nok kaéu phút daj dúaj khrap"
+      "czph": "nok kaéu phút daj dúaj khrap",
+      "skph": "nok kaéu phút daj dúaj khrap"
     },
     {
+      "id": "s_63_1",
       "th": "สุนัขของฉันชอบเห่าคนแปลกหน้าค่ะ",
       "cz": "Můj pes rád štěká na cizince.",
       "sk": "Môj pes rád šteká na cudzincov.",
-      "czph": "sunak khóng čan čóp hao khon pélk ná kha"
+      "czph": "sunak khóng čan čóp hao khon pélk ná kha",
+      "skph": "sunak khóng čan čóp hao khon pélk ná kha"
     },
     {
+      "id": "s_63_2",
       "th": "แมวชอบนอนบนโซฟา",
       "cz": "Kočky rády spí na pohovce.",
       "sk": "Mačky rady spia na pohovke.",
-      "czph": "maéu čóp nón bon sófá"
+      "czph": "maéu čóp nón bon sófá",
+      "skph": "maéu čóp nón bon sófá"
     },
     {
+      "id": "s_63_3",
       "th": "นกกระจอกเทศวิ่งเร็วมากครับ",
       "cz": "Pštros běží velmi rychle.",
       "sk": "Pštros beží veľmi rýchlo.",
-      "czph": "nok kradžók thét ving reu mák khrap"
+      "czph": "nok kradžók thét ving reu mák khrap",
+      "skph": "nok kradžók thét ving reu mák khrap"
     },
     {
+      "id": "s_63_4",
       "th": "โลมาว่ายน้ำเล่นกันค่ะ",
       "cz": "Delfíni si hrají ve vodě.",
       "sk": "Delfíny sa hrajú vo vode.",
-      "czph": "ló má váj nam lén kan kha"
+      "czph": "ló má váj nam lén kan kha",
+      "skph": "ló má váj nam lén kan kha"
     }
   ]
 }

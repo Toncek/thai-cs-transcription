@@ -1,181 +1,210 @@
 {
-  "chapter_id": 55,
-  "title_cz": "Lidské tělo - kostra",
-  "title_sk": "Lidské tělo - kostra",
-  "title_th": "Lidské tělo - kostra",
-  "level": "pokročilý",
+  "id": 55,
+  "blockId": 6,
+  "name": "Lidské tělo - kostra",
+  "orderIndex": 54,
   "words": [
     {
+      "id": "w_55_0",
+      "th": "ร่างกายมนุษย์",
       "cz": "lidské tělo",
       "sk": "ľudské telo",
-      "th": "ร่างกายมนุษย์",
       "czph": "ráng káj manut",
       "skph": "ráng káj manut"
     },
     {
+      "id": "w_55_1",
+      "th": "โครงกระดกู",
       "cz": "kostra",
       "sk": "kostra",
-      "th": "โครงกระดกู",
       "czph": "khrong kradúk",
       "skph": "khrong kradúk"
     },
     {
+      "id": "w_55_2",
+      "th": "กระโหลกศีรษะ",
       "cz": "lebka",
       "sk": "lebka",
-      "th": "กระโหลกศีรษะ",
       "czph": "kralók sísa",
       "skph": "kralók sísa"
     },
     {
+      "id": "w_55_3",
+      "th": "กระดูกสะบัก",
       "cz": "lopatka",
       "sk": "lopatka",
-      "th": "กระดูกสะบัก",
       "czph": "kradúk sabak",
       "skph": "kradúk sabak"
     },
     {
+      "id": "w_55_4",
+      "th": "กระดูกไหปลาร้า",
       "cz": "klíční kost",
       "sk": "klíčna kost",
-      "th": "กระดูกไหปลาร้า",
       "czph": "kradúk hajplárá",
       "skph": "kradúk hajplárá"
     },
     {
+      "id": "w_55_5",
+      "th": "กระดูกหน้าอก",
       "cz": "prsní kost",
       "sk": "prsná kost",
-      "th": "กระดูกหน้าอก",
       "czph": "kradúk náok",
       "skph": "kradúk náok"
     },
     {
+      "id": "w_55_6",
+      "th": "กระดูกซี่โครง",
       "cz": "žebro",
       "sk": "žebro",
-      "th": "กระดูกซี่โครง",
       "czph": "kradúk síkhróng",
       "skph": "kradúk síkhróng"
     },
     {
+      "id": "w_55_7",
+      "th": "กระดูกสันหลัง",
       "cz": "páteř",
       "sk": "chrbtica",
-      "th": "กระดูกสันหลัง",
       "czph": "kradúk sanlang",
       "skph": "kradúk sanlang"
     },
     {
+      "id": "w_55_8",
+      "th": "กระดูกบั้นเอว",
       "cz": "pánev",
       "sk": "pánev",
-      "th": "กระดูกบั้นเอว",
       "czph": "kradúk ban éu",
       "skph": "kradúk ban éu"
     },
     {
+      "id": "w_55_9",
+      "th": "ลูกสะบ้า",
       "cz": "koleno (jablko)",
       "sk": "koleno (jablko)",
-      "th": "ลูกสะบ้า",
       "czph": "lúk sabá",
       "skph": "lúk sabá"
     },
     {
+      "id": "w_55_10",
+      "th": "ร่างกาย",
       "cz": "tělo",
       "sk": "telo",
-      "th": "ร่างกาย",
       "czph": "ráng káj",
       "skph": "ráng káj"
     },
     {
+      "id": "w_55_11",
+      "th": "เส้นผม",
       "cz": "vlasy",
       "sk": "vlasy",
-      "th": "เส้นผม",
       "czph": "sen phom",
       "skph": "sen phom"
     },
     {
+      "id": "w_55_12",
+      "th": "ใบหน้า",
       "cz": "obličej",
       "sk": "tvár",
-      "th": "ใบหน้า",
       "czph": "baj ná",
       "skph": "baj ná"
     },
     {
+      "id": "w_55_13",
+      "th": "ปาก",
       "cz": "ústa",
       "sk": "ústa",
-      "th": "ปาก",
       "czph": "pák",
       "skph": "pák"
     },
     {
+      "id": "w_55_14",
+      "th": "คาง",
       "cz": "brada",
       "sk": "brada",
-      "th": "คาง",
       "czph": "kháng",
       "skph": "kháng"
     },
     {
+      "id": "w_55_15",
+      "th": "คอ",
       "cz": "krk",
       "sk": "krk",
-      "th": "คอ",
       "czph": "khó",
       "skph": "khó"
     },
     {
+      "id": "w_55_16",
+      "th": "ลูกกระเดือก",
       "cz": "ohryzek",
       "sk": "ohryzek",
-      "th": "ลูกกระเดือก",
       "czph": "lúk kradúak",
       "skph": "lúk kradúak"
     },
     {
+      "id": "w_55_17",
+      "th": "ไหล่ / บ่า",
       "cz": "rameno",
       "sk": "rameno",
-      "th": "ไหล่ / บ่า",
       "czph": "laj / bá",
       "skph": "laj / bá"
     },
     {
+      "id": "w_55_18",
+      "th": "แขน",
       "cz": "paže (celá)",
       "sk": "ruka (celá)",
-      "th": "แขน",
       "czph": "khén",
       "skph": "khén"
     },
     {
+      "id": "w_55_19",
+      "th": "ต้นแขน",
       "cz": "paže (horní část)",
       "sk": "paže (horní část)",
-      "th": "ต้นแขน",
       "czph": "ton khén",
       "skph": "ton khén"
     }
   ],
   "sentences": [
     {
+      "id": "s_55_0",
       "th": "กระดูกแขนหักครับ",
       "cz": "Kost v paži je zlomená.",
       "sk": "Kosť v ruke je zlomená.",
-      "czph": "kona dúk khén hak khrap"
+      "czph": "kona dúk khén hak khrap",
+      "skph": "kona dúk khén hak khrap"
     },
     {
+      "id": "s_55_1",
       "th": "คุณหมอจะเอกซเรย์กระดูกสันหลังค่ะ",
       "cz": "Doktor udělá rentgen páteře.",
       "sk": "Doktor urobí röntgen chrbtice.",
-      "czph": "khun mó dža ékt ré kradúk sanlang kha"
+      "czph": "khun mó dža ékt ré kradúk sanlang kha",
+      "skph": "khun mó dža ékt ré kradúk sanlang kha"
     },
     {
+      "id": "s_55_2",
       "th": "ดื่มนมช่วยให้กระดูกแข็งแรง",
       "cz": "Pití mléka pomáhá posilovat kosti.",
       "sk": "Pitie mlieka pomáha posilňovať kosti.",
-      "czph": "dúm nom čuaj haj kona dúk khéng réng"
+      "czph": "dúm nom čuaj haj kona dúk khéng réng",
+      "skph": "dúm nom čuaj haj kona dúk khéng réng"
     },
     {
+      "id": "s_55_3",
       "th": "กระโหลกศีรษะป้องกันสมองครับ",
       "cz": "Lebka chrání mozek.",
       "sk": "Lebka chráni mozog.",
-      "czph": "kralók sísa póng kan samóng khrap"
+      "czph": "kralók sísa póng kan samóng khrap",
+      "skph": "kralók sísa póng kan samóng khrap"
     },
     {
+      "id": "s_55_4",
       "th": "ฉันปวดข้อเข่ามากค่ะ",
       "cz": "Velmi mě bolí kolenní kloub.",
       "sk": "Veľmi ma bolí kolenný kĺb.",
-      "czph": "čan puat khó khao mák kha"
+      "czph": "čan puat khó khao mák kha",
+      "skph": "čan puat khó khao mák kha"
     }
   ]
 }

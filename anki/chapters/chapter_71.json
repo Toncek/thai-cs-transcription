@@ -1,181 +1,210 @@
 {
-  "chapter_id": 71,
-  "title_cz": "Automobil - uvnitř",
-  "title_sk": "Automobil - uvnitř",
-  "title_th": "Automobil - uvnitř",
-  "level": "pokročilý",
+  "id": 71,
+  "blockId": 8,
+  "name": "Automobil - uvnitř",
+  "orderIndex": 70,
   "words": [
     {
+      "id": "w_71_0",
+      "th": "รถยนต์",
       "cz": "auto",
       "sk": "auto",
-      "th": "รถยนต์",
       "czph": "rot jon",
       "skph": "rot jon"
     },
     {
+      "id": "w_71_1",
+      "th": "ที่นั่งคนขับ",
       "cz": "sedadlo řidiče",
       "sk": "sedadlo vodiča",
-      "th": "ที่นั่งคนขับ",
       "czph": "thý nang khon khap",
       "skph": "thý nang khon khap"
     },
     {
+      "id": "w_71_2",
+      "th": "ที่นั่งด้านหน้า",
       "cz": "sedadlo přední",
       "sk": "sedadlo přední",
-      "th": "ที่นั่งด้านหน้า",
       "czph": "thý nang dán ná",
       "skph": "thý nang dán ná"
     },
     {
+      "id": "w_71_3",
+      "th": "เข็มขัดนิรภัย",
       "cz": "pás bezpečnostní",
       "sk": "bezpečnostný pás",
-      "th": "เข็มขัดนิรภัย",
       "czph": "khem khat nyraphaj",
       "skph": "khem khat nyraphaj"
     },
     {
+      "id": "w_71_4",
+      "th": "พวงมาลัย",
       "cz": "volant",
       "sk": "volant",
-      "th": "พวงมาลัย",
       "czph": "phuang málaj",
       "skph": "phuang málaj"
     },
     {
+      "id": "w_71_5",
+      "th": "แตร",
       "cz": "houkačka",
       "sk": "klakson",
-      "th": "แตร",
       "czph": "tré",
       "skph": "tré"
     },
     {
+      "id": "w_71_6",
+      "th": "กระจกข้าง",
       "cz": "zrcátko zpětné vnější",
       "sk": "vonkajšie spätné zrkadlo",
-      "th": "กระจกข้าง",
       "czph": "kradžok kháng",
       "skph": "kradžok kháng"
     },
     {
+      "id": "w_71_7",
+      "th": "ที่ปูดประตู",
       "cz": "klika u dveří auta",
       "sk": "rukojeť dverí auta",
-      "th": "ที่ปูดประตู",
       "czph": "thý pét pratú",
       "skph": "thý pét pratú"
     },
     {
+      "id": "w_71_8",
+      "th": "ที่ไขกระจก",
       "cz": "klička okna",
       "sk": "klička okna",
-      "th": "ที่ไขกระจก",
       "czph": "thý khaj kradžok",
       "skph": "thý khaj kradžok"
     },
     {
+      "id": "w_71_9",
+      "th": "ที่ล็อคประตู",
       "cz": "zámek dveří auta",
       "sk": "zámok dverí auta",
-      "th": "ที่ล็อคประตู",
       "czph": "thý lok pratú",
       "skph": "thý lok pratú"
     },
     {
+      "id": "w_71_10",
+      "th": "ที่วางแขน",
       "cz": "opěrka ruky",
       "sk": "opierka ruky",
-      "th": "ที่วางแขน",
       "czph": "thý váng khén",
       "skph": "thý váng khén"
     },
     {
+      "id": "w_71_11",
+      "th": "ที่บังแดด",
       "cz": "stínítko",
       "sk": "kryt",
-      "th": "ที่บังแดด",
       "czph": "thý bang dét",
       "skph": "thý bang dét"
     },
     {
+      "id": "w_71_12",
+      "th": "ที่ปดั นํ้ฝน",
       "cz": "stěrač",
       "sk": "stierač",
-      "th": "ที่ปดั นํ้ฝน",
       "czph": "thý pat nám fon",
       "skph": "thý pat nám fon"
     },
     {
+      "id": "w_71_13",
+      "th": "กระจกหน้า",
       "cz": "sklo přední",
       "sk": "predné sklo",
-      "th": "กระจกหน้า",
       "czph": "kradžok ná",
       "skph": "kradžok ná"
     },
     {
+      "id": "w_71_14",
+      "th": "คอนโซลหม้า",
       "cz": "palubní deska",
       "sk": "palubní deska",
-      "th": "คอนโซลหม้า",
       "czph": "khónsól ná",
       "skph": "khónsól ná"
     },
     {
+      "id": "w_71_15",
+      "th": "กระจกมองหลัง",
       "cz": "zrcátko zpětné vnitřní",
       "sk": "vnútorné spätné zrkadlo",
-      "th": "กระจกมองหลัง",
       "czph": "kradžok móng lang",
       "skph": "kradžok móng lang"
     },
     {
+      "id": "w_71_16",
+      "th": "เข็มวัดความเร็ว",
       "cz": "rychloměr, tachometr",
       "sk": "rýchlomer, tachometer",
-      "th": "เข็มวัดความเร็ว",
       "czph": "khem vát khvám reu",
       "skph": "khem vát khvám reu"
     },
     {
+      "id": "w_71_17",
+      "th": "เข็มวัดระดับนํ้ามัน",
       "cz": "palivoměr",
       "sk": "palivomer",
-      "th": "เข็มวัดระดับนํ้ามัน",
       "czph": "khem vát radap nám man",
       "skph": "khem vát radap nám man"
     },
     {
+      "id": "w_71_18",
+      "th": "เข็มวัดรอบเครื่องยนต์",
       "cz": "otáčkoměr",
       "sk": "otáčkomer",
-      "th": "เข็มวัดรอบเครื่องยนต์",
       "czph": "khem vát róp khrúang jon",
       "skph": "khem vát róp khrúang jon"
     },
     {
+      "id": "w_71_19",
+      "th": "ที่ปูดเปูดไฟเลี้ยว",
       "cz": "přepínač směr. světel",
       "sk": "prepínač smer. svetiel",
-      "th": "ที่ปูดเปูดไฟเลี้ยว",
       "czph": "thý pit pét faj lijau",
       "skph": "thý pit pét faj lijau"
     }
   ],
   "sentences": [
     {
+      "id": "s_71_0",
       "th": "กรุณาคาดเข็มขัดนิรภัยด้วยครับ",
       "cz": "Prosím, zapněte si bezpečnostní pás.",
       "sk": "Prosím, zapnite si bezpečnostný pás.",
-      "czph": "kun ná khát khem khat nyraphaj dúaj khrap"
+      "czph": "kun ná khát khem khat nyraphaj dúaj khrap",
+      "skph": "kun ná khát khem khat nyraphaj dúaj khrap"
     },
     {
+      "id": "s_71_1",
       "th": "เปิดแอร์ให้หน่อยค่ะ",
       "cz": "Můžeš zapnout klimatizaci?",
       "sk": "Môžeš zapnúť klimatizáciu?",
-      "czph": "pöt é haj nój kha"
+      "czph": "pöt é haj nój kha",
+      "skph": "pöt é haj nój kha"
     },
     {
+      "id": "s_71_2",
       "th": "เบาะหลังกว้างนั่งสบาย",
       "cz": "Zadní sedadlo je široké a pohodlné.",
       "sk": "Zadné sedadlo je široké a pohodlné.",
-      "czph": "baoa lang kváng nang sabáj"
+      "czph": "baoa lang kváng nang sabáj",
+      "skph": "baoa lang kváng nang sabáj"
     },
     {
+      "id": "s_71_3",
       "th": "ปรับกระจกมองหลังให้ตรงครับ",
       "cz": "Upravte si zpětné zrcátko.",
       "sk": "Upravte si spätné zrkadlo.",
-      "czph": "prap kradžok móng lang haj trong khrap"
+      "czph": "prap kradžok móng lang haj trong khrap",
+      "skph": "prap kradžok móng lang haj trong khrap"
     },
     {
+      "id": "s_71_4",
       "th": "พวงมาลัยรถยนต์จับถนัดมือดีค่ะ",
       "cz": "Volant se dobře drží.",
       "sk": "Volant sa dobre drží.",
-      "czph": "phuang málaj rot jon džap thanat mü dý kha"
+      "czph": "phuang málaj rot jon džap thanat mü dý kha",
+      "skph": "phuang málaj rot jon džap thanat mü dý kha"
     }
   ]
 }

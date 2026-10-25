@@ -1,181 +1,210 @@
 {
-  "chapter_id": 30,
-  "title_cz": "Obývací pokoj",
-  "title_sk": "Obývací pokoj",
-  "title_th": "Obývací pokoj",
-  "level": "mírně pokročilý",
+  "id": 30,
+  "blockId": 3,
+  "name": "Obývací pokoj",
+  "orderIndex": 29,
   "words": [
     {
+      "id": "w_30_0",
+      "th": "ห้องน่งั ลน่",
       "cz": "obývací pokoj",
       "sk": "obývačka",
-      "th": "ห้องน่งั ลน่",
       "czph": "hóng nang len",
       "skph": "hóng nang len"
     },
     {
+      "id": "w_30_1",
+      "th": "เพดาน",
       "cz": "strop",
       "sk": "strop",
-      "th": "เพดาน",
       "czph": "phédán",
       "skph": "phédán"
     },
     {
+      "id": "w_30_2",
+      "th": "ฝาผนัง",
       "cz": "stěna",
       "sk": "stena",
-      "th": "ฝาผนัง",
       "czph": "fá phanang",
       "skph": "fá phanang"
     },
     {
+      "id": "w_30_3",
+      "th": "ม่าน",
       "cz": "záclona",
       "sk": "záclona",
-      "th": "ม่าน",
       "czph": "mán",
       "skph": "mán"
     },
     {
+      "id": "w_30_4",
+      "th": "พรม",
       "cz": "koberec",
       "sk": "koberec",
-      "th": "พรม",
       "czph": "phrom",
       "skph": "phrom"
     },
     {
+      "id": "w_30_5",
+      "th": "ชั้นหนังสือ",
       "cz": "knihovna (skříň)",
       "sk": "knižnica (skrinka)",
-      "th": "ชั้นหนังสือ",
       "czph": "čan nangsú",
       "skph": "čan nangsú"
     },
     {
+      "id": "w_30_6",
+      "th": "ที่วางนิตยสาร",
       "cz": "stojan na časopisy",
       "sk": "stojan na časopisy",
-      "th": "ที่วางนิตยสาร",
       "czph": "thý váng nytajasán",
       "skph": "thý váng nytajasán"
     },
     {
+      "id": "w_30_7",
+      "th": "นิตยสาร",
       "cz": "časopis",
       "sk": "časopis",
-      "th": "นิตยสาร",
       "czph": "nytajasán",
       "skph": "nytajasán"
     },
     {
+      "id": "w_30_8",
+      "th": "โซฟา",
       "cz": "pohovka, sofa",
       "sk": "pohovka, sofa",
-      "th": "โซฟา",
       "czph": "sófá",
       "skph": "sófá"
     },
     {
+      "id": "w_30_9",
+      "th": "หมอนอิง",
       "cz": "polštář, poduška",
       "sk": "vankúš, vankúšik",
-      "th": "หมอนอิง",
       "czph": "món ing",
       "skph": "món ing"
     },
     {
+      "id": "w_30_10",
+      "th": "รูปภาพ",
       "cz": "obraz",
       "sk": "obraz",
-      "th": "รูปภาพ",
       "czph": "rúp pháp",
       "skph": "rúp pháp"
     },
     {
+      "id": "w_30_11",
+      "th": "เก้าอี้เท้าแขน",
       "cz": "křeslo s opěradly",
       "sk": "stolička s opierkou",
-      "th": "เก้าอี้เท้าแขน",
       "czph": "kau í tháu khén",
       "skph": "kau í tháu khén"
     },
     {
+      "id": "w_30_12",
+      "th": "หนังสือพิมพ ์",
       "cz": "noviny",
       "sk": "noviny",
-      "th": "หนังสือพิมพ ์",
       "czph": "nangsú phym",
       "skph": "nangsú phym"
     },
     {
+      "id": "w_30_13",
+      "th": "ที่เขี่ยบุหรี่",
       "cz": "popelník",
       "sk": "popelník",
-      "th": "ที่เขี่ยบุหรี่",
       "czph": "thý khyja burý",
-      "skph": "thýkhyja burý"
+      "skph": "thý khyja burý"
     },
     {
+      "id": "w_30_14",
+      "th": "ชั้น",
       "cz": "police",
       "sk": "polica",
-      "th": "ชั้น",
       "czph": "čan",
       "skph": "čan"
     },
     {
+      "id": "w_30_15",
+      "th": "ชั้นวางของ",
       "cz": "skříň s policemi",
       "sk": "skriňa s policami",
-      "th": "ชั้นวางของ",
       "czph": "čán váng khóng",
-      "skph": "čan váng khóng"
+      "skph": "čán váng khóng"
     },
     {
+      "id": "w_30_16",
+      "th": "โทรทัศน์",
       "cz": "televize (přístroj)",
       "sk": "televize (přístroj)",
-      "th": "โทรทัศน์",
       "czph": "thórathat",
       "skph": "thórathat"
     },
     {
+      "id": "w_30_17",
+      "th": "วีดีโอ",
       "cz": "video (obecně)",
       "sk": "video (všeobecne)",
-      "th": "วีดีโอ",
       "czph": "vídýó",
       "skph": "vídýó"
     },
     {
+      "id": "w_30_18",
+      "th": "เครื่องเล่นวีดีโอ",
       "cz": "videopřehrávač",
       "sk": "videoprehrávač",
-      "th": "เครื่องเล่นวีดีโอ",
       "czph": "khrúang len vídýó",
       "skph": "khrúang len vídýó"
     },
     {
+      "id": "w_30_19",
+      "th": "สเตอริโอ",
       "cz": "stereo",
       "sk": "stereo",
-      "th": "สเตอริโอ",
       "czph": "satéryó",
       "skph": "satéryó"
     }
   ],
   "sentences": [
     {
+      "id": "s_30_0",
       "th": "เราดูทีวีในห้องนั่งเล่นครับ",
       "cz": "Díváme se na televizi v obývacím pokoji.",
       "sk": "Pozeráme televíziu v obývacej izbe.",
-      "czph": "rao dú thý ví naj hóng nang lén khrap"
+      "czph": "rao dú thý ví naj hóng nang lén khrap",
+      "skph": "rao dú thý ví naj hóng nang lén khrap"
     },
     {
+      "id": "s_30_1",
       "th": "โซฟานี้นุ่มและนั่งสบายมากค่ะ",
       "cz": "Tato pohovka je měkká a velmi pohodlná.",
       "sk": "Táto pohovka je mäkká a veľmi pohodlná.",
-      "czph": "sófá ný num le nang sabáj mák kha"
+      "czph": "sófá ný num le nang sabáj mák kha",
+      "skph": "sófá ný num le nang sabáj mák kha"
     },
     {
+      "id": "s_30_2",
       "th": "มีหมอนอิงสองใบอยู่บนเก้าอี้",
       "cz": "Na křesle jsou dva polštáře.",
       "sk": "Na kresle sú dva vankúše.",
-      "czph": "mí món ing sóng baj jú bon kau í"
+      "czph": "mí món ing sóng baj jú bon kau í",
+      "skph": "mí món ing sóng baj jú bon kau í"
     },
     {
+      "id": "s_30_3",
       "th": "พรมปูพื้นสีสวยจังครับ",
       "cz": "Ten koberec má krásnou barvu.",
       "sk": "Ten koberec má krásnu farbu.",
-      "czph": "phrom pú phún sí suaj džang khrap"
+      "czph": "phrom pú phún sí suaj džang khrap",
+      "skph": "phrom pú phún sí suaj džang khrap"
     },
     {
+      "id": "s_30_4",
       "th": "ช่วยเปิดพัดลมให้หน่อยค่ะ",
       "cz": "Můžete, prosím, zapnout ventilátor?",
       "sk": "Môžete, prosím, zapnúť ventilátor?",
-      "czph": "čuaj pöt phat lom haj nój kha"
+      "czph": "čuaj pöt phat lom haj nój kha",
+      "skph": "čuaj pöt phat lom haj nój kha"
     }
   ]
 }

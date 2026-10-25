@@ -1,181 +1,210 @@
 {
-  "chapter_id": 20,
-  "title_cz": "Čas",
-  "title_sk": "Čas",
-  "title_th": "Čas",
-  "level": "mírně pokročilý",
+  "id": 20,
+  "blockId": 2,
+  "name": "Čas",
+  "orderIndex": 19,
   "words": [
     {
+      "id": "w_20_0",
+      "th": "เวลา",
       "cz": "čas",
       "sk": "čas",
-      "th": "เวลา",
       "czph": "velá",
       "skph": "velá"
     },
     {
+      "id": "w_20_1",
+      "th": "นาฬิกา",
       "cz": "hodiny (nky) (…hodin)",
       "sk": "hodiny (nky) (…hodín)",
-      "th": "นาฬิกา",
       "czph": "náliká",
       "skph": "náliká"
     },
     {
+      "id": "w_20_2",
+      "th": "ชั่วโนง",
       "cz": "hodina",
       "sk": "hodina",
-      "th": "ชั่วโนง",
       "czph": "čúa móng",
       "skph": "čúa móng"
     },
     {
+      "id": "w_20_3",
+      "th": "นาที",
       "cz": "minuta",
       "sk": "minúta",
-      "th": "นาที",
       "czph": "náthý",
       "skph": "náthý"
     },
     {
+      "id": "w_20_4",
+      "th": "วินาที",
       "cz": "vteřina",
       "sk": "sekunda",
-      "th": "วินาที",
       "czph": "vináthý",
       "skph": "vináthý"
     },
     {
+      "id": "w_20_5",
+      "th": "ตีหนฃ่ง",
       "cz": "jedna hodina",
       "sk": "jedna hodina",
-      "th": "ตีหนฃ่ง",
       "czph": "tý nung",
       "skph": "tý nung"
     },
     {
+      "id": "w_20_6",
+      "th": "ตีสอง",
       "cz": "dvě hodiny",
       "sk": "dve hodiny",
-      "th": "ตีสอง",
       "czph": "tý sóng",
       "skph": "tý sóng"
     },
     {
+      "id": "w_20_7",
+      "th": "ตีสาม",
       "cz": "tři hodiny",
       "sk": "tři hodiny",
-      "th": "ตีสาม",
       "czph": "tý sám",
       "skph": "tý sám"
     },
     {
+      "id": "w_20_8",
+      "th": "ตีสี",
       "cz": "čtyři hodiny",
       "sk": "štyri hodiny",
-      "th": "ตีสี",
       "czph": "tý sí",
       "skph": "tý sí"
     },
     {
+      "id": "w_20_9",
+      "th": "ตีห้า",
       "cz": "pět hodin",
       "sk": "päť hodín",
-      "th": "ตีห้า",
       "czph": "tý há",
       "skph": "tý há"
     },
     {
+      "id": "w_20_10",
+      "th": "หกโมงเช้า",
       "cz": "šest hodin",
       "sk": "šesť hodín",
-      "th": "หกโมงเช้า",
       "czph": "hok móng čau",
       "skph": "hok móng čau"
     },
     {
+      "id": "w_20_11",
+      "th": "เจ็ดโมงเช้า",
       "cz": "sedm hodin",
       "sk": "sedem hodín",
-      "th": "เจ็ดโมงเช้า",
       "czph": "džet móng čau",
       "skph": "džet móng čau"
     },
     {
+      "id": "w_20_12",
+      "th": "แปดโมงเช้า",
       "cz": "osm hodin",
       "sk": "osem hodín",
-      "th": "แปดโมงเช้า",
       "czph": "paét móng čau",
       "skph": "paét móng čau"
     },
     {
+      "id": "w_20_13",
+      "th": "เก้าโมงเช้า",
       "cz": "devět hodin",
       "sk": "devět hodin",
-      "th": "เก้าโมงเช้า",
       "czph": "kau móng čau",
       "skph": "kau móng čau"
     },
     {
+      "id": "w_20_14",
+      "th": "สิบโมงเช้า",
       "cz": "deset hodin",
       "sk": "desať hodín",
-      "th": "สิบโมงเช้า",
       "czph": "sip móng čau",
       "skph": "sip móng čau"
     },
     {
+      "id": "w_20_15",
+      "th": "สิบเอ็ดโมงเช้า",
       "cz": "jedenáct hodin",
       "sk": "jedenásť hodín",
-      "th": "สิบเอ็ดโมงเช้า",
       "czph": "sip et móng čau",
       "skph": "sip et móng čau"
     },
     {
+      "id": "w_20_16",
+      "th": "เทียง",
       "cz": "dvanáct hod., poledne",
       "sk": "dvanásť hod., polednie",
-      "th": "เทียง",
       "czph": "thýjang",
       "skph": "thýjang"
     },
     {
+      "id": "w_20_17",
+      "th": "บ่ายโมง",
       "cz": "třináct hodin",
       "sk": "trinásť hodín",
-      "th": "บ่ายโมง",
       "czph": "báj móng",
       "skph": "báj móng"
     },
     {
+      "id": "w_20_18",
+      "th": "บ่ายสองโมง",
       "cz": "čtrnáct hodin",
       "sk": "štrnásť hodín",
-      "th": "บ่ายสองโมง",
       "czph": "báj sóng móng",
       "skph": "báj sóng móng"
     },
     {
+      "id": "w_20_19",
+      "th": "บ่ายสามโนง",
       "cz": "patnáct hodin",
       "sk": "patnáct hodin",
-      "th": "บ่ายสามโนง",
       "czph": "báj sám móng",
       "skph": "báj sám móng"
     }
   ],
   "sentences": [
     {
+      "id": "s_20_0",
       "th": "คำนี้แปลว่าอะไรครับ",
       "cz": "Co znamená toto slovo?",
       "sk": "Čo znamená toto slovo?",
-      "czph": "kham ný pén vá a raj khrap"
+      "czph": "kham ný pén vá a raj khrap",
+      "skph": "kham ný pén vá a raj khrap"
     },
     {
+      "id": "s_20_1",
       "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
       "cz": "Učím se thajsky.",
       "sk": "Učím sa po thajsky.",
-      "czph": "čan kam lang rýjan phá sá thaj kha"
+      "czph": "čan kam lang rýjan phá sá thaj kha",
+      "skph": "čan kam lang rýjan phá sá thaj kha"
     },
     {
+      "id": "s_20_2",
       "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
       "cz": "Thajská výslovnost je trochu těžká.",
       "sk": "Thajská výslovnosť je trochu ťažká.",
-      "czph": "phá sá thaj aok siang ják nyt nój"
+      "czph": "phá sá thaj aok siang ják nyt nój",
+      "skph": "phá sá thaj aok siang ják nyt nój"
     },
     {
+      "id": "s_20_3",
       "th": "ฉันเข้าใจแล้วครับ",
       "cz": "Už rozumím.",
       "sk": "Už rozumiem.",
-      "czph": "čan khao džaj léu khrap"
+      "czph": "čan khao džaj léu khrap",
+      "skph": "čan khao džaj léu khrap"
     },
     {
+      "id": "s_20_4",
       "th": "ขอบคุณที่สอนฉันค่ะ",
       "cz": "Děkuji, že mě učíte.",
       "sk": "Ďakujem, že ma učíte.",
-      "czph": "khóp khun thí són čan kha"
+      "czph": "khóp khun thí són čan kha",
+      "skph": "khóp khun thí són čan kha"
     }
   ]
 }

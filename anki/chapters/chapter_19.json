@@ -1,181 +1,210 @@
 {
-  "chapter_id": 19,
-  "title_cz": "Barvy",
-  "title_sk": "Barvy",
-  "title_th": "Barvy",
-  "level": "mírně pokročilý",
+  "id": 19,
+  "blockId": 2,
+  "name": "Barvy",
+  "orderIndex": 18,
   "words": [
     {
+      "id": "w_19_0",
+      "th": "สี",
       "cz": "barvy",
       "sk": "farby",
-      "th": "สี",
       "czph": "sí",
       "skph": "sí"
     },
     {
+      "id": "w_19_1",
+      "th": "สีขาว",
       "cz": "bílý",
       "sk": "biely",
-      "th": "สีขาว",
       "czph": "sí kháu",
       "skph": "sí kháu"
     },
     {
+      "id": "w_19_2",
+      "th": "สีเหลือง",
       "cz": "žlutý",
       "sk": "žltý",
-      "th": "สีเหลือง",
       "czph": "sí lúang",
       "skph": "sí lúang"
     },
     {
+      "id": "w_19_3",
+      "th": "สีกากี",
       "cz": "béžový",
       "sk": "béžový",
-      "th": "สีกากี",
       "czph": "sí káký",
       "skph": "sí káký"
     },
     {
+      "id": "w_19_4",
+      "th": "สีส้ม",
       "cz": "oranžový, pomeranč.",
       "sk": "oranžový, pomarančový",
-      "th": "สีส้ม",
       "czph": "sí som",
       "skph": "sí som"
     },
     {
+      "id": "w_19_5",
+      "th": "สีชมพ ู",
       "cz": "růžový",
       "sk": "ružový",
-      "th": "สีชมพ ู",
       "czph": "sí čomphú",
       "skph": "sí čomphú"
     },
     {
+      "id": "w_19_6",
+      "th": "สีแดง",
       "cz": "červený",
       "sk": "červený",
-      "th": "สีแดง",
       "czph": "sí déng",
       "skph": "sí déng"
     },
     {
+      "id": "w_19_7",
+      "th": "สีม่วง",
       "cz": "fialový, purpurový",
       "sk": "fialový, purpurový",
-      "th": "สีม่วง",
       "czph": "sí muang",
       "skph": "sí muang"
     },
     {
+      "id": "w_19_8",
+      "th": "สีนํ้า",
       "cz": "modrý, světle",
       "sk": "modrý, svetlý",
-      "th": "สีนํ้า",
       "czph": "sí nám",
       "skph": "sí nám"
     },
     {
+      "id": "w_19_9",
+      "th": "สีฟา",
       "cz": "modrý",
       "sk": "modrý",
-      "th": "สีฟา",
       "czph": "sí fá",
       "skph": "sí fá"
     },
     {
+      "id": "w_19_10",
+      "th": "สีนํ้าเงิน",
       "cz": "modrý, tmavě",
       "sk": "modrý, tmavý",
-      "th": "สีนํ้าเงิน",
       "czph": "sí nám ngoén",
       "skph": "sí nám ngoén"
     },
     {
+      "id": "w_19_11",
+      "th": "สีเขียว",
       "cz": "zelený",
       "sk": "zelený",
-      "th": "สีเขียว",
       "czph": "sí khýjau",
       "skph": "sí khýjau"
     },
     {
+      "id": "w_19_12",
+      "th": "สีนํ้าตาล",
       "cz": "hnědý",
       "sk": "hnedý",
-      "th": "สีนํ้าตาล",
       "czph": "sí nám tán",
       "skph": "sí nám tán"
     },
     {
+      "id": "w_19_13",
+      "th": "สีเทา",
       "cz": "šedý",
       "sk": "šedý",
-      "th": "สีเทา",
       "czph": "sí thau",
       "skph": "sí thau"
     },
     {
+      "id": "w_19_14",
+      "th": "สีดํา",
       "cz": "černý",
       "sk": "čierny",
-      "th": "สีดํา",
       "czph": "sí dam",
       "skph": "sí dam"
     },
     {
+      "id": "w_19_15",
+      "th": "มืด",
       "cz": "tmavý",
       "sk": "tmavý",
-      "th": "มืด",
       "czph": "mút",
       "skph": "mút"
     },
     {
+      "id": "w_19_16",
+      "th": "สีเข้ม",
       "cz": "tmavší barva (odstín)",
       "sk": "tmavší farba (odtieň)",
-      "th": "สีเข้ม",
       "czph": "sí khém",
       "skph": "sí khém"
     },
     {
+      "id": "w_19_17",
+      "th": "สีอ่อน",
       "cz": "světlý (barva)",
       "sk": "svetlá (farba)",
-      "th": "สีอ่อน",
       "czph": "sí ón",
       "skph": "sí ón"
     },
     {
+      "id": "w_19_18",
+      "th": "เขียวอ่อน",
       "cz": "světlezelený",
       "sk": "svetlozelený",
-      "th": "เขียวอ่อน",
       "czph": "khiau aon",
-      "skph": "khýjau ón"
+      "skph": "khiau aon"
     },
     {
+      "id": "w_19_19",
+      "th": "เขียวขจี",
       "cz": "zelený, sytě, čerstvě",
       "sk": "zelený, sýty, čerstvý",
-      "th": "เขียวขจี",
       "czph": "khýjau khadží",
       "skph": "khýjau khadží"
     }
   ],
   "sentences": [
     {
+      "id": "s_19_0",
       "th": "คำนี้แปลว่าอะไรครับ",
       "cz": "Co znamená toto slovo?",
       "sk": "Čo znamená toto slovo?",
-      "czph": "kham ný pén vá a raj khrap"
+      "czph": "kham ný pén vá a raj khrap",
+      "skph": "kham ný pén vá a raj khrap"
     },
     {
+      "id": "s_19_1",
       "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
       "cz": "Učím se thajsky.",
       "sk": "Učím sa po thajsky.",
-      "czph": "čan kam lang rýjan phá sá thaj kha"
+      "czph": "čan kam lang rýjan phá sá thaj kha",
+      "skph": "čan kam lang rýjan phá sá thaj kha"
     },
     {
+      "id": "s_19_2",
       "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
       "cz": "Thajská výslovnost je trochu těžká.",
       "sk": "Thajská výslovnosť je trochu ťažká.",
-      "czph": "phá sá thaj aok siang ják nyt nój"
+      "czph": "phá sá thaj aok siang ják nyt nój",
+      "skph": "phá sá thaj aok siang ják nyt nój"
     },
     {
+      "id": "s_19_3",
       "th": "ฉันเข้าใจแล้วครับ",
       "cz": "Už rozumím.",
       "sk": "Už rozumiem.",
-      "czph": "čan khao džaj léu khrap"
+      "czph": "čan khao džaj léu khrap",
+      "skph": "čan khao džaj léu khrap"
     },
     {
+      "id": "s_19_4",
       "th": "ขอบคุณที่สอนฉันค่ะ",
       "cz": "Děkuji, že mě učíte.",
       "sk": "Ďakujem, že ma učíte.",
-      "czph": "khóp khun thí són čan kha"
+      "czph": "khóp khun thí són čan kha",
+      "skph": "khóp khun thí són čan kha"
     }
   ]
 }

@@ -1,55 +1,66 @@
 {
-  "chapter_id": 23,
-  "title_cz": "Abeceda - samohlásky",
-  "title_sk": "Abeceda - samohlásky",
-  "title_th": "Abeceda - samohlásky",
-  "level": "mírně pokročilý",
+  "id": 23,
+  "blockId": 3,
+  "name": "Abeceda - samohlásky",
+  "orderIndex": 22,
   "words": [
     {
+      "id": "w_23_0",
+      "th": "อักขระ",
       "cz": "abeceda",
       "sk": "abeceda",
-      "th": "อักขระ",
       "czph": "ak kcha rá",
       "skph": "ak kcha rá"
     },
     {
+      "id": "w_23_1",
+      "th": "สระ",
       "cz": "samohlásky",
       "sk": "samohlásky",
-      "th": "สระ",
       "czph": "sa ra",
       "skph": "sa ra"
     }
   ],
   "sentences": [
     {
+      "id": "s_23_0",
       "th": "สระอา เขียนแบบนี้ครับ",
       "cz": "Samohláska 'a' se píše takto.",
       "sk": "Samohláska 'a' sa píše takto.",
-      "czph": "sa ra á khýjan bép ný khrap"
+      "czph": "sa ra á khýjan bép ný khrap",
+      "skph": "sa ra á khýjan bép ný khrap"
     },
     {
+      "id": "s_23_1",
       "th": "สระอี อยู่บนพยัญชนะค่ะ",
       "cz": "Samohláska 'i' se píše nad souhlásku.",
       "sk": "Samohláska 'i' sa píše nad spoluhlásku.",
-      "czph": "sa ra í jú bon phajan čona kha"
+      "czph": "sa ra í jú bon phajan čona kha",
+      "skph": "sa ra í jú bon phajan čona kha"
     },
     {
+      "id": "s_23_2",
       "th": "นี่คือสระอะไรครับ",
       "cz": "Co je to za samohlásku?",
       "sk": "Čo je to za samohlásku?",
-      "czph": "ný khü sa ra a raj khrap"
+      "czph": "ný khü sa ra a raj khrap",
+      "skph": "ný khü sa ra a raj khrap"
     },
     {
+      "id": "s_23_3",
       "th": "สระในภาษาไทยมีหลายตัว",
       "cz": "V thajštině je mnoho samohlásek.",
       "sk": "V thajčine je veľa samohlások.",
-      "czph": "sa ra naj phá sá thaj mí láj túa"
+      "czph": "sa ra naj phá sá thaj mí láj túa",
+      "skph": "sa ra naj phá sá thaj mí láj túa"
     },
     {
+      "id": "s_23_4",
       "th": "ฉันจำสระได้หมดแล้วค่ะ",
       "cz": "Už si pamatuji všechny samohlásky.",
       "sk": "Už si pamätám všetky samohlásky.",
-      "czph": "čan džam sa ra daj mot léu kha"
+      "czph": "čan džam sa ra daj mot léu kha",
+      "skph": "čan džam sa ra daj mot léu kha"
     }
   ]
 }

@@ -1,181 +1,210 @@
 {
-  "chapter_id": 24,
-  "title_cz": "Kalendář",
-  "title_sk": "Kalendář",
-  "title_th": "Kalendář",
-  "level": "mírně pokročilý",
+  "id": 24,
+  "blockId": 3,
+  "name": "Kalendář",
+  "orderIndex": 23,
   "words": [
     {
+      "id": "w_24_0",
+      "th": "ปฏิทิน",
       "cz": "kalendář",
       "sk": "kalendár",
-      "th": "ปฏิทิน",
       "czph": "patythyn",
       "skph": "patythyn"
     },
     {
+      "id": "w_24_1",
+      "th": "เดือน",
       "cz": "měsíc",
       "sk": "mesiac",
-      "th": "เดือน",
       "czph": "dúan",
       "skph": "dúan"
     },
     {
+      "id": "w_24_2",
+      "th": "เดือนมกราคม",
       "cz": "leden",
       "sk": "leden",
-      "th": "เดือนมกราคม",
       "czph": "dúan makarákhom",
       "skph": "dúan makarákhom"
     },
     {
+      "id": "w_24_3",
+      "th": "เดือนกุมภาพันธ์",
       "cz": "únor",
       "sk": "február",
-      "th": "เดือนกุมภาพันธ์",
       "czph": "dúan kumpcháphan",
       "skph": "dúan kumpcháphan"
     },
     {
+      "id": "w_24_4",
+      "th": "เดือนมีนาคม",
       "cz": "březen",
       "sk": "marec",
-      "th": "เดือนมีนาคม",
       "czph": "dúan mínákhom",
       "skph": "dúan mínákhom"
     },
     {
+      "id": "w_24_5",
+      "th": "เดือนเมษายน",
       "cz": "duben",
       "sk": "apríl",
-      "th": "เดือนเมษายน",
       "czph": "dúan mésájon",
       "skph": "dúan mésájon"
     },
     {
+      "id": "w_24_6",
+      "th": "เดือนพฦษภาคม",
       "cz": "květen",
       "sk": "máj",
-      "th": "เดือนพฦษภาคม",
-      "czph": "dúan pht phá khom",
-      "skph": "dúan prútsaphákhom"
+      "czph": "dúan phrútsaphákhom",
+      "skph": "dúan phrútsaphákhom"
     },
     {
+      "id": "w_24_7",
+      "th": "เดือนมิถุนายน",
       "cz": "červen",
       "sk": "jún",
-      "th": "เดือนมิถุนายน",
       "czph": "dúan mithunájon",
       "skph": "dúan mithunájon"
     },
     {
+      "id": "w_24_8",
+      "th": "เดือนกรกฎาคม",
       "cz": "červenec",
       "sk": "červenec",
-      "th": "เดือนกรกฎาคม",
       "czph": "dúan karakadákhom",
       "skph": "dúan karakadákhom"
     },
     {
+      "id": "w_24_9",
+      "th": "เดือนสิงหาคม",
       "cz": "srpen",
       "sk": "august",
-      "th": "เดือนสิงหาคม",
       "czph": "dúan singhákhom",
       "skph": "dúan singhákhom"
     },
     {
+      "id": "w_24_10",
+      "th": "เดือนกันยายน",
       "cz": "září",
       "sk": "september",
-      "th": "เดือนกันยายน",
       "czph": "dúan kanjájon",
       "skph": "dúan kanjájon"
     },
     {
+      "id": "w_24_11",
+      "th": "เดือนตุลาคม",
       "cz": "říjen",
       "sk": "október",
-      "th": "เดือนตุลาคม",
       "czph": "dúan tulákhom",
       "skph": "dúan tulákhom"
     },
     {
+      "id": "w_24_12",
+      "th": "เดือนพฦศจิกายน",
       "cz": "listopad",
       "sk": "november",
-      "th": "เดือนพฦศจิกายน",
       "czph": "dúan phrutsadžikájon",
       "skph": "dúan phrutsadžikájon"
     },
     {
+      "id": "w_24_13",
+      "th": "เดือนธันวาคม",
       "cz": "prosinec",
       "sk": "december",
-      "th": "เดือนธันวาคม",
       "czph": "dúan thanvákhom",
       "skph": "dúan thanvákhom"
     },
     {
+      "id": "w_24_14",
+      "th": "วัน",
       "cz": "den",
       "sk": "deň",
-      "th": "วัน",
       "czph": "van",
       "skph": "van"
     },
     {
+      "id": "w_24_15",
+      "th": "วันอาทิตย์",
       "cz": "neděle",
       "sk": "nedeľa",
-      "th": "วันอาทิตย์",
       "czph": "van áthyt",
       "skph": "van áthyt"
     },
     {
+      "id": "w_24_16",
+      "th": "วันจันทร์",
       "cz": "pondělí",
       "sk": "pondelok",
-      "th": "วันจันทร์",
       "czph": "van džan",
       "skph": "van džan"
     },
     {
+      "id": "w_24_17",
+      "th": "วันอังคาร",
       "cz": "úterý",
       "sk": "utorok",
-      "th": "วันอังคาร",
       "czph": "van anghán",
       "skph": "van anghán"
     },
     {
+      "id": "w_24_18",
+      "th": "วันพุธ",
       "cz": "středa",
       "sk": "streda",
-      "th": "วันพุธ",
       "czph": "van phut",
       "skph": "van phut"
     },
     {
+      "id": "w_24_19",
+      "th": "วันพฦหัสบดี",
       "cz": "čtvrtek",
       "sk": "čtvrtek",
-      "th": "วันพฦหัสบดี",
       "czph": "van pharuhat sabodý",
       "skph": "van pharuhat sabodý"
     }
   ],
   "sentences": [
     {
+      "id": "s_24_0",
       "th": "วันนี้เป็นวันจันทร์ครับ",
       "cz": "Dnes je pondělí.",
       "sk": "Dnes je pondelok.",
-      "czph": "van ný pen van džan khrap"
+      "czph": "van ný pen van džan khrap",
+      "skph": "van ný pen van džan khrap"
     },
     {
+      "id": "s_24_1",
       "th": "ฉันเกิดเดือนมกราคมค่ะ",
       "cz": "Narodila jsem se v lednu.",
       "sk": "Narodila som sa v januári.",
-      "czph": "čan köt dúan makarákhom kha"
+      "czph": "čan köt dúan makarákhom kha",
+      "skph": "čan köt dúan makarákhom kha"
     },
     {
+      "id": "s_24_2",
       "th": "พรุ่งนี้เป็นวันหยุดครับ",
       "cz": "Zítra je svátek.",
       "sk": "Zajtra je sviatok.",
-      "czph": "phrung ný pen van jut khrap"
+      "czph": "phrung ný pen van jut khrap",
+      "skph": "phrung ný pen van jut khrap"
     },
     {
+      "id": "s_24_3",
       "th": "ปีหน้าเราจะไปเที่ยว",
       "cz": "Příští rok pojedeme na výlet.",
       "sk": "Budúci rok pôjdeme na výlet.",
-      "czph": "pí ná rao dža paj thiau"
+      "czph": "pí ná rao dža paj thiau",
+      "skph": "pí ná rao dža paj thiau"
     },
     {
+      "id": "s_24_4",
       "th": "สัปดาห์นี้ฉันยุ่งมากค่ะ",
       "cz": "Tento týden jsem velmi zaneprázdněná.",
       "sk": "Tento týždeň som veľmi zaneprázdnená.",
-      "czph": "sapadá ný čan jung mák kha"
+      "czph": "sapadá ný čan jung mák kha",
+      "skph": "sapadá ný čan jung mák kha"
     }
   ]
 }

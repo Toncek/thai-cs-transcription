@@ -1,181 +1,210 @@
 {
-  "chapter_id": 46,
-  "title_cz": "Nákupy, obchod",
-  "title_sk": "Nákupy, obchod",
-  "title_th": "Nákupy, obchod",
-  "level": "pokročilý",
+  "id": 46,
+  "blockId": 5,
+  "name": "Nákupy, obchod",
+  "orderIndex": 45,
   "words": [
     {
+      "id": "w_46_0",
+      "th": "ซื้อของ",
       "cz": "nákupy",
       "sk": "nákupy",
-      "th": "ซื้อของ",
       "czph": "sú khóng",
       "skph": "sú khóng"
     },
     {
+      "id": "w_46_1",
+      "th": "พนักงานขายของ",
       "cz": "zaměstnanec obchodu",
       "sk": "zamestnanec obchodu",
-      "th": "พนักงานขายของ",
       "czph": "phanak ngán kháj khóng",
       "skph": "phanak ngán kháj khóng"
     },
     {
+      "id": "w_46_2",
+      "th": "แคชเชียร์",
       "cz": "pokladní",
       "sk": "pokladní",
-      "th": "แคชเชียร์",
       "czph": "khétčíja",
       "skph": "khétčíja"
     },
     {
+      "id": "w_46_3",
+      "th": "ลูกค้า",
       "cz": "zákazník",
       "sk": "zákazník",
-      "th": "ลูกค้า",
       "czph": "lúk khá",
       "skph": "lúk khá"
     },
     {
+      "id": "w_46_4",
+      "th": "ถุง",
       "cz": "taška (nákupní)",
       "sk": "taška (nákupná)",
-      "th": "ถุง",
       "czph": "thung",
       "skph": "thung"
     },
     {
+      "id": "w_46_5",
+      "th": "ตะกร้า",
       "cz": "košík (nákupní)",
       "sk": "košík (nákupný)",
-      "th": "ตะกร้า",
       "czph": "takrá",
       "skph": "takrá"
     },
     {
+      "id": "w_46_6",
+      "th": "รถเข็น",
       "cz": "vozík (nákupní)",
       "sk": "vozík (nákupný)",
-      "th": "รถเข็น",
       "czph": "rot khen",
       "skph": "rot khen"
     },
     {
+      "id": "w_46_7",
+      "th": "ขนมปัง",
       "cz": "chléb",
       "sk": "chlieb",
-      "th": "ขนมปัง",
       "czph": "khanom pang",
       "skph": "khanom pang"
     },
     {
+      "id": "w_46_8",
+      "th": "คุ้กกี้",
       "cz": "pečivo",
       "sk": "pečivo",
-      "th": "คุ้กกี้",
       "czph": "khuk ký",
       "skph": "khuk ký"
     },
     {
+      "id": "w_46_9",
+      "th": "เค้ก",
       "cz": "moučník",
       "sk": "múčník",
-      "th": "เค้ก",
       "czph": "khék",
       "skph": "khék"
     },
     {
+      "id": "w_46_10",
+      "th": "ขนมปังกรอบ",
       "cz": "sušenky",
       "sk": "sušienky",
-      "th": "ขนมปังกรอบ",
       "czph": "khanom pang króp",
       "skph": "khanom pang króp"
     },
     {
+      "id": "w_46_11",
+      "th": "แฮม",
       "cz": "šunka",
       "sk": "šunka",
-      "th": "แฮม",
       "czph": "hém",
       "skph": "hém"
     },
     {
+      "id": "w_46_12",
+      "th": "เบคอน",
       "cz": "slanina",
       "sk": "slanina",
-      "th": "เบคอน",
       "czph": "békhón",
       "skph": "békhón"
     },
     {
+      "id": "w_46_13",
+      "th": "ไส้กรอก",
       "cz": "klobása",
       "sk": "klobása",
-      "th": "ไส้กรอก",
       "czph": "sajkrók",
       "skph": "sajkrók"
     },
     {
+      "id": "w_46_14",
+      "th": "แยม",
       "cz": "marmeláda",
       "sk": "marmeláda",
-      "th": "แยม",
       "czph": "jém",
       "skph": "jém"
     },
     {
+      "id": "w_46_15",
+      "th": "เนย",
       "cz": "máslo",
       "sk": "maslo",
-      "th": "เนย",
       "czph": "néj",
       "skph": "néj"
     },
     {
+      "id": "w_46_16",
+      "th": "เนยแข็ง",
       "cz": "sýr",
       "sk": "syr",
-      "th": "เนยแข็ง",
       "czph": "néj khéng",
       "skph": "néj khéng"
     },
     {
+      "id": "w_46_17",
+      "th": "นํ้าผลไม้",
       "cz": "džus",
       "sk": "džús",
-      "th": "นํ้าผลไม้",
       "czph": "nám phonlamáj",
       "skph": "nám phonlamáj"
     },
     {
+      "id": "w_46_18",
+      "th": "นม",
       "cz": "mléko",
       "sk": "mlieko",
-      "th": "นม",
       "czph": "nom",
       "skph": "nom"
     },
     {
+      "id": "w_46_19",
+      "th": "ไอศกรีม",
       "cz": "zmrzlina",
       "sk": "zmrzlina",
-      "th": "ไอศกรีม",
       "czph": "ajskrým",
       "skph": "ajskrým"
     }
   ],
   "sentences": [
     {
+      "id": "s_46_0",
       "th": "ฉันอยากไปเดินห้างสรรพสินค้าค่ะ",
       "cz": "Chci se projít po nákupním centru.",
       "sk": "Chcem sa prejsť po nákupnom centre.",
-      "czph": "čan ják paj dön hángsapphasin khá kha"
+      "czph": "čan ják paj dön hángsapphasin khá kha",
+      "skph": "čan ják paj dön hángsapphasin khá kha"
     },
     {
+      "id": "s_46_1",
       "th": "เสื้อตัวนี้ลดราคาไหมครับ",
       "cz": "Je tato košile ve slevě?",
       "sk": "Je táto košeľa v zľave?",
-      "czph": "súa túa ný lot rákhá maj khrap"
+      "czph": "súa túa ný lot rákhá maj khrap",
+      "skph": "súa túa ný lot rákhá maj khrap"
     },
     {
+      "id": "s_46_2",
       "th": "ตะกร้าช้อปปิ้งอยู่ตรงไหนคะ",
       "cz": "Kde jsou nákupní košíky?",
       "sk": "Kde sú nákupné košíky?",
-      "czph": "takrá čóp ping jú trong naj kha"
+      "czph": "takrá čóp ping jú trong naj kha",
+      "skph": "takrá čóp ping jú trong naj kha"
     },
     {
+      "id": "s_46_3",
       "th": "จ่ายด้วยบัตรเครดิตได้ไหมครับ",
       "cz": "Mohu platit kreditní kartou?",
       "sk": "Môžem platiť kreditnou kartou?",
-      "czph": "džáj dúaj bat khrédyt daj maj khrap"
+      "czph": "džáj dúaj bat khrédyt daj maj khrap",
+      "skph": "džáj dúaj bat khrédyt daj maj khrap"
     },
     {
+      "id": "s_46_4",
       "th": "ขอใบเสร็จรับเงินด้วยค่ะ",
       "cz": "Prosím, dejte mi účtenku.",
       "sk": "Prosím, dajte mi účtenku.",
-      "czph": "khó baj set rap ngen dúaj kha"
+      "czph": "khó baj set rap ngen dúaj kha",
+      "skph": "khó baj set rap ngen dúaj kha"
     }
   ]
 }

@@ -1,191 +1,250 @@
 {
-  "chapter_id": 4,
-  "title_cz": "Rodina",
-  "title_sk": "Rodina",
-  "title_th": "ครอบครัว",
-  "level": "začátečník",
+  "id": 4,
+  "blockId": 1,
+  "name": "Rodina",
+  "orderIndex": 3,
   "words": [
     {
+      "id": "w_4_0",
       "th": "ครอบครัว",
       "cz": "rodina",
       "sk": "rodina",
-      "czph": "khrób khrúa"
+      "czph": "khrób khrúa",
+      "skph": "khrób khrúa"
     },
     {
+      "id": "w_4_1",
       "th": "พ่อ",
       "cz": "otec",
       "sk": "otec",
-      "czph": "phó"
+      "czph": "phó",
+      "skph": "phó"
     },
     {
+      "id": "w_4_2",
       "th": "แม่",
       "cz": "matka",
       "sk": "matka",
-      "czph": "mé"
+      "czph": "mé",
+      "skph": "mé"
     },
     {
+      "id": "w_4_3",
       "th": "ลูก",
       "cz": "dítě",
       "sk": "dieťa",
-      "czph": "lúk"
+      "czph": "lúk",
+      "skph": "lúk"
     },
     {
+      "id": "w_4_4",
       "th": "ลูกชาย",
       "cz": "syn",
       "sk": "syn",
-      "czph": "lúk čáj"
+      "czph": "lúk čáj",
+      "skph": "lúk čáj"
     },
     {
+      "id": "w_4_5",
       "th": "ลูกสาว",
       "cz": "dcera",
       "sk": "dcéra",
-      "czph": "lúk sáu"
+      "czph": "lúk sáu",
+      "skph": "lúk sáu"
     },
     {
+      "id": "w_4_6",
       "th": "พี่ชาย",
       "cz": "starší bratr",
       "sk": "starší brat",
-      "czph": "phý čáj"
+      "czph": "phý čáj",
+      "skph": "phý čáj"
     },
     {
+      "id": "w_4_7",
       "th": "น้องชาย",
       "cz": "mladší bratr",
       "sk": "mladší brat",
-      "czph": "nóng čáj"
+      "czph": "nóng čáj",
+      "skph": "nóng čáj"
     },
     {
+      "id": "w_4_8",
       "th": "พี่สาว",
       "cz": "starší sestra",
       "sk": "staršia sestra",
-      "czph": "phý sáu"
+      "czph": "phý sáu",
+      "skph": "phý sáu"
     },
     {
+      "id": "w_4_9",
       "th": "น้องสาว",
       "cz": "mladší sestra",
       "sk": "mladšia sestra",
-      "czph": "nóng sáu"
+      "czph": "nóng sáu",
+      "skph": "nóng sáu"
     },
     {
+      "id": "w_4_10",
       "th": "ปู่",
       "cz": "dědeček (z otcovy strany)",
       "sk": "dedko (z otcovej strany)",
-      "czph": "pú"
+      "czph": "pú",
+      "skph": "pú"
     },
     {
+      "id": "w_4_11",
       "th": "ย่า",
       "cz": "babička (z otcovy strany)",
       "sk": "babka (z otcovej strany)",
-      "czph": "já"
+      "czph": "já",
+      "skph": "já"
     },
     {
+      "id": "w_4_12",
       "th": "ตา",
       "cz": "dědeček (z matčiny strany)",
       "sk": "dedko (z matkinej strany)",
-      "czph": "tá"
+      "czph": "tá",
+      "skph": "tá"
     },
     {
+      "id": "w_4_13",
       "th": "ยาย",
       "cz": "babička (z matčiny strany)",
       "sk": "babka (z matkinej strany)",
-      "czph": "jáj"
+      "czph": "jáj",
+      "skph": "jáj"
     },
     {
+      "id": "w_4_14",
       "th": "สามี",
       "cz": "manžel",
       "sk": "manžel",
-      "czph": "sá mí"
+      "czph": "sá mí",
+      "skph": "sá mí"
     },
     {
+      "id": "w_4_15",
       "th": "ภรรยา",
       "cz": "manželka",
       "sk": "manželka",
-      "czph": "phanrajá"
+      "czph": "phanrajá",
+      "skph": "phanrajá"
     },
     {
+      "id": "w_4_16",
       "th": "แฟน",
       "cz": "přítel / přítelkyně",
       "sk": "priateľ / priateľka",
-      "czph": "fén"
+      "czph": "fén",
+      "skph": "fén"
     },
     {
+      "id": "w_4_17",
       "th": "เพื่อน",
       "cz": "kamarád",
       "sk": "kamarát",
-      "czph": "phúan"
+      "czph": "phúan",
+      "skph": "phúan"
     },
     {
+      "id": "w_4_18",
       "th": "มี",
       "cz": "mít",
       "sk": "mať",
-      "czph": "mí"
+      "czph": "mí",
+      "skph": "mí"
     },
     {
+      "id": "w_4_19",
       "th": "รัก",
       "cz": "milovat",
       "sk": "milovať",
-      "czph": "rak"
+      "czph": "rak",
+      "skph": "rak"
     }
   ],
   "sentences": [
     {
+      "id": "s_4_0",
       "th": "ฉันรักครอบครัว",
       "cz": "Miluji svou rodinu.",
       "sk": "Milujem svoju rodinu.",
-      "czph": "čan rak khrób khrúa"
+      "czph": "čan rak khrób khrúa",
+      "skph": "čan rak khrób khrúa"
     },
     {
+      "id": "s_4_1",
       "th": "ผมมีพี่ชาย",
       "cz": "Mám staršího bratra.",
       "sk": "Mám staršieho brata.",
-      "czph": "phom mí phý čáj"
+      "czph": "phom mí phý čáj",
+      "skph": "phom mí phý čáj"
     },
     {
+      "id": "s_4_2",
       "th": "เขามีน้องสาว",
       "cz": "On má mladší sestru.",
       "sk": "On má mladšiu sestru.",
-      "czph": "khau mí nóng sáu"
+      "czph": "khau mí nóng sáu",
+      "skph": "khau mí nóng sáu"
     },
     {
+      "id": "s_4_3",
       "th": "พ่อรักแม่",
       "cz": "Otec miluje matku.",
       "sk": "Otec miluje matku.",
-      "czph": "phó rak mé"
+      "czph": "phó rak mé",
+      "skph": "phó rak mé"
     },
     {
+      "id": "s_4_4",
       "th": "ตากับยาย",
       "cz": "Dědeček a babička.",
       "sk": "Dedko a babka.",
-      "czph": "tá kap jáj"
+      "czph": "tá kap jáj",
+      "skph": "tá kap jáj"
     },
     {
+      "id": "s_4_5",
       "th": "ฉันมีลูกชายสองคน",
       "cz": "Mám dva syny.",
       "sk": "Mám dvoch synov.",
-      "czph": "čan mí lúk čáj sóng khon"
+      "czph": "čan mí lúk čáj sóng khon",
+      "skph": "čan mí lúk čáj sóng khon"
     },
     {
+      "id": "s_4_6",
       "th": "แฟนของผม",
       "cz": "Moje přítelkyně.",
       "sk": "Moja priateľka.",
-      "czph": "fén khóng phom"
+      "czph": "fén khóng phom",
+      "skph": "fén khóng phom"
     },
     {
+      "id": "s_4_7",
       "th": "ครอบครัวของฉัน",
       "cz": "Moje rodina.",
       "sk": "Moja rodina.",
-      "czph": "khrób khrúa khóng čan"
+      "czph": "khrób khrúa khóng čan",
+      "skph": "khrób khrúa khóng čan"
     },
     {
+      "id": "s_4_8",
       "th": "เราเป็นเพื่อนกัน",
       "cz": "Jsme přátelé.",
       "sk": "Sme priatelia.",
-      "czph": "rao pen phúan kan"
+      "czph": "rao pen phúan kan",
+      "skph": "rao pen phúan kan"
     },
     {
+      "id": "s_4_9",
       "th": "คุณมีพี่น้องไหม",
       "cz": "Máte sourozence?",
       "sk": "Máte súrodencov?",
-      "czph": "khun mí phí nóng maj"
+      "czph": "khun mí phí nóng maj",
+      "skph": "khun mí phí nóng maj"
     }
   ]
 }

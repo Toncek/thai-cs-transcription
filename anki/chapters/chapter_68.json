@@ -1,181 +1,210 @@
 {
-  "chapter_id": 68,
-  "title_cz": "Kancelář",
-  "title_sk": "Kancelář",
-  "title_th": "Kancelář",
-  "level": "pokročilý",
+  "id": 68,
+  "blockId": 7,
+  "name": "Kancelář",
+  "orderIndex": 67,
   "words": [
     {
+      "id": "w_68_0",
+      "th": "ที่ทํางาน",
       "cz": "kancelář, úřad",
       "sk": "kancelária, úrad",
-      "th": "ที่ทํางาน",
       "czph": "thý tham nán",
       "skph": "thý tham nán"
     },
     {
+      "id": "w_68_1",
+      "th": "โต๊ะ",
       "cz": "stůl, psací stůl",
       "sk": "stôl, písací stôl",
-      "th": "โต๊ะ",
       "czph": "to",
-      "skph": "tó"
+      "skph": "to"
     },
     {
+      "id": "w_68_2",
+      "th": "เก้าอี้",
       "cz": "židle",
       "sk": "židle",
-      "th": "เก้าอี้",
       "czph": "kau í",
       "skph": "kau í"
     },
     {
+      "id": "w_68_3",
+      "th": "ถังผง",
       "cz": "odpadkový koš",
       "sk": "odpadkový kôš",
-      "th": "ถังผง",
       "czph": "thangphong",
       "skph": "thangphong"
     },
     {
+      "id": "w_68_4",
+      "th": "โทรศัพ์",
       "cz": "telefon",
       "sk": "telefón",
-      "th": "โทรศัพ์",
       "czph": "thórasap",
       "skph": "thórasap"
     },
     {
+      "id": "w_68_5",
+      "th": "ที่ใส่ดินสอ",
       "cz": "stojan na tužky",
       "sk": "stojan na ceruzky",
-      "th": "ที่ใส่ดินสอ",
       "czph": "thý saj dynsó",
       "skph": "thý saj dynsó"
     },
     {
+      "id": "w_68_6",
+      "th": "ลิ้นชัก",
       "cz": "zásuvka (u stolu)",
       "sk": "zásuvka (pri stole)",
-      "th": "ลิ้นชัก",
       "czph": "linčak",
       "skph": "linčak"
     },
     {
+      "id": "w_68_7",
+      "th": "ตู้ใส่เอกสาร",
       "cz": "skříň na spisy",
       "sk": "skriňa na spisy",
-      "th": "ตู้ใส่เอกสาร",
       "czph": "tú saj ekasán",
       "skph": "tú saj ekasán"
     },
     {
+      "id": "w_68_8",
+      "th": "แฟม",
       "cz": "složka",
       "sk": "složka",
-      "th": "แฟม",
       "czph": "fém",
       "skph": "fém"
     },
     {
+      "id": "w_68_9",
+      "th": "แฟมกล่อง",
       "cz": "pořadač, šanon",
       "sk": "poradca, šanon",
-      "th": "แฟมกล่อง",
       "czph": "fém klóng",
       "skph": "fém klóng"
     },
     {
+      "id": "w_68_10",
+      "th": "เทเล็กซ์",
       "cz": "telex",
       "sk": "telex",
-      "th": "เทเล็กซ์",
       "czph": "thélek",
       "skph": "thélek"
     },
     {
+      "id": "w_68_11",
+      "th": "เครื่องพิมพ์ดีด",
       "cz": "psací stroj",
       "sk": "písací stroj",
-      "th": "เครื่องพิมพ์ดีด",
       "czph": "khrúang phym dýt",
       "skph": "khrúang phym dýt"
     },
     {
+      "id": "w_68_12",
+      "th": "พนักงานพิมพ์ดีด",
       "cz": "písař (-ka)",
       "sk": "pisár (-ka)",
-      "th": "พนักงานพิมพ์ดีด",
       "czph": "phanak ngán phym dýt",
       "skph": "phanak ngán phym dýt"
     },
     {
+      "id": "w_68_13",
+      "th": "เอกสาร",
       "cz": "doklad, spis, listina",
       "sk": "dokument, spis, listina",
-      "th": "เอกสาร",
       "czph": "ekasán",
       "skph": "ekasán"
     },
     {
+      "id": "w_68_14",
+      "th": "กระดาษโน้ต",
       "cz": "poznámkový blok",
       "sk": "poznámkový blok",
-      "th": "กระดาษโน้ต",
       "czph": "kradát nót",
       "skph": "kradát nót"
     },
     {
+      "id": "w_68_15",
+      "th": "แฟกซ์ / โทรสาร",
       "cz": "fax",
       "sk": "fax",
-      "th": "แฟกซ์ / โทรสาร",
       "czph": "féks / thórasán",
       "skph": "féks / thórasán"
     },
     {
+      "id": "w_68_16",
+      "th": "เครื่องถ่ายเอกสาน",
       "cz": "kopírka",
       "sk": "kopírka",
-      "th": "เครื่องถ่ายเอกสาน",
       "czph": "khrúang tháj ekasán",
       "skph": "khrúang tháj ekasán"
     },
     {
+      "id": "w_68_17",
+      "th": "เลขานุการ",
       "cz": "sekretářka",
       "sk": "sekretárka",
-      "th": "เลขานุการ",
       "czph": "lékhánukán",
       "skph": "lékhánukán"
     },
     {
+      "id": "w_68_18",
+      "th": "เทปใส",
       "cz": "lepící páska",
       "sk": "lepiaca páska",
-      "th": "เทปใส",
       "czph": "thépsaj",
       "skph": "thépsaj"
     },
     {
+      "id": "w_68_19",
+      "th": "หนังยาง",
       "cz": "gumová páska",
       "sk": "gumená páska",
-      "th": "หนังยาง",
       "czph": "nang jáng",
       "skph": "nang jáng"
     }
   ],
   "sentences": [
     {
+      "id": "s_68_0",
       "th": "บ่ายนี้มีประชุมสำคัญครับ",
       "cz": "Dnes odpoledne máme důležitou schůzi.",
       "sk": "Dnes popoludní máme dôležitú schôdzu.",
-      "czph": "báj ný mí pona čum sam khan khrap"
+      "czph": "báj ný mí pona čum sam khan khrap",
+      "skph": "báj ný mí pona čum sam khan khrap"
     },
     {
+      "id": "s_68_1",
       "th": "ฉันต้องพิมพ์เอกสารนี้ค่ะ",
       "cz": "Musím vytisknout tento dokument.",
       "sk": "Musím vytlačiť tento dokument.",
-      "czph": "čan tóng phim ekasán ný kha"
+      "czph": "čan tóng phim ekasán ný kha",
+      "skph": "čan tóng phim ekasán ný kha"
     },
     {
+      "id": "s_68_2",
       "th": "โต๊ะทำงานของฉันอยู่มุมห้อง",
       "cz": "Můj pracovní stůl je v rohu místnosti.",
       "sk": "Môj pracovný stôl je v rohu miestnosti.",
-      "czph": "to tham gán khóng čan jú mum hóng"
+      "czph": "to tham gán khóng čan jú mum hóng",
+      "skph": "to tham gán khóng čan jú mum hóng"
     },
     {
+      "id": "s_68_3",
       "th": "เครื่องถ่ายเอกสารเสียครับ",
       "cz": "Kopírka je rozbitá.",
       "sk": "Kopírka je pokazená.",
-      "czph": "khérüng tháj ekasán sia khrap"
+      "czph": "khérüng tháj ekasán sia khrap",
+      "skph": "khérüng tháj ekasán sia khrap"
     },
     {
+      "id": "s_68_4",
       "th": "หัวหน้าใจดีมากค่ะ",
       "cz": "Šéf je velmi milý.",
       "sk": "Šéf je veľmi milý.",
-      "czph": "húa ná džaj dý mák kha"
+      "czph": "húa ná džaj dý mák kha",
+      "skph": "húa ná džaj dý mák kha"
     }
   ]
 }

@@ -1,181 +1,210 @@
 {
-  "chapter_id": 18,
-  "title_cz": "Příslovce",
-  "title_sk": "Příslovce",
-  "title_th": "Příslovce",
-  "level": "mírně pokročilý",
+  "id": 18,
+  "blockId": 2,
+  "name": "Příslovce",
+  "orderIndex": 17,
   "words": [
     {
+      "id": "w_18_0",
+      "th": "กริยาวิเศษณ์",
       "cz": "příslovce",
       "sk": "príslovky",
-      "th": "กริยาวิเศษณ์",
       "czph": "kryjá visét",
       "skph": "kryjá visét"
     },
     {
+      "id": "w_18_1",
+      "th": "ข้างนอก",
       "cz": "venku",
       "sk": "vonku",
-      "th": "ข้างนอก",
       "czph": "kháng nók",
       "skph": "kháng nók"
     },
     {
+      "id": "w_18_2",
+      "th": "ข้างใน",
       "cz": "uvnitř",
       "sk": "uvnitř",
-      "th": "ข้างใน",
       "czph": "kháng naj",
       "skph": "kháng naj"
     },
     {
+      "id": "w_18_3",
+      "th": "ข้างบน",
       "cz": "na (nahoře)",
       "sk": "na (hore)",
-      "th": "ข้างบน",
       "czph": "kháng bon",
       "skph": "kháng bon"
     },
     {
+      "id": "w_18_4",
+      "th": "ข้างใต้",
       "cz": "pod",
       "sk": "pod",
-      "th": "ข้างใต้",
       "czph": "kháng táj",
       "skph": "kháng táj"
     },
     {
+      "id": "w_18_5",
+      "th": "ข้างหน้า",
       "cz": "vpředu",
       "sk": "vpredu",
-      "th": "ข้างหน้า",
       "czph": "kháng ná",
       "skph": "kháng ná"
     },
     {
+      "id": "w_18_6",
+      "th": "ข้างหลัง",
       "cz": "vzadu",
       "sk": "vzadu",
-      "th": "ข้างหลัง",
       "czph": "kháng lang",
       "skph": "kháng lang"
     },
     {
+      "id": "w_18_7",
+      "th": "ข้าง ๆ",
       "cz": "vedle",
       "sk": "vedľa",
-      "th": "ข้าง ๆ",
       "czph": "khang kháng",
       "skph": "khang kháng"
     },
     {
+      "id": "w_18_8",
+      "th": "ข้างซ้าย",
       "cz": "vlevo (od)",
       "sk": "vlevo (od)",
-      "th": "ข้างซ้าย",
       "czph": "kháng sáj",
       "skph": "kháng sáj"
     },
     {
+      "id": "w_18_9",
+      "th": "ข้างขวา",
       "cz": "vpravo (od)",
       "sk": "vpravo (od)",
-      "th": "ข้างขวา",
       "czph": "kháng khvá",
       "skph": "kháng khvá"
     },
     {
+      "id": "w_18_10",
+      "th": "ที่มี้",
       "cz": "zde",
       "sk": "tu",
-      "th": "ที่มี้",
       "czph": "thý ný",
       "skph": "thý ný"
     },
     {
+      "id": "w_18_11",
+      "th": "ตรงนี้",
       "cz": "právě zde, přesně",
       "sk": "presne tu, presne",
-      "th": "ตรงนี้",
       "czph": "trong ný",
       "skph": "trong ný"
     },
     {
+      "id": "w_18_12",
+      "th": "ที่นั่น",
       "cz": "tam",
       "sk": "tam",
-      "th": "ที่นั่น",
       "czph": "thý nan",
       "skph": "thý nan"
     },
     {
+      "id": "w_18_13",
+      "th": "ที่โน่น",
       "cz": "tamhle",
       "sk": "tamto",
-      "th": "ที่โน่น",
       "czph": "thý nón",
       "skph": "thý nón"
     },
     {
+      "id": "w_18_14",
+      "th": "ติดข้าง",
       "cz": "vedle sebe, těsně",
       "sk": "vedle sebe, těsně",
-      "th": "ติดข้าง",
       "czph": "tyt kháng",
       "skph": "tyt kháng"
     },
     {
+      "id": "w_18_15",
+      "th": "ข้าม",
       "cz": "přes (co, něco)",
       "sk": "cez (čo, niečo)",
-      "th": "ข้าม",
       "czph": "khám",
       "skph": "khám"
     },
     {
+      "id": "w_18_16",
+      "th": "ตรง",
       "cz": "přímo, rovně",
       "sk": "priamo, rovno",
-      "th": "ตรง",
       "czph": "trong",
       "skph": "trong"
     },
     {
+      "id": "w_18_17",
+      "th": "ฝั้งโน้น",
       "cz": "na druhé straně",
       "sk": "na druhej strane",
-      "th": "ฝั้งโน้น",
       "czph": "fang nón",
       "skph": "fang nón"
     },
     {
+      "id": "w_18_18",
+      "th": "ตรงมุม",
       "cz": "na rohu",
       "sk": "na rohu",
-      "th": "ตรงมุม",
       "czph": "trongmum",
       "skph": "trongmum"
     },
     {
+      "id": "w_18_19",
+      "th": "ดา้ นหม้า",
       "cz": "před",
       "sk": "pred",
-      "th": "ดา้ นหม้า",
       "czph": "dán ná",
       "skph": "dán ná"
     }
   ],
   "sentences": [
     {
+      "id": "s_18_0",
       "th": "คำนี้แปลว่าอะไรครับ",
       "cz": "Co znamená toto slovo?",
       "sk": "Čo znamená toto slovo?",
-      "czph": "kham ný pén vá a raj khrap"
+      "czph": "kham ný pén vá a raj khrap",
+      "skph": "kham ný pén vá a raj khrap"
     },
     {
+      "id": "s_18_1",
       "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
       "cz": "Učím se thajsky.",
       "sk": "Učím sa po thajsky.",
-      "czph": "čan kam lang rýjan phá sá thaj kha"
+      "czph": "čan kam lang rýjan phá sá thaj kha",
+      "skph": "čan kam lang rýjan phá sá thaj kha"
     },
     {
+      "id": "s_18_2",
       "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
       "cz": "Thajská výslovnost je trochu těžká.",
       "sk": "Thajská výslovnosť je trochu ťažká.",
-      "czph": "phá sá thaj aok siang ják nyt nój"
+      "czph": "phá sá thaj aok siang ják nyt nój",
+      "skph": "phá sá thaj aok siang ják nyt nój"
     },
     {
+      "id": "s_18_3",
       "th": "ฉันเข้าใจแล้วครับ",
       "cz": "Už rozumím.",
       "sk": "Už rozumiem.",
-      "czph": "čan khao džaj léu khrap"
+      "czph": "čan khao džaj léu khrap",
+      "skph": "čan khao džaj léu khrap"
     },
     {
+      "id": "s_18_4",
       "th": "ขอบคุณที่สอนฉันค่ะ",
       "cz": "Děkuji, že mě učíte.",
       "sk": "Ďakujem, že ma učíte.",
-      "czph": "khóp khun thí són čan kha"
+      "czph": "khóp khun thí són čan kha",
+      "skph": "khóp khun thí són čan kha"
     }
   ]
 }

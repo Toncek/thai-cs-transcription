@@ -1,181 +1,210 @@
 {
-  "chapter_id": 43,
-  "title_cz": "Zelenina",
-  "title_sk": "Zelenina",
-  "title_th": "Zelenina",
-  "level": "pokročilý",
+  "id": 43,
+  "blockId": 5,
+  "name": "Zelenina",
+  "orderIndex": 42,
   "words": [
     {
+      "id": "w_43_0",
+      "th": "ผัก",
       "cz": "zelenina",
       "sk": "zelenina",
-      "th": "ผัก",
       "czph": "phak",
       "skph": "phak"
     },
     {
+      "id": "w_43_1",
+      "th": "ผักกาดขาว",
       "cz": "zelí (čínské)",
       "sk": "kapusta (čínska)",
-      "th": "ผักกาดขาว",
       "czph": "phak kát kháu",
       "skph": "phak kát kháu"
     },
     {
+      "id": "w_43_2",
+      "th": "กะหลํ่าปลี",
       "cz": "zelí",
       "sk": "zelí",
-      "th": "กะหลํ่าปลี",
       "czph": "kalamplí",
       "skph": "kalamplí"
     },
     {
+      "id": "w_43_3",
+      "th": "ดอกกะหลํ่า",
       "cz": "květák",
       "sk": "kveták",
-      "th": "ดอกกะหลํ่า",
       "czph": "dók kalam",
       "skph": "dók kalam"
     },
     {
+      "id": "w_43_4",
+      "th": "ผักกาดหอม",
       "cz": "hlávkový salát",
       "sk": "hlávkový šalát",
-      "th": "ผักกาดหอม",
       "czph": "phak kát hóm",
       "skph": "phak kát hóm"
     },
     {
+      "id": "w_43_5",
+      "th": "บรอคเคอลี่",
       "cz": "brokolice",
       "sk": "brokolica",
-      "th": "บรอคเคอลี่",
       "czph": "brók khélí",
       "skph": "brók khélí"
     },
     {
+      "id": "w_43_6",
+      "th": "ผักขม",
       "cz": "špenát",
       "sk": "špenát",
-      "th": "ผักขม",
       "czph": "phak khom",
       "skph": "phak khom"
     },
     {
+      "id": "w_43_7",
+      "th": "คื่นฉาย",
       "cz": "celer",
       "sk": "celer",
-      "th": "คื่นฉาย",
       "czph": "khúnčáj",
       "skph": "khúnčáj"
     },
     {
+      "id": "w_43_8",
+      "th": "พักชีฝรั่ง",
       "cz": "petržel",
       "sk": "petržel",
-      "th": "พักชีฝรั่ง",
       "czph": "phak čí farang",
       "skph": "phak čí farang"
     },
     {
+      "id": "w_43_9",
+      "th": "ผักชี",
       "cz": "koriandr",
       "sk": "koriander",
-      "th": "ผักชี",
       "czph": "phak čí",
       "skph": "phak čí"
     },
     {
+      "id": "w_43_10",
+      "th": "หัวผักกาด",
       "cz": "ředkev",
       "sk": "reďkovka",
-      "th": "หัวผักกาด",
       "czph": "húa phak kát",
       "skph": "húa phak kát"
     },
     {
+      "id": "w_43_11",
+      "th": "หัวผักกาดหวาน",
       "cz": "červená řepa",
       "sk": "červená repa",
-      "th": "หัวผักกาดหวาน",
       "czph": "húa phak kát ván",
       "skph": "húa phak kát ván"
     },
     {
+      "id": "w_43_12",
+      "th": "หัวผักกาดฝรั่ง",
       "cz": "tuřín",
       "sk": "tuřín",
-      "th": "หัวผักกาดฝรั่ง",
       "czph": "húa phak kát farang",
       "skph": "húa phak kát farang"
     },
     {
+      "id": "w_43_13",
+      "th": "แครอท",
       "cz": "mrkev, karotka",
       "sk": "mrkva, karotka",
-      "th": "แครอท",
       "czph": "khérót",
       "skph": "khérót"
     },
     {
+      "id": "w_43_14",
+      "th": "หวั หอมแดง",
       "cz": "cibule (červená)",
       "sk": "cibule (červená)",
-      "th": "หวั หอมแดง",
       "czph": "húa hóm déng",
       "skph": "húa hóm déng"
     },
     {
+      "id": "w_43_15",
+      "th": "หัวหอมใหญ่",
       "cz": "cibule",
       "sk": "cibuľa",
-      "th": "หัวหอมใหญ่",
       "czph": "húa hóm jaj",
       "skph": "húa hóm jaj"
     },
     {
+      "id": "w_43_16",
+      "th": "ต้นหอม",
       "cz": "cibule (mladá)",
       "sk": "cibuľa (mladá)",
-      "th": "ต้นหอม",
       "czph": "ton hóm",
       "skph": "ton hóm"
     },
     {
+      "id": "w_43_17",
+      "th": "หน่อไม้ฝรั่ง",
       "cz": "chřest",
       "sk": "špargľa",
-      "th": "หน่อไม้ฝรั่ง",
       "czph": "nó maj farang",
       "skph": "nó maj farang"
     },
     {
+      "id": "w_43_18",
+      "th": "แตงกวา",
       "cz": "okurka",
       "sk": "uhorka",
-      "th": "แตงกวา",
       "czph": "téngkvá",
       "skph": "téngkvá"
     },
     {
+      "id": "w_43_19",
+      "th": "ฟักทอง",
       "cz": "dýně, tykev",
       "sk": "tekvica, tekvica",
-      "th": "ฟักทอง",
       "czph": "fak thóng",
       "skph": "fak thóng"
     }
   ],
   "sentences": [
     {
+      "id": "s_43_0",
       "th": "ผักกาดขาวเอามาทำซุปอร่อยค่ะ",
       "cz": "Čínské zelí je výborné do polévky.",
       "sk": "Čínska kapusta je výborná do polievky.",
-      "czph": "phak kát kháu ao má tham sup arój kha"
+      "czph": "phak kát kháu ao má tham sup arój kha",
+      "skph": "phak kát kháu ao má tham sup arój kha"
     },
     {
+      "id": "s_43_1",
       "th": "ฉันชอบกินมะเขือเทศสด",
       "cz": "Rád jím čerstvá rajčata.",
       "sk": "Rád jem čerstvé paradajky.",
-      "czph": "čan čóp kin makhúa thét sot"
+      "czph": "čan čóp kin makhúa thét sot",
+      "skph": "čan čóp kin makhúa thét sot"
     },
     {
+      "id": "s_43_2",
       "th": "ใส่กระเทียมลงไปผัดให้หอมครับ",
       "cz": "Přidejte česnek a osmahněte, aby voněl.",
       "sk": "Pridajte cesnak a osmažte, aby voňal.",
-      "czph": "saj krathyjam long paj phat haj hóm khrap"
+      "czph": "saj krathyjam long paj phat haj hóm khrap",
+      "skph": "saj krathyjam long paj phat haj hóm khrap"
     },
     {
+      "id": "s_43_3",
       "th": "หอมใหญ่ใช้ทำอาหารได้หลายอย่างค่ะ",
       "cz": "Cibuli lze použít v mnoha pokrmech.",
       "sk": "Cibuľu možno použiť v mnohých pokrmoch.",
-      "czph": "hóm jaj čaj tham á hán daj láj jáng kha"
+      "czph": "hóm jaj čaj tham á hán daj láj jáng kha",
+      "skph": "hóm jaj čaj tham á hán daj láj jáng kha"
     },
     {
+      "id": "s_43_4",
       "th": "พริกขี้หนูเผ็ดมากระวังนะครับ",
       "cz": "Malé chilli papričky jsou velmi pálivé, buďte opatrní.",
       "sk": "Malé čili papričky sú veľmi pikantné, buďte opatrní.",
-      "czph": "phrik khí nú phet mák ra vang na khrap"
+      "czph": "phrik khí nú phet mák ra vang na khrap",
+      "skph": "phrik khí nú phet mák ra vang na khrap"
     }
   ]
 }

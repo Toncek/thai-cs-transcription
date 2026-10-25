@@ -1,191 +1,250 @@
 {
-  "chapter_id": 10,
-  "title_cz": "Příroda a počasí",
-  "title_sk": "Príroda a počasie",
-  "title_th": "ธรรมชาติและสภาพอากาศ",
-  "level": "pokročilý začátečník",
+  "id": 10,
+  "blockId": 1,
+  "name": "Příroda a počasí",
+  "orderIndex": 9,
   "words": [
     {
+      "id": "w_10_0",
       "th": "ธรรมชาติ",
       "cz": "příroda",
       "sk": "príroda",
-      "czph": "tham čáty"
+      "czph": "tham čáty",
+      "skph": "tham čáty"
     },
     {
+      "id": "w_10_1",
       "th": "อากาศ",
       "cz": "počasí / vzduch",
       "sk": "počasie / vzduch",
-      "czph": "ákát"
+      "czph": "ákát",
+      "skph": "ákát"
     },
     {
+      "id": "w_10_2",
       "th": "ร้อน",
       "cz": "horko",
       "sk": "horúco",
-      "czph": "rón"
+      "czph": "rón",
+      "skph": "rón"
     },
     {
+      "id": "w_10_3",
       "th": "หนาว",
       "cz": "zima",
       "sk": "zima",
-      "czph": "náu"
+      "czph": "náu",
+      "skph": "náu"
     },
     {
+      "id": "w_10_4",
       "th": "เย็น",
       "cz": "chladno",
       "sk": "chladno",
-      "czph": "jen"
+      "czph": "jen",
+      "skph": "jen"
     },
     {
+      "id": "w_10_5",
       "th": "ฝน",
       "cz": "déšť",
       "sk": "dážď",
-      "czph": "fon"
+      "czph": "fon",
+      "skph": "fon"
     },
     {
+      "id": "w_10_6",
       "th": "แดด",
       "cz": "slunce (svit)",
       "sk": "slnko (svit)",
-      "czph": "dét"
+      "czph": "dét",
+      "skph": "dét"
     },
     {
+      "id": "w_10_7",
       "th": "ลม",
       "cz": "vítr",
       "sk": "vietor",
-      "czph": "lom"
+      "czph": "lom",
+      "skph": "lom"
     },
     {
+      "id": "w_10_8",
       "th": "ตก",
       "cz": "padat (pršet)",
       "sk": "padať (pršať)",
-      "czph": "tok"
+      "czph": "tok",
+      "skph": "tok"
     },
     {
+      "id": "w_10_9",
       "th": "ทะเล",
       "cz": "moře",
       "sk": "more",
-      "czph": "thalé"
+      "czph": "thalé",
+      "skph": "thalé"
     },
     {
+      "id": "w_10_10",
       "th": "ภูเขา",
       "cz": "hora",
       "sk": "hora",
-      "czph": "phúkhao"
+      "czph": "phúkhao",
+      "skph": "phúkhao"
     },
     {
+      "id": "w_10_11",
       "th": "ต้นไม้",
       "cz": "strom",
       "sk": "strom",
-      "czph": "ton máj"
+      "czph": "ton máj",
+      "skph": "ton máj"
     },
     {
+      "id": "w_10_12",
       "th": "ดอกไม้",
       "cz": "květina",
       "sk": "kvetina",
-      "czph": "dók maj"
+      "czph": "dók maj",
+      "skph": "dók maj"
     },
     {
+      "id": "w_10_13",
       "th": "ท้องฟ้า",
       "cz": "obloha",
       "sk": "obloha",
-      "czph": "thóng fá"
+      "czph": "thóng fá",
+      "skph": "thóng fá"
     },
     {
+      "id": "w_10_14",
       "th": "ดวงอาทิตย์",
       "cz": "slunce",
       "sk": "slnko",
-      "czph": "duang áthyt"
+      "czph": "duang áthyt",
+      "skph": "duang áthyt"
     },
     {
+      "id": "w_10_15",
       "th": "ดวงจันทร์",
       "cz": "měsíc",
       "sk": "mesiac",
-      "czph": "duang džantha"
+      "czph": "duang džantha",
+      "skph": "duang džantha"
     },
     {
+      "id": "w_10_16",
       "th": "ดาว",
       "cz": "hvězda",
       "sk": "hviezda",
-      "czph": "dáu"
+      "czph": "dáu",
+      "skph": "dáu"
     },
     {
+      "id": "w_10_17",
       "th": "สวย",
       "cz": "krásný",
       "sk": "krásny",
-      "czph": "suaj"
+      "czph": "suaj",
+      "skph": "suaj"
     },
     {
+      "id": "w_10_18",
       "th": "ฤดู",
       "cz": "roční období",
       "sk": "ročné obdobie",
-      "czph": "ridú"
+      "czph": "ridú",
+      "skph": "ridú"
     },
     {
+      "id": "w_10_19",
       "th": "เที่ยว",
       "cz": "cestovat / výlet",
       "sk": "cestovať / výlet",
-      "czph": "thiau"
+      "czph": "thiau",
+      "skph": "thiau"
     }
   ],
   "sentences": [
     {
+      "id": "s_10_0",
       "th": "วันนี้อากาศร้อน",
       "cz": "Dnes je horko.",
       "sk": "Dnes je horúco.",
-      "czph": "van ný ákát rón"
+      "czph": "van ný ákát rón",
+      "skph": "van ný ákát rón"
     },
     {
+      "id": "s_10_1",
       "th": "ฝนตกไหม",
       "cz": "Prší?",
       "sk": "Prší?",
-      "czph": "fon tok maj"
+      "czph": "fon tok maj",
+      "skph": "fon tok maj"
     },
     {
+      "id": "s_10_2",
       "th": "พรุ่งนี้หนาว",
       "cz": "Zítra bude zima.",
       "sk": "Zajtra bude zima.",
-      "czph": "phrung ný náu"
+      "czph": "phrung ný náu",
+      "skph": "phrung ný náu"
     },
     {
+      "id": "s_10_3",
       "th": "ลมแรงมาก",
       "cz": "Vítr je velmi silný.",
       "sk": "Vietor je veľmi silný.",
-      "czph": "lom réng mák"
+      "czph": "lom réng mák",
+      "skph": "lom réng mák"
     },
     {
+      "id": "s_10_4",
       "th": "ไปเที่ยวทะเล",
       "cz": "Jet na výlet k moři.",
       "sk": "Ísť na výlet k moru.",
-      "czph": "paj thiau thalé"
+      "czph": "paj thiau thalé",
+      "skph": "paj thiau thalé"
     },
     {
+      "id": "s_10_5",
       "th": "ภูเขาสวยมาก",
       "cz": "Hora je velmi krásná.",
       "sk": "Hora je veľmi krásna.",
-      "czph": "phúkhao suaj mák"
+      "czph": "phúkhao suaj mák",
+      "skph": "phúkhao suaj mák"
     },
     {
+      "id": "s_10_6",
       "th": "แดดร้อน",
       "cz": "Slunce pálí.",
       "sk": "Slnko páli.",
-      "czph": "dét rón"
+      "czph": "dét rón",
+      "skph": "dét rón"
     },
     {
+      "id": "s_10_7",
       "th": "ดอกไม้สีแดง",
       "cz": "Červená květina.",
       "sk": "Červená kvetina.",
-      "czph": "dók maj sí déng"
+      "czph": "dók maj sí déng",
+      "skph": "dók maj sí déng"
     },
     {
+      "id": "s_10_8",
       "th": "ท้องฟ้าสวย",
       "cz": "Krásná obloha.",
       "sk": "Krásna obloha.",
-      "czph": "thóng fá suaj"
+      "czph": "thóng fá suaj",
+      "skph": "thóng fá suaj"
     },
     {
+      "id": "s_10_9",
       "th": "ดาวเยอะมาก",
       "cz": "Mnoho hvězd.",
       "sk": "Veľa hviezd.",
-      "czph": "dáu jéóa mák"
+      "czph": "dáu jéóa mák",
+      "skph": "dáu jéóa mák"
     }
   ]
 }

@@ -1,181 +1,210 @@
 {
-  "chapter_id": 70,
-  "title_cz": "Míry, váhy",
-  "title_sk": "Míry, váhy",
-  "title_th": "Míry, váhy",
-  "level": "pokročilý",
+  "id": 70,
+  "blockId": 7,
+  "name": "Míry, váhy",
+  "orderIndex": 69,
   "words": [
     {
+      "id": "w_70_0",
+      "th": "ส่วนสัด",
       "cz": "míry, rozměry",
       "sk": "miery, rozměry",
-      "th": "ส่วนสัด",
       "czph": "súan sat",
       "skph": "súan sat"
     },
     {
+      "id": "w_70_1",
+      "th": "วัด",
       "cz": "měřit",
       "sk": "merať",
-      "th": "วัด",
       "czph": "vat",
       "skph": "vat"
     },
     {
+      "id": "w_70_2",
+      "th": "มาตร",
       "cz": "metr (měřidlo)",
       "sk": "metr (měřidlo)",
-      "th": "มาตร",
       "czph": "mát",
       "skph": "mát"
     },
     {
+      "id": "w_70_3",
+      "th": "สายวัด",
       "cz": "metr (krejčovský)",
       "sk": "meter (krajčírsky)",
-      "th": "สายวัด",
       "czph": "sáj vat",
       "skph": "sáj vat"
     },
     {
+      "id": "w_70_4",
+      "th": "มิลลิเมตร",
       "cz": "milimetr",
       "sk": "milimeter",
-      "th": "มิลลิเมตร",
       "czph": "mitlimét",
       "skph": "mitlimét"
     },
     {
+      "id": "w_70_5",
+      "th": "เซนติเมตร",
       "cz": "centimetr",
       "sk": "centimeter",
-      "th": "เซนติเมตร",
       "czph": "sén ty mét",
       "skph": "sén ty mét"
     },
     {
+      "id": "w_70_6",
+      "th": "เมตร",
       "cz": "metr (100 cm)",
       "sk": "meter (100 cm)",
-      "th": "เมตร",
       "czph": "mét",
       "skph": "mét"
     },
     {
+      "id": "w_70_7",
+      "th": "วา",
       "cz": "dva metry (th.míra)",
       "sk": "dva metry (th.míra)",
-      "th": "วา",
       "czph": "vá",
       "skph": "vá"
     },
     {
+      "id": "w_70_8",
+      "th": "กิโสเมตร",
       "cz": "kilometr",
       "sk": "kilometer",
-      "th": "กิโสเมตร",
       "czph": "kyló mét",
       "skph": "kyló mét"
     },
     {
+      "id": "w_70_9",
+      "th": "ตรางเมตร",
       "cz": "metr čtvereční",
       "sk": "meter štvorcový",
-      "th": "ตรางเมตร",
       "czph": "tá ráng mét",
       "skph": "tá ráng mét"
     },
     {
+      "id": "w_70_10",
+      "th": "ไร่",
       "cz": "raj (th.plošná míra)",
       "sk": "raj (th. plošná miera)",
-      "th": "ไร่",
       "czph": "raj",
       "skph": "raj"
     },
     {
+      "id": "w_70_11",
+      "th": "มํ้าหนัก",
       "cz": "váha, hmotnost",
       "sk": "váha, hmotnosť",
-      "th": "มํ้าหนัก",
       "czph": "nám nak",
       "skph": "nám nak"
     },
     {
+      "id": "w_70_12",
+      "th": "มิลลิกรัม",
       "cz": "miligram",
       "sk": "miligram",
-      "th": "มิลลิกรัม",
       "czph": "mit li kram",
       "skph": "mit li kram"
     },
     {
+      "id": "w_70_13",
+      "th": "กรัม",
       "cz": "gram",
       "sk": "gram",
-      "th": "กรัม",
       "czph": "kram",
       "skph": "kram"
     },
     {
+      "id": "w_70_14",
+      "th": "กิโล",
       "cz": "kilogram",
       "sk": "kilogram",
-      "th": "กิโล",
       "czph": "kyló",
       "skph": "kyló"
     },
     {
+      "id": "w_70_15",
+      "th": "ตัน",
       "cz": "tuna",
       "sk": "tona",
-      "th": "ตัน",
       "czph": "tan",
       "skph": "tan"
     },
     {
+      "id": "w_70_16",
+      "th": "ชั่งมํ้าหนัก",
       "cz": "vážit (na váze)",
       "sk": "vážiť (na váhe)",
-      "th": "ชั่งมํ้าหนัก",
       "czph": "čáng nám nak",
       "skph": "čáng nám nak"
     },
     {
+      "id": "w_70_17",
+      "th": "เครื่องชั่ง",
       "cz": "váha (zařízení)",
       "sk": "váha (zariadenie)",
-      "th": "เครื่องชั่ง",
       "czph": "khrúang čang",
       "skph": "khrúang čang"
     },
     {
+      "id": "w_70_18",
+      "th": "ปริมาตร",
       "cz": "objem, obsah",
       "sk": "objem, obsah",
-      "th": "ปริมาตร",
       "czph": "parymát",
       "skph": "parymát"
     },
     {
+      "id": "w_70_19",
+      "th": "มิลลิลิตร",
       "cz": "mililitr",
       "sk": "mililiter",
-      "th": "มิลลิลิตร",
       "czph": "mit li lit",
       "skph": "mit li lit"
     }
   ],
   "sentences": [
     {
+      "id": "s_70_0",
       "th": "กระเป๋าใบนี้หนักห้ากิโลกรัมครับ",
       "cz": "Tato taška váží pět kilogramů.",
       "sk": "Táto taška váži päť kilogramov.",
-      "czph": "kona pao baj ný nak há kyló kram khrap"
+      "czph": "krapau baj ný nak há kyló kram khrap",
+      "skph": "krapau baj ný nak há kyló kram khrap"
     },
     {
+      "id": "s_70_1",
       "th": "ระยะทางจากที่นี่ไปอีกสองกิโลเมตรค่ะ",
       "cz": "Vzdálenost odtud je další dva kilometry.",
       "sk": "Vzdialenosť odtiaľto sú ďalšie dva kilometre.",
-      "czph": "ra ja tháng džák thí ný paj ík sóng kyló mét kha"
+      "czph": "ra ja tháng džák thí ný paj ík sóng kyló mét kha",
+      "skph": "ra ja tháng džák thí ný paj ík sóng kyló mét kha"
     },
     {
+      "id": "s_70_2",
       "th": "น้ำขวดนี้มีความจุหนึ่งลิตร",
       "cz": "Tato láhev vody má objem jeden litr.",
       "sk": "Táto fľaša vody má objem jeden liter.",
-      "czph": "nam khúat ný mí khuaám džu nung lit"
+      "czph": "nam khúat ný mí khuaám džu nung lit",
+      "skph": "nam khúat ný mí khuaám džu nung lit"
     },
     {
+      "id": "s_70_3",
       "th": "โต๊ะตัวนี้ยาวกี่เมตรครับ",
       "cz": "Kolik metrů je tento stůl dlouhý?",
       "sk": "Koľko metrov je tento stôl dlhý?",
-      "czph": "to túa ný jáu kí mét khrap"
+      "czph": "to túa ný jáu kí mét khrap",
+      "skph": "to túa ný jáu kí mét khrap"
     },
     {
+      "id": "s_70_4",
       "th": "เนื้อหมูครึ่งกิโลราคาเท่าไหร่คะ",
       "cz": "Kolik stojí půl kila vepřového masa?",
       "sk": "Koľko stojí pol kila bravčového mäsa?",
-      "czph": "núa mú khrúng kyló rá khá thao raj kha"
+      "czph": "núa mú khrúng kyló rá khá thao raj kha",
+      "skph": "núa mú khrúng kyló rá khá thao raj kha"
     }
   ]
 }

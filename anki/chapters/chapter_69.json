@@ -1,181 +1,210 @@
 {
-  "chapter_id": 69,
-  "title_cz": "Úřady",
-  "title_sk": "Úřady",
-  "title_th": "Úřady",
-  "level": "pokročilý",
+  "id": 69,
+  "blockId": 7,
+  "name": "Úřady",
+  "orderIndex": 68,
   "words": [
     {
+      "id": "w_69_0",
+      "th": "ติดต่อสถานที่ราชการ",
       "cz": "na úřadech",
       "sk": "na úradoch",
-      "th": "ติดต่อสถานที่ราชการ",
       "czph": "tyt tó sathán thý ráčakán",
       "skph": "tyt tó sathán thý ráčakán"
     },
     {
+      "id": "w_69_1",
+      "th": "ศาลากลางจังหวัด",
       "cz": "obecní úřad",
       "sk": "obecný úrad",
-      "th": "ศาลากลางจังหวัด",
       "czph": "sálá kláng džangvat",
       "skph": "sálá kláng džangvat"
     },
     {
+      "id": "w_69_2",
+      "th": "สํานักงานเขต",
       "cz": "okrskový úřad",
       "sk": "okrskový úřad",
-      "th": "สํานักงานเขต",
       "czph": "samnák ngán khét",
       "skph": "samnák ngán khét"
     },
     {
+      "id": "w_69_3",
+      "th": "ที่ว่าการอําเภอ",
       "cz": "městský (okres.) úřad",
       "sk": "mestský (okresný) úrad",
-      "th": "ที่ว่าการอําเภอ",
       "czph": "thý vákán amphé",
       "skph": "thý vákán amphé"
     },
     {
+      "id": "w_69_4",
+      "th": "โรงพยาบาล",
       "cz": "nemocnice",
       "sk": "nemocnica",
-      "th": "โรงพยาบาล",
       "czph": "róng pha já bán",
       "skph": "róng pha já bán"
     },
     {
+      "id": "w_69_5",
+      "th": "รถพยาบาล",
       "cz": "ambulance",
       "sk": "ambulancia",
-      "th": "รถพยาบาล",
       "czph": "rot phajábán",
-      "skph": "rot pha já bán"
+      "skph": "rot phajábán"
     },
     {
+      "id": "w_69_6",
+      "th": "หมอ/แพทย์",
       "cz": "doktor",
       "sk": "doktor",
-      "th": "หมอ/แพทย์",
       "czph": "mó / phét",
       "skph": "mó / phét"
     },
     {
+      "id": "w_69_7",
+      "th": "นางพยาบาล",
       "cz": "ošetřovatel, sestra",
       "sk": "ošetrovateľ, sestra",
-      "th": "นางพยาบาล",
       "czph": "náng phajábán",
-      "skph": "náng pha já bán"
+      "skph": "náng phajábán"
     },
     {
+      "id": "w_69_8",
+      "th": "บัตรตรวจโรค",
       "cz": "lékařská zpráva",
       "sk": "lékařská zpráva",
-      "th": "บัตรตรวจโรค",
       "czph": "bat truat rók",
       "skph": "bat truat rók"
     },
     {
+      "id": "w_69_9",
+      "th": "ผู้ป็วย",
       "cz": "pacient",
       "sk": "pacient",
-      "th": "ผู้ป็วย",
       "czph": "phú puaj",
       "skph": "phú puaj"
     },
     {
+      "id": "w_69_10",
+      "th": "เข้าโรงพยาบาล",
       "cz": "hospitalizace",
       "sk": "hospitalizácia",
-      "th": "เข้าโรงพยาบาล",
       "czph": "kháu róng pha já bán",
       "skph": "kháu róng pha já bán"
     },
     {
+      "id": "w_69_11",
+      "th": "ออกจากโรงพยาบาล",
       "cz": "propuštění z nemoc.",
       "sk": "prepustenie z nemocnice",
-      "th": "ออกจากโรงพยาบาล",
       "czph": "ók džák róng pha já bán",
       "skph": "ók džák róng pha já bán"
     },
     {
+      "id": "w_69_12",
+      "th": "ห้องตรวจโรค",
       "cz": "ordinace",
       "sk": "ordinácia",
-      "th": "ห้องตรวจโรค",
       "czph": "hong truat rók",
-      "skph": "hóng truat rók"
+      "skph": "hong truat rók"
     },
     {
+      "id": "w_69_13",
+      "th": "ห้องพู้ป็วย",
       "cz": "nemocniční pokoj",
       "sk": "nemocničná izba",
-      "th": "ห้องพู้ป็วย",
       "czph": "hóng phú puaj",
       "skph": "hóng phú puaj"
     },
     {
+      "id": "w_69_14",
+      "th": "เยี่ยมไข้",
       "cz": "návštěva nemocného",
       "sk": "návštěva nemocného",
-      "th": "เยี่ยมไข้",
       "czph": "jijam khaj",
       "skph": "jijam khaj"
     },
     {
+      "id": "w_69_15",
+      "th": "ฉีดยา",
       "cz": "dát injekci",
       "sk": "dať injekciu",
-      "th": "ฉีดยา",
       "czph": "čít já",
       "skph": "čít já"
     },
     {
+      "id": "w_69_16",
+      "th": "ตรวจเลือด",
       "cz": "krevní zkouška",
       "sk": "krvný test",
-      "th": "ตรวจเลือด",
       "czph": "truat lúat",
       "skph": "truat lúat"
     },
     {
+      "id": "w_69_17",
+      "th": "ตรวจปัสสาวะ",
       "cz": "rozbor moči",
       "sk": "rozbor moču",
-      "th": "ตรวจปัสสาวะ",
       "czph": "truat patsava",
       "skph": "truat patsava"
     },
     {
+      "id": "w_69_18",
+      "th": "สถานีตํารวจ",
       "cz": "policejní stanice",
       "sk": "policajná stanica",
-      "th": "สถานีตํารวจ",
       "czph": "satháný tamruat",
       "skph": "satháný tamruat"
     },
     {
+      "id": "w_69_19",
+      "th": "ปอมตํารวจ",
       "cz": "policejní hlásič",
       "sk": "policajný hlásič",
-      "th": "ปอมตํารวจ",
       "czph": "póm tamruat",
       "skph": "póm tamruat"
     }
   ],
   "sentences": [
     {
+      "id": "s_69_0",
       "th": "ฉันมาทำบัตรประชาชนใหม่ค่ะ",
       "cz": "Přišla jsem si vyřídit nový občanský průkaz.",
       "sk": "Prišla som si vybaviť nový občiansky preukaz.",
-      "czph": "čan má tham bat pračáčon maj kha"
+      "czph": "čan má tham bat pračáčon maj kha",
+      "skph": "čan má tham bat pračáčon maj kha"
     },
     {
+      "id": "s_69_1",
       "th": "กรุณากรอกแบบฟอร์มนี้ด้วยครับ",
       "cz": "Prosím, vyplňte tento formulář.",
       "sk": "Prosím, vyplňte tento formulár.",
-      "czph": "kun ná krók bép fóma ný dúaj khrap"
+      "czph": "kun ná krók bép fóma ný dúaj khrap",
+      "skph": "kun ná krók bép fóma ný dúaj khrap"
     },
     {
+      "id": "s_69_2",
       "th": "ต้องใช้สำเนาทะเบียนบ้านไหมคะ",
       "cz": "Potřebuji kopii potvrzení o bydlišti?",
       "sk": "Potrebujem kópiu potvrdenia o bydlisku?",
-      "czph": "tóng čaj sam nao tha bian bán maj kha"
+      "czph": "tóng čaj sam nao tha bian bán maj kha",
+      "skph": "tóng čaj sam nao tha bian bán maj kha"
     },
     {
+      "id": "s_69_3",
       "th": "รอรับเอกสารที่ช่องที่สามครับ",
       "cz": "Počkejte na dokumenty u přepážky číslo tři.",
       "sk": "Počkajte na dokumenty pri priehradke číslo tri.",
-      "czph": "ró rap ekasán thí čóng thí sám khrap"
+      "czph": "ró rap ekasán thí čóng thí sám khrap",
+      "skph": "ró rap ekasán thí čóng thí sám khrap"
     },
     {
+      "id": "s_69_4",
       "th": "จ่ายค่าธรรมเนียมตรงนี้ค่ะ",
       "cz": "Zaplaťte poplatek zde.",
       "sk": "Zaplaťte poplatok tu.",
-      "czph": "džáj khá tham nyam trong ný kha"
+      "czph": "džáj khá tham nyam trong ný kha",
+      "skph": "džáj khá tham nyam trong ný kha"
     }
   ]
 }

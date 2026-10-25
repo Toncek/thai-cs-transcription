@@ -1,1 +1,2 @@
-pythainlp
+pythainlp==5.4.0
+pytest==9.0.2

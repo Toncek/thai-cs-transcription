@@ -1,181 +1,210 @@
 {
-  "chapter_id": 42,
-  "title_cz": "Ovoce",
-  "title_sk": "Ovoce",
-  "title_th": "Ovoce",
-  "level": "pokročilý",
+  "id": 42,
+  "blockId": 5,
+  "name": "Ovoce",
+  "orderIndex": 41,
   "words": [
     {
+      "id": "w_42_0",
+      "th": "ผลไม้",
       "cz": "ovoce",
       "sk": "ovocie",
-      "th": "ผลไม้",
       "czph": "phonlamáj",
       "skph": "phonlamáj"
     },
     {
+      "id": "w_42_1",
+      "th": "แอปเปู๊ล",
       "cz": "jablko",
       "sk": "jablko",
-      "th": "แอปเปู๊ล",
       "czph": "éppen",
       "skph": "éppen"
     },
     {
+      "id": "w_42_2",
+      "th": "แตงโม",
       "cz": "meloun",
       "sk": "meloun",
-      "th": "แตงโม",
       "czph": "téngmó",
       "skph": "téngmó"
     },
     {
+      "id": "w_42_3",
+      "th": "สาลื่",
       "cz": "hruška",
       "sk": "hruška",
-      "th": "สาลื่",
       "czph": "sálí",
       "skph": "sálí"
     },
     {
+      "id": "w_42_4",
+      "th": "ส้ม",
       "cz": "pomeranč",
       "sk": "pomaranč",
-      "th": "ส้ม",
       "czph": "som",
       "skph": "som"
     },
     {
+      "id": "w_42_5",
+      "th": "ลูกท้อ",
       "cz": "broskev",
       "sk": "broskyňa",
-      "th": "ลูกท้อ",
       "czph": "lúkthó",
       "skph": "lúkthó"
     },
     {
+      "id": "w_42_6",
+      "th": "เมล็ด",
       "cz": "pecka ovoce",
       "sk": "jadrovina ovocia",
-      "th": "เมล็ด",
       "czph": "malet",
       "skph": "malet"
     },
     {
+      "id": "w_42_7",
+      "th": "องุ่น",
       "cz": "víno (hroznové)",
       "sk": "víno (hroznové)",
-      "th": "องุ่น",
       "czph": "angun",
       "skph": "angun"
     },
     {
+      "id": "w_42_8",
+      "th": "กล้วยหอม",
       "cz": "banán",
       "sk": "banán",
-      "th": "กล้วยหอม",
       "czph": "kluaj hóm",
       "skph": "kluaj hóm"
     },
     {
+      "id": "w_42_9",
+      "th": "สับปะรด",
       "cz": "ananas",
       "sk": "ananas",
-      "th": "สับปะรด",
       "czph": "sapparot",
       "skph": "sapparot"
     },
     {
+      "id": "w_42_10",
+      "th": "ลูกบ๊วย",
       "cz": "švestka",
       "sk": "slivka",
-      "th": "ลูกบ๊วย",
       "czph": "lúk buaj",
       "skph": "lúk buaj"
     },
     {
+      "id": "w_42_11",
+      "th": "มะเดื่อ",
       "cz": "fík",
       "sk": "fig",
-      "th": "มะเดื่อ",
       "czph": "madúa",
       "skph": "madúa"
     },
     {
+      "id": "w_42_12",
+      "th": "ทับทิม",
       "cz": "granátové jablko",
       "sk": "granátové jablko",
-      "th": "ทับทิม",
       "czph": "thapthym",
       "skph": "thapthym"
     },
     {
+      "id": "w_42_13",
+      "th": "แอบปริคอต",
       "cz": "meruňka",
       "sk": "marhuľa",
-      "th": "แอบปริคอต",
       "czph": "épprykhot",
       "skph": "épprykhot"
     },
     {
+      "id": "w_42_14",
+      "th": "พลับ",
       "cz": "persimmon",
       "sk": "persimmon",
-      "th": "พลับ",
       "czph": "phlap",
       "skph": "phlap"
     },
     {
+      "id": "w_42_15",
+      "th": "แคนตาลูบ",
       "cz": "meloun (žlutý)",
       "sk": "melón (žltý)",
-      "th": "แคนตาลูบ",
       "czph": "khéntálúp",
       "skph": "khéntálúp"
     },
     {
+      "id": "w_42_16",
+      "th": "เลมอน",
       "cz": "citrón",
       "sk": "citrón",
-      "th": "เลมอน",
       "czph": "lémon",
       "skph": "lémon"
     },
     {
+      "id": "w_42_17",
+      "th": "มะนาว",
       "cz": "limeta (citrus)",
       "sk": "limetka (citrus)",
-      "th": "มะนาว",
       "czph": "manáo",
       "skph": "manáo"
     },
     {
+      "id": "w_42_18",
+      "th": "เชอรี่",
       "cz": "třešeň",
       "sk": "čerešňa",
-      "th": "เชอรี่",
       "czph": "čérý",
       "skph": "čérý"
     },
     {
+      "id": "w_42_19",
+      "th": "สตรอเบอรี่",
       "cz": "jahoda",
       "sk": "jahoda",
-      "th": "สตรอเบอรี่",
       "czph": "satróbérý",
       "skph": "satróbérý"
     }
   ],
   "sentences": [
     {
+      "id": "s_42_0",
       "th": "ฉันชอบกินมะม่วงสุกค่ะ",
       "cz": "Ráda jím zralé mango.",
       "sk": "Rada jem zrelé mango.",
-      "czph": "čan čóp kin mamuang suk kha"
+      "czph": "čan čóp kin mamuang suk kha",
+      "skph": "čan čóp kin mamuang suk kha"
     },
     {
+      "id": "s_42_1",
       "th": "ทุเรียนมีกลิ่นแรงแต่รสชาติอร่อย",
       "cz": "Durian má silný zápach, ale chutná lahodně.",
       "sk": "Durian má silný zápach, ale chutná lahodne.",
-      "czph": "thuryjan mí klin réng té rot čáty arój"
+      "czph": "thuryjan mí klin réng té rot čáty arój",
+      "skph": "thuryjan mí klin réng té rot čáty arój"
     },
     {
+      "id": "s_42_2",
       "th": "กล้วยหวีนี้ราคาเท่าไหร่ครับ",
       "cz": "Kolik stojí tento trs banánů?",
       "sk": "Koľko stojí tento trs banánov?",
-      "czph": "kluaj ví ný rá khá thao raj khrap"
+      "czph": "kluaj ví ný rá khá thao raj khrap",
+      "skph": "kluaj ví ný rá khá thao raj khrap"
     },
     {
+      "id": "s_42_3",
       "th": "น้ำส้มคั้นสดๆ ดื่มแล้วชื่นใจค่ะ",
       "cz": "Čerstvě vymačkaný pomerančový džus je osvěžující.",
       "sk": "Čerstvo vyžmýkaný pomarančový džús je osviežujúci.",
-      "czph": "nam som khan sot sot dúm léu čún džaj kha"
+      "czph": "nam som khan sot sot dúm léu čún džaj kha",
+      "skph": "nam som khan sot sot dúm léu čún džaj kha"
     },
     {
+      "id": "s_42_4",
       "th": "แตงโมลูกใหญ่น่ากินมากครับ",
       "cz": "Ten velký meloun vypadá chutně.",
       "sk": "Ten veľký melón vyzerá chutne.",
-      "czph": "téngmó lúk jaj ná kin mák khrap"
+      "czph": "téngmó lúk jaj ná kin mák khrap",
+      "skph": "téngmó lúk jaj ná kin mák khrap"
     }
   ]
 }

@@ -1,181 +1,210 @@
 {
-  "chapter_id": 26,
-  "title_cz": "Rodina, příbuzenské vztahy",
-  "title_sk": "Rodina, příbuzenské vztahy",
-  "title_th": "Rodina, příbuzenské vztahy",
-  "level": "mírně pokročilý",
+  "id": 26,
+  "blockId": 3,
+  "name": "Rodina, příbuzenské vztahy",
+  "orderIndex": 25,
   "words": [
     {
+      "id": "w_26_0",
+      "th": "ครอบครัว",
       "cz": "rodina",
       "sk": "rodina",
-      "th": "ครอบครัว",
       "czph": "khrób khrúa",
       "skph": "khrób khrúa"
     },
     {
+      "id": "w_26_1",
+      "th": "ปู็",
       "cz": "dědeček (z otcovy strany)",
       "sk": "dedko (z otcovej strany)",
-      "th": "ปู็",
       "czph": "pú",
       "skph": "pú"
     },
     {
+      "id": "w_26_2",
+      "th": "ย่า",
       "cz": "babička (z otcovy strany)",
       "sk": "babička (z otcovy strany)",
-      "th": "ย่า",
       "czph": "já",
       "skph": "já"
     },
     {
+      "id": "w_26_3",
+      "th": "ตา",
       "cz": "dědeček (z matčiny strany)",
       "sk": "dedko (z matkiny strany)",
-      "th": "ตา",
       "czph": "tá",
       "skph": "tá"
     },
     {
+      "id": "w_26_4",
+      "th": "ยาย",
       "cz": "babička (z matčiny strany)",
       "sk": "babička (z matkiny strany)",
-      "th": "ยาย",
       "czph": "jáj",
       "skph": "jáj"
     },
     {
+      "id": "w_26_5",
+      "th": "ลุง",
       "cz": "strýc (starší bratr rodičů)",
       "sk": "strýko (starší brat rodičov)",
-      "th": "ลุง",
       "czph": "lung",
       "skph": "lung"
     },
     {
+      "id": "w_26_6",
+      "th": "ปา",
       "cz": "teta (starší sestra rodičů)",
       "sk": "teta (staršia sestra rodičov)",
-      "th": "ปา",
       "czph": "pá",
       "skph": "pá"
     },
     {
+      "id": "w_26_7",
+      "th": "น้า",
       "cz": "teta, strýc (ml.bratr nebo sestra matky)",
       "sk": "teta, strýc (ml.bratr nebo sestra matky)",
-      "th": "น้า",
       "czph": "ná",
       "skph": "ná"
     },
     {
+      "id": "w_26_8",
+      "th": "อา",
       "cz": "teta, strýc (ml.bratr nebo sestra otce)",
       "sk": "teta, strýc (ml.bratr nebo sestra otce)",
-      "th": "อา",
       "czph": "á",
       "skph": "á"
     },
     {
+      "id": "w_26_9",
+      "th": "พ่อ",
       "cz": "otec",
       "sk": "otec",
-      "th": "พ่อ",
       "czph": "phó",
       "skph": "phó"
     },
     {
+      "id": "w_26_10",
+      "th": "แม่",
       "cz": "matka",
       "sk": "matka",
-      "th": "แม่",
       "czph": "mé",
       "skph": "mé"
     },
     {
+      "id": "w_26_11",
+      "th": "ลูกชาย",
       "cz": "syn",
       "sk": "syn",
-      "th": "ลูกชาย",
       "czph": "lúk čáj",
       "skph": "lúk čáj"
     },
     {
+      "id": "w_26_12",
+      "th": "ลูกสาว",
       "cz": "dcera",
       "sk": "dcéra",
-      "th": "ลูกสาว",
       "czph": "lúk sáu",
       "skph": "lúk sáu"
     },
     {
+      "id": "w_26_13",
+      "th": "พี่ชาย",
       "cz": "bratr (starší)",
       "sk": "brat (starší)",
-      "th": "พี่ชาย",
       "czph": "phý čáj",
       "skph": "phý čáj"
     },
     {
+      "id": "w_26_14",
+      "th": "พี่สาว",
       "cz": "sestra (starší)",
       "sk": "sestra (starší)",
-      "th": "พี่สาว",
       "czph": "phý sáu",
       "skph": "phý sáu"
     },
     {
+      "id": "w_26_15",
+      "th": "น้องชาย",
       "cz": "bratr (mladší)",
       "sk": "brat (mladší)",
-      "th": "น้องชาย",
       "czph": "nóng čáj",
       "skph": "nóng čáj"
     },
     {
+      "id": "w_26_16",
+      "th": "น้องสาว",
       "cz": "sestra (mladší)",
       "sk": "sestra (mladší)",
-      "th": "น้องสาว",
       "czph": "nóng sáu",
       "skph": "nóng sáu"
     },
     {
+      "id": "w_26_17",
+      "th": "ลูกพี่ ลูกน้อง",
       "cz": "sestřenice, bratranec",
       "sk": "sesternica, bratranec",
-      "th": "ลูกพี่ ลูกน้อง",
       "czph": "lúk phý, lúk nóng",
       "skph": "lúk phý, lúk nóng"
     },
     {
+      "id": "w_26_18",
+      "th": "หลาน",
       "cz": "vnouče",
       "sk": "vnuk",
-      "th": "หลาน",
       "czph": "lán",
       "skph": "lán"
     },
     {
+      "id": "w_26_19",
+      "th": "หลานชาย",
       "cz": "synovec",
       "sk": "synovec",
-      "th": "หลานชาย",
       "czph": "lán čáj",
       "skph": "lán čáj"
     }
   ],
   "sentences": [
     {
+      "id": "s_26_0",
       "th": "ครอบครัวของฉันมีสี่คนค่ะ",
       "cz": "Moje rodina má čtyři členy.",
       "sk": "Moja rodina má štyroch členov.",
-      "czph": "khrób khrúa khóng čan mí sí khon kha"
+      "czph": "khrób khrúa khóng čan mí sí khon kha",
+      "skph": "khrób khrúa khóng čan mí sí khon kha"
     },
     {
+      "id": "s_26_1",
       "th": "พ่อของเขาเป็นหมอครับ",
       "cz": "Jeho otec je lékař.",
       "sk": "Jeho otec je lekár.",
-      "czph": "phó khóng khau pen mó khrap"
+      "czph": "phó khóng khau pen mó khrap",
+      "skph": "phó khóng khau pen mó khrap"
     },
     {
+      "id": "s_26_2",
       "th": "คุณมีพี่น้องกี่คนคะ",
       "cz": "Kolik máte sourozenců?",
       "sk": "Koľko máte súrodencov?",
-      "czph": "khun mí phí nóng kí khon kha"
+      "czph": "khun mí phí nóng kí khon kha",
+      "skph": "khun mí phí nóng kí khon kha"
     },
     {
+      "id": "s_26_3",
       "th": "แม่กำลังทำอาหารในครัว",
       "cz": "Matka vaří v kuchyni.",
       "sk": "Matka varí v kuchyni.",
-      "czph": "mé kam lang tham á hán naj khrúa"
+      "czph": "mé kam lang tham á hán naj khrúa",
+      "skph": "mé kam lang tham á hán naj khrúa"
     },
     {
+      "id": "s_26_4",
       "th": "พี่ชายของฉันเรียนอยู่มหาวิทยาลัย",
       "cz": "Můj starší bratr studuje na univerzitě.",
       "sk": "Môj starší brat študuje na univerzite.",
-      "czph": "phý čáj khóng čan rýjan jú mahá vit thajálaj"
+      "czph": "phý čáj khóng čan rýjan jú mahá vit thajálaj",
+      "skph": "phý čáj khóng čan rýjan jú mahá vit thajálaj"
     }
   ]
 }

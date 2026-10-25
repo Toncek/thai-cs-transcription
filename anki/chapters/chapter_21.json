@@ -1,181 +1,210 @@
 {
-  "chapter_id": 21,
-  "title_cz": "Slova s aj",
-  "title_sk": "Slova s aj",
-  "title_th": "Slova s aj",
-  "level": "mírně pokročilý",
+  "id": 21,
+  "blockId": 3,
+  "name": "Slova s aj",
+  "orderIndex": 20,
   "words": [
     {
+      "id": "w_21_0",
+      "th": "อักขระ",
       "cz": "abeceda",
       "sk": "abeceda",
-      "th": "อักขระ",
       "czph": "ak kcha rá",
       "skph": "ak kcha rá"
     },
     {
+      "id": "w_21_1",
+      "th": "ใ",
       "cz": "slova s „aj“",
       "sk": "slová s „aj“",
-      "th": "ใ",
       "czph": "aj máj múan",
       "skph": "aj máj múan"
     },
     {
+      "id": "w_21_2",
+      "th": "ใกล้",
       "cz": "blízko",
       "sk": "blízko",
-      "th": "ใกล้",
       "czph": "klaj (vyslov klesající tón)",
-      "skph": "klaj"
+      "skph": "klaj (vyslov klesající tón)"
     },
     {
+      "id": "w_21_3",
+      "th": "ใคร",
       "cz": "kdo, někdo",
       "sk": "kto, niekto",
-      "th": "ใคร",
       "czph": "khraj",
       "skph": "khraj"
     },
     {
+      "id": "w_21_4",
+      "th": "ใคร่",
       "cz": "chtít, raději",
       "sk": "chtít, raději",
-      "th": "ใคร่",
       "czph": "khraj",
       "skph": "khraj"
     },
     {
+      "id": "w_21_5",
+      "th": "ใจ",
       "cz": "srdce, povaha, stav mysli",
       "sk": "srdce, povaha, stav mysle",
-      "th": "ใจ",
       "czph": "džaj",
       "skph": "džaj"
     },
     {
+      "id": "w_21_6",
+      "th": "ใช่",
       "cz": "ano",
       "sk": "áno",
-      "th": "ใช่",
       "czph": "čaj",
       "skph": "čaj"
     },
     {
+      "id": "w_21_7",
+      "th": "ใช้",
       "cz": "(po) užívat",
       "sk": "(po) užívať",
-      "th": "ใช้",
       "czph": "čaj",
       "skph": "čaj"
     },
     {
+      "id": "w_21_8",
+      "th": "ใด",
       "cz": "ten, kdo, který",
       "sk": "ten, kto, ktorý",
-      "th": "ใด",
       "czph": "daj",
       "skph": "daj"
     },
     {
+      "id": "w_21_9",
+      "th": "ใต้",
       "cz": "jih",
       "sk": "juh",
-      "th": "ใต้",
       "czph": "táj",
-      "skph": "taj"
+      "skph": "táj"
     },
     {
+      "id": "w_21_10",
+      "th": "ใน",
       "cz": "v, kde, kam",
       "sk": "v, kde, kam",
-      "th": "ใน",
       "czph": "naj",
       "skph": "naj"
     },
     {
+      "id": "w_21_11",
+      "th": "ใบ",
       "cz": "list",
       "sk": "list",
-      "th": "ใบ",
       "czph": "baj",
       "skph": "baj"
     },
     {
+      "id": "w_21_12",
+      "th": "ใบ้",
       "cz": "němý",
       "sk": "neúplný",
-      "th": "ใบ้",
       "czph": "baj",
       "skph": "baj"
     },
     {
+      "id": "w_21_13",
+      "th": "ใฝ็",
       "cz": "uvažovat",
       "sk": "uvažovať",
-      "th": "ใฝ็",
       "czph": "faj",
       "skph": "faj"
     },
     {
+      "id": "w_21_14",
+      "th": "ใย",
       "cz": "vlákno",
       "sk": "vlákno",
-      "th": "ใย",
       "czph": "jaj",
       "skph": "jaj"
     },
     {
+      "id": "w_21_15",
+      "th": "สะใภ้",
       "cz": "přivdaná žena",
       "sk": "príbraná žena",
-      "th": "สะใภ้",
       "czph": "sa phaj",
       "skph": "sa phaj"
     },
     {
+      "id": "w_21_16",
+      "th": "ใส",
       "cz": "čirý",
       "sk": "čirý",
-      "th": "ใส",
       "czph": "saj",
       "skph": "saj"
     },
     {
+      "id": "w_21_17",
+      "th": "ใส่",
       "cz": "dát do, vložit",
       "sk": "dať do, vložiť",
-      "th": "ใส่",
       "czph": "saj",
       "skph": "saj"
     },
     {
+      "id": "w_21_18",
+      "th": "ให้",
       "cz": "dát, pro, nechat",
       "sk": "dať, pre, nechať",
-      "th": "ให้",
       "czph": "haj",
       "skph": "haj"
     },
     {
+      "id": "w_21_19",
+      "th": "ใหญ่",
       "cz": "velký",
       "sk": "veľký",
-      "th": "ใหญ่",
       "czph": "jaj",
       "skph": "jaj"
     }
   ],
   "sentences": [
     {
+      "id": "s_21_0",
       "th": "คำนี้แปลว่าอะไรครับ",
       "cz": "Co znamená toto slovo?",
       "sk": "Čo znamená toto slovo?",
-      "czph": "kham ný pén vá a raj khrap"
+      "czph": "kham ný pén vá a raj khrap",
+      "skph": "kham ný pén vá a raj khrap"
     },
     {
+      "id": "s_21_1",
       "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
       "cz": "Učím se thajsky.",
       "sk": "Učím sa po thajsky.",
-      "czph": "čan kam lang rýjan phá sá thaj kha"
+      "czph": "čan kam lang rýjan phá sá thaj kha",
+      "skph": "čan kam lang rýjan phá sá thaj kha"
     },
     {
+      "id": "s_21_2",
       "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
       "cz": "Thajská výslovnost je trochu těžká.",
       "sk": "Thajská výslovnosť je trochu ťažká.",
-      "czph": "phá sá thaj aok siang ják nyt nój"
+      "czph": "phá sá thaj aok siang ják nyt nój",
+      "skph": "phá sá thaj aok siang ják nyt nój"
     },
     {
+      "id": "s_21_3",
       "th": "ฉันเข้าใจแล้วครับ",
       "cz": "Už rozumím.",
       "sk": "Už rozumiem.",
-      "czph": "čan khao džaj léu khrap"
+      "czph": "čan khao džaj léu khrap",
+      "skph": "čan khao džaj léu khrap"
     },
     {
+      "id": "s_21_4",
       "th": "ขอบคุณที่สอนฉันค่ะ",
       "cz": "Děkuji, že mě učíte.",
       "sk": "Ďakujem, že ma učíte.",
-      "czph": "khóp khun thí són čan kha"
+      "czph": "khóp khun thí són čan kha",
+      "skph": "khóp khun thí són čan kha"
     }
   ]
 }

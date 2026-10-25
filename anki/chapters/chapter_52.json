@@ -1,139 +1,162 @@
 {
-  "chapter_id": 52,
-  "title_cz": "Přístav",
-  "title_sk": "Přístav",
-  "title_th": "Přístav",
-  "level": "pokročilý",
+  "id": 52,
+  "blockId": 6,
+  "name": "Přístav",
+  "orderIndex": 51,
   "words": [
     {
+      "id": "w_52_0",
+      "th": "ที่ท่าเรือ",
       "cz": "v přístavu",
       "sk": "v prístave",
-      "th": "ที่ท่าเรือ",
       "czph": "thý thá rúa",
       "skph": "thý thá rúa"
     },
     {
+      "id": "w_52_1",
+      "th": "เรือโดยสาร",
       "cz": "loď osobní",
       "sk": "osobná loď",
-      "th": "เรือโดยสาร",
       "czph": "rúa dój sán",
       "skph": "rúa dój sán"
     },
     {
+      "id": "w_52_2",
+      "th": "เรือข้ามฟาก",
       "cz": "rychlý člun (ferry)",
       "sk": "rychlý člun (ferry)",
-      "th": "เรือข้ามฟาก",
       "czph": "rúa khám fák",
       "skph": "rúa khám fák"
     },
     {
+      "id": "w_52_3",
+      "th": "เรือสินค้า",
       "cz": "loď nákladní",
       "sk": "nákladná loď",
-      "th": "เรือสินค้า",
       "czph": "rúa sinkhá",
       "skph": "rúa sinkhá"
     },
     {
+      "id": "w_52_4",
+      "th": "เรือจ้าง",
       "cz": "lodní taxi",
       "sk": "lodné taxi",
-      "th": "เรือจ้าง",
       "czph": "rúa džáng",
       "skph": "rúa džáng"
     },
     {
+      "id": "w_52_5",
+      "th": "ท่าเรือ",
       "cz": "přístav",
       "sk": "prístav",
-      "th": "ท่าเรือ",
       "czph": "thá rúa",
       "skph": "thá rúa"
     },
     {
+      "id": "w_52_6",
+      "th": "ท่าเทียบเรือ",
       "cz": "molo",
       "sk": "molo",
-      "th": "ท่าเทียบเรือ",
       "czph": "thá thyjap rúa",
       "skph": "thá thyjap rúa"
     },
     {
+      "id": "w_52_7",
+      "th": "สมอเรือ",
       "cz": "kotva",
       "sk": "kotva",
-      "th": "สมอเรือ",
       "czph": "samó rúa",
       "skph": "samó rúa"
     },
     {
+      "id": "w_52_8",
+      "th": "เทียบท่า",
       "cz": "nástupiště, můstek",
       "sk": "nástupiště, můstek",
-      "th": "เทียบท่า",
       "czph": "thyjap thá",
       "skph": "thyjap thá"
     },
     {
+      "id": "w_52_9",
+      "th": "ออกเรือ",
       "cz": "výstup z lodi",
       "sk": "výstup z lode",
-      "th": "ออกเรือ",
       "czph": "ók rúa",
       "skph": "ók rúa"
     },
     {
+      "id": "w_52_10",
+      "th": "แพชูชีพ",
       "cz": "plovací vesta",
       "sk": "plávacia vesta",
-      "th": "แพชูชีพ",
       "czph": "phé čúčíp",
       "skph": "phé čúčíp"
     },
     {
+      "id": "w_52_11",
+      "th": "เรือล่ม",
       "cz": "potápějící se loď",
       "sk": "potápačská loď",
-      "th": "เรือล่ม",
       "czph": "rúa lom",
       "skph": "rúa lom"
     },
     {
+      "id": "w_52_12",
+      "th": "กัปตันเรือ",
       "cz": "kapitán lodi",
       "sk": "kapitán lode",
-      "th": "กัปตันเรือ",
       "czph": "kaptan rúa",
       "skph": "kaptan rúa"
     },
     {
+      "id": "w_52_13",
+      "th": "ลูกเรือ",
       "cz": "námořník",
       "sk": "námořník",
-      "th": "ลูกเรือ",
       "czph": "lúk krúa",
       "skph": "lúk krúa"
     }
   ],
   "sentences": [
     {
+      "id": "s_52_0",
       "th": "เรือข้ามฟากมาถึงแล้วครับ",
       "cz": "Trajekt dorazil.",
       "sk": "Trajekt dorazil.",
-      "czph": "rúa khám fák má thúng léu khrap"
+      "czph": "rúa khám fák má thúng léu khrap",
+      "skph": "rúa khám fák má thúng léu khrap"
     },
     {
+      "id": "s_52_1",
       "th": "ท่าเรืออยู่ที่ไหนคะ",
       "cz": "Kde se nachází přístav?",
       "sk": "Kde sa nachádza prístav?",
-      "czph": "thá rúa jú thí naj kha"
+      "czph": "thá rúa jú thí naj kha",
+      "skph": "thá rúa jú thí naj kha"
     },
     {
+      "id": "s_52_2",
       "th": "ตั๋วเรือราคาเท่าไหร่ครับ",
       "cz": "Kolik stojí lodní lístek?",
       "sk": "Koľko stojí lodný lístok?",
-      "czph": "tua rúa rá khá thao raj khrap"
+      "czph": "tua rúa rá khá thao raj khrap",
+      "skph": "tua rúa rá khá thao raj khrap"
     },
     {
+      "id": "s_52_3",
       "th": "ลมพัดแรงมากที่ท่าเรือ",
       "cz": "V přístavu fouká velmi silný vítr.",
       "sk": "V prístave fúka veľmi silný vietor.",
-      "czph": "lom phat réng mák thý thá rúa"
+      "czph": "lom phat réng mák thý thá rúa",
+      "skph": "lom phat réng mák thý thá rúa"
     },
     {
+      "id": "s_52_4",
       "th": "ฉันกลัวเมาเรือค่ะ",
       "cz": "Bojím se, že budu mít mořskou nemoc.",
       "sk": "Bojím sa, že budem mať morskú chorobu.",
-      "czph": "čan klúa mao rúa kha"
+      "czph": "čan klúa mao rúa kha",
+      "skph": "čan klúa mao rúa kha"
     }
   ]
 }

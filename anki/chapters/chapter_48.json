@@ -1,181 +1,210 @@
 {
-  "chapter_id": 48,
-  "title_cz": "Město",
-  "title_sk": "Město",
-  "title_th": "Město",
-  "level": "pokročilý",
+  "id": 48,
+  "blockId": 5,
+  "name": "Město",
+  "orderIndex": 47,
   "words": [
     {
+      "id": "w_48_0",
+      "th": "เมือง",
       "cz": "město",
       "sk": "mesto",
-      "th": "เมือง",
       "czph": "múang",
       "skph": "múang"
     },
     {
+      "id": "w_48_1",
+      "th": "สี่แยก",
       "cz": "křižovatka (4 cest)",
       "sk": "krížovatka (4 cesty)",
-      "th": "สี่แยก",
       "czph": "sí jék",
       "skph": "sí jék"
     },
     {
+      "id": "w_48_2",
+      "th": "ทางแยก",
       "cz": "křižovatka (obecně)",
       "sk": "křižovatka (obecně)",
-      "th": "ทางแยก",
       "czph": "tháng jék",
       "skph": "tháng jék"
     },
     {
+      "id": "w_48_3",
+      "th": "สัญญาณไฟจราจร",
       "cz": "semafor",
       "sk": "semafor",
-      "th": "สัญญาณไฟจราจร",
       "czph": "sanján faj džarádžon",
       "skph": "sanján faj džarádžon"
     },
     {
+      "id": "w_48_4",
+      "th": "ถนน",
       "cz": "silnice, ulice",
       "sk": "cesta, ulica",
-      "th": "ถนน",
       "czph": "thanon",
       "skph": "thanon"
     },
     {
+      "id": "w_48_5",
+      "th": "ทางเดินเท้า",
       "cz": "chodník",
       "sk": "chodník",
-      "th": "ทางเดินเท้า",
       "czph": "tháng dén tháu",
       "skph": "tháng dén tháu"
     },
     {
+      "id": "w_48_6",
+      "th": "ทางข้าม",
       "cz": "přechod (zebra)",
       "sk": "prechod (zebra)",
-      "th": "ทางข้าม",
       "czph": "tháng khám",
       "skph": "tháng khám"
     },
     {
+      "id": "w_48_7",
+      "th": "ไฟถนน",
       "cz": "světlo pouliční",
       "sk": "ulicové svetlo",
-      "th": "ไฟถนน",
       "czph": "faj thanon",
       "skph": "faj thanon"
     },
     {
+      "id": "w_48_8",
+      "th": "เสาไฟฟา",
       "cz": "sloup elektrický",
       "sk": "sloup elektrický",
-      "th": "เสาไฟฟา",
       "czph": "sau faj fá",
       "skph": "sau faj fá"
     },
     {
+      "id": "w_48_9",
+      "th": "ตู้โทรศัพท์สาธารณะ",
       "cz": "telefonní budka",
       "sk": "telefonná búdka",
-      "th": "ตู้โทรศัพท์สาธารณะ",
       "czph": "tú thórasap sáthárana",
       "skph": "tú thórasap sáthárana"
     },
     {
+      "id": "w_48_10",
+      "th": "สะพานลอย (คนข้ม)",
       "cz": "nadchod",
       "sk": "nadchod",
-      "th": "สะพานลอย (คนข้ม)",
       "czph": "saphán lój (khon khám)",
       "skph": "saphán lój (khon khám)"
     },
     {
+      "id": "w_48_11",
+      "th": "สะพานข้ามทางแยก",
       "cz": "pochod",
       "sk": "pochod",
-      "th": "สะพานข้ามทางแยก",
       "czph": "saphán khám tháng jék",
       "skph": "saphán khám tháng jék"
     },
     {
+      "id": "w_48_12",
+      "th": "ห้างสรรพสินค้า",
       "cz": "obchodní dům",
       "sk": "obchodný dom",
-      "th": "ห้างสรรพสินค้า",
       "czph": "hángsapphasin khá",
       "skph": "hángsapphasin khá"
     },
     {
+      "id": "w_48_13",
+      "th": "ร้านขายของ",
       "cz": "obchod",
       "sk": "obchod",
-      "th": "ร้านขายของ",
       "czph": "rán kháj khóng",
       "skph": "rán kháj khóng"
     },
     {
+      "id": "w_48_14",
+      "th": "ตู้โชว์",
       "cz": "výkladní skříň",
       "sk": "výkladní skříň",
-      "th": "ตู้โชว์",
       "czph": "tú čó",
       "skph": "tú čó"
     },
     {
+      "id": "w_48_15",
+      "th": "โรงแรม",
       "cz": "hotel",
       "sk": "hotel",
-      "th": "โรงแรม",
       "czph": "róng rém",
       "skph": "róng rém"
     },
     {
+      "id": "w_48_16",
+      "th": "โรงพยาบาล",
       "cz": "nemocnice",
       "sk": "nemocnica",
-      "th": "โรงพยาบาล",
       "czph": "róng pha já bán",
-      "skph": "róng phajábán"
+      "skph": "róng pha já bán"
     },
     {
+      "id": "w_48_17",
+      "th": "ตู้จดหมาย",
       "cz": "poštovní schránka",
       "sk": "poštová schránka",
-      "th": "ตู้จดหมาย",
       "czph": "tú džotmáj",
       "skph": "tú džotmáj"
     },
     {
+      "id": "w_48_18",
+      "th": "อาคารสํานักงาน",
       "cz": "úřad (budova)",
       "sk": "úrad (budova)",
-      "th": "อาคารสํานักงาน",
       "czph": "ákhán samnak ngán",
       "skph": "ákhán samnak ngán"
     },
     {
+      "id": "w_48_19",
+      "th": "ที่จอดรถ",
       "cz": "parkoviště",
       "sk": "parkovisko",
-      "th": "ที่จอดรถ",
       "czph": "thý džót rot",
       "skph": "thý džót rot"
     }
   ],
   "sentences": [
     {
+      "id": "s_48_0",
       "th": "กรุงเทพฯ เป็นเมืองที่ใหญ่มากครับ",
       "cz": "Bangkok je velmi velké město.",
       "sk": "Bangkok je veľmi veľké mesto.",
-      "czph": "krung thép phaján nój pen múang thí jaj mák khrap"
+      "czph": "krung thép phaján nój pen múang thí jaj mák khrap",
+      "skph": "krung thép phaján nój pen múang thí jaj mák khrap"
     },
     {
+      "id": "s_48_1",
       "th": "รถติดมากบนถนนเส้นนี้ค่ะ",
       "cz": "Na této ulici je velká dopravní zácpa.",
       "sk": "Na tejto ulici je veľká dopravná zápcha.",
-      "czph": "rot tyt mák bon thanon sén ný kha"
+      "czph": "rot tyt mák bon thanon sén ný kha",
+      "skph": "rot tyt mák bon thanon sén ný kha"
     },
     {
+      "id": "s_48_2",
       "th": "ป้ายรถเมล์อยู่ตรงไหนครับ",
       "cz": "Kde je autobusová zastávka?",
       "sk": "Kde je autobusová zastávka?",
-      "czph": "páj rot mé jú trong naj khrap"
+      "czph": "páj rot mé jú trong naj khrap",
+      "skph": "páj rot mé jú trong naj khrap"
     },
     {
+      "id": "s_48_3",
       "th": "ตึกสูงในเมืองสวยดีตอนกลางคืน",
       "cz": "Vysoké budovy ve městě jsou v noci krásné.",
       "sk": "Vysoké budovy v meste sú v noci krásne.",
-      "czph": "tuk súng naj múang suaj dý tón kláng khún"
+      "czph": "tuk súng naj múang suaj dý tón kláng khún",
+      "skph": "tuk súng naj múang suaj dý tón kláng khún"
     },
     {
+      "id": "s_48_4",
       "th": "ฉันชอบเดินในสวนสาธารณะค่ะ",
       "cz": "Ráda se procházím v parku.",
       "sk": "Rada sa prechádzam v parku.",
-      "czph": "čan čóp dön naj suan sá thán na kha"
+      "czph": "čan čóp dön naj suan sá thán na kha",
+      "skph": "čan čóp dön naj suan sá thán na kha"
     }
   ]
 }

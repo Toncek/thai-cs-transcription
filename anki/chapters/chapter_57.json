@@ -1,181 +1,210 @@
 {
-  "chapter_id": 57,
-  "title_cz": "Zdravotní péče - nemoci, choroby",
-  "title_sk": "Zdravotní péče - nemoci, choroby",
-  "title_th": "Zdravotní péče - nemoci, choroby",
-  "level": "pokročilý",
+  "id": 57,
+  "blockId": 6,
+  "name": "Zdravotní péče - nemoci, choroby",
+  "orderIndex": 56,
   "words": [
     {
+      "id": "w_57_0",
+      "th": "การรักษาพยาบาล",
       "cz": "zdravotní péče",
       "sk": "zdravotná starostlivosť",
-      "th": "การรักษาพยาบาล",
       "czph": "kánraksá phajábán",
-      "skph": "kán raksá phajábán"
+      "skph": "kánraksá phajábán"
     },
     {
+      "id": "w_57_1",
+      "th": "การเจ็บป็วย / โรค",
       "cz": "nemoc, choroba",
       "sk": "choroba",
-      "th": "การเจ็บป็วย / โรค",
       "czph": "kán džep púaj / rók",
       "skph": "kán džep púaj / rók"
     },
     {
+      "id": "w_57_2",
+      "th": "โรคติดต่อ",
       "cz": "přenosná nemoc",
       "sk": "přenosná nemoc",
-      "th": "โรคติดต่อ",
       "czph": "rók tyt tó",
       "skph": "rók tyt tó"
     },
     {
+      "id": "w_57_3",
+      "th": "เชื้อโรค",
       "cz": "bakterie",
       "sk": "baktérie",
-      "th": "เชื้อโรค",
       "czph": "čúa rók",
       "skph": "čúa rók"
     },
     {
+      "id": "w_57_4",
+      "th": "เชื้อรา",
       "cz": "plíseň (med.)",
       "sk": "pleseň (med.)",
-      "th": "เชื้อรา",
       "czph": "čúa rá",
       "skph": "čúa rá"
     },
     {
+      "id": "w_57_5",
+      "th": "เชื้อไวรัส",
       "cz": "virus",
       "sk": "vírus",
-      "th": "เชื้อไวรัส",
       "czph": "čúa vajras",
       "skph": "čúa vajras"
     },
     {
+      "id": "w_57_6",
+      "th": "พิษ (มีพิษ)",
       "cz": "jedovatý",
       "sk": "jedovatý",
-      "th": "พิษ (มีพิษ)",
       "czph": "phyt (mí phyt)",
       "skph": "phyt (mí phyt)"
     },
     {
+      "id": "w_57_7",
+      "th": "มะเร็ง",
       "cz": "rakovina",
       "sk": "rakovina",
-      "th": "มะเร็ง",
       "czph": "mareng",
       "skph": "mareng"
     },
     {
+      "id": "w_57_8",
+      "th": "ศพ",
       "cz": "mrtvola",
       "sk": "mrtvola",
-      "th": "ศพ",
       "czph": "sop",
       "skph": "sop"
     },
     {
+      "id": "w_57_9",
+      "th": "ไข้หวัดใหญ่",
       "cz": "chřipka",
       "sk": "chrípka",
-      "th": "ไข้หวัดใหญ่",
       "czph": "khaj vat jaj",
       "skph": "khaj vat jaj"
     },
     {
+      "id": "w_57_10",
+      "th": "ต่อมทอลซิลอักเสบ",
       "cz": "angína",
       "sk": "angína",
-      "th": "ต่อมทอลซิลอักเสบ",
       "czph": "tomthónsin aksép",
       "skph": "tomthónsin aksép"
     },
     {
+      "id": "w_57_11",
+      "th": "ปอดอักเสบ",
       "cz": "zápal plic",
       "sk": "zápal pľúc",
-      "th": "ปอดอักเสบ",
       "czph": "pót aksép",
       "skph": "pót aksép"
     },
     {
+      "id": "w_57_12",
+      "th": "ความดันโลหิตสูง",
       "cz": "vysoký krevní tlak",
       "sk": "vysoký krvný tlak",
-      "th": "ความดันโลหิตสูง",
       "czph": "khvám dan lóhyt súng",
       "skph": "khvám dan lóhyt súng"
     },
     {
+      "id": "w_57_13",
+      "th": "ความดันโลหิตตํ่า",
       "cz": "nízký krevní tlak",
       "sk": "nízky krvný tlak",
-      "th": "ความดันโลหิตตํ่า",
       "czph": "khvám dan lóhyt tam",
       "skph": "khvám dan lóhyt tam"
     },
     {
+      "id": "w_57_14",
+      "th": "หัวใจวาย",
       "cz": "infarkt",
       "sk": "infarkt",
-      "th": "หัวใจวาย",
       "czph": "húa džaj váj",
       "skph": "húa džaj váj"
     },
     {
+      "id": "w_57_15",
+      "th": "โรคเบาหวาน",
       "cz": "cukrovka",
       "sk": "cukrovka",
-      "th": "โรคเบาหวาน",
       "czph": "rók báu ván",
       "skph": "rók báu ván"
     },
     {
+      "id": "w_57_16",
+      "th": "โรคมะเร็งในเม็ดโลหิต",
       "cz": "leukémie",
       "sk": "leukémia",
-      "th": "โรคมะเร็งในเม็ดโลหิต",
       "czph": "rók maréng naj metlóhyt",
       "skph": "rók maréng naj metlóhyt"
     },
     {
+      "id": "w_57_17",
+      "th": "โรคภูมิแพ้",
       "cz": "alergie",
       "sk": "alergia",
-      "th": "โรคภูมิแพ้",
       "czph": "rók phúm phé",
       "skph": "rók phúm phé"
     },
     {
+      "id": "w_57_18",
+      "th": "ไข้ทรพิษ",
       "cz": "neštovice",
       "sk": "kiahne",
-      "th": "ไข้ทรพิษ",
       "czph": "khaj thóraphyt",
       "skph": "khaj thóraphyt"
     },
     {
+      "id": "w_57_19",
+      "th": "โรคโปลิโอ",
       "cz": "obrna",
       "sk": " obrna",
-      "th": "โรคโปลิโอ",
       "czph": "rók pólió",
       "skph": "rók pólió"
     }
   ],
   "sentences": [
     {
+      "id": "s_57_0",
       "th": "เขาเป็นไข้หวัดใหญ่ครับ",
       "cz": "Má chřipku.",
       "sk": "Má chrípku.",
-      "czph": "khau pen khaj vat jaj khrap"
+      "czph": "khau pen khaj vat jaj khrap",
+      "skph": "khau pen khaj vat jaj khrap"
     },
     {
+      "id": "s_57_1",
       "th": "ฉันมีอาการแพ้อาหารทะเลค่ะ",
       "cz": "Mám alergii na mořské plody.",
       "sk": "Mám alergiu na morské plody.",
-      "czph": "čan mí á kán phé á hán thalé kha"
+      "czph": "čan mí á kán phé á hán thalé kha",
+      "skph": "čan mí á kán phé á hán thalé kha"
     },
     {
+      "id": "s_57_2",
       "th": "โรคเบาหวานต้องควบคุมอาหาร",
       "cz": "Při cukrovce musíte kontrolovat stravu.",
       "sk": "Pri cukrovke musíte kontrolovať stravu.",
-      "czph": "rók báu ván tóng khuap khum á hán"
+      "czph": "rók báu ván tóng khuap khum á hán",
+      "skph": "rók báu ván tóng khuap khum á hán"
     },
     {
+      "id": "s_57_3",
       "th": "เขาปวดท้องเพราะอาหารเป็นพิษครับ",
       "cz": "Bolí ho břicho z otravy jídlem.",
       "sk": "Bolí ho brucho z otravy jedlom.",
-      "czph": "khau puat thóng phro á hán pen phit khrap"
+      "czph": "khau puat thóng phro á hán pen phit khrap",
+      "skph": "khau puat thóng phro á hán pen phit khrap"
     },
     {
+      "id": "s_57_4",
       "th": "ไอและเจ็บคอมากค่ะ",
       "cz": "Mám kašel a velmi mě bolí v krku.",
       "sk": "Mám kašeľ a veľmi ma bolí v krku.",
-      "czph": "aj le džep khó mák kha"
+      "czph": "aj le džep khó mák kha",
+      "skph": "aj le džep khó mák kha"
     }
   ]
 }

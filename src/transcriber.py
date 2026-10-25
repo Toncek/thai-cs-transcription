@@ -129,7 +129,12 @@ def transcribe(thai_word, rules):
     
     logger.info(f"Uncertain pattern applied for: {thai_word.replace('\n', '').replace('\r', '')}")
     
-    thai_word_spaced = thai_word.replace('ๆ', ' ๆ ')
+    # Clean unknown characters mapped to similar standard ones or silently ignored before tokenization
+    cleaned_word = thai_word.replace('', '้')
+    cleaned_word = cleaned_word.replace('', '๋')
+    cleaned_word = cleaned_word.replace('ฺ', '')
+
+    thai_word_spaced = cleaned_word.replace('ๆ', ' ๆ ')
     spaced_words = thai_word_spaced.split()
 
     tokens = []
@@ -230,6 +235,7 @@ def transcribe(thai_word, rules):
         
         for syl_idx, syllable in enumerate(syllables):
             clean_syl = syllable
+
             while SILENT_MARK in clean_syl:
                 idx = clean_syl.find(SILENT_MARK)
                 if idx > 0:
@@ -258,7 +264,14 @@ def transcribe(thai_word, rules):
             clean_syl = clean_syl.replace('ฤก', 'ริตก')
             clean_syl = clean_syl.replace('ฤต', 'ริตต')
             clean_syl = clean_syl.replace('ฤ', 'ริ')
-                
+
+            # Handle ฦ special cases
+            clean_syl = clean_syl.replace('พฦษ', 'พะริดษ')
+            clean_syl = clean_syl.replace('พฦศ', 'พะริดศ')
+            clean_syl = clean_syl.replace('ฦดู', 'ริดู')
+            clean_syl = clean_syl.replace('ฦ๊', 'ริ๊')
+            clean_syl = clean_syl.replace('ฦ', 'ริ')
+
             cons = [c for c in clean_syl if c in CONSONANTS]
             
             if 'อ' in cons and len(cons) > 1:

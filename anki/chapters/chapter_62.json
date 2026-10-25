@@ -1,181 +1,210 @@
 {
-  "chapter_id": 62,
-  "title_cz": "Zvířata - hmyz",
-  "title_sk": "Zvířata - hmyz",
-  "title_th": "Zvířata - hmyz",
-  "level": "pokročilý",
+  "id": 62,
+  "blockId": 7,
+  "name": "Zvířata - hmyz",
+  "orderIndex": 61,
   "words": [
     {
+      "id": "w_62_0",
+      "th": "สัตว์",
       "cz": "zvířata",
       "sk": "zvieratá",
-      "th": "สัตว์",
       "czph": "sat",
       "skph": "sat"
     },
     {
+      "id": "w_62_1",
+      "th": "แมลง",
       "cz": "hmyz",
       "sk": "hmyz",
-      "th": "แมลง",
       "czph": "maléng",
       "skph": "maléng"
     },
     {
+      "id": "w_62_2",
+      "th": "ตัวหนอนแมลง",
       "cz": "larva",
       "sk": "larva",
-      "th": "ตัวหนอนแมลง",
       "czph": "tua nón maléng",
       "skph": "tua nón maléng"
     },
     {
+      "id": "w_62_3",
+      "th": "ปลอกดักแด้",
       "cz": "kokon, zámotek",
       "sk": "kokon, zámok",
-      "th": "ปลอกดักแด้",
       "czph": "plók dak dé",
       "skph": "plók dak dé"
     },
     {
+      "id": "w_62_4",
+      "th": "ตัวบุ้ง",
       "cz": "housenka",
       "sk": "húsenica",
-      "th": "ตัวบุ้ง",
       "czph": "tua bung",
       "skph": "tua bung"
     },
     {
+      "id": "w_62_5",
+      "th": "ตัวดักแด้",
       "cz": "kukla",
       "sk": "kukla",
-      "th": "ตัวดักแด้",
       "czph": "tua dak dé",
       "skph": "tua dak dé"
     },
     {
+      "id": "w_62_6",
+      "th": "ตั๊กแตน",
       "cz": "kobylka (luční)",
       "sk": "kobylka (lúčna)",
-      "th": "ตั๊กแตน",
       "czph": "tak katén",
       "skph": "tak katén"
     },
     {
+      "id": "w_62_7",
+      "th": "จิ้งหรีด",
       "cz": "cvrček",
       "sk": "cvrček",
-      "th": "จิ้งหรีด",
       "czph": "džing rýt",
       "skph": "džing rýt"
     },
     {
+      "id": "w_62_8",
+      "th": "ตั๊กแตนยักษ์",
       "cz": "saranče",
       "sk": "saranče",
-      "th": "ตั๊กแตนยักษ์",
       "czph": "tak katén jak",
       "skph": "tak katén jak"
     },
     {
+      "id": "w_62_9",
+      "th": "ตั๊กแตนตําข้าว",
       "cz": "mantis (zoo)",
       "sk": "mantis (zoo)",
-      "th": "ตั๊กแตนตําข้าว",
       "czph": "tak katén tam khao",
       "skph": "tak katén tam khao"
     },
     {
+      "id": "w_62_10",
+      "th": "ด้วง",
       "cz": "brouk",
       "sk": "brouk",
-      "th": "ด้วง",
       "czph": "duang",
       "skph": "duang"
     },
     {
+      "id": "w_62_11",
+      "th": "จักจั่น",
       "cz": "cikáda",
       "sk": "cikáda",
-      "th": "จักจั่น",
       "czph": "džak kadžan",
       "skph": "džak kadžan"
     },
     {
+      "id": "w_62_12",
+      "th": "แมลงสาบ",
       "cz": "šváb",
       "sk": "šváb",
-      "th": "แมลงสาบ",
       "czph": "maléng sáp",
       "skph": "maléng sáp"
     },
     {
+      "id": "w_62_13",
+      "th": "แมลงปอ",
       "cz": "vážka, šídlo",
       "sk": "vážka, šídlo",
-      "th": "แมลงปอ",
       "czph": "maléng pó",
       "skph": "maléng pó"
     },
     {
+      "id": "w_62_14",
+      "th": "ผีเสื้อ",
       "cz": "motýl",
       "sk": "motýl",
-      "th": "ผีเสื้อ",
       "czph": "phý súa",
       "skph": "phý súa"
     },
     {
+      "id": "w_62_15",
+      "th": "หิ่งห้อย",
       "cz": "světluška",
       "sk": "svietluška",
-      "th": "หิ่งห้อย",
       "czph": "hyng hój",
       "skph": "hyng hój"
     },
     {
+      "id": "w_62_16",
+      "th": "ปลวก",
       "cz": "termit, všekaz",
       "sk": "termít, všekaz",
-      "th": "ปลวก",
       "czph": "pluak",
       "skph": "pluak"
     },
     {
+      "id": "w_62_17",
+      "th": "มด",
       "cz": "mravenec",
       "sk": "mravenec",
-      "th": "มด",
       "czph": "mot",
       "skph": "mot"
     },
     {
+      "id": "w_62_18",
+      "th": "เต่าทอง",
       "cz": "beruška (zoo)",
       "sk": "beruška (zoo)",
-      "th": "เต่าทอง",
       "czph": "tau thóng",
       "skph": "tau thóng"
     },
     {
+      "id": "w_62_19",
+      "th": "ยุง",
       "cz": "komár",
       "sk": "komár",
-      "th": "ยุง",
       "czph": "jung",
       "skph": "jung"
     }
   ],
   "sentences": [
     {
+      "id": "s_62_0",
       "th": "ยุงกัดฉันที่แขนค่ะ",
       "cz": "Komár mě kousl do paže.",
       "sk": "Komár ma uštipol do ruky.",
-      "czph": "jung kat čan thí khén kha"
+      "czph": "jung kat čan thí khén kha",
+      "skph": "jung kat čan thí khén kha"
     },
     {
+      "id": "s_62_1",
       "th": "ผีเสื้อสีสันสวยงามมากครับ",
       "cz": "Motýli jsou velmi pestrobarevní.",
       "sk": "Motýle sú veľmi pestrofarebné.",
-      "czph": "phý súa sí san suaj gám mák khrap"
+      "czph": "phý súa sí san suaj gám mák khrap",
+      "skph": "phý súa sí san suaj gám mák khrap"
     },
     {
+      "id": "s_62_2",
       "th": "แมงมุมทำรังที่มุมห้อง",
       "cz": "Pavouk si udělal pavučinu v rohu pokoje.",
       "sk": "Pavúk si urobil pavučinu v rohu izby.",
-      "czph": "méng mum tham rang thí mum hóng"
+      "czph": "méng mum tham rang thí mum hóng",
+      "skph": "méng mum tham rang thí mum hóng"
     },
     {
+      "id": "s_62_3",
       "th": "มดเดินเป็นแถวเลยค่ะ",
       "cz": "Mravenci chodí v zástupu.",
       "sk": "Mravce chodia v zástupe.",
-      "czph": "mot dön pen théu loéj kha"
+      "czph": "mot dön pen théu loéj kha",
+      "skph": "mot dön pen théu loéj kha"
     },
     {
+      "id": "s_62_4",
       "th": "แมลงวันตอมอาหารครับ",
       "cz": "Moucha létá kolem jídla.",
       "sk": "Mucha lieta okolo jedla.",
-      "czph": "maléng van tóm á hán khrap"
+      "czph": "maléng van tóm á hán khrap",
+      "skph": "maléng van tóm á hán khrap"
     }
   ]
 }

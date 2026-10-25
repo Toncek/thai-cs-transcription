@@ -1,181 +1,210 @@
 {
-  "chapter_id": 35,
-  "title_cz": "Obaly",
-  "title_sk": "Obaly",
-  "title_th": "Obaly",
-  "level": "mírně pokročilý",
+  "id": 35,
+  "blockId": 4,
+  "name": "Obaly",
+  "orderIndex": 34,
   "words": [
     {
+      "id": "w_35_0",
+      "th": "ภาชนะ",
       "cz": "obaly",
       "sk": "obaly",
-      "th": "ภาชนะ",
       "czph": "pháčana",
       "skph": "pháčana"
     },
     {
+      "id": "w_35_1",
+      "th": "กล่องกระดาษ",
       "cz": "krabice",
       "sk": "krabice",
-      "th": "กล่องกระดาษ",
       "czph": "klóng kradát",
       "skph": "klóng kradát"
     },
     {
+      "id": "w_35_2",
+      "th": "ถุงกระดาษ",
       "cz": "taška (papírová)",
       "sk": "taška (papírová)",
-      "th": "ถุงกระดาษ",
       "czph": "thung kradát",
       "skph": "thung kradát"
     },
     {
+      "id": "w_35_3",
+      "th": "ถุงพลาสติก",
       "cz": "taška (plastiková)",
       "sk": "taška (plastová)",
-      "th": "ถุงพลาสติก",
       "czph": "thung phlástyk",
       "skph": "thung phlástyk"
     },
     {
+      "id": "w_35_4",
+      "th": "ขวด",
       "cz": "láhev",
       "sk": "fľaša",
-      "th": "ขวด",
       "czph": "khúat",
       "skph": "khúat"
     },
     {
+      "id": "w_35_5",
+      "th": "กระปอง",
       "cz": "plechovka",
       "sk": "plechovka",
-      "th": "กระปอง",
       "czph": "krapóng",
       "skph": "krapóng"
     },
     {
+      "id": "w_35_6",
+      "th": "ถ้งยกระดาษ",
       "cz": "kelímek (papírový)",
       "sk": "kelímek (papierový)",
-      "th": "ถ้งยกระดาษ",
       "czph": "thuaj kradát",
       "skph": "thuaj kradát"
     },
     {
+      "id": "w_35_7",
+      "th": "กระติกนํ้าร้อน",
       "cz": "termoska",
       "sk": "termoska",
-      "th": "กระติกนํ้าร้อน",
       "czph": "kratyk nám rón",
       "skph": "kratyk nám rón"
     },
     {
+      "id": "w_35_8",
+      "th": "แร๊ป",
       "cz": "celofán, mikrotén",
       "sk": "celofán, mikrotén",
-      "th": "แร๊ป",
       "czph": "rép",
       "skph": "rép"
     },
     {
+      "id": "w_35_9",
+      "th": "กระดาษฟอยล์",
       "cz": "hliníková fólie",
       "sk": "hliníková fólia",
-      "th": "กระดาษฟอยล์",
       "czph": "kradát fój",
       "skph": "kradát fój"
     },
     {
+      "id": "w_35_10",
+      "th": "ถังขยะ",
       "cz": "odpadkový koš",
       "sk": "odpadkový kôš",
-      "th": "ถังขยะ",
       "czph": "thang khaja",
       "skph": "thang khaja"
     },
     {
+      "id": "w_35_11",
+      "th": "ถังนํ้า",
       "cz": "vědro, kbelík",
       "sk": "vedro, kýbel",
-      "th": "ถังนํ้า",
       "czph": "tháng nám",
       "skph": "tháng nám"
     },
     {
+      "id": "w_35_12",
+      "th": "ตะกร้า",
       "cz": "koš, košíček",
       "sk": "kôš, košík",
-      "th": "ตะกร้า",
       "czph": "takrá",
       "skph": "takrá"
     },
     {
+      "id": "w_35_13",
+      "th": "กล่องทิชชู",
       "cz": "zás. na papír.ubrousky",
       "sk": "zás. na papierové obrúsky",
-      "th": "กล่องทิชชู",
       "czph": "klóng thytčú",
       "skph": "klóng thytčú"
     },
     {
+      "id": "w_35_14",
+      "th": "ลังไม้",
       "cz": "přepravka (dřevěná)",
       "sk": "přepravka (dřevěná)",
-      "th": "ลังไม้",
       "czph": "lang máj",
       "skph": "lang máj"
     },
     {
+      "id": "w_35_15",
+      "th": "ถุงช้อปปู๊ง",
       "cz": "taška (nákupní)",
       "sk": "taška (nákupná)",
-      "th": "ถุงช้อปปู๊ง",
       "czph": "klóng čóping",
       "skph": "klóng čóping"
     },
     {
+      "id": "w_35_16",
+      "th": "กระเปาเดินทาง",
       "cz": "kufr",
       "sk": "kufor",
-      "th": "กระเปาเดินทาง",
       "czph": "krapau déntháng",
       "skph": "krapau déntháng"
     },
     {
+      "id": "w_35_17",
+      "th": "กระเปาสตางค์",
       "cz": "peněženka",
       "sk": "peňaženka",
-      "th": "กระเปาสตางค์",
       "czph": "krapau satáng",
       "skph": "krapau satáng"
     },
     {
+      "id": "w_35_18",
+      "th": "กระเปาเสึ้อ",
       "cz": "kapsa (u košile)",
       "sk": "kapsa (pri košeli)",
-      "th": "กระเปาเสึ้อ",
       "czph": "krapau súa",
       "skph": "krapau súa"
     },
     {
+      "id": "w_35_19",
+      "th": "ถ้วย",
       "cz": "šálek, hrnek",
       "sk": "šálka, hrnček",
-      "th": "ถ้วย",
       "czph": "thuaj",
       "skph": "thuaj"
     }
   ],
   "sentences": [
     {
+      "id": "s_35_0",
       "th": "ฉันอยากได้กล่องกระดาษหนึ่งใบค่ะ",
       "cz": "Potřebuji jednu kartonovou krabici.",
       "sk": "Potrebujem jednu kartónovú krabicu.",
-      "czph": "čan ják daj klóng kradát nung baj kha"
+      "czph": "čan ják daj klóng kradát nung baj kha",
+      "skph": "čan ják daj klóng kradát nung baj kha"
     },
     {
+      "id": "s_35_1",
       "th": "ถุงพลาสติกมีประโยชน์แต่ทำลายสิ่งแวดล้อม",
       "cz": "Plastové tašky jsou užitečné, ale ničí životní prostředí.",
       "sk": "Plastové tašky sú užitočné, ale ničia životné prostredie.",
-      "czph": "thung phlástyk mí pona jót té tham láj sing vét lóm"
+      "czph": "thung phlástyk mí pona jót té tham láj sing vét lóm",
+      "skph": "thung phlástyk mí pona jót té tham láj sing vét lóm"
     },
     {
+      "id": "s_35_2",
       "th": "ใส่ขวดแก้วในตะกร้าครับ",
       "cz": "Dej skleněné lahve do košíku.",
       "sk": "Daj sklenené fľaše do košíka.",
-      "czph": "saj khúat kaéu naj takrá khrap"
+      "czph": "saj khúat kaéu naj takrá khrap",
+      "skph": "saj khúat kaéu naj takrá khrap"
     },
     {
+      "id": "s_35_3",
       "th": "ซองจดหมายอยู่บนโต๊ะ",
       "cz": "Obálky jsou na stole.",
       "sk": "Obálky sú na stole.",
-      "czph": "sóng džotmáj jú bon to"
+      "czph": "sóng džotmáj jú bon to",
+      "skph": "sóng džotmáj jú bon to"
     },
     {
+      "id": "s_35_4",
       "th": "ฉันใช้ถุงผ้าไปซื้อของค่ะ",
       "cz": "Na nákupy používám plátěnou tašku.",
       "sk": "Na nákupy používam plátennú tašku.",
-      "czph": "čan čaj thung phá paj sú khóng kha"
+      "czph": "čan čaj thung phá paj sú khóng kha",
+      "skph": "čan čaj thung phá paj sú khóng kha"
     }
   ]
 }

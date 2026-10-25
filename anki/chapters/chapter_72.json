@@ -1,181 +1,210 @@
 {
-  "chapter_id": 72,
-  "title_cz": "Automobil - vně",
-  "title_sk": "Automobil - vně",
-  "title_th": "Automobil - vně",
-  "level": "pokročilý",
+  "id": 72,
+  "blockId": 8,
+  "name": "Automobil - vně",
+  "orderIndex": 71,
   "words": [
     {
+      "id": "w_72_0",
+      "th": "รถยนต์",
       "cz": "auto",
       "sk": "auto",
-      "th": "รถยนต์",
       "czph": "rot jon",
       "skph": "rot jon"
     },
     {
+      "id": "w_72_1",
+      "th": "ปายทะเบียนรถ",
       "cz": "poznávací značka",
       "sk": "poznávacia značka",
-      "th": "ปายทะเบียนรถ",
       "czph": "páj thabijan rot",
       "skph": "páj thabijan rot"
     },
     {
+      "id": "w_72_2",
+      "th": "ไฟหน้า",
       "cz": "světla přední",
       "sk": "světla přední",
-      "th": "ไฟหน้า",
       "czph": "faj ná",
       "skph": "faj ná"
     },
     {
+      "id": "w_72_3",
+      "th": "ไฟเลี้ยว",
       "cz": "světla směrová",
       "sk": "smerové svetlá",
-      "th": "ไฟเลี้ยว",
       "czph": "faj líjao",
       "skph": "faj líjao"
     },
     {
+      "id": "w_72_4",
+      "th": "ไฟจอดรถ",
       "cz": "světla parkovací",
       "sk": "parkovacie svetlá",
-      "th": "ไฟจอดรถ",
       "czph": "faj džót rot",
       "skph": "faj džót rot"
     },
     {
+      "id": "w_72_5",
+      "th": "กันชนหน้า",
       "cz": "nárazník přední",
       "sk": "predný nárazník",
-      "th": "กันชนหน้า",
       "czph": "kančon ná",
       "skph": "kančon ná"
     },
     {
+      "id": "w_72_6",
+      "th": "ฝากระโปรงหน้า",
       "cz": "kapota přední",
       "sk": "predná kapota",
-      "th": "ฝากระโปรงหน้า",
       "czph": "fá krapróng ná",
       "skph": "fá krapróng ná"
     },
     {
+      "id": "w_72_7",
+      "th": "เสาอากาศ",
       "cz": "anténa",
       "sk": "anténa",
-      "th": "เสาอากาศ",
       "czph": "sau ákát",
       "skph": "sau ákát"
     },
     {
+      "id": "w_72_8",
+      "th": "ยางรถยนต์ / ล้อรถ",
       "cz": "pneumatika / kolo",
       "sk": "pneumatika / kolo",
-      "th": "ยางรถยนต์ / ล้อรถ",
       "czph": "jáng rot jon / ló rot",
       "skph": "jáng rot jon / ló rot"
     },
     {
+      "id": "w_72_9",
+      "th": "ล้อแม็ก",
       "cz": "disk kola",
       "sk": "disk kolesa",
-      "th": "ล้อแม็ก",
       "czph": "ló mék",
       "skph": "ló mék"
     },
     {
+      "id": "w_72_10",
+      "th": "ไฟเบรค",
       "cz": "světla brzdová",
       "sk": "brzdové svetlá",
-      "th": "ไฟเบรค",
       "czph": "faj brék",
       "skph": "faj brék"
     },
     {
+      "id": "w_72_11",
+      "th": "ไฟท้าย",
       "cz": "světla koncová",
       "sk": "koncové svetlá",
-      "th": "ไฟท้าย",
       "czph": "faj tháj",
       "skph": "faj tháj"
     },
     {
+      "id": "w_72_12",
+      "th": "ไฟถอยหลัง",
       "cz": "světla couvací",
       "sk": "cúvacie svetlá",
-      "th": "ไฟถอยหลัง",
       "czph": "fai thój lang",
       "skph": "fai thój lang"
     },
     {
+      "id": "w_72_13",
+      "th": "ถงั นํ้ามัน",
       "cz": "nádrž palivová",
       "sk": "palivová nádrž",
-      "th": "ถงั นํ้ามัน",
       "czph": "thang nam man",
       "skph": "thang nam man"
     },
     {
+      "id": "w_72_14",
+      "th": "ที่เก็บของท้ายรถ",
       "cz": "zavazadlový prostor",
       "sk": "zavazadlový prostor",
-      "th": "ที่เก็บของท้ายรถ",
       "czph": "thý kep khóng tháj rot",
       "skph": "thý kep khóng tháj rot"
     },
     {
+      "id": "w_72_15",
+      "th": "สปอยเลอร์ท้าย",
       "cz": "spoiler zadní",
       "sk": "zadný spoiler",
-      "th": "สปอยเลอร์ท้าย",
       "czph": "sapójlé tháj",
       "skph": "sapójlé tháj"
     },
     {
+      "id": "w_72_16",
+      "th": "ท่อไอเสีย",
       "cz": "výfuk",
       "sk": "výfuk",
-      "th": "ท่อไอเสีย",
       "czph": "thó aj sija",
       "skph": "thó aj sija"
     },
     {
+      "id": "w_72_17",
+      "th": "รถสปอร์ต",
       "cz": "auto sportovní",
       "sk": "sportové auto",
-      "th": "รถสปอร์ต",
       "czph": "rot sapót",
       "skph": "rot sapót"
     },
     {
+      "id": "w_72_18",
+      "th": "รถคูเป",
       "cz": "auto kupé",
       "sk": "kupé auto",
-      "th": "รถคูเป",
       "czph": "rot khúpé",
       "skph": "rot khúpé"
     },
     {
+      "id": "w_72_19",
+      "th": "รถแวน",
       "cz": "auto dodávkové, van",
       "sk": "dodávkové auto, van",
-      "th": "รถแวน",
       "czph": "rot vén",
       "skph": "rot vén"
     }
   ],
   "sentences": [
     {
+      "id": "s_72_0",
       "th": "ฉันต้องไปเติมน้ำมันรถค่ะ",
       "cz": "Musím jet natankovat auto.",
       "sk": "Musím ísť natankovať auto.",
-      "czph": "čan tóng paj töm nam man rot kha"
+      "czph": "čan tóng paj töm nam man rot kha",
+      "skph": "čan tóng paj töm nam man rot kha"
     },
     {
+      "id": "s_72_1",
       "th": "ยางรถยนต์แบนครับ",
       "cz": "Pneumatika je prázdná.",
       "sk": "Pneumatika je prázdna.",
-      "czph": "jáng rot jon bén khrap"
+      "czph": "jáng rot jon bén khrap",
+      "skph": "jáng rot jon bén khrap"
     },
     {
+      "id": "s_72_2",
       "th": "ไฟหน้ารถเสียหนึ่งข้าง",
       "cz": "Jedno přední světlo je rozbité.",
       "sk": "Jedno predné svetlo je pokazené.",
-      "czph": "faj ná rot sia nung kháng"
+      "czph": "faj ná rot sia nung kháng",
+      "skph": "faj ná rot sia nung kháng"
     },
     {
+      "id": "s_72_3",
       "th": "ช่วยเปิดกระโปรงหลังรถให้หน่อยครับ",
       "cz": "Můžete, prosím, otevřít kufr?",
       "sk": "Môžete, prosím, otvoriť kufor?",
-      "czph": "čuaj pöt krapróng lang rot haj nój khrap"
+      "czph": "čuaj pöt krapróng lang rot haj nój khrap",
+      "skph": "čuaj pöt krapróng lang rot haj nój khrap"
     },
     {
+      "id": "s_72_4",
       "th": "สีรถของเขาสวยมากค่ะ",
       "cz": "Barva jeho auta je velmi hezká.",
       "sk": "Farba jeho auta je veľmi pekná.",
-      "czph": "sí rot khóng khau suaj mák kha"
+      "czph": "sí rot khóng khau suaj mák kha",
+      "skph": "sí rot khóng khau suaj mák kha"
     }
   ]
 }

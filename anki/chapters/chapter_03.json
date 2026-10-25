@@ -1,191 +1,250 @@
 {
-  "chapter_id": 3,
-  "title_cz": "Barvy",
-  "title_sk": "Farby",
-  "title_th": "สี",
-  "level": "začátečník",
+  "id": 3,
+  "blockId": 1,
+  "name": "Barvy",
+  "orderIndex": 2,
   "words": [
     {
+      "id": "w_3_0",
       "th": "สี",
       "cz": "barva",
       "sk": "farba",
-      "czph": "sí"
+      "czph": "sí",
+      "skph": "sí"
     },
     {
+      "id": "w_3_1",
       "th": "สีแดง",
       "cz": "červená",
       "sk": "červená",
-      "czph": "sí déng"
+      "czph": "sí déng",
+      "skph": "sí déng"
     },
     {
+      "id": "w_3_2",
       "th": "สีน้ำเงิน",
       "cz": "modrá",
       "sk": "modrá",
-      "czph": "sí nam gön"
+      "czph": "sí nam gön",
+      "skph": "sí nam gön"
     },
     {
+      "id": "w_3_3",
       "th": "สีเขียว",
       "cz": "zelená",
       "sk": "zelená",
-      "czph": "sí khýjau"
+      "czph": "sí khýjau",
+      "skph": "sí khýjau"
     },
     {
+      "id": "w_3_4",
       "th": "สีเหลือง",
       "cz": "žlutá",
       "sk": "žltá",
-      "czph": "sí lúang"
+      "czph": "sí lúang",
+      "skph": "sí lúang"
     },
     {
+      "id": "w_3_5",
       "th": "สีดำ",
       "cz": "černá",
       "sk": "čierna",
-      "czph": "sí dam"
+      "czph": "sí dam",
+      "skph": "sí dam"
     },
     {
+      "id": "w_3_6",
       "th": "สีขาว",
       "cz": "bílá",
       "sk": "biela",
-      "czph": "sí kháu"
+      "czph": "sí kháu",
+      "skph": "sí kháu"
     },
     {
+      "id": "w_3_7",
       "th": "สีส้ม",
       "cz": "oranžová",
       "sk": "oranžová",
-      "czph": "sí som"
+      "czph": "sí som",
+      "skph": "sí som"
     },
     {
+      "id": "w_3_8",
       "th": "สีชมพู",
       "cz": "růžová",
       "sk": "ružová",
-      "czph": "sí čom phú"
+      "czph": "sí čom phú",
+      "skph": "sí čom phú"
     },
     {
+      "id": "w_3_9",
       "th": "สีม่วง",
       "cz": "fialová",
       "sk": "fialová",
-      "czph": "sí muang"
+      "czph": "sí muang",
+      "skph": "sí muang"
     },
     {
+      "id": "w_3_10",
       "th": "สีน้ำตาล",
       "cz": "hnědá",
       "sk": "hnedá",
-      "czph": "sí nam tán"
+      "czph": "sí nam tán",
+      "skph": "sí nam tán"
     },
     {
+      "id": "w_3_11",
       "th": "สีเทา",
       "cz": "šedá",
       "sk": "sivá",
-      "czph": "sí thau"
+      "czph": "sí thau",
+      "skph": "sí thau"
     },
     {
+      "id": "w_3_12",
       "th": "สีฟ้า",
       "cz": "světle modrá",
       "sk": "svetlomodrá",
-      "czph": "sí fá"
+      "czph": "sí fá",
+      "skph": "sí fá"
     },
     {
+      "id": "w_3_13",
       "th": "ชอบ",
       "cz": "líbit se",
       "sk": "páčiť sa",
-      "czph": "čóp"
+      "czph": "čóp",
+      "skph": "čóp"
     },
     {
+      "id": "w_3_14",
       "th": "อะไร",
       "cz": "co / jaký",
       "sk": "čo / aký",
-      "czph": "a raj"
+      "czph": "a raj",
+      "skph": "a raj"
     },
     {
+      "id": "w_3_15",
       "th": "อ่อน",
       "cz": "světlý",
       "sk": "svetlý",
-      "czph": "aon"
+      "czph": "aon",
+      "skph": "aon"
     },
     {
+      "id": "w_3_16",
       "th": "เข้ม",
       "cz": "tmavý",
       "sk": "tmavý",
-      "czph": "khém"
+      "czph": "khém",
+      "skph": "khém"
     },
     {
+      "id": "w_3_17",
       "th": "สวย",
       "cz": "krásný",
       "sk": "krásny",
-      "czph": "suaj"
+      "czph": "suaj",
+      "skph": "suaj"
     },
     {
+      "id": "w_3_18",
       "th": "มาก",
       "cz": "velmi",
       "sk": "veľmi",
-      "czph": "mák"
+      "czph": "mák",
+      "skph": "mák"
     },
     {
+      "id": "w_3_19",
       "th": "เสื้อ",
       "cz": "košile / tričko",
       "sk": "košeľa / tričko",
-      "czph": "súa"
+      "czph": "súa",
+      "skph": "súa"
     }
   ],
   "sentences": [
     {
+      "id": "s_3_0",
       "th": "คุณชอบสีอะไรครับ",
       "cz": "Jakou barvu máte rádi?",
       "sk": "Akú farbu máte radi?",
-      "czph": "khun čóp sí a raj khrap"
+      "czph": "khun čóp sí a raj khrap",
+      "skph": "khun čóp sí a raj khrap"
     },
     {
+      "id": "s_3_1",
       "th": "ฉันชอบสีแดงค่ะ",
       "cz": "Mám ráda červenou.",
       "sk": "Mám rada červenú.",
-      "czph": "čan čóp sí déng kha"
+      "czph": "čan čóp sí déng kha",
+      "skph": "čan čóp sí déng kha"
     },
     {
+      "id": "s_3_2",
       "th": "เขาชอบสีน้ำเงิน",
       "cz": "On má rád modrou.",
       "sk": "On má rád modrú.",
-      "czph": "khau čóp sí nam gön"
+      "czph": "khau čóp sí nam gön",
+      "skph": "khau čóp sí nam gön"
     },
     {
+      "id": "s_3_3",
       "th": "เสื้อสีขาว",
       "cz": "Bílá košile.",
       "sk": "Biela košeľa.",
-      "czph": "súa sí kháu"
+      "czph": "súa sí kháu",
+      "skph": "súa sí kháu"
     },
     {
+      "id": "s_3_4",
       "th": "สีดำสวยมาก",
       "cz": "Černá je velmi krásná.",
       "sk": "Čierna je veľmi krásna.",
-      "czph": "sí dam suaj mák"
+      "czph": "sí dam suaj mák",
+      "skph": "sí dam suaj mák"
     },
     {
+      "id": "s_3_5",
       "th": "ผมชอบสีเขียว",
       "cz": "Mám rád zelenou.",
       "sk": "Mám rád zelenú.",
-      "czph": "phom čóp sí khýjau"
+      "czph": "phom čóp sí khýjau",
+      "skph": "phom čóp sí khýjau"
     },
     {
+      "id": "s_3_6",
       "th": "เสื้อสีเหลือง",
       "cz": "Žluté tričko.",
       "sk": "Žlté tričko.",
-      "czph": "súa sí lúang"
+      "czph": "súa sí lúang",
+      "skph": "súa sí lúang"
     },
     {
+      "id": "s_3_7",
       "th": "สีชมพูสวยค่ะ",
       "cz": "Růžová je hezká.",
       "sk": "Ružová je pekná.",
-      "czph": "sí čom phú suaj kha"
+      "czph": "sí čom phú suaj kha",
+      "skph": "sí čom phú suaj kha"
     },
     {
+      "id": "s_3_8",
       "th": "สีส้มอ่อน",
       "cz": "Světle oranžová.",
       "sk": "Svetlo oranžová.",
-      "czph": "sí som aon"
+      "czph": "sí som aon",
+      "skph": "sí som aon"
     },
     {
+      "id": "s_3_9",
       "th": "สีเทาเข้ม",
       "cz": "Tmavě šedá.",
       "sk": "Tmavosivá.",
-      "czph": "sí thau khém"
+      "czph": "sí thau khém",
+      "skph": "sí thau khém"
     }
   ]
 }

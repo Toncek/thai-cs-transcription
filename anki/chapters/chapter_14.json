@@ -1,181 +1,210 @@
 {
-  "chapter_id": 14,
-  "title_cz": "Slovesa II",
-  "title_sk": "Slovesa II",
-  "title_th": "Slovesa II",
-  "level": "mírně pokročilý",
+  "id": 14,
+  "blockId": 2,
+  "name": "Slovesa II",
+  "orderIndex": 13,
   "words": [
     {
+      "id": "w_14_0",
+      "th": "วาด",
       "cz": "kreslit, malovat",
       "sk": "kresliť, maľovať",
-      "th": "วาด",
       "czph": "vát",
       "skph": "vát"
     },
     {
+      "id": "w_14_1",
+      "th": "ล้าง",
       "cz": "mýt",
       "sk": "umývať",
-      "th": "ล้าง",
       "czph": "láng",
       "skph": "láng"
     },
     {
+      "id": "w_14_2",
+      "th": "อาบนํ้า",
       "cz": "sprchovat se",
       "sk": "sprchovat se",
-      "th": "อาบนํ้า",
       "czph": "áp nám",
       "skph": "áp nám"
     },
     {
+      "id": "w_14_3",
+      "th": "หวี",
       "cz": "česat se",
       "sk": "česať sa",
-      "th": "หวี",
       "czph": "ví",
       "skph": "ví"
     },
     {
+      "id": "w_14_4",
+      "th": "สีฟัน",
       "cz": "čistit si zuby",
       "sk": "čistiť si zuby",
-      "th": "สีฟัน",
       "czph": "sí fan",
       "skph": "sí fan"
     },
     {
+      "id": "w_14_5",
+      "th": "โกน",
       "cz": "holit se",
       "sk": "holiť sa",
-      "th": "โกน",
       "czph": "kón",
       "skph": "kón"
     },
     {
+      "id": "w_14_6",
+      "th": "ตัด",
       "cz": "stříhat, řezat, dělit",
       "sk": "striháť, rezat, deliť",
-      "th": "ตัด",
       "czph": "tat",
       "skph": "tat"
     },
     {
+      "id": "w_14_7",
+      "th": "เย็บ",
       "cz": "šít",
       "sk": "šívať",
-      "th": "เย็บ",
       "czph": "jep",
       "skph": "jep"
     },
     {
+      "id": "w_14_8",
+      "th": "รีด",
       "cz": "žehlit",
       "sk": "žehlit",
-      "th": "รีด",
       "czph": "rýt",
       "skph": "rýt"
     },
     {
+      "id": "w_14_9",
+      "th": "กวาด",
       "cz": "zametat",
       "sk": "zametáť",
-      "th": "กวาด",
       "czph": "kvát",
       "skph": "kvát"
     },
     {
+      "id": "w_14_10",
+      "th": "ต้ม",
       "cz": "vařit",
       "sk": "variť",
-      "th": "ต้ม",
       "czph": "tom",
       "skph": "tom"
     },
     {
+      "id": "w_14_11",
+      "th": "ทอด",
       "cz": "smažit",
       "sk": "smažiť",
-      "th": "ทอด",
       "czph": "thót",
       "skph": "thót"
     },
     {
+      "id": "w_14_12",
+      "th": "เปูด",
       "cz": "otevřít",
       "sk": "otvoriť",
-      "th": "เปูด",
       "czph": "pét",
       "skph": "pét"
     },
     {
+      "id": "w_14_13",
+      "th": "ปูด",
       "cz": "zavřít",
       "sk": "zavrieť",
-      "th": "ปูด",
       "czph": "pit",
       "skph": "pit"
     },
     {
+      "id": "w_14_14",
+      "th": "ผลัก",
       "cz": "tlačit",
       "sk": "tlačit",
-      "th": "ผลัก",
       "czph": "phlak",
       "skph": "phlak"
     },
     {
+      "id": "w_14_15",
+      "th": "ขาย",
       "cz": "prodávat",
       "sk": "predávať",
-      "th": "ขาย",
       "czph": "kháj",
       "skph": "kháj"
     },
     {
+      "id": "w_14_16",
+      "th": "ซื้อ",
       "cz": "kupovat",
       "sk": "kúpiť",
-      "th": "ซื้อ",
       "czph": "sú",
       "skph": "sú"
     },
     {
+      "id": "w_14_17",
+      "th": "จ่าย",
       "cz": "platit",
       "sk": "platiť",
-      "th": "จ่าย",
       "czph": "džáj",
       "skph": "džáj"
     },
     {
+      "id": "w_14_18",
+      "th": "จับ",
       "cz": "chytit, uchopit",
       "sk": "chytiť, uchopiť",
-      "th": "จับ",
       "czph": "džap",
       "skph": "džap"
     },
     {
+      "id": "w_14_19",
+      "th": "หิ้ว",
       "cz": "nést",
       "sk": "niesť",
-      "th": "หิ้ว",
       "czph": "hýju",
       "skph": "hýju"
     }
   ],
   "sentences": [
     {
+      "id": "s_14_0",
       "th": "เธอพูดเร็วเกินไปค่ะ",
       "cz": "Mluvíš příliš rychle.",
       "sk": "Hovoríš príliš rýchlo.",
-      "czph": "thé phút reu kön paj kha"
+      "czph": "thé phút reu kön paj kha",
+      "skph": "thé phút reu kön paj kha"
     },
     {
+      "id": "s_14_1",
       "th": "ช่วยเปิดประตูหน่อยครับ",
       "cz": "Můžete, prosím, otevřít dveře?",
       "sk": "Môžete, prosím, otvoriť dvere?",
-      "czph": "čuaj pöt pona tú nój khrap"
+      "czph": "čuaj pöt pona tú nój khrap",
+      "skph": "čuaj pöt pona tú nój khrap"
     },
     {
+      "id": "s_14_2",
       "th": "ฉันไม่เข้าใจคำนี้เลยค่ะ",
       "cz": "Vůbec nerozumím tomuto slovu.",
       "sk": "Vôbec nerozumiem tomuto slovu.",
-      "czph": "čan maj khao džaj kham ný loéj kha"
+      "czph": "čan maj khao džaj kham ný loéj kha",
+      "skph": "čan maj khao džaj kham ný loéj kha"
     },
     {
+      "id": "s_14_3",
       "th": "ช่วยปิดหน้าต่างหน่อยครับ",
       "cz": "Můžete, prosím, zavřít okno?",
       "sk": "Môžete, prosím, zatvoriť okno?",
-      "czph": "čuaj pit nátáng nój khrap"
+      "czph": "čuaj pit nátáng nój khrap",
+      "skph": "čuaj pit nátáng nój khrap"
     },
     {
+      "id": "s_14_4",
       "th": "เขาเขียนจดหมายให้ฉัน",
       "cz": "Napsal mi dopis.",
       "sk": "Napísal mi list.",
-      "czph": "khau khýjan džotmáj haj čan"
+      "czph": "khau khýjan džotmáj haj čan",
+      "skph": "khau khýjan džotmáj haj čan"
     }
   ]
 }

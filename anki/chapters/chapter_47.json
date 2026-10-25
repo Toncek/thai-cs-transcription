@@ -1,181 +1,210 @@
 {
-  "chapter_id": 47,
-  "title_cz": "Divadlo, kino",
-  "title_sk": "Divadlo, kino",
-  "title_th": "Divadlo, kino",
-  "level": "pokročilý",
+  "id": 47,
+  "blockId": 5,
+  "name": "Divadlo, kino",
+  "orderIndex": 46,
   "words": [
     {
+      "id": "w_47_0",
+      "th": "โรงละคร",
       "cz": "divadlo",
       "sk": "divadlo",
-      "th": "โรงละคร",
       "czph": "róng lakhón",
       "skph": "róng lakhón"
     },
     {
+      "id": "w_47_1",
+      "th": "ตั๋ว",
       "cz": "vstupenka",
       "sk": "vstupenka",
-      "th": "ตั๋ว",
       "czph": "tua",
       "skph": "tua"
     },
     {
+      "id": "w_47_2",
+      "th": "เวที",
       "cz": "jeviště",
       "sk": "javisko",
-      "th": "เวที",
       "czph": "véthý",
       "skph": "véthý"
     },
     {
+      "id": "w_47_3",
+      "th": "ม่าน",
       "cz": "opona",
       "sk": "opona",
-      "th": "ม่าน",
       "czph": "mán",
       "skph": "mán"
     },
     {
+      "id": "w_47_4",
+      "th": "ผู้ชม",
       "cz": "publikum",
       "sk": "publikum",
-      "th": "ผู้ชม",
       "czph": "phú čom",
-      "skph": "phúčom"
+      "skph": "phú čom"
     },
     {
+      "id": "w_47_5",
+      "th": "แสงสว่าง",
       "cz": "světlo",
       "sk": "svetlo",
-      "th": "แสงสว่าง",
       "czph": "séngsaváng",
       "skph": "séngsaváng"
     },
     {
+      "id": "w_47_6",
+      "th": "ไฟ",
       "cz": "světlo (svítilna)",
       "sk": "svetlo (baterka)",
-      "th": "ไฟ",
       "czph": "faj",
       "skph": "faj"
     },
     {
+      "id": "w_47_7",
+      "th": "ที่นั่งชม",
       "cz": "křeslo",
       "sk": "křeslo",
-      "th": "ที่นั่งชม",
       "czph": "thý nang čom",
       "skph": "thý nang čom"
     },
     {
+      "id": "w_47_8",
+      "th": "นักแสดง",
       "cz": "herec",
       "sk": "herec",
-      "th": "นักแสดง",
       "czph": "nak sadéng",
       "skph": "nak sadéng"
     },
     {
+      "id": "w_47_9",
+      "th": "ดารา",
       "cz": "herečka (hvězda)",
       "sk": "herečka (hviezda)",
-      "th": "ดารา",
       "czph": "dárá",
       "skph": "dárá"
     },
     {
+      "id": "w_47_10",
+      "th": "โรงหนัง",
       "cz": "kino",
       "sk": "kino",
-      "th": "โรงหนัง",
       "czph": "róng nang",
       "skph": "róng nang"
     },
     {
+      "id": "w_47_11",
+      "th": "โรงภาพยนตร ์",
       "cz": "kino",
       "sk": "kino",
-      "th": "โรงภาพยนตร ์",
       "czph": "róng pháp phajon",
       "skph": "róng pháp phajon"
     },
     {
+      "id": "w_47_12",
+      "th": "ที่ขายตั๋ว",
       "cz": "pokladna",
       "sk": "pokladna",
-      "th": "ที่ขายตั๋ว",
       "czph": "thý kháj tua",
       "skph": "thý kháj tua"
     },
     {
+      "id": "w_47_13",
+      "th": "จอหนัง",
       "cz": "filmové plátno",
       "sk": "filmové plátno",
-      "th": "จอหนัง",
       "czph": "džó nang",
       "skph": "džó nang"
     },
     {
+      "id": "w_47_14",
+      "th": "ผู้กํากับ",
       "cz": "režisér",
       "sk": "režisér",
-      "th": "ผู้กํากับ",
       "czph": "phú kampak",
       "skph": "phú kampak"
     },
     {
+      "id": "w_47_15",
+      "th": "เครืองฉายหนัง",
       "cz": "filmový projektor",
       "sk": "filmový projektor",
-      "th": "เครืองฉายหนัง",
       "czph": "khrúang čáj nang",
       "skph": "khrúang čáj nang"
     },
     {
+      "id": "w_47_16",
+      "th": "ห้องฉายหนัง",
       "cz": "projekční místnost",
       "sk": "projekčná miestnosť",
-      "th": "ห้องฉายหนัง",
       "czph": "hóng čáj nang",
       "skph": "hóng čáj nang"
     },
     {
+      "id": "w_47_17",
+      "th": "หนัง",
       "cz": "film (představení)",
       "sk": "film (predstavenie)",
-      "th": "หนัง",
       "czph": "nang",
       "skph": "nang"
     },
     {
+      "id": "w_47_18",
+      "th": "ภาพยนตร์",
       "cz": "film (představení)",
       "sk": "film (predstavenie)",
-      "th": "ภาพยนตร์",
       "czph": "pháp phajon",
       "skph": "pháp phajon"
     },
     {
+      "id": "w_47_19",
+      "th": "พนักงานเดินตั๋ว",
       "cz": "uvaděč",
       "sk": "uvádzač",
-      "th": "พนักงานเดินตั๋ว",
       "czph": "phanak ngán dén tua",
       "skph": "phanak ngán dén tua"
     }
   ],
   "sentences": [
     {
+      "id": "s_47_0",
       "th": "เราจะไปดูหนังเรื่องอะไรดีครับ",
       "cz": "Na jaký film se půjdeme podívat?",
       "sk": "Na aký film sa pôjdeme pozrieť?",
-      "czph": "rao dža paj dú nang rúang a raj dý khrap"
+      "czph": "rao dža paj dú nang rúang a raj dý khrap",
+      "skph": "rao dža paj dú nang rúang a raj dý khrap"
     },
     {
+      "id": "s_47_1",
       "th": "ตั๋วหนังราคาเท่าไหร่คะ",
       "cz": "Kolik stojí lístek do kina?",
       "sk": "Koľko stojí lístok do kina?",
-      "czph": "tua nang rá khá thao raj kha"
+      "czph": "tua nang rá khá thao raj kha",
+      "skph": "tua nang rá khá thao raj kha"
     },
     {
+      "id": "s_47_2",
       "th": "โรงละครอยู่ที่ไหนครับ",
       "cz": "Kde se nachází divadlo?",
       "sk": "Kde sa nachádza divadlo?",
-      "czph": "róng lakhón jú thí naj khrap"
+      "czph": "róng lakhón jú thí naj khrap",
+      "skph": "róng lakhón jú thí naj khrap"
     },
     {
+      "id": "s_47_3",
       "th": "การแสดงสนุกมากเลยค่ะ",
       "cz": "Představení bylo velmi zábavné.",
       "sk": "Predstavenie bolo veľmi zábavné.",
-      "czph": "kán sédng sanuk mák loéj kha"
+      "czph": "kán sédng sanuk mák loéj kha",
+      "skph": "kán sédng sanuk mák loéj kha"
     },
     {
+      "id": "s_47_4",
       "th": "ฉันชอบกินป๊อปคอร์นเวลาดูหนัง",
       "cz": "Ráda jím popcorn při sledování filmu.",
       "sk": "Rada jem pukance pri sledovaní filmu.",
-      "czph": "čan čóp kin póp khóna velá dú nang"
+      "czph": "čan čóp kin póp khóna velá dú nang",
+      "skph": "čan čóp kin póp khóna velá dú nang"
     }
   ]
 }

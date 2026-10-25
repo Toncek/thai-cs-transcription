@@ -1,146 +1,170 @@
 {
-  "chapter_id": 79,
-  "title_cz": "Thajské národní svátky",
-  "title_sk": "Thajské národní svátky",
-  "title_th": "Thajské národní svátky",
-  "level": "pokročilý",
+  "id": 79,
+  "blockId": 8,
+  "name": "Thajské národní svátky",
+  "orderIndex": 78,
   "words": [
     {
+      "id": "w_79_0",
+      "th": "วันหยุด",
       "cz": "svátek, pracovní volno",
       "sk": "sviatok, voľno",
-      "th": "วันหยุด",
       "czph": "van jut",
       "skph": "van jut"
     },
     {
+      "id": "w_79_1",
+      "th": "วันขึ้นปฺใหม่",
       "cz": "Nový rok",
       "sk": "Nový rok",
-      "th": "วันขึ้นปฺใหม่",
       "czph": "van khun pí máj",
       "skph": "van khun pí máj"
     },
     {
+      "id": "w_79_2",
+      "th": "วันมาฆบูชา",
       "cz": "všichni svatí",
       "sk": "všichni svatí",
-      "th": "วันมาฆบูชา",
       "czph": "van má khabúčá",
       "skph": "van má khabúčá"
     },
     {
+      "id": "w_79_3",
+      "th": "วันจักรี",
       "cz": "den dynastie Džakrý",
       "sk": "deň dynastie Džakrý",
-      "th": "วันจักรี",
       "czph": "van džakrí",
       "skph": "van džakrí"
     },
     {
+      "id": "w_79_4",
+      "th": "วันครอบครัว",
       "cz": "den rodiny",
       "sk": "deň rodiny",
-      "th": "วันครอบครัว",
       "czph": "van khróp khrúa",
       "skph": "van khróp khrúa"
     },
     {
+      "id": "w_79_5",
+      "th": "วันแรงงาน",
       "cz": "svátek práce",
       "sk": "sviatok práce",
-      "th": "วันแรงงาน",
       "czph": "van réng ngán",
       "skph": "van réng ngán"
     },
     {
+      "id": "w_79_6",
+      "th": "วันฉัตรมงคล",
       "cz": "den korunovace",
       "sk": "deň korunovácie",
-      "th": "วันฉัตรมงคล",
       "czph": "van čat mong khon",
       "skph": "van čat mong khon"
     },
     {
+      "id": "w_79_7",
+      "th": "วันวิสาขบูชา",
       "cz": "narození, osvícení a",
       "sk": "narození, osvícení a",
-      "th": "วันวิสาขบูชา",
       "czph": "van visák kha búčá",
       "skph": "van visák kha búčá"
     },
     {
+      "id": "w_79_8",
+      "th": "วนั เฉลิมพระราชินิ",
       "cz": "narozeniny královny",
       "sk": "narozeniny královny",
-      "th": "วนั เฉลิมพระราชินิ",
       "czph": "van čaloém phra rá činý",
       "skph": "van čaloém phra rá činý"
     },
     {
+      "id": "w_79_9",
+      "th": "วันแม่",
       "cz": "den matky (královna)",
       "sk": "deň matky (kráľovná)",
-      "th": "วันแม่",
       "czph": "van maé",
       "skph": "van maé"
     },
     {
+      "id": "w_79_10",
+      "th": "วันปูยะมหาราช",
       "cz": "(výročí úmrtí krále",
       "sk": "(výročí úmrtí krále",
-      "th": "วันปูยะมหาราช",
       "czph": "van pijamahárát",
       "skph": "van pijamahárát"
     },
     {
+      "id": "w_79_11",
+      "th": "วันเฉลิมพระเจ้าอยู่ทัว",
       "cz": "narozeniny krále",
       "sk": "narodeniny kráľa",
-      "th": "วันเฉลิมพระเจ้าอยู่ทัว",
       "czph": "van čaloém phradžau jú húa",
       "skph": "van čaloém phradžau jú húa"
     },
     {
+      "id": "w_79_12",
+      "th": "วันพ่อ",
       "cz": "den otce (krále)",
       "sk": "deň otca (kráľa)",
-      "th": "วันพ่อ",
       "czph": "van phó",
       "skph": "van phó"
     },
     {
+      "id": "w_79_13",
+      "th": "วันรัฐธรรมนูญ",
       "cz": "den ústavy",
       "sk": "deň ústavy",
-      "th": "วันรัฐธรรมนูญ",
       "czph": "van rat thatham manún",
       "skph": "van rat thatham manún"
     },
     {
+      "id": "w_79_14",
+      "th": "วันสิ้นปฺ",
       "cz": "konec roku (silvestr)",
       "sk": "konec roku (silvestr)",
-      "th": "วันสิ้นปฺ",
       "czph": "van sin pí",
       "skph": "van sin pí"
     }
   ],
   "sentences": [
     {
+      "id": "s_79_0",
       "th": "วันสงกรานต์เป็นวันปีใหม่ไทยครับ",
       "cz": "Songkran je thajský Nový rok.",
       "sk": "Songkran je thajský Nový rok.",
-      "czph": "van song krán pen van pí maj thaj khrap"
+      "czph": "van song krán pen van pí maj thaj khrap",
+      "skph": "van song krán pen van pí maj thaj khrap"
     },
     {
+      "id": "s_79_1",
       "th": "วันลอยกระทงสนุกมากค่ะ",
       "cz": "Svátky Loy Krathong jsou velmi zábavné.",
       "sk": "Sviatok Loy Krathong je veľmi zábavný.",
-      "czph": "van lój kona thong sanuk mák kha"
+      "czph": "van lój kona thong sanuk mák kha",
+      "skph": "van lój kona thong sanuk mák kha"
     },
     {
+      "id": "s_79_2",
       "th": "วันพ่อแห่งชาติคือวันที่ห้าธันวาคม",
       "cz": "Národní den otců je 5. prosince.",
       "sk": "Národný deň otcov je 5. decembra.",
-      "czph": "van phó héng čáty khü van thí há than vá khom"
+      "czph": "van phó héng čáty khü van thí há than vá khom",
+      "skph": "van phó héng čáty khü van thí há than vá khom"
     },
     {
+      "id": "s_79_3",
       "th": "วันหยุดนี้คุณจะไปไหนครับ",
       "cz": "Kam pojedete během tohoto svátku?",
       "sk": "Kam pôjdete počas tohto sviatku?",
-      "czph": "van jut ný khun dža paj naj khrap"
+      "czph": "van jut ný khun dža paj naj khrap",
+      "skph": "van jut ný khun dža paj naj khrap"
     },
     {
+      "id": "s_79_4",
       "th": "เราไปทำบุญที่วัดวันวิสาขบูชาค่ะ",
       "cz": "Na svátek Visakha Bucha jdeme dělat zásluhy do chrámu.",
       "sk": "Na sviatok Visakha Bucha ideme robiť zásluhy do chrámu.",
-      "czph": "rao paj tham bun thí vat van visák kha búčá kha"
+      "czph": "rao paj tham bun thí vat van visák kha búčá kha",
+      "skph": "rao paj tham bun thí vat van visák kha búčá kha"
     }
   ]
 }

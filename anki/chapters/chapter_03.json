@@ -10,7 +10,17 @@
       "cz": "barva",
       "sk": "farba",
       "czph": "sí",
-      "skph": "sí"
+      "skph": "sí",
+      "syllables": [
+        {
+          "raw_syllable": "สี",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sí"
+        }
+      ]
     },
     {
       "id": "w_3_1",
@@ -18,7 +28,25 @@
       "cz": "červená",
       "sk": "červená",
       "czph": "sí déng",
-      "skph": "sí déng"
+      "skph": "sí déng",
+      "syllables": [
+        {
+          "raw_syllable": "สี",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sí"
+        },
+        {
+          "raw_syllable": "แดง",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "déng"
+        }
+      ]
     },
     {
       "id": "w_3_2",
@@ -26,7 +54,33 @@
       "cz": "modrá",
       "sk": "modrá",
       "czph": "sí nam gön",
-      "skph": "sí nam gön"
+      "skph": "sí nam gön",
+      "syllables": [
+        {
+          "raw_syllable": "สี",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sí"
+        },
+        {
+          "raw_syllable": "น้ำ",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ำ (am)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "nam"
+        },
+        {
+          "raw_syllable": "เงิน",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "เิ (ö)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "gön"
+        }
+      ]
     },
     {
       "id": "w_3_3",
@@ -34,7 +88,25 @@
       "cz": "zelená",
       "sk": "zelená",
       "czph": "sí khýjau",
-      "skph": "sí khýjau"
+      "skph": "sí khýjau",
+      "syllables": [
+        {
+          "raw_syllable": "สี",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sí"
+        },
+        {
+          "raw_syllable": "เขียว",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "เีย (ia)",
+          "final_consonant": "ว (u)",
+          "tone_mark": "",
+          "transcribed_syllable": "khiau"
+        }
+      ]
     },
     {
       "id": "w_3_4",
@@ -42,7 +114,25 @@
       "cz": "žlutá",
       "sk": "žltá",
       "czph": "sí lúang",
-      "skph": "sí lúang"
+      "skph": "sí lúang",
+      "syllables": [
+        {
+          "raw_syllable": "สี",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sí"
+        },
+        {
+          "raw_syllable": "เหลือง",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "lúang"
+        }
+      ]
     },
     {
       "id": "w_3_5",
@@ -50,7 +140,25 @@
       "cz": "černá",
       "sk": "čierna",
       "czph": "sí dam",
-      "skph": "sí dam"
+      "skph": "sí dam",
+      "syllables": [
+        {
+          "raw_syllable": "สี",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sí"
+        },
+        {
+          "raw_syllable": "ดำ",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "ำ (am)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dam"
+        }
+      ]
     },
     {
       "id": "w_3_6",
@@ -58,7 +166,25 @@
       "cz": "bílá",
       "sk": "biela",
       "czph": "sí kháu",
-      "skph": "sí kháu"
+      "skph": "sí kháu",
+      "syllables": [
+        {
+          "raw_syllable": "สี",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sí"
+        },
+        {
+          "raw_syllable": "ขาว",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ว (u)",
+          "tone_mark": "",
+          "transcribed_syllable": "kháu"
+        }
+      ]
     },
     {
       "id": "w_3_7",
@@ -66,7 +192,25 @@
       "cz": "oranžová",
       "sk": "oranžová",
       "czph": "sí som",
-      "skph": "sí som"
+      "skph": "sí som",
+      "syllables": [
+        {
+          "raw_syllable": "สี",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sí"
+        },
+        {
+          "raw_syllable": "ส้ม",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "้",
+          "transcribed_syllable": "som"
+        }
+      ]
     },
     {
       "id": "w_3_8",
@@ -74,7 +218,33 @@
       "cz": "růžová",
       "sk": "ružová",
       "czph": "sí čom phú",
-      "skph": "sí čom phú"
+      "skph": "sí čom phú",
+      "syllables": [
+        {
+          "raw_syllable": "สี",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sí"
+        },
+        {
+          "raw_syllable": "ชม",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "čom"
+        },
+        {
+          "raw_syllable": "พู",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "phú"
+        }
+      ]
     },
     {
       "id": "w_3_9",
@@ -82,7 +252,25 @@
       "cz": "fialová",
       "sk": "fialová",
       "czph": "sí muang",
-      "skph": "sí muang"
+      "skph": "sí muang",
+      "syllables": [
+        {
+          "raw_syllable": "สี",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sí"
+        },
+        {
+          "raw_syllable": "ม่วง",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ว (ua)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "muang"
+        }
+      ]
     },
     {
       "id": "w_3_10",
@@ -90,7 +278,33 @@
       "cz": "hnědá",
       "sk": "hnedá",
       "czph": "sí nam tán",
-      "skph": "sí nam tán"
+      "skph": "sí nam tán",
+      "syllables": [
+        {
+          "raw_syllable": "สี",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sí"
+        },
+        {
+          "raw_syllable": "น้ำ",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ำ (am)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "nam"
+        },
+        {
+          "raw_syllable": "ตาล",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "tán"
+        }
+      ]
     },
     {
       "id": "w_3_11",
@@ -98,7 +312,25 @@
       "cz": "šedá",
       "sk": "sivá",
       "czph": "sí thau",
-      "skph": "sí thau"
+      "skph": "sí thau",
+      "syllables": [
+        {
+          "raw_syllable": "สี",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sí"
+        },
+        {
+          "raw_syllable": "เทา",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "thao"
+        }
+      ]
     },
     {
       "id": "w_3_12",
@@ -106,7 +338,25 @@
       "cz": "světle modrá",
       "sk": "svetlomodrá",
       "czph": "sí fá",
-      "skph": "sí fá"
+      "skph": "sí fá",
+      "syllables": [
+        {
+          "raw_syllable": "สี",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sí"
+        },
+        {
+          "raw_syllable": "ฟ้า",
+          "initial_consonant": "ฟ (f)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "fá"
+        }
+      ]
     },
     {
       "id": "w_3_13",
@@ -114,7 +364,17 @@
       "cz": "líbit se",
       "sk": "páčiť sa",
       "czph": "čóp",
-      "skph": "čóp"
+      "skph": "čóp",
+      "syllables": [
+        {
+          "raw_syllable": "ชอบ",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "čóp"
+        }
+      ]
     },
     {
       "id": "w_3_14",
@@ -122,7 +382,33 @@
       "cz": "co / jaký",
       "sk": "čo / aký",
       "czph": "a raj",
-      "skph": "a raj"
+      "skph": "a raj",
+      "syllables": [
+        {
+          "raw_syllable": "อ",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "ไร",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "raj"
+        }
+      ]
     },
     {
       "id": "w_3_15",
@@ -130,7 +416,17 @@
       "cz": "světlý",
       "sk": "svetlý",
       "czph": "aon",
-      "skph": "aon"
+      "skph": "aon",
+      "syllables": [
+        {
+          "raw_syllable": "อ่อน",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "น (n)",
+          "tone_mark": "่",
+          "transcribed_syllable": "aon"
+        }
+      ]
     },
     {
       "id": "w_3_16",
@@ -138,7 +434,17 @@
       "cz": "tmavý",
       "sk": "tmavý",
       "czph": "khém",
-      "skph": "khém"
+      "skph": "khém",
+      "syllables": [
+        {
+          "raw_syllable": "เข้ม",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "้",
+          "transcribed_syllable": "khém"
+        }
+      ]
     },
     {
       "id": "w_3_17",
@@ -146,7 +452,17 @@
       "cz": "krásný",
       "sk": "krásny",
       "czph": "suaj",
-      "skph": "suaj"
+      "skph": "suaj",
+      "syllables": [
+        {
+          "raw_syllable": "สวย",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ว (ua)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "suaj"
+        }
+      ]
     },
     {
       "id": "w_3_18",
@@ -154,7 +470,17 @@
       "cz": "velmi",
       "sk": "veľmi",
       "czph": "mák",
-      "skph": "mák"
+      "skph": "mák",
+      "syllables": [
+        {
+          "raw_syllable": "มาก",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "mák"
+        }
+      ]
     },
     {
       "id": "w_3_19",
@@ -162,7 +488,17 @@
       "cz": "košile / tričko",
       "sk": "košeľa / tričko",
       "czph": "súa",
-      "skph": "súa"
+      "skph": "súa",
+      "syllables": [
+        {
+          "raw_syllable": "เสื้อ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "súa"
+        }
+      ]
     }
   ],
   "sentences": [

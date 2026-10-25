@@ -10,7 +10,17 @@
       "cz": "auto",
       "sk": "auto",
       "czph": "rot",
-      "skph": "rot"
+      "skph": "rot",
+      "syllables": [
+        {
+          "raw_syllable": "รถ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ถ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "rot"
+        }
+      ]
     },
     {
       "id": "w_7_1",
@@ -18,7 +28,25 @@
       "cz": "autobus",
       "sk": "autobus",
       "czph": "rot mé",
-      "skph": "rot mé"
+      "skph": "rot mé",
+      "syllables": [
+        {
+          "raw_syllable": "รถ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ถ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "rot"
+        },
+        {
+          "raw_syllable": "เมล์",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "์",
+          "transcribed_syllable": "mén"
+        }
+      ]
     },
     {
       "id": "w_7_2",
@@ -26,7 +54,25 @@
       "cz": "vlak",
       "sk": "vlak",
       "czph": "rot faj",
-      "skph": "rot faj"
+      "skph": "rot faj",
+      "syllables": [
+        {
+          "raw_syllable": "รถ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ถ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "rot"
+        },
+        {
+          "raw_syllable": "ไฟ",
+          "initial_consonant": "ฟ (f)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "faj"
+        }
+      ]
     },
     {
       "id": "w_7_3",
@@ -34,7 +80,25 @@
       "cz": "taxi",
       "sk": "taxi",
       "czph": "thek sí",
-      "skph": "thek sí"
+      "skph": "thek sí",
+      "syllables": [
+        {
+          "raw_syllable": "แท็ก",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "แ็ (e)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "thek"
+        },
+        {
+          "raw_syllable": "ซี่",
+          "initial_consonant": "ซ (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "sí"
+        }
+      ]
     },
     {
       "id": "w_7_4",
@@ -42,7 +106,25 @@
       "cz": "letadlo",
       "sk": "lietadlo",
       "czph": "khrúang bin",
-      "skph": "khrúang bin"
+      "skph": "khrúang bin",
+      "syllables": [
+        {
+          "raw_syllable": "เครื่อง",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "เรือ (érü)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "khérüng"
+        },
+        {
+          "raw_syllable": "บิน",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bin"
+        }
+      ]
     },
     {
       "id": "w_7_5",
@@ -50,7 +132,17 @@
       "cz": "jít / jet",
       "sk": "ísť",
       "czph": "paj",
-      "skph": "paj"
+      "skph": "paj",
+      "syllables": [
+        {
+          "raw_syllable": "ไป",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "paj"
+        }
+      ]
     },
     {
       "id": "w_7_6",
@@ -58,7 +150,17 @@
       "cz": "přijít",
       "sk": "prísť",
       "czph": "má",
-      "skph": "má"
+      "skph": "má",
+      "syllables": [
+        {
+          "raw_syllable": "มา",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "má"
+        }
+      ]
     },
     {
       "id": "w_7_7",
@@ -66,7 +168,17 @@
       "cz": "vlevo",
       "sk": "vľavo",
       "czph": "sáj",
-      "skph": "sáj"
+      "skph": "sáj",
+      "syllables": [
+        {
+          "raw_syllable": "ซ้าย",
+          "initial_consonant": "ซ (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "้",
+          "transcribed_syllable": "sáj"
+        }
+      ]
     },
     {
       "id": "w_7_8",
@@ -74,7 +186,17 @@
       "cz": "vpravo",
       "sk": "vpravo",
       "czph": "kháu",
-      "skph": "kháu"
+      "skph": "kháu",
+      "syllables": [
+        {
+          "raw_syllable": "ขวา",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ว (u)",
+          "tone_mark": "",
+          "transcribed_syllable": "kháu"
+        }
+      ]
     },
     {
       "id": "w_7_9",
@@ -82,7 +204,25 @@
       "cz": "rovně",
       "sk": "rovno",
       "czph": "trong paj",
-      "skph": "trong paj"
+      "skph": "trong paj",
+      "syllables": [
+        {
+          "raw_syllable": "ตรง",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ร (r)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "trng"
+        },
+        {
+          "raw_syllable": "ไป",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "paj"
+        }
+      ]
     },
     {
       "id": "w_7_10",
@@ -90,7 +230,17 @@
       "cz": "blízko",
       "sk": "blízko",
       "czph": "klaj (vyslov klesající tón)",
-      "skph": "klaj (vyslov klesající tón)"
+      "skph": "klaj (vyslov klesající tón)",
+      "syllables": [
+        {
+          "raw_syllable": "ใกล้",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ใ (aj)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "้",
+          "transcribed_syllable": "kajn"
+        }
+      ]
     },
     {
       "id": "w_7_11",
@@ -98,7 +248,17 @@
       "cz": "daleko",
       "sk": "ďaleko",
       "czph": "klaj",
-      "skph": "klaj"
+      "skph": "klaj",
+      "syllables": [
+        {
+          "raw_syllable": "ไกล",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "kajn"
+        }
+      ]
     },
     {
       "id": "w_7_12",
@@ -106,7 +266,25 @@
       "cz": "kde",
       "sk": "kde",
       "czph": "thí naj",
-      "skph": "thí naj"
+      "skph": "thí naj",
+      "syllables": [
+        {
+          "raw_syllable": "ที่",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "thí"
+        },
+        {
+          "raw_syllable": "ไหน",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "naj"
+        }
+      ]
     },
     {
       "id": "w_7_13",
@@ -114,7 +292,17 @@
       "cz": "ulice",
       "sk": "ulica",
       "czph": "thanon",
-      "skph": "thanon"
+      "skph": "thanon",
+      "syllables": [
+        {
+          "raw_syllable": "ถนน",
+          "initial_consonant": "ถ (th)",
+          "vowel_pattern": "น (n)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "thnn"
+        }
+      ]
     },
     {
       "id": "w_7_14",
@@ -122,7 +310,33 @@
       "cz": "stanice",
       "sk": "stanica",
       "czph": "sathá ný",
-      "skph": "sathá ný"
+      "skph": "sathá ný",
+      "syllables": [
+        {
+          "raw_syllable": "ส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "ถา",
+          "initial_consonant": "ถ (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "thá"
+        },
+        {
+          "raw_syllable": "นี",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ี (ý)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ný"
+        }
+      ]
     },
     {
       "id": "w_7_15",
@@ -130,7 +344,33 @@
       "cz": "letiště",
       "sk": "letisko",
       "czph": "sanám bin",
-      "skph": "sanám bin"
+      "skph": "sanám bin",
+      "syllables": [
+        {
+          "raw_syllable": "ส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "นาม",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "nám"
+        },
+        {
+          "raw_syllable": "บิน",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bin"
+        }
+      ]
     },
     {
       "id": "w_7_16",
@@ -138,7 +378,25 @@
       "cz": "řídit",
       "sk": "šoférovať",
       "czph": "khap rot",
-      "skph": "khap rot"
+      "skph": "khap rot",
+      "syllables": [
+        {
+          "raw_syllable": "ขับ",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "khap"
+        },
+        {
+          "raw_syllable": "รถ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ถ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "rot"
+        }
+      ]
     },
     {
       "id": "w_7_17",
@@ -146,7 +404,17 @@
       "cz": "chodit pěšky",
       "sk": "kráčať",
       "czph": "dön",
-      "skph": "dön"
+      "skph": "dön",
+      "syllables": [
+        {
+          "raw_syllable": "เดิน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "เิ (ö)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dön"
+        }
+      ]
     },
     {
       "id": "w_7_18",
@@ -154,7 +422,17 @@
       "cz": "zastavit",
       "sk": "zastaviť",
       "czph": "džót",
-      "skph": "džót"
+      "skph": "džót",
+      "syllables": [
+        {
+          "raw_syllable": "จอด",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "džót"
+        }
+      ]
     },
     {
       "id": "w_7_19",
@@ -162,7 +440,17 @@
       "cz": "cesta",
       "sk": "cesta",
       "czph": "tháng",
-      "skph": "tháng"
+      "skph": "tháng",
+      "syllables": [
+        {
+          "raw_syllable": "ทาง",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "tháng"
+        }
+      ]
     }
   ],
   "sentences": [

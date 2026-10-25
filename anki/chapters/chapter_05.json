@@ -10,7 +10,25 @@
       "cz": "jídlo",
       "sk": "jedlo",
       "czph": "á hán",
-      "skph": "á hán"
+      "skph": "á hán",
+      "syllables": [
+        {
+          "raw_syllable": "อา",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "á"
+        },
+        {
+          "raw_syllable": "หาร",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "hán"
+        }
+      ]
     },
     {
       "id": "w_5_1",
@@ -18,7 +36,17 @@
       "cz": "voda",
       "sk": "voda",
       "czph": "nam",
-      "skph": "nam"
+      "skph": "nam",
+      "syllables": [
+        {
+          "raw_syllable": "น้ำ",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ำ (am)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "nam"
+        }
+      ]
     },
     {
       "id": "w_5_2",
@@ -26,7 +54,17 @@
       "cz": "rýže",
       "sk": "ryža",
       "czph": "kháu",
-      "skph": "kháu"
+      "skph": "kháu",
+      "syllables": [
+        {
+          "raw_syllable": "ข้าว",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ว (u)",
+          "tone_mark": "้",
+          "transcribed_syllable": "kháu"
+        }
+      ]
     },
     {
       "id": "w_5_3",
@@ -34,7 +72,17 @@
       "cz": "jíst",
       "sk": "jesť",
       "czph": "kin",
-      "skph": "kin"
+      "skph": "kin",
+      "syllables": [
+        {
+          "raw_syllable": "กิน",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "kin"
+        }
+      ]
     },
     {
       "id": "w_5_4",
@@ -42,7 +90,17 @@
       "cz": "pít",
       "sk": "piť",
       "czph": "dúm",
-      "skph": "dúm"
+      "skph": "dúm",
+      "syllables": [
+        {
+          "raw_syllable": "ดื่ม",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "ื (ú)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "่",
+          "transcribed_syllable": "dúm"
+        }
+      ]
     },
     {
       "id": "w_5_5",
@@ -50,7 +108,25 @@
       "cz": "chutný",
       "sk": "chutný",
       "czph": "arój",
-      "skph": "arój"
+      "skph": "arój",
+      "syllables": [
+        {
+          "raw_syllable": "อ",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "ร่อย",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "่",
+          "transcribed_syllable": "rój"
+        }
+      ]
     },
     {
       "id": "w_5_6",
@@ -58,7 +134,17 @@
       "cz": "pálivý",
       "sk": "pikantný",
       "czph": "phet",
-      "skph": "phet"
+      "skph": "phet",
+      "syllables": [
+        {
+          "raw_syllable": "เผ็ด",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "phet"
+        }
+      ]
     },
     {
       "id": "w_5_7",
@@ -66,7 +152,17 @@
       "cz": "sladký",
       "sk": "sladký",
       "czph": "ván",
-      "skph": "ván"
+      "skph": "ván",
+      "syllables": [
+        {
+          "raw_syllable": "หวาน",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "ván"
+        }
+      ]
     },
     {
       "id": "w_5_8",
@@ -74,7 +170,17 @@
       "cz": "slaný",
       "sk": "slaný",
       "czph": "khem",
-      "skph": "khem"
+      "skph": "khem",
+      "syllables": [
+        {
+          "raw_syllable": "เค็ม",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khem"
+        }
+      ]
     },
     {
       "id": "w_5_9",
@@ -82,7 +188,17 @@
       "cz": "kyselý",
       "sk": "kyslý",
       "czph": "pryjao",
-      "skph": "pryjao"
+      "skph": "pryjao",
+      "syllables": [
+        {
+          "raw_syllable": "เปรี้ยว",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "เรีย (éríj)",
+          "final_consonant": "ว (u)",
+          "tone_mark": "้",
+          "transcribed_syllable": "péríju"
+        }
+      ]
     },
     {
       "id": "w_5_10",
@@ -90,7 +206,17 @@
       "cz": "vepřové",
       "sk": "bravčové",
       "czph": "mú",
-      "skph": "mú"
+      "skph": "mú",
+      "syllables": [
+        {
+          "raw_syllable": "หมู",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "mú"
+        }
+      ]
     },
     {
       "id": "w_5_11",
@@ -98,7 +224,17 @@
       "cz": "kuřecí",
       "sk": "kuracie",
       "czph": "kaj",
-      "skph": "kaj"
+      "skph": "kaj",
+      "syllables": [
+        {
+          "raw_syllable": "ไก่",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "kaj"
+        }
+      ]
     },
     {
       "id": "w_5_12",
@@ -106,7 +242,17 @@
       "cz": "ryba",
       "sk": "ryba",
       "czph": "plá",
-      "skph": "plá"
+      "skph": "plá",
+      "syllables": [
+        {
+          "raw_syllable": "ปลา",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "pán"
+        }
+      ]
     },
     {
       "id": "w_5_13",
@@ -114,7 +260,17 @@
       "cz": "zelenina",
       "sk": "zelenina",
       "czph": "phak",
-      "skph": "phak"
+      "skph": "phak",
+      "syllables": [
+        {
+          "raw_syllable": "ผัก",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "phak"
+        }
+      ]
     },
     {
       "id": "w_5_14",
@@ -122,7 +278,25 @@
       "cz": "ovoce",
       "sk": "ovocie",
       "czph": "phonlamáj",
-      "skph": "phonlamáj"
+      "skph": "phonlamáj",
+      "syllables": [
+        {
+          "raw_syllable": "ผล",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "phon"
+        },
+        {
+          "raw_syllable": "ไม้",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "maj"
+        }
+      ]
     },
     {
       "id": "w_5_15",
@@ -130,7 +304,25 @@
       "cz": "káva",
       "sk": "káva",
       "czph": "ká fé",
-      "skph": "ká fé"
+      "skph": "ká fé",
+      "syllables": [
+        {
+          "raw_syllable": "กา",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ká"
+        },
+        {
+          "raw_syllable": "แฟ",
+          "initial_consonant": "ฟ (f)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "fé"
+        }
+      ]
     },
     {
       "id": "w_5_16",
@@ -138,7 +330,17 @@
       "cz": "čaj",
       "sk": "čaj",
       "czph": "čá",
-      "skph": "čá"
+      "skph": "čá",
+      "syllables": [
+        {
+          "raw_syllable": "ชา",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "čá"
+        }
+      ]
     },
     {
       "id": "w_5_17",
@@ -146,7 +348,17 @@
       "cz": "mít hlad",
       "sk": "byť hladný",
       "czph": "hiu",
-      "skph": "hiu"
+      "skph": "hiu",
+      "syllables": [
+        {
+          "raw_syllable": "หิว",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ว (u)",
+          "tone_mark": "",
+          "transcribed_syllable": "hiu"
+        }
+      ]
     },
     {
       "id": "w_5_18",
@@ -154,7 +366,17 @@
       "cz": "být sytý",
       "sk": "byť sýty",
       "czph": "im",
-      "skph": "im"
+      "skph": "im",
+      "syllables": [
+        {
+          "raw_syllable": "อิ่ม",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "่",
+          "transcribed_syllable": "im"
+        }
+      ]
     },
     {
       "id": "w_5_19",
@@ -162,7 +384,33 @@
       "cz": "restaurace",
       "sk": "reštaurácia",
       "czph": "rán á hán",
-      "skph": "rán á hán"
+      "skph": "rán á hán",
+      "syllables": [
+        {
+          "raw_syllable": "ร้าน",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "้",
+          "transcribed_syllable": "rán"
+        },
+        {
+          "raw_syllable": "อา",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "á"
+        },
+        {
+          "raw_syllable": "หาร",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "hán"
+        }
+      ]
     }
   ],
   "sentences": [

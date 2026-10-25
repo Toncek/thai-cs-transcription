@@ -10,7 +10,17 @@
       "cz": "město",
       "sk": "mesto",
       "czph": "múang",
-      "skph": "múang"
+      "skph": "múang",
+      "syllables": [
+        {
+          "raw_syllable": "เมือง",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "múang"
+        }
+      ]
     },
     {
       "id": "w_48_1",
@@ -18,7 +28,25 @@
       "cz": "křižovatka (4 cest)",
       "sk": "krížovatka (4 cesty)",
       "czph": "sí jék",
-      "skph": "sí jék"
+      "skph": "sí jék",
+      "syllables": [
+        {
+          "raw_syllable": "สี่",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "sí"
+        },
+        {
+          "raw_syllable": "แยก",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "jék"
+        }
+      ]
     },
     {
       "id": "w_48_2",
@@ -26,7 +54,25 @@
       "cz": "křižovatka (obecně)",
       "sk": "křižovatka (obecně)",
       "czph": "tháng jék",
-      "skph": "tháng jék"
+      "skph": "tháng jék",
+      "syllables": [
+        {
+          "raw_syllable": "ทาง",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "tháng"
+        },
+        {
+          "raw_syllable": "แยก",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "jék"
+        }
+      ]
     },
     {
       "id": "w_48_3",
@@ -34,7 +80,57 @@
       "cz": "semafor",
       "sk": "semafor",
       "czph": "sanján faj džarádžon",
-      "skph": "sanján faj džarádžon"
+      "skph": "sanján faj džarádžon",
+      "syllables": [
+        {
+          "raw_syllable": "สัญ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ญ (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "san"
+        },
+        {
+          "raw_syllable": "ญาณ",
+          "initial_consonant": "ญ (j)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ณ (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "ján"
+        },
+        {
+          "raw_syllable": "ไฟ",
+          "initial_consonant": "ฟ (f)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "faj"
+        },
+        {
+          "raw_syllable": "จ",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dža"
+        },
+        {
+          "raw_syllable": "รา",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rá"
+        },
+        {
+          "raw_syllable": "จร",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "džon"
+        }
+      ]
     },
     {
       "id": "w_48_4",
@@ -42,7 +138,17 @@
       "cz": "silnice, ulice",
       "sk": "cesta, ulica",
       "czph": "thanon",
-      "skph": "thanon"
+      "skph": "thanon",
+      "syllables": [
+        {
+          "raw_syllable": "ถนน",
+          "initial_consonant": "ถ (th)",
+          "vowel_pattern": "น (n)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "thnn"
+        }
+      ]
     },
     {
       "id": "w_48_5",
@@ -50,7 +156,33 @@
       "cz": "chodník",
       "sk": "chodník",
       "czph": "tháng dén tháu",
-      "skph": "tháng dén tháu"
+      "skph": "tháng dén tháu",
+      "syllables": [
+        {
+          "raw_syllable": "ทาง",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "tháng"
+        },
+        {
+          "raw_syllable": "เดิน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "เิ (ö)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dön"
+        },
+        {
+          "raw_syllable": "เท้า",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "thao"
+        }
+      ]
     },
     {
       "id": "w_48_6",
@@ -58,7 +190,25 @@
       "cz": "přechod (zebra)",
       "sk": "prechod (zebra)",
       "czph": "tháng khám",
-      "skph": "tháng khám"
+      "skph": "tháng khám",
+      "syllables": [
+        {
+          "raw_syllable": "ทาง",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "tháng"
+        },
+        {
+          "raw_syllable": "ข้าม",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "้",
+          "transcribed_syllable": "khám"
+        }
+      ]
     },
     {
       "id": "w_48_7",
@@ -66,7 +216,25 @@
       "cz": "světlo pouliční",
       "sk": "ulicové svetlo",
       "czph": "faj thanon",
-      "skph": "faj thanon"
+      "skph": "faj thanon",
+      "syllables": [
+        {
+          "raw_syllable": "ไฟ",
+          "initial_consonant": "ฟ (f)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "faj"
+        },
+        {
+          "raw_syllable": "ถนน",
+          "initial_consonant": "ถ (th)",
+          "vowel_pattern": "น (n)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "thnn"
+        }
+      ]
     },
     {
       "id": "w_48_8",
@@ -74,7 +242,33 @@
       "cz": "sloup elektrický",
       "sk": "sloup elektrický",
       "czph": "sau faj fá",
-      "skph": "sau faj fá"
+      "skph": "sau faj fá",
+      "syllables": [
+        {
+          "raw_syllable": "เสา",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sao"
+        },
+        {
+          "raw_syllable": "ไฟ",
+          "initial_consonant": "ฟ (f)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "faj"
+        },
+        {
+          "raw_syllable": "ฟ้า",
+          "initial_consonant": "ฟ (f)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "fá"
+        }
+      ]
     },
     {
       "id": "w_48_9",
@@ -82,7 +276,73 @@
       "cz": "telefonní budka",
       "sk": "telefonná búdka",
       "czph": "tú thórasap sáthárana",
-      "skph": "tú thórasap sáthárana"
+      "skph": "tú thórasap sáthárana",
+      "syllables": [
+        {
+          "raw_syllable": "ตู้",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "tú"
+        },
+        {
+          "raw_syllable": "โทร",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "thón"
+        },
+        {
+          "raw_syllable": "ศัพ",
+          "initial_consonant": "ศ (s)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "พ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "sap"
+        },
+        {
+          "raw_syllable": "ท์",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "์",
+          "transcribed_syllable": "tha"
+        },
+        {
+          "raw_syllable": "สา",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sá"
+        },
+        {
+          "raw_syllable": "ธาร",
+          "initial_consonant": "ธ (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "thán"
+        },
+        {
+          "raw_syllable": "ณ",
+          "initial_consonant": "ณ (n)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "na"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        }
+      ]
     },
     {
       "id": "w_48_10",
@@ -90,7 +350,73 @@
       "cz": "nadchod",
       "sk": "nadchod",
       "czph": "saphán lój (khon khám)",
-      "skph": "saphán lój (khon khám)"
+      "skph": "saphán lój (khon khám)",
+      "syllables": [
+        {
+          "raw_syllable": "ส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "พาน",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "phán"
+        },
+        {
+          "raw_syllable": "ลอย",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "lój"
+        },
+        {
+          "raw_syllable": "(",
+          "initial_consonant": "",
+          "vowel_pattern": "(",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "("
+        },
+        {
+          "raw_syllable": "คน",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "khon"
+        },
+        {
+          "raw_syllable": "ข้ม",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "้",
+          "transcribed_syllable": "khom"
+        },
+        {
+          "raw_syllable": ")",
+          "initial_consonant": "",
+          "vowel_pattern": ")",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": ")"
+        }
+      ]
     },
     {
       "id": "w_48_11",
@@ -98,7 +424,57 @@
       "cz": "pochod",
       "sk": "pochod",
       "czph": "saphán khám tháng jék",
-      "skph": "saphán khám tháng jék"
+      "skph": "saphán khám tháng jék",
+      "syllables": [
+        {
+          "raw_syllable": "ส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "พาน",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "phán"
+        },
+        {
+          "raw_syllable": "ข้าม",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "้",
+          "transcribed_syllable": "khám"
+        },
+        {
+          "raw_syllable": "ทาง",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "tháng"
+        },
+        {
+          "raw_syllable": "แยก",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "jék"
+        }
+      ]
     },
     {
       "id": "w_48_12",
@@ -106,7 +482,49 @@
       "cz": "obchodní dům",
       "sk": "obchodný dom",
       "czph": "hángsapphasin khá",
-      "skph": "hángsapphasin khá"
+      "skph": "hángsapphasin khá",
+      "syllables": [
+        {
+          "raw_syllable": "ห้าง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "háng"
+        },
+        {
+          "raw_syllable": "สรร",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ร (r)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "srn"
+        },
+        {
+          "raw_syllable": "พ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "pha"
+        },
+        {
+          "raw_syllable": "สิน",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "sin"
+        },
+        {
+          "raw_syllable": "ค้า",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "khá"
+        }
+      ]
     },
     {
       "id": "w_48_13",
@@ -114,7 +532,33 @@
       "cz": "obchod",
       "sk": "obchod",
       "czph": "rán kháj khóng",
-      "skph": "rán kháj khóng"
+      "skph": "rán kháj khóng",
+      "syllables": [
+        {
+          "raw_syllable": "ร้าน",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "้",
+          "transcribed_syllable": "rán"
+        },
+        {
+          "raw_syllable": "ขาย",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "kháj"
+        },
+        {
+          "raw_syllable": "ของ",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "khóng"
+        }
+      ]
     },
     {
       "id": "w_48_14",
@@ -122,7 +566,25 @@
       "cz": "výkladní skříň",
       "sk": "výkladní skříň",
       "czph": "tú čó",
-      "skph": "tú čó"
+      "skph": "tú čó",
+      "syllables": [
+        {
+          "raw_syllable": "ตู้",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "tú"
+        },
+        {
+          "raw_syllable": "โชว์",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ว (u)",
+          "tone_mark": "์",
+          "transcribed_syllable": "čóu"
+        }
+      ]
     },
     {
       "id": "w_48_15",
@@ -130,7 +592,25 @@
       "cz": "hotel",
       "sk": "hotel",
       "czph": "róng rém",
-      "skph": "róng rém"
+      "skph": "róng rém",
+      "syllables": [
+        {
+          "raw_syllable": "โรง",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "róng"
+        },
+        {
+          "raw_syllable": "แรม",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "rém"
+        }
+      ]
     },
     {
       "id": "w_48_16",
@@ -138,7 +618,41 @@
       "cz": "nemocnice",
       "sk": "nemocnica",
       "czph": "róng pha já bán",
-      "skph": "róng pha já bán"
+      "skph": "róng pha já bán",
+      "syllables": [
+        {
+          "raw_syllable": "โรง",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "róng"
+        },
+        {
+          "raw_syllable": "พ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "pha"
+        },
+        {
+          "raw_syllable": "ยา",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "já"
+        },
+        {
+          "raw_syllable": "บาล",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bán"
+        }
+      ]
     },
     {
       "id": "w_48_17",
@@ -146,7 +660,33 @@
       "cz": "poštovní schránka",
       "sk": "poštová schránka",
       "czph": "tú džotmáj",
-      "skph": "tú džotmáj"
+      "skph": "tú džotmáj",
+      "syllables": [
+        {
+          "raw_syllable": "ตู้",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "tú"
+        },
+        {
+          "raw_syllable": "จด",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "džot"
+        },
+        {
+          "raw_syllable": "หมาย",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "máj"
+        }
+      ]
     },
     {
       "id": "w_48_18",
@@ -154,7 +694,57 @@
       "cz": "úřad (budova)",
       "sk": "úrad (budova)",
       "czph": "ákhán samnak ngán",
-      "skph": "ákhán samnak ngán"
+      "skph": "ákhán samnak ngán",
+      "syllables": [
+        {
+          "raw_syllable": "อา",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "á"
+        },
+        {
+          "raw_syllable": "คา",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khá"
+        },
+        {
+          "raw_syllable": "รส",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ส (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "rot"
+        },
+        {
+          "raw_syllable": "ํา",
+          "initial_consonant": "",
+          "vowel_pattern": "ํา",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "amá"
+        },
+        {
+          "raw_syllable": "นัก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nak"
+        },
+        {
+          "raw_syllable": "งาน",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "gán"
+        }
+      ]
     },
     {
       "id": "w_48_19",
@@ -162,7 +752,33 @@
       "cz": "parkoviště",
       "sk": "parkovisko",
       "czph": "thý džót rot",
-      "skph": "thý džót rot"
+      "skph": "thý džót rot",
+      "syllables": [
+        {
+          "raw_syllable": "ที่",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "thí"
+        },
+        {
+          "raw_syllable": "จอด",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "džót"
+        },
+        {
+          "raw_syllable": "รถ",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ถ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "rot"
+        }
+      ]
     }
   ],
   "sentences": [

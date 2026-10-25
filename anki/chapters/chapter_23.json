@@ -10,7 +10,33 @@
       "cz": "abeceda",
       "sk": "abeceda",
       "czph": "ak kcha rá",
-      "skph": "ak kcha rá"
+      "skph": "ak kcha rá",
+      "syllables": [
+        {
+          "raw_syllable": "อัก",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "ak"
+        },
+        {
+          "raw_syllable": "ขร",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "khon"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        }
+      ]
     },
     {
       "id": "w_23_1",
@@ -18,7 +44,25 @@
       "cz": "samohlásky",
       "sk": "samohlásky",
       "czph": "sa ra",
-      "skph": "sa ra"
+      "skph": "sa ra",
+      "syllables": [
+        {
+          "raw_syllable": "สร",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "son"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        }
+      ]
     }
   ],
   "sentences": [

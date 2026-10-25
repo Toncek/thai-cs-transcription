@@ -10,7 +10,25 @@
       "cz": "míry, rozměry",
       "sk": "miery, rozměry",
       "czph": "súan sat",
-      "skph": "súan sat"
+      "skph": "súan sat",
+      "syllables": [
+        {
+          "raw_syllable": "ส่วน",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ว (ua)",
+          "final_consonant": "น (n)",
+          "tone_mark": "่",
+          "transcribed_syllable": "suan"
+        },
+        {
+          "raw_syllable": "สัด",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "sat"
+        }
+      ]
     },
     {
       "id": "w_70_1",
@@ -18,7 +36,17 @@
       "cz": "měřit",
       "sk": "merať",
       "czph": "vat",
-      "skph": "vat"
+      "skph": "vat",
+      "syllables": [
+        {
+          "raw_syllable": "วัด",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "vat"
+        }
+      ]
     },
     {
       "id": "w_70_2",
@@ -26,7 +54,25 @@
       "cz": "metr (měřidlo)",
       "sk": "metr (měřidlo)",
       "czph": "mát",
-      "skph": "mát"
+      "skph": "mát",
+      "syllables": [
+        {
+          "raw_syllable": "มาต",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "mát"
+        },
+        {
+          "raw_syllable": "ร",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ra"
+        }
+      ]
     },
     {
       "id": "w_70_3",
@@ -34,7 +80,25 @@
       "cz": "metr (krejčovský)",
       "sk": "meter (krajčírsky)",
       "czph": "sáj vat",
-      "skph": "sáj vat"
+      "skph": "sáj vat",
+      "syllables": [
+        {
+          "raw_syllable": "สาย",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "sáj"
+        },
+        {
+          "raw_syllable": "วัด",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "vat"
+        }
+      ]
     },
     {
       "id": "w_70_4",
@@ -42,7 +106,33 @@
       "cz": "milimetr",
       "sk": "milimeter",
       "czph": "mitlimét",
-      "skph": "mitlimét"
+      "skph": "mitlimét",
+      "syllables": [
+        {
+          "raw_syllable": "มิล",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "min"
+        },
+        {
+          "raw_syllable": "ลิ",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ly"
+        },
+        {
+          "raw_syllable": "เมตร",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "เต (ét)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "métn"
+        }
+      ]
     },
     {
       "id": "w_70_5",
@@ -50,7 +140,33 @@
       "cz": "centimetr",
       "sk": "centimeter",
       "czph": "sén ty mét",
-      "skph": "sén ty mét"
+      "skph": "sén ty mét",
+      "syllables": [
+        {
+          "raw_syllable": "เซน",
+          "initial_consonant": "ซ (s)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "sén"
+        },
+        {
+          "raw_syllable": "ติ",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ty"
+        },
+        {
+          "raw_syllable": "เมตร",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "เต (ét)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "métn"
+        }
+      ]
     },
     {
       "id": "w_70_6",
@@ -58,7 +174,17 @@
       "cz": "metr (100 cm)",
       "sk": "meter (100 cm)",
       "czph": "mét",
-      "skph": "mét"
+      "skph": "mét",
+      "syllables": [
+        {
+          "raw_syllable": "เมตร",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "เต (ét)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "métn"
+        }
+      ]
     },
     {
       "id": "w_70_7",
@@ -66,7 +192,17 @@
       "cz": "dva metry (th.míra)",
       "sk": "dva metry (th.míra)",
       "czph": "vá",
-      "skph": "vá"
+      "skph": "vá",
+      "syllables": [
+        {
+          "raw_syllable": "วา",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "vá"
+        }
+      ]
     },
     {
       "id": "w_70_8",
@@ -74,7 +210,33 @@
       "cz": "kilometr",
       "sk": "kilometer",
       "czph": "kyló mét",
-      "skph": "kyló mét"
+      "skph": "kyló mét",
+      "syllables": [
+        {
+          "raw_syllable": "กิ",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ki"
+        },
+        {
+          "raw_syllable": "โส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "só"
+        },
+        {
+          "raw_syllable": "เมตร",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "เต (ét)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "métn"
+        }
+      ]
     },
     {
       "id": "w_70_9",
@@ -82,7 +244,33 @@
       "cz": "metr čtvereční",
       "sk": "meter štvorcový",
       "czph": "tá ráng mét",
-      "skph": "tá ráng mét"
+      "skph": "tá ráng mét",
+      "syllables": [
+        {
+          "raw_syllable": "ตรา",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "tán"
+        },
+        {
+          "raw_syllable": "ง",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ga"
+        },
+        {
+          "raw_syllable": "เมตร",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "เต (ét)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "métn"
+        }
+      ]
     },
     {
       "id": "w_70_10",
@@ -90,7 +278,17 @@
       "cz": "raj (th.plošná míra)",
       "sk": "raj (th. plošná miera)",
       "czph": "raj",
-      "skph": "raj"
+      "skph": "raj",
+      "syllables": [
+        {
+          "raw_syllable": "ไร่",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "raj"
+        }
+      ]
     },
     {
       "id": "w_70_11",
@@ -98,7 +296,25 @@
       "cz": "váha, hmotnost",
       "sk": "váha, hmotnosť",
       "czph": "nám nak",
-      "skph": "nám nak"
+      "skph": "nám nak",
+      "syllables": [
+        {
+          "raw_syllable": "มํ้า",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ำ (am)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "mam"
+        },
+        {
+          "raw_syllable": "หนัก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nak"
+        }
+      ]
     },
     {
       "id": "w_70_12",
@@ -106,7 +322,33 @@
       "cz": "miligram",
       "sk": "miligram",
       "czph": "mit li kram",
-      "skph": "mit li kram"
+      "skph": "mit li kram",
+      "syllables": [
+        {
+          "raw_syllable": "มิล",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "min"
+        },
+        {
+          "raw_syllable": "ลิ",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ly"
+        },
+        {
+          "raw_syllable": "กรัม",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "รั (ra)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "kram"
+        }
+      ]
     },
     {
       "id": "w_70_13",
@@ -114,7 +356,17 @@
       "cz": "gram",
       "sk": "gram",
       "czph": "kram",
-      "skph": "kram"
+      "skph": "kram",
+      "syllables": [
+        {
+          "raw_syllable": "กรัม",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "รั (ra)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "kram"
+        }
+      ]
     },
     {
       "id": "w_70_14",
@@ -122,7 +374,25 @@
       "cz": "kilogram",
       "sk": "kilogram",
       "czph": "kyló",
-      "skph": "kyló"
+      "skph": "kyló",
+      "syllables": [
+        {
+          "raw_syllable": "กิ",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ki"
+        },
+        {
+          "raw_syllable": "โล",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ló"
+        }
+      ]
     },
     {
       "id": "w_70_15",
@@ -130,7 +400,17 @@
       "cz": "tuna",
       "sk": "tona",
       "czph": "tan",
-      "skph": "tan"
+      "skph": "tan",
+      "syllables": [
+        {
+          "raw_syllable": "ตัน",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "tan"
+        }
+      ]
     },
     {
       "id": "w_70_16",
@@ -138,7 +418,33 @@
       "cz": "vážit (na váze)",
       "sk": "vážiť (na váhe)",
       "czph": "čáng nám nak",
-      "skph": "čáng nám nak"
+      "skph": "čáng nám nak",
+      "syllables": [
+        {
+          "raw_syllable": "ชั่ง",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "čang"
+        },
+        {
+          "raw_syllable": "มํ้า",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ำ (am)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "mam"
+        },
+        {
+          "raw_syllable": "หนัก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nak"
+        }
+      ]
     },
     {
       "id": "w_70_17",
@@ -146,7 +452,25 @@
       "cz": "váha (zařízení)",
       "sk": "váha (zariadenie)",
       "czph": "khrúang čang",
-      "skph": "khrúang čang"
+      "skph": "khrúang čang",
+      "syllables": [
+        {
+          "raw_syllable": "เครื่อง",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "เรือ (érü)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "khérüng"
+        },
+        {
+          "raw_syllable": "ชั่ง",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "čang"
+        }
+      ]
     },
     {
       "id": "w_70_18",
@@ -154,7 +478,33 @@
       "cz": "objem, obsah",
       "sk": "objem, obsah",
       "czph": "parymát",
-      "skph": "parymát"
+      "skph": "parymát",
+      "syllables": [
+        {
+          "raw_syllable": "ปริ",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "pin"
+        },
+        {
+          "raw_syllable": "มาต",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "mát"
+        },
+        {
+          "raw_syllable": "ร",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ra"
+        }
+      ]
     },
     {
       "id": "w_70_19",
@@ -162,7 +512,41 @@
       "cz": "mililitr",
       "sk": "mililiter",
       "czph": "mit li lit",
-      "skph": "mit li lit"
+      "skph": "mit li lit",
+      "syllables": [
+        {
+          "raw_syllable": "มิล",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "min"
+        },
+        {
+          "raw_syllable": "ลิ",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ly"
+        },
+        {
+          "raw_syllable": "ลิต",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "lyt"
+        },
+        {
+          "raw_syllable": "ร",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ra"
+        }
+      ]
     }
   ],
   "sentences": [

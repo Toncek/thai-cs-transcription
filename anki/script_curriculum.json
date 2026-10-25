@@ -1,0 +1,1493 @@
+{
+  "consonants": [
+    {
+      "char": "ก",
+      "name": "ก ไก่ (k kài)",
+      "meaning": "kuře/chicken",
+      "class": "mid",
+      "initial": "k",
+      "final": "k",
+      "hint": "Draw from bottom left, up and over like a chicken beak, down.",
+      "explanation": "Střední souhláska, čte se jako K. | Mid class consonant, read as K.",
+      "freq": 502
+    },
+    {
+      "char": "ข",
+      "name": "ข ไข่ (kh khài)",
+      "meaning": "vejce/egg",
+      "class": "high",
+      "initial": "kh",
+      "final": "k",
+      "hint": "Small loop at top, down and curve up to the right.",
+      "explanation": "Vysoká souhláska, čte se jako KH (s přídechem). | High class consonant, read as KH (aspirated).",
+      "freq": 163
+    },
+    {
+      "char": "ฃ",
+      "name": "ฃ ขวด (kh khùat)",
+      "meaning": "láhev/bottle (obsolete)",
+      "class": "high",
+      "initial": "kh",
+      "final": "",
+      "hint": "Like ข but with an indented loop at the top.",
+      "explanation": "Zastaralá vysoká souhláska (nahrazena ข). | Obsolete high class consonant (replaced by ข).",
+      "freq": 4
+    },
+    {
+      "char": "ค",
+      "name": "ค ควาย (kh khwaai)",
+      "meaning": "buvol/water buffalo",
+      "class": "low",
+      "initial": "kh",
+      "final": "k",
+      "hint": "Loop outside left, down, up and curve right.",
+      "explanation": "Nízká souhláska, čte se jako KH. | Low class consonant, read as KH.",
+      "freq": 172
+    },
+    {
+      "char": "ฅ",
+      "name": "ฅ คน (kh khon)",
+      "meaning": "osoba/person (obsolete)",
+      "class": "low",
+      "initial": "kh",
+      "final": "",
+      "hint": "Like ค but with an indented top curve.",
+      "explanation": "Zastaralá nízká souhláska (nahrazena ค). | Obsolete low class consonant (replaced by ค).",
+      "freq": 2
+    },
+    {
+      "char": "ฆ",
+      "name": "ฆ ระฆัง (kh rá-khang)",
+      "meaning": "zvon/bell",
+      "class": "low",
+      "initial": "kh",
+      "final": "k",
+      "hint": "Double loop at top, down and loop at bottom right.",
+      "explanation": "Nízká souhláska (zřídkavá), čte se jako KH. | Rare low class consonant, read as KH.",
+      "freq": 5
+    },
+    {
+      "char": "ง",
+      "name": "ง งู (ng nguu)",
+      "meaning": "had/snake",
+      "class": "low",
+      "initial": "g",
+      "final": "ng",
+      "hint": "Simple hook starting with a top loop.",
+      "explanation": "Na začátku slabiky čteme jako G, na konci jako NG. | Initial G, final NG.",
+      "freq": 457
+    },
+    {
+      "char": "จ",
+      "name": "จ จาน (j jaan)",
+      "meaning": "talíř/plate",
+      "class": "mid",
+      "initial": "dž",
+      "final": "t",
+      "hint": "Loop at bottom left, slanting up and curving left.",
+      "explanation": "Střední souhláska, čte se jako DŽ na začátku a T na konci. | Mid class, initial DŽ, final T.",
+      "freq": 99
+    },
+    {
+      "char": "ฉ",
+      "name": "ฉ ฉิ่ง (ch chìng)",
+      "meaning": "činelky/cymbals",
+      "class": "high",
+      "initial": "č",
+      "final": "",
+      "hint": "Like จ but with an extra lower loop on the right.",
+      "explanation": "Vysoká souhláska, čte se jako Č. | High class, initial Č.",
+      "freq": 16
+    },
+    {
+      "char": "ช",
+      "name": "ช ช้าง (ch cháang)",
+      "meaning": "slon/elephant",
+      "class": "low",
+      "initial": "č",
+      "final": "t",
+      "hint": "Like ข but with a tail swinging up for the elephant trunk.",
+      "explanation": "Nízká souhláska, čte se jako Č (T na konci). | Low class, initial Č, final T.",
+      "freq": 135
+    },
+    {
+      "char": "ซ",
+      "name": "ซ โซ่ (s sôo)",
+      "meaning": "řetěz/chain",
+      "class": "low",
+      "initial": "s",
+      "final": "t",
+      "hint": "Like ช but with an indented loop at the top.",
+      "explanation": "Nízká souhláska, čte se jako S (T na konci). | Low class, initial S, final T.",
+      "freq": 41
+    },
+    {
+      "char": "ฌ",
+      "name": "ฌ เฌอ (ch choe)",
+      "meaning": "strom/tree",
+      "class": "low",
+      "initial": "č",
+      "final": "t",
+      "hint": "Complex, resembling ณ combined with a front loop.",
+      "explanation": "Zřídkavá nízká souhláska, čte se jako Č. | Rare low class, initial Č, final T.",
+      "freq": 2
+    },
+    {
+      "char": "ญ",
+      "name": "ญ หญิง (y yĭng)",
+      "meaning": "žena/woman",
+      "class": "low",
+      "initial": "j",
+      "final": "n",
+      "hint": "Like ฒ's front and ฐ's bottom combined, but specific shape.",
+      "explanation": "Čte se jako J na začátku, N na konci. | Initial J, final N.",
+      "freq": 24
+    },
+    {
+      "char": "ฎ",
+      "name": "ฎ ชฎา (d chá-daa)",
+      "meaning": "čelenka/headdress",
+      "class": "mid",
+      "initial": "d",
+      "final": "t",
+      "hint": "Loop top left, down with a single pointed bottom loop.",
+      "explanation": "Střední souhláska, čte se jako D (T na konci). | Mid class, initial D, final T.",
+      "freq": 4
+    },
+    {
+      "char": "ฏ",
+      "name": "ฏ ปฏัก (t bpà-dtàk)",
+      "meaning": "oštěp/javelin",
+      "class": "mid",
+      "initial": "t",
+      "final": "t",
+      "hint": "Like ฎ but with a double pointed bottom loop.",
+      "explanation": "Střední souhláska, čte se jako T. | Mid class, initial T, final T.",
+      "freq": 4
+    },
+    {
+      "char": "ฐ",
+      "name": "ฐ ฐาน (th thăan)",
+      "meaning": "podstavec/base",
+      "class": "high",
+      "initial": "th",
+      "final": "t",
+      "hint": "Like จ but with an elaborate base piece underneath.",
+      "explanation": "Vysoká souhláska, čte se jako TH (T na konci). | High class, initial TH, final T.",
+      "freq": 3
+    },
+    {
+      "char": "ฑ",
+      "name": "ฑ มณโฑ (th mon-thoo)",
+      "meaning": "postava z eposu/Montho",
+      "class": "low",
+      "initial": "th",
+      "final": "t",
+      "hint": "Indented head like ฅ, body like ท.",
+      "explanation": "Nízká souhláska, TH nebo D. | Low class, initial TH/D, final T.",
+      "freq": 2
+    },
+    {
+      "char": "ฒ",
+      "name": "ฒ ผู้เฒ่า (th phûu-thâo)",
+      "meaning": "stařec/elder",
+      "class": "low",
+      "initial": "th",
+      "final": "t",
+      "hint": "Head like ต, down and loop at bottom right.",
+      "explanation": "Nízká souhláska, TH. | Low class, initial TH, final T.",
+      "freq": 2
+    },
+    {
+      "char": "ณ",
+      "name": "ณ เณร (n neen)",
+      "meaning": "novic/novice monk",
+      "class": "low",
+      "initial": "n",
+      "final": "n",
+      "hint": "Front loop, body ends with a curled loop at the back.",
+      "explanation": "Nízká souhláska, N. | Low class, initial N, final N.",
+      "freq": 20
+    },
+    {
+      "char": "ด",
+      "name": "ด เด็ก (d dèk)",
+      "meaning": "dítě/child",
+      "class": "mid",
+      "initial": "d",
+      "final": "t",
+      "hint": "Loop inside top, slanting down and curving right.",
+      "explanation": "Střední souhláska, D (T na konci). | Mid class, initial D, final T.",
+      "freq": 294
+    },
+    {
+      "char": "ต",
+      "name": "ต เต่า (t dtào)",
+      "meaning": "želva/turtle",
+      "class": "mid",
+      "initial": "t",
+      "final": "t",
+      "hint": "Like ด but with an indented top curve.",
+      "explanation": "Střední souhláska, T. | Mid class, initial T, final T.",
+      "freq": 251
+    },
+    {
+      "char": "ถ",
+      "name": "ถ ถุง (th thŭng)",
+      "meaning": "pytel/sack",
+      "class": "high",
+      "initial": "th",
+      "final": "t",
+      "hint": "Loop inside bottom, going up like a beak, curving right and down.",
+      "explanation": "Vysoká souhláska, TH (T na konci). | High class, initial TH, final T.",
+      "freq": 77
+    },
+    {
+      "char": "ท",
+      "name": "ท ทหาร (th thá-hăan)",
+      "meaning": "voják/soldier",
+      "class": "low",
+      "initial": "th",
+      "final": "t",
+      "hint": "Loop top left, down, slanting up and curving right.",
+      "explanation": "Nízká souhláska, naše T na začátku. | Low class, initial T (often romanized as TH), final T.",
+      "freq": 235
+    },
+    {
+      "char": "ธ",
+      "name": "ธ ธง (th thong)",
+      "meaning": "vlajka/flag",
+      "class": "low",
+      "initial": "th",
+      "final": "t",
+      "hint": "No loop, starts at top right, down, up and curve right with flag tip.",
+      "explanation": "Nízká souhláska, TH (T na konci). | Low class, initial TH, final T.",
+      "freq": 19
+    },
+    {
+      "char": "น",
+      "name": "น หนู (n nŭu)",
+      "meaning": "myš/mouse",
+      "class": "low",
+      "initial": "n",
+      "final": "n",
+      "hint": "Loop top left, down, up to loop right.",
+      "explanation": "Nízká souhláska, N. | Low class, initial N, final N.",
+      "freq": 686
+    },
+    {
+      "char": "บ",
+      "name": "บ ใบไม้ (b bai-máai)",
+      "meaning": "list/leaf",
+      "class": "mid",
+      "initial": "b",
+      "final": "p",
+      "hint": "Loop outside top, down, right, straight up.",
+      "explanation": "Střední souhláska, B (P na konci). | Mid class, initial B, final P.",
+      "freq": 223
+    },
+    {
+      "char": "ป",
+      "name": "ป ปลา (p bplaa)",
+      "meaning": "ryba/fish",
+      "class": "mid",
+      "initial": "p",
+      "final": "p",
+      "hint": "Like บ but the right tail goes higher.",
+      "explanation": "Střední souhláska, P. | Mid class, initial P, final P.",
+      "freq": 187
+    },
+    {
+      "char": "ผ",
+      "name": "ผ ผึ้ง (ph phueng)",
+      "meaning": "včela/bee",
+      "class": "high",
+      "initial": "ph",
+      "final": "",
+      "hint": "Loop inside, down, zigzag in middle, up.",
+      "explanation": "Vysoká souhláska, PH. | High class, initial PH.",
+      "freq": 94
+    },
+    {
+      "char": "ฝ",
+      "name": "ฝ ฝา (f fǎa)",
+      "meaning": "víko/lid",
+      "class": "high",
+      "initial": "f",
+      "final": "",
+      "hint": "Like ผ but the right tail goes higher.",
+      "explanation": "Vysoká souhláska, F. | High class, initial F, final P.",
+      "freq": 22
+    },
+    {
+      "char": "พ",
+      "name": "พ พาน (ph phaan)",
+      "meaning": "podnos/tray",
+      "class": "low",
+      "initial": "ph",
+      "final": "p",
+      "hint": "Loop outside, down, zigzag reaching top, down, up.",
+      "explanation": "Nízká souhláska, PH. | Low class, initial PH, final P.",
+      "freq": 112
+    },
+    {
+      "char": "ฟ",
+      "name": "ฟ ฟัน (f fan)",
+      "meaning": "zub/teeth",
+      "class": "low",
+      "initial": "f",
+      "final": "p",
+      "hint": "Like พ but the right tail goes higher.",
+      "explanation": "Nízká souhláska, F. | Low class, initial F, final P.",
+      "freq": 69
+    },
+    {
+      "char": "ภ",
+      "name": "ภ สำเภา (ph sǎm-phao)",
+      "meaning": "plachetnice/sailboat",
+      "class": "low",
+      "initial": "ph",
+      "final": "p",
+      "hint": "Loop outside bottom, up like beak, curve right and down.",
+      "explanation": "Nízká souhláska, PH. | Low class, initial PH, final P.",
+      "freq": 26
+    },
+    {
+      "char": "ม",
+      "name": "ม ม้า (m máa)",
+      "meaning": "kůň/horse",
+      "class": "low",
+      "initial": "m",
+      "final": "m",
+      "hint": "Loop top left, down, loop forward, straight up.",
+      "explanation": "Nízká souhláska, M. | Low class, initial M, final M.",
+      "freq": 374
+    },
+    {
+      "char": "ย",
+      "name": "ย ยักษ์ (y yak)",
+      "meaning": "obr/giant",
+      "class": "low",
+      "initial": "j",
+      "final": "j",
+      "hint": "Loop top left, zigzags, down, right, straight up.",
+      "explanation": "Nízká souhláska, J. | Low class, initial J, final J.",
+      "freq": 345
+    },
+    {
+      "char": "ร",
+      "name": "ร เรือ (r ruea)",
+      "meaning": "loď/boat",
+      "class": "low",
+      "initial": "r",
+      "final": "n",
+      "hint": "Loop bottom left, up, curve left.",
+      "explanation": "Nízká souhláska, R (N na konci). | Low class, initial R, final N.",
+      "freq": 560
+    },
+    {
+      "char": "ล",
+      "name": "ล ลิง (l ling)",
+      "meaning": "opice/monkey",
+      "class": "low",
+      "initial": "l",
+      "final": "n",
+      "hint": "Loop bottom, up and curve over.",
+      "explanation": "Nízká souhláska, L (N na konci). | Low class, initial L, final N.",
+      "freq": 262
+    },
+    {
+      "char": "ว",
+      "name": "ว แหวน (w wǎen)",
+      "meaning": "prsten/ring",
+      "class": "low",
+      "initial": "v",
+      "final": "u",
+      "hint": "Loop bottom, straight up, curve left.",
+      "explanation": "Nízká souhláska, V (U na konci). | Low class, initial V, final U.",
+      "freq": 296
+    },
+    {
+      "char": "ศ",
+      "name": "ศ ศาลา (s sǎa-laa)",
+      "meaning": "pavilon/pavilion",
+      "class": "high",
+      "initial": "s",
+      "final": "t",
+      "hint": "Like ค but with a small tail going up.",
+      "explanation": "Vysoká souhláska, S. | High class, initial S, final T.",
+      "freq": 44
+    },
+    {
+      "char": "ษ",
+      "name": "ษ ฤๅษี (s rǔe-sǐi)",
+      "meaning": "poustevník/hermit",
+      "class": "high",
+      "initial": "s",
+      "final": "t",
+      "hint": "Like บ but with a stroke in the middle.",
+      "explanation": "Vysoká souhláska, S. | High class, initial S, final T.",
+      "freq": 39
+    },
+    {
+      "char": "ส",
+      "name": "ส เสือ (s sǔea)",
+      "meaning": "tygr/tiger",
+      "class": "high",
+      "initial": "s",
+      "final": "t",
+      "hint": "Like ล but with a tail going up.",
+      "explanation": "Vysoká souhláska, S. | High class, initial S, final T.",
+      "freq": 299
+    },
+    {
+      "char": "ห",
+      "name": "ห หีบ (h hǐip)",
+      "meaning": "truhla/box",
+      "class": "high",
+      "initial": "h",
+      "final": "",
+      "hint": "Loop top left, down, up to small loop, down.",
+      "explanation": "Vysoká souhláska, H (nečte se, pokud mění tón). | High class, initial H (silent when modifying tone).",
+      "freq": 245
+    },
+    {
+      "char": "ฬ",
+      "name": "ฬ จุฬา (l jù-laa)",
+      "meaning": "drak/kite",
+      "class": "low",
+      "initial": "l",
+      "final": "n",
+      "hint": "Like พ but right tail loops over and down.",
+      "explanation": "Nízká souhláska, L. | Low class, initial L, final N.",
+      "freq": 5
+    },
+    {
+      "char": "ฮ",
+      "name": "ฮ นกฮูก (h nók-hûuk)",
+      "meaning": "sova/owl",
+      "class": "low",
+      "initial": "h",
+      "final": "",
+      "hint": "Like อ but with an extra curl on top.",
+      "explanation": "Nízká souhláska, H. | Low class, initial H.",
+      "freq": 12
+    },
+    {
+      "char": "อ",
+      "name": "อ อ่าง (o àang)",
+      "meaning": "umyvadlo/basin",
+      "class": "mid",
+      "initial": "",
+      "final": "",
+      "hint": "Loop top center, down, right, up, curve left.",
+      "explanation": "Střední souhláska, tiché jako nosič samohlásky nebo Ó. | Mid class, silent vowel carrier.",
+      "freq": 529
+    }
+  ],
+  "vowels": [
+    {
+      "char": "ะ",
+      "pattern": "◌ะ",
+      "position": "suffix",
+      "length": "short",
+      "transcription": "a",
+      "explanation": "Krátké A na konci / Short A at the end.",
+      "freq": 145
+    },
+    {
+      "char": "ั",
+      "pattern": "◌ั◌",
+      "position": "above",
+      "length": "short",
+      "transcription": "a",
+      "explanation": "Krátké A uprostřed slabiky / Short A mid-syllable.",
+      "freq": 364
+    },
+    {
+      "char": "า",
+      "pattern": "◌า",
+      "position": "suffix",
+      "length": "long",
+      "transcription": "á",
+      "explanation": "Dlouhé Á / Long Á.",
+      "freq": 912
+    },
+    {
+      "char": "ิ",
+      "pattern": "◌ิ",
+      "position": "above",
+      "length": "short",
+      "transcription": "i",
+      "explanation": "Krátké I / Short I.",
+      "freq": 210
+    },
+    {
+      "char": "ี",
+      "pattern": "◌ี",
+      "position": "above",
+      "length": "long",
+      "transcription": "í",
+      "explanation": "Dlouhé Í / Long Í.",
+      "freq": 296
+    },
+    {
+      "char": "ึ",
+      "pattern": "◌ึ",
+      "position": "above",
+      "length": "short",
+      "transcription": "u",
+      "explanation": "Krátké U / Short U.",
+      "freq": 21
+    },
+    {
+      "char": "ื",
+      "pattern": "◌ื",
+      "position": "above",
+      "length": "long",
+      "transcription": "ú",
+      "explanation": "Dlouhé Ú / Long Ú.",
+      "freq": 125
+    },
+    {
+      "char": "ุ",
+      "pattern": "◌ุ",
+      "position": "below",
+      "length": "short",
+      "transcription": "u",
+      "explanation": "Krátké U / Short U (dolní).",
+      "freq": 100
+    },
+    {
+      "char": "ู",
+      "pattern": "◌ู",
+      "position": "below",
+      "length": "long",
+      "transcription": "ú",
+      "explanation": "Dlouhé Ú / Long Ú (dolní).",
+      "freq": 153
+    },
+    {
+      "char": "เะ",
+      "pattern": "เ◌ะ",
+      "position": "surrounding",
+      "length": "short",
+      "transcription": "e",
+      "explanation": "Krátké E / Short E.",
+      "freq": 460
+    },
+    {
+      "char": "เ",
+      "pattern": "เ◌",
+      "position": "prefix",
+      "length": "long",
+      "transcription": "é",
+      "explanation": "Dlouhé É / Long É.",
+      "freq": 460
+    },
+    {
+      "char": "แะ",
+      "pattern": "แ◌ะ",
+      "position": "surrounding",
+      "length": "short",
+      "transcription": "e",
+      "explanation": "Krátké E / Short E.",
+      "freq": 167
+    },
+    {
+      "char": "แ",
+      "pattern": "แ◌",
+      "position": "prefix",
+      "length": "long",
+      "transcription": "é",
+      "explanation": "Dlouhé É / Long É.",
+      "freq": 167
+    },
+    {
+      "char": "โะ",
+      "pattern": "โ◌ะ",
+      "position": "surrounding",
+      "length": "short",
+      "transcription": "o",
+      "explanation": "Krátké O / Short O.",
+      "freq": 125
+    },
+    {
+      "char": "โ",
+      "pattern": "โ◌",
+      "position": "prefix",
+      "length": "long",
+      "transcription": "ó",
+      "explanation": "Dlouhé Ó / Long Ó.",
+      "freq": 125
+    },
+    {
+      "char": "เาะ",
+      "pattern": "เ◌าะ",
+      "position": "surrounding",
+      "length": "short",
+      "transcription": "o",
+      "explanation": "Krátké O / Short O.",
+      "freq": 460
+    },
+    {
+      "char": "อ",
+      "pattern": "◌อ",
+      "position": "suffix",
+      "length": "long",
+      "transcription": "ó",
+      "explanation": "Dlouhé Ó / Long Ó jako samohláska.",
+      "freq": 529
+    },
+    {
+      "char": "ำ",
+      "pattern": "◌ำ",
+      "position": "suffix",
+      "length": "short",
+      "transcription": "am",
+      "explanation": "AM / AM (spolu s tónem).",
+      "freq": 4
+    },
+    {
+      "char": "ํ",
+      "pattern": "◌ํ",
+      "position": "above",
+      "length": "short",
+      "transcription": "am",
+      "explanation": "AM (část) / Part of AM.",
+      "freq": 83
+    },
+    {
+      "char": "ไ",
+      "pattern": "ไ◌",
+      "position": "prefix",
+      "length": "short",
+      "transcription": "aj",
+      "explanation": "AJ / AJ (dlouhý ocásek).",
+      "freq": 119
+    },
+    {
+      "char": "ใ",
+      "pattern": "ใ◌",
+      "position": "prefix",
+      "length": "short",
+      "transcription": "aj",
+      "explanation": "AJ / AJ (kroužek).",
+      "freq": 52
+    },
+    {
+      "char": "เา",
+      "pattern": "เ◌า",
+      "position": "surrounding",
+      "length": "short",
+      "transcription": "ao",
+      "explanation": "AO / AO.",
+      "freq": 460
+    },
+    {
+      "char": "เียะ",
+      "pattern": "เ◌ียะ",
+      "position": "surrounding",
+      "length": "short",
+      "transcription": "ija",
+      "explanation": "Krátké IJA / Short IJA.",
+      "freq": 460
+    },
+    {
+      "char": "เีย",
+      "pattern": "เ◌ีย",
+      "position": "surrounding",
+      "length": "long",
+      "transcription": "ia",
+      "explanation": "Dlouhé IA / Long IA.",
+      "freq": 460
+    },
+    {
+      "char": "เือะ",
+      "pattern": "เ◌ือะ",
+      "position": "surrounding",
+      "length": "short",
+      "transcription": "uja",
+      "explanation": "Krátké UJA / Short UJA.",
+      "freq": 460
+    },
+    {
+      "char": "เือ",
+      "pattern": "เ◌ือ",
+      "position": "surrounding",
+      "length": "long",
+      "transcription": "úa",
+      "explanation": "Dlouhé ÚA / Long ÚA.",
+      "freq": 460
+    },
+    {
+      "char": "ือ",
+      "pattern": "◌ือ",
+      "position": "surrounding",
+      "length": "long",
+      "transcription": "ü",
+      "explanation": "Ü / Ü (přehlasované U).",
+      "freq": 125
+    },
+    {
+      "char": "ัวะ",
+      "pattern": "◌ัวะ",
+      "position": "surrounding",
+      "length": "short",
+      "transcription": "ua",
+      "explanation": "Krátké UA / Short UA.",
+      "freq": 364
+    },
+    {
+      "char": "ัว",
+      "pattern": "◌ัว",
+      "position": "surrounding",
+      "length": "long",
+      "transcription": "úa",
+      "explanation": "Dlouhé ÚA / Long ÚA.",
+      "freq": 364
+    },
+    {
+      "char": "ว",
+      "pattern": "◌ว◌",
+      "position": "surrounding",
+      "length": "long",
+      "transcription": "ua",
+      "explanation": "UA (skryté) / Hidden UA.",
+      "freq": 296
+    },
+    {
+      "char": "เิ",
+      "pattern": "เ◌ิ",
+      "position": "surrounding",
+      "length": "long",
+      "transcription": "ö",
+      "explanation": "Ö / Ö.",
+      "freq": 460
+    },
+    {
+      "char": "เอา",
+      "pattern": "เ◌า",
+      "position": "surrounding",
+      "length": "short",
+      "transcription": "ao",
+      "explanation": "AO / AO.",
+      "freq": 460
+    }
+  ],
+  "script_modules": [
+    {
+      "chapter_id": 1,
+      "consonants": [
+        "น",
+        "ฅ"
+      ],
+      "vowels": [
+        "า"
+      ],
+      "rules": [
+        {
+          "rule_name": "d, t, n, l + i/í normalization",
+          "rule_description": " After the consonants `d`, `t`, `n`, `l` (which natively soften `i` to `ď, ť, ň` or change pronunciation in Czech), Thai phonetics are usually hard. Therefore, any short `i` or long `í` following these consonants is normalized to `y` and `ý` respectively to preserve the hard pronunciation appropriate for Thai loanwords."
+        }
+      ]
+    },
+    {
+      "chapter_id": 2,
+      "consonants": [
+        "ร",
+        "ฌ"
+      ],
+      "vowels": [
+        "อ"
+      ],
+      "rules": [
+        {
+          "rule_name": "Leading ห suppression",
+          "rule_description": " If `ห` (ho hip) appears at the start of a syllable as a tone-class modifier and is followed immediately by a low sonorant (`ง`, `ญ`, `น`, `ม`, `ย`, `ร`, `ล`, `ว`), it is not pronounced and should be completely removed from the phonetic output."
+        }
+      ]
+    },
+    {
+      "chapter_id": 3,
+      "consonants": [
+        "อ",
+        "ฑ"
+      ],
+      "vowels": [
+        "เะ"
+      ],
+      "rules": [
+        {
+          "rule_name": "Mai taikhu (็)",
+          "rule_description": " This character functions as a vowel-shortening marker. When it is present in a syllable, the vowel output must be converted to its SHORT form (e.g., `á` -> `a`, `é` -> `e`, `í` -> `i`, `ó` -> `o`, `ú` -> `u`, `ý` -> `y`)."
+        }
+      ]
+    },
+    {
+      "chapter_id": 4,
+      "consonants": [
+        "ก",
+        "ฒ"
+      ],
+      "vowels": [
+        "เ"
+      ],
+      "rules": [
+        {
+          "rule_name": "Compound vowel เ-า / เอา and เ-ิ",
+          "rule_description": " Handled together at the syllable level so `เ` and `า` properly resolve to `ao` instead of being read independently. `เ-ิ` combinations (like in `เงิน`) are normalized to a single vowel sound (e.g., `ö` -> `ngön`)."
+        }
+      ]
+    },
+    {
+      "chapter_id": 5,
+      "consonants": [
+        "ง"
+      ],
+      "vowels": [
+        "เาะ"
+      ],
+      "rules": [
+        {
+          "rule_name": "Compound vowel เ-ีย",
+          "rule_description": " This compound vowel explicitly maps to `ia` (e.g., `เสีย` -> `sia`, `เขียน` -> `khian`)."
+        }
+      ]
+    },
+    {
+      "chapter_id": 6,
+      "consonants": [
+        "ม"
+      ],
+      "vowels": [
+        "เา"
+      ],
+      "rules": [
+        {
+          "rule_name": "Compound vowel ือ",
+          "rule_description": " This compound vowel explicitly maps to the Czech `ü` (e.g., `คือ` -> `khü`)."
+        }
+      ]
+    },
+    {
+      "chapter_id": 7,
+      "consonants": [
+        "ย"
+      ],
+      "vowels": [
+        "เียะ"
+      ],
+      "rules": [
+        {
+          "rule_name": "Initial อ (o ang)",
+          "rule_description": " When `อ` functions as a silent vowel carrier at the beginning of a syllable or before `ย`, it is not pronounced as `ó` if followed by an actual vowel sound. For example, `อะไร` becomes `araj` (not `óaraj`), and `อยู่` becomes `jú` (not `jóú`). When `อ` precedes a consonant without an explicit vowel marking, it can act as an unwritten short `a` prefix (e.g. `อร่อย` -> `arój`)."
+        }
+      ]
+    },
+    {
+      "chapter_id": 8,
+      "consonants": [
+        "ส"
+      ],
+      "vowels": [
+        "เีย"
+      ],
+      "rules": [
+        {
+          "rule_name": "Double consonants",
+          "rule_description": " When the same consonant appears twice in a row in the Thai script (e.g., `บบ`, `รร`), it implies an implicit `o` between them and both outputs map to the initial consonant sound (e.g., `ระบบ` -> `rabob`)."
+        }
+      ]
+    },
+    {
+      "chapter_id": 9,
+      "consonants": [
+        "ว"
+      ],
+      "vowels": [
+        "เือะ"
+      ],
+      "rules": [
+        {
+          "rule_name": "Thai (ไทย) deduplication",
+          "rule_description": " When the vowel already encodes a `j` sound (like from `ไ` mapping to `aj`), the final `ย` does not emit an extra `j`. Thus, `ไทย` becomes `thaj` or `taj` (based on `ท` mapping) and not `thajj`."
+        }
+      ]
+    },
+    {
+      "chapter_id": 10,
+      "consonants": [
+        "ด"
+      ],
+      "vowels": [
+        "เือ"
+      ],
+      "rules": [
+        {
+          "rule_name": "Initial ท preference",
+          "rule_description": " `ท` always maps to `t` instead of `th` to better align with user preferences for Czech readers (e.g., `ทำงาน` -> `tamgán`, `ทำให้` -> `tamhaj`)."
+        }
+      ]
+    },
+    {
+      "chapter_id": 11,
+      "consonants": [
+        "ล"
+      ],
+      "vowels": [
+        "เิ"
+      ],
+      "rules": [
+        {
+          "rule_name": "Initial ง preference",
+          "rule_description": " `ง` maps to `g` when functioning as the initial consonant of a syllable instead of `ng`, as `ng` is unnatural for a Czech reader at the start of a syllable (e.g., `ทำงาน` -> `tamgán`)."
+        }
+      ]
+    },
+    {
+      "chapter_id": 12,
+      "consonants": [
+        "ต"
+      ],
+      "vowels": [
+        "เอา"
+      ],
+      "rules": [
+        {
+          "rule_name": "ฎ consonant",
+          "rule_description": " `ฎ` maps to `d` as an initial consonant, and `t` as a final consonant (e.g., `กฎหมาย` -> `kotmáj`)."
+        }
+      ]
+    },
+    {
+      "chapter_id": 13,
+      "consonants": [
+        "ห"
+      ],
+      "vowels": [
+        "ั"
+      ],
+      "rules": [
+        {
+          "rule_name": "Maiyamok (ๆ)",
+          "rule_description": " The repetition symbol `ๆ` directly maps to the Czech representation `jamok`."
+        }
+      ]
+    },
+    {
+      "chapter_id": 14,
+      "consonants": [
+        "ท"
+      ],
+      "vowels": [
+        "ัวะ"
+      ],
+      "rules": [
+        {
+          "rule_name": "Mai taikhu (็)",
+          "rule_description": " Treated as a vowel-shortening marker; discarded explicitly during parsing to avoid generating invalid output markers."
+        }
+      ]
+    },
+    {
+      "chapter_id": 15,
+      "consonants": [
+        "บ"
+      ],
+      "vowels": [
+        "ัว"
+      ],
+      "rules": [
+        {
+          "rule_name": "Leading ห suppression",
+          "rule_description": " Orthographic tone modifier removed directly during parsing if followed by `ง`, `ญ`, `น`, `ม`, `ย`, `ร`, `ล`, or `ว`."
+        }
+      ]
+    },
+    {
+      "chapter_id": 16,
+      "consonants": [
+        "ป"
+      ],
+      "vowels": [
+        "ี"
+      ],
+      "rules": [
+        {
+          "rule_name": "Silent initial อ vs. Implicit 'a'",
+          "rule_description": " Avoids emitting `ó` if followed by a vowel, matching phonetic pronunciation instead of orthographic rendering. If `อ` acts as a prefix before another initial consonant without explicit vowels (e.g. `อร่อย`), it is resolved to the implicit vowel `a` (e.g. `arój`) while single carrier usage (e.g. `อ่าน`) drops it (`án`)."
+        }
+      ]
+    },
+    {
+      "chapter_id": 17,
+      "consonants": [
+        "ค"
+      ],
+      "vowels": [
+        "ว"
+      ],
+      "rules": [
+        {
+          "rule_name": "Compound เ-า vs. เอา",
+          "rule_description": " Both now correctly parse directly as `ao` due to syllable-level normalization."
+        }
+      ]
+    },
+    {
+      "chapter_id": 18,
+      "consonants": [
+        "ข"
+      ],
+      "vowels": [
+        "ิ"
+      ],
+      "rules": []
+    },
+    {
+      "chapter_id": 19,
+      "consonants": [
+        "ช"
+      ],
+      "vowels": [
+        "แะ"
+      ],
+      "rules": []
+    },
+    {
+      "chapter_id": 20,
+      "consonants": [
+        "พ"
+      ],
+      "vowels": [
+        "แ"
+      ],
+      "rules": []
+    },
+    {
+      "chapter_id": 21,
+      "consonants": [
+        "จ"
+      ],
+      "vowels": [
+        "ู"
+      ],
+      "rules": []
+    },
+    {
+      "chapter_id": 22,
+      "consonants": [
+        "ผ"
+      ],
+      "vowels": [
+        "ะ"
+      ],
+      "rules": []
+    },
+    {
+      "chapter_id": 23,
+      "consonants": [
+        "ถ"
+      ],
+      "vowels": [
+        "ื"
+      ],
+      "rules": []
+    },
+    {
+      "chapter_id": 24,
+      "consonants": [
+        "ฟ"
+      ],
+      "vowels": [
+        "โะ"
+      ],
+      "rules": []
+    },
+    {
+      "chapter_id": 25,
+      "consonants": [
+        "ศ"
+      ],
+      "vowels": [
+        "โ"
+      ],
+      "rules": []
+    },
+    {
+      "chapter_id": 26,
+      "consonants": [
+        "ซ"
+      ],
+      "vowels": [
+        "ือ"
+      ],
+      "rules": []
+    },
+    {
+      "chapter_id": 27,
+      "consonants": [
+        "ษ"
+      ],
+      "vowels": [
+        "ไ"
+      ],
+      "rules": []
+    },
+    {
+      "chapter_id": 28,
+      "consonants": [
+        "ภ"
+      ],
+      "vowels": [
+        "ุ"
+      ],
+      "rules": []
+    },
+    {
+      "chapter_id": 29,
+      "consonants": [
+        "ญ"
+      ],
+      "vowels": [
+        "ํ"
+      ],
+      "rules": []
+    },
+    {
+      "chapter_id": 30,
+      "consonants": [
+        "ฝ"
+      ],
+      "vowels": [
+        "ใ"
+      ],
+      "rules": []
+    },
+    {
+      "chapter_id": 31,
+      "consonants": [
+        "ณ"
+      ],
+      "vowels": [
+        "ึ"
+      ],
+      "rules": []
+    },
+    {
+      "chapter_id": 32,
+      "consonants": [
+        "ธ"
+      ],
+      "vowels": [
+        "ำ"
+      ],
+      "rules": []
+    },
+    {
+      "chapter_id": 33,
+      "consonants": [
+        "ฉ"
+      ],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 34,
+      "consonants": [
+        "ฮ"
+      ],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 35,
+      "consonants": [
+        "ฆ"
+      ],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 36,
+      "consonants": [
+        "ฬ"
+      ],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 37,
+      "consonants": [
+        "ฃ"
+      ],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 38,
+      "consonants": [
+        "ฎ"
+      ],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 39,
+      "consonants": [
+        "ฏ"
+      ],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 40,
+      "consonants": [
+        "ฐ"
+      ],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 41,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 42,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 43,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 44,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 45,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 46,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 47,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 48,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 49,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 50,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 51,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 52,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 53,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 54,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 55,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 56,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 57,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 58,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 59,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 60,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 61,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 62,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 63,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 64,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 65,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 66,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 67,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 68,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 69,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 70,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 71,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 72,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 73,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 74,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 75,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 76,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 77,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 78,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 79,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    },
+    {
+      "chapter_id": 80,
+      "consonants": [],
+      "vowels": [],
+      "rules": []
+    }
+  ]
+}

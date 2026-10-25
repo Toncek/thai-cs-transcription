@@ -10,7 +10,25 @@
       "cz": "čas",
       "sk": "čas",
       "czph": "velá",
-      "skph": "velá"
+      "skph": "velá",
+      "syllables": [
+        {
+          "raw_syllable": "เว",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "vé"
+        },
+        {
+          "raw_syllable": "ลา",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "lá"
+        }
+      ]
     },
     {
       "id": "w_20_1",
@@ -18,7 +36,33 @@
       "cz": "hodiny (nky) (…hodin)",
       "sk": "hodiny (nky) (…hodín)",
       "czph": "náliká",
-      "skph": "náliká"
+      "skph": "náliká",
+      "syllables": [
+        {
+          "raw_syllable": "นา",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ná"
+        },
+        {
+          "raw_syllable": "ฬิ",
+          "initial_consonant": "ฬ (l)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ly"
+        },
+        {
+          "raw_syllable": "กา",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ká"
+        }
+      ]
     },
     {
       "id": "w_20_2",
@@ -26,7 +70,33 @@
       "cz": "hodina",
       "sk": "hodina",
       "czph": "čúa móng",
-      "skph": "čúa móng"
+      "skph": "čúa móng",
+      "syllables": [
+        {
+          "raw_syllable": "ชั่ว",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "ัว (úa)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "čúa"
+        },
+        {
+          "raw_syllable": "โน",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "nó"
+        },
+        {
+          "raw_syllable": "ง",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ga"
+        }
+      ]
     },
     {
       "id": "w_20_3",
@@ -34,7 +104,25 @@
       "cz": "minuta",
       "sk": "minúta",
       "czph": "náthý",
-      "skph": "náthý"
+      "skph": "náthý",
+      "syllables": [
+        {
+          "raw_syllable": "นา",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ná"
+        },
+        {
+          "raw_syllable": "ที",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "thí"
+        }
+      ]
     },
     {
       "id": "w_20_4",
@@ -42,7 +130,33 @@
       "cz": "vteřina",
       "sk": "sekunda",
       "czph": "vináthý",
-      "skph": "vináthý"
+      "skph": "vináthý",
+      "syllables": [
+        {
+          "raw_syllable": "วิ",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "vi"
+        },
+        {
+          "raw_syllable": "นา",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ná"
+        },
+        {
+          "raw_syllable": "ที",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "thí"
+        }
+      ]
     },
     {
       "id": "w_20_5",
@@ -50,7 +164,33 @@
       "cz": "jedna hodina",
       "sk": "jedna hodina",
       "czph": "tý nung",
-      "skph": "tý nung"
+      "skph": "tý nung",
+      "syllables": [
+        {
+          "raw_syllable": "ตี",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ี (ý)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tý"
+        },
+        {
+          "raw_syllable": "หน",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "hon"
+        },
+        {
+          "raw_syllable": "ฃ่ง",
+          "initial_consonant": "ฃ (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "่",
+          "transcribed_syllable": "khong"
+        }
+      ]
     },
     {
       "id": "w_20_6",
@@ -58,7 +198,25 @@
       "cz": "dvě hodiny",
       "sk": "dve hodiny",
       "czph": "tý sóng",
-      "skph": "tý sóng"
+      "skph": "tý sóng",
+      "syllables": [
+        {
+          "raw_syllable": "ตี",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ี (ý)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tý"
+        },
+        {
+          "raw_syllable": "สอง",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "sóng"
+        }
+      ]
     },
     {
       "id": "w_20_7",
@@ -66,7 +224,25 @@
       "cz": "tři hodiny",
       "sk": "tři hodiny",
       "czph": "tý sám",
-      "skph": "tý sám"
+      "skph": "tý sám",
+      "syllables": [
+        {
+          "raw_syllable": "ตี",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ี (ý)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tý"
+        },
+        {
+          "raw_syllable": "สาม",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "sám"
+        }
+      ]
     },
     {
       "id": "w_20_8",
@@ -74,7 +250,25 @@
       "cz": "čtyři hodiny",
       "sk": "štyri hodiny",
       "czph": "tý sí",
-      "skph": "tý sí"
+      "skph": "tý sí",
+      "syllables": [
+        {
+          "raw_syllable": "ตี",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ี (ý)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tý"
+        },
+        {
+          "raw_syllable": "สี",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sí"
+        }
+      ]
     },
     {
       "id": "w_20_9",
@@ -82,7 +276,25 @@
       "cz": "pět hodin",
       "sk": "päť hodín",
       "czph": "tý há",
-      "skph": "tý há"
+      "skph": "tý há",
+      "syllables": [
+        {
+          "raw_syllable": "ตี",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ี (ý)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tý"
+        },
+        {
+          "raw_syllable": "ห้า",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "há"
+        }
+      ]
     },
     {
       "id": "w_20_10",
@@ -90,7 +302,33 @@
       "cz": "šest hodin",
       "sk": "šesť hodín",
       "czph": "hok móng čau",
-      "skph": "hok móng čau"
+      "skph": "hok móng čau",
+      "syllables": [
+        {
+          "raw_syllable": "หก",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "hok"
+        },
+        {
+          "raw_syllable": "โมง",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "móng"
+        },
+        {
+          "raw_syllable": "เช้า",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "čao"
+        }
+      ]
     },
     {
       "id": "w_20_11",
@@ -98,7 +336,33 @@
       "cz": "sedm hodin",
       "sk": "sedem hodín",
       "czph": "džet móng čau",
-      "skph": "džet móng čau"
+      "skph": "džet móng čau",
+      "syllables": [
+        {
+          "raw_syllable": "เจ็ด",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "džet"
+        },
+        {
+          "raw_syllable": "โมง",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "móng"
+        },
+        {
+          "raw_syllable": "เช้า",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "čao"
+        }
+      ]
     },
     {
       "id": "w_20_12",
@@ -106,7 +370,33 @@
       "cz": "osm hodin",
       "sk": "osem hodín",
       "czph": "paét móng čau",
-      "skph": "paét móng čau"
+      "skph": "paét móng čau",
+      "syllables": [
+        {
+          "raw_syllable": "แปด",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "pét"
+        },
+        {
+          "raw_syllable": "โมง",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "móng"
+        },
+        {
+          "raw_syllable": "เช้า",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "čao"
+        }
+      ]
     },
     {
       "id": "w_20_13",
@@ -114,7 +404,33 @@
       "cz": "devět hodin",
       "sk": "devět hodin",
       "czph": "kau móng čau",
-      "skph": "kau móng čau"
+      "skph": "kau móng čau",
+      "syllables": [
+        {
+          "raw_syllable": "เก้า",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "kao"
+        },
+        {
+          "raw_syllable": "โมง",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "móng"
+        },
+        {
+          "raw_syllable": "เช้า",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "čao"
+        }
+      ]
     },
     {
       "id": "w_20_14",
@@ -122,7 +438,33 @@
       "cz": "deset hodin",
       "sk": "desať hodín",
       "czph": "sip móng čau",
-      "skph": "sip móng čau"
+      "skph": "sip móng čau",
+      "syllables": [
+        {
+          "raw_syllable": "สิบ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "sip"
+        },
+        {
+          "raw_syllable": "โมง",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "móng"
+        },
+        {
+          "raw_syllable": "เช้า",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "čao"
+        }
+      ]
     },
     {
       "id": "w_20_15",
@@ -130,7 +472,41 @@
       "cz": "jedenáct hodin",
       "sk": "jedenásť hodín",
       "czph": "sip et móng čau",
-      "skph": "sip et móng čau"
+      "skph": "sip et móng čau",
+      "syllables": [
+        {
+          "raw_syllable": "สิบ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "sip"
+        },
+        {
+          "raw_syllable": "เอ็ด",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "et"
+        },
+        {
+          "raw_syllable": "โมง",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "móng"
+        },
+        {
+          "raw_syllable": "เช้า",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "čao"
+        }
+      ]
     },
     {
       "id": "w_20_16",
@@ -138,7 +514,25 @@
       "cz": "dvanáct hod., poledne",
       "sk": "dvanásť hod., polednie",
       "czph": "thýjang",
-      "skph": "thýjang"
+      "skph": "thýjang",
+      "syllables": [
+        {
+          "raw_syllable": "เทีย",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "เีย (ia)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "thia"
+        },
+        {
+          "raw_syllable": "ง",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ga"
+        }
+      ]
     },
     {
       "id": "w_20_17",
@@ -146,7 +540,25 @@
       "cz": "třináct hodin",
       "sk": "trinásť hodín",
       "czph": "báj móng",
-      "skph": "báj móng"
+      "skph": "báj móng",
+      "syllables": [
+        {
+          "raw_syllable": "บ่าย",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "่",
+          "transcribed_syllable": "báj"
+        },
+        {
+          "raw_syllable": "โมง",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "móng"
+        }
+      ]
     },
     {
       "id": "w_20_18",
@@ -154,7 +566,33 @@
       "cz": "čtrnáct hodin",
       "sk": "štrnásť hodín",
       "czph": "báj sóng móng",
-      "skph": "báj sóng móng"
+      "skph": "báj sóng móng",
+      "syllables": [
+        {
+          "raw_syllable": "บ่าย",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "่",
+          "transcribed_syllable": "báj"
+        },
+        {
+          "raw_syllable": "สอง",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "sóng"
+        },
+        {
+          "raw_syllable": "โมง",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "móng"
+        }
+      ]
     },
     {
       "id": "w_20_19",
@@ -162,7 +600,49 @@
       "cz": "patnáct hodin",
       "sk": "patnáct hodin",
       "czph": "báj sám móng",
-      "skph": "báj sám móng"
+      "skph": "báj sám móng",
+      "syllables": [
+        {
+          "raw_syllable": "บ่าย",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "่",
+          "transcribed_syllable": "báj"
+        },
+        {
+          "raw_syllable": "สา",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sá"
+        },
+        {
+          "raw_syllable": "ม",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ma"
+        },
+        {
+          "raw_syllable": "โน",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "nó"
+        },
+        {
+          "raw_syllable": "ง",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ga"
+        }
+      ]
     }
   ],
   "sentences": [

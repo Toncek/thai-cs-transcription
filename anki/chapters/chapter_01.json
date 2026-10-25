@@ -10,7 +10,33 @@
       "cz": "dobrý den",
       "sk": "dobrý deň",
       "czph": "savat dý",
-      "skph": "savat dý"
+      "skph": "savat dý",
+      "syllables": [
+        {
+          "raw_syllable": "ส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "วัส",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ส (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "vat"
+        },
+        {
+          "raw_syllable": "ดี",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "ี (ý)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dý"
+        }
+      ]
     },
     {
       "id": "w_1_1",
@@ -18,7 +44,17 @@
       "cz": "ano / částice (muži)",
       "sk": "áno / častica (muži)",
       "czph": "khrap",
-      "skph": "khrap"
+      "skph": "khrap",
+      "syllables": [
+        {
+          "raw_syllable": "ครับ",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "รั (ra)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "khrap"
+        }
+      ]
     },
     {
       "id": "w_1_2",
@@ -26,7 +62,25 @@
       "cz": "ano / částice (ženy)",
       "sk": "áno / častica (ženy)",
       "czph": "kha",
-      "skph": "kha"
+      "skph": "kha",
+      "syllables": [
+        {
+          "raw_syllable": "ค่",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "kha"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        }
+      ]
     },
     {
       "id": "w_1_3",
@@ -34,7 +88,25 @@
       "cz": "děkuji",
       "sk": "ďakujem",
       "czph": "khóp khun",
-      "skph": "khóp khun"
+      "skph": "khóp khun",
+      "syllables": [
+        {
+          "raw_syllable": "ขอบ",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "khóp"
+        },
+        {
+          "raw_syllable": "คุณ",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ณ (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "khun"
+        }
+      ]
     },
     {
       "id": "w_1_4",
@@ -42,7 +114,25 @@
       "cz": "promiňte",
       "sk": "prepáčte",
       "czph": "khó thót",
-      "skph": "khó thót"
+      "skph": "khó thót",
+      "syllables": [
+        {
+          "raw_syllable": "ขอ",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khó"
+        },
+        {
+          "raw_syllable": "โทษ",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ษ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "thót"
+        }
+      ]
     },
     {
       "id": "w_1_5",
@@ -50,7 +140,33 @@
       "cz": "to nic, není zač",
       "sk": "to nič, niet za čo",
       "czph": "maj pen raj",
-      "skph": "maj pen raj"
+      "skph": "maj pen raj",
+      "syllables": [
+        {
+          "raw_syllable": "ไม่",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "maj"
+        },
+        {
+          "raw_syllable": "เป็น",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "pen"
+        },
+        {
+          "raw_syllable": "ไร",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "raj"
+        }
+      ]
     },
     {
       "id": "w_1_6",
@@ -58,7 +174,25 @@
       "cz": "na shledanou",
       "sk": "dovidenia",
       "czph": "lá kón",
-      "skph": "lá kón"
+      "skph": "lá kón",
+      "syllables": [
+        {
+          "raw_syllable": "ลา",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "lá"
+        },
+        {
+          "raw_syllable": "ก่อน",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "น (n)",
+          "tone_mark": "่",
+          "transcribed_syllable": "kón"
+        }
+      ]
     },
     {
       "id": "w_1_7",
@@ -66,7 +200,41 @@
       "cz": "jak se máte?",
       "sk": "ako sa máte?",
       "czph": "sabáj dý maj",
-      "skph": "sabáj dý maj"
+      "skph": "sabáj dý maj",
+      "syllables": [
+        {
+          "raw_syllable": "ส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "บาย",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "báj"
+        },
+        {
+          "raw_syllable": "ดี",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "ี (ý)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dý"
+        },
+        {
+          "raw_syllable": "ไหม",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "maj"
+        }
+      ]
     },
     {
       "id": "w_1_8",
@@ -74,7 +242,33 @@
       "cz": "mám se dobře",
       "sk": "mám sa dobre",
       "czph": "sabáj dý",
-      "skph": "sabáj dý"
+      "skph": "sabáj dý",
+      "syllables": [
+        {
+          "raw_syllable": "ส",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sa"
+        },
+        {
+          "raw_syllable": "บาย",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "báj"
+        },
+        {
+          "raw_syllable": "ดี",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "ี (ý)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dý"
+        }
+      ]
     },
     {
       "id": "w_1_9",
@@ -82,7 +276,57 @@
       "cz": "těší mě",
       "sk": "teší ma",
       "czph": "jin dý thí daj rú (džak)",
-      "skph": "jin dý thí daj rú (džak)"
+      "skph": "jin dý thí daj rú (džak)",
+      "syllables": [
+        {
+          "raw_syllable": "ยิน",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "jin"
+        },
+        {
+          "raw_syllable": "ดี",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "ี (ý)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dý"
+        },
+        {
+          "raw_syllable": "ที่",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "thí"
+        },
+        {
+          "raw_syllable": "ได้",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "daj"
+        },
+        {
+          "raw_syllable": "รู้",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "rú"
+        },
+        {
+          "raw_syllable": "จัก",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "džak"
+        }
+      ]
     },
     {
       "id": "w_1_10",
@@ -90,7 +334,17 @@
       "cz": "ano",
       "sk": "áno",
       "czph": "čaj",
-      "skph": "čaj"
+      "skph": "čaj",
+      "syllables": [
+        {
+          "raw_syllable": "ใช่",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "ใ (aj)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "čaj"
+        }
+      ]
     },
     {
       "id": "w_1_11",
@@ -98,7 +352,25 @@
       "cz": "ne",
       "sk": "nie",
       "czph": "maj čaj",
-      "skph": "maj čaj"
+      "skph": "maj čaj",
+      "syllables": [
+        {
+          "raw_syllable": "ไม่",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "maj"
+        },
+        {
+          "raw_syllable": "ใช่",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "ใ (aj)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "čaj"
+        }
+      ]
     },
     {
       "id": "w_1_12",
@@ -106,7 +378,33 @@
       "cz": "na viděnou",
       "sk": "do videnia",
       "czph": "phop kan maj",
-      "skph": "phop kan maj"
+      "skph": "phop kan maj",
+      "syllables": [
+        {
+          "raw_syllable": "พบ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "phop"
+        },
+        {
+          "raw_syllable": "กัน",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "kan"
+        },
+        {
+          "raw_syllable": "ใหม่",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ใ (aj)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "maj"
+        }
+      ]
     },
     {
       "id": "w_1_13",
@@ -114,7 +412,33 @@
       "cz": "hodně štěstí",
       "sk": "veľa šťastia",
       "czph": "čó khadý",
-      "skph": "čó khadý"
+      "skph": "čó khadý",
+      "syllables": [
+        {
+          "raw_syllable": "โช",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "čó"
+        },
+        {
+          "raw_syllable": "ค",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "kha"
+        },
+        {
+          "raw_syllable": "ดี",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "ี (ý)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dý"
+        }
+      ]
     },
     {
       "id": "w_1_14",
@@ -122,7 +446,17 @@
       "cz": "já (ženy)",
       "sk": "ja (ženy)",
       "czph": "čan",
-      "skph": "čan"
+      "skph": "čan",
+      "syllables": [
+        {
+          "raw_syllable": "ฉัน",
+          "initial_consonant": "ฉ (č)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "čan"
+        }
+      ]
     },
     {
       "id": "w_1_15",
@@ -130,7 +464,17 @@
       "cz": "já (muži)",
       "sk": "ja (muži)",
       "czph": "phom",
-      "skph": "phom"
+      "skph": "phom",
+      "syllables": [
+        {
+          "raw_syllable": "ผม",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "phom"
+        }
+      ]
     },
     {
       "id": "w_1_16",
@@ -138,7 +482,17 @@
       "cz": "vy / ty",
       "sk": "vy / ty",
       "czph": "khun",
-      "skph": "khun"
+      "skph": "khun",
+      "syllables": [
+        {
+          "raw_syllable": "คุณ",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ณ (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "khun"
+        }
+      ]
     },
     {
       "id": "w_1_17",
@@ -146,7 +500,17 @@
       "cz": "on / ona",
       "sk": "on / ona",
       "czph": "khau",
-      "skph": "khau"
+      "skph": "khau",
+      "syllables": [
+        {
+          "raw_syllable": "เขา",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khao"
+        }
+      ]
     },
     {
       "id": "w_1_18",
@@ -154,7 +518,17 @@
       "cz": "my",
       "sk": "my",
       "czph": "rao",
-      "skph": "rao"
+      "skph": "rao",
+      "syllables": [
+        {
+          "raw_syllable": "เรา",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rao"
+        }
+      ]
     },
     {
       "id": "w_1_19",
@@ -162,7 +536,17 @@
       "cz": "potkat",
       "sk": "stretnúť",
       "czph": "phop",
-      "skph": "phop"
+      "skph": "phop",
+      "syllables": [
+        {
+          "raw_syllable": "พบ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "phop"
+        }
+      ]
     }
   ],
   "sentences": [

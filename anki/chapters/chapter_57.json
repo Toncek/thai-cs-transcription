@@ -10,7 +10,57 @@
       "cz": "zdravotní péče",
       "sk": "zdravotná starostlivosť",
       "czph": "kánraksá phajábán",
-      "skph": "kánraksá phajábán"
+      "skph": "kánraksá phajábán",
+      "syllables": [
+        {
+          "raw_syllable": "การ",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "kán"
+        },
+        {
+          "raw_syllable": "รัก",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "rak"
+        },
+        {
+          "raw_syllable": "ษา",
+          "initial_consonant": "ษ (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sá"
+        },
+        {
+          "raw_syllable": "พ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "pha"
+        },
+        {
+          "raw_syllable": "ยา",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "já"
+        },
+        {
+          "raw_syllable": "บาล",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ล (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bán"
+        }
+      ]
     },
     {
       "id": "w_57_1",
@@ -18,7 +68,49 @@
       "cz": "nemoc, choroba",
       "sk": "choroba",
       "czph": "kán džep púaj / rók",
-      "skph": "kán džep púaj / rók"
+      "skph": "kán džep púaj / rók",
+      "syllables": [
+        {
+          "raw_syllable": "การ",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "kán"
+        },
+        {
+          "raw_syllable": "เจ็บ",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "džep"
+        },
+        {
+          "raw_syllable": "ป็วย",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "็ว (ua)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "puaj"
+        },
+        {
+          "raw_syllable": "/",
+          "initial_consonant": "",
+          "vowel_pattern": "/",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "/"
+        },
+        {
+          "raw_syllable": "โรค",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ค (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "rók"
+        }
+      ]
     },
     {
       "id": "w_57_2",
@@ -26,7 +118,33 @@
       "cz": "přenosná nemoc",
       "sk": "přenosná nemoc",
       "czph": "rók tyt tó",
-      "skph": "rók tyt tó"
+      "skph": "rók tyt tó",
+      "syllables": [
+        {
+          "raw_syllable": "โรค",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ค (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "rók"
+        },
+        {
+          "raw_syllable": "ติด",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "tyt"
+        },
+        {
+          "raw_syllable": "ต่อ",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "tó"
+        }
+      ]
     },
     {
       "id": "w_57_3",
@@ -34,7 +152,25 @@
       "cz": "bakterie",
       "sk": "baktérie",
       "czph": "čúa rók",
-      "skph": "čúa rók"
+      "skph": "čúa rók",
+      "syllables": [
+        {
+          "raw_syllable": "เชื้อ",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "čúa"
+        },
+        {
+          "raw_syllable": "โรค",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ค (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "rók"
+        }
+      ]
     },
     {
       "id": "w_57_4",
@@ -42,7 +178,25 @@
       "cz": "plíseň (med.)",
       "sk": "pleseň (med.)",
       "czph": "čúa rá",
-      "skph": "čúa rá"
+      "skph": "čúa rá",
+      "syllables": [
+        {
+          "raw_syllable": "เชื้อ",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "čúa"
+        },
+        {
+          "raw_syllable": "รา",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rá"
+        }
+      ]
     },
     {
       "id": "w_57_5",
@@ -50,7 +204,33 @@
       "cz": "virus",
       "sk": "vírus",
       "czph": "čúa vajras",
-      "skph": "čúa vajras"
+      "skph": "čúa vajras",
+      "syllables": [
+        {
+          "raw_syllable": "เชื้อ",
+          "initial_consonant": "ช (č)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "čúa"
+        },
+        {
+          "raw_syllable": "ไว",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "vaj"
+        },
+        {
+          "raw_syllable": "รัส",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ส (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "rat"
+        }
+      ]
     },
     {
       "id": "w_57_6",
@@ -58,7 +238,49 @@
       "cz": "jedovatý",
       "sk": "jedovatý",
       "czph": "phyt (mí phyt)",
-      "skph": "phyt (mí phyt)"
+      "skph": "phyt (mí phyt)",
+      "syllables": [
+        {
+          "raw_syllable": "พิษ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ษ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "phit"
+        },
+        {
+          "raw_syllable": "(",
+          "initial_consonant": "",
+          "vowel_pattern": "(",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "("
+        },
+        {
+          "raw_syllable": "มี",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "mí"
+        },
+        {
+          "raw_syllable": "พิษ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ษ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "phit"
+        },
+        {
+          "raw_syllable": ")",
+          "initial_consonant": "",
+          "vowel_pattern": ")",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": ")"
+        }
+      ]
     },
     {
       "id": "w_57_7",
@@ -66,7 +288,33 @@
       "cz": "rakovina",
       "sk": "rakovina",
       "czph": "mareng",
-      "skph": "mareng"
+      "skph": "mareng",
+      "syllables": [
+        {
+          "raw_syllable": "ม",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ma"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "เร็ง",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "reng"
+        }
+      ]
     },
     {
       "id": "w_57_8",
@@ -74,7 +322,17 @@
       "cz": "mrtvola",
       "sk": "mrtvola",
       "czph": "sop",
-      "skph": "sop"
+      "skph": "sop",
+      "syllables": [
+        {
+          "raw_syllable": "ศพ",
+          "initial_consonant": "ศ (s)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "พ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "sop"
+        }
+      ]
     },
     {
       "id": "w_57_9",
@@ -82,7 +340,33 @@
       "cz": "chřipka",
       "sk": "chrípka",
       "czph": "khaj vat jaj",
-      "skph": "khaj vat jaj"
+      "skph": "khaj vat jaj",
+      "syllables": [
+        {
+          "raw_syllable": "ไข้",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "khaj"
+        },
+        {
+          "raw_syllable": "หวัด",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "vat"
+        },
+        {
+          "raw_syllable": "ใหญ่",
+          "initial_consonant": "ญ (j)",
+          "vowel_pattern": "ใ (aj)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "jaj"
+        }
+      ]
     },
     {
       "id": "w_57_10",
@@ -90,7 +374,65 @@
       "cz": "angína",
       "sk": "angína",
       "czph": "tomthónsin aksép",
-      "skph": "tomthónsin aksép"
+      "skph": "tomthónsin aksép",
+      "syllables": [
+        {
+          "raw_syllable": "ต่อม",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "่",
+          "transcribed_syllable": "tóm"
+        },
+        {
+          "raw_syllable": "ทอ",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "thó"
+        },
+        {
+          "raw_syllable": "ล",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "la"
+        },
+        {
+          "raw_syllable": "ซิ",
+          "initial_consonant": "ซ (s)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "si"
+        },
+        {
+          "raw_syllable": "ล",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "la"
+        },
+        {
+          "raw_syllable": "อัก",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "ak"
+        },
+        {
+          "raw_syllable": "เสบ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "sép"
+        }
+      ]
     },
     {
       "id": "w_57_11",
@@ -98,7 +440,33 @@
       "cz": "zápal plic",
       "sk": "zápal pľúc",
       "czph": "pót aksép",
-      "skph": "pót aksép"
+      "skph": "pót aksép",
+      "syllables": [
+        {
+          "raw_syllable": "ปอด",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "pót"
+        },
+        {
+          "raw_syllable": "อัก",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "ak"
+        },
+        {
+          "raw_syllable": "เสบ",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "sép"
+        }
+      ]
     },
     {
       "id": "w_57_12",
@@ -106,7 +474,49 @@
       "cz": "vysoký krevní tlak",
       "sk": "vysoký krvný tlak",
       "czph": "khvám dan lóhyt súng",
-      "skph": "khvám dan lóhyt súng"
+      "skph": "khvám dan lóhyt súng",
+      "syllables": [
+        {
+          "raw_syllable": "ความ",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "วา (uaá)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khuaám"
+        },
+        {
+          "raw_syllable": "ดัน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dan"
+        },
+        {
+          "raw_syllable": "โล",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ló"
+        },
+        {
+          "raw_syllable": "หิต",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "hit"
+        },
+        {
+          "raw_syllable": "สูง",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "súng"
+        }
+      ]
     },
     {
       "id": "w_57_13",
@@ -114,7 +524,49 @@
       "cz": "nízký krevní tlak",
       "sk": "nízky krvný tlak",
       "czph": "khvám dan lóhyt tam",
-      "skph": "khvám dan lóhyt tam"
+      "skph": "khvám dan lóhyt tam",
+      "syllables": [
+        {
+          "raw_syllable": "ความ",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "วา (uaá)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khuaám"
+        },
+        {
+          "raw_syllable": "ดัน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dan"
+        },
+        {
+          "raw_syllable": "โล",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ló"
+        },
+        {
+          "raw_syllable": "หิต",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "hit"
+        },
+        {
+          "raw_syllable": "ตํ่า",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ำ (am)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "tam"
+        }
+      ]
     },
     {
       "id": "w_57_14",
@@ -122,7 +574,33 @@
       "cz": "infarkt",
       "sk": "infarkt",
       "czph": "húa džaj váj",
-      "skph": "húa džaj váj"
+      "skph": "húa džaj váj",
+      "syllables": [
+        {
+          "raw_syllable": "หัว",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "ัว (úa)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "húa"
+        },
+        {
+          "raw_syllable": "ใจ",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "ใ (aj)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "džaj"
+        },
+        {
+          "raw_syllable": "วาย",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "váj"
+        }
+      ]
     },
     {
       "id": "w_57_15",
@@ -130,7 +608,33 @@
       "cz": "cukrovka",
       "sk": "cukrovka",
       "czph": "rók báu ván",
-      "skph": "rók báu ván"
+      "skph": "rók báu ván",
+      "syllables": [
+        {
+          "raw_syllable": "โรค",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ค (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "rók"
+        },
+        {
+          "raw_syllable": "เบา",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "bao"
+        },
+        {
+          "raw_syllable": "หวาน",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "ván"
+        }
+      ]
     },
     {
       "id": "w_57_16",
@@ -138,7 +642,73 @@
       "cz": "leukémie",
       "sk": "leukémia",
       "czph": "rók maréng naj metlóhyt",
-      "skph": "rók maréng naj metlóhyt"
+      "skph": "rók maréng naj metlóhyt",
+      "syllables": [
+        {
+          "raw_syllable": "โรค",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ค (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "rók"
+        },
+        {
+          "raw_syllable": "ม",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ma"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "เร็ง",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "reng"
+        },
+        {
+          "raw_syllable": "ใน",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "ใ (aj)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "naj"
+        },
+        {
+          "raw_syllable": "เม็ด",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "met"
+        },
+        {
+          "raw_syllable": "โล",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ló"
+        },
+        {
+          "raw_syllable": "หิต",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "hit"
+        }
+      ]
     },
     {
       "id": "w_57_17",
@@ -146,7 +716,41 @@
       "cz": "alergie",
       "sk": "alergia",
       "czph": "rók phúm phé",
-      "skph": "rók phúm phé"
+      "skph": "rók phúm phé",
+      "syllables": [
+        {
+          "raw_syllable": "โรค",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ค (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "rók"
+        },
+        {
+          "raw_syllable": "ภู",
+          "initial_consonant": "ภ (ph)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "phú"
+        },
+        {
+          "raw_syllable": "มิ",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "mi"
+        },
+        {
+          "raw_syllable": "แพ้",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "phé"
+        }
+      ]
     },
     {
       "id": "w_57_18",
@@ -154,7 +758,33 @@
       "cz": "neštovice",
       "sk": "kiahne",
       "czph": "khaj thóraphyt",
-      "skph": "khaj thóraphyt"
+      "skph": "khaj thóraphyt",
+      "syllables": [
+        {
+          "raw_syllable": "ไข้",
+          "initial_consonant": "ข (kh)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "khaj"
+        },
+        {
+          "raw_syllable": "ทร",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "thon"
+        },
+        {
+          "raw_syllable": "พิษ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ษ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "phit"
+        }
+      ]
     },
     {
       "id": "w_57_19",
@@ -162,7 +792,41 @@
       "cz": "obrna",
       "sk": " obrna",
       "czph": "rók pólió",
-      "skph": "rók pólió"
+      "skph": "rók pólió",
+      "syllables": [
+        {
+          "raw_syllable": "โรค",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "ค (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "rók"
+        },
+        {
+          "raw_syllable": "โป",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "pó"
+        },
+        {
+          "raw_syllable": "ลิ",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ly"
+        },
+        {
+          "raw_syllable": "โอ",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ó"
+        }
+      ]
     }
   ],
   "sentences": [

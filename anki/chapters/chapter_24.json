@@ -10,7 +10,33 @@
       "cz": "kalendář",
       "sk": "kalendár",
       "czph": "patythyn",
-      "skph": "patythyn"
+      "skph": "patythyn",
+      "syllables": [
+        {
+          "raw_syllable": "ป",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "pa"
+        },
+        {
+          "raw_syllable": "ฏิ",
+          "initial_consonant": "ฏ (t)",
+          "vowel_pattern": "ิ (y)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ty"
+        },
+        {
+          "raw_syllable": "ทิน",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "thin"
+        }
+      ]
     },
     {
       "id": "w_24_1",
@@ -18,7 +44,17 @@
       "cz": "měsíc",
       "sk": "mesiac",
       "czph": "dúan",
-      "skph": "dúan"
+      "skph": "dúan",
+      "syllables": [
+        {
+          "raw_syllable": "เดือน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dúan"
+        }
+      ]
     },
     {
       "id": "w_24_2",
@@ -26,7 +62,41 @@
       "cz": "leden",
       "sk": "leden",
       "czph": "dúan makarákhom",
-      "skph": "dúan makarákhom"
+      "skph": "dúan makarákhom",
+      "syllables": [
+        {
+          "raw_syllable": "เดือน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dúan"
+        },
+        {
+          "raw_syllable": "มก",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "mok"
+        },
+        {
+          "raw_syllable": "รา",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rá"
+        },
+        {
+          "raw_syllable": "คม",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khom"
+        }
+      ]
     },
     {
       "id": "w_24_3",
@@ -34,7 +104,49 @@
       "cz": "únor",
       "sk": "február",
       "czph": "dúan kumpcháphan",
-      "skph": "dúan kumpcháphan"
+      "skph": "dúan kumpcháphan",
+      "syllables": [
+        {
+          "raw_syllable": "เดือน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dúan"
+        },
+        {
+          "raw_syllable": "กุม",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "kum"
+        },
+        {
+          "raw_syllable": "ภา",
+          "initial_consonant": "ภ (ph)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "phá"
+        },
+        {
+          "raw_syllable": "พัน",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "phan"
+        },
+        {
+          "raw_syllable": "ธ์",
+          "initial_consonant": "ธ (th)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "์",
+          "transcribed_syllable": "tha"
+        }
+      ]
     },
     {
       "id": "w_24_4",
@@ -42,7 +154,41 @@
       "cz": "březen",
       "sk": "marec",
       "czph": "dúan mínákhom",
-      "skph": "dúan mínákhom"
+      "skph": "dúan mínákhom",
+      "syllables": [
+        {
+          "raw_syllable": "เดือน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dúan"
+        },
+        {
+          "raw_syllable": "มี",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "mí"
+        },
+        {
+          "raw_syllable": "นา",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ná"
+        },
+        {
+          "raw_syllable": "คม",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khom"
+        }
+      ]
     },
     {
       "id": "w_24_5",
@@ -50,7 +196,41 @@
       "cz": "duben",
       "sk": "apríl",
       "czph": "dúan mésájon",
-      "skph": "dúan mésájon"
+      "skph": "dúan mésájon",
+      "syllables": [
+        {
+          "raw_syllable": "เดือน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dúan"
+        },
+        {
+          "raw_syllable": "เม",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "mé"
+        },
+        {
+          "raw_syllable": "ษา",
+          "initial_consonant": "ษ (s)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "sá"
+        },
+        {
+          "raw_syllable": "ยน",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "jon"
+        }
+      ]
     },
     {
       "id": "w_24_6",
@@ -58,7 +238,41 @@
       "cz": "květen",
       "sk": "máj",
       "czph": "dúan phrútsaphákhom",
-      "skph": "dúan phrútsaphákhom"
+      "skph": "dúan phrútsaphákhom",
+      "syllables": [
+        {
+          "raw_syllable": "เดือน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dúan"
+        },
+        {
+          "raw_syllable": "พฦษ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "ฦ (?)",
+          "final_consonant": "ษ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "ph?t"
+        },
+        {
+          "raw_syllable": "ภา",
+          "initial_consonant": "ภ (ph)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "phá"
+        },
+        {
+          "raw_syllable": "คม",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khom"
+        }
+      ]
     },
     {
       "id": "w_24_7",
@@ -66,7 +280,49 @@
       "cz": "červen",
       "sk": "jún",
       "czph": "dúan mithunájon",
-      "skph": "dúan mithunájon"
+      "skph": "dúan mithunájon",
+      "syllables": [
+        {
+          "raw_syllable": "เดือน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dúan"
+        },
+        {
+          "raw_syllable": "มิ",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "mi"
+        },
+        {
+          "raw_syllable": "ถุ",
+          "initial_consonant": "ถ (th)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "thu"
+        },
+        {
+          "raw_syllable": "นา",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ná"
+        },
+        {
+          "raw_syllable": "ยน",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "jon"
+        }
+      ]
     },
     {
       "id": "w_24_8",
@@ -74,7 +330,41 @@
       "cz": "červenec",
       "sk": "červenec",
       "czph": "dúan karakadákhom",
-      "skph": "dúan karakadákhom"
+      "skph": "dúan karakadákhom",
+      "syllables": [
+        {
+          "raw_syllable": "เดือน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dúan"
+        },
+        {
+          "raw_syllable": "กรก",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ร (r)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "krk"
+        },
+        {
+          "raw_syllable": "ฎา",
+          "initial_consonant": "ฎ (d)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dá"
+        },
+        {
+          "raw_syllable": "คม",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khom"
+        }
+      ]
     },
     {
       "id": "w_24_9",
@@ -82,7 +372,41 @@
       "cz": "srpen",
       "sk": "august",
       "czph": "dúan singhákhom",
-      "skph": "dúan singhákhom"
+      "skph": "dúan singhákhom",
+      "syllables": [
+        {
+          "raw_syllable": "เดือน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dúan"
+        },
+        {
+          "raw_syllable": "สิง",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "sing"
+        },
+        {
+          "raw_syllable": "หา",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "há"
+        },
+        {
+          "raw_syllable": "คม",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khom"
+        }
+      ]
     },
     {
       "id": "w_24_10",
@@ -90,7 +414,41 @@
       "cz": "září",
       "sk": "september",
       "czph": "dúan kanjájon",
-      "skph": "dúan kanjájon"
+      "skph": "dúan kanjájon",
+      "syllables": [
+        {
+          "raw_syllable": "เดือน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dúan"
+        },
+        {
+          "raw_syllable": "กัน",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "kan"
+        },
+        {
+          "raw_syllable": "ยา",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "já"
+        },
+        {
+          "raw_syllable": "ยน",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "jon"
+        }
+      ]
     },
     {
       "id": "w_24_11",
@@ -98,7 +456,41 @@
       "cz": "říjen",
       "sk": "október",
       "czph": "dúan tulákhom",
-      "skph": "dúan tulákhom"
+      "skph": "dúan tulákhom",
+      "syllables": [
+        {
+          "raw_syllable": "เดือน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dúan"
+        },
+        {
+          "raw_syllable": "ตุ",
+          "initial_consonant": "ต (t)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tu"
+        },
+        {
+          "raw_syllable": "ลา",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "lá"
+        },
+        {
+          "raw_syllable": "คม",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khom"
+        }
+      ]
     },
     {
       "id": "w_24_12",
@@ -106,7 +498,49 @@
       "cz": "listopad",
       "sk": "november",
       "czph": "dúan phrutsadžikájon",
-      "skph": "dúan phrutsadžikájon"
+      "skph": "dúan phrutsadžikájon",
+      "syllables": [
+        {
+          "raw_syllable": "เดือน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dúan"
+        },
+        {
+          "raw_syllable": "พฦศ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "ฦ (?)",
+          "final_consonant": "ศ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "ph?t"
+        },
+        {
+          "raw_syllable": "จิ",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dži"
+        },
+        {
+          "raw_syllable": "กาย",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "káj"
+        },
+        {
+          "raw_syllable": "น",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "na"
+        }
+      ]
     },
     {
       "id": "w_24_13",
@@ -114,7 +548,41 @@
       "cz": "prosinec",
       "sk": "december",
       "czph": "dúan thanvákhom",
-      "skph": "dúan thanvákhom"
+      "skph": "dúan thanvákhom",
+      "syllables": [
+        {
+          "raw_syllable": "เดือน",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "เือ (úa)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "dúan"
+        },
+        {
+          "raw_syllable": "ธัน",
+          "initial_consonant": "ธ (th)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "than"
+        },
+        {
+          "raw_syllable": "วา",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "vá"
+        },
+        {
+          "raw_syllable": "คม",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ม (m)",
+          "tone_mark": "",
+          "transcribed_syllable": "khom"
+        }
+      ]
     },
     {
       "id": "w_24_14",
@@ -122,7 +590,17 @@
       "cz": "den",
       "sk": "deň",
       "czph": "van",
-      "skph": "van"
+      "skph": "van",
+      "syllables": [
+        {
+          "raw_syllable": "วัน",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "van"
+        }
+      ]
     },
     {
       "id": "w_24_15",
@@ -130,7 +608,41 @@
       "cz": "neděle",
       "sk": "nedeľa",
       "czph": "van áthyt",
-      "skph": "van áthyt"
+      "skph": "van áthyt",
+      "syllables": [
+        {
+          "raw_syllable": "วัน",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "van"
+        },
+        {
+          "raw_syllable": "อา",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "á"
+        },
+        {
+          "raw_syllable": "ทิต",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "thit"
+        },
+        {
+          "raw_syllable": "ย์",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "์",
+          "transcribed_syllable": "ja"
+        }
+      ]
     },
     {
       "id": "w_24_16",
@@ -138,7 +650,33 @@
       "cz": "pondělí",
       "sk": "pondelok",
       "czph": "van džan",
-      "skph": "van džan"
+      "skph": "van džan",
+      "syllables": [
+        {
+          "raw_syllable": "วัน",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "van"
+        },
+        {
+          "raw_syllable": "จัน",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "džan"
+        },
+        {
+          "raw_syllable": "ทร์",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "์",
+          "transcribed_syllable": "thon"
+        }
+      ]
     },
     {
       "id": "w_24_17",
@@ -146,7 +684,33 @@
       "cz": "úterý",
       "sk": "utorok",
       "czph": "van anghán",
-      "skph": "van anghán"
+      "skph": "van anghán",
+      "syllables": [
+        {
+          "raw_syllable": "วัน",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "van"
+        },
+        {
+          "raw_syllable": "อัง",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "ang"
+        },
+        {
+          "raw_syllable": "คาร",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "khán"
+        }
+      ]
     },
     {
       "id": "w_24_18",
@@ -154,7 +718,25 @@
       "cz": "středa",
       "sk": "streda",
       "czph": "van phut",
-      "skph": "van phut"
+      "skph": "van phut",
+      "syllables": [
+        {
+          "raw_syllable": "วัน",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "van"
+        },
+        {
+          "raw_syllable": "พุธ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ธ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "phut"
+        }
+      ]
     },
     {
       "id": "w_24_19",
@@ -162,7 +744,49 @@
       "cz": "čtvrtek",
       "sk": "čtvrtek",
       "czph": "van pharuhat sabodý",
-      "skph": "van pharuhat sabodý"
+      "skph": "van pharuhat sabodý",
+      "syllables": [
+        {
+          "raw_syllable": "วัน",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "van"
+        },
+        {
+          "raw_syllable": "พฦ",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ฦ (?)",
+          "tone_mark": "",
+          "transcribed_syllable": "pho?"
+        },
+        {
+          "raw_syllable": "หัส",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ส (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "hat"
+        },
+        {
+          "raw_syllable": "บ",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "bo"
+        },
+        {
+          "raw_syllable": "ดี",
+          "initial_consonant": "ด (d)",
+          "vowel_pattern": "ี (ý)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dý"
+        }
+      ]
     }
   ],
   "sentences": [

@@ -10,7 +10,25 @@
       "cz": "zvířata",
       "sk": "zvieratá",
       "czph": "sat",
-      "skph": "sat"
+      "skph": "sat",
+      "syllables": [
+        {
+          "raw_syllable": "สัต",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "sat"
+        },
+        {
+          "raw_syllable": "ว์",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "์",
+          "transcribed_syllable": "va"
+        }
+      ]
     },
     {
       "id": "w_63_1",
@@ -18,7 +36,33 @@
       "cz": "ptáci",
       "sk": "vtáky",
       "czph": "sat pik",
-      "skph": "sat pik"
+      "skph": "sat pik",
+      "syllables": [
+        {
+          "raw_syllable": "สัต",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ต (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "sat"
+        },
+        {
+          "raw_syllable": "ว์",
+          "initial_consonant": "ว (v)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "์",
+          "transcribed_syllable": "va"
+        },
+        {
+          "raw_syllable": "ปก",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "pok"
+        }
+      ]
     },
     {
       "id": "w_63_2",
@@ -26,7 +70,41 @@
       "cz": "orel",
       "sk": "orel",
       "czph": "nok insí",
-      "skph": "nok insí"
+      "skph": "nok insí",
+      "syllables": [
+        {
+          "raw_syllable": "นก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nok"
+        },
+        {
+          "raw_syllable": "อิน",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "in"
+        },
+        {
+          "raw_syllable": "ท",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "tha"
+        },
+        {
+          "raw_syllable": "รี",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rí"
+        }
+      ]
     },
     {
       "id": "w_63_3",
@@ -34,7 +112,25 @@
       "cz": "dráp, pařát",
       "sk": "dráp, pařát",
       "czph": "unglep",
-      "skph": "unglep"
+      "skph": "unglep",
+      "syllables": [
+        {
+          "raw_syllable": "อุ้ง",
+          "initial_consonant": "อ ()",
+          "vowel_pattern": "ุ (u)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "ung"
+        },
+        {
+          "raw_syllable": "เล็บ",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "เ็ (e)",
+          "final_consonant": "บ (p)",
+          "tone_mark": "",
+          "transcribed_syllable": "lep"
+        }
+      ]
     },
     {
       "id": "w_63_4",
@@ -42,7 +138,41 @@
       "cz": "zobák",
       "sk": "zobák",
       "czph": "džangój pák",
-      "skph": "džangój pák"
+      "skph": "džangój pák",
+      "syllables": [
+        {
+          "raw_syllable": "จ",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "dža"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "งอย",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ย (j)",
+          "tone_mark": "",
+          "transcribed_syllable": "gój"
+        },
+        {
+          "raw_syllable": "ปาก",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "pák"
+        }
+      ]
     },
     {
       "id": "w_63_5",
@@ -50,7 +180,17 @@
       "cz": "křídlo",
       "sk": "krídlo",
       "czph": "pík",
-      "skph": "pík"
+      "skph": "pík",
+      "syllables": [
+        {
+          "raw_syllable": "ปก",
+          "initial_consonant": "ป (p)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "pok"
+        }
+      ]
     },
     {
       "id": "w_63_6",
@@ -58,7 +198,49 @@
       "cz": "pštros",
       "sk": "pštros",
       "czph": "nok kradžók thét",
-      "skph": "nok kradžók thét"
+      "skph": "nok kradžók thét",
+      "syllables": [
+        {
+          "raw_syllable": "นก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nok"
+        },
+        {
+          "raw_syllable": "กร",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ร (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "kon"
+        },
+        {
+          "raw_syllable": "ะ",
+          "initial_consonant": "",
+          "vowel_pattern": "ะ",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "a"
+        },
+        {
+          "raw_syllable": "จอก",
+          "initial_consonant": "จ (dž)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "džók"
+        },
+        {
+          "raw_syllable": "เทศ",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "ศ (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "thét"
+        }
+      ]
     },
     {
       "id": "w_63_7",
@@ -66,7 +248,17 @@
       "cz": "jestřáb",
       "sk": "jastrab",
       "czph": "íjau",
-      "skph": "íjau"
+      "skph": "íjau",
+      "syllables": [
+        {
+          "raw_syllable": "เหยี่ยว",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "เีย (ia)",
+          "final_consonant": "ว (u)",
+          "tone_mark": "่",
+          "transcribed_syllable": "jiau"
+        }
+      ]
     },
     {
       "id": "w_63_8",
@@ -74,7 +266,25 @@
       "cz": "sova",
       "sk": "sova",
       "czph": "nok húk",
-      "skph": "nok húk"
+      "skph": "nok húk",
+      "syllables": [
+        {
+          "raw_syllable": "นก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nok"
+        },
+        {
+          "raw_syllable": "ฮูก",
+          "initial_consonant": "ฮ (h)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "húk"
+        }
+      ]
     },
     {
       "id": "w_63_9",
@@ -82,7 +292,57 @@
       "cz": "plameňák",
       "sk": "plameniak",
       "czph": "nok flámingkó",
-      "skph": "nok flámingkó"
+      "skph": "nok flámingkó",
+      "syllables": [
+        {
+          "raw_syllable": "นก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nok"
+        },
+        {
+          "raw_syllable": "ฟ",
+          "initial_consonant": "ฟ (f)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "fa"
+        },
+        {
+          "raw_syllable": "ลา",
+          "initial_consonant": "ล (l)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "lá"
+        },
+        {
+          "raw_syllable": "มิ",
+          "initial_consonant": "ม (m)",
+          "vowel_pattern": "ิ (i)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "mi"
+        },
+        {
+          "raw_syllable": "ง",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "ga"
+        },
+        {
+          "raw_syllable": "โก้",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "โ (ó)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "kó"
+        }
+      ]
     },
     {
       "id": "w_63_10",
@@ -90,7 +350,33 @@
       "cz": "plovací blány",
       "sk": "plávacie blany",
       "czph": "phangphút tháu",
-      "skph": "phangphút tháu"
+      "skph": "phangphút tháu",
+      "syllables": [
+        {
+          "raw_syllable": "พัง",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "ั (a)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "phang"
+        },
+        {
+          "raw_syllable": "ผืด",
+          "initial_consonant": "ผ (ph)",
+          "vowel_pattern": "ื (ú)",
+          "final_consonant": "ด (t)",
+          "tone_mark": "",
+          "transcribed_syllable": "phút"
+        },
+        {
+          "raw_syllable": "เท้า",
+          "initial_consonant": "ท (th)",
+          "vowel_pattern": "เา (ao)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "thao"
+        }
+      ]
     },
     {
       "id": "w_63_11",
@@ -98,7 +384,25 @@
       "cz": "páv",
       "sk": "páv",
       "czph": "nok júng",
-      "skph": "nok júng"
+      "skph": "nok júng",
+      "syllables": [
+        {
+          "raw_syllable": "นก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nok"
+        },
+        {
+          "raw_syllable": "ยูง",
+          "initial_consonant": "ย (j)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "júng"
+        }
+      ]
     },
     {
       "id": "w_63_12",
@@ -106,7 +410,17 @@
       "cz": "hřebínek, chochol",
       "sk": "hrebienok, chochol",
       "czph": "ngón",
-      "skph": "ngón"
+      "skph": "ngón",
+      "syllables": [
+        {
+          "raw_syllable": "หงอน",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "อ (ó)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "gón"
+        }
+      ]
     },
     {
       "id": "w_63_13",
@@ -114,7 +428,25 @@
       "cz": "sup, kondor",
       "sk": "sup, kondor",
       "czph": "nok réng",
-      "skph": "nok réng"
+      "skph": "nok réng",
+      "syllables": [
+        {
+          "raw_syllable": "นก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nok"
+        },
+        {
+          "raw_syllable": "แร้ง",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "้",
+          "transcribed_syllable": "réng"
+        }
+      ]
     },
     {
       "id": "w_63_14",
@@ -122,7 +454,33 @@
       "cz": "tučňák",
       "sk": "tučňák",
       "czph": "nok phenkvin",
-      "skph": "nok phenkvin"
+      "skph": "nok phenkvin",
+      "syllables": [
+        {
+          "raw_syllable": "นก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nok"
+        },
+        {
+          "raw_syllable": "เพน",
+          "initial_consonant": "พ (ph)",
+          "vowel_pattern": "เ (é)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "phén"
+        },
+        {
+          "raw_syllable": "กวิน",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "วิ (uai)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "kuain"
+        }
+      ]
     },
     {
       "id": "w_63_15",
@@ -130,7 +488,25 @@
       "cz": "bažant",
       "sk": "bažant",
       "czph": "kaj fá",
-      "skph": "kaj fá"
+      "skph": "kaj fá",
+      "syllables": [
+        {
+          "raw_syllable": "ไก่",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "kaj"
+        },
+        {
+          "raw_syllable": "ฟ้า",
+          "initial_consonant": "ฟ (f)",
+          "vowel_pattern": "า (á)",
+          "final_consonant": "",
+          "tone_mark": "้",
+          "transcribed_syllable": "fá"
+        }
+      ]
     },
     {
       "id": "w_63_16",
@@ -138,7 +514,25 @@
       "cz": "krocan",
       "sk": "krocan",
       "czph": "kaj nguang",
-      "skph": "kaj nguang"
+      "skph": "kaj nguang",
+      "syllables": [
+        {
+          "raw_syllable": "ไก่",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "ไ (aj)",
+          "final_consonant": "",
+          "tone_mark": "่",
+          "transcribed_syllable": "kaj"
+        },
+        {
+          "raw_syllable": "งวง",
+          "initial_consonant": "ง (g)",
+          "vowel_pattern": "ว (ua)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "guang"
+        }
+      ]
     },
     {
       "id": "w_63_17",
@@ -146,7 +540,25 @@
       "cz": "labuť",
       "sk": "labuť",
       "czph": "hong",
-      "skph": "hong"
+      "skph": "hong",
+      "syllables": [
+        {
+          "raw_syllable": "หง",
+          "initial_consonant": "ห (h)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ง (ng)",
+          "tone_mark": "",
+          "transcribed_syllable": "hong"
+        },
+        {
+          "raw_syllable": "ส์",
+          "initial_consonant": "ส (s)",
+          "vowel_pattern": "(implicit 'a') (a)",
+          "final_consonant": "",
+          "tone_mark": "์",
+          "transcribed_syllable": "sa"
+        }
+      ]
     },
     {
       "id": "w_63_18",
@@ -154,7 +566,41 @@
       "cz": "kanárek",
       "sk": "kanárek",
       "czph": "nok khýrýbún",
-      "skph": "nok khýrýbún"
+      "skph": "nok khýrýbún",
+      "syllables": [
+        {
+          "raw_syllable": "นก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nok"
+        },
+        {
+          "raw_syllable": "คี",
+          "initial_consonant": "ค (kh)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "khí"
+        },
+        {
+          "raw_syllable": "รี",
+          "initial_consonant": "ร (r)",
+          "vowel_pattern": "ี (í)",
+          "final_consonant": "",
+          "tone_mark": "",
+          "transcribed_syllable": "rí"
+        },
+        {
+          "raw_syllable": "บูน",
+          "initial_consonant": "บ (b)",
+          "vowel_pattern": "ู (ú)",
+          "final_consonant": "น (n)",
+          "tone_mark": "",
+          "transcribed_syllable": "bún"
+        }
+      ]
     },
     {
       "id": "w_63_19",
@@ -162,7 +608,25 @@
       "cz": "papoušek",
       "sk": "papagáj",
       "czph": "nok kaéu",
-      "skph": "nok kaéu"
+      "skph": "nok kaéu",
+      "syllables": [
+        {
+          "raw_syllable": "นก",
+          "initial_consonant": "น (n)",
+          "vowel_pattern": "(implicit 'o') (o)",
+          "final_consonant": "ก (k)",
+          "tone_mark": "",
+          "transcribed_syllable": "nok"
+        },
+        {
+          "raw_syllable": "แก้ว",
+          "initial_consonant": "ก (k)",
+          "vowel_pattern": "แ (é)",
+          "final_consonant": "ว (u)",
+          "tone_mark": "้",
+          "transcribed_syllable": "kéu"
+        }
+      ]
     }
   ],
   "sentences": [

@@ -50,3 +50,23 @@ def test_parse_syllables_silent_mark():
     # 3. ร is not added as final because next char is ์ (not consonant or leading vowel)
     # 4. Next syllable starts with ร, then ์ is added as following/silent.
     assert parse_syllables("การ์") == ["กา", "ร์"]
+
+def test_explain_word_structure():
+    from src.transcriber import explain_word_structure, load_rules
+    rules = load_rules()
+
+    res = explain_word_structure('สวัสดี', rules)
+    assert len(res) == 3
+    assert res[0]['raw_syllable'] == 'ส'
+    assert res[0]['transcribed_syllable'] == 'sa'
+    assert res[1]['raw_syllable'] == 'วัส'
+    assert res[1]['transcribed_syllable'] == 'vat'
+    assert res[2]['raw_syllable'] == 'ดี'
+    assert res[2]['transcribed_syllable'] == 'dý'
+
+    res = explain_word_structure('เป็น', rules)
+    assert len(res) == 1
+    assert res[0]['raw_syllable'] == 'เป็น'
+    assert res[0]['transcribed_syllable'] == 'pen'
+    assert res[0]['initial_consonant'] == 'ป (p)'
+    assert res[0]['final_consonant'] == 'น (n)'

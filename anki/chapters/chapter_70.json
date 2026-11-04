@@ -2,6 +2,7 @@
   "id": 70,
   "blockId": 7,
   "name": "Míry, váhy",
+  "name_en": "Rates, scales",
   "orderIndex": 69,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ส่วนสัด",
       "cz": "míry, rozměry",
       "sk": "miery, rozměry",
+      "en": "measurements, dimensions",
       "czph": "súan sat",
       "skph": "súan sat",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "วัด",
       "cz": "měřit",
       "sk": "merať",
+      "en": "measure",
       "czph": "vat",
       "skph": "vat",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "มาตร",
       "cz": "metr (měřidlo)",
       "sk": "metr (měřidlo)",
+      "en": "meter (meter)",
       "czph": "mát",
       "skph": "mát",
       "syllables": [
@@ -79,6 +83,7 @@
       "th": "สายวัด",
       "cz": "metr (krejčovský)",
       "sk": "meter (krajčírsky)",
+      "en": "Meter (tailoring)",
       "czph": "sáj vat",
       "skph": "sáj vat",
       "syllables": [
@@ -105,6 +110,7 @@
       "th": "มิลลิเมตร",
       "cz": "milimetr",
       "sk": "milimeter",
+      "en": "millimetre",
       "czph": "mitlimét",
       "skph": "mitlimét",
       "syllables": [
@@ -139,6 +145,7 @@
       "th": "เซนติเมตร",
       "cz": "centimetr",
       "sk": "centimeter",
+      "en": "centimeter",
       "czph": "sén ty mét",
       "skph": "sén ty mét",
       "syllables": [
@@ -173,6 +180,7 @@
       "th": "เมตร",
       "cz": "metr (100 cm)",
       "sk": "meter (100 cm)",
+      "en": "m (100 cm)",
       "czph": "mét",
       "skph": "mét",
       "syllables": [
@@ -191,6 +199,7 @@
       "th": "วา",
       "cz": "dva metry (th.míra)",
       "sk": "dva metry (th.míra)",
+      "en": "Two meters (th.measure)",
       "czph": "vá",
       "skph": "vá",
       "syllables": [
@@ -209,6 +218,7 @@
       "th": "กิโสเมตร",
       "cz": "kilometr",
       "sk": "kilometer",
+      "en": "km",
       "czph": "kyló mét",
       "skph": "kyló mét",
       "syllables": [
@@ -243,6 +253,7 @@
       "th": "ตรางเมตร",
       "cz": "metr čtvereční",
       "sk": "meter štvorcový",
+      "en": "square metre",
       "czph": "tá ráng mét",
       "skph": "tá ráng mét",
       "syllables": [
@@ -277,6 +288,7 @@
       "th": "ไร่",
       "cz": "raj (th.plošná míra)",
       "sk": "raj (th. plošná miera)",
+      "en": "raj (th.flat rate)",
       "czph": "raj",
       "skph": "raj",
       "syllables": [
@@ -295,6 +307,7 @@
       "th": "มํ้าหนัก",
       "cz": "váha, hmotnost",
       "sk": "váha, hmotnosť",
+      "en": "weight, weight",
       "czph": "nám nak",
       "skph": "nám nak",
       "syllables": [
@@ -321,6 +334,7 @@
       "th": "มิลลิกรัม",
       "cz": "miligram",
       "sk": "miligram",
+      "en": "milligram",
       "czph": "mit li kram",
       "skph": "mit li kram",
       "syllables": [
@@ -355,6 +369,7 @@
       "th": "กรัม",
       "cz": "gram",
       "sk": "gram",
+      "en": "gram",
       "czph": "kram",
       "skph": "kram",
       "syllables": [
@@ -373,6 +388,7 @@
       "th": "กิโล",
       "cz": "kilogram",
       "sk": "kilogram",
+      "en": "Kilogram",
       "czph": "kyló",
       "skph": "kyló",
       "syllables": [
@@ -399,6 +415,7 @@
       "th": "ตัน",
       "cz": "tuna",
       "sk": "tona",
+      "en": "tonne",
       "czph": "tan",
       "skph": "tan",
       "syllables": [
@@ -417,6 +434,7 @@
       "th": "ชั่งมํ้าหนัก",
       "cz": "vážit (na váze)",
       "sk": "vážiť (na váhe)",
+      "en": "weight",
       "czph": "čáng nám nak",
       "skph": "čáng nám nak",
       "syllables": [
@@ -451,6 +469,7 @@
       "th": "เครื่องชั่ง",
       "cz": "váha (zařízení)",
       "sk": "váha (zariadenie)",
+      "en": "weight (device)",
       "czph": "khrúang čang",
       "skph": "khrúang čang",
       "syllables": [
@@ -477,6 +496,7 @@
       "th": "ปริมาตร",
       "cz": "objem, obsah",
       "sk": "objem, obsah",
+      "en": "volume, content",
       "czph": "parymát",
       "skph": "parymát",
       "syllables": [
@@ -511,6 +531,7 @@
       "th": "มิลลิลิตร",
       "cz": "mililitr",
       "sk": "mililiter",
+      "en": "millilitre",
       "czph": "mit li lit",
       "skph": "mit li lit",
       "syllables": [
@@ -555,6 +576,7 @@
       "th": "กระเป๋าใบนี้หนักห้ากิโลกรัมครับ",
       "cz": "Tato taška váží pět kilogramů.",
       "sk": "Táto taška váži päť kilogramov.",
+      "en": "This bag weighs five kilograms.",
       "czph": "krapau baj ný nak há kyló kram khrap",
       "skph": "krapau baj ný nak há kyló kram khrap"
     },
@@ -563,6 +585,7 @@
       "th": "ระยะทางจากที่นี่ไปอีกสองกิโลเมตรค่ะ",
       "cz": "Vzdálenost odtud je další dva kilometry.",
       "sk": "Vzdialenosť odtiaľto sú ďalšie dva kilometre.",
+      "en": "The distance from here is another two kilometers.",
       "czph": "ra ja tháng džák thí ný paj ík sóng kyló mét kha",
       "skph": "ra ja tháng džák thí ný paj ík sóng kyló mét kha"
     },
@@ -571,6 +594,7 @@
       "th": "น้ำขวดนี้มีความจุหนึ่งลิตร",
       "cz": "Tato láhev vody má objem jeden litr.",
       "sk": "Táto fľaša vody má objem jeden liter.",
+      "en": "This bottle of water has a volume of one litre.",
       "czph": "nam khúat ný mí khuaám džu nung lit",
       "skph": "nam khúat ný mí khuaám džu nung lit"
     },
@@ -579,6 +603,7 @@
       "th": "โต๊ะตัวนี้ยาวกี่เมตรครับ",
       "cz": "Kolik metrů je tento stůl dlouhý?",
       "sk": "Koľko metrov je tento stôl dlhý?",
+      "en": "How long is this table?",
       "czph": "to túa ný jáu kí mét khrap",
       "skph": "to túa ný jáu kí mét khrap"
     },
@@ -587,6 +612,7 @@
       "th": "เนื้อหมูครึ่งกิโลราคาเท่าไหร่คะ",
       "cz": "Kolik stojí půl kila vepřového masa?",
       "sk": "Koľko stojí pol kila bravčového mäsa?",
+      "en": "How much is a pound of pork?",
       "czph": "núa mú khrúng kyló rá khá thao raj kha",
       "skph": "núa mú khrúng kyló rá khá thao raj kha"
     }

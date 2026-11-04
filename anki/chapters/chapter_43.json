@@ -2,6 +2,7 @@
   "id": 43,
   "blockId": 5,
   "name": "Zelenina",
+  "name_en": "Vegetables",
   "orderIndex": 42,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ผัก",
       "cz": "zelenina",
       "sk": "zelenina",
+      "en": "vegetables",
       "czph": "phak",
       "skph": "phak",
       "syllables": [
@@ -27,6 +29,7 @@
       "th": "ผักกาดขาว",
       "cz": "zelí (čínské)",
       "sk": "kapusta (čínska)",
+      "en": "cabbage (Chinese)",
       "czph": "phak kát kháu",
       "skph": "phak kát kháu",
       "syllables": [
@@ -61,6 +64,7 @@
       "th": "กะหลํ่าปลี",
       "cz": "zelí",
       "sk": "zelí",
+      "en": "cabbage",
       "czph": "kalamplí",
       "skph": "kalamplí",
       "syllables": [
@@ -111,6 +115,7 @@
       "th": "ดอกกะหลํ่า",
       "cz": "květák",
       "sk": "kveták",
+      "en": "cauliflower",
       "czph": "dók kalam",
       "skph": "dók kalam",
       "syllables": [
@@ -161,6 +166,7 @@
       "th": "ผักกาดหอม",
       "cz": "hlávkový salát",
       "sk": "hlávkový šalát",
+      "en": "Lettuce",
       "czph": "phak kát hóm",
       "skph": "phak kát hóm",
       "syllables": [
@@ -195,6 +201,7 @@
       "th": "บรอคเคอลี่",
       "cz": "brokolice",
       "sk": "brokolica",
+      "en": "Broccoli",
       "czph": "brók khélí",
       "skph": "brók khélí",
       "syllables": [
@@ -245,6 +252,7 @@
       "th": "ผักขม",
       "cz": "špenát",
       "sk": "špenát",
+      "en": "spinach",
       "czph": "phak khom",
       "skph": "phak khom",
       "syllables": [
@@ -271,6 +279,7 @@
       "th": "คื่นฉาย",
       "cz": "celer",
       "sk": "celer",
+      "en": "celery",
       "czph": "khúnčáj",
       "skph": "khúnčáj",
       "syllables": [
@@ -297,6 +306,7 @@
       "th": "พักชีฝรั่ง",
       "cz": "petržel",
       "sk": "petržel",
+      "en": "Parsley",
       "czph": "phak čí farang",
       "skph": "phak čí farang",
       "syllables": [
@@ -339,6 +349,7 @@
       "th": "ผักชี",
       "cz": "koriandr",
       "sk": "koriander",
+      "en": "Coriander",
       "czph": "phak čí",
       "skph": "phak čí",
       "syllables": [
@@ -365,6 +376,7 @@
       "th": "หัวผักกาด",
       "cz": "ředkev",
       "sk": "reďkovka",
+      "en": "Radishes",
       "czph": "húa phak kát",
       "skph": "húa phak kát",
       "syllables": [
@@ -399,6 +411,7 @@
       "th": "หัวผักกาดหวาน",
       "cz": "červená řepa",
       "sk": "červená repa",
+      "en": "Red beets",
       "czph": "húa phak kát ván",
       "skph": "húa phak kát ván",
       "syllables": [
@@ -441,6 +454,7 @@
       "th": "หัวผักกาดฝรั่ง",
       "cz": "tuřín",
       "sk": "tuřín",
+      "en": "Turnips",
       "czph": "húa phak kát farang",
       "skph": "húa phak kát farang",
       "syllables": [
@@ -491,6 +505,7 @@
       "th": "แครอท",
       "cz": "mrkev, karotka",
       "sk": "mrkva, karotka",
+      "en": "Carrots",
       "czph": "khérót",
       "skph": "khérót",
       "syllables": [
@@ -517,6 +532,7 @@
       "th": "หวั หอมแดง",
       "cz": "cibule (červená)",
       "sk": "cibule (červená)",
+      "en": "Onions (red)",
       "czph": "húa hóm déng",
       "skph": "húa hóm déng",
       "syllables": [
@@ -551,6 +567,7 @@
       "th": "หัวหอมใหญ่",
       "cz": "cibule",
       "sk": "cibuľa",
+      "en": "Onions",
       "czph": "húa hóm jaj",
       "skph": "húa hóm jaj",
       "syllables": [
@@ -585,6 +602,7 @@
       "th": "ต้นหอม",
       "cz": "cibule (mladá)",
       "sk": "cibuľa (mladá)",
+      "en": "Onions (young)",
       "czph": "ton hóm",
       "skph": "ton hóm",
       "syllables": [
@@ -611,6 +629,7 @@
       "th": "หน่อไม้ฝรั่ง",
       "cz": "chřest",
       "sk": "špargľa",
+      "en": "Asparagus",
       "czph": "nó maj farang",
       "skph": "nó maj farang",
       "syllables": [
@@ -653,6 +672,7 @@
       "th": "แตงกวา",
       "cz": "okurka",
       "sk": "uhorka",
+      "en": "cucumber",
       "czph": "téngkvá",
       "skph": "téngkvá",
       "syllables": [
@@ -679,6 +699,7 @@
       "th": "ฟักทอง",
       "cz": "dýně, tykev",
       "sk": "tekvica, tekvica",
+      "en": "Pumpkin, pumpkin",
       "czph": "fak thóng",
       "skph": "fak thóng",
       "syllables": [
@@ -707,6 +728,7 @@
       "th": "ผักกาดขาวเอามาทำซุปอร่อยค่ะ",
       "cz": "Čínské zelí je výborné do polévky.",
       "sk": "Čínska kapusta je výborná do polievky.",
+      "en": "Chinese cabbage is delicious for soup.",
       "czph": "phak kát kháu ao má tham sup arój kha",
       "skph": "phak kát kháu ao má tham sup arój kha"
     },
@@ -715,6 +737,7 @@
       "th": "ฉันชอบกินมะเขือเทศสด",
       "cz": "Rád jím čerstvá rajčata.",
       "sk": "Rád jem čerstvé paradajky.",
+      "en": "I like to eat fresh tomatoes.",
       "czph": "čan čóp kin makhúa thét sot",
       "skph": "čan čóp kin makhúa thét sot"
     },
@@ -723,6 +746,7 @@
       "th": "ใส่กระเทียมลงไปผัดให้หอมครับ",
       "cz": "Přidejte česnek a osmahněte, aby voněl.",
       "sk": "Pridajte cesnak a osmažte, aby voňal.",
+      "en": "Add garlic and fry it to smell.",
       "czph": "saj krathyjam long paj phat haj hóm khrap",
       "skph": "saj krathyjam long paj phat haj hóm khrap"
     },
@@ -731,6 +755,7 @@
       "th": "หอมใหญ่ใช้ทำอาหารได้หลายอย่างค่ะ",
       "cz": "Cibuli lze použít v mnoha pokrmech.",
       "sk": "Cibuľu možno použiť v mnohých pokrmoch.",
+      "en": "Onions can be used in many dishes.",
       "czph": "hóm jaj čaj tham á hán daj láj jáng kha",
       "skph": "hóm jaj čaj tham á hán daj láj jáng kha"
     },
@@ -739,6 +764,7 @@
       "th": "พริกขี้หนูเผ็ดมากระวังนะครับ",
       "cz": "Malé chilli papričky jsou velmi pálivé, buďte opatrní.",
       "sk": "Malé čili papričky sú veľmi pikantné, buďte opatrní.",
+      "en": "Little chili peppers are very spicy, be careful.",
       "czph": "phrik khí nú phet mák ra vang na khrap",
       "skph": "phrik khí nú phet mák ra vang na khrap"
     }

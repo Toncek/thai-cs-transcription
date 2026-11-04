@@ -2,6 +2,7 @@
   "id": 17,
   "blockId": 2,
   "name": "Spojky, předložky",
+  "name_en": "Conjunctions, prepositions",
   "orderIndex": 16,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "สันธาน, บุพบท",
       "cz": "spojky,předložky",
       "sk": "spojky,predložky",
+      "en": "Connectors, washers",
       "czph": "san thán, bup bot",
       "skph": "san thán, bup bot",
       "syllables": [
@@ -59,6 +61,7 @@
       "th": "และ",
       "cz": "a",
       "sk": "a",
+      "en": "and",
       "czph": "le",
       "skph": "le",
       "syllables": [
@@ -85,6 +88,7 @@
       "th": "กับ",
       "cz": "s",
       "sk": "s",
+      "en": "s",
       "czph": "kap",
       "skph": "kap",
       "syllables": [
@@ -103,6 +107,7 @@
       "th": "แต่",
       "cz": "ale",
       "sk": "ale",
+      "en": "but",
       "czph": "té",
       "skph": "té",
       "syllables": [
@@ -121,6 +126,7 @@
       "th": "หรือ",
       "cz": "nebo",
       "sk": "alebo",
+      "en": "or",
       "czph": "rú",
       "skph": "rú",
       "syllables": [
@@ -139,6 +145,7 @@
       "th": "ว่า",
       "cz": "že",
       "sk": "že",
+      "en": "that",
       "czph": "vá",
       "skph": "vá",
       "syllables": [
@@ -157,6 +164,7 @@
       "th": "โดยไม่",
       "cz": "bez",
       "sk": "bez",
+      "en": "Free",
       "czph": "dój maj",
       "skph": "dój maj",
       "syllables": [
@@ -183,6 +191,7 @@
       "th": "เว้น",
       "cz": "kromě",
       "sk": "okrem",
+      "en": "except",
       "czph": "vén",
       "skph": "vén",
       "syllables": [
@@ -201,6 +210,7 @@
       "th": "เว้นแต่",
       "cz": "kromě",
       "sk": "okrem",
+      "en": "except",
       "czph": "vén té",
       "skph": "vén té",
       "syllables": [
@@ -227,6 +237,7 @@
       "th": "ยกเว้น",
       "cz": "kromě",
       "sk": "okrem",
+      "en": "except",
       "czph": "jok vén",
       "skph": "jok vén",
       "syllables": [
@@ -253,6 +264,7 @@
       "th": "จาก",
       "cz": "z (odkud)",
       "sk": "z (odkiaľ)",
+      "en": "From (from)",
       "czph": "džák",
       "skph": "džák",
       "syllables": [
@@ -271,6 +283,7 @@
       "th": "ใน",
       "cz": "v (uvnitř)",
       "sk": "v (vnútri)",
+      "en": "in (inside)",
       "czph": "naj",
       "skph": "naj",
       "syllables": [
@@ -289,6 +302,7 @@
       "th": "ภายใน",
       "cz": "v",
       "sk": "v",
+      "en": "in",
       "czph": "pháj naj",
       "skph": "pháj naj",
       "syllables": [
@@ -315,6 +329,7 @@
       "th": "บน",
       "cz": "na",
       "sk": "na",
+      "en": "na",
       "czph": "bon",
       "skph": "bon",
       "syllables": [
@@ -333,6 +348,7 @@
       "th": "ใต้",
       "cz": "pod",
       "sk": "pod",
+      "en": "under",
       "czph": "táj",
       "skph": "táj",
       "syllables": [
@@ -351,6 +367,7 @@
       "th": "ที",
       "cz": "do (místně)",
       "sk": "do (miestne)",
+      "en": "to (locally)",
       "czph": "thý",
       "skph": "thý",
       "syllables": [
@@ -369,6 +386,7 @@
       "th": "ทิศ",
       "cz": "k (směrem k …)",
       "sk": "k (smerom k …)",
+      "en": "k (towards...)",
       "czph": "thyt",
       "skph": "thyt",
       "syllables": [
@@ -387,6 +405,7 @@
       "th": "ตาม",
       "cz": "podél, po",
       "sk": "popri, po",
+      "en": "along, after",
       "czph": "thám",
       "skph": "thám",
       "syllables": [
@@ -405,6 +424,7 @@
       "th": "ทาง",
       "cz": "čím, s čím, přes, skrz",
       "sk": "čím, s čím, cez, skrz",
+      "en": "what, with what, through, through",
       "czph": "tháng",
       "skph": "tháng",
       "syllables": [
@@ -423,6 +443,7 @@
       "th": "ด้วย",
       "cz": "čím (pomocí čeho)",
       "sk": "čím (pomocou čoho)",
+      "en": "What (using what)",
       "czph": "dúaj",
       "skph": "dúaj",
       "syllables": [
@@ -443,6 +464,7 @@
       "th": "คำนี้แปลว่าอะไรครับ",
       "cz": "Co znamená toto slovo?",
       "sk": "Čo znamená toto slovo?",
+      "en": "What does this word mean?",
       "czph": "kham ný pén vá a raj khrap",
       "skph": "kham ný pén vá a raj khrap"
     },
@@ -451,6 +473,7 @@
       "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
       "cz": "Učím se thajsky.",
       "sk": "Učím sa po thajsky.",
+      "en": "I'm learning Thai.",
       "czph": "čan kam lang rýjan phá sá thaj kha",
       "skph": "čan kam lang rýjan phá sá thaj kha"
     },
@@ -459,6 +482,7 @@
       "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
       "cz": "Thajská výslovnost je trochu těžká.",
       "sk": "Thajská výslovnosť je trochu ťažká.",
+      "en": "Thai pronunciation is a little heavy.",
       "czph": "phá sá thaj aok siang ják nyt nój",
       "skph": "phá sá thaj aok siang ják nyt nój"
     },
@@ -467,6 +491,7 @@
       "th": "ฉันเข้าใจแล้วครับ",
       "cz": "Už rozumím.",
       "sk": "Už rozumiem.",
+      "en": "I understand.",
       "czph": "čan khao džaj léu khrap",
       "skph": "čan khao džaj léu khrap"
     },
@@ -475,6 +500,7 @@
       "th": "ขอบคุณที่สอนฉันค่ะ",
       "cz": "Děkuji, že mě učíte.",
       "sk": "Ďakujem, že ma učíte.",
+      "en": "Thank you for teaching me.",
       "czph": "khóp khun thí són čan kha",
       "skph": "khóp khun thí són čan kha"
     }

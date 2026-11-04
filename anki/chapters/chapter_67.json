@@ -2,6 +2,7 @@
   "id": 67,
   "blockId": 7,
   "name": "Banka",
+  "name_en": "Bank",
   "orderIndex": 66,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ธนาคาร",
       "cz": "banka",
       "sk": "banka",
+      "en": "Bank",
       "czph": "thanákhán",
       "skph": "thanákhán",
       "syllables": [
@@ -43,6 +45,7 @@
       "th": "เคาน์เตอร์ / ช่อง",
       "cz": "přepážka, pult",
       "sk": "prepážka, pult",
+      "en": "counter, counter",
       "czph": "kháuté, čóng",
       "skph": "kháuté, čóng",
       "syllables": [
@@ -101,6 +104,7 @@
       "th": "พนักงานธนาคาร",
       "cz": "bankovní úředník",
       "sk": "bankovní úředník",
+      "en": "Bank official",
       "czph": "phanak ngán thanákhán",
       "skph": "phanak ngán thanákhán",
       "syllables": [
@@ -159,6 +163,7 @@
       "th": "สมุดฝากเงิน",
       "cz": "vkladní knížka",
       "sk": "vkladová knižka",
+      "en": "deposit book",
       "czph": "samut fák ngén",
       "skph": "samut fák ngén",
       "syllables": [
@@ -201,6 +206,7 @@
       "th": "สมุดบัญชี",
       "cz": "vkladní knížka",
       "sk": "vkladová knižka",
+      "en": "deposit book",
       "czph": "samut bančí",
       "skph": "samut bančí",
       "syllables": [
@@ -243,6 +249,7 @@
       "th": "ชื่อบัญชี",
       "cz": "jméno účtu",
       "sk": "názov účtu",
+      "en": "account name",
       "czph": "čú bančí",
       "skph": "čú bančí",
       "syllables": [
@@ -277,6 +284,7 @@
       "th": "สาขา",
       "cz": "filiálka, expozitura",
       "sk": "pobočka, výdaj",
+      "en": "Filipino, exposure",
       "czph": "sákhá",
       "skph": "sákhá",
       "syllables": [
@@ -303,6 +311,7 @@
       "th": "เลขที่บัญชี",
       "cz": "číslo účtu",
       "sk": "číslo účtu",
+      "en": "account number",
       "czph": "lékthý bančí",
       "skph": "lékthý bančí",
       "syllables": [
@@ -345,6 +354,7 @@
       "th": "ที่อยู่",
       "cz": "adresa",
       "sk": "adresa",
+      "en": "address",
       "czph": "thý jú",
       "skph": "thý jú",
       "syllables": [
@@ -371,6 +381,7 @@
       "th": "ฝากเงิน",
       "cz": "vklad (peněz)",
       "sk": "vklad (peňazí)",
+      "en": "deposit (money)",
       "czph": "fák ngén",
       "skph": "fák ngén",
       "syllables": [
@@ -397,6 +408,7 @@
       "th": "ถอนเงิน",
       "cz": "výběr (peněz)",
       "sk": "výber (peňazí)",
+      "en": "collection (money)",
       "czph": "thón ngén",
       "skph": "thón ngén",
       "syllables": [
@@ -423,6 +435,7 @@
       "th": "ยอดคงเหลือในบัญชี",
       "cz": "zůstatek na účtu",
       "sk": "zostatok na účte",
+      "en": "Account balance",
       "czph": "jót khong lúa naj bančí",
       "skph": "jót khong lúa naj bančí",
       "syllables": [
@@ -481,6 +494,7 @@
       "th": "บัตรเอทีเอ็ม",
       "cz": "kreditní karta ATM",
       "sk": "kreditná karta ATM",
+      "en": "ATM credit card",
       "czph": "bat é thý em",
       "skph": "bat é thý em",
       "syllables": [
@@ -531,6 +545,7 @@
       "th": "ตู้เอทีเอ็ม",
       "cz": "bankomat ATM",
       "sk": "bankomat ATM",
+      "en": "ATM ATM",
       "czph": "tú é thý em",
       "skph": "tú é thý em",
       "syllables": [
@@ -573,6 +588,7 @@
       "th": "เครื่องเอทีเอ็ม",
       "cz": "bankomat ATM",
       "sk": "bankomat ATM",
+      "en": "ATM ATM",
       "czph": "khrúang é thý em",
       "skph": "khrúang é thý em",
       "syllables": [
@@ -615,6 +631,7 @@
       "th": "บัตรเครดิต",
       "cz": "kreditní karta",
       "sk": "kreditná karta",
+      "en": "credit card",
       "czph": "bat khrédyt",
       "skph": "bat khrédyt",
       "syllables": [
@@ -657,6 +674,7 @@
       "th": "ลายเซ็น",
       "cz": "podpis",
       "sk": "podpis",
+      "en": "Signature",
       "czph": "láj sen",
       "skph": "láj sen",
       "syllables": [
@@ -683,6 +701,7 @@
       "th": "เช็ค",
       "cz": "šek",
       "sk": "šek",
+      "en": "check",
       "czph": "čék",
       "skph": "čék",
       "syllables": [
@@ -701,6 +720,7 @@
       "th": "ตู้นิรภัย",
       "cz": "trezor",
       "sk": "trezor",
+      "en": "safe",
       "czph": "tú nyraphaj",
       "skph": "tú nyraphaj",
       "syllables": [
@@ -735,6 +755,7 @@
       "th": "เงินสด",
       "cz": "hotovost, peníze",
       "sk": "hotovosť, peniaze",
+      "en": "cash, money",
       "czph": "ngén sot",
       "skph": "ngén sot",
       "syllables": [
@@ -763,6 +784,7 @@
       "th": "ฉันต้องการเปิดบัญชีใหม่ค่ะ",
       "cz": "Chtěla bych si otevřít nový účet.",
       "sk": "Chcela by som si otvoriť nový účet.",
+      "en": "I'd like to open a new account.",
       "czph": "čan tóng kán pöt ban čí maj kha",
       "skph": "čan tóng kán pöt ban čí maj kha"
     },
@@ -771,6 +793,7 @@
       "th": "ตู้เอทีเอ็มอยู่ข้างนอกครับ",
       "cz": "Bankomat je venku.",
       "sk": "Bankomat je vonku.",
+      "en": "The ATM is out.",
       "czph": "tú é thý em jú kháng nók khrap",
       "skph": "tú é thý em jú kháng nók khrap"
     },
@@ -779,6 +802,7 @@
       "th": "ขอถอนเงินสองพันบาทนะคะ",
       "cz": "Chtěla bych vybrat dva tisíce bahtů.",
       "sk": "Chcela by som vybrať dvetisíc bahtov.",
+      "en": "I'd like to pick 2,000 baht.",
       "czph": "khó thón ngén sóng phan bát na kha",
       "skph": "khó thón ngén sóng phan bát na kha"
     },
@@ -787,6 +811,7 @@
       "th": "อัตราแลกเปลี่ยนวันนี้เท่าไหร่ครับ",
       "cz": "Jaký je dnešní směnný kurz?",
       "sk": "Aký je dnešný výmenný kurz?",
+      "en": "What's today's exchange rate?",
       "czph": "atrá lék plíjan van ný thao raj khrap",
       "skph": "atrá lék plíjan van ný thao raj khrap"
     },
@@ -795,6 +820,7 @@
       "th": "รับบัตรเครดิตไหมคะ",
       "cz": "Přijímáte kreditní karty?",
       "sk": "Prijímate kreditné karty?",
+      "en": "Do you accept credit cards?",
       "czph": "rap bat khrédyt maj kha",
       "skph": "rap bat khrédyt maj kha"
     }

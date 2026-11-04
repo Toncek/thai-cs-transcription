@@ -2,6 +2,7 @@
   "id": 10,
   "blockId": 1,
   "name": "Příroda a počasí",
+  "name_en": "Nature and weather",
   "orderIndex": 9,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ธรรมชาติ",
       "cz": "příroda",
       "sk": "príroda",
+      "en": "nature",
       "czph": "tham čáty",
       "skph": "tham čáty",
       "syllables": [
@@ -51,6 +53,7 @@
       "th": "อากาศ",
       "cz": "počasí / vzduch",
       "sk": "počasie / vzduch",
+      "en": "weather / air",
       "czph": "ákát",
       "skph": "ákát",
       "syllables": [
@@ -77,6 +80,7 @@
       "th": "ร้อน",
       "cz": "horko",
       "sk": "horúco",
+      "en": "hot",
       "czph": "rón",
       "skph": "rón",
       "syllables": [
@@ -95,6 +99,7 @@
       "th": "หนาว",
       "cz": "zima",
       "sk": "zima",
+      "en": "winter",
       "czph": "náu",
       "skph": "náu",
       "syllables": [
@@ -113,6 +118,7 @@
       "th": "เย็น",
       "cz": "chladno",
       "sk": "chladno",
+      "en": "cold",
       "czph": "jen",
       "skph": "jen",
       "syllables": [
@@ -131,6 +137,7 @@
       "th": "ฝน",
       "cz": "déšť",
       "sk": "dážď",
+      "en": "rain",
       "czph": "fon",
       "skph": "fon",
       "syllables": [
@@ -149,6 +156,7 @@
       "th": "แดด",
       "cz": "slunce (svit)",
       "sk": "slnko (svit)",
+      "en": "sun",
       "czph": "dét",
       "skph": "dét",
       "syllables": [
@@ -167,6 +175,7 @@
       "th": "ลม",
       "cz": "vítr",
       "sk": "vietor",
+      "en": "Wind",
       "czph": "lom",
       "skph": "lom",
       "syllables": [
@@ -185,6 +194,7 @@
       "th": "ตก",
       "cz": "padat (pršet)",
       "sk": "padať (pršať)",
+      "en": "fall (rain)",
       "czph": "tok",
       "skph": "tok",
       "syllables": [
@@ -203,6 +213,7 @@
       "th": "ทะเล",
       "cz": "moře",
       "sk": "more",
+      "en": "Sea",
       "czph": "thalé",
       "skph": "thalé",
       "syllables": [
@@ -237,6 +248,7 @@
       "th": "ภูเขา",
       "cz": "hora",
       "sk": "hora",
+      "en": "Mountain",
       "czph": "phúkhao",
       "skph": "phúkhao",
       "syllables": [
@@ -263,6 +275,7 @@
       "th": "ต้นไม้",
       "cz": "strom",
       "sk": "strom",
+      "en": "Tree",
       "czph": "ton máj",
       "skph": "ton máj",
       "syllables": [
@@ -289,6 +302,7 @@
       "th": "ดอกไม้",
       "cz": "květina",
       "sk": "kvetina",
+      "en": "Flower",
       "czph": "dók maj",
       "skph": "dók maj",
       "syllables": [
@@ -315,6 +329,7 @@
       "th": "ท้องฟ้า",
       "cz": "obloha",
       "sk": "obloha",
+      "en": "sky",
       "czph": "thóng fá",
       "skph": "thóng fá",
       "syllables": [
@@ -341,6 +356,7 @@
       "th": "ดวงอาทิตย์",
       "cz": "slunce",
       "sk": "slnko",
+      "en": "sun",
       "czph": "duang áthyt",
       "skph": "duang áthyt",
       "syllables": [
@@ -383,6 +399,7 @@
       "th": "ดวงจันทร์",
       "cz": "měsíc",
       "sk": "mesiac",
+      "en": "month",
       "czph": "duang džantha",
       "skph": "duang džantha",
       "syllables": [
@@ -417,6 +434,7 @@
       "th": "ดาว",
       "cz": "hvězda",
       "sk": "hviezda",
+      "en": "Star",
       "czph": "dáu",
       "skph": "dáu",
       "syllables": [
@@ -435,6 +453,7 @@
       "th": "สวย",
       "cz": "krásný",
       "sk": "krásny",
+      "en": "beautiful",
       "czph": "suaj",
       "skph": "suaj",
       "syllables": [
@@ -453,6 +472,7 @@
       "th": "ฤดู",
       "cz": "roční období",
       "sk": "ročné obdobie",
+      "en": "Annual period",
       "czph": "ridú",
       "skph": "ridú",
       "syllables": [
@@ -479,6 +499,7 @@
       "th": "เที่ยว",
       "cz": "cestovat / výlet",
       "sk": "cestovať / výlet",
+      "en": "travel / trip",
       "czph": "thiau",
       "skph": "thiau",
       "syllables": [
@@ -499,6 +520,7 @@
       "th": "วันนี้อากาศร้อน",
       "cz": "Dnes je horko.",
       "sk": "Dnes je horúco.",
+      "en": "It's hot today.",
       "czph": "van ný ákát rón",
       "skph": "van ný ákát rón"
     },
@@ -507,6 +529,7 @@
       "th": "ฝนตกไหม",
       "cz": "Prší?",
       "sk": "Prší?",
+      "en": "Is it raining?",
       "czph": "fon tok maj",
       "skph": "fon tok maj"
     },
@@ -515,6 +538,7 @@
       "th": "พรุ่งนี้หนาว",
       "cz": "Zítra bude zima.",
       "sk": "Zajtra bude zima.",
+      "en": "It'll be cold tomorrow.",
       "czph": "phrung ný náu",
       "skph": "phrung ný náu"
     },
@@ -523,6 +547,7 @@
       "th": "ลมแรงมาก",
       "cz": "Vítr je velmi silný.",
       "sk": "Vietor je veľmi silný.",
+      "en": "The wind is very strong.",
       "czph": "lom réng mák",
       "skph": "lom réng mák"
     },
@@ -531,6 +556,7 @@
       "th": "ไปเที่ยวทะเล",
       "cz": "Jet na výlet k moři.",
       "sk": "Ísť na výlet k moru.",
+      "en": "Take a trip to the sea.",
       "czph": "paj thiau thalé",
       "skph": "paj thiau thalé"
     },
@@ -539,6 +565,7 @@
       "th": "ภูเขาสวยมาก",
       "cz": "Hora je velmi krásná.",
       "sk": "Hora je veľmi krásna.",
+      "en": "The mountain is very beautiful.",
       "czph": "phúkhao suaj mák",
       "skph": "phúkhao suaj mák"
     },
@@ -547,6 +574,7 @@
       "th": "แดดร้อน",
       "cz": "Slunce pálí.",
       "sk": "Slnko páli.",
+      "en": "The sun is burning.",
       "czph": "dét rón",
       "skph": "dét rón"
     },
@@ -555,6 +583,7 @@
       "th": "ดอกไม้สีแดง",
       "cz": "Červená květina.",
       "sk": "Červená kvetina.",
+      "en": "Red flower.",
       "czph": "dók maj sí déng",
       "skph": "dók maj sí déng"
     },
@@ -563,6 +592,7 @@
       "th": "ท้องฟ้าสวย",
       "cz": "Krásná obloha.",
       "sk": "Krásna obloha.",
+      "en": "Beautiful sky.",
       "czph": "thóng fá suaj",
       "skph": "thóng fá suaj"
     },
@@ -571,6 +601,7 @@
       "th": "ดาวเยอะมาก",
       "cz": "Mnoho hvězd.",
       "sk": "Veľa hviezd.",
+      "en": "Many stars.",
       "czph": "dáu jéóa mák",
       "skph": "dáu jéóa mák"
     }

@@ -2,6 +2,7 @@
   "id": 13,
   "blockId": 2,
   "name": "Slovesa I",
+  "name_en": "Verbs 1",
   "orderIndex": 12,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "กริยา",
       "cz": "slovesa",
       "sk": "slovesa",
+      "en": "verbs",
       "czph": "kryjá",
       "skph": "kryjá",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "เป่น",
       "cz": "být (něčím, někým)",
       "sk": "byť (niečím, niekým)",
+      "en": "be (something, someone)",
       "czph": "pen",
       "skph": "pen",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "อยู่",
       "cz": "být (někde)",
       "sk": "být (někde)",
+      "en": "be (somewhere)",
       "czph": "jú",
       "skph": "jú",
       "syllables": [
@@ -71,6 +75,7 @@
       "th": "มี",
       "cz": "mít, vlastnit",
       "sk": "mať, vlastniť",
+      "en": "have, own",
       "czph": "mí",
       "skph": "mí",
       "syllables": [
@@ -89,6 +94,7 @@
       "th": "ชอบ / รัก",
       "cz": "mít rád, líbit se",
       "sk": "mať rád, páčiť sa",
+      "en": "like, like",
       "czph": "čób, rak",
       "skph": "čób, rak",
       "syllables": [
@@ -123,6 +129,7 @@
       "th": "อยาก",
       "cz": "chtít",
       "sk": "chcieť",
+      "en": "want",
       "czph": "ják",
       "skph": "ják",
       "syllables": [
@@ -141,6 +148,7 @@
       "th": "ขอ",
       "cz": "potřebovat",
       "sk": "potrebovať",
+      "en": "need",
       "czph": "khó",
       "skph": "khó",
       "syllables": [
@@ -159,6 +167,7 @@
       "th": "ทํา (งาน)",
       "cz": "dělat, pracovat",
       "sk": "robiť, pracovať",
+      "en": "do, work",
       "czph": "tham (ngán)",
       "skph": "tham (ngán)",
       "syllables": [
@@ -201,6 +210,7 @@
       "th": "รู้จัก",
       "cz": "vědět, znát",
       "sk": "vědět, znát",
+      "en": "Know, know",
       "czph": "rú (džak)",
       "skph": "rú (džak)",
       "syllables": [
@@ -227,6 +237,7 @@
       "th": "คิด",
       "cz": "myslet",
       "sk": "myslieť",
+      "en": "Think",
       "czph": "khyd",
       "skph": "khyd",
       "syllables": [
@@ -245,6 +256,7 @@
       "th": "หา",
       "cz": "hledat",
       "sk": "hľadať",
+      "en": "search",
       "czph": "há",
       "skph": "há",
       "syllables": [
@@ -263,6 +275,7 @@
       "th": "ไป",
       "cz": "jít, jet",
       "sk": "ísť, jazdiť",
+      "en": "Go, go",
       "czph": "paj",
       "skph": "paj",
       "syllables": [
@@ -281,6 +294,7 @@
       "th": "เดิน (ไป)",
       "cz": "jít, chodit",
       "sk": "ísť, chodiť",
+      "en": "Go, walk",
       "czph": "doén (paj)",
       "skph": "doén (paj)",
       "syllables": [
@@ -323,6 +337,7 @@
       "th": "มา",
       "cz": "přijít, přicházet",
       "sk": "prísť, prichádzať",
+      "en": "Come, come",
       "czph": "má",
       "skph": "má",
       "syllables": [
@@ -341,6 +356,7 @@
       "th": "บิน",
       "cz": "letět",
       "sk": "letět",
+      "en": "fly",
       "czph": "bin",
       "skph": "bin",
       "syllables": [
@@ -359,6 +375,7 @@
       "th": "ขับรถ",
       "cz": "řídit (auto)",
       "sk": "riadiť (auto)",
+      "en": "drive (car)",
       "czph": "khap rot",
       "skph": "khap rot",
       "syllables": [
@@ -385,6 +402,7 @@
       "th": "ยืน",
       "cz": "stát",
       "sk": "stáť",
+      "en": "State",
       "czph": "jún",
       "skph": "jún",
       "syllables": [
@@ -403,6 +421,7 @@
       "th": "นั่ง",
       "cz": "sedět",
       "sk": "sedieť",
+      "en": "sit",
       "czph": "nang",
       "skph": "nang",
       "syllables": [
@@ -421,6 +440,7 @@
       "th": "วิ่ง",
       "cz": "běžet",
       "sk": "bežať",
+      "en": "Run",
       "czph": "ving",
       "skph": "ving",
       "syllables": [
@@ -439,6 +459,7 @@
       "th": "นอน",
       "cz": "ležet",
       "sk": "ležať",
+      "en": "lie down",
       "czph": "nón",
       "skph": "nón",
       "syllables": [
@@ -459,6 +480,7 @@
       "th": "เขาทำงานทุกวันครับ",
       "cz": "On pracuje každý den.",
       "sk": "On pracuje každý deň.",
+      "en": "He works every day.",
       "czph": "khau tham gán thuk van khrap",
       "skph": "khau tham gán thuk van khrap"
     },
@@ -467,6 +489,7 @@
       "th": "คุณอยากกินอะไรครับ",
       "cz": "Co byste chtěli jíst?",
       "sk": "Čo by ste chceli jesť?",
+      "en": "What would you like to eat?",
       "czph": "khun ják kin a raj khrap",
       "skph": "khun ják kin a raj khrap"
     },
@@ -475,6 +498,7 @@
       "th": "เราต้องไปแล้วครับ",
       "cz": "Už musíme jít.",
       "sk": "Už musíme ísť.",
+      "en": "We have to go.",
       "czph": "rao tóng paj léu khrap",
       "skph": "rao tóng paj léu khrap"
     },
@@ -483,6 +507,7 @@
       "th": "ผมกำลังดูทีวีครับ",
       "cz": "Dívám se na televizi.",
       "sk": "Pozerám televíziu.",
+      "en": "I'm watching TV.",
       "czph": "phom kam lang dú thý ví khrap",
       "skph": "phom kam lang dú thý ví khrap"
     },
@@ -491,6 +516,7 @@
       "th": "ฉันอยากเรียนภาษาไทยค่ะ",
       "cz": "Chci se učit thajsky.",
       "sk": "Chcem sa učiť po thajsky.",
+      "en": "I want to learn Thai.",
       "czph": "čan ják rýjan phá sá thaj kha",
       "skph": "čan ják rýjan phá sá thaj kha"
     }

@@ -2,6 +2,7 @@
   "id": 57,
   "blockId": 6,
   "name": "Zdravotní péče - nemoci, choroby",
+  "name_en": "Health care - diseases, diseases",
   "orderIndex": 56,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "การรักษาพยาบาล",
       "cz": "zdravotní péče",
       "sk": "zdravotná starostlivosť",
+      "en": "health care",
       "czph": "kánraksá phajábán",
       "skph": "kánraksá phajábán",
       "syllables": [
@@ -67,6 +69,7 @@
       "th": "การเจ็บป็วย / โรค",
       "cz": "nemoc, choroba",
       "sk": "choroba",
+      "en": "disease, disease",
       "czph": "kán džep púaj / rók",
       "skph": "kán džep púaj / rók",
       "syllables": [
@@ -117,6 +120,7 @@
       "th": "โรคติดต่อ",
       "cz": "přenosná nemoc",
       "sk": "přenosná nemoc",
+      "en": "communicable disease",
       "czph": "rók tyt tó",
       "skph": "rók tyt tó",
       "syllables": [
@@ -151,6 +155,7 @@
       "th": "เชื้อโรค",
       "cz": "bakterie",
       "sk": "baktérie",
+      "en": "bacteria",
       "czph": "čúa rók",
       "skph": "čúa rók",
       "syllables": [
@@ -177,6 +182,7 @@
       "th": "เชื้อรา",
       "cz": "plíseň (med.)",
       "sk": "pleseň (med.)",
+      "en": "Fungi (honey)",
       "czph": "čúa rá",
       "skph": "čúa rá",
       "syllables": [
@@ -203,6 +209,7 @@
       "th": "เชื้อไวรัส",
       "cz": "virus",
       "sk": "vírus",
+      "en": "virus",
       "czph": "čúa vajras",
       "skph": "čúa vajras",
       "syllables": [
@@ -237,6 +244,7 @@
       "th": "พิษ (มีพิษ)",
       "cz": "jedovatý",
       "sk": "jedovatý",
+      "en": "toxic",
       "czph": "phyt (mí phyt)",
       "skph": "phyt (mí phyt)",
       "syllables": [
@@ -287,6 +295,7 @@
       "th": "มะเร็ง",
       "cz": "rakovina",
       "sk": "rakovina",
+      "en": "cancer",
       "czph": "mareng",
       "skph": "mareng",
       "syllables": [
@@ -321,6 +330,7 @@
       "th": "ศพ",
       "cz": "mrtvola",
       "sk": "mrtvola",
+      "en": "Dead",
       "czph": "sop",
       "skph": "sop",
       "syllables": [
@@ -339,6 +349,7 @@
       "th": "ไข้หวัดใหญ่",
       "cz": "chřipka",
       "sk": "chrípka",
+      "en": "influenza",
       "czph": "khaj vat jaj",
       "skph": "khaj vat jaj",
       "syllables": [
@@ -373,6 +384,7 @@
       "th": "ต่อมทอลซิลอักเสบ",
       "cz": "angína",
       "sk": "angína",
+      "en": "angina",
       "czph": "tomthónsin aksép",
       "skph": "tomthónsin aksép",
       "syllables": [
@@ -439,6 +451,7 @@
       "th": "ปอดอักเสบ",
       "cz": "zápal plic",
       "sk": "zápal pľúc",
+      "en": "pneumonia",
       "czph": "pót aksép",
       "skph": "pót aksép",
       "syllables": [
@@ -473,6 +486,7 @@
       "th": "ความดันโลหิตสูง",
       "cz": "vysoký krevní tlak",
       "sk": "vysoký krvný tlak",
+      "en": "high blood pressure",
       "czph": "khvám dan lóhyt súng",
       "skph": "khvám dan lóhyt súng",
       "syllables": [
@@ -523,6 +537,7 @@
       "th": "ความดันโลหิตตํ่า",
       "cz": "nízký krevní tlak",
       "sk": "nízky krvný tlak",
+      "en": "low blood pressure",
       "czph": "khvám dan lóhyt tam",
       "skph": "khvám dan lóhyt tam",
       "syllables": [
@@ -573,6 +588,7 @@
       "th": "หัวใจวาย",
       "cz": "infarkt",
       "sk": "infarkt",
+      "en": "heart attack",
       "czph": "húa džaj váj",
       "skph": "húa džaj váj",
       "syllables": [
@@ -607,6 +623,7 @@
       "th": "โรคเบาหวาน",
       "cz": "cukrovka",
       "sk": "cukrovka",
+      "en": "diabetes",
       "czph": "rók báu ván",
       "skph": "rók báu ván",
       "syllables": [
@@ -641,6 +658,7 @@
       "th": "โรคมะเร็งในเม็ดโลหิต",
       "cz": "leukémie",
       "sk": "leukémia",
+      "en": "leukaemia",
       "czph": "rók maréng naj metlóhyt",
       "skph": "rók maréng naj metlóhyt",
       "syllables": [
@@ -715,6 +733,7 @@
       "th": "โรคภูมิแพ้",
       "cz": "alergie",
       "sk": "alergia",
+      "en": "allergies",
       "czph": "rók phúm phé",
       "skph": "rók phúm phé",
       "syllables": [
@@ -757,6 +776,7 @@
       "th": "ไข้ทรพิษ",
       "cz": "neštovice",
       "sk": "kiahne",
+      "en": "smallpox",
       "czph": "khaj thóraphyt",
       "skph": "khaj thóraphyt",
       "syllables": [
@@ -791,6 +811,7 @@
       "th": "โรคโปลิโอ",
       "cz": "obrna",
       "sk": " obrna",
+      "en": "polio",
       "czph": "rók pólió",
       "skph": "rók pólió",
       "syllables": [
@@ -835,6 +856,7 @@
       "th": "เขาเป็นไข้หวัดใหญ่ครับ",
       "cz": "Má chřipku.",
       "sk": "Má chrípku.",
+      "en": "He's got the flu.",
       "czph": "khau pen khaj vat jaj khrap",
       "skph": "khau pen khaj vat jaj khrap"
     },
@@ -843,6 +865,7 @@
       "th": "ฉันมีอาการแพ้อาหารทะเลค่ะ",
       "cz": "Mám alergii na mořské plody.",
       "sk": "Mám alergiu na morské plody.",
+      "en": "I'm allergic to seafood.",
       "czph": "čan mí á kán phé á hán thalé kha",
       "skph": "čan mí á kán phé á hán thalé kha"
     },
@@ -851,6 +874,7 @@
       "th": "โรคเบาหวานต้องควบคุมอาหาร",
       "cz": "Při cukrovce musíte kontrolovat stravu.",
       "sk": "Pri cukrovke musíte kontrolovať stravu.",
+      "en": "You have to check your diet for diabetes.",
       "czph": "rók báu ván tóng khuap khum á hán",
       "skph": "rók báu ván tóng khuap khum á hán"
     },
@@ -859,6 +883,7 @@
       "th": "เขาปวดท้องเพราะอาหารเป็นพิษครับ",
       "cz": "Bolí ho břicho z otravy jídlem.",
       "sk": "Bolí ho brucho z otravy jedlom.",
+      "en": "His stomach hurts from food poisoning.",
       "czph": "khau puat thóng phro á hán pen phit khrap",
       "skph": "khau puat thóng phro á hán pen phit khrap"
     },
@@ -867,6 +892,7 @@
       "th": "ไอและเจ็บคอมากค่ะ",
       "cz": "Mám kašel a velmi mě bolí v krku.",
       "sk": "Mám kašeľ a veľmi ma bolí v krku.",
+      "en": "I have a cough and I have a very sore throat.",
       "czph": "aj le džep khó mák kha",
       "skph": "aj le džep khó mák kha"
     }

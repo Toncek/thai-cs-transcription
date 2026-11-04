@@ -2,6 +2,7 @@
   "id": 30,
   "blockId": 3,
   "name": "Obývací pokoj",
+  "name_en": "Living room",
   "orderIndex": 29,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ห้องน่งั ลน่",
       "cz": "obývací pokoj",
       "sk": "obývačka",
+      "en": "living room",
       "czph": "hóng nang len",
       "skph": "hóng nang len",
       "syllables": [
@@ -59,6 +61,7 @@
       "th": "เพดาน",
       "cz": "strop",
       "sk": "strop",
+      "en": "ceiling",
       "czph": "phédán",
       "skph": "phédán",
       "syllables": [
@@ -85,6 +88,7 @@
       "th": "ฝาผนัง",
       "cz": "stěna",
       "sk": "stena",
+      "en": "Wall",
       "czph": "fá phanang",
       "skph": "fá phanang",
       "syllables": [
@@ -119,6 +123,7 @@
       "th": "ม่าน",
       "cz": "záclona",
       "sk": "záclona",
+      "en": "Curtain",
       "czph": "mán",
       "skph": "mán",
       "syllables": [
@@ -137,6 +142,7 @@
       "th": "พรม",
       "cz": "koberec",
       "sk": "koberec",
+      "en": "Carpet",
       "czph": "phrom",
       "skph": "phrom",
       "syllables": [
@@ -155,6 +161,7 @@
       "th": "ชั้นหนังสือ",
       "cz": "knihovna (skříň)",
       "sk": "knižnica (skrinka)",
+      "en": "library (cabinet)",
       "czph": "čan nangsú",
       "skph": "čan nangsú",
       "syllables": [
@@ -189,6 +196,7 @@
       "th": "ที่วางนิตยสาร",
       "cz": "stojan na časopisy",
       "sk": "stojan na časopisy",
+      "en": "magazine stand",
       "czph": "thý váng nytajasán",
       "skph": "thý váng nytajasán",
       "syllables": [
@@ -239,6 +247,7 @@
       "th": "นิตยสาร",
       "cz": "časopis",
       "sk": "časopis",
+      "en": "magazine",
       "czph": "nytajasán",
       "skph": "nytajasán",
       "syllables": [
@@ -273,6 +282,7 @@
       "th": "โซฟา",
       "cz": "pohovka, sofa",
       "sk": "pohovka, sofa",
+      "en": "sofa, sofa",
       "czph": "sófá",
       "skph": "sófá",
       "syllables": [
@@ -299,6 +309,7 @@
       "th": "หมอนอิง",
       "cz": "polštář, poduška",
       "sk": "vankúš, vankúšik",
+      "en": "pillow, cushion",
       "czph": "món ing",
       "skph": "món ing",
       "syllables": [
@@ -325,6 +336,7 @@
       "th": "รูปภาพ",
       "cz": "obraz",
       "sk": "obraz",
+      "en": "image",
       "czph": "rúp pháp",
       "skph": "rúp pháp",
       "syllables": [
@@ -351,6 +363,7 @@
       "th": "เก้าอี้เท้าแขน",
       "cz": "křeslo s opěradly",
       "sk": "stolička s opierkou",
+      "en": "chair with backrest",
       "czph": "kau í tháu khén",
       "skph": "kau í tháu khén",
       "syllables": [
@@ -393,6 +406,7 @@
       "th": "หนังสือพิมพ ์",
       "cz": "noviny",
       "sk": "noviny",
+      "en": "Newspapers",
       "czph": "nangsú phym",
       "skph": "nangsú phym",
       "syllables": [
@@ -443,6 +457,7 @@
       "th": "ที่เขี่ยบุหรี่",
       "cz": "popelník",
       "sk": "popelník",
+      "en": "ashtray",
       "czph": "thý khyja burý",
       "skph": "thý khyja burý",
       "syllables": [
@@ -485,6 +500,7 @@
       "th": "ชั้น",
       "cz": "police",
       "sk": "polica",
+      "en": "shelves",
       "czph": "čan",
       "skph": "čan",
       "syllables": [
@@ -503,6 +519,7 @@
       "th": "ชั้นวางของ",
       "cz": "skříň s policemi",
       "sk": "skriňa s policami",
+      "en": "cabinet with shelves",
       "czph": "čán váng khóng",
       "skph": "čán váng khóng",
       "syllables": [
@@ -537,6 +554,7 @@
       "th": "โทรทัศน์",
       "cz": "televize (přístroj)",
       "sk": "televize (přístroj)",
+      "en": "TV (apparatus)",
       "czph": "thórathat",
       "skph": "thórathat",
       "syllables": [
@@ -571,6 +589,7 @@
       "th": "วีดีโอ",
       "cz": "video (obecně)",
       "sk": "video (všeobecne)",
+      "en": "Video (in general)",
       "czph": "vídýó",
       "skph": "vídýó",
       "syllables": [
@@ -605,6 +624,7 @@
       "th": "เครื่องเล่นวีดีโอ",
       "cz": "videopřehrávač",
       "sk": "videoprehrávač",
+      "en": "Video player",
       "czph": "khrúang len vídýó",
       "skph": "khrúang len vídýó",
       "syllables": [
@@ -655,6 +675,7 @@
       "th": "สเตอริโอ",
       "cz": "stereo",
       "sk": "stereo",
+      "en": "stereo",
       "czph": "satéryó",
       "skph": "satéryó",
       "syllables": [
@@ -707,6 +728,7 @@
       "th": "เราดูทีวีในห้องนั่งเล่นครับ",
       "cz": "Díváme se na televizi v obývacím pokoji.",
       "sk": "Pozeráme televíziu v obývacej izbe.",
+      "en": "We're watching TV in the living room.",
       "czph": "rao dú thý ví naj hóng nang lén khrap",
       "skph": "rao dú thý ví naj hóng nang lén khrap"
     },
@@ -715,6 +737,7 @@
       "th": "โซฟานี้นุ่มและนั่งสบายมากค่ะ",
       "cz": "Tato pohovka je měkká a velmi pohodlná.",
       "sk": "Táto pohovka je mäkká a veľmi pohodlná.",
+      "en": "This sofa is soft and very comfortable.",
       "czph": "sófá ný num le nang sabáj mák kha",
       "skph": "sófá ný num le nang sabáj mák kha"
     },
@@ -723,6 +746,7 @@
       "th": "มีหมอนอิงสองใบอยู่บนเก้าอี้",
       "cz": "Na křesle jsou dva polštáře.",
       "sk": "Na kresle sú dva vankúše.",
+      "en": "There are two pillows in the chair.",
       "czph": "mí món ing sóng baj jú bon kau í",
       "skph": "mí món ing sóng baj jú bon kau í"
     },
@@ -731,6 +755,7 @@
       "th": "พรมปูพื้นสีสวยจังครับ",
       "cz": "Ten koberec má krásnou barvu.",
       "sk": "Ten koberec má krásnu farbu.",
+      "en": "The carpet is a beautiful color.",
       "czph": "phrom pú phún sí suaj džang khrap",
       "skph": "phrom pú phún sí suaj džang khrap"
     },
@@ -739,6 +764,7 @@
       "th": "ช่วยเปิดพัดลมให้หน่อยค่ะ",
       "cz": "Můžete, prosím, zapnout ventilátor?",
       "sk": "Môžete, prosím, zapnúť ventilátor?",
+      "en": "Can you turn on the fan, please?",
       "czph": "čuaj pöt phat lom haj nój kha",
       "skph": "čuaj pöt phat lom haj nój kha"
     }

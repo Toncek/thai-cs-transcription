@@ -2,6 +2,7 @@
   "id": 40,
   "blockId": 4,
   "name": "Šaty",
+  "name_en": "Clothes",
   "orderIndex": 39,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ชุด",
       "cz": "šaty",
       "sk": "šaty",
+      "en": "dress",
       "czph": "čut",
       "skph": "čut",
       "syllables": [
@@ -27,6 +29,7 @@
       "th": "ชุดแซก",
       "cz": "šaty dámské (jednodílné)",
       "sk": "dámske šaty (jednodielové)",
+      "en": "Women's dresses",
       "czph": "čut saék",
       "skph": "čut saék",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "ชุดราตรี",
       "cz": "šaty dámské (večerní, dlouhé)",
       "sk": "šaty dámské (večerní, dlouhé)",
+      "en": "women's dresses (evening, long)",
       "czph": "čut rátrý",
       "skph": "čut rátrý",
       "syllables": [
@@ -95,6 +99,7 @@
       "th": "ชุดคลุมท้อง",
       "cz": "šaty (těhotenské)",
       "sk": "šaty (tehotenské)",
+      "en": "dress (pregnancy)",
       "czph": "čut khlum thóng",
       "skph": "čut khlum thóng",
       "syllables": [
@@ -129,6 +134,7 @@
       "th": "เสื้อผู้หณิง",
       "cz": "blůza (dámská)",
       "sk": "blúzka (dámska)",
+      "en": "blouse",
       "czph": "súa phújing",
       "skph": "súa phújing",
       "syllables": [
@@ -179,6 +185,7 @@
       "th": "กระโปรง",
       "cz": "sukně",
       "sk": "sukňa",
+      "en": "skirts",
       "czph": "krapróng",
       "skph": "krapróng",
       "syllables": [
@@ -213,6 +220,7 @@
       "th": "เสื้อเชิ้ต",
       "cz": "košile",
       "sk": "košeľa",
+      "en": "Shirt",
       "czph": "súa (čoét)",
       "skph": "súa (čoét)",
       "syllables": [
@@ -239,6 +247,7 @@
       "th": "เสื้อเชิ้ตแขนสั้น",
       "cz": "košile s krátkým rukávem",
       "sk": "košeľa s krátkym rukávom",
+      "en": "short sleeve shirt",
       "czph": "súa čoét khaén san",
       "skph": "súa čoét khaén san",
       "syllables": [
@@ -281,6 +290,7 @@
       "th": "เนคไท",
       "cz": "kravata",
       "sk": "kravata",
+      "en": "tie",
       "czph": "nék thaj",
       "skph": "nék thaj",
       "syllables": [
@@ -307,6 +317,7 @@
       "th": "เข็มขัด",
       "cz": "pásek, řemen (u kalhot)",
       "sk": "pásek, remienok (pri nohaviciach)",
+      "en": "belt, belt (for trousers)",
       "czph": "khem khat",
       "skph": "khem khat",
       "syllables": [
@@ -333,6 +344,7 @@
       "th": "กางเกง",
       "cz": "kalhoty",
       "sk": "nohavice",
+      "en": "pants",
       "czph": "káng kéng",
       "skph": "káng kéng",
       "syllables": [
@@ -359,6 +371,7 @@
       "th": "กางเกงขาสั้น",
       "cz": "kalhoty (krátké)",
       "sk": "krátke nohavice",
+      "en": "Pants (short)",
       "czph": "káng kéng khá san",
       "skph": "káng kéng khá san",
       "syllables": [
@@ -401,6 +414,7 @@
       "th": "รองเท้า",
       "cz": "boty",
       "sk": "topánky",
+      "en": "Shoes",
       "czph": "róng thau",
       "skph": "róng thau",
       "syllables": [
@@ -427,6 +441,7 @@
       "th": "รองเท้าแตะ",
       "cz": "sandály",
       "sk": "sandále",
+      "en": "Sandals",
       "czph": "róng thau tae",
       "skph": "róng thau tae",
       "syllables": [
@@ -469,6 +484,7 @@
       "th": "การแต่งกาย",
       "cz": "oblek",
       "sk": "oblek",
+      "en": "suit",
       "czph": "kán taéng káj",
       "skph": "kán taéng káj",
       "syllables": [
@@ -503,6 +519,7 @@
       "th": "แต่งกายชุดสากถ",
       "cz": "v obleku (společenském)",
       "sk": "v obleku (spoločenskom)",
+      "en": "in suits",
       "czph": "taéng káj čut sákon",
       "skph": "taéng káj čut sákon",
       "syllables": [
@@ -553,6 +570,7 @@
       "th": "หมวก",
       "cz": "čepice",
       "sk": "čapka",
+      "en": "Caps",
       "czph": "múak",
       "skph": "múak",
       "syllables": [
@@ -571,6 +589,7 @@
       "th": "หมวกแก๊ป",
       "cz": "čepice (s kšiltem)",
       "sk": "čapka (so šiltom)",
+      "en": "Caps (with cap)",
       "czph": "múak kaép",
       "skph": "múak kaép",
       "syllables": [
@@ -597,6 +616,7 @@
       "th": "หมวกปฺก",
       "cz": "klobouk",
       "sk": "klobúk",
+      "en": "hat",
       "czph": "múak pík",
       "skph": "múak pík",
       "syllables": [
@@ -623,6 +643,7 @@
       "th": "งอบ",
       "cz": "klobouk (bambusový)",
       "sk": "klobúk (bambusový)",
+      "en": "Hat (bamboo)",
       "czph": "ngóp",
       "skph": "ngóp",
       "syllables": [
@@ -643,6 +664,7 @@
       "th": "เสื้อตัวนี้สวยมากค่ะ",
       "cz": "Tato košile je velmi krásná.",
       "sk": "Táto košeľa je veľmi krásna.",
+      "en": "This shirt is very beautiful.",
       "czph": "súa túa ný suaj mák kha",
       "skph": "súa túa ný suaj mák kha"
     },
@@ -651,6 +673,7 @@
       "th": "คุณใส่กางเกงไซส์อะไรครับ",
       "cz": "Jakou velikost kalhot nosíš?",
       "sk": "Akú veľkosť nohavíc nosíš?",
+      "en": "What size pants do you wear?",
       "czph": "khun saj káng kéng saj a raj khrap",
       "skph": "khun saj káng kéng saj a raj khrap"
     },
@@ -659,6 +682,7 @@
       "th": "กระโปรงยาวสีดำตัวนั้นราคาเท่าไหร่",
       "cz": "Kolik stojí ta dlouhá černá sukně?",
       "sk": "Koľko stojí tá dlhá čierna sukňa?",
+      "en": "How much is that long black skirt?",
       "czph": "krapróng jáu sí dam túa nan rá khá thao raj",
       "skph": "krapróng jáu sí dam túa nan rá khá thao raj"
     },
@@ -667,6 +691,7 @@
       "th": "ฉันอยากซื้อชุดเดรสใหม่ค่ะ",
       "cz": "Chci si koupit nové šaty.",
       "sk": "Chcem si kúpiť nové šaty.",
+      "en": "I want to buy a new dress.",
       "czph": "čan ják sú čut dé rot maj kha",
       "skph": "čan ják sú čut dé rot maj kha"
     },
@@ -675,6 +700,7 @@
       "th": "เขาชอบใส่เสื้อยืดในวันหยุดครับ",
       "cz": "O víkendech rád nosí trička.",
       "sk": "Cez víkendy rád nosí tričká.",
+      "en": "He likes to wear T-shirts on weekends.",
       "czph": "khau čóp saj súa jút naj van jut khrap",
       "skph": "khau čóp saj súa jút naj van jut khrap"
     }

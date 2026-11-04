@@ -2,6 +2,7 @@
   "id": 60,
   "blockId": 6,
   "name": "Zdravotní péče - léky",
+  "name_en": "Health care - medicines",
   "orderIndex": 59,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "การรักษาพยาบาล",
       "cz": "zdravotní péče",
       "sk": "zdravotná starostlivosť",
+      "en": "health care",
       "czph": "kánraksá phajábán",
       "skph": "kánraksá phajábán",
       "syllables": [
@@ -67,6 +69,7 @@
       "th": "เตียงคนไข้",
       "cz": "nemocniční lůžko",
       "sk": "nemocničné lôžko",
+      "en": "hospital bed",
       "czph": "týjang khon khaj",
       "skph": "týjang khon khaj",
       "syllables": [
@@ -101,6 +104,7 @@
       "th": "ผ้าคล้องแขน",
       "cz": "páska, závěs (med.)",
       "sk": "páska, závěs (med.)",
+      "en": "tape, curtain (honey)",
       "czph": "phá khlóng khén",
       "skph": "phá khlóng khén",
       "syllables": [
@@ -135,6 +139,7 @@
       "th": "ไม้คํ้ายัน",
       "cz": "berle",
       "sk": "berle",
+      "en": "crutches",
       "czph": "máj kham jan",
       "skph": "máj kham jan",
       "syllables": [
@@ -169,6 +174,7 @@
       "th": "เฝัอก",
       "cz": "sádra (med.)",
       "sk": "sadra (med.)",
+      "en": "plaster (honey)",
       "czph": "fúak",
       "skph": "fúak",
       "syllables": [
@@ -187,6 +193,7 @@
       "th": "ยา",
       "cz": "lék",
       "sk": "liek",
+      "en": "medicine",
       "czph": "já",
       "skph": "já",
       "syllables": [
@@ -205,6 +212,7 @@
       "th": "ยาแก้หวัด",
       "cz": "lék na nachlazení",
       "sk": "liek na nachladnutie",
+      "en": "cold medicine",
       "czph": "já ké vat",
       "skph": "já ké vat",
       "syllables": [
@@ -239,6 +247,7 @@
       "th": "ยาหยอดตา",
       "cz": "oční kapky",
       "sk": "očné kvapky",
+      "en": "Eye drops",
       "czph": "já jót tá",
       "skph": "já jót tá",
       "syllables": [
@@ -273,6 +282,7 @@
       "th": "วิตามิน",
       "cz": "vitamín",
       "sk": "vitamín",
+      "en": "vitamin",
       "czph": "vitamin",
       "skph": "vitamin",
       "syllables": [
@@ -307,6 +317,7 @@
       "th": "แคปซูล",
       "cz": "tobolka, tableta",
       "sk": "tabletka",
+      "en": "capsule, tablet",
       "czph": "khépsún",
       "skph": "khépsún",
       "syllables": [
@@ -333,6 +344,7 @@
       "th": "ยาเม็ด",
       "cz": "tableta",
       "sk": "tabletka",
+      "en": "tablet",
       "czph": "já met",
       "skph": "já met",
       "syllables": [
@@ -359,6 +371,7 @@
       "th": "ยาทา",
       "cz": "mast (med.)",
       "sk": "mast (med.)",
+      "en": "ointment (honey.)",
       "czph": "já thá",
       "skph": "já thá",
       "syllables": [
@@ -385,6 +398,7 @@
       "th": "ยาปฏิชีวนะ",
       "cz": "antibiotika",
       "sk": "antibiotiká",
+      "en": "antibiotics",
       "czph": "já pathyčívaná",
       "skph": "já pathyčívaná",
       "syllables": [
@@ -443,6 +457,7 @@
       "th": "ยาลดไข้",
       "cz": "lék proti horečce",
       "sk": "liek proti horúčke",
+      "en": "fever medicine",
       "czph": "já lot khaj",
       "skph": "já lot khaj",
       "syllables": [
@@ -477,6 +492,7 @@
       "th": "ยาแก้ปวด",
       "cz": "lék tišící bolest",
       "sk": "lék tišící bolest",
+      "en": "painkiller",
       "czph": "já ké puat",
       "skph": "já ké puat",
       "syllables": [
@@ -511,6 +527,7 @@
       "th": "ยาช่วยย่อย",
       "cz": "lék na zažívání",
       "sk": "liek na trávenie",
+      "en": "ingestion medicine",
       "czph": "já čúaj jój",
       "skph": "já čúaj jój",
       "syllables": [
@@ -545,6 +562,7 @@
       "th": "ยาจีน",
       "cz": "čínská medicína (přírod.)",
       "sk": "čínská medicína (přírod.)",
+      "en": "Chinese medicine (nature.)",
       "czph": "já džín",
       "skph": "já džín",
       "syllables": [
@@ -573,6 +591,7 @@
       "th": "ต้องกินยาแก้อักเสบให้หมดนะครับ",
       "cz": "Musíte dobrat antibiotika.",
       "sk": "Musíte dobrať antibiotiká.",
+      "en": "You have to finish the antibiotics.",
       "czph": "tóng kin já ké aksép haj mot na khrap",
       "skph": "tóng kin já ké aksép haj mot na khrap"
     },
@@ -581,6 +600,7 @@
       "th": "มียาแก้ปวดไหมคะ",
       "cz": "Máte léky proti bolesti?",
       "sk": "Máte lieky proti bolesti?",
+      "en": "Do you have painkillers?",
       "czph": "mí já ké puat maj kha",
       "skph": "mí já ké puat maj kha"
     },
@@ -589,6 +609,7 @@
       "th": "ทายานี้วันละสองครั้ง",
       "cz": "Aplikujte tuto mast dvakrát denně.",
       "sk": "Aplikujte túto masť dvakrát denne.",
+      "en": "Apply this ointment twice a day.",
       "czph": "thá já ný van la sóng khrang",
       "skph": "thá já ný van la sóng khrang"
     },
@@ -597,6 +618,7 @@
       "th": "ยานี้กินก่อนอาหารเช้าค่ะ",
       "cz": "Tento lék užívejte před snídaní.",
       "sk": "Tento liek užívajte pred raňajkami.",
+      "en": "Take this medicine before breakfast.",
       "czph": "já ný kin kón áhán čáo kha",
       "skph": "já ný kin kón áhán čáo kha"
     },
@@ -605,6 +627,7 @@
       "th": "ร้านขายยาอยู่ตรงไหนครับ",
       "cz": "Kde je lékárna?",
       "sk": "Kde je lekáreň?",
+      "en": "Where's the pharmacy?",
       "czph": "rán kháj já jú trong naj khrap",
       "skph": "rán kháj já jú trong naj khrap"
     }

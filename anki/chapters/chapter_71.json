@@ -2,6 +2,7 @@
   "id": 71,
   "blockId": 8,
   "name": "Automobil - uvnitř",
+  "name_en": "Car - inside",
   "orderIndex": 70,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "รถยนต์",
       "cz": "auto",
       "sk": "auto",
+      "en": "Car",
       "czph": "rot jon",
       "skph": "rot jon",
       "syllables": [
@@ -43,6 +45,7 @@
       "th": "ที่นั่งคนขับ",
       "cz": "sedadlo řidiče",
       "sk": "sedadlo vodiča",
+      "en": "Driver's seat",
       "czph": "thý nang khon khap",
       "skph": "thý nang khon khap",
       "syllables": [
@@ -85,6 +88,7 @@
       "th": "ที่นั่งด้านหน้า",
       "cz": "sedadlo přední",
       "sk": "sedadlo přední",
+      "en": "front seat",
       "czph": "thý nang dán ná",
       "skph": "thý nang dán ná",
       "syllables": [
@@ -127,6 +131,7 @@
       "th": "เข็มขัดนิรภัย",
       "cz": "pás bezpečnostní",
       "sk": "bezpečnostný pás",
+      "en": "Seat belt",
       "czph": "khem khat nyraphaj",
       "skph": "khem khat nyraphaj",
       "syllables": [
@@ -169,6 +174,7 @@
       "th": "พวงมาลัย",
       "cz": "volant",
       "sk": "volant",
+      "en": "Steering wheel",
       "czph": "phuang málaj",
       "skph": "phuang málaj",
       "syllables": [
@@ -203,6 +209,7 @@
       "th": "แตร",
       "cz": "houkačka",
       "sk": "klakson",
+      "en": "horn",
       "czph": "tré",
       "skph": "tré",
       "syllables": [
@@ -221,6 +228,7 @@
       "th": "กระจกข้าง",
       "cz": "zrcátko zpětné vnější",
       "sk": "vonkajšie spätné zrkadlo",
+      "en": "rear-view mirror",
       "czph": "kradžok kháng",
       "skph": "kradžok kháng",
       "syllables": [
@@ -263,6 +271,7 @@
       "th": "ที่ปูดประตู",
       "cz": "klika u dveří auta",
       "sk": "rukojeť dverí auta",
+      "en": "doorknob",
       "czph": "thý pét pratú",
       "skph": "thý pét pratú",
       "syllables": [
@@ -313,6 +322,7 @@
       "th": "ที่ไขกระจก",
       "cz": "klička okna",
       "sk": "klička okna",
+      "en": "window handle",
       "czph": "thý khaj kradžok",
       "skph": "thý khaj kradžok",
       "syllables": [
@@ -363,6 +373,7 @@
       "th": "ที่ล็อคประตู",
       "cz": "zámek dveří auta",
       "sk": "zámok dverí auta",
+      "en": "Car door lock",
       "czph": "thý lok pratú",
       "skph": "thý lok pratú",
       "syllables": [
@@ -413,6 +424,7 @@
       "th": "ที่วางแขน",
       "cz": "opěrka ruky",
       "sk": "opierka ruky",
+      "en": "Hand restraint",
       "czph": "thý váng khén",
       "skph": "thý váng khén",
       "syllables": [
@@ -447,6 +459,7 @@
       "th": "ที่บังแดด",
       "cz": "stínítko",
       "sk": "kryt",
+      "en": "shade",
       "czph": "thý bang dét",
       "skph": "thý bang dét",
       "syllables": [
@@ -481,6 +494,7 @@
       "th": "ที่ปดั นํ้ฝน",
       "cz": "stěrač",
       "sk": "stierač",
+      "en": "wiper",
       "czph": "thý pat nám fon",
       "skph": "thý pat nám fon",
       "syllables": [
@@ -531,6 +545,7 @@
       "th": "กระจกหน้า",
       "cz": "sklo přední",
       "sk": "predné sklo",
+      "en": "glass front",
       "czph": "kradžok ná",
       "skph": "kradžok ná",
       "syllables": [
@@ -573,6 +588,7 @@
       "th": "คอนโซลหม้า",
       "cz": "palubní deska",
       "sk": "palubní deska",
+      "en": "dashboard",
       "czph": "khónsól ná",
       "skph": "khónsól ná",
       "syllables": [
@@ -615,6 +631,7 @@
       "th": "กระจกมองหลัง",
       "cz": "zrcátko zpětné vnitřní",
       "sk": "vnútorné spätné zrkadlo",
+      "en": "rear-view mirror",
       "czph": "kradžok móng lang",
       "skph": "kradžok móng lang",
       "syllables": [
@@ -665,6 +682,7 @@
       "th": "เข็มวัดความเร็ว",
       "cz": "rychloměr, tachometr",
       "sk": "rýchlomer, tachometer",
+      "en": "speedometer, speedometer",
       "czph": "khem vát khvám reu",
       "skph": "khem vát khvám reu",
       "syllables": [
@@ -707,6 +725,7 @@
       "th": "เข็มวัดระดับนํ้ามัน",
       "cz": "palivoměr",
       "sk": "palivomer",
+      "en": "Fuel meter",
       "czph": "khem vát radap nám man",
       "skph": "khem vát radap nám man",
       "syllables": [
@@ -773,6 +792,7 @@
       "th": "เข็มวัดรอบเครื่องยนต์",
       "cz": "otáčkoměr",
       "sk": "otáčkomer",
+      "en": "Rotary meter",
       "czph": "khem vát róp khrúang jon",
       "skph": "khem vát róp khrúang jon",
       "syllables": [
@@ -831,6 +851,7 @@
       "th": "ที่ปูดเปูดไฟเลี้ยว",
       "cz": "přepínač směr. světel",
       "sk": "prepínač smer. svetiel",
+      "en": "direction switch. Lights",
       "czph": "thý pit pét faj lijau",
       "skph": "thý pit pét faj lijau",
       "syllables": [
@@ -891,6 +912,7 @@
       "th": "กรุณาคาดเข็มขัดนิรภัยด้วยครับ",
       "cz": "Prosím, zapněte si bezpečnostní pás.",
       "sk": "Prosím, zapnite si bezpečnostný pás.",
+      "en": "Please fasten your seat belt.",
       "czph": "kun ná khát khem khat nyraphaj dúaj khrap",
       "skph": "kun ná khát khem khat nyraphaj dúaj khrap"
     },
@@ -899,6 +921,7 @@
       "th": "เปิดแอร์ให้หน่อยค่ะ",
       "cz": "Můžeš zapnout klimatizaci?",
       "sk": "Môžeš zapnúť klimatizáciu?",
+      "en": "Can you turn on the AC?",
       "czph": "pöt é haj nój kha",
       "skph": "pöt é haj nój kha"
     },
@@ -907,6 +930,7 @@
       "th": "เบาะหลังกว้างนั่งสบาย",
       "cz": "Zadní sedadlo je široké a pohodlné.",
       "sk": "Zadné sedadlo je široké a pohodlné.",
+      "en": "The rear seat is wide and comfortable.",
       "czph": "baoa lang kváng nang sabáj",
       "skph": "baoa lang kváng nang sabáj"
     },
@@ -915,6 +939,7 @@
       "th": "ปรับกระจกมองหลังให้ตรงครับ",
       "cz": "Upravte si zpětné zrcátko.",
       "sk": "Upravte si spätné zrkadlo.",
+      "en": "Fix your rear-view mirror.",
       "czph": "prap kradžok móng lang haj trong khrap",
       "skph": "prap kradžok móng lang haj trong khrap"
     },
@@ -923,6 +948,7 @@
       "th": "พวงมาลัยรถยนต์จับถนัดมือดีค่ะ",
       "cz": "Volant se dobře drží.",
       "sk": "Volant sa dobre drží.",
+      "en": "The steering wheel is holding well.",
       "czph": "phuang málaj rot jon džap thanat mü dý kha",
       "skph": "phuang málaj rot jon džap thanat mü dý kha"
     }

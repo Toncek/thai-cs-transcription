@@ -2,6 +2,7 @@
   "id": 48,
   "blockId": 5,
   "name": "Město",
+  "name_en": "City",
   "orderIndex": 47,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "เมือง",
       "cz": "město",
       "sk": "mesto",
+      "en": "City",
       "czph": "múang",
       "skph": "múang",
       "syllables": [
@@ -27,6 +29,7 @@
       "th": "สี่แยก",
       "cz": "křižovatka (4 cest)",
       "sk": "krížovatka (4 cesty)",
+      "en": "intersection (4 paths)",
       "czph": "sí jék",
       "skph": "sí jék",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "ทางแยก",
       "cz": "křižovatka (obecně)",
       "sk": "křižovatka (obecně)",
+      "en": "intersection (general)",
       "czph": "tháng jék",
       "skph": "tháng jék",
       "syllables": [
@@ -79,6 +83,7 @@
       "th": "สัญญาณไฟจราจร",
       "cz": "semafor",
       "sk": "semafor",
+      "en": "light",
       "czph": "sanján faj džarádžon",
       "skph": "sanján faj džarádžon",
       "syllables": [
@@ -137,6 +142,7 @@
       "th": "ถนน",
       "cz": "silnice, ulice",
       "sk": "cesta, ulica",
+      "en": "road, street",
       "czph": "thanon",
       "skph": "thanon",
       "syllables": [
@@ -155,6 +161,7 @@
       "th": "ทางเดินเท้า",
       "cz": "chodník",
       "sk": "chodník",
+      "en": "pavement",
       "czph": "tháng dén tháu",
       "skph": "tháng dén tháu",
       "syllables": [
@@ -189,6 +196,7 @@
       "th": "ทางข้าม",
       "cz": "přechod (zebra)",
       "sk": "prechod (zebra)",
+      "en": "transition (zebra)",
       "czph": "tháng khám",
       "skph": "tháng khám",
       "syllables": [
@@ -215,6 +223,7 @@
       "th": "ไฟถนน",
       "cz": "světlo pouliční",
       "sk": "ulicové svetlo",
+      "en": "street light",
       "czph": "faj thanon",
       "skph": "faj thanon",
       "syllables": [
@@ -241,6 +250,7 @@
       "th": "เสาไฟฟา",
       "cz": "sloup elektrický",
       "sk": "sloup elektrický",
+      "en": "Electric pillar",
       "czph": "sau faj fá",
       "skph": "sau faj fá",
       "syllables": [
@@ -275,6 +285,7 @@
       "th": "ตู้โทรศัพท์สาธารณะ",
       "cz": "telefonní budka",
       "sk": "telefonná búdka",
+      "en": "telephone box",
       "czph": "tú thórasap sáthárana",
       "skph": "tú thórasap sáthárana",
       "syllables": [
@@ -349,6 +360,7 @@
       "th": "สะพานลอย (คนข้ม)",
       "cz": "nadchod",
       "sk": "nadchod",
+      "en": "entrance",
       "czph": "saphán lój (khon khám)",
       "skph": "saphán lój (khon khám)",
       "syllables": [
@@ -423,6 +435,7 @@
       "th": "สะพานข้ามทางแยก",
       "cz": "pochod",
       "sk": "pochod",
+      "en": "March",
       "czph": "saphán khám tháng jék",
       "skph": "saphán khám tháng jék",
       "syllables": [
@@ -481,6 +494,7 @@
       "th": "ห้างสรรพสินค้า",
       "cz": "obchodní dům",
       "sk": "obchodný dom",
+      "en": "department store",
       "czph": "hángsapphasin khá",
       "skph": "hángsapphasin khá",
       "syllables": [
@@ -531,6 +545,7 @@
       "th": "ร้านขายของ",
       "cz": "obchod",
       "sk": "obchod",
+      "en": "trade",
       "czph": "rán kháj khóng",
       "skph": "rán kháj khóng",
       "syllables": [
@@ -565,6 +580,7 @@
       "th": "ตู้โชว์",
       "cz": "výkladní skříň",
       "sk": "výkladní skříň",
+      "en": "display box",
       "czph": "tú čó",
       "skph": "tú čó",
       "syllables": [
@@ -591,6 +607,7 @@
       "th": "โรงแรม",
       "cz": "hotel",
       "sk": "hotel",
+      "en": "hotel",
       "czph": "róng rém",
       "skph": "róng rém",
       "syllables": [
@@ -617,6 +634,7 @@
       "th": "โรงพยาบาล",
       "cz": "nemocnice",
       "sk": "nemocnica",
+      "en": "Hospital",
       "czph": "róng pha já bán",
       "skph": "róng pha já bán",
       "syllables": [
@@ -659,6 +677,7 @@
       "th": "ตู้จดหมาย",
       "cz": "poštovní schránka",
       "sk": "poštová schránka",
+      "en": "mailbox",
       "czph": "tú džotmáj",
       "skph": "tú džotmáj",
       "syllables": [
@@ -693,6 +712,7 @@
       "th": "อาคารสํานักงาน",
       "cz": "úřad (budova)",
       "sk": "úrad (budova)",
+      "en": "Office (building)",
       "czph": "ákhán samnak ngán",
       "skph": "ákhán samnak ngán",
       "syllables": [
@@ -751,6 +771,7 @@
       "th": "ที่จอดรถ",
       "cz": "parkoviště",
       "sk": "parkovisko",
+      "en": "parking",
       "czph": "thý džót rot",
       "skph": "thý džót rot",
       "syllables": [
@@ -787,6 +808,7 @@
       "th": "กรุงเทพฯ เป็นเมืองที่ใหญ่มากครับ",
       "cz": "Bangkok je velmi velké město.",
       "sk": "Bangkok je veľmi veľké mesto.",
+      "en": "Bangkok is a very big city.",
       "czph": "krung thép phaján nój pen múang thí jaj mák khrap",
       "skph": "krung thép phaján nój pen múang thí jaj mák khrap"
     },
@@ -795,6 +817,7 @@
       "th": "รถติดมากบนถนนเส้นนี้ค่ะ",
       "cz": "Na této ulici je velká dopravní zácpa.",
       "sk": "Na tejto ulici je veľká dopravná zápcha.",
+      "en": "There's a big traffic jam on this street.",
       "czph": "rot tyt mák bon thanon sén ný kha",
       "skph": "rot tyt mák bon thanon sén ný kha"
     },
@@ -803,6 +826,7 @@
       "th": "ป้ายรถเมล์อยู่ตรงไหนครับ",
       "cz": "Kde je autobusová zastávka?",
       "sk": "Kde je autobusová zastávka?",
+      "en": "Where's the bus stop?",
       "czph": "páj rot mé jú trong naj khrap",
       "skph": "páj rot mé jú trong naj khrap"
     },
@@ -811,6 +835,7 @@
       "th": "ตึกสูงในเมืองสวยดีตอนกลางคืน",
       "cz": "Vysoké budovy ve městě jsou v noci krásné.",
       "sk": "Vysoké budovy v meste sú v noci krásne.",
+      "en": "The tall buildings in town are beautiful at night.",
       "czph": "tuk súng naj múang suaj dý tón kláng khún",
       "skph": "tuk súng naj múang suaj dý tón kláng khún"
     },
@@ -819,6 +844,7 @@
       "th": "ฉันชอบเดินในสวนสาธารณะค่ะ",
       "cz": "Ráda se procházím v parku.",
       "sk": "Rada sa prechádzam v parku.",
+      "en": "I like to walk in the park.",
       "czph": "čan čóp dön naj suan sá thán na kha",
       "skph": "čan čóp dön naj suan sá thán na kha"
     }

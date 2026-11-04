@@ -2,6 +2,7 @@
   "id": 54,
   "blockId": 6,
   "name": "Lidské tělo - ruka, noha, orgány",
+  "name_en": "Human body - hand, foot, organs",
   "orderIndex": 53,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ร่างกายมนุษย์",
       "cz": "lidské tělo",
       "sk": "ľudské telo",
+      "en": "human body",
       "czph": "ráng káj manut",
       "skph": "ráng káj manut",
       "syllables": [
@@ -59,6 +61,7 @@
       "th": "มือ, เ ทา",
       "cz": "ruka, chodidlo",
       "sk": "ruka, chodidlo",
+      "en": "hand, foot",
       "czph": "mú, tháu",
       "skph": "mú, tháu",
       "syllables": [
@@ -101,6 +104,7 @@
       "th": "ข้อมือ",
       "cz": "zápěstí",
       "sk": "zápěstí",
+      "en": "wrist",
       "czph": "khó mú",
       "skph": "khó mú",
       "syllables": [
@@ -127,6 +131,7 @@
       "th": "ข้อนิ้วมือ",
       "cz": "kotník na ruce",
       "sk": "kĺb na ruke",
+      "en": "ankle on hand",
       "czph": "khó njú mú",
       "skph": "khó njú mú",
       "syllables": [
@@ -161,6 +166,7 @@
       "th": "นิ้วโปง",
       "cz": "palec",
       "sk": "palec",
+      "en": "thumb",
       "czph": "njú póng",
       "skph": "njú póng",
       "syllables": [
@@ -187,6 +193,7 @@
       "th": "นิ้วชี้",
       "cz": "ukazovák",
       "sk": "ukazovák",
+      "en": "Pointer",
       "czph": "njú čí",
       "skph": "njú čí",
       "syllables": [
@@ -213,6 +220,7 @@
       "th": "นิ้วกลาง",
       "cz": "prostředník",
       "sk": "prostredník",
+      "en": "mediator",
       "czph": "njú kláng",
       "skph": "njú kláng",
       "syllables": [
@@ -239,6 +247,7 @@
       "th": "นิ้วนาง",
       "cz": "prsteník",
       "sk": "prsteno",
+      "en": "ring finger",
       "czph": "njú náng",
       "skph": "njú náng",
       "syllables": [
@@ -265,6 +274,7 @@
       "th": "นิ้วก้อย",
       "cz": "malík, malíček",
       "sk": "malík, malíček",
+      "en": "small finger",
       "czph": "njú kój",
       "skph": "njú kój",
       "syllables": [
@@ -291,6 +301,7 @@
       "th": "เล็บ",
       "cz": "nehet",
       "sk": "nehet",
+      "en": "Nail",
       "czph": "lep",
       "skph": "lep",
       "syllables": [
@@ -309,6 +320,7 @@
       "th": "เล็บเท้า",
       "cz": "nehet na noze",
       "sk": "nehet na nohe",
+      "en": "toenail",
       "czph": "lep tháu",
       "skph": "lep tháu",
       "syllables": [
@@ -335,6 +347,7 @@
       "th": "นิ้วหัวแม่เท้า",
       "cz": "palec na noze",
       "sk": "palec na nohe",
+      "en": "thumb on foot",
       "czph": "njú hua mé tháu",
       "skph": "njú hua mé tháu",
       "syllables": [
@@ -377,6 +390,7 @@
       "th": "นิ้วเท้า",
       "cz": "prst na noze",
       "sk": "prst na nohe",
+      "en": "Finger on foot",
       "czph": "njú tháu",
       "skph": "njú tháu",
       "syllables": [
@@ -403,6 +417,7 @@
       "th": "ข้อเท้า",
       "cz": "kotník na noze",
       "sk": "kĺb na nohe",
+      "en": "ankle on leg",
       "czph": "khó tháu",
       "skph": "khó tháu",
       "syllables": [
@@ -429,6 +444,7 @@
       "th": "ส้นเท้า",
       "cz": "pata",
       "sk": "pata",
+      "en": "heel",
       "czph": "son tháu",
       "skph": "son tháu",
       "syllables": [
@@ -455,6 +471,7 @@
       "th": "หลังเท้า",
       "cz": "klenba nohy",
       "sk": "klenba nohy",
+      "en": "leg arch",
       "czph": "lang tháu",
       "skph": "lang tháu",
       "syllables": [
@@ -481,6 +498,7 @@
       "th": "ฝ็าเท้า",
       "cz": "chodidlo",
       "sk": "chodidlo",
+      "en": "foot",
       "czph": "fá tháu",
       "skph": "fá tháu",
       "syllables": [
@@ -507,6 +525,7 @@
       "th": "อวัยวะภายใน",
       "cz": "vnitřní orgány",
       "sk": "vnútorné orgány",
+      "en": "internal organs",
       "czph": "avaj java pháj naj",
       "skph": "avaj java pháj naj",
       "syllables": [
@@ -565,6 +584,7 @@
       "th": "หัวใจ",
       "cz": "srdce",
       "sk": "srdce",
+      "en": "heart",
       "czph": "húa džaj",
       "skph": "húa džaj",
       "syllables": [
@@ -591,6 +611,7 @@
       "th": "ปอด",
       "cz": "plíce",
       "sk": "plíce",
+      "en": "lung",
       "czph": "pót",
       "skph": "pót",
       "syllables": [
@@ -611,6 +632,7 @@
       "th": "ฉันเจ็บแขนข้างขวาค่ะ",
       "cz": "Bolí mě pravá ruka.",
       "sk": "Bolí ma pravá ruka.",
+      "en": "My right hand hurts.",
       "czph": "čan džep khén kháng khvá kha",
       "skph": "čan džep khén kháng khvá kha"
     },
@@ -619,6 +641,7 @@
       "th": "เขาเตะฟุตบอลจนเจ็บขาครับ",
       "cz": "Kopal do míče, až ho bolela noha.",
       "sk": "Kopal do lopty, až ho bolela noha.",
+      "en": "He kicked the ball till his leg hurt.",
       "czph": "khau te futbón džon džep khá khrap",
       "skph": "khau te futbón džon džep khá khrap"
     },
@@ -627,6 +650,7 @@
       "th": "หัวใจเต้นแรงมาก",
       "cz": "Srdce mi bije velmi silně.",
       "sk": "Srdce mi bije veľmi silno.",
+      "en": "My heart is beating very hard.",
       "czph": "húa džaj tén réng mák",
       "skph": "húa džaj tén réng mák"
     },
@@ -635,6 +659,7 @@
       "th": "กรุณาล้างมือให้สะอาดค่ะ",
       "cz": "Prosím, umyjte si ruce.",
       "sk": "Prosím, umyte si ruky.",
+      "en": "Please wash your hands.",
       "czph": "kun ná láng mü haj sa át kha",
       "skph": "kun ná láng mü haj sa át kha"
     },
@@ -643,6 +668,7 @@
       "th": "นิ้วมือของฉันเป็นแผลครับ",
       "cz": "Mám zranění na prstu.",
       "sk": "Mám zranenie na prste.",
+      "en": "I have a finger injury.",
       "czph": "nyu mü khóng čan pen phén khrap",
       "skph": "nyu mü khóng čan pen phén khrap"
     }

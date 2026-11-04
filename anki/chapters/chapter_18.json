@@ -2,6 +2,7 @@
   "id": 18,
   "blockId": 2,
   "name": "Příslovce",
+  "name_en": "Proverbs",
   "orderIndex": 17,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "กริยาวิเศษณ์",
       "cz": "příslovce",
       "sk": "príslovky",
+      "en": "Proverbs",
       "czph": "kryjá visét",
       "skph": "kryjá visét",
       "syllables": [
@@ -59,6 +61,7 @@
       "th": "ข้างนอก",
       "cz": "venku",
       "sk": "vonku",
+      "en": "Outside",
       "czph": "kháng nók",
       "skph": "kháng nók",
       "syllables": [
@@ -85,6 +88,7 @@
       "th": "ข้างใน",
       "cz": "uvnitř",
       "sk": "uvnitř",
+      "en": "Inside",
       "czph": "kháng naj",
       "skph": "kháng naj",
       "syllables": [
@@ -111,6 +115,7 @@
       "th": "ข้างบน",
       "cz": "na (nahoře)",
       "sk": "na (hore)",
+      "en": "on (top)",
       "czph": "kháng bon",
       "skph": "kháng bon",
       "syllables": [
@@ -137,6 +142,7 @@
       "th": "ข้างใต้",
       "cz": "pod",
       "sk": "pod",
+      "en": "under",
       "czph": "kháng táj",
       "skph": "kháng táj",
       "syllables": [
@@ -163,6 +169,7 @@
       "th": "ข้างหน้า",
       "cz": "vpředu",
       "sk": "vpredu",
+      "en": "front",
       "czph": "kháng ná",
       "skph": "kháng ná",
       "syllables": [
@@ -189,6 +196,7 @@
       "th": "ข้างหลัง",
       "cz": "vzadu",
       "sk": "vzadu",
+      "en": "Back",
       "czph": "kháng lang",
       "skph": "kháng lang",
       "syllables": [
@@ -215,6 +223,7 @@
       "th": "ข้าง ๆ",
       "cz": "vedle",
       "sk": "vedľa",
+      "en": "Next to",
       "czph": "khang kháng",
       "skph": "khang kháng",
       "syllables": [
@@ -241,6 +250,7 @@
       "th": "ข้างซ้าย",
       "cz": "vlevo (od)",
       "sk": "vlevo (od)",
+      "en": "left (from)",
       "czph": "kháng sáj",
       "skph": "kháng sáj",
       "syllables": [
@@ -267,6 +277,7 @@
       "th": "ข้างขวา",
       "cz": "vpravo (od)",
       "sk": "vpravo (od)",
+      "en": "right (from)",
       "czph": "kháng khvá",
       "skph": "kháng khvá",
       "syllables": [
@@ -293,6 +304,7 @@
       "th": "ที่มี้",
       "cz": "zde",
       "sk": "tu",
+      "en": "Here",
       "czph": "thý ný",
       "skph": "thý ný",
       "syllables": [
@@ -319,6 +331,7 @@
       "th": "ตรงนี้",
       "cz": "právě zde, přesně",
       "sk": "presne tu, presne",
+      "en": "right here, exactly",
       "czph": "trong ný",
       "skph": "trong ný",
       "syllables": [
@@ -345,6 +358,7 @@
       "th": "ที่นั่น",
       "cz": "tam",
       "sk": "tam",
+      "en": "there",
       "czph": "thý nan",
       "skph": "thý nan",
       "syllables": [
@@ -371,6 +385,7 @@
       "th": "ที่โน่น",
       "cz": "tamhle",
       "sk": "tamto",
+      "en": "There",
       "czph": "thý nón",
       "skph": "thý nón",
       "syllables": [
@@ -397,6 +412,7 @@
       "th": "ติดข้าง",
       "cz": "vedle sebe, těsně",
       "sk": "vedle sebe, těsně",
+      "en": "side by side, tight",
       "czph": "tyt kháng",
       "skph": "tyt kháng",
       "syllables": [
@@ -423,6 +439,7 @@
       "th": "ข้าม",
       "cz": "přes (co, něco)",
       "sk": "cez (čo, niečo)",
+      "en": "over (what, something)",
       "czph": "khám",
       "skph": "khám",
       "syllables": [
@@ -441,6 +458,7 @@
       "th": "ตรง",
       "cz": "přímo, rovně",
       "sk": "priamo, rovno",
+      "en": "straight, straight",
       "czph": "trong",
       "skph": "trong",
       "syllables": [
@@ -459,6 +477,7 @@
       "th": "ฝั้งโน้น",
       "cz": "na druhé straně",
       "sk": "na druhej strane",
+      "en": "of the other part",
       "czph": "fang nón",
       "skph": "fang nón",
       "syllables": [
@@ -485,6 +504,7 @@
       "th": "ตรงมุม",
       "cz": "na rohu",
       "sk": "na rohu",
+      "en": "at the corner",
       "czph": "trongmum",
       "skph": "trongmum",
       "syllables": [
@@ -511,6 +531,7 @@
       "th": "ดา้ นหม้า",
       "cz": "před",
       "sk": "pred",
+      "en": "before",
       "czph": "dán ná",
       "skph": "dán ná",
       "syllables": [
@@ -555,6 +576,7 @@
       "th": "คำนี้แปลว่าอะไรครับ",
       "cz": "Co znamená toto slovo?",
       "sk": "Čo znamená toto slovo?",
+      "en": "What does this word mean?",
       "czph": "kham ný pén vá a raj khrap",
       "skph": "kham ný pén vá a raj khrap"
     },
@@ -563,6 +585,7 @@
       "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
       "cz": "Učím se thajsky.",
       "sk": "Učím sa po thajsky.",
+      "en": "I'm learning Thai.",
       "czph": "čan kam lang rýjan phá sá thaj kha",
       "skph": "čan kam lang rýjan phá sá thaj kha"
     },
@@ -571,6 +594,7 @@
       "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
       "cz": "Thajská výslovnost je trochu těžká.",
       "sk": "Thajská výslovnosť je trochu ťažká.",
+      "en": "Thai pronunciation is a little heavy.",
       "czph": "phá sá thaj aok siang ják nyt nój",
       "skph": "phá sá thaj aok siang ják nyt nój"
     },
@@ -579,6 +603,7 @@
       "th": "ฉันเข้าใจแล้วครับ",
       "cz": "Už rozumím.",
       "sk": "Už rozumiem.",
+      "en": "I understand.",
       "czph": "čan khao džaj léu khrap",
       "skph": "čan khao džaj léu khrap"
     },
@@ -587,6 +612,7 @@
       "th": "ขอบคุณที่สอนฉันค่ะ",
       "cz": "Děkuji, že mě učíte.",
       "sk": "Ďakujem, že ma učíte.",
+      "en": "Thank you for teaching me.",
       "czph": "khóp khun thí són čan kha",
       "skph": "khóp khun thí són čan kha"
     }

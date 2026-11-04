@@ -2,6 +2,7 @@
   "id": 12,
   "blockId": 2,
   "name": "Zájména",
+  "name_en": "Pronouns",
   "orderIndex": 11,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "สรรพนาม",
       "cz": "zájména",
       "sk": "zámená",
+      "en": "names",
       "czph": "sap phanám",
       "skph": "sap phanám",
       "syllables": [
@@ -43,6 +45,7 @@
       "th": "ผม",
       "cz": "já, (muž)",
       "sk": "ja, (muž)",
+      "en": "I, (man)",
       "czph": "phom",
       "skph": "phom",
       "syllables": [
@@ -61,6 +64,7 @@
       "th": "ฉัน",
       "cz": "já, (žena)",
       "sk": "ja, (žena)",
+      "en": "I, (woman)",
       "czph": "čan",
       "skph": "čan",
       "syllables": [
@@ -79,6 +83,7 @@
       "th": "ดิฉัน",
       "cz": "já, (žena)",
       "sk": "ja, (žena)",
+      "en": "I, (woman)",
       "czph": "dy čan",
       "skph": "dy čan",
       "syllables": [
@@ -105,6 +110,7 @@
       "th": "คุณ",
       "cz": "ty (tykání i vykání)",
       "sk": "ty (tykanie i vykání)",
+      "en": "You",
       "czph": "khun",
       "skph": "khun",
       "syllables": [
@@ -123,6 +129,7 @@
       "th": "เธอ",
       "cz": "ty,(intimně)",
       "sk": "ty,(intímne)",
+      "en": "You, (intimately)",
       "czph": "thé",
       "skph": "thé",
       "syllables": [
@@ -141,6 +148,7 @@
       "th": "ท่าน",
       "cz": "vykání, s respektem",
       "sk": "vykání, s úctou",
+      "en": "citation, with respect",
       "czph": "thán",
       "skph": "thán",
       "syllables": [
@@ -159,6 +167,7 @@
       "th": "เขา",
       "cz": "on, ona",
       "sk": "on, ona",
+      "en": "He, she",
       "czph": "khau",
       "skph": "khau",
       "syllables": [
@@ -177,6 +186,7 @@
       "th": "เขาผู้ชาย",
       "cz": "on",
       "sk": "on",
+      "en": "he",
       "czph": "khao phú čáj",
       "skph": "khao phú čáj",
       "syllables": [
@@ -211,6 +221,7 @@
       "th": "เขาผู้หญิง",
       "cz": "ona",
       "sk": "ona",
+      "en": "she",
       "czph": "khao phú jing",
       "skph": "khao phú jing",
       "syllables": [
@@ -245,6 +256,7 @@
       "th": "ท่าน",
       "cz": "on, oni, (s respektem)",
       "sk": "on, oni, (s úctou)",
+      "en": "He, they, (with respect)",
       "czph": "thán",
       "skph": "thán",
       "syllables": [
@@ -263,6 +275,7 @@
       "th": "มัน",
       "cz": "ono, to",
       "sk": "ono, to",
+      "en": "It, it",
       "czph": "man",
       "skph": "man",
       "syllables": [
@@ -281,6 +294,7 @@
       "th": "เรา",
       "cz": "my",
       "sk": "my",
+      "en": "we",
       "czph": "rao",
       "skph": "rao",
       "syllables": [
@@ -299,6 +313,7 @@
       "th": "ผวกเรา",
       "cz": "my (více osob)",
       "sk": "my (viac osôb)",
+      "en": "We (more people)",
       "czph": "phúak rao",
       "skph": "phúak rao",
       "syllables": [
@@ -325,6 +340,7 @@
       "th": "คุณ",
       "cz": "vy",
       "sk": "vy",
+      "en": "You",
       "czph": "khun",
       "skph": "khun",
       "syllables": [
@@ -343,6 +359,7 @@
       "th": "ผวกคุณ",
       "cz": "vy (více osob)",
       "sk": "vy (viac osôb)",
+      "en": "You (multiple persons)",
       "czph": "phúak khun",
       "skph": "phúak khun",
       "syllables": [
@@ -369,6 +386,7 @@
       "th": "ผวกเขา",
       "cz": "oni",
       "sk": "oni",
+      "en": "They",
       "czph": "phúak khao",
       "skph": "phúak khao",
       "syllables": [
@@ -397,6 +415,7 @@
       "th": "คำนี้แปลว่าอะไรครับ",
       "cz": "Co znamená toto slovo?",
       "sk": "Čo znamená toto slovo?",
+      "en": "What does this word mean?",
       "czph": "kham ný pén vá a raj khrap",
       "skph": "kham ný pén vá a raj khrap"
     },
@@ -405,6 +424,7 @@
       "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
       "cz": "Učím se thajsky.",
       "sk": "Učím sa po thajsky.",
+      "en": "I'm learning Thai.",
       "czph": "čan kam lang rýjan phá sá thaj kha",
       "skph": "čan kam lang rýjan phá sá thaj kha"
     },
@@ -413,6 +433,7 @@
       "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
       "cz": "Thajská výslovnost je trochu těžká.",
       "sk": "Thajská výslovnosť je trochu ťažká.",
+      "en": "Thai pronunciation is a little heavy.",
       "czph": "phá sá thaj aok siang ják nyt nój",
       "skph": "phá sá thaj aok siang ják nyt nój"
     },
@@ -421,6 +442,7 @@
       "th": "ฉันเข้าใจแล้วครับ",
       "cz": "Už rozumím.",
       "sk": "Už rozumiem.",
+      "en": "I understand.",
       "czph": "čan khao džaj léu khrap",
       "skph": "čan khao džaj léu khrap"
     },
@@ -429,6 +451,7 @@
       "th": "ขอบคุณที่สอนฉันค่ะ",
       "cz": "Děkuji, že mě učíte.",
       "sk": "Ďakujem, že ma učíte.",
+      "en": "Thank you for teaching me.",
       "czph": "khóp khun thí són čan kha",
       "skph": "khóp khun thí són čan kha"
     }

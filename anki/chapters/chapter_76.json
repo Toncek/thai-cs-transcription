@@ -2,6 +2,7 @@
   "id": 76,
   "blockId": 8,
   "name": "Svět - kontinenty, moře, zálivy",
+  "name_en": "World - continents, seas, bays",
   "orderIndex": 75,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "โลก",
       "cz": "svět",
       "sk": "svet",
+      "en": "world",
       "czph": "lók",
       "skph": "lók",
       "syllables": [
@@ -27,6 +29,7 @@
       "th": "ขั้วโลกเหนือ",
       "cz": "severní pól",
       "sk": "severný pól",
+      "en": "North Pole",
       "czph": "khua lók núa",
       "skph": "khua lók núa",
       "syllables": [
@@ -61,6 +64,7 @@
       "th": "ขั้วโลกใต้",
       "cz": "jižní pól",
       "sk": "jižní pól",
+      "en": "South Pole",
       "czph": "khua lók táj",
       "skph": "khua lók táj",
       "syllables": [
@@ -95,6 +99,7 @@
       "th": "เส้นศูนย์สูตร",
       "cz": "rovník",
       "sk": "rovník",
+      "en": "Equator",
       "czph": "sén sún sút",
       "skph": "sén sún sút",
       "syllables": [
@@ -145,6 +150,7 @@
       "th": "ทวีป",
       "cz": "kontinent",
       "sk": "kontinent",
+      "en": "continent",
       "czph": "thvíp",
       "skph": "thvíp",
       "syllables": [
@@ -171,6 +177,7 @@
       "th": "ทวีปอเมริกาหนือ",
       "cz": "Severní Amerika",
       "sk": "Severná Amerika",
+      "en": "North America",
       "czph": "thvíp améryká núa",
       "skph": "thvíp améryká núa",
       "syllables": [
@@ -237,6 +244,7 @@
       "th": "ทวีปอเมริกาใต้",
       "cz": "Jižní Amerika",
       "sk": "Južná Amerika",
+      "en": "South America",
       "czph": "thvíp améryká táj",
       "skph": "thvíp améryká táj",
       "syllables": [
@@ -303,6 +311,7 @@
       "th": "ทวีปยุโรป",
       "cz": "Evropa",
       "sk": "Evropa",
+      "en": "Europe",
       "czph": "thvíp juróp",
       "skph": "thvíp juróp",
       "syllables": [
@@ -345,6 +354,7 @@
       "th": "ทวีปอัฟริกา",
       "cz": "Afrika",
       "sk": "Afrika",
+      "en": "Africa",
       "czph": "thvíp afryká",
       "skph": "thvíp afryká",
       "syllables": [
@@ -395,6 +405,7 @@
       "th": "ทวีปเอเชย",
       "cz": "Asie",
       "sk": "Ázia",
+      "en": "Asia",
       "czph": "thvíp ésíja",
       "skph": "thvíp ésíja",
       "syllables": [
@@ -437,6 +448,7 @@
       "th": "ทวีปออศเตรเลีย",
       "cz": "Austrálie",
       "sk": "Austrália",
+      "en": "Australia",
       "czph": "thvíp óstrélija",
       "skph": "thvíp óstrélija",
       "syllables": [
@@ -503,6 +515,7 @@
       "th": "ทวีปแอนตาร์กติกา",
       "cz": "Antarktida",
       "sk": "Antarktída",
+      "en": "Antarctic",
       "czph": "thvíp éntáktiká",
       "skph": "thvíp éntáktiká",
       "syllables": [
@@ -577,6 +590,7 @@
       "th": "มหาสมุทร",
       "cz": "oceán",
       "sk": "oceán",
+      "en": "Ocean",
       "czph": "mahásamút",
       "skph": "mahásamút",
       "syllables": [
@@ -627,6 +641,7 @@
       "th": "มหาสมุทรแปชิฟูก",
       "cz": "Pacifik",
       "sk": "Pacifik",
+      "en": "Pacific",
       "czph": "mahásamút pésifik",
       "skph": "mahásamút pésifik",
       "syllables": [
@@ -701,6 +716,7 @@
       "th": "มหาสมุทรแอตแลนติก",
       "cz": "Atlantik",
       "sk": "Atlantik",
+      "en": "Atlantic",
       "czph": "mahásamút étléntik",
       "skph": "mahásamút étléntik",
       "syllables": [
@@ -775,6 +791,7 @@
       "th": "มหาสมุทรอนิ เดีย",
       "cz": "Indický oceán",
       "sk": "Indický oceán",
+      "en": "Indian Ocean",
       "czph": "mahásamút indíja",
       "skph": "mahásamút indíja",
       "syllables": [
@@ -849,6 +866,7 @@
       "th": "ทะเล",
       "cz": "moře",
       "sk": "more",
+      "en": "Sea",
       "czph": "thalé",
       "skph": "thalé",
       "syllables": [
@@ -883,6 +901,7 @@
       "th": "ทะเลเมดิเตอรเรเนียน์",
       "cz": "Středozemní moře",
       "sk": "Středozemní moře",
+      "en": "Mediterranean",
       "czph": "thalé médytérénýjan",
       "skph": "thalé médytérénýjan",
       "syllables": [
@@ -973,6 +992,7 @@
       "th": "ทะเลดํา",
       "cz": "Černé moře",
       "sk": "Čierne more",
+      "en": "Black Sea",
       "czph": "thalé dam",
       "skph": "thalé dam",
       "syllables": [
@@ -1015,6 +1035,7 @@
       "th": "ทะเลศาบแคสเปฺ๊ยน",
       "cz": "Kaspické moře",
       "sk": "Kaspijské more",
+      "en": "Caspian Sea",
       "czph": "thalésáp khéspijan",
       "skph": "thalésáp khéspijan",
       "syllables": [
@@ -1091,6 +1112,7 @@
       "th": "เขาเคยเดินทางไปทวีปยุโรปครับ",
       "cz": "Cestoval do Evropy.",
       "sk": "Cestoval do Európy.",
+      "en": "He traveled to Europe.",
       "czph": "khau khéj dön tháng paj thvíp juróp khrap",
       "skph": "khau khéj dön tháng paj thvíp juróp khrap"
     },
@@ -1099,6 +1121,7 @@
       "th": "มหาสมุทรแปซิฟิกใหญ่ที่สุดในโลกค่ะ",
       "cz": "Tichý oceán je největší na světě.",
       "sk": "Tichý oceán je najväčší na svete.",
+      "en": "The Pacific Ocean is the largest in the world.",
       "czph": "mahásamút pé si fik jaj thí sut naj lók kha",
       "skph": "mahásamút pé si fik jaj thí sut naj lók kha"
     },
@@ -1107,6 +1130,7 @@
       "th": "อ่าวไทยมีปลามากมาย",
       "cz": "Thajský záliv má spoustu ryb.",
       "sk": "Thajský záliv má veľa rýb.",
+      "en": "The Gulf of Thailand has plenty of fish.",
       "czph": "áu thaj mí plá mák máj",
       "skph": "áu thaj mí plá mák máj"
     },
@@ -1115,6 +1139,7 @@
       "th": "เราอยากไปเที่ยวแอฟริกาครับ",
       "cz": "Chceme jet na výlet do Afriky.",
       "sk": "Chceme ísť na výlet do Afriky.",
+      "en": "We want to go on a trip to Africa.",
       "czph": "rao ják paj thiau ép ri ká khrap",
       "skph": "rao ják paj thiau ép ri ká khrap"
     },
@@ -1123,6 +1148,7 @@
       "th": "ทวีปอเมริกาใต้มีธรรมชาติสวยงามค่ะ",
       "cz": "Jižní Amerika má krásnou přírodu.",
       "sk": "Južná Amerika má krásnu prírodu.",
+      "en": "South America has beautiful nature.",
       "czph": "thvíp améryká táj mí tham čáty suaj gám kha",
       "skph": "thvíp améryká táj mí tham čáty suaj gám kha"
     }

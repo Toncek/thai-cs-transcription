@@ -2,6 +2,7 @@
   "id": 63,
   "blockId": 7,
   "name": "Zvířata - ptáci, savci",
+  "name_en": "Animals - birds, mammals",
   "orderIndex": 62,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "สัตว์",
       "cz": "zvířata",
       "sk": "zvieratá",
+      "en": "animals",
       "czph": "sat",
       "skph": "sat",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "สัตว์ปฺก",
       "cz": "ptáci",
       "sk": "vtáky",
+      "en": "Birds",
       "czph": "sat pik",
       "skph": "sat pik",
       "syllables": [
@@ -69,6 +72,7 @@
       "th": "นกอินทรี",
       "cz": "orel",
       "sk": "orel",
+      "en": "eagle",
       "czph": "nok insí",
       "skph": "nok insí",
       "syllables": [
@@ -111,6 +115,7 @@
       "th": "อุ้งเล็บ",
       "cz": "dráp, pařát",
       "sk": "dráp, pařát",
+      "en": "Claw, claw",
       "czph": "unglep",
       "skph": "unglep",
       "syllables": [
@@ -137,6 +142,7 @@
       "th": "จะงอยปาก",
       "cz": "zobák",
       "sk": "zobák",
+      "en": "beak",
       "czph": "džangój pák",
       "skph": "džangój pák",
       "syllables": [
@@ -179,6 +185,7 @@
       "th": "ปฺก",
       "cz": "křídlo",
       "sk": "krídlo",
+      "en": "Wing",
       "czph": "pík",
       "skph": "pík",
       "syllables": [
@@ -197,6 +204,7 @@
       "th": "นกกระจอกเทศ",
       "cz": "pštros",
       "sk": "pštros",
+      "en": "Ostrich",
       "czph": "nok kradžók thét",
       "skph": "nok kradžók thét",
       "syllables": [
@@ -247,6 +255,7 @@
       "th": "เหยี่ยว",
       "cz": "jestřáb",
       "sk": "jastrab",
+      "en": "Hawk",
       "czph": "íjau",
       "skph": "íjau",
       "syllables": [
@@ -265,6 +274,7 @@
       "th": "นกฮูก",
       "cz": "sova",
       "sk": "sova",
+      "en": "owl",
       "czph": "nok húk",
       "skph": "nok húk",
       "syllables": [
@@ -291,6 +301,7 @@
       "th": "นกฟลามิงโก้",
       "cz": "plameňák",
       "sk": "plameniak",
+      "en": "Flamingo",
       "czph": "nok flámingkó",
       "skph": "nok flámingkó",
       "syllables": [
@@ -349,6 +360,7 @@
       "th": "พังผืดเท้า",
       "cz": "plovací blány",
       "sk": "plávacie blany",
+      "en": "Mushrooms",
       "czph": "phangphút tháu",
       "skph": "phangphút tháu",
       "syllables": [
@@ -383,6 +395,7 @@
       "th": "นกยูง",
       "cz": "páv",
       "sk": "páv",
+      "en": "peacock",
       "czph": "nok júng",
       "skph": "nok júng",
       "syllables": [
@@ -409,6 +422,7 @@
       "th": "หงอน",
       "cz": "hřebínek, chochol",
       "sk": "hrebienok, chochol",
+      "en": "cloves, chochol",
       "czph": "ngón",
       "skph": "ngón",
       "syllables": [
@@ -427,6 +441,7 @@
       "th": "นกแร้ง",
       "cz": "sup, kondor",
       "sk": "sup, kondor",
+      "en": "vulture, condor",
       "czph": "nok réng",
       "skph": "nok réng",
       "syllables": [
@@ -453,6 +468,7 @@
       "th": "นกเพนกวิน",
       "cz": "tučňák",
       "sk": "tučňák",
+      "en": "Penguin",
       "czph": "nok phenkvin",
       "skph": "nok phenkvin",
       "syllables": [
@@ -487,6 +503,7 @@
       "th": "ไก่ฟา",
       "cz": "bažant",
       "sk": "bažant",
+      "en": "Freshman",
       "czph": "kaj fá",
       "skph": "kaj fá",
       "syllables": [
@@ -513,6 +530,7 @@
       "th": "ไก่งวง",
       "cz": "krocan",
       "sk": "krocan",
+      "en": "Turkey",
       "czph": "kaj nguang",
       "skph": "kaj nguang",
       "syllables": [
@@ -539,6 +557,7 @@
       "th": "หงส์",
       "cz": "labuť",
       "sk": "labuť",
+      "en": "Swan",
       "czph": "hong",
       "skph": "hong",
       "syllables": [
@@ -565,6 +584,7 @@
       "th": "นกคีรีบูน",
       "cz": "kanárek",
       "sk": "kanárek",
+      "en": "Canaries",
       "czph": "nok khýrýbún",
       "skph": "nok khýrýbún",
       "syllables": [
@@ -607,6 +627,7 @@
       "th": "นกแก้ว",
       "cz": "papoušek",
       "sk": "papagáj",
+      "en": "Parrots",
       "czph": "nok kaéu",
       "skph": "nok kaéu",
       "syllables": [
@@ -635,6 +656,7 @@
       "th": "นกแก้วพูดได้ด้วยครับ",
       "cz": "Papoušek umí i mluvit.",
       "sk": "Papagáj vie aj hovoriť.",
+      "en": "A parrot can talk.",
       "czph": "nok kaéu phút daj dúaj khrap",
       "skph": "nok kaéu phút daj dúaj khrap"
     },
@@ -643,6 +665,7 @@
       "th": "สุนัขของฉันชอบเห่าคนแปลกหน้าค่ะ",
       "cz": "Můj pes rád štěká na cizince.",
       "sk": "Môj pes rád šteká na cudzincov.",
+      "en": "My dog likes to bark at strangers.",
       "czph": "sunak khóng čan čóp hao khon pélk ná kha",
       "skph": "sunak khóng čan čóp hao khon pélk ná kha"
     },
@@ -651,6 +674,7 @@
       "th": "แมวชอบนอนบนโซฟา",
       "cz": "Kočky rády spí na pohovce.",
       "sk": "Mačky rady spia na pohovke.",
+      "en": "Cats like to sleep on the couch.",
       "czph": "maéu čóp nón bon sófá",
       "skph": "maéu čóp nón bon sófá"
     },
@@ -659,6 +683,7 @@
       "th": "นกกระจอกเทศวิ่งเร็วมากครับ",
       "cz": "Pštros běží velmi rychle.",
       "sk": "Pštros beží veľmi rýchlo.",
+      "en": "The ostrich runs very fast.",
       "czph": "nok kradžók thét ving reu mák khrap",
       "skph": "nok kradžók thét ving reu mák khrap"
     },
@@ -667,6 +692,7 @@
       "th": "โลมาว่ายน้ำเล่นกันค่ะ",
       "cz": "Delfíni si hrají ve vodě.",
       "sk": "Delfíny sa hrajú vo vode.",
+      "en": "Dolphins play in the water.",
       "czph": "ló má váj nam lén kan kha",
       "skph": "ló má váj nam lén kan kha"
     }

@@ -2,6 +2,7 @@
   "id": 53,
   "blockId": 6,
   "name": "Lidské tělo - hlava, oko",
+  "name_en": "Human body - head, eye",
   "orderIndex": 52,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ร่างกายมนุษย์",
       "cz": "lidské tělo",
       "sk": "ľudské telo",
+      "en": "human body",
       "czph": "ráng káj manut",
       "skph": "ráng káj manut",
       "syllables": [
@@ -59,6 +61,7 @@
       "th": "ใบหน้า",
       "cz": "obličej",
       "sk": "tvár",
+      "en": "face",
       "czph": "baj ná",
       "skph": "baj ná",
       "syllables": [
@@ -85,6 +88,7 @@
       "th": "ตา",
       "cz": "oko",
       "sk": "oko",
+      "en": "Eye",
       "czph": "tá",
       "skph": "tá",
       "syllables": [
@@ -103,6 +107,7 @@
       "th": "จอน",
       "cz": "kotlety (vlasy)",
       "sk": "kotelky (vlasy)",
+      "en": "chops (hair)",
       "czph": "džón",
       "skph": "džón",
       "syllables": [
@@ -121,6 +126,7 @@
       "th": "แสกผม",
       "cz": "pěšinka",
       "sk": "čelo",
+      "en": "Infantry",
       "czph": "sék phom",
       "skph": "sék phom",
       "syllables": [
@@ -147,6 +153,7 @@
       "th": "หู",
       "cz": "ucho",
       "sk": "ucho",
+      "en": "ear",
       "czph": "hú",
       "skph": "hú",
       "syllables": [
@@ -165,6 +172,7 @@
       "th": "จมูก",
       "cz": "nos",
       "sk": "nos",
+      "en": "nose",
       "czph": "džamúk",
       "skph": "džamúk",
       "syllables": [
@@ -191,6 +199,7 @@
       "th": "แก้ม",
       "cz": "tvář, líc",
       "sk": "tvár, líca",
+      "en": "Face, cheek",
       "czph": "kém",
       "skph": "kém",
       "syllables": [
@@ -209,6 +218,7 @@
       "th": "รูจมูก",
       "cz": "nosní dírka",
       "sk": "nosní dírka",
+      "en": "Nose hole",
       "czph": "rú džamúk",
       "skph": "rú džamúk",
       "syllables": [
@@ -243,6 +253,7 @@
       "th": "ขากรรไกร",
       "cz": "čelist",
       "sk": "čelist",
+      "en": "jaw",
       "czph": "khá kankraj",
       "skph": "khá kankraj",
       "syllables": [
@@ -277,6 +288,7 @@
       "th": "หนวด",
       "cz": "knír",
       "sk": "brk",
+      "en": "moustache",
       "czph": "nuat",
       "skph": "nuat",
       "syllables": [
@@ -295,6 +307,7 @@
       "th": "เครา",
       "cz": "bradka",
       "sk": "bradka",
+      "en": "Goatee",
       "czph": "khrau",
       "skph": "khrau",
       "syllables": [
@@ -313,6 +326,7 @@
       "th": "หน้าผาก",
       "cz": "čelo",
       "sk": "čelo",
+      "en": "forehead",
       "czph": "ná phák",
       "skph": "ná phák",
       "syllables": [
@@ -339,6 +353,7 @@
       "th": "ลิ้น",
       "cz": "jazyk",
       "sk": "jazyk",
+      "en": "Language",
       "czph": "lin",
       "skph": "lin",
       "syllables": [
@@ -357,6 +372,7 @@
       "th": "ฟัน",
       "cz": "zub, zuby",
       "sk": "zub, zuby",
+      "en": "tooth, teeth",
       "czph": "fan",
       "skph": "fan",
       "syllables": [
@@ -375,6 +391,7 @@
       "th": "ริมฝฺปาก",
       "cz": "rty, ret",
       "sk": "pery, ret",
+      "en": "lips, lip",
       "czph": "rym fí pák",
       "skph": "rym fí pák",
       "syllables": [
@@ -409,6 +426,7 @@
       "th": "คิ้ว",
       "cz": "obočí",
       "sk": "obočie",
+      "en": "eyebrows",
       "czph": "khýu",
       "skph": "khýu",
       "syllables": [
@@ -427,6 +445,7 @@
       "th": "เปลือกตา",
       "cz": "oční víčko",
       "sk": "očná viečko",
+      "en": "Eye cap",
       "czph": "plúak tá",
       "skph": "plúak tá",
       "syllables": [
@@ -453,6 +472,7 @@
       "th": "ขนตา",
       "cz": "řasa (oční)",
       "sk": "řasa (oční)",
+      "en": "algae (eye)",
       "czph": "khon tá",
       "skph": "khon tá",
       "syllables": [
@@ -479,6 +499,7 @@
       "th": "ม่านตา",
       "cz": "duhovka (oční)",
       "sk": "duhovka (očná)",
+      "en": "iris (eye)",
       "czph": "mán tá",
       "skph": "mán tá",
       "syllables": [
@@ -507,6 +528,7 @@
       "th": "เขาปวดหัวมากครับ",
       "cz": "Velmi ho bolí hlava.",
       "sk": "Veľmi ho bolí hlava.",
+      "en": "He has a terrible headache.",
       "czph": "khau puat hua mák khrap",
       "skph": "khau puat hua mák khrap"
     },
@@ -515,6 +537,7 @@
       "th": "ดวงตาของเธอสวยงามมากค่ะ",
       "cz": "Její oči jsou velmi krásné.",
       "sk": "Jej oči sú veľmi krásne.",
+      "en": "Her eyes are very beautiful.",
       "czph": "duang tá khóng thé suaj gám mák kha",
       "skph": "duang tá khóng thé suaj gám mák kha"
     },
@@ -523,6 +546,7 @@
       "th": "จมูกคัดหายใจไม่ออกครับ",
       "cz": "Mám ucpaný nos a nemohu dýchat.",
       "sk": "Mám upchatý nos a nemôžem dýchať.",
+      "en": "My nose is clogged and I can't breathe.",
       "czph": "džamúk khat háj džaj maj aok khrap",
       "skph": "džamúk khat háj džaj maj aok khrap"
     },
@@ -531,6 +555,7 @@
       "th": "ผมยาวแล้วต้องไปตัดค่ะ",
       "cz": "Vlasy už mám dlouhé, musím se nechat ostříhat.",
       "sk": "Vlasy už mám dlhé, musím sa dať ostrihať.",
+      "en": "My hair's long. I have to get a haircut.",
       "czph": "phom jáu léu tóng paj tat kha",
       "skph": "phom jáu léu tóng paj tat kha"
     },
@@ -539,6 +564,7 @@
       "th": "ช่วยเปิดหูฟังหน่อยครับ",
       "cz": "Otevřete uši a poslouchejte.",
       "sk": "Otvorte uši a počúvajte.",
+      "en": "Open your ears and listen.",
       "czph": "čuaj pöt hú fang nój khrap",
       "skph": "čuaj pöt hú fang nój khrap"
     }

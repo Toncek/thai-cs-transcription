@@ -3,6 +3,7 @@
     "id": 1,
     "blockId": 1,
     "name": "Pozdravy",
+    "name_en": "Greetings",
     "orderIndex": 0,
     "wordsCount": 20,
     "sentencesCount": 10
@@ -11,6 +12,7 @@
     "id": 2,
     "blockId": 1,
     "name": "Čísla 0–20",
+    "name_en": "Numbers 0-20",
     "orderIndex": 1,
     "wordsCount": 20,
     "sentencesCount": 10
@@ -19,6 +21,7 @@
     "id": 3,
     "blockId": 1,
     "name": "Barvy",
+    "name_en": "Colours",
     "orderIndex": 2,
     "wordsCount": 20,
     "sentencesCount": 10
@@ -27,6 +30,7 @@
     "id": 4,
     "blockId": 1,
     "name": "Rodina",
+    "name_en": "Family",
     "orderIndex": 3,
     "wordsCount": 20,
     "sentencesCount": 10
@@ -35,6 +39,7 @@
     "id": 5,
     "blockId": 1,
     "name": "Jídlo a pití",
+    "name_en": "Food and drink",
     "orderIndex": 4,
     "wordsCount": 20,
     "sentencesCount": 10
@@ -43,6 +48,7 @@
     "id": 6,
     "blockId": 1,
     "name": "Čas a dny",
+    "name_en": "Time and days",
     "orderIndex": 5,
     "wordsCount": 20,
     "sentencesCount": 10
@@ -51,6 +57,7 @@
     "id": 7,
     "blockId": 1,
     "name": "Doprava",
+    "name_en": "Transport",
     "orderIndex": 6,
     "wordsCount": 20,
     "sentencesCount": 10
@@ -59,6 +66,7 @@
     "id": 8,
     "blockId": 1,
     "name": "Tělo",
+    "name_en": "Body",
     "orderIndex": 7,
     "wordsCount": 20,
     "sentencesCount": 10
@@ -67,6 +75,7 @@
     "id": 9,
     "blockId": 1,
     "name": "Nakupování",
+    "name_en": "Shopping",
     "orderIndex": 8,
     "wordsCount": 20,
     "sentencesCount": 10
@@ -75,6 +84,7 @@
     "id": 10,
     "blockId": 1,
     "name": "Příroda a počasí",
+    "name_en": "Nature and weather",
     "orderIndex": 9,
     "wordsCount": 20,
     "sentencesCount": 10
@@ -83,6 +93,7 @@
     "id": 11,
     "blockId": 2,
     "name": "Číslice",
+    "name_en": "Numbers",
     "orderIndex": 10,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -91,6 +102,7 @@
     "id": 12,
     "blockId": 2,
     "name": "Zájména",
+    "name_en": "Pronouns",
     "orderIndex": 11,
     "wordsCount": 17,
     "sentencesCount": 5
@@ -99,6 +111,7 @@
     "id": 13,
     "blockId": 2,
     "name": "Slovesa I",
+    "name_en": "Verbs 1",
     "orderIndex": 12,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -107,6 +120,7 @@
     "id": 14,
     "blockId": 2,
     "name": "Slovesa II",
+    "name_en": "Verbs 2",
     "orderIndex": 13,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -115,6 +129,7 @@
     "id": 15,
     "blockId": 2,
     "name": "Přídavná jména I",
+    "name_en": "Additional names I",
     "orderIndex": 14,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -123,6 +138,7 @@
     "id": 16,
     "blockId": 2,
     "name": "Přídavná jména II",
+    "name_en": "Additional names II",
     "orderIndex": 15,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -131,6 +147,7 @@
     "id": 17,
     "blockId": 2,
     "name": "Spojky, předložky",
+    "name_en": "Conjunctions, prepositions",
     "orderIndex": 16,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -139,6 +156,7 @@
     "id": 18,
     "blockId": 2,
     "name": "Příslovce",
+    "name_en": "Proverbs",
     "orderIndex": 17,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -147,6 +165,7 @@
     "id": 19,
     "blockId": 2,
     "name": "Barvy",
+    "name_en": "Colours",
     "orderIndex": 18,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -155,6 +174,7 @@
     "id": 20,
     "blockId": 2,
     "name": "Čas",
+    "name_en": "Time",
     "orderIndex": 19,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -163,6 +183,7 @@
     "id": 21,
     "blockId": 3,
     "name": "Slova s aj",
+    "name_en": "Words with",
     "orderIndex": 20,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -171,6 +192,7 @@
     "id": 22,
     "blockId": 3,
     "name": "Abeceda - souhlásky",
+    "name_en": "Alphabet - consonants",
     "orderIndex": 21,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -179,6 +201,7 @@
     "id": 23,
     "blockId": 3,
     "name": "Abeceda - samohlásky",
+    "name_en": "Alphabet - vowels",
     "orderIndex": 22,
     "wordsCount": 2,
     "sentencesCount": 5
@@ -187,6 +210,7 @@
     "id": 24,
     "blockId": 3,
     "name": "Kalendář",
+    "name_en": "Calendar",
     "orderIndex": 23,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -195,6 +219,7 @@
     "id": 25,
     "blockId": 3,
     "name": "Zvěrokruh",
+    "name_en": "Zodiac",
     "orderIndex": 24,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -203,6 +228,7 @@
     "id": 26,
     "blockId": 3,
     "name": "Rodina, příbuzenské vztahy",
+    "name_en": "Family, kinship",
     "orderIndex": 25,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -211,6 +237,7 @@
     "id": 27,
     "blockId": 3,
     "name": "Dům",
+    "name_en": "House",
     "orderIndex": 26,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -219,6 +246,7 @@
     "id": 28,
     "blockId": 3,
     "name": "Byt",
+    "name_en": "Apartment",
     "orderIndex": 27,
     "wordsCount": 15,
     "sentencesCount": 5
@@ -227,6 +255,7 @@
     "id": 29,
     "blockId": 3,
     "name": "Vstupní hala",
+    "name_en": "Entry hall",
     "orderIndex": 28,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -235,6 +264,7 @@
     "id": 30,
     "blockId": 3,
     "name": "Obývací pokoj",
+    "name_en": "Living room",
     "orderIndex": 29,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -243,6 +273,7 @@
     "id": 31,
     "blockId": 4,
     "name": "Kuchyně",
+    "name_en": "Kitchen",
     "orderIndex": 30,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -251,6 +282,7 @@
     "id": 32,
     "blockId": 4,
     "name": "Ložnice",
+    "name_en": "Bedroom",
     "orderIndex": 31,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -259,6 +291,7 @@
     "id": 33,
     "blockId": 4,
     "name": "Koupelna",
+    "name_en": "Bathroom",
     "orderIndex": 32,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -267,6 +300,7 @@
     "id": 34,
     "blockId": 4,
     "name": "Úklid",
+    "name_en": "Cleaning",
     "orderIndex": 33,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -275,6 +309,7 @@
     "id": 35,
     "blockId": 4,
     "name": "Obaly",
+    "name_en": "Packaging",
     "orderIndex": 34,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -283,6 +318,7 @@
     "id": 36,
     "blockId": 4,
     "name": "Koníčky, záliby",
+    "name_en": "Hobbies, hobbies",
     "orderIndex": 35,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -291,6 +327,7 @@
     "id": 37,
     "blockId": 4,
     "name": "Sport",
+    "name_en": "Sport",
     "orderIndex": 36,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -299,6 +336,7 @@
     "id": 38,
     "blockId": 4,
     "name": "Hudební nástroje",
+    "name_en": "Musical instruments",
     "orderIndex": 37,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -307,6 +345,7 @@
     "id": 39,
     "blockId": 4,
     "name": "Počasí",
+    "name_en": "Weather",
     "orderIndex": 38,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -315,6 +354,7 @@
     "id": 40,
     "blockId": 4,
     "name": "Šaty",
+    "name_en": "Clothes",
     "orderIndex": 39,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -323,6 +363,7 @@
     "id": 41,
     "blockId": 5,
     "name": "Tradiční thajský kostým",
+    "name_en": "Traditional Thai costume",
     "orderIndex": 40,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -331,6 +372,7 @@
     "id": 42,
     "blockId": 5,
     "name": "Ovoce",
+    "name_en": "Fruit",
     "orderIndex": 41,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -339,6 +381,7 @@
     "id": 43,
     "blockId": 5,
     "name": "Zelenina",
+    "name_en": "Vegetables",
     "orderIndex": 42,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -347,6 +390,7 @@
     "id": 44,
     "blockId": 5,
     "name": "Restaurace I",
+    "name_en": "Restaurant I",
     "orderIndex": 43,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -355,6 +399,7 @@
     "id": 45,
     "blockId": 5,
     "name": "Restaurace II",
+    "name_en": "Restaurant II",
     "orderIndex": 44,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -363,6 +408,7 @@
     "id": 46,
     "blockId": 5,
     "name": "Nákupy, obchod",
+    "name_en": "Shopping, business",
     "orderIndex": 45,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -371,6 +417,7 @@
     "id": 47,
     "blockId": 5,
     "name": "Divadlo, kino",
+    "name_en": "Theater, cinema",
     "orderIndex": 46,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -379,6 +426,7 @@
     "id": 48,
     "blockId": 5,
     "name": "Město",
+    "name_en": "City",
     "orderIndex": 47,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -387,6 +435,7 @@
     "id": 49,
     "blockId": 5,
     "name": "Cestování",
+    "name_en": "Travel",
     "orderIndex": 48,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -395,6 +444,7 @@
     "id": 50,
     "blockId": 5,
     "name": "Železnice",
+    "name_en": "Railway",
     "orderIndex": 49,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -403,6 +453,7 @@
     "id": 51,
     "blockId": 6,
     "name": "Letiště",
+    "name_en": "Airport",
     "orderIndex": 50,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -411,6 +462,7 @@
     "id": 52,
     "blockId": 6,
     "name": "Přístav",
+    "name_en": "Port",
     "orderIndex": 51,
     "wordsCount": 14,
     "sentencesCount": 5
@@ -419,6 +471,7 @@
     "id": 53,
     "blockId": 6,
     "name": "Lidské tělo - hlava, oko",
+    "name_en": "Human body - head, eye",
     "orderIndex": 52,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -427,6 +480,7 @@
     "id": 54,
     "blockId": 6,
     "name": "Lidské tělo - ruka, noha, orgány",
+    "name_en": "Human body - hand, foot, organs",
     "orderIndex": 53,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -435,6 +489,7 @@
     "id": 55,
     "blockId": 6,
     "name": "Lidské tělo - kostra",
+    "name_en": "Human body - skeleton",
     "orderIndex": 54,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -443,6 +498,7 @@
     "id": 56,
     "blockId": 6,
     "name": "Zdravotní péče - nemocnice",
+    "name_en": "Health care - hospitals",
     "orderIndex": 55,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -451,6 +507,7 @@
     "id": 57,
     "blockId": 6,
     "name": "Zdravotní péče - nemoci, choroby",
+    "name_en": "Health care - diseases, diseases",
     "orderIndex": 56,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -459,6 +516,7 @@
     "id": 58,
     "blockId": 6,
     "name": "Zdravotní péče - stavy, příznaky",
+    "name_en": "Health care - conditions, symptoms",
     "orderIndex": 57,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -467,6 +525,7 @@
     "id": 59,
     "blockId": 6,
     "name": "Zdravotní péče - v ordinaci",
+    "name_en": "Health care - in the office",
     "orderIndex": 58,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -475,6 +534,7 @@
     "id": 60,
     "blockId": 6,
     "name": "Zdravotní péče - léky",
+    "name_en": "Health care - medicines",
     "orderIndex": 59,
     "wordsCount": 17,
     "sentencesCount": 5
@@ -483,6 +543,7 @@
     "id": 61,
     "blockId": 7,
     "name": "Zvířata - plazi, savci",
+    "name_en": "Animals - reptiles, mammals",
     "orderIndex": 60,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -491,6 +552,7 @@
     "id": 62,
     "blockId": 7,
     "name": "Zvířata - hmyz",
+    "name_en": "Animals - insects",
     "orderIndex": 61,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -499,6 +561,7 @@
     "id": 63,
     "blockId": 7,
     "name": "Zvířata - ptáci, savci",
+    "name_en": "Animals - birds, mammals",
     "orderIndex": 62,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -507,6 +570,7 @@
     "id": 64,
     "blockId": 7,
     "name": "Povolání, profese",
+    "name_en": "Occupation, profession",
     "orderIndex": 63,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -515,6 +579,7 @@
     "id": 65,
     "blockId": 7,
     "name": "Škola",
+    "name_en": "School",
     "orderIndex": 64,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -523,6 +588,7 @@
     "id": 66,
     "blockId": 7,
     "name": "Poštovní úřad",
+    "name_en": "Postal office",
     "orderIndex": 65,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -531,6 +597,7 @@
     "id": 67,
     "blockId": 7,
     "name": "Banka",
+    "name_en": "Bank",
     "orderIndex": 66,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -539,6 +606,7 @@
     "id": 68,
     "blockId": 7,
     "name": "Kancelář",
+    "name_en": "Office",
     "orderIndex": 67,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -547,6 +615,7 @@
     "id": 69,
     "blockId": 7,
     "name": "Úřady",
+    "name_en": "Authorities",
     "orderIndex": 68,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -555,6 +624,7 @@
     "id": 70,
     "blockId": 7,
     "name": "Míry, váhy",
+    "name_en": "Rates, scales",
     "orderIndex": 69,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -563,6 +633,7 @@
     "id": 71,
     "blockId": 8,
     "name": "Automobil - uvnitř",
+    "name_en": "Car - inside",
     "orderIndex": 70,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -571,6 +642,7 @@
     "id": 72,
     "blockId": 8,
     "name": "Automobil - vně",
+    "name_en": "Car - outside",
     "orderIndex": 71,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -579,6 +651,7 @@
     "id": 73,
     "blockId": 8,
     "name": "Automobil - motor",
+    "name_en": "Car - engine",
     "orderIndex": 72,
     "wordsCount": 12,
     "sentencesCount": 5
@@ -587,6 +660,7 @@
     "id": 74,
     "blockId": 8,
     "name": "Kolo, motocykl",
+    "name_en": "Bike, motorcycle",
     "orderIndex": 73,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -595,6 +669,7 @@
     "id": 75,
     "blockId": 8,
     "name": "Zeměpis",
+    "name_en": "Geography",
     "orderIndex": 74,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -603,6 +678,7 @@
     "id": 76,
     "blockId": 8,
     "name": "Svět - kontinenty, moře, zálivy",
+    "name_en": "World - continents, seas, bays",
     "orderIndex": 75,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -611,6 +687,7 @@
     "id": 77,
     "blockId": 8,
     "name": "Svět - hory, řeky, světové strany",
+    "name_en": "World - mountains, rivers, world parties",
     "orderIndex": 76,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -619,6 +696,7 @@
     "id": 78,
     "blockId": 8,
     "name": "Thajsko - provincie",
+    "name_en": "Thailand - Province",
     "orderIndex": 77,
     "wordsCount": 20,
     "sentencesCount": 5
@@ -627,6 +705,7 @@
     "id": 79,
     "blockId": 8,
     "name": "Thajské národní svátky",
+    "name_en": "Thai National Holidays",
     "orderIndex": 78,
     "wordsCount": 15,
     "sentencesCount": 5
@@ -635,6 +714,7 @@
     "id": 80,
     "blockId": 8,
     "name": "Náboženství",
+    "name_en": "Religion",
     "orderIndex": 79,
     "wordsCount": 20,
     "sentencesCount": 5

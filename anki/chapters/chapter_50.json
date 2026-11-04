@@ -2,6 +2,7 @@
   "id": 50,
   "blockId": 5,
   "name": "Železnice",
+  "name_en": "Railway",
   "orderIndex": 49,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "การรถไฟ",
       "cz": "železnice",
       "sk": "železnica",
+      "en": "Railway",
       "czph": "kán rot faj",
       "skph": "kán rot faj",
       "syllables": [
@@ -43,6 +45,7 @@
       "th": "สถานีรถไฟ",
       "cz": "nádraží",
       "sk": "stanica",
+      "en": "station",
       "czph": "satháný rot faj",
       "skph": "satháný rot faj",
       "syllables": [
@@ -93,6 +96,7 @@
       "th": "ที่ขายตั๋ว",
       "cz": "pokladna (na jízdenky)",
       "sk": "pokladna (na jízdenky)",
+      "en": "cash register (for tickets)",
       "czph": "thý kháj tua",
       "skph": "thý kháj tua",
       "syllables": [
@@ -127,6 +131,7 @@
       "th": "ตารางเวลาเดินรถ",
       "cz": "jízdní řád",
       "sk": "jazdný poriadok",
+      "en": "Timetables",
       "czph": "táráng vélá dén rot",
       "skph": "táráng vélá dén rot",
       "syllables": [
@@ -185,6 +190,7 @@
       "th": "ทางเข้าชานชลา",
       "cz": "východ (brána)",
       "sk": "východ (brána)",
+      "en": "East (gate)",
       "czph": "tháng khao čánčalá",
       "skph": "tháng khao čánčalá",
       "syllables": [
@@ -235,6 +241,7 @@
       "th": "ชานชลา",
       "cz": "nástupiště",
       "sk": "nástupište",
+      "en": "platform",
       "czph": "čánčalá",
       "skph": "čánčalá",
       "syllables": [
@@ -269,6 +276,7 @@
       "th": "รางรถไฟ",
       "cz": "kolejnice",
       "sk": "koľaje",
+      "en": "rail",
       "czph": "ráng rot faj",
       "skph": "ráng rot faj",
       "syllables": [
@@ -303,6 +311,7 @@
       "th": "รถไฟ",
       "cz": "vlak",
       "sk": "vlak",
+      "en": "train",
       "czph": "rot faj",
       "skph": "rot faj",
       "syllables": [
@@ -329,6 +338,7 @@
       "th": "ชั้นหนึ่ง",
       "cz": "první třída",
       "sk": "první třída",
+      "en": "First class",
       "czph": "čan núng",
       "skph": "čan núng",
       "syllables": [
@@ -355,6 +365,7 @@
       "th": "ชั้นสอง",
       "cz": "druhá třída",
       "sk": "druhá trieda",
+      "en": "Second class",
       "czph": "čan sóng",
       "skph": "čan sóng",
       "syllables": [
@@ -381,6 +392,7 @@
       "th": "ชั้นสาม",
       "cz": "třetí třída",
       "sk": "tretia trieda",
+      "en": "Third class",
       "czph": "čan sám",
       "skph": "čan sám",
       "syllables": [
@@ -407,6 +419,7 @@
       "th": "รถด่วน",
       "cz": "expres",
       "sk": "expres",
+      "en": "Expression",
       "czph": "rot duan",
       "skph": "rot duan",
       "syllables": [
@@ -433,6 +446,7 @@
       "th": "รถธรรมดา",
       "cz": "osobní vlak",
       "sk": "osobný vlak",
+      "en": "passenger train",
       "czph": "rot tham madá",
       "skph": "rot tham madá",
       "syllables": [
@@ -475,6 +489,7 @@
       "th": "รถนอน",
       "cz": "spací vagón",
       "sk": "spací vagon",
+      "en": "sleeping coach",
       "czph": "rot nón",
       "skph": "rot nón",
       "syllables": [
@@ -501,6 +516,7 @@
       "th": "รถเสบียง",
       "cz": "jídelní vagón",
       "sk": "jídelní vagón",
+      "en": "dining car",
       "czph": "rot sabijang",
       "skph": "rot sabijang",
       "syllables": [
@@ -535,6 +551,7 @@
       "th": "รถสินค้า",
       "cz": "nákladní vagón",
       "sk": "nákladný vagon",
+      "en": "Freight wagon",
       "czph": "rot sinkhá",
       "skph": "rot sinkhá",
       "syllables": [
@@ -569,6 +586,7 @@
       "th": "ขบวนรถ",
       "cz": "vlak",
       "sk": "vlak",
+      "en": "train",
       "czph": "khabuan rot",
       "skph": "khabuan rot",
       "syllables": [
@@ -595,6 +613,7 @@
       "th": "ตั๋ว",
       "cz": "jízdenka",
       "sk": "jízdenka",
+      "en": "ticket",
       "czph": "tua",
       "skph": "tua",
       "syllables": [
@@ -613,6 +632,7 @@
       "th": "ที่นั่ง",
       "cz": "sedadlo",
       "sk": "sedadlo",
+      "en": "Seat",
       "czph": "thý nang",
       "skph": "thý nang",
       "syllables": [
@@ -639,6 +659,7 @@
       "th": "ผู้โดยสาร",
       "cz": "cestující, pasažér",
       "sk": "cestujúci, pasažier",
+      "en": "passenger, passenger",
       "czph": "phú dój sán",
       "skph": "phú dój sán",
       "syllables": [
@@ -675,6 +696,7 @@
       "th": "สถานีรถไฟอยู่ไกลไหมครับ",
       "cz": "Je vlakové nádraží daleko?",
       "sk": "Je vlaková stanica ďaleko?",
+      "en": "Is the train station far away?",
       "czph": "satháný rot faj jú klaj maj khrap",
       "skph": "satháný rot faj jú klaj maj khrap"
     },
@@ -683,6 +705,7 @@
       "th": "รถไฟจะออกเวลาแปดโมงเช้าค่ะ",
       "cz": "Vlak odjíždí v osm hodin ráno.",
       "sk": "Vlak odchádza o ôsmej hodine ráno.",
+      "en": "The train leaves at 8: 00 a.m.",
       "czph": "rot faj dža aok velá paét móng čau kha",
       "skph": "rot faj dža aok velá paét móng čau kha"
     },
@@ -691,6 +714,7 @@
       "th": "ซื้อตั๋วรถไฟที่ช่องไหนครับ",
       "cz": "U které přepážky mohu koupit jízdenku na vlak?",
       "sk": "Pri ktorej priehradke môžem kúpiť lístok na vlak?",
+      "en": "Which counter can I buy a train ticket at?",
       "czph": "sú tua rot faj thí čóng naj khrap",
       "skph": "sú tua rot faj thí čóng naj khrap"
     },
@@ -699,6 +723,7 @@
       "th": "ชานชาลาที่สามอยู่ทางซ้ายมือ",
       "cz": "Nástupiště tři je na levé straně.",
       "sk": "Nástupište tri je na ľavej strane.",
+      "en": "Platform three is on the left.",
       "czph": "čán čá lá thí sám jú tháng sáj mü",
       "skph": "čán čá lá thí sám jú tháng sáj mü"
     },
@@ -707,6 +732,7 @@
       "th": "ฉันชอบนั่งรถไฟตู้นอนค่ะ",
       "cz": "Ráda jezdím lůžkovým vlakem.",
       "sk": "Rada cestujem lôžkovým vlakom.",
+      "en": "I like to take the sleeper train.",
       "czph": "čan čóp nang rot faj tú nón kha",
       "skph": "čan čóp nang rot faj tú nón kha"
     }

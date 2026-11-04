@@ -2,6 +2,7 @@
   "id": 9,
   "blockId": 1,
   "name": "Nakupování",
+  "name_en": "Shopping",
   "orderIndex": 8,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ซื้อ",
       "cz": "koupit",
       "sk": "kúpiť",
+      "en": "buy",
       "czph": "sú",
       "skph": "sú",
       "syllables": [
@@ -27,6 +29,7 @@
       "th": "ขาย",
       "cz": "prodat",
       "sk": "predať",
+      "en": "sell",
       "czph": "kháj",
       "skph": "kháj",
       "syllables": [
@@ -45,6 +48,7 @@
       "th": "เงิน",
       "cz": "peníze",
       "sk": "peniaze",
+      "en": "money",
       "czph": "gön",
       "skph": "gön",
       "syllables": [
@@ -63,6 +67,7 @@
       "th": "บาท",
       "cz": "baht",
       "sk": "baht",
+      "en": "baht",
       "czph": "bát",
       "skph": "bát",
       "syllables": [
@@ -81,6 +86,7 @@
       "th": "แพง",
       "cz": "drahý",
       "sk": "drahý",
+      "en": "dear",
       "czph": "phéng",
       "skph": "phéng",
       "syllables": [
@@ -99,6 +105,7 @@
       "th": "ถูก",
       "cz": "levný",
       "sk": "lacný",
+      "en": "cheap",
       "czph": "thúk",
       "skph": "thúk",
       "syllables": [
@@ -117,6 +124,7 @@
       "th": "ราคา",
       "cz": "cena",
       "sk": "cena",
+      "en": "price",
       "czph": "rá khá",
       "skph": "rá khá",
       "syllables": [
@@ -143,6 +151,7 @@
       "th": "เท่าไหร่",
       "cz": "kolik",
       "sk": "koľko",
+      "en": "how much",
       "czph": "thao raj",
       "skph": "thao raj",
       "syllables": [
@@ -169,6 +178,7 @@
       "th": "ลดราคา",
       "cz": "sleva",
       "sk": "zľava",
+      "en": "discount",
       "czph": "lot rákhá",
       "skph": "lot rákhá",
       "syllables": [
@@ -203,6 +213,7 @@
       "th": "ร้านค้า",
       "cz": "obchod",
       "sk": "obchod",
+      "en": "trade",
       "czph": "rán khá",
       "skph": "rán khá",
       "syllables": [
@@ -229,6 +240,7 @@
       "th": "ตลาด",
       "cz": "trh",
       "sk": "trh",
+      "en": "market",
       "czph": "talát",
       "skph": "talát",
       "syllables": [
@@ -247,6 +259,7 @@
       "th": "กระเป๋า",
       "cz": "taška",
       "sk": "taška",
+      "en": "Bag",
       "czph": "krapau",
       "skph": "krapau",
       "syllables": [
@@ -281,6 +294,7 @@
       "th": "รองเท้า",
       "cz": "boty",
       "sk": "topánky",
+      "en": "Shoes",
       "czph": "róng thau",
       "skph": "róng thau",
       "syllables": [
@@ -307,6 +321,7 @@
       "th": "เสื้อผ้า",
       "cz": "oblečení",
       "sk": "oblečenie",
+      "en": "clothes",
       "czph": "súa phá",
       "skph": "súa phá",
       "syllables": [
@@ -333,6 +348,7 @@
       "th": "กางเกง",
       "cz": "kalhoty",
       "sk": "nohavice",
+      "en": "pants",
       "czph": "káng kéng",
       "skph": "káng kéng",
       "syllables": [
@@ -359,6 +375,7 @@
       "th": "จ่าย",
       "cz": "platit",
       "sk": "platiť",
+      "en": "pay",
       "czph": "džáj",
       "skph": "džáj",
       "syllables": [
@@ -377,6 +394,7 @@
       "th": "ใบ",
       "cz": "klasifikátor (věci)",
       "sk": "klasifikátor (veci)",
+      "en": "classification (goods)",
       "czph": "baj",
       "skph": "baj",
       "syllables": [
@@ -395,6 +413,7 @@
       "th": "ตัว",
       "cz": "klasifikátor (oblečení, zvířata)",
       "sk": "klasifikátor (oblečenie, zvieratá)",
+      "en": "classifier (clothing, animals)",
       "czph": "túa",
       "skph": "túa",
       "syllables": [
@@ -413,6 +432,7 @@
       "th": "อยากได้",
       "cz": "chtít (věc)",
       "sk": "chcieť (vec)",
+      "en": "want (thing)",
       "czph": "ják daj",
       "skph": "ják daj",
       "syllables": [
@@ -439,6 +459,7 @@
       "th": "สวย",
       "cz": "krásný",
       "sk": "krásny",
+      "en": "beautiful",
       "czph": "suaj",
       "skph": "suaj",
       "syllables": [
@@ -459,6 +480,7 @@
       "th": "ราคาเท่าไหร่ครับ",
       "cz": "Kolik to stojí?",
       "sk": "Koľko to stojí?",
+      "en": "How much is it?",
       "czph": "rá khá thao raj khrap",
       "skph": "rá khá thao raj khrap"
     },
@@ -467,6 +489,7 @@
       "th": "แพงมาก",
       "cz": "Velmi drahé.",
       "sk": "Veľmi drahé.",
+      "en": "Very expensive.",
       "czph": "phéng mák",
       "skph": "phéng mák"
     },
@@ -475,6 +498,7 @@
       "th": "ลดราคาได้ไหม",
       "cz": "Můžete dát slevu?",
       "sk": "Môžete dať zľavu?",
+      "en": "Can you give me a discount?",
       "czph": "lot rákhá daj maj",
       "skph": "lot rákhá daj maj"
     },
@@ -483,6 +507,7 @@
       "th": "อันนี้ถูก",
       "cz": "Tohle je levné.",
       "sk": "Toto je lacné.",
+      "en": "This is cheap.",
       "czph": "an ný thúk",
       "skph": "an ný thúk"
     },
@@ -491,6 +516,7 @@
       "th": "ฉันอยากได้กระเป๋า",
       "cz": "Chci tašku.",
       "sk": "Chcem tašku.",
+      "en": "I want a bag.",
       "czph": "čan ják daj krapau",
       "skph": "čan ják daj krapau"
     },
@@ -499,6 +525,7 @@
       "th": "ซื้อเสื้อผ้าที่ตลาด",
       "cz": "Kupovat oblečení na trhu.",
       "sk": "Kupovať oblečenie na trhu.",
+      "en": "Buy clothes on the market.",
       "czph": "sú súa phá thí talát",
       "skph": "sú súa phá thí talát"
     },
@@ -507,6 +534,7 @@
       "th": "รองเท้าสวย",
       "cz": "Krásné boty.",
       "sk": "Krásne topánky.",
+      "en": "Beautiful shoes.",
       "czph": "róng thau suaj",
       "skph": "róng thau suaj"
     },
@@ -515,6 +543,7 @@
       "th": "จ่ายเงินที่ไหน",
       "cz": "Kde mohu zaplatit?",
       "sk": "Kde môžem zaplatiť?",
+      "en": "Where can I pay?",
       "czph": "džáj gön thí naj",
       "skph": "džáj gön thí naj"
     },
@@ -523,6 +552,7 @@
       "th": "มีเงินร้อยบาท",
       "cz": "Mám sto bahtů.",
       "sk": "Mám sto bahtov.",
+      "en": "I got 100 baht.",
       "czph": "mí gön rój bát",
       "skph": "mí gön rój bát"
     },
@@ -531,6 +561,7 @@
       "th": "ขายดีไหม",
       "cz": "Prodává se to dobře?",
       "sk": "Predáva sa to dobre?",
+      "en": "Does it sell well?",
       "czph": "kháj dý maj",
       "skph": "kháj dý maj"
     }

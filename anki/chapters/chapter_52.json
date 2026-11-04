@@ -2,6 +2,7 @@
   "id": 52,
   "blockId": 6,
   "name": "Přístav",
+  "name_en": "Port",
   "orderIndex": 51,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ที่ท่าเรือ",
       "cz": "v přístavu",
       "sk": "v prístave",
+      "en": "in port",
       "czph": "thý thá rúa",
       "skph": "thý thá rúa",
       "syllables": [
@@ -43,6 +45,7 @@
       "th": "เรือโดยสาร",
       "cz": "loď osobní",
       "sk": "osobná loď",
+      "en": "passenger ship",
       "czph": "rúa dój sán",
       "skph": "rúa dój sán",
       "syllables": [
@@ -77,6 +80,7 @@
       "th": "เรือข้ามฟาก",
       "cz": "rychlý člun (ferry)",
       "sk": "rychlý člun (ferry)",
+      "en": "Ferry",
       "czph": "rúa khám fák",
       "skph": "rúa khám fák",
       "syllables": [
@@ -111,6 +115,7 @@
       "th": "เรือสินค้า",
       "cz": "loď nákladní",
       "sk": "nákladná loď",
+      "en": "freighter",
       "czph": "rúa sinkhá",
       "skph": "rúa sinkhá",
       "syllables": [
@@ -145,6 +150,7 @@
       "th": "เรือจ้าง",
       "cz": "lodní taxi",
       "sk": "lodné taxi",
+      "en": "boat taxi",
       "czph": "rúa džáng",
       "skph": "rúa džáng",
       "syllables": [
@@ -171,6 +177,7 @@
       "th": "ท่าเรือ",
       "cz": "přístav",
       "sk": "prístav",
+      "en": "Port",
       "czph": "thá rúa",
       "skph": "thá rúa",
       "syllables": [
@@ -197,6 +204,7 @@
       "th": "ท่าเทียบเรือ",
       "cz": "molo",
       "sk": "molo",
+      "en": "pier",
       "czph": "thá thyjap rúa",
       "skph": "thá thyjap rúa",
       "syllables": [
@@ -231,6 +239,7 @@
       "th": "สมอเรือ",
       "cz": "kotva",
       "sk": "kotva",
+      "en": "anchor",
       "czph": "samó rúa",
       "skph": "samó rúa",
       "syllables": [
@@ -257,6 +266,7 @@
       "th": "เทียบท่า",
       "cz": "nástupiště, můstek",
       "sk": "nástupiště, můstek",
+      "en": "platform, bridge",
       "czph": "thyjap thá",
       "skph": "thyjap thá",
       "syllables": [
@@ -283,6 +293,7 @@
       "th": "ออกเรือ",
       "cz": "výstup z lodi",
       "sk": "výstup z lode",
+      "en": "exit from ship",
       "czph": "ók rúa",
       "skph": "ók rúa",
       "syllables": [
@@ -309,6 +320,7 @@
       "th": "แพชูชีพ",
       "cz": "plovací vesta",
       "sk": "plávacia vesta",
+      "en": "Float vest",
       "czph": "phé čúčíp",
       "skph": "phé čúčíp",
       "syllables": [
@@ -343,6 +355,7 @@
       "th": "เรือล่ม",
       "cz": "potápějící se loď",
       "sk": "potápačská loď",
+      "en": "sinking ship",
       "czph": "rúa lom",
       "skph": "rúa lom",
       "syllables": [
@@ -369,6 +382,7 @@
       "th": "กัปตันเรือ",
       "cz": "kapitán lodi",
       "sk": "kapitán lode",
+      "en": "Captain of the ship",
       "czph": "kaptan rúa",
       "skph": "kaptan rúa",
       "syllables": [
@@ -403,6 +417,7 @@
       "th": "ลูกเรือ",
       "cz": "námořník",
       "sk": "námořník",
+      "en": "Marine",
       "czph": "lúk krúa",
       "skph": "lúk krúa",
       "syllables": [
@@ -431,6 +446,7 @@
       "th": "เรือข้ามฟากมาถึงแล้วครับ",
       "cz": "Trajekt dorazil.",
       "sk": "Trajekt dorazil.",
+      "en": "The ferry has arrived.",
       "czph": "rúa khám fák má thúng léu khrap",
       "skph": "rúa khám fák má thúng léu khrap"
     },
@@ -439,6 +455,7 @@
       "th": "ท่าเรืออยู่ที่ไหนคะ",
       "cz": "Kde se nachází přístav?",
       "sk": "Kde sa nachádza prístav?",
+      "en": "Where is the port?",
       "czph": "thá rúa jú thí naj kha",
       "skph": "thá rúa jú thí naj kha"
     },
@@ -447,6 +464,7 @@
       "th": "ตั๋วเรือราคาเท่าไหร่ครับ",
       "cz": "Kolik stojí lodní lístek?",
       "sk": "Koľko stojí lodný lístok?",
+      "en": "How much is a boat ticket?",
       "czph": "tua rúa rá khá thao raj khrap",
       "skph": "tua rúa rá khá thao raj khrap"
     },
@@ -455,6 +473,7 @@
       "th": "ลมพัดแรงมากที่ท่าเรือ",
       "cz": "V přístavu fouká velmi silný vítr.",
       "sk": "V prístave fúka veľmi silný vietor.",
+      "en": "There's a very strong wind in the harbor.",
       "czph": "lom phat réng mák thý thá rúa",
       "skph": "lom phat réng mák thý thá rúa"
     },
@@ -463,6 +482,7 @@
       "th": "ฉันกลัวเมาเรือค่ะ",
       "cz": "Bojím se, že budu mít mořskou nemoc.",
       "sk": "Bojím sa, že budem mať morskú chorobu.",
+      "en": "I'm afraid I'll get seasick.",
       "czph": "čan klúa mao rúa kha",
       "skph": "čan klúa mao rúa kha"
     }

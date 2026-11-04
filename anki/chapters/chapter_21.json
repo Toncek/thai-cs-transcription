@@ -2,6 +2,7 @@
   "id": 21,
   "blockId": 3,
   "name": "Slova s aj",
+  "name_en": "Words with",
   "orderIndex": 20,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "อักขระ",
       "cz": "abeceda",
       "sk": "abeceda",
+      "en": "alphabet",
       "czph": "ak kcha rá",
       "skph": "ak kcha rá",
       "syllables": [
@@ -43,6 +45,7 @@
       "th": "ใ",
       "cz": "slova s „aj“",
       "sk": "slová s „aj“",
+      "en": "words with \"ay\"",
       "czph": "aj máj múan",
       "skph": "aj máj múan",
       "syllables": [
@@ -61,6 +64,7 @@
       "th": "ใกล้",
       "cz": "blízko",
       "sk": "blízko",
+      "en": "close",
       "czph": "klaj (vyslov klesající tón)",
       "skph": "klaj (vyslov klesající tón)",
       "syllables": [
@@ -79,6 +83,7 @@
       "th": "ใคร",
       "cz": "kdo, někdo",
       "sk": "kto, niekto",
+      "en": "who, someone",
       "czph": "khraj",
       "skph": "khraj",
       "syllables": [
@@ -97,6 +102,7 @@
       "th": "ใคร่",
       "cz": "chtít, raději",
       "sk": "chtít, raději",
+      "en": "I'd rather",
       "czph": "khraj",
       "skph": "khraj",
       "syllables": [
@@ -115,6 +121,7 @@
       "th": "ใจ",
       "cz": "srdce, povaha, stav mysli",
       "sk": "srdce, povaha, stav mysle",
+      "en": "heart, nature, state of mind",
       "czph": "džaj",
       "skph": "džaj",
       "syllables": [
@@ -133,6 +140,7 @@
       "th": "ใช่",
       "cz": "ano",
       "sk": "áno",
+      "en": "yes",
       "czph": "čaj",
       "skph": "čaj",
       "syllables": [
@@ -151,6 +159,7 @@
       "th": "ใช้",
       "cz": "(po) užívat",
       "sk": "(po) užívať",
+      "en": "(po)",
       "czph": "čaj",
       "skph": "čaj",
       "syllables": [
@@ -169,6 +178,7 @@
       "th": "ใด",
       "cz": "ten, kdo, který",
       "sk": "ten, kto, ktorý",
+      "en": "he who, who",
       "czph": "daj",
       "skph": "daj",
       "syllables": [
@@ -187,6 +197,7 @@
       "th": "ใต้",
       "cz": "jih",
       "sk": "juh",
+      "en": "South",
       "czph": "táj",
       "skph": "táj",
       "syllables": [
@@ -205,6 +216,7 @@
       "th": "ใน",
       "cz": "v, kde, kam",
       "sk": "v, kde, kam",
+      "en": "in, where, where",
       "czph": "naj",
       "skph": "naj",
       "syllables": [
@@ -223,6 +235,7 @@
       "th": "ใบ",
       "cz": "list",
       "sk": "list",
+      "en": "sheet",
       "czph": "baj",
       "skph": "baj",
       "syllables": [
@@ -241,6 +254,7 @@
       "th": "ใบ้",
       "cz": "němý",
       "sk": "neúplný",
+      "en": "mute",
       "czph": "baj",
       "skph": "baj",
       "syllables": [
@@ -259,6 +273,7 @@
       "th": "ใฝ็",
       "cz": "uvažovat",
       "sk": "uvažovať",
+      "en": "consider",
       "czph": "faj",
       "skph": "faj",
       "syllables": [
@@ -277,6 +292,7 @@
       "th": "ใย",
       "cz": "vlákno",
       "sk": "vlákno",
+      "en": "fibre",
       "czph": "jaj",
       "skph": "jaj",
       "syllables": [
@@ -295,6 +311,7 @@
       "th": "สะใภ้",
       "cz": "přivdaná žena",
       "sk": "príbraná žena",
+      "en": "married woman",
       "czph": "sa phaj",
       "skph": "sa phaj",
       "syllables": [
@@ -329,6 +346,7 @@
       "th": "ใส",
       "cz": "čirý",
       "sk": "čirý",
+      "en": "clear",
       "czph": "saj",
       "skph": "saj",
       "syllables": [
@@ -347,6 +365,7 @@
       "th": "ใส่",
       "cz": "dát do, vložit",
       "sk": "dať do, vložiť",
+      "en": "put in, insert",
       "czph": "saj",
       "skph": "saj",
       "syllables": [
@@ -365,6 +384,7 @@
       "th": "ให้",
       "cz": "dát, pro, nechat",
       "sk": "dať, pre, nechať",
+      "en": "give, for, let",
       "czph": "haj",
       "skph": "haj",
       "syllables": [
@@ -383,6 +403,7 @@
       "th": "ใหญ่",
       "cz": "velký",
       "sk": "veľký",
+      "en": "large",
       "czph": "jaj",
       "skph": "jaj",
       "syllables": [
@@ -403,6 +424,7 @@
       "th": "คำนี้แปลว่าอะไรครับ",
       "cz": "Co znamená toto slovo?",
       "sk": "Čo znamená toto slovo?",
+      "en": "What does this word mean?",
       "czph": "kham ný pén vá a raj khrap",
       "skph": "kham ný pén vá a raj khrap"
     },
@@ -411,6 +433,7 @@
       "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
       "cz": "Učím se thajsky.",
       "sk": "Učím sa po thajsky.",
+      "en": "I'm learning Thai.",
       "czph": "čan kam lang rýjan phá sá thaj kha",
       "skph": "čan kam lang rýjan phá sá thaj kha"
     },
@@ -419,6 +442,7 @@
       "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
       "cz": "Thajská výslovnost je trochu těžká.",
       "sk": "Thajská výslovnosť je trochu ťažká.",
+      "en": "Thai pronunciation is a little heavy.",
       "czph": "phá sá thaj aok siang ják nyt nój",
       "skph": "phá sá thaj aok siang ják nyt nój"
     },
@@ -427,6 +451,7 @@
       "th": "ฉันเข้าใจแล้วครับ",
       "cz": "Už rozumím.",
       "sk": "Už rozumiem.",
+      "en": "I understand.",
       "czph": "čan khao džaj léu khrap",
       "skph": "čan khao džaj léu khrap"
     },
@@ -435,6 +460,7 @@
       "th": "ขอบคุณที่สอนฉันค่ะ",
       "cz": "Děkuji, že mě učíte.",
       "sk": "Ďakujem, že ma učíte.",
+      "en": "Thank you for teaching me.",
       "czph": "khóp khun thí són čan kha",
       "skph": "khóp khun thí són čan kha"
     }

@@ -2,6 +2,7 @@
   "id": 66,
   "blockId": 7,
   "name": "Poštovní úřad",
+  "name_en": "Postal office",
   "orderIndex": 65,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ที่ไปรษณีย์",
       "cz": "poštovní úřad",
       "sk": "poštová úrad",
+      "en": "Post Office",
       "czph": "thý prajsaný",
       "skph": "thý prajsaný",
       "syllables": [
@@ -51,6 +53,7 @@
       "th": "ไปรษณีย ์",
       "cz": "pošta",
       "sk": "pošta",
+      "en": "Post",
       "czph": "prajsaný",
       "skph": "prajsaný",
       "syllables": [
@@ -93,6 +96,7 @@
       "th": "เจ้าหน้าที่/ไปรษณีย์/",
       "cz": "úředník (poštovní)",
       "sk": "úředník (poštovní)",
+      "en": "Official (postal)",
       "czph": "džaunáthý (prajsaný)",
       "skph": "džaunáthý (prajsaný)",
       "syllables": [
@@ -167,6 +171,7 @@
       "th": "ตู้ไปรษณีย ์",
       "cz": "poštovní schránka",
       "sk": "poštová schránka",
+      "en": "mailbox",
       "czph": "tú prajsaný",
       "skph": "tú prajsaný",
       "syllables": [
@@ -217,6 +222,7 @@
       "th": "บุรุษไปรษณยี ์",
       "cz": "pošťák",
       "sk": "pošťák",
+      "en": "Postman",
       "czph": "burut prajsaný",
       "skph": "burut prajsaný",
       "syllables": [
@@ -275,6 +281,7 @@
       "th": "จดหมาย",
       "cz": "dopis",
       "sk": "list",
+      "en": "letter",
       "czph": "džotmáj",
       "skph": "džotmáj",
       "syllables": [
@@ -301,6 +308,7 @@
       "th": "จดหมายอากาศ",
       "cz": "dopis (letecká pošta)",
       "sk": "list (letecká pošta)",
+      "en": "letter (air mail)",
       "czph": "džotmáj ákát",
       "skph": "džotmáj ákát",
       "syllables": [
@@ -343,6 +351,7 @@
       "th": "ซอง",
       "cz": "obálka (dopisní)",
       "sk": "obalka (listná)",
+      "en": "cover (letter)",
       "czph": "sóng",
       "skph": "sóng",
       "syllables": [
@@ -361,6 +370,7 @@
       "th": "ไปรษณียบัตร",
       "cz": "pohlednice",
       "sk": "pohlednice",
+      "en": "postcards",
       "czph": "prajsaný jabat",
       "skph": "prajsaný jabat",
       "syllables": [
@@ -411,6 +421,7 @@
       "th": "กระดาษเขียนจดหมาย",
       "cz": "papír (dopisní)",
       "sk": "papier (listný)",
+      "en": "paper (letter)",
       "czph": "kradát khýjan džotmáj",
       "skph": "kradát khýjan džotmáj",
       "syllables": [
@@ -469,6 +480,7 @@
       "th": "แสตมป",
       "cz": "známka (poštovní)",
       "sk": "známka (poštová)",
+      "en": "stamp (postal)",
       "czph": "satém",
       "skph": "satém",
       "syllables": [
@@ -511,6 +523,7 @@
       "th": "ชื่อผู้รับ",
       "cz": "adresát (jméno příjemce)",
       "sk": "adresát (meno príjemcu)",
+      "en": "consignee (name of consignee)",
       "czph": "čú phúrap",
       "skph": "čú phúrap",
       "syllables": [
@@ -545,6 +558,7 @@
       "th": "ที่อยู่",
       "cz": "adresa",
       "sk": "adresa",
+      "en": "address",
       "czph": "thý jú",
       "skph": "thý jú",
       "syllables": [
@@ -571,6 +585,7 @@
       "th": "ผู้ส่ง",
       "cz": "odesílatel",
       "sk": "odosielateľ",
+      "en": "consignor",
       "czph": "phú song",
       "skph": "phú song",
       "syllables": [
@@ -597,6 +612,7 @@
       "th": "รหัศไปรษณยี ์",
       "cz": "PSČ (pošt.směr.číslo)",
       "sk": "PSČ (pošt.směr.číslo)",
+      "en": "Postal code (postal direction. number)",
       "czph": "rahat prajsaný",
       "skph": "rahat prajsaný",
       "syllables": [
@@ -655,6 +671,7 @@
       "th": "พัสดุไปรษณยี ์",
       "cz": "balík",
       "sk": "balík",
+      "en": "Package",
       "czph": "phatsadu prajsaný",
       "skph": "phatsadu prajsaný",
       "syllables": [
@@ -713,6 +730,7 @@
       "th": "กล่องกระดาษ",
       "cz": "krabice (papírová)",
       "sk": "krabica (papierová)",
+      "en": "box (paper)",
       "czph": "klóng kradát",
       "skph": "klóng kradát",
       "syllables": [
@@ -755,6 +773,7 @@
       "th": "เทปกาว",
       "cz": "lepící páska",
       "sk": "lepiaca páska",
+      "en": "adhesive tape",
       "czph": "thépkáu",
       "skph": "thépkáu",
       "syllables": [
@@ -781,6 +800,7 @@
       "th": "เชือก",
       "cz": "provázek",
       "sk": "šnúra",
+      "en": "string",
       "czph": "čúak",
       "skph": "čúak",
       "syllables": [
@@ -799,6 +819,7 @@
       "th": "ทางอากาศ",
       "cz": "letecká pošta",
       "sk": "letecká pošta",
+      "en": "air mail",
       "czph": "tháng ákát",
       "skph": "tháng ákát",
       "syllables": [
@@ -835,6 +856,7 @@
       "th": "ฉันอยากส่งพัสดุไปต่างประเทศค่ะ",
       "cz": "Chci poslat balík do zahraničí.",
       "sk": "Chcem poslať balík do zahraničia.",
+      "en": "I want to send a package abroad.",
       "czph": "čan ják song phat du paj táng prathét kha",
       "skph": "čan ják song phat du paj táng prathét kha"
     },
@@ -843,6 +865,7 @@
       "th": "ซื้อแสตมป์ได้ที่ช่องไหนครับ",
       "cz": "U které přepážky mohu koupit známky?",
       "sk": "Pri ktorej priehradke môžem kúpiť známky?",
+      "en": "Which bulkhead can I buy stamps at?",
       "czph": "sú sétm daj thí čóng naj khrap",
       "skph": "sú sétm daj thí čóng naj khrap"
     },
@@ -851,6 +874,7 @@
       "th": "จดหมายฉบับนี้ส่งลงทะเบียน",
       "cz": "Tento dopis je poslán doporučeně.",
       "sk": "Tento list je poslaný doporučene.",
+      "en": "This letter is sent as recommended.",
       "czph": "džotmáj čabap ný song long thabijan",
       "skph": "džotmáj čabap ný song long thabijan"
     },
@@ -859,6 +883,7 @@
       "th": "ค่าส่งเท่าไหร่ครับ",
       "cz": "Kolik činí poštovné?",
       "sk": "Koľko stojí poštovné?",
+      "en": "How much is the postage?",
       "czph": "khá song thao raj khrap",
       "skph": "khá song thao raj khrap"
     },
@@ -867,6 +892,7 @@
       "th": "บุรุษไปรษณีย์มาส่งของแล้วค่ะ",
       "cz": "Pošťák právě doručil balíček.",
       "sk": "Poštár práve doručil balíček.",
+      "en": "The mailman just delivered the package.",
       "czph": "bu rut pajn saný má song khóng léu kha",
       "skph": "bu rut pajn saný má song khóng léu kha"
     }

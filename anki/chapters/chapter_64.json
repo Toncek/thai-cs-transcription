@@ -2,6 +2,7 @@
   "id": 64,
   "blockId": 7,
   "name": "Povolání, profese",
+  "name_en": "Occupation, profession",
   "orderIndex": 63,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "อาชีพ",
       "cz": "povolání",
       "sk": "povolanie",
+      "en": "occupation",
       "czph": "áčíp",
       "skph": "áčíp",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "คน",
       "cz": "člověk, osoba",
       "sk": "človek, osoba",
+      "en": "person, person",
       "czph": "khon",
       "skph": "khon",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "ผู้",
       "cz": "člověk mající profesi-ve složeninách",
       "sk": "člověk mající profesi-ve složeninách",
+      "en": "man having a professional- in the ingredients",
       "czph": "phú",
       "skph": "phú",
       "syllables": [
@@ -71,6 +75,7 @@
       "th": "นัก",
       "cz": "člověk mající znalost-ve složeninách",
       "sk": "člověk mající znalost-ve složeninách",
+      "en": "person with knowledge - in the ingredients",
       "czph": "nak",
       "skph": "nak",
       "syllables": [
@@ -89,6 +94,7 @@
       "th": "ชาว",
       "cz": "člověk mající původ- ve složeninách",
       "sk": "člověk mající původ- ve složeninách",
+      "en": "Man of origin - in the ingredients",
       "czph": "čáu",
       "skph": "čáu",
       "syllables": [
@@ -107,6 +113,7 @@
       "th": "ช่าง",
       "cz": "tvůrce, výrobce",
       "sk": "tvorca, výrobca",
+      "en": "creator, manufacturer",
       "czph": "čáng",
       "skph": "čáng",
       "syllables": [
@@ -125,6 +132,7 @@
       "th": "ช่างแต่งผม",
       "cz": "kadeřník",
       "sk": "kaderník",
+      "en": "hairdresser",
       "czph": "čáng téng phom",
       "skph": "čáng téng phom",
       "syllables": [
@@ -159,6 +167,7 @@
       "th": "ช่างตัดเสึ้อ",
       "cz": "krejčí, švadlena",
       "sk": "krejčí, švadlena",
+      "en": "tailor, seamstress",
       "czph": "čáng tat súa",
       "skph": "čáng tat súa",
       "syllables": [
@@ -201,6 +210,7 @@
       "th": "สถาปนิก",
       "cz": "architekt",
       "sk": "architekt",
+      "en": "architect",
       "czph": "satháphanyk",
       "skph": "satháphanyk",
       "syllables": [
@@ -243,6 +253,7 @@
       "th": "วิศวกร",
       "cz": "inženýr (vedoucí pracovník ne titul)",
       "sk": "inženýr (vedoucí pracovník ne titul)",
+      "en": "engineer (manager not degree)",
       "czph": "vitsavakón",
       "skph": "vitsavakón",
       "syllables": [
@@ -277,6 +288,7 @@
       "th": "ช่างไม้",
       "cz": "truhlář, tesař",
       "sk": "tesár, stolár",
+      "en": "carpenter, carpenter",
       "czph": "čáng máj",
       "skph": "čáng máj",
       "syllables": [
@@ -303,6 +315,7 @@
       "th": "ช่างถ่ายรูป",
       "cz": "fotograf (profese)",
       "sk": "fotograf (povolanie)",
+      "en": "photographer (profession)",
       "czph": "čáng tháj rúp",
       "skph": "čáng tháj rúp",
       "syllables": [
@@ -337,6 +350,7 @@
       "th": "คมขายเนึ้อ",
       "cz": "řezník",
       "sk": "rezník",
+      "en": "butcher",
       "czph": "khon kháj núa",
       "skph": "khon kháj núa",
       "syllables": [
@@ -379,6 +393,7 @@
       "th": "คมขายผัก",
       "cz": "prodavač zeleniny",
       "sk": "prodavač zeleniny",
+      "en": "vegetable seller",
       "czph": "khon kháj phak",
       "skph": "khon kháj phak",
       "syllables": [
@@ -413,6 +428,7 @@
       "th": "คมขายผลไม้",
       "cz": "prodavač ovoce",
       "sk": "predavač ovocia",
+      "en": "fruit seller",
       "czph": "khon kháj phonlamáj",
       "skph": "khon kháj phonlamáj",
       "syllables": [
@@ -455,6 +471,7 @@
       "th": "คมขายดอกไม้",
       "cz": "květinář",
       "sk": "kvetinár",
+      "en": "florist",
       "czph": "khon kháj dok máj",
       "skph": "khon kháj dok máj",
       "syllables": [
@@ -497,6 +514,7 @@
       "th": "คมขายขนมปัง",
       "cz": "pekař, prodavač pečiva",
       "sk": "pekár, predavač pečiva",
+      "en": "baker, pastry salesman",
       "czph": "khon kháj khanom pang",
       "skph": "khon kháj khanom pang",
       "syllables": [
@@ -539,6 +557,7 @@
       "th": "คมขายปลา",
       "cz": "prodavač ryb",
       "sk": "predavač rýb",
+      "en": "Fish seller",
       "czph": "khon khaj plá",
       "skph": "khon khaj plá",
       "syllables": [
@@ -573,6 +592,7 @@
       "th": "นักร้อง",
       "cz": "zpěvák",
       "sk": "spevák",
+      "en": "singer",
       "czph": "nak róng",
       "skph": "nak róng",
       "syllables": [
@@ -599,6 +619,7 @@
       "th": "นักแสดง",
       "cz": "herec",
       "sk": "herec",
+      "en": "actor",
       "czph": "nak sadéng",
       "skph": "nak sadéng",
       "syllables": [
@@ -627,6 +648,7 @@
       "th": "เขาเป็นวิศวกรสร้างสะพานครับ",
       "cz": "On je inženýr, který staví mosty.",
       "sk": "On je inžinier, ktorý stavia mosty.",
+      "en": "He's an engineer who builds bridges.",
       "czph": "khau pen vitsavakón saráng saphán khrap",
       "skph": "khau pen vitsavakón saráng saphán khrap"
     },
@@ -635,6 +657,7 @@
       "th": "ฉันอยากเป็นหมอเพื่อรักษาคนไข้ค่ะ",
       "cz": "Chci být lékařkou, abych léčila pacienty.",
       "sk": "Chcem byť lekárkou, aby som liečila pacientov.",
+      "en": "I want to be a doctor to treat patients.",
       "czph": "čan ják pen mó phúa rak sá khon khaj kha",
       "skph": "čan ják pen mó phúa rak sá khon khaj kha"
     },
@@ -643,6 +666,7 @@
       "th": "พยาบาลดูแลผู้ป่วยอย่างดี",
       "cz": "Zdravotní sestra se dobře stará o pacienty.",
       "sk": "Zdravotná sestra sa dobre stará o pacientov.",
+      "en": "The nurse takes good care of the patients.",
       "czph": "phajá bán dú lé phú puaj jáng dý",
       "skph": "phajá bán dú lé phú puaj jáng dý"
     },
@@ -651,6 +675,7 @@
       "th": "ตำรวจจับโจรผู้ร้ายครับ",
       "cz": "Policie chytá zločince.",
       "sk": "Polícia chytá zločincov.",
+      "en": "The police are catching criminals.",
       "czph": "tam ruat džap džón phú ráj khrap",
       "skph": "tam ruat džap džón phú ráj khrap"
     },
@@ -659,6 +684,7 @@
       "th": "ครูสอนหนังสือเด็กๆ ค่ะ",
       "cz": "Učitel učí děti.",
       "sk": "Učiteľ učí deti.",
+      "en": "Teacher teaches kids.",
       "czph": "khrú són nangsú dek dek kha",
       "skph": "khrú són nangsú dek dek kha"
     }

@@ -2,6 +2,7 @@
   "id": 29,
   "blockId": 3,
   "name": "Vstupní hala",
+  "name_en": "Entry hall",
   "orderIndex": 28,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ห้องโถง",
       "cz": "vstupní hala",
       "sk": "vstupná hala",
+      "en": "entrance hall",
       "czph": "hóng thóng",
       "skph": "hóng thóng",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "ประต ู",
       "cz": "dveře",
       "sk": "dvere",
+      "en": "door",
       "czph": "pratú",
       "skph": "pratú",
       "syllables": [
@@ -77,6 +80,7 @@
       "th": "กลอน",
       "cz": "zástrčka",
       "sk": "zástrčka",
+      "en": "plug",
       "czph": "klón",
       "skph": "klón",
       "syllables": [
@@ -95,6 +99,7 @@
       "th": "แม่กุญแง",
       "cz": "zámek (na klíč)",
       "sk": "zámok (na kľúč)",
+      "en": "lock (key)",
       "czph": "maé kundžaé",
       "skph": "maé kundžaé",
       "syllables": [
@@ -137,6 +142,7 @@
       "th": "ล็อค",
       "cz": "zámek (visací)",
       "sk": "visací zámok",
+      "en": "lock (hanging)",
       "czph": "lok",
       "skph": "lok",
       "syllables": [
@@ -155,6 +161,7 @@
       "th": "ลูกบิด",
       "cz": "klika (kulovitá u dveří)",
       "sk": "klinka (guľatá pri dverách)",
+      "en": "doorknob",
       "czph": "lúk bit",
       "skph": "lúk bit",
       "syllables": [
@@ -181,6 +188,7 @@
       "th": "บานพับ",
       "cz": "závěs (u dveří)",
       "sk": "záves (pri dverách)",
+      "en": "curtain (at the door)",
       "czph": "bán phap",
       "skph": "bán phap",
       "syllables": [
@@ -207,6 +215,7 @@
       "th": "กุญแจ",
       "cz": "klíč",
       "sk": "kľúč",
+      "en": "Key",
       "czph": "kundžaé",
       "skph": "kundžaé",
       "syllables": [
@@ -233,6 +242,7 @@
       "th": "สวิตช์ไฟ",
       "cz": "vypínač",
       "sk": "vypínač",
+      "en": "switch",
       "czph": "savit faj",
       "skph": "savit faj",
       "syllables": [
@@ -275,6 +285,7 @@
       "th": "ตะขอแขวนเ อ",
       "cz": "věšák",
       "sk": "vesták",
+      "en": "Hanger",
       "czph": "takhó khvén súa",
       "skph": "takhó khvén súa",
       "syllables": [
@@ -333,6 +344,7 @@
       "th": "ดวงไฟ",
       "cz": "světlo (lampa)",
       "sk": "svetlo (lampa)",
+      "en": "light (lamp)",
       "czph": "duang faj",
       "skph": "duang faj",
       "syllables": [
@@ -359,6 +371,7 @@
       "th": "รูปภาพ",
       "cz": "obraz",
       "sk": "obraz",
+      "en": "image",
       "czph": "rúp pháp",
       "skph": "rúp pháp",
       "syllables": [
@@ -385,6 +398,7 @@
       "th": "บันได",
       "cz": "schodiště",
       "sk": "schodisko",
+      "en": "staircases",
       "czph": "bandaj",
       "skph": "bandaj",
       "syllables": [
@@ -411,6 +425,7 @@
       "th": "ราวบันได",
       "cz": "zábradlí",
       "sk": "zábradlie",
+      "en": "railing",
       "czph": "ráu bandaj",
       "skph": "ráu bandaj",
       "syllables": [
@@ -445,6 +460,7 @@
       "th": "ขั้นบันได",
       "cz": "schod, stupeň",
       "sk": "schod, stupeň",
+      "en": "step, step",
       "czph": "khán bandaj",
       "skph": "khán bandaj",
       "syllables": [
@@ -479,6 +495,7 @@
       "th": "ชั้นล่าง",
       "cz": "dolní patro, přízemí",
       "sk": "dolné poschodie, prízemie",
+      "en": "lower floor, ground floor",
       "czph": "čan láng",
       "skph": "čan láng",
       "syllables": [
@@ -505,6 +522,7 @@
       "th": "ชั้นบน",
       "cz": "horní patro",
       "sk": "horné poschodie",
+      "en": "upper floor",
       "czph": "čan bon",
       "skph": "čan bon",
       "syllables": [
@@ -531,6 +549,7 @@
       "th": "พื้นห้อง",
       "cz": "podlaha",
       "sk": "podlaha",
+      "en": "floor",
       "czph": "phún hóng",
       "skph": "phún hóng",
       "syllables": [
@@ -557,6 +576,7 @@
       "th": "พรมเช๊ดเท้า",
       "cz": "rohožka",
       "sk": "rohožka",
+      "en": "Mats",
       "czph": "phrom čét tháu",
       "skph": "phrom čét tháu",
       "syllables": [
@@ -591,6 +611,7 @@
       "th": "พรมห้อง",
       "cz": "koberec",
       "sk": "koberec",
+      "en": "Carpet",
       "czph": "phrom hóng",
       "skph": "phrom hóng",
       "syllables": [
@@ -619,6 +640,7 @@
       "th": "กรุณาถอดรองเท้าก่อนเข้าบ้านครับ",
       "cz": "Před vstupem do domu si prosím zujte boty.",
       "sk": "Pred vstupom do domu si prosím vyzujte topánky.",
+      "en": "Please take your shoes off before entering the house.",
       "czph": "kun ná thót róng thau kón khao bán khrap",
       "skph": "kun ná thót róng thau kón khao bán khrap"
     },
@@ -627,6 +649,7 @@
       "th": "วางกุญแจไว้บนโต๊ะนะคะ",
       "cz": "Položte klíče na stůl.",
       "sk": "Položte kľúče na stôl.",
+      "en": "Put the keys on the table.",
       "czph": "váng kundžaé vaj bon to na kha",
       "skph": "váng kundžaé vaj bon to na kha"
     },
@@ -635,6 +658,7 @@
       "th": "ฉันแขวนเสื้อโค้ทไว้ที่นี่ค่ะ",
       "cz": "Tady jsem si pověsila kabát.",
       "sk": "Tu som si zavesila kabát.",
+      "en": "This is where I hung my coat.",
       "czph": "čan khéuan súa khót vaj thí ný kha",
       "skph": "čan khéuan súa khót vaj thí ný kha"
     },
@@ -643,6 +667,7 @@
       "th": "ไฟในโถงทางเดินสว่างดีครับ",
       "cz": "Světlo na chodbě je jasné.",
       "sk": "Svetlo na chodbe je jasné.",
+      "en": "The light in the hallway is clear.",
       "czph": "faj naj thóng tháng dén saváng dý khrap",
       "skph": "faj naj thóng tháng dén saváng dý khrap"
     },
@@ -651,6 +676,7 @@
       "th": "เช็ดเท้าที่พรมก่อนนะคะ",
       "cz": "Otřete si nohy o rohožku.",
       "sk": "Utrite si nohy o rohožku.",
+      "en": "Wipe your feet on the mat.",
       "czph": "čet thao thí phrom kón na kha",
       "skph": "čet thao thí phrom kón na kha"
     }

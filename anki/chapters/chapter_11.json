@@ -2,6 +2,7 @@
   "id": 11,
   "blockId": 2,
   "name": "Číslice",
+  "name_en": "Numbers",
   "orderIndex": 10,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ตัวเลข",
       "cz": "číslice",
       "sk": "číslice",
+      "en": "digits",
       "czph": "túa lék",
       "skph": "túa lék",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "ศูนย์",
       "cz": "nula",
       "sk": "nula",
+      "en": "Zero",
       "czph": "sún",
       "skph": "sún",
       "syllables": [
@@ -61,6 +64,7 @@
       "th": "หนึ่ง",
       "cz": "jedna",
       "sk": "jedna",
+      "en": "one",
       "czph": "nung",
       "skph": "nung",
       "syllables": [
@@ -79,6 +83,7 @@
       "th": "สอง",
       "cz": "dvě",
       "sk": "dve",
+      "en": "two",
       "czph": "sóng",
       "skph": "sóng",
       "syllables": [
@@ -97,6 +102,7 @@
       "th": "สาม",
       "cz": "tři",
       "sk": "tri",
+      "en": "Three",
       "czph": "sám",
       "skph": "sám",
       "syllables": [
@@ -115,6 +121,7 @@
       "th": "สี่",
       "cz": "čtyři",
       "sk": "štyri",
+      "en": "Four",
       "czph": "sí",
       "skph": "sí",
       "syllables": [
@@ -133,6 +140,7 @@
       "th": "ห้า",
       "cz": "pět",
       "sk": "päť",
+      "en": "5",
       "czph": "há",
       "skph": "há",
       "syllables": [
@@ -151,6 +159,7 @@
       "th": "หก",
       "cz": "šest",
       "sk": "šesť",
+      "en": "six",
       "czph": "hok",
       "skph": "hok",
       "syllables": [
@@ -169,6 +178,7 @@
       "th": "เจ็ด",
       "cz": "sedm",
       "sk": "sedm",
+      "en": "seven",
       "czph": "džet",
       "skph": "džet",
       "syllables": [
@@ -187,6 +197,7 @@
       "th": "แปด",
       "cz": "osm",
       "sk": "osem",
+      "en": "8",
       "czph": "paét",
       "skph": "paét",
       "syllables": [
@@ -205,6 +216,7 @@
       "th": "เก้า",
       "cz": "devět",
       "sk": "deväť",
+      "en": "9",
       "czph": "kau",
       "skph": "kau",
       "syllables": [
@@ -223,6 +235,7 @@
       "th": "สิบ",
       "cz": "deset",
       "sk": "desiat",
+      "en": "10",
       "czph": "sip",
       "skph": "sip",
       "syllables": [
@@ -241,6 +254,7 @@
       "th": "สิบเอ็ด",
       "cz": "jedenáct",
       "sk": "jedenásť",
+      "en": "11",
       "czph": "sip et",
       "skph": "sip et",
       "syllables": [
@@ -267,6 +281,7 @@
       "th": "สิบสอง",
       "cz": "dvanáct",
       "sk": "dvanásť",
+      "en": "12",
       "czph": "sip sóng",
       "skph": "sip sóng",
       "syllables": [
@@ -293,6 +308,7 @@
       "th": "สิบสาม",
       "cz": "třináct",
       "sk": "třináct",
+      "en": "13",
       "czph": "sip sám",
       "skph": "sip sám",
       "syllables": [
@@ -319,6 +335,7 @@
       "th": "ยี่สิบ",
       "cz": "dvacet",
       "sk": "dvadsať",
+      "en": "20",
       "czph": "jí sip",
       "skph": "jí sip",
       "syllables": [
@@ -345,6 +362,7 @@
       "th": "ยี่สิบเอ็ด",
       "cz": "dvacet jedna",
       "sk": "dvadsať jedna",
+      "en": "21",
       "czph": "jí sip et",
       "skph": "jí sip et",
       "syllables": [
@@ -379,6 +397,7 @@
       "th": "ยี่สิบสอง",
       "cz": "dvacet dva",
       "sk": "dvadsať dva",
+      "en": "Twenty-two",
       "czph": "jí sip sóng",
       "skph": "jí sip sóng",
       "syllables": [
@@ -413,6 +432,7 @@
       "th": "สามสิบ",
       "cz": "třicet",
       "sk": "tridsať",
+      "en": "30",
       "czph": "sám sip",
       "skph": "sám sip",
       "syllables": [
@@ -439,6 +459,7 @@
       "th": "ร้อย",
       "cz": "sto",
       "sk": "sto",
+      "en": "100",
       "czph": "rój",
       "skph": "rój",
       "syllables": [
@@ -459,6 +480,7 @@
       "th": "คำนี้แปลว่าอะไรครับ",
       "cz": "Co znamená toto slovo?",
       "sk": "Čo znamená toto slovo?",
+      "en": "What does this word mean?",
       "czph": "kham ný pén vá a raj khrap",
       "skph": "kham ný pén vá a raj khrap"
     },
@@ -467,6 +489,7 @@
       "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
       "cz": "Učím se thajsky.",
       "sk": "Učím sa po thajsky.",
+      "en": "I'm learning Thai.",
       "czph": "čan kam lang rýjan phá sá thaj kha",
       "skph": "čan kam lang rýjan phá sá thaj kha"
     },
@@ -475,6 +498,7 @@
       "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
       "cz": "Thajská výslovnost je trochu těžká.",
       "sk": "Thajská výslovnosť je trochu ťažká.",
+      "en": "Thai pronunciation is a little heavy.",
       "czph": "phá sá thaj aok siang ják nyt nój",
       "skph": "phá sá thaj aok siang ják nyt nój"
     },
@@ -483,6 +507,7 @@
       "th": "ฉันเข้าใจแล้วครับ",
       "cz": "Už rozumím.",
       "sk": "Už rozumiem.",
+      "en": "I understand.",
       "czph": "čan khao džaj léu khrap",
       "skph": "čan khao džaj léu khrap"
     },
@@ -491,6 +516,7 @@
       "th": "ขอบคุณที่สอนฉันค่ะ",
       "cz": "Děkuji, že mě učíte.",
       "sk": "Ďakujem, že ma učíte.",
+      "en": "Thank you for teaching me.",
       "czph": "khóp khun thí són čan kha",
       "skph": "khóp khun thí són čan kha"
     }

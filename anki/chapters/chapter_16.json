@@ -2,6 +2,7 @@
   "id": 16,
   "blockId": 2,
   "name": "Přídavná jména II",
+  "name_en": "Additional names II",
   "orderIndex": 15,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "เบา",
       "cz": "lehký (váhou)",
       "sk": "ľahký (váhou)",
+      "en": "light (weight)",
       "czph": "bao",
       "skph": "bao",
       "syllables": [
@@ -27,6 +29,7 @@
       "th": "สนุก",
       "cz": "zábavný, příjemný",
       "sk": "zábavný, příjemný",
+      "en": "fun, pleasant",
       "czph": "sanuk",
       "skph": "sanuk",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "หลวม",
       "cz": "volný",
       "sk": "voľný",
+      "en": "free",
       "czph": "luam",
       "skph": "luam",
       "syllables": [
@@ -71,6 +75,7 @@
       "th": "คับ",
       "cz": "těsný",
       "sk": "tesný",
+      "en": "tight",
       "czph": "khap",
       "skph": "khap",
       "syllables": [
@@ -89,6 +94,7 @@
       "th": "เผ็ด",
       "cz": "pálivý",
       "sk": "pálivý",
+      "en": "hot",
       "czph": "phet",
       "skph": "phet",
       "syllables": [
@@ -107,6 +113,7 @@
       "th": "เปรี้ยว",
       "cz": "kyselý",
       "sk": "kyselý",
+      "en": "Acid",
       "czph": "pryjao",
       "skph": "pryjao",
       "syllables": [
@@ -125,6 +132,7 @@
       "th": "หวาน",
       "cz": "sladký",
       "sk": "sladký",
+      "en": "Sweet",
       "czph": "ván",
       "skph": "ván",
       "syllables": [
@@ -143,6 +151,7 @@
       "th": "เค็ม",
       "cz": "slaný",
       "sk": "slaný",
+      "en": "Salty",
       "czph": "khem",
       "skph": "khem",
       "syllables": [
@@ -161,6 +170,7 @@
       "th": "จืด",
       "cz": "lehký, light",
       "sk": "ľahký, light",
+      "en": "light, light",
       "czph": "džút",
       "skph": "džút",
       "syllables": [
@@ -179,6 +189,7 @@
       "th": "จัด",
       "cz": "silný",
       "sk": "silný",
+      "en": "strong",
       "czph": "džat",
       "skph": "džat",
       "syllables": [
@@ -197,6 +208,7 @@
       "th": "น่ากลียด",
       "cz": "ošklivý",
       "sk": "škaredý",
+      "en": "ugly",
       "czph": "ná klijat",
       "skph": "ná klijat",
       "syllables": [
@@ -231,6 +243,7 @@
       "th": "สวย",
       "cz": "hezký, krásný",
       "sk": "pekný, krásny",
+      "en": "Pretty, pretty",
       "czph": "suaj",
       "skph": "suaj",
       "syllables": [
@@ -249,6 +262,7 @@
       "th": "สกปรก",
       "cz": "špinavý",
       "sk": "špinavý",
+      "en": "dirty",
       "czph": "sok kaprok",
       "skph": "sok kaprok",
       "syllables": [
@@ -275,6 +289,7 @@
       "th": "สะอาด",
       "cz": "čistý",
       "sk": "čistý",
+      "en": "clean",
       "czph": "sa át",
       "skph": "sa át",
       "syllables": [
@@ -309,6 +324,7 @@
       "th": "เงียบ",
       "cz": "tichý, klidný",
       "sk": "tichý, pokojný",
+      "en": "Quiet, calm",
       "czph": "ngyjap",
       "skph": "ngyjap",
       "syllables": [
@@ -327,6 +343,7 @@
       "th": "อึกทึก, จอแจ",
       "cz": "hlučný",
       "sk": "hlučný",
+      "en": "Noise",
       "czph": "úk kathúk, džódžé",
       "skph": "úk kathúk, džódžé",
       "syllables": [
@@ -377,6 +394,7 @@
       "th": "ชอบ",
       "cz": "milý",
       "sk": "milý",
+      "en": "Sweet",
       "czph": "čóp",
       "skph": "čóp",
       "syllables": [
@@ -395,6 +413,7 @@
       "th": "เกลียด",
       "cz": "odporný, nenáviděný",
       "sk": "odporný, nenávidený",
+      "en": "Disgusting, hated",
       "czph": "klijat",
       "skph": "klijat",
       "syllables": [
@@ -413,6 +432,7 @@
       "th": "เก่ง",
       "cz": "vynikající, výborný",
       "sk": "vynikajúci, výborný",
+      "en": "Excellent, excellent",
       "czph": "kéng",
       "skph": "kéng",
       "syllables": [
@@ -431,6 +451,7 @@
       "th": "ไม่เก่ง",
       "cz": "špatný (výkon)",
       "sk": "špatný (výkon)",
+      "en": "Bad (performance)",
       "czph": "maj kéng",
       "skph": "maj kéng",
       "syllables": [
@@ -459,6 +480,7 @@
       "th": "ผู้ชายคนนั้นสูงมากครับ",
       "cz": "Ten muž je velmi vysoký.",
       "sk": "Ten muž je veľmi vysoký.",
+      "en": "The man is very tall.",
       "czph": "phú čáj khon nan súng mák khrap",
       "skph": "phú čáj khon nan súng mák khrap"
     },
@@ -467,6 +489,7 @@
       "th": "กล่องนี้หนักมาก",
       "cz": "Tato krabice je velmi těžká.",
       "sk": "Táto krabica je veľmi ťažká.",
+      "en": "This box is very heavy.",
       "czph": "klóng ný nak mák",
       "skph": "klóng ný nak mák"
     },
@@ -475,6 +498,7 @@
       "th": "ห้องนี้สว่างดีค่ะ",
       "cz": "Tento pokoj je pěkně světlý.",
       "sk": "Táto izba je pekne svetlá.",
+      "en": "This room is pretty bright.",
       "czph": "hóng ný saváng dý kha",
       "skph": "hóng ný saváng dý kha"
     },
@@ -483,6 +507,7 @@
       "th": "นั่นเป็นเรื่องสำคัญมากครับ",
       "cz": "To je velmi důležitá věc.",
       "sk": "To je veľmi dôležitá vec.",
+      "en": "That's a very important thing.",
       "czph": "nan pen rúang sam khan mák khrap",
       "skph": "nan pen rúang sam khan mák khrap"
     },
@@ -491,6 +516,7 @@
       "th": "ถนนเส้นนี้แคบจัง",
       "cz": "Tato ulice je tak úzká.",
       "sk": "Táto ulica je taká úzka.",
+      "en": "This street is so narrow.",
       "czph": "thanon sén ný khép džang",
       "skph": "thanon sén ný khép džang"
     }

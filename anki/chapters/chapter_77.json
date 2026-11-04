@@ -2,6 +2,7 @@
   "id": 77,
   "blockId": 8,
   "name": "Svět - hory, řeky, světové strany",
+  "name_en": "World - mountains, rivers, world parties",
   "orderIndex": 76,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "โลก",
       "cz": "svět",
       "sk": "svet",
+      "en": "world",
       "czph": "lók",
       "skph": "lók",
       "syllables": [
@@ -27,6 +29,7 @@
       "th": "เทือกเขา",
       "cz": "pohoří",
       "sk": "pohorie",
+      "en": "mountains",
       "czph": "thúak khau",
       "skph": "thúak khau",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "เทือกเขาร็อคกี้",
       "cz": "Rocky Mountains",
       "sk": "Rocky Mountains",
+      "en": "Rocky Mountains",
       "czph": "thúak khau rokký",
       "skph": "thúak khau rokký",
       "syllables": [
@@ -95,6 +99,7 @@
       "th": "เทือกเขาแอนดีส",
       "cz": "Andy",
       "sk": "Andy",
+      "en": "Andy",
       "czph": "thúak khau éndýs",
       "skph": "thúak khau éndýs",
       "syllables": [
@@ -145,6 +150,7 @@
       "th": "เทือกเขาแอลปส",
       "cz": "Alpy",
       "sk": "Alpy",
+      "en": "Alps",
       "czph": "thúak khau élp",
       "skph": "thúak khau élp",
       "syllables": [
@@ -203,6 +209,7 @@
       "th": "เทือกเขายูราล",
       "cz": "Ural",
       "sk": "Urál",
+      "en": "Ural",
       "czph": "thúak khau júrán",
       "skph": "thúak khau júrán",
       "syllables": [
@@ -253,6 +260,7 @@
       "th": "เทือกเขาหิมาลัย",
       "cz": "Himaláje",
       "sk": "Himaláje",
+      "en": "Himalayas",
       "czph": "thúak khau hymálaj",
       "skph": "thúak khau hymálaj",
       "syllables": [
@@ -303,6 +311,7 @@
       "th": "ทะเลทราย",
       "cz": "pouštˇ",
       "sk": "púšť",
+      "en": "Let",
       "czph": "thalé sáj",
       "skph": "thalé sáj",
       "syllables": [
@@ -353,6 +362,7 @@
       "th": "ทะเลทรายชาฮาร่า",
       "cz": "Sahara",
       "sk": "Sahara",
+      "en": "Sahara",
       "czph": "thalé sáj sáhárá",
       "skph": "thalé sáj sáhárá",
       "syllables": [
@@ -427,6 +437,7 @@
       "th": "ทะเลทรายรุบแอลคาลี",
       "cz": "Rub´al Khali",
       "sk": "Rub´al Khali",
+      "en": "Rub'al Khali",
       "czph": "thalé sáj rúp él khálí",
       "skph": "thalé sáj rúp él khálí",
       "syllables": [
@@ -517,6 +528,7 @@
       "th": "แม่นํ้า",
       "cz": "řeka",
       "sk": "řeka",
+      "en": "River",
       "czph": "mé nám",
       "skph": "mé nám",
       "syllables": [
@@ -543,6 +555,7 @@
       "th": "แม่นํ้ามิสซิสซิปปฺ๊",
       "cz": "Mississippi",
       "sk": "Mississippi",
+      "en": "Mississippi",
       "czph": "ménám míssíssíppí",
       "skph": "ménám míssíssíppí",
       "syllables": [
@@ -609,6 +622,7 @@
       "th": "แม่นํ้าอะเมซอน",
       "cz": "Amazonka",
       "sk": "Amazonka",
+      "en": "Amazon",
       "czph": "ménám ameson",
       "skph": "ménám ameson",
       "syllables": [
@@ -667,6 +681,7 @@
       "th": "แม่นํ้าดานูบ",
       "cz": "Dunaj",
       "sk": "Dunaj",
+      "en": "Danube",
       "czph": "ménám dánúp",
       "skph": "ménám dánúp",
       "syllables": [
@@ -717,6 +732,7 @@
       "th": "แม่นํ้าไนล์",
       "cz": "Nil",
       "sk": "Níl",
+      "en": "Nile",
       "czph": "ménám náj",
       "skph": "ménám náj",
       "syllables": [
@@ -751,6 +767,7 @@
       "th": "แม่นํ้าไนเจอร์",
       "cz": "Niger",
       "sk": "Niger",
+      "en": "Niger",
       "czph": "ménám najdžé",
       "skph": "ménám najdžé",
       "syllables": [
@@ -801,6 +818,7 @@
       "th": "แม่นํ้าคองโก",
       "cz": "Kongo",
       "sk": "Kongo",
+      "en": "Congo",
       "czph": "ménám khongkó",
       "skph": "ménám khongkó",
       "syllables": [
@@ -843,6 +861,7 @@
       "th": "แม่นํ้าสินธุ",
       "cz": "Indus",
       "sk": "Indus",
+      "en": "Indus",
       "czph": "ménám sinthu",
       "skph": "ménám sinthu",
       "syllables": [
@@ -885,6 +904,7 @@
       "th": "แม่นํ้าคงคา",
       "cz": "Ganga",
       "sk": "Ganga",
+      "en": "Gang",
       "czph": "ménám khongkhá",
       "skph": "ménám khongkhá",
       "syllables": [
@@ -927,6 +947,7 @@
       "th": "แม่นํ้าโขง",
       "cz": "Mekong",
       "sk": "Mekong",
+      "en": "Mekong",
       "czph": "ménám khóng",
       "skph": "ménám khóng",
       "syllables": [
@@ -963,6 +984,7 @@
       "th": "เทือกเขาหิมาลัยสูงมากครับ",
       "cz": "Himaláje jsou velmi vysoké.",
       "sk": "Himaláje sú veľmi vysoké.",
+      "en": "The Himalayas are very high.",
       "czph": "thúak khau hymálaj súng mák khrap",
       "skph": "thúak khau hymálaj súng mák khrap"
     },
@@ -971,6 +993,7 @@
       "th": "พระอาทิตย์ขึ้นทางทิศตะวันออกค่ะ",
       "cz": "Slunce vychází na východě.",
       "sk": "Slnko vychádza na východe.",
+      "en": "The sun rises in the east.",
       "czph": "phra áthyt khun tháng thyt tavan ók kha",
       "skph": "phra áthyt khun tháng thyt tavan ók kha"
     },
@@ -979,6 +1002,7 @@
       "th": "แม่น้ำโขงไหลผ่านหลายประเทศ",
       "cz": "Řeka Mekong protéká mnoha zeměmi.",
       "sk": "Rieka Mekong preteká mnohými krajinami.",
+      "en": "The Mekong River flows across many countries.",
       "czph": "mé nam khóng laj phán láj prathét",
       "skph": "mé nam khóng laj phán láj prathét"
     },
@@ -987,6 +1011,7 @@
       "th": "ลมหนาวพัดมาจากทิศเหนือครับ",
       "cz": "Studený vítr fouká ze severu.",
       "sk": "Studený vietor fúka zo severu.",
+      "en": "The cold wind blows from the north.",
       "czph": "lom náu phat má džák thyt núa khrap",
       "skph": "lom náu phat má džák thyt núa khrap"
     },
@@ -995,6 +1020,7 @@
       "th": "เรากำลังมุ่งหน้าไปทางทิศใต้ค่ะ",
       "cz": "Míříme na jih.",
       "sk": "Mierime na juh.",
+      "en": "We're heading south.",
       "czph": "rao kam lang mung ná paj tháng thyt táj kha",
       "skph": "rao kam lang mung ná paj tháng thyt táj kha"
     }

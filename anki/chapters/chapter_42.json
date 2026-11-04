@@ -2,6 +2,7 @@
   "id": 42,
   "blockId": 5,
   "name": "Ovoce",
+  "name_en": "Fruit",
   "orderIndex": 41,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ผลไม้",
       "cz": "ovoce",
       "sk": "ovocie",
+      "en": "Fruit",
       "czph": "phonlamáj",
       "skph": "phonlamáj",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "แอปเปู๊ล",
       "cz": "jablko",
       "sk": "jablko",
+      "en": "Apples",
       "czph": "éppen",
       "skph": "éppen",
       "syllables": [
@@ -77,6 +80,7 @@
       "th": "แตงโม",
       "cz": "meloun",
       "sk": "meloun",
+      "en": "watermelon",
       "czph": "téngmó",
       "skph": "téngmó",
       "syllables": [
@@ -103,6 +107,7 @@
       "th": "สาลื่",
       "cz": "hruška",
       "sk": "hruška",
+      "en": "Pear",
       "czph": "sálí",
       "skph": "sálí",
       "syllables": [
@@ -129,6 +134,7 @@
       "th": "ส้ม",
       "cz": "pomeranč",
       "sk": "pomaranč",
+      "en": "Orange",
       "czph": "som",
       "skph": "som",
       "syllables": [
@@ -147,6 +153,7 @@
       "th": "ลูกท้อ",
       "cz": "broskev",
       "sk": "broskyňa",
+      "en": "Peaches",
       "czph": "lúkthó",
       "skph": "lúkthó",
       "syllables": [
@@ -173,6 +180,7 @@
       "th": "เมล็ด",
       "cz": "pecka ovoce",
       "sk": "jadrovina ovocia",
+      "en": "Stone fruit",
       "czph": "malet",
       "skph": "malet",
       "syllables": [
@@ -199,6 +207,7 @@
       "th": "องุ่น",
       "cz": "víno (hroznové)",
       "sk": "víno (hroznové)",
+      "en": "Wine (grape)",
       "czph": "angun",
       "skph": "angun",
       "syllables": [
@@ -225,6 +234,7 @@
       "th": "กล้วยหอม",
       "cz": "banán",
       "sk": "banán",
+      "en": "Banana",
       "czph": "kluaj hóm",
       "skph": "kluaj hóm",
       "syllables": [
@@ -251,6 +261,7 @@
       "th": "สับปะรด",
       "cz": "ananas",
       "sk": "ananas",
+      "en": "Pineapples",
       "czph": "sapparot",
       "skph": "sapparot",
       "syllables": [
@@ -293,6 +304,7 @@
       "th": "ลูกบ๊วย",
       "cz": "švestka",
       "sk": "slivka",
+      "en": "Plums",
       "czph": "lúk buaj",
       "skph": "lúk buaj",
       "syllables": [
@@ -319,6 +331,7 @@
       "th": "มะเดื่อ",
       "cz": "fík",
       "sk": "fig",
+      "en": "fig",
       "czph": "madúa",
       "skph": "madúa",
       "syllables": [
@@ -353,6 +366,7 @@
       "th": "ทับทิม",
       "cz": "granátové jablko",
       "sk": "granátové jablko",
+      "en": "Pomegranate",
       "czph": "thapthym",
       "skph": "thapthym",
       "syllables": [
@@ -379,6 +393,7 @@
       "th": "แอบปริคอต",
       "cz": "meruňka",
       "sk": "marhuľa",
+      "en": "Apricots",
       "czph": "épprykhot",
       "skph": "épprykhot",
       "syllables": [
@@ -421,6 +436,7 @@
       "th": "พลับ",
       "cz": "persimmon",
       "sk": "persimmon",
+      "en": "persimmon",
       "czph": "phlap",
       "skph": "phlap",
       "syllables": [
@@ -439,6 +455,7 @@
       "th": "แคนตาลูบ",
       "cz": "meloun (žlutý)",
       "sk": "melón (žltý)",
+      "en": "melon (yellow)",
       "czph": "khéntálúp",
       "skph": "khéntálúp",
       "syllables": [
@@ -473,6 +490,7 @@
       "th": "เลมอน",
       "cz": "citrón",
       "sk": "citrón",
+      "en": "lemon",
       "czph": "lémon",
       "skph": "lémon",
       "syllables": [
@@ -499,6 +517,7 @@
       "th": "มะนาว",
       "cz": "limeta (citrus)",
       "sk": "limetka (citrus)",
+      "en": "Limeta (citrus)",
       "czph": "manáo",
       "skph": "manáo",
       "syllables": [
@@ -533,6 +552,7 @@
       "th": "เชอรี่",
       "cz": "třešeň",
       "sk": "čerešňa",
+      "en": "Cherries",
       "czph": "čérý",
       "skph": "čérý",
       "syllables": [
@@ -559,6 +579,7 @@
       "th": "สตรอเบอรี่",
       "cz": "jahoda",
       "sk": "jahoda",
+      "en": "Strawberry",
       "czph": "satróbérý",
       "skph": "satróbérý",
       "syllables": [
@@ -603,6 +624,7 @@
       "th": "ฉันชอบกินมะม่วงสุกค่ะ",
       "cz": "Ráda jím zralé mango.",
       "sk": "Rada jem zrelé mango.",
+      "en": "I like eating ripe mango.",
       "czph": "čan čóp kin mamuang suk kha",
       "skph": "čan čóp kin mamuang suk kha"
     },
@@ -611,6 +633,7 @@
       "th": "ทุเรียนมีกลิ่นแรงแต่รสชาติอร่อย",
       "cz": "Durian má silný zápach, ale chutná lahodně.",
       "sk": "Durian má silný zápach, ale chutná lahodne.",
+      "en": "Durian has a strong smell, but it tastes delicious.",
       "czph": "thuryjan mí klin réng té rot čáty arój",
       "skph": "thuryjan mí klin réng té rot čáty arój"
     },
@@ -619,6 +642,7 @@
       "th": "กล้วยหวีนี้ราคาเท่าไหร่ครับ",
       "cz": "Kolik stojí tento trs banánů?",
       "sk": "Koľko stojí tento trs banánov?",
+      "en": "How much is this stack of bananas?",
       "czph": "kluaj ví ný rá khá thao raj khrap",
       "skph": "kluaj ví ný rá khá thao raj khrap"
     },
@@ -627,6 +651,7 @@
       "th": "น้ำส้มคั้นสดๆ ดื่มแล้วชื่นใจค่ะ",
       "cz": "Čerstvě vymačkaný pomerančový džus je osvěžující.",
       "sk": "Čerstvo vyžmýkaný pomarančový džús je osviežujúci.",
+      "en": "Freshly squeezed orange juice is refreshing.",
       "czph": "nam som khan sot sot dúm léu čún džaj kha",
       "skph": "nam som khan sot sot dúm léu čún džaj kha"
     },
@@ -635,6 +660,7 @@
       "th": "แตงโมลูกใหญ่น่ากินมากครับ",
       "cz": "Ten velký meloun vypadá chutně.",
       "sk": "Ten veľký melón vyzerá chutne.",
+      "en": "That big melon looks delicious.",
       "czph": "téngmó lúk jaj ná kin mák khrap",
       "skph": "téngmó lúk jaj ná kin mák khrap"
     }

@@ -2,6 +2,7 @@
   "id": 44,
   "blockId": 5,
   "name": "Restaurace I",
+  "name_en": "Restaurant I",
   "orderIndex": 43,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ภายในภัตตาคาร",
       "cz": "v restauraci",
       "sk": "v reštaurácii",
+      "en": "in the restaurant",
       "czph": "paj naj phat thákhán",
       "skph": "paj naj phat thákhán",
       "syllables": [
@@ -59,6 +61,7 @@
       "th": "รายการอาหาร",
       "cz": "jídelní lístek",
       "sk": "jídelní lístek",
+      "en": "menu",
       "czph": "rájkán áhán",
       "skph": "rájkán áhán",
       "syllables": [
@@ -101,6 +104,7 @@
       "th": "เมนู",
       "cz": "menu",
       "sk": "jedálny lístok",
+      "en": "menu",
       "czph": "ménú",
       "skph": "ménú",
       "syllables": [
@@ -127,6 +131,7 @@
       "th": "พนักงานเสิร์ฟชาย",
       "cz": "číšník",
       "sk": "číšnik",
+      "en": "waiter",
       "czph": "phanak ngán sép čáj",
       "skph": "phanak ngán sép čáj",
       "syllables": [
@@ -185,6 +190,7 @@
       "th": "พนักงานเสิร์ฟหญง",
       "cz": "číšnice",
       "sk": "číšnica",
+      "en": "Waitress",
       "czph": "phanak ngán sép jing",
       "skph": "phanak ngán sép jing",
       "syllables": [
@@ -243,6 +249,7 @@
       "th": "ผ้ากันเป฿๊อน",
       "cz": "zástěra",
       "sk": "zástera",
+      "en": "apron",
       "czph": "phá kan phúan",
       "skph": "phá kan phúan",
       "syllables": [
@@ -293,6 +300,7 @@
       "th": "โต๊ะ",
       "cz": "stůl",
       "sk": "stôl",
+      "en": "Table",
       "czph": "to",
       "skph": "to",
       "syllables": [
@@ -319,6 +327,7 @@
       "th": "เก้าอี้",
       "cz": "židle",
       "sk": "židle",
+      "en": "chairs",
       "czph": "kau í",
       "skph": "kau í",
       "syllables": [
@@ -345,6 +354,7 @@
       "th": "ผ้าเช็ดปาก",
       "cz": "ubrousek",
       "sk": "ubrus",
+      "en": "napkin",
       "czph": "phá čet pák",
       "skph": "phá čet pák",
       "syllables": [
@@ -379,6 +389,7 @@
       "th": "ผ้าเช็ดมือ",
       "cz": "vlhká utěrka",
       "sk": "vlhká utierka",
+      "en": "wet towel",
       "czph": "phá čet mú",
       "skph": "phá čet mú",
       "syllables": [
@@ -413,6 +424,7 @@
       "th": "ช้อน",
       "cz": "lžíce",
       "sk": "lyžica",
+      "en": "Spoons",
       "czph": "čón",
       "skph": "čón",
       "syllables": [
@@ -431,6 +443,7 @@
       "th": "ส้อม",
       "cz": "vidlička",
       "sk": "vidlička",
+      "en": "Fork",
       "czph": "sóm",
       "skph": "sóm",
       "syllables": [
@@ -449,6 +462,7 @@
       "th": "มีด",
       "cz": "nůž",
       "sk": "nôž",
+      "en": "knife",
       "czph": "mít",
       "skph": "mít",
       "syllables": [
@@ -467,6 +481,7 @@
       "th": "ขนมปัง",
       "cz": "chléb",
       "sk": "chléb",
+      "en": "Bread",
       "czph": "khanom pang",
       "skph": "khanom pang",
       "syllables": [
@@ -493,6 +508,7 @@
       "th": "ถ้งย",
       "cz": "šálek",
       "sk": "šálik",
+      "en": "cup",
       "czph": "thuaj",
       "skph": "thuaj",
       "syllables": [
@@ -519,6 +535,7 @@
       "th": "จาน",
       "cz": "talíř",
       "sk": "tanier",
+      "en": "plate",
       "czph": "džán",
       "skph": "džán",
       "syllables": [
@@ -537,6 +554,7 @@
       "th": "ที่เขี่ยบุหรี่",
       "cz": "popelník",
       "sk": "popelník",
+      "en": "ashtray",
       "czph": "thý khyja burý",
       "skph": "thý khyja burý",
       "syllables": [
@@ -579,6 +597,7 @@
       "th": "ไม้ขีดไฟ",
       "cz": "zápalky",
       "sk": "zapaľky",
+      "en": "matches",
       "czph": "máj kchýt faj",
       "skph": "máj kchýt faj",
       "syllables": [
@@ -613,6 +632,7 @@
       "th": "ไฟแช็ค",
       "cz": "zapalovač",
       "sk": "zapaľovač",
+      "en": "lighter",
       "czph": "fajčék",
       "skph": "fajčék",
       "syllables": [
@@ -639,6 +659,7 @@
       "th": "บุหรี่",
       "cz": "cigarety",
       "sk": "cigarety",
+      "en": "Cigarettes",
       "czph": "burý",
       "skph": "burý",
       "syllables": [
@@ -667,6 +688,7 @@
       "th": "ขอเมนูหน่อยครับ",
       "cz": "Mohu poprosit o jídelní lístek?",
       "sk": "Môžem poprosiť o jedálny lístok?",
+      "en": "May I have the menu, please?",
       "czph": "khó ménú nój khrap",
       "skph": "khó ménú nój khrap"
     },
@@ -675,6 +697,7 @@
       "th": "อยากสั่งอาหารค่ะ",
       "cz": "Chtěla bych si objednat.",
       "sk": "Chcela by som si objednať.",
+      "en": "I'd like to order.",
       "czph": "ják sang á hán kha",
       "skph": "ják sang á hán kha"
     },
@@ -683,6 +706,7 @@
       "th": "อาหารไทยจานนี้เผ็ดมาก",
       "cz": "Tohle thajské jídlo je velmi pálivé.",
       "sk": "Toto thajské jedlo je veľmi pikantné.",
+      "en": "This Thai food is very spicy.",
       "czph": "á hán thaj džán ný phet mák",
       "skph": "á hán thaj džán ný phet mák"
     },
@@ -691,6 +715,7 @@
       "th": "มีน้ำแข็งไหมครับ",
       "cz": "Máte led?",
       "sk": "Máte ľad?",
+      "en": "You got any ice?",
       "czph": "mí nam khéng maj khrap",
       "skph": "mí nam khéng maj khrap"
     },
@@ -699,6 +724,7 @@
       "th": "เก็บเงินด้วยครับ",
       "cz": "Účet, prosím.",
       "sk": "Účet, prosím.",
+      "en": "Check, please.",
       "czph": "kep gön dúaj khrap",
       "skph": "kep gön dúaj khrap"
     }

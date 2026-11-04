@@ -2,6 +2,7 @@
   "id": 38,
   "blockId": 4,
   "name": "Hudební nástroje",
+  "name_en": "Musical instruments",
   "orderIndex": 37,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "เครื่องดนตรี",
       "cz": "hudební nástroje",
       "sk": "hudobné nástroje",
+      "en": "musical instruments",
       "czph": "khrúang dontrý",
       "skph": "khrúang dontrý",
       "syllables": [
@@ -43,6 +45,7 @@
       "th": "ระนาด",
       "cz": "xylofon",
       "sk": "xylofón",
+      "en": "xylophone",
       "czph": "ranát",
       "skph": "ranát",
       "syllables": [
@@ -77,6 +80,7 @@
       "th": "ฆ้อง",
       "cz": "gong",
       "sk": "gong",
+      "en": "gong",
       "czph": "khóng",
       "skph": "khóng",
       "syllables": [
@@ -95,6 +99,7 @@
       "th": "กลองไทย",
       "cz": "buben (hudeb.)",
       "sk": "bubon (hudeb.)",
+      "en": "Drum (music.)",
       "czph": "klóng thaj",
       "skph": "klóng thaj",
       "syllables": [
@@ -121,6 +126,7 @@
       "th": "ฉิ่ง",
       "cz": "činely (malé)",
       "sk": "cimbrá (malé)",
+      "en": "Cinnamon (small)",
       "czph": "čing",
       "skph": "čing",
       "syllables": [
@@ -139,6 +145,7 @@
       "th": "ซอ",
       "cz": "housle (thajské)",
       "sk": "husle (thajské)",
+      "en": "violin (Thai)",
       "czph": "só",
       "skph": "só",
       "syllables": [
@@ -157,6 +164,7 @@
       "th": "ขิม",
       "cz": "citera",
       "sk": "cetera",
+      "en": "citer",
       "czph": "khym",
       "skph": "khym",
       "syllables": [
@@ -175,6 +183,7 @@
       "th": "จะเข้",
       "cz": "loutna",
       "sk": "loutna",
+      "en": "Lute",
       "czph": "džakhé",
       "skph": "džakhé",
       "syllables": [
@@ -209,6 +218,7 @@
       "th": "ขสุ่ย",
       "cz": "flétna",
       "sk": "flétna",
+      "en": "Flute",
       "czph": "khluj",
       "skph": "khluj",
       "syllables": [
@@ -235,6 +245,7 @@
       "th": "โกะโตะ",
       "cz": "koto (thaj. hud. nástroj)",
       "sk": "koto (thaj. hud. nástroj)",
+      "en": "koto (Thai instrument)",
       "czph": "koto",
       "skph": "koto",
       "syllables": [
@@ -277,6 +288,7 @@
       "th": "ซามิเซง",
       "cz": "sámiseng (thaj. hud. nás.)",
       "sk": "sámiseng (thaj. hud. nás.)",
+      "en": "Samiseng (Thai music. Us.)",
       "czph": "sámiseng",
       "skph": "sámiseng",
       "syllables": [
@@ -319,6 +331,7 @@
       "th": "บิวะ",
       "cz": "biva (thaj.hud.nástroj)",
       "sk": "biva (thaj.hud.nástroj)",
+      "en": "biva (thaj.hud.tool)",
       "czph": "biva",
       "skph": "biva",
       "syllables": [
@@ -353,6 +366,7 @@
       "th": "เปฺยโน",
       "cz": "klavír, piano",
       "sk": "klavír, piano",
+      "en": "piano, piano",
       "czph": "pianó",
       "skph": "pianó",
       "syllables": [
@@ -387,6 +401,7 @@
       "th": "ไวโอลิน",
       "cz": "housle",
       "sk": "husle",
+      "en": "violin",
       "czph": "vajólin",
       "skph": "vajólin",
       "syllables": [
@@ -421,6 +436,7 @@
       "th": "กีตาร์",
       "cz": "kytara",
       "sk": "kytara",
+      "en": "Guitar",
       "czph": "kýtá",
       "skph": "kýtá",
       "syllables": [
@@ -455,6 +471,7 @@
       "th": "ทรัมเพ็ต",
       "cz": "trubka (hud. nástroj)",
       "sk": "trúba (hud. nástroj)",
+      "en": "tube (instrument)",
       "czph": "thramphet",
       "skph": "thramphet",
       "syllables": [
@@ -489,6 +506,7 @@
       "th": "แซกโซโฟน",
       "cz": "saxofon",
       "sk": "saxofón",
+      "en": "saxophone",
       "czph": "séksófón",
       "skph": "séksófón",
       "syllables": [
@@ -523,6 +541,7 @@
       "th": "ออร์แกน",
       "cz": "varhany",
       "sk": "varhany",
+      "en": "organ",
       "czph": "ókén",
       "skph": "ókén",
       "syllables": [
@@ -557,6 +576,7 @@
       "th": "หีบเพลงเป็า",
       "cz": "harmonika (foukací)",
       "sk": "harmonika (fúkaná)",
+      "en": "harmonica (blowing)",
       "czph": "hýp phléng pau",
       "skph": "hýp phléng pau",
       "syllables": [
@@ -599,6 +619,7 @@
       "th": "กลองซัด",
       "cz": "tamburína, bubínek",
       "sk": "tamburína, bubínek",
+      "en": "tambourine, drum",
       "czph": "klóng sat",
       "skph": "klóng sat",
       "syllables": [
@@ -627,6 +648,7 @@
       "th": "ฉันเล่นเปียโนได้นิดหน่อยค่ะ",
       "cz": "Umím trochu hrát na klavír.",
       "sk": "Viem trochu hrať na klavíri.",
+      "en": "I can play a little piano.",
       "czph": "čan lén pia nó daj nyt nój kha",
       "skph": "čan lén pia nó daj nyt nój kha"
     },
@@ -635,6 +657,7 @@
       "th": "เขาเล่นกีตาร์เก่งมากครับ",
       "cz": "Hraje na kytaru velmi dobře.",
       "sk": "Hrá na gitaru veľmi dobre.",
+      "en": "He plays the guitar very well.",
       "czph": "khau lén kýtá kéng mák khrap",
       "skph": "khau lén kýtá kéng mák khrap"
     },
@@ -643,6 +666,7 @@
       "th": "เสียงไวโอลินเพราะจัง",
       "cz": "Zvuk houslí je nádherný.",
       "sk": "Zvuk huslí je nádherný.",
+      "en": "The violin sound is beautiful.",
       "czph": "siang vajólin phro džang",
       "skph": "siang vajólin phro džang"
     },
@@ -651,6 +675,7 @@
       "th": "คุณเป่าขลุ่ยเป็นไหมคะ",
       "cz": "Umíš hrát na flétnu?",
       "sk": "Vieš hrať na flaute?",
+      "en": "Can you play the flute?",
       "czph": "khun pao khluj pen maj kha",
       "skph": "khun pao khluj pen maj kha"
     },
@@ -659,6 +684,7 @@
       "th": "เราจะไปเรียนตีกลองพรุ่งนี้ครับ",
       "cz": "Zítra jdeme na lekci hry na bubny.",
       "sk": "Zajtra ideme na lekciu hry na bubny.",
+      "en": "We're going to a drum lesson tomorrow.",
       "czph": "rao dža paj rýjan tý klóng phrung ný khrap",
       "skph": "rao dža paj rýjan tý klóng phrung ný khrap"
     }

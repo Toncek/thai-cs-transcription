@@ -2,6 +2,7 @@
   "id": 35,
   "blockId": 4,
   "name": "Obaly",
+  "name_en": "Packaging",
   "orderIndex": 34,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ภาชนะ",
       "cz": "obaly",
       "sk": "obaly",
+      "en": "packaging",
       "czph": "pháčana",
       "skph": "pháčana",
       "syllables": [
@@ -43,6 +45,7 @@
       "th": "กล่องกระดาษ",
       "cz": "krabice",
       "sk": "krabice",
+      "en": "box",
       "czph": "klóng kradát",
       "skph": "klóng kradát",
       "syllables": [
@@ -85,6 +88,7 @@
       "th": "ถุงกระดาษ",
       "cz": "taška (papírová)",
       "sk": "taška (papírová)",
+      "en": "Bag (paper)",
       "czph": "thung kradát",
       "skph": "thung kradát",
       "syllables": [
@@ -127,6 +131,7 @@
       "th": "ถุงพลาสติก",
       "cz": "taška (plastiková)",
       "sk": "taška (plastová)",
+      "en": "Bag (plastic)",
       "czph": "thung phlástyk",
       "skph": "thung phlástyk",
       "syllables": [
@@ -169,6 +174,7 @@
       "th": "ขวด",
       "cz": "láhev",
       "sk": "fľaša",
+      "en": "bottle",
       "czph": "khúat",
       "skph": "khúat",
       "syllables": [
@@ -187,6 +193,7 @@
       "th": "กระปอง",
       "cz": "plechovka",
       "sk": "plechovka",
+      "en": "can",
       "czph": "krapóng",
       "skph": "krapóng",
       "syllables": [
@@ -221,6 +228,7 @@
       "th": "ถ้งยกระดาษ",
       "cz": "kelímek (papírový)",
       "sk": "kelímek (papierový)",
+      "en": "cup (paper)",
       "czph": "thuaj kradát",
       "skph": "thuaj kradát",
       "syllables": [
@@ -271,6 +279,7 @@
       "th": "กระติกนํ้าร้อน",
       "cz": "termoska",
       "sk": "termoska",
+      "en": "thermos",
       "czph": "kratyk nám rón",
       "skph": "kratyk nám rón",
       "syllables": [
@@ -329,6 +338,7 @@
       "th": "แร๊ป",
       "cz": "celofán, mikrotén",
       "sk": "celofán, mikrotén",
+      "en": "cellophane, microtene",
       "czph": "rép",
       "skph": "rép",
       "syllables": [
@@ -347,6 +357,7 @@
       "th": "กระดาษฟอยล์",
       "cz": "hliníková fólie",
       "sk": "hliníková fólia",
+      "en": "Aluminium foil",
       "czph": "kradát fój",
       "skph": "kradát fój",
       "syllables": [
@@ -397,6 +408,7 @@
       "th": "ถังขยะ",
       "cz": "odpadkový koš",
       "sk": "odpadkový kôš",
+      "en": "Waste basket",
       "czph": "thang khaja",
       "skph": "thang khaja",
       "syllables": [
@@ -431,6 +443,7 @@
       "th": "ถังนํ้า",
       "cz": "vědro, kbelík",
       "sk": "vedro, kýbel",
+      "en": "bucket, bucket",
       "czph": "tháng nám",
       "skph": "tháng nám",
       "syllables": [
@@ -457,6 +470,7 @@
       "th": "ตะกร้า",
       "cz": "koš, košíček",
       "sk": "kôš, košík",
+      "en": "basket, basket",
       "czph": "takrá",
       "skph": "takrá",
       "syllables": [
@@ -491,6 +505,7 @@
       "th": "กล่องทิชชู",
       "cz": "zás. na papír.ubrousky",
       "sk": "zás. na papierové obrúsky",
+      "en": "Oak on paper.",
       "czph": "klóng thytčú",
       "skph": "klóng thytčú",
       "syllables": [
@@ -525,6 +540,7 @@
       "th": "ลังไม้",
       "cz": "přepravka (dřevěná)",
       "sk": "přepravka (dřevěná)",
+      "en": "Container (wooden)",
       "czph": "lang máj",
       "skph": "lang máj",
       "syllables": [
@@ -551,6 +567,7 @@
       "th": "ถุงช้อปปู๊ง",
       "cz": "taška (nákupní)",
       "sk": "taška (nákupná)",
+      "en": "Bag (shopping)",
       "czph": "klóng čóping",
       "skph": "klóng čóping",
       "syllables": [
@@ -585,6 +602,7 @@
       "th": "กระเปาเดินทาง",
       "cz": "kufr",
       "sk": "kufor",
+      "en": "suitcase",
       "czph": "krapau déntháng",
       "skph": "krapau déntháng",
       "syllables": [
@@ -635,6 +653,7 @@
       "th": "กระเปาสตางค์",
       "cz": "peněženka",
       "sk": "peňaženka",
+      "en": "Wallet",
       "czph": "krapau satáng",
       "skph": "krapau satáng",
       "syllables": [
@@ -693,6 +712,7 @@
       "th": "กระเปาเสึ้อ",
       "cz": "kapsa (u košile)",
       "sk": "kapsa (pri košeli)",
+      "en": "pocket (by shirt)",
       "czph": "krapau súa",
       "skph": "krapau súa",
       "syllables": [
@@ -743,6 +763,7 @@
       "th": "ถ้วย",
       "cz": "šálek, hrnek",
       "sk": "šálka, hrnček",
+      "en": "cup, cup",
       "czph": "thuaj",
       "skph": "thuaj",
       "syllables": [
@@ -763,6 +784,7 @@
       "th": "ฉันอยากได้กล่องกระดาษหนึ่งใบค่ะ",
       "cz": "Potřebuji jednu kartonovou krabici.",
       "sk": "Potrebujem jednu kartónovú krabicu.",
+      "en": "I need one cardboard box.",
       "czph": "čan ják daj klóng kradát nung baj kha",
       "skph": "čan ják daj klóng kradát nung baj kha"
     },
@@ -771,6 +793,7 @@
       "th": "ถุงพลาสติกมีประโยชน์แต่ทำลายสิ่งแวดล้อม",
       "cz": "Plastové tašky jsou užitečné, ale ničí životní prostředí.",
       "sk": "Plastové tašky sú užitočné, ale ničia životné prostredie.",
+      "en": "Plastic bags are useful, but they destroy the environment.",
       "czph": "thung phlástyk mí pona jót té tham láj sing vét lóm",
       "skph": "thung phlástyk mí pona jót té tham láj sing vét lóm"
     },
@@ -779,6 +802,7 @@
       "th": "ใส่ขวดแก้วในตะกร้าครับ",
       "cz": "Dej skleněné lahve do košíku.",
       "sk": "Daj sklenené fľaše do košíka.",
+      "en": "Put glass bottles in the basket.",
       "czph": "saj khúat kaéu naj takrá khrap",
       "skph": "saj khúat kaéu naj takrá khrap"
     },
@@ -787,6 +811,7 @@
       "th": "ซองจดหมายอยู่บนโต๊ะ",
       "cz": "Obálky jsou na stole.",
       "sk": "Obálky sú na stole.",
+      "en": "The envelopes are on the table.",
       "czph": "sóng džotmáj jú bon to",
       "skph": "sóng džotmáj jú bon to"
     },
@@ -795,6 +820,7 @@
       "th": "ฉันใช้ถุงผ้าไปซื้อของค่ะ",
       "cz": "Na nákupy používám plátěnou tašku.",
       "sk": "Na nákupy používam plátennú tašku.",
+      "en": "I use a cloth bag for shopping.",
       "czph": "čan čaj thung phá paj sú khóng kha",
       "skph": "čan čaj thung phá paj sú khóng kha"
     }

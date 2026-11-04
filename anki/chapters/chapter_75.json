@@ -2,6 +2,7 @@
   "id": 75,
   "blockId": 8,
   "name": "Zeměpis",
+  "name_en": "Geography",
   "orderIndex": 74,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ภูมิศาสตร์",
       "cz": "zeměpis",
       "sk": "geografia",
+      "en": "Geography",
       "czph": "phúmisásat",
       "skph": "phúmisásat",
       "syllables": [
@@ -51,6 +53,7 @@
       "th": "แผนที่",
       "cz": "mapa",
       "sk": "mapa",
+      "en": "map",
       "czph": "phén thý",
       "skph": "phén thý",
       "syllables": [
@@ -77,6 +80,7 @@
       "th": "สมุดแผนที่",
       "cz": "atlas",
       "sk": "atlas",
+      "en": "Atlas",
       "czph": "samut phén thý",
       "skph": "samut phén thý",
       "syllables": [
@@ -119,6 +123,7 @@
       "th": "ลูกกลม",
       "cz": "globus",
       "sk": "guľa",
+      "en": "globus",
       "czph": "lúk klom",
       "skph": "lúk klom",
       "syllables": [
@@ -145,6 +150,7 @@
       "th": "ประเทศ",
       "cz": "stát, země",
       "sk": "štát, krajina",
+      "en": "State, country",
       "czph": "prathét",
       "skph": "prathét",
       "syllables": [
@@ -179,6 +185,7 @@
       "th": "เมือง",
       "cz": "město",
       "sk": "mesto",
+      "en": "City",
       "czph": "múang",
       "skph": "múang",
       "syllables": [
@@ -197,6 +204,7 @@
       "th": "เมืองหลวง",
       "cz": "město, hlavní",
       "sk": "mesto, hlavné",
+      "en": "city, capital",
       "czph": "múang lúang",
       "skph": "múang lúang",
       "syllables": [
@@ -223,6 +231,7 @@
       "th": "กรุง",
       "cz": "město, metropole",
       "sk": "město, metropole",
+      "en": "city, metropolis",
       "czph": "krung",
       "skph": "krung",
       "syllables": [
@@ -241,6 +250,7 @@
       "th": "นคร",
       "cz": "město (samosprávní)",
       "sk": "mesto (samosprávne)",
+      "en": "City (self-government)",
       "czph": "nakhon",
       "skph": "nakhon",
       "syllables": [
@@ -259,6 +269,7 @@
       "th": "บุรี",
       "cz": "město (velké)",
       "sk": "mesto (veľké)",
+      "en": "city (large)",
       "czph": "burý",
       "skph": "burý",
       "syllables": [
@@ -285,6 +296,7 @@
       "th": "หมู่บ้าน",
       "cz": "vesnice",
       "sk": "dedina",
+      "en": "Village",
       "czph": "mú bán",
       "skph": "mú bán",
       "syllables": [
@@ -311,6 +323,7 @@
       "th": "จังหวัด",
       "cz": "kraj, provincie",
       "sk": "kraj, provincia",
+      "en": "Region, Province",
       "czph": "džang vat",
       "skph": "džang vat",
       "syllables": [
@@ -337,6 +350,7 @@
       "th": "อําเภอ",
       "cz": "okres",
       "sk": "okres",
+      "en": "county",
       "czph": "amphé",
       "skph": "amphé",
       "syllables": [
@@ -363,6 +377,7 @@
       "th": "เขตแดน",
       "cz": "hranice",
       "sk": "hranice",
+      "en": "border",
       "czph": "khét dén",
       "skph": "khét dén",
       "syllables": [
@@ -389,6 +404,7 @@
       "th": "ถนน",
       "cz": "cesta, komunikace",
       "sk": "cesta, komunikácia",
+      "en": "path, communication",
       "czph": "thanon",
       "skph": "thanon",
       "syllables": [
@@ -407,6 +423,7 @@
       "th": "ทาง",
       "cz": "cesta",
       "sk": "cesta",
+      "en": "path",
       "czph": "tháng",
       "skph": "tháng",
       "syllables": [
@@ -425,6 +442,7 @@
       "th": "ทางด่วน",
       "cz": "dálnice",
       "sk": "diaľnica",
+      "en": "Motorways",
       "czph": "tháng duan",
       "skph": "tháng duan",
       "syllables": [
@@ -451,6 +469,7 @@
       "th": "ทางหลวง",
       "cz": "dálnice, výpadovka",
       "sk": "diaľnica, výjazd",
+      "en": "highways, blackouts",
       "czph": "tháng lúang",
       "skph": "tháng lúang",
       "syllables": [
@@ -477,6 +496,7 @@
       "th": "ทางรถไฟ",
       "cz": "železnice",
       "sk": "železnice",
+      "en": "Railway",
       "czph": "tháng rot faj",
       "skph": "tháng rot faj",
       "syllables": [
@@ -511,6 +531,7 @@
       "th": "แม่นํ้า",
       "cz": "řeka",
       "sk": "rieka",
+      "en": "River",
       "czph": "mé nám",
       "skph": "mé nám",
       "syllables": [
@@ -539,6 +560,7 @@
       "th": "ประเทศไทยอยู่ในทวีปเอเชียครับ",
       "cz": "Thajsko se nachází v Asii.",
       "sk": "Thajsko sa nachádza v Ázii.",
+      "en": "Thailand is located in Asia.",
       "czph": "prathét thaj jú naj thvíp é čia khrap",
       "skph": "prathét thaj jú naj thvíp é čia khrap"
     },
@@ -547,6 +569,7 @@
       "th": "แผนที่บอกทางไปภูเขาค่ะ",
       "cz": "Mapa ukazuje cestu k hoře.",
       "sk": "Mapa ukazuje cestu k hore.",
+      "en": "The map shows the way to the mountain.",
       "czph": "phén thý bók tháng paj phúkhao kha",
       "skph": "phén thý bók tháng paj phúkhao kha"
     },
@@ -555,6 +578,7 @@
       "th": "แม่น้ำสายนี้ยาวมาก",
       "cz": "Tato řeka je velmi dlouhá.",
       "sk": "Táto rieka je veľmi dlhá.",
+      "en": "This river is very long.",
       "czph": "mé nam sáj ný jáu mák",
       "skph": "mé nam sáj ný jáu mák"
     },
@@ -563,6 +587,7 @@
       "th": "ทะเลสวยงามมากในฤดูร้อนครับ",
       "cz": "Moře je v létě velmi krásné.",
       "sk": "More je v lete veľmi krásne.",
+      "en": "The sea is very beautiful in summer.",
       "czph": "thalé suaj gám mák naj ridú rón khrap",
       "skph": "thalé suaj gám mák naj ridú rón khrap"
     },
@@ -571,6 +596,7 @@
       "th": "เกาะนี้มีนักท่องเที่ยวเยอะมากค่ะ",
       "cz": "Na tomto ostrově je spousta turistů.",
       "sk": "Na tomto ostrove je veľa turistov.",
+      "en": "There are many tourists on this island.",
       "czph": "kaoa ný mí nak thóng thýjau jéóa mák kha",
       "skph": "kaoa ný mí nak thóng thýjau jéóa mák kha"
     }

@@ -2,6 +2,7 @@
   "id": 14,
   "blockId": 2,
   "name": "Slovesa II",
+  "name_en": "Verbs 2",
   "orderIndex": 13,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "วาด",
       "cz": "kreslit, malovat",
       "sk": "kresliť, maľovať",
+      "en": "draw, paint",
       "czph": "vát",
       "skph": "vát",
       "syllables": [
@@ -27,6 +29,7 @@
       "th": "ล้าง",
       "cz": "mýt",
       "sk": "umývať",
+      "en": "wash",
       "czph": "láng",
       "skph": "láng",
       "syllables": [
@@ -45,6 +48,7 @@
       "th": "อาบนํ้า",
       "cz": "sprchovat se",
       "sk": "sprchovat se",
+      "en": "shower",
       "czph": "áp nám",
       "skph": "áp nám",
       "syllables": [
@@ -79,6 +83,7 @@
       "th": "หวี",
       "cz": "česat se",
       "sk": "česať sa",
+      "en": "comb",
       "czph": "ví",
       "skph": "ví",
       "syllables": [
@@ -97,6 +102,7 @@
       "th": "สีฟัน",
       "cz": "čistit si zuby",
       "sk": "čistiť si zuby",
+      "en": "brush your teeth",
       "czph": "sí fan",
       "skph": "sí fan",
       "syllables": [
@@ -123,6 +129,7 @@
       "th": "โกน",
       "cz": "holit se",
       "sk": "holiť sa",
+      "en": "shave",
       "czph": "kón",
       "skph": "kón",
       "syllables": [
@@ -141,6 +148,7 @@
       "th": "ตัด",
       "cz": "stříhat, řezat, dělit",
       "sk": "striháť, rezat, deliť",
+      "en": "Cut, cut, split",
       "czph": "tat",
       "skph": "tat",
       "syllables": [
@@ -159,6 +167,7 @@
       "th": "เย็บ",
       "cz": "šít",
       "sk": "šívať",
+      "en": "Sew",
       "czph": "jep",
       "skph": "jep",
       "syllables": [
@@ -177,6 +186,7 @@
       "th": "รีด",
       "cz": "žehlit",
       "sk": "žehlit",
+      "en": "iron",
       "czph": "rýt",
       "skph": "rýt",
       "syllables": [
@@ -195,6 +205,7 @@
       "th": "กวาด",
       "cz": "zametat",
       "sk": "zametáť",
+      "en": "to sweep",
       "czph": "kvát",
       "skph": "kvát",
       "syllables": [
@@ -213,6 +224,7 @@
       "th": "ต้ม",
       "cz": "vařit",
       "sk": "variť",
+      "en": "Cook",
       "czph": "tom",
       "skph": "tom",
       "syllables": [
@@ -231,6 +243,7 @@
       "th": "ทอด",
       "cz": "smažit",
       "sk": "smažiť",
+      "en": "fry",
       "czph": "thót",
       "skph": "thót",
       "syllables": [
@@ -249,6 +262,7 @@
       "th": "เปูด",
       "cz": "otevřít",
       "sk": "otvoriť",
+      "en": "open",
       "czph": "pét",
       "skph": "pét",
       "syllables": [
@@ -275,6 +289,7 @@
       "th": "ปูด",
       "cz": "zavřít",
       "sk": "zavrieť",
+      "en": "close",
       "czph": "pit",
       "skph": "pit",
       "syllables": [
@@ -293,6 +308,7 @@
       "th": "ผลัก",
       "cz": "tlačit",
       "sk": "tlačit",
+      "en": "Push",
       "czph": "phlak",
       "skph": "phlak",
       "syllables": [
@@ -311,6 +327,7 @@
       "th": "ขาย",
       "cz": "prodávat",
       "sk": "predávať",
+      "en": "sell",
       "czph": "kháj",
       "skph": "kháj",
       "syllables": [
@@ -329,6 +346,7 @@
       "th": "ซื้อ",
       "cz": "kupovat",
       "sk": "kúpiť",
+      "en": "buy",
       "czph": "sú",
       "skph": "sú",
       "syllables": [
@@ -347,6 +365,7 @@
       "th": "จ่าย",
       "cz": "platit",
       "sk": "platiť",
+      "en": "pay",
       "czph": "džáj",
       "skph": "džáj",
       "syllables": [
@@ -365,6 +384,7 @@
       "th": "จับ",
       "cz": "chytit, uchopit",
       "sk": "chytiť, uchopiť",
+      "en": "Catch, grab",
       "czph": "džap",
       "skph": "džap",
       "syllables": [
@@ -383,6 +403,7 @@
       "th": "หิ้ว",
       "cz": "nést",
       "sk": "niesť",
+      "en": "carry",
       "czph": "hýju",
       "skph": "hýju",
       "syllables": [
@@ -403,6 +424,7 @@
       "th": "เธอพูดเร็วเกินไปค่ะ",
       "cz": "Mluvíš příliš rychle.",
       "sk": "Hovoríš príliš rýchlo.",
+      "en": "You're talking too fast.",
       "czph": "thé phút reu kön paj kha",
       "skph": "thé phút reu kön paj kha"
     },
@@ -411,6 +433,7 @@
       "th": "ช่วยเปิดประตูหน่อยครับ",
       "cz": "Můžete, prosím, otevřít dveře?",
       "sk": "Môžete, prosím, otvoriť dvere?",
+      "en": "Can you please open the door?",
       "czph": "čuaj pöt pona tú nój khrap",
       "skph": "čuaj pöt pona tú nój khrap"
     },
@@ -419,6 +442,7 @@
       "th": "ฉันไม่เข้าใจคำนี้เลยค่ะ",
       "cz": "Vůbec nerozumím tomuto slovu.",
       "sk": "Vôbec nerozumiem tomuto slovu.",
+      "en": "I don't understand that word at all.",
       "czph": "čan maj khao džaj kham ný loéj kha",
       "skph": "čan maj khao džaj kham ný loéj kha"
     },
@@ -427,6 +451,7 @@
       "th": "ช่วยปิดหน้าต่างหน่อยครับ",
       "cz": "Můžete, prosím, zavřít okno?",
       "sk": "Môžete, prosím, zatvoriť okno?",
+      "en": "Can you please close the window?",
       "czph": "čuaj pit nátáng nój khrap",
       "skph": "čuaj pit nátáng nój khrap"
     },
@@ -435,6 +460,7 @@
       "th": "เขาเขียนจดหมายให้ฉัน",
       "cz": "Napsal mi dopis.",
       "sk": "Napísal mi list.",
+      "en": "He wrote me a letter.",
       "czph": "khau khýjan džotmáj haj čan",
       "skph": "khau khýjan džotmáj haj čan"
     }

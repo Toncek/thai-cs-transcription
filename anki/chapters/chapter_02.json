@@ -2,6 +2,7 @@
   "id": 2,
   "blockId": 1,
   "name": "Čísla 0–20",
+  "name_en": "Numbers 0-20",
   "orderIndex": 1,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ศูนย์",
       "cz": "nula",
       "sk": "nula",
+      "en": "Zero",
       "czph": "sún",
       "skph": "sún",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "หนึ่ง",
       "cz": "jedna",
       "sk": "jeden",
+      "en": "one",
       "czph": "nung",
       "skph": "nung",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "สอง",
       "cz": "dva",
       "sk": "dva",
+      "en": "two",
       "czph": "sóng",
       "skph": "sóng",
       "syllables": [
@@ -71,6 +75,7 @@
       "th": "สาม",
       "cz": "tři",
       "sk": "tri",
+      "en": "Three",
       "czph": "sám",
       "skph": "sám",
       "syllables": [
@@ -89,6 +94,7 @@
       "th": "สี่",
       "cz": "čtyři",
       "sk": "štyri",
+      "en": "Four",
       "czph": "sí",
       "skph": "sí",
       "syllables": [
@@ -107,6 +113,7 @@
       "th": "ห้า",
       "cz": "pět",
       "sk": "päť",
+      "en": "5",
       "czph": "há",
       "skph": "há",
       "syllables": [
@@ -125,6 +132,7 @@
       "th": "หก",
       "cz": "šest",
       "sk": "šesť",
+      "en": "six",
       "czph": "hok",
       "skph": "hok",
       "syllables": [
@@ -143,6 +151,7 @@
       "th": "เจ็ด",
       "cz": "sedm",
       "sk": "sedem",
+      "en": "seven",
       "czph": "džet",
       "skph": "džet",
       "syllables": [
@@ -161,6 +170,7 @@
       "th": "แปด",
       "cz": "osm",
       "sk": "osem",
+      "en": "8",
       "czph": "paét",
       "skph": "paét",
       "syllables": [
@@ -179,6 +189,7 @@
       "th": "เก้า",
       "cz": "devět",
       "sk": "deväť",
+      "en": "9",
       "czph": "kau",
       "skph": "kau",
       "syllables": [
@@ -197,6 +208,7 @@
       "th": "สิบ",
       "cz": "deset",
       "sk": "desať",
+      "en": "10",
       "czph": "sip",
       "skph": "sip",
       "syllables": [
@@ -215,6 +227,7 @@
       "th": "เอ็ด",
       "cz": "jeden (v číslovkách)",
       "sk": "jeden (v číslovkách)",
+      "en": "one (in numbers)",
       "czph": "et",
       "skph": "et",
       "syllables": [
@@ -233,6 +246,7 @@
       "th": "สิบเอ็ด",
       "cz": "jedenáct",
       "sk": "jedenásť",
+      "en": "11",
       "czph": "sip et",
       "skph": "sip et",
       "syllables": [
@@ -259,6 +273,7 @@
       "th": "สิบสอง",
       "cz": "dvanáct",
       "sk": "dvanásť",
+      "en": "12",
       "czph": "sip sóng",
       "skph": "sip sóng",
       "syllables": [
@@ -285,6 +300,7 @@
       "th": "สิบสาม",
       "cz": "třináct",
       "sk": "trinásť",
+      "en": "13",
       "czph": "sip sám",
       "skph": "sip sám",
       "syllables": [
@@ -311,6 +327,7 @@
       "th": "สิบสี่",
       "cz": "čtrnáct",
       "sk": "štrnásť",
+      "en": "14",
       "czph": "sip sí",
       "skph": "sip sí",
       "syllables": [
@@ -337,6 +354,7 @@
       "th": "ยี่สิบ",
       "cz": "dvacet",
       "sk": "dvadsať",
+      "en": "20",
       "czph": "jí sip",
       "skph": "jí sip",
       "syllables": [
@@ -363,6 +381,7 @@
       "th": "เท่าไหร่",
       "cz": "kolik",
       "sk": "koľko",
+      "en": "how much",
       "czph": "thao raj",
       "skph": "thao raj",
       "syllables": [
@@ -389,6 +408,7 @@
       "th": "อายุ",
       "cz": "věk",
       "sk": "vek",
+      "en": "age",
       "czph": "á ju",
       "skph": "á ju",
       "syllables": [
@@ -415,6 +435,7 @@
       "th": "ปี",
       "cz": "rok",
       "sk": "rok",
+      "en": "year",
       "czph": "pí",
       "skph": "pí",
       "syllables": [
@@ -435,6 +456,7 @@
       "th": "หนึ่ง สอง สาม",
       "cz": "Jedna, dva, tři.",
       "sk": "Jeden, dva, tri.",
+      "en": "One, two, three.",
       "czph": "nung sóng sám",
       "skph": "nung sóng sám"
     },
@@ -443,6 +465,7 @@
       "th": "อายุเท่าไหร่ครับ",
       "cz": "Kolik je vám let?",
       "sk": "Koľko máte rokov?",
+      "en": "How old are you?",
       "czph": "á ju thao raj khrap",
       "skph": "á ju thao raj khrap"
     },
@@ -451,6 +474,7 @@
       "th": "ผมอายุยี่สิบปี",
       "cz": "Je mi dvacet let.",
       "sk": "Mám dvadsať rokov.",
+      "en": "I'm 20 years old.",
       "czph": "phom á ju jí sip pí",
       "skph": "phom á ju jí sip pí"
     },
@@ -459,6 +483,7 @@
       "th": "มีห้า",
       "cz": "Je jich pět.",
       "sk": "Je ich päť.",
+      "en": "There's five of them.",
       "czph": "mí há",
       "skph": "mí há"
     },
@@ -467,6 +492,7 @@
       "th": "มีสิบสอง",
       "cz": "Je jich dvanáct.",
       "sk": "Je ich dvanásť.",
+      "en": "There's 12 of them.",
       "czph": "mí sip sóng",
       "skph": "mí sip sóng"
     },
@@ -475,6 +501,7 @@
       "th": "เขาอายุสิบแปดปี",
       "cz": "Je mu osmnáct let.",
       "sk": "Má osemnásť rokov.",
+      "en": "He's 18 years old.",
       "czph": "khau á ju sip paét pí",
       "skph": "khau á ju sip paét pí"
     },
@@ -483,6 +510,7 @@
       "th": "มีเท่าไหร่",
       "cz": "Kolik toho je?",
       "sk": "Koľko toho je?",
+      "en": "How much is that?",
       "czph": "mí thao raj",
       "skph": "mí thao raj"
     },
@@ -491,6 +519,7 @@
       "th": "ผมมีสาม",
       "cz": "Mám tři.",
       "sk": "Mám tri.",
+      "en": "I got three.",
       "czph": "phom mí sám",
       "skph": "phom mí sám"
     },
@@ -499,6 +528,7 @@
       "th": "คุณมีสิบ",
       "cz": "Máte deset.",
       "sk": "Máte desať.",
+      "en": "You have ten.",
       "czph": "khun mí sip",
       "skph": "khun mí sip"
     },
@@ -507,6 +537,7 @@
       "th": "เขาอายุเก้าปี",
       "cz": "Je mu devět let.",
       "sk": "Má deväť rokov.",
+      "en": "He's nine years old.",
       "czph": "khau á ju kau pí",
       "skph": "khau á ju kau pí"
     }

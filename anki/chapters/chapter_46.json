@@ -2,6 +2,7 @@
   "id": 46,
   "blockId": 5,
   "name": "Nákupy, obchod",
+  "name_en": "Shopping, business",
   "orderIndex": 45,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ซื้อของ",
       "cz": "nákupy",
       "sk": "nákupy",
+      "en": "purchases",
       "czph": "sú khóng",
       "skph": "sú khóng",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "พนักงานขายของ",
       "cz": "zaměstnanec obchodu",
       "sk": "zamestnanec obchodu",
+      "en": "Business employee",
       "czph": "phanak ngán kháj khóng",
       "skph": "phanak ngán kháj khóng",
       "syllables": [
@@ -85,6 +88,7 @@
       "th": "แคชเชียร์",
       "cz": "pokladní",
       "sk": "pokladní",
+      "en": "cashier",
       "czph": "khétčíja",
       "skph": "khétčíja",
       "syllables": [
@@ -127,6 +131,7 @@
       "th": "ลูกค้า",
       "cz": "zákazník",
       "sk": "zákazník",
+      "en": "customer",
       "czph": "lúk khá",
       "skph": "lúk khá",
       "syllables": [
@@ -153,6 +158,7 @@
       "th": "ถุง",
       "cz": "taška (nákupní)",
       "sk": "taška (nákupná)",
+      "en": "Bag (shopping)",
       "czph": "thung",
       "skph": "thung",
       "syllables": [
@@ -171,6 +177,7 @@
       "th": "ตะกร้า",
       "cz": "košík (nákupní)",
       "sk": "košík (nákupný)",
+      "en": "basket (shopping)",
       "czph": "takrá",
       "skph": "takrá",
       "syllables": [
@@ -205,6 +212,7 @@
       "th": "รถเข็น",
       "cz": "vozík (nákupní)",
       "sk": "vozík (nákupný)",
+      "en": "Trolley (shopping)",
       "czph": "rot khen",
       "skph": "rot khen",
       "syllables": [
@@ -231,6 +239,7 @@
       "th": "ขนมปัง",
       "cz": "chléb",
       "sk": "chlieb",
+      "en": "Bread",
       "czph": "khanom pang",
       "skph": "khanom pang",
       "syllables": [
@@ -257,6 +266,7 @@
       "th": "คุ้กกี้",
       "cz": "pečivo",
       "sk": "pečivo",
+      "en": "Bread",
       "czph": "khuk ký",
       "skph": "khuk ký",
       "syllables": [
@@ -283,6 +293,7 @@
       "th": "เค้ก",
       "cz": "moučník",
       "sk": "múčník",
+      "en": "dessert",
       "czph": "khék",
       "skph": "khék",
       "syllables": [
@@ -301,6 +312,7 @@
       "th": "ขนมปังกรอบ",
       "cz": "sušenky",
       "sk": "sušienky",
+      "en": "biscuits",
       "czph": "khanom pang króp",
       "skph": "khanom pang króp",
       "syllables": [
@@ -335,6 +347,7 @@
       "th": "แฮม",
       "cz": "šunka",
       "sk": "šunka",
+      "en": "Ham",
       "czph": "hém",
       "skph": "hém",
       "syllables": [
@@ -353,6 +366,7 @@
       "th": "เบคอน",
       "cz": "slanina",
       "sk": "slanina",
+      "en": "bacon",
       "czph": "békhón",
       "skph": "békhón",
       "syllables": [
@@ -379,6 +393,7 @@
       "th": "ไส้กรอก",
       "cz": "klobása",
       "sk": "klobása",
+      "en": "sausage",
       "czph": "sajkrók",
       "skph": "sajkrók",
       "syllables": [
@@ -405,6 +420,7 @@
       "th": "แยม",
       "cz": "marmeláda",
       "sk": "marmeláda",
+      "en": "Marmalade",
       "czph": "jém",
       "skph": "jém",
       "syllables": [
@@ -423,6 +439,7 @@
       "th": "เนย",
       "cz": "máslo",
       "sk": "maslo",
+      "en": "Butter",
       "czph": "néj",
       "skph": "néj",
       "syllables": [
@@ -441,6 +458,7 @@
       "th": "เนยแข็ง",
       "cz": "sýr",
       "sk": "syr",
+      "en": "cheese",
       "czph": "néj khéng",
       "skph": "néj khéng",
       "syllables": [
@@ -467,6 +485,7 @@
       "th": "นํ้าผลไม้",
       "cz": "džus",
       "sk": "džús",
+      "en": "juice",
       "czph": "nám phonlamáj",
       "skph": "nám phonlamáj",
       "syllables": [
@@ -501,6 +520,7 @@
       "th": "นม",
       "cz": "mléko",
       "sk": "mlieko",
+      "en": "Milk",
       "czph": "nom",
       "skph": "nom",
       "syllables": [
@@ -519,6 +539,7 @@
       "th": "ไอศกรีม",
       "cz": "zmrzlina",
       "sk": "zmrzlina",
+      "en": "ice cream",
       "czph": "ajskrým",
       "skph": "ajskrým",
       "syllables": [
@@ -547,6 +568,7 @@
       "th": "ฉันอยากไปเดินห้างสรรพสินค้าค่ะ",
       "cz": "Chci se projít po nákupním centru.",
       "sk": "Chcem sa prejsť po nákupnom centre.",
+      "en": "I want to take a walk around the mall.",
       "czph": "čan ják paj dön hángsapphasin khá kha",
       "skph": "čan ják paj dön hángsapphasin khá kha"
     },
@@ -555,6 +577,7 @@
       "th": "เสื้อตัวนี้ลดราคาไหมครับ",
       "cz": "Je tato košile ve slevě?",
       "sk": "Je táto košeľa v zľave?",
+      "en": "Is this shirt on sale?",
       "czph": "súa túa ný lot rákhá maj khrap",
       "skph": "súa túa ný lot rákhá maj khrap"
     },
@@ -563,6 +586,7 @@
       "th": "ตะกร้าช้อปปิ้งอยู่ตรงไหนคะ",
       "cz": "Kde jsou nákupní košíky?",
       "sk": "Kde sú nákupné košíky?",
+      "en": "Where are the shopping baskets?",
       "czph": "takrá čóp ping jú trong naj kha",
       "skph": "takrá čóp ping jú trong naj kha"
     },
@@ -571,6 +595,7 @@
       "th": "จ่ายด้วยบัตรเครดิตได้ไหมครับ",
       "cz": "Mohu platit kreditní kartou?",
       "sk": "Môžem platiť kreditnou kartou?",
+      "en": "Can I use my credit card?",
       "czph": "džáj dúaj bat khrédyt daj maj khrap",
       "skph": "džáj dúaj bat khrédyt daj maj khrap"
     },
@@ -579,6 +604,7 @@
       "th": "ขอใบเสร็จรับเงินด้วยค่ะ",
       "cz": "Prosím, dejte mi účtenku.",
       "sk": "Prosím, dajte mi účtenku.",
+      "en": "Please give me the receipt.",
       "czph": "khó baj set rap ngen dúaj kha",
       "skph": "khó baj set rap ngen dúaj kha"
     }

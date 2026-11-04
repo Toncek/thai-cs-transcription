@@ -26,6 +26,7 @@ def main():
             "id": chapter_id_int,
             "blockId": 1 + ((chapter_id_int - 1) // 10), # Assuming blocks of 10 chapters
             "name": chapter.get("title_cz", f"Chapter {chapter_id_int}"),
+            "name_en": chapter.get("title_en", f"Chapter {chapter_id_int}"),
             "orderIndex": chapter_id_int - 1,
             "words": [],
             "sentences": []
@@ -45,6 +46,7 @@ def main():
                 "th": word["th"],
                 "cz": word["cz"],
                 "sk": word["sk"],
+                "en": word["en"],
                 "czph": czph,
                 "skph": czph, # Set skph equal to czph
                 "syllables": syllables_breakdown
@@ -63,6 +65,7 @@ def main():
                 "th": sentence["th"],
                 "cz": sentence["cz"],
                 "sk": sentence["sk"],
+                "en": sentence["en"],
                 "czph": czph,
                 "skph": czph
             }
@@ -78,6 +81,7 @@ def main():
             "id": flutter_chapter["id"],
             "blockId": flutter_chapter["blockId"],
             "name": flutter_chapter["name"],
+            "name_en": flutter_chapter["name_en"],
             "orderIndex": flutter_chapter["orderIndex"],
             "wordsCount": len(flutter_chapter["words"]),
             "sentencesCount": len(flutter_chapter["sentences"])

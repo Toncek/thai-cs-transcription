@@ -2,6 +2,7 @@
   "id": 27,
   "blockId": 3,
   "name": "Dům",
+  "name_en": "House",
   "orderIndex": 26,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "บ้าน",
       "cz": "dům",
       "sk": "dom",
+      "en": "house",
       "czph": "bán",
       "skph": "bán",
       "syllables": [
@@ -27,6 +29,7 @@
       "th": "หลังคา",
       "cz": "střecha šikmá",
       "sk": "šikmá strecha",
+      "en": "Slanted roof",
       "czph": "lang khá",
       "skph": "lang khá",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "ดาดฟา",
       "cz": "střecha rovná",
       "sk": "střecha rovná",
+      "en": "roof straight",
       "czph": "dád fá",
       "skph": "dád fá",
       "syllables": [
@@ -79,6 +83,7 @@
       "th": "เสาอากาศ",
       "cz": "anténa",
       "sk": "anténa",
+      "en": "antenna",
       "czph": "sau ákát",
       "skph": "sau ákát",
       "syllables": [
@@ -113,6 +118,7 @@
       "th": "จานดาวเทียม",
       "cz": "anténa satelitní",
       "sk": "satelitná anténa",
+      "en": "satellite antenna",
       "czph": "džán dáu thiam",
       "skph": "džán dáu thiam",
       "syllables": [
@@ -147,6 +153,7 @@
       "th": "หน้าต่าง",
       "cz": "okno",
       "sk": "okno",
+      "en": "window",
       "czph": "nátáng",
       "skph": "nátáng",
       "syllables": [
@@ -173,6 +180,7 @@
       "th": "ระเบียง",
       "cz": "balkón",
       "sk": "balkón",
+      "en": "balcony",
       "czph": "rabíjang",
       "skph": "rabíjang",
       "syllables": [
@@ -207,6 +215,7 @@
       "th": "ประต ู",
       "cz": "dveře",
       "sk": "dvere",
+      "en": "door",
       "czph": "pratú",
       "skph": "pratú",
       "syllables": [
@@ -249,6 +258,7 @@
       "th": "สวน",
       "cz": "zahrada",
       "sk": "zahrada",
+      "en": "Garden",
       "czph": "suan",
       "skph": "suan",
       "syllables": [
@@ -267,6 +277,7 @@
       "th": "บันได",
       "cz": "žebřík",
       "sk": "rebrík",
+      "en": "ladder",
       "czph": "bandaj",
       "skph": "bandaj",
       "syllables": [
@@ -293,6 +304,7 @@
       "th": "โรงรถ",
       "cz": "garáž",
       "sk": "garáž",
+      "en": "garage",
       "czph": "róng rot",
       "skph": "róng rot",
       "syllables": [
@@ -319,6 +331,7 @@
       "th": "ห้องเก็บของ",
       "cz": "sklad, kůlna",
       "sk": "sklad, stodola",
+      "en": "warehouse, shed",
       "czph": "hóng kep khong",
       "skph": "hóng kep khong",
       "syllables": [
@@ -353,6 +366,7 @@
       "th": "ประตูเหล็กม้วน",
       "cz": "roleta",
       "sk": "roleta",
+      "en": "roller shutter",
       "czph": "pratú lek muan",
       "skph": "pratú lek muan",
       "syllables": [
@@ -403,6 +417,7 @@
       "th": "สนามหญา",
       "cz": "trávník",
       "sk": "trávnik",
+      "en": "Lawn",
       "czph": "sanám já",
       "skph": "sanám já",
       "syllables": [
@@ -445,6 +460,7 @@
       "th": "ลาน",
       "cz": "trávník před domem",
       "sk": "trávník před domem",
+      "en": "lawn in front of the house",
       "czph": "lán",
       "skph": "lán",
       "syllables": [
@@ -463,6 +479,7 @@
       "th": "รั้ว",
       "cz": "plot",
       "sk": "plot",
+      "en": "fence",
       "czph": "rúa",
       "skph": "rúa",
       "syllables": [
@@ -481,6 +498,7 @@
       "th": "รั้วบ้าน",
       "cz": "plot kolem domu",
       "sk": "plot okolo domu",
+      "en": "fence around the house",
       "czph": "rúa bán",
       "skph": "rúa bán",
       "syllables": [
@@ -507,6 +525,7 @@
       "th": "ประตูรั้ว",
       "cz": "vrata, brána",
       "sk": "vráta, brána",
+      "en": "gate, gate",
       "czph": "pratú rúa",
       "skph": "pratú rúa",
       "syllables": [
@@ -549,6 +568,7 @@
       "th": "ออด",
       "cz": "zvonek (domovní)",
       "sk": "zvonček (domový)",
+      "en": "Bell (home)",
       "czph": "ót",
       "skph": "ót",
       "syllables": [
@@ -567,6 +587,7 @@
       "th": "ปายชื่อ",
       "cz": "domovní deska",
       "sk": "domová doska",
+      "en": "home plate",
       "czph": "páj čú",
       "skph": "páj čú",
       "syllables": [
@@ -595,6 +616,7 @@
       "th": "บ้านของฉันมีหลังคาสีแดงค่ะ",
       "cz": "Můj dům má červenou střechu.",
       "sk": "Môj dom má červenú strechu.",
+      "en": "My house has a red roof.",
       "czph": "bán khóng čan mí lang khá sí déng kha",
       "skph": "bán khóng čan mí lang khá sí déng kha"
     },
@@ -603,6 +625,7 @@
       "th": "เราต้องทาสีบ้านใหม่ครับ",
       "cz": "Musíme dům znovu vymalovat.",
       "sk": "Musíme dom znovu vymaľovať.",
+      "en": "We need to repaint the house.",
       "czph": "rao tóng thá sí bán maj khrap",
       "skph": "rao tóng thá sí bán maj khrap"
     },
@@ -611,6 +634,7 @@
       "th": "หน้าต่างห้องนี้ใหญ่มาก",
       "cz": "Okno v tomto pokoji je velmi velké.",
       "sk": "Okno v tejto izbe je veľmi veľké.",
+      "en": "The window in this room is very large.",
       "czph": "nátáng hóng ný jaj mák",
       "skph": "nátáng hóng ný jaj mák"
     },
@@ -619,6 +643,7 @@
       "th": "ประตูบ้านล็อคอยู่ค่ะ",
       "cz": "Dveře do domu jsou zamčené.",
       "sk": "Dvere do domu sú zamknuté.",
+      "en": "The door to the house is locked.",
       "czph": "pona tú bán lok jú kha",
       "skph": "pona tú bán lok jú kha"
     },
@@ -627,6 +652,7 @@
       "th": "สวนหน้าบ้านสวยจังครับ",
       "cz": "Zahrada před domem je krásná.",
       "sk": "Záhrada pred domom je krásna.",
+      "en": "The garden in front of the house is beautiful.",
       "czph": "suan ná bán suaj džang khrap",
       "skph": "suan ná bán suaj džang khrap"
     }

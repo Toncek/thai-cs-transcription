@@ -2,6 +2,7 @@
   "id": 62,
   "blockId": 7,
   "name": "Zvířata - hmyz",
+  "name_en": "Animals - insects",
   "orderIndex": 61,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "สัตว์",
       "cz": "zvířata",
       "sk": "zvieratá",
+      "en": "animals",
       "czph": "sat",
       "skph": "sat",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "แมลง",
       "cz": "hmyz",
       "sk": "hmyz",
+      "en": "insects",
       "czph": "maléng",
       "skph": "maléng",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "ตัวหนอนแมลง",
       "cz": "larva",
       "sk": "larva",
+      "en": "larva",
       "czph": "tua nón maléng",
       "skph": "tua nón maléng",
       "syllables": [
@@ -87,6 +91,7 @@
       "th": "ปลอกดักแด้",
       "cz": "kokon, zámotek",
       "sk": "kokon, zámok",
+      "en": "Cocoon, cocoon",
       "czph": "plók dak dé",
       "skph": "plók dak dé",
       "syllables": [
@@ -121,6 +126,7 @@
       "th": "ตัวบุ้ง",
       "cz": "housenka",
       "sk": "húsenica",
+      "en": "Mushrooms",
       "czph": "tua bung",
       "skph": "tua bung",
       "syllables": [
@@ -147,6 +153,7 @@
       "th": "ตัวดักแด้",
       "cz": "kukla",
       "sk": "kukla",
+      "en": "Cocoon",
       "czph": "tua dak dé",
       "skph": "tua dak dé",
       "syllables": [
@@ -181,6 +188,7 @@
       "th": "ตั๊กแตน",
       "cz": "kobylka (luční)",
       "sk": "kobylka (lúčna)",
+      "en": "Grasshopper",
       "czph": "tak katén",
       "skph": "tak katén",
       "syllables": [
@@ -207,6 +215,7 @@
       "th": "จิ้งหรีด",
       "cz": "cvrček",
       "sk": "cvrček",
+      "en": "Cricket",
       "czph": "džing rýt",
       "skph": "džing rýt",
       "syllables": [
@@ -233,6 +242,7 @@
       "th": "ตั๊กแตนยักษ์",
       "cz": "saranče",
       "sk": "saranče",
+      "en": "Currants",
       "czph": "tak katén jak",
       "skph": "tak katén jak",
       "syllables": [
@@ -275,6 +285,7 @@
       "th": "ตั๊กแตนตําข้าว",
       "cz": "mantis (zoo)",
       "sk": "mantis (zoo)",
+      "en": "mantis (zoo)",
       "czph": "tak katén tam khao",
       "skph": "tak katén tam khao",
       "syllables": [
@@ -317,6 +328,7 @@
       "th": "ด้วง",
       "cz": "brouk",
       "sk": "brouk",
+      "en": "Beetle",
       "czph": "duang",
       "skph": "duang",
       "syllables": [
@@ -335,6 +347,7 @@
       "th": "จักจั่น",
       "cz": "cikáda",
       "sk": "cikáda",
+      "en": "cicada",
       "czph": "džak kadžan",
       "skph": "džak kadžan",
       "syllables": [
@@ -361,6 +374,7 @@
       "th": "แมลงสาบ",
       "cz": "šváb",
       "sk": "šváb",
+      "en": "roach",
       "czph": "maléng sáp",
       "skph": "maléng sáp",
       "syllables": [
@@ -387,6 +401,7 @@
       "th": "แมลงปอ",
       "cz": "vážka, šídlo",
       "sk": "vážka, šídlo",
+      "en": "Dragonfly",
       "czph": "maléng pó",
       "skph": "maléng pó",
       "syllables": [
@@ -413,6 +428,7 @@
       "th": "ผีเสื้อ",
       "cz": "motýl",
       "sk": "motýl",
+      "en": "Butterfly",
       "czph": "phý súa",
       "skph": "phý súa",
       "syllables": [
@@ -439,6 +455,7 @@
       "th": "หิ่งห้อย",
       "cz": "světluška",
       "sk": "svietluška",
+      "en": "Red-necked turtle",
       "czph": "hyng hój",
       "skph": "hyng hój",
       "syllables": [
@@ -465,6 +482,7 @@
       "th": "ปลวก",
       "cz": "termit, všekaz",
       "sk": "termít, všekaz",
+      "en": "termite",
       "czph": "pluak",
       "skph": "pluak",
       "syllables": [
@@ -483,6 +501,7 @@
       "th": "มด",
       "cz": "mravenec",
       "sk": "mravenec",
+      "en": "Ant",
       "czph": "mot",
       "skph": "mot",
       "syllables": [
@@ -501,6 +520,7 @@
       "th": "เต่าทอง",
       "cz": "beruška (zoo)",
       "sk": "beruška (zoo)",
+      "en": "Berries (zoo)",
       "czph": "tau thóng",
       "skph": "tau thóng",
       "syllables": [
@@ -527,6 +547,7 @@
       "th": "ยุง",
       "cz": "komár",
       "sk": "komár",
+      "en": "mosquito",
       "czph": "jung",
       "skph": "jung",
       "syllables": [
@@ -547,6 +568,7 @@
       "th": "ยุงกัดฉันที่แขนค่ะ",
       "cz": "Komár mě kousl do paže.",
       "sk": "Komár ma uštipol do ruky.",
+      "en": "A mosquito bit my arm.",
       "czph": "jung kat čan thí khén kha",
       "skph": "jung kat čan thí khén kha"
     },
@@ -555,6 +577,7 @@
       "th": "ผีเสื้อสีสันสวยงามมากครับ",
       "cz": "Motýli jsou velmi pestrobarevní.",
       "sk": "Motýle sú veľmi pestrofarebné.",
+      "en": "Butterflies are very colorful.",
       "czph": "phý súa sí san suaj gám mák khrap",
       "skph": "phý súa sí san suaj gám mák khrap"
     },
@@ -563,6 +586,7 @@
       "th": "แมงมุมทำรังที่มุมห้อง",
       "cz": "Pavouk si udělal pavučinu v rohu pokoje.",
       "sk": "Pavúk si urobil pavučinu v rohu izby.",
+      "en": "Spider made a web in the corner of the room.",
       "czph": "méng mum tham rang thí mum hóng",
       "skph": "méng mum tham rang thí mum hóng"
     },
@@ -571,6 +595,7 @@
       "th": "มดเดินเป็นแถวเลยค่ะ",
       "cz": "Mravenci chodí v zástupu.",
       "sk": "Mravce chodia v zástupe.",
+      "en": "Ants walk in the crowd.",
       "czph": "mot dön pen théu loéj kha",
       "skph": "mot dön pen théu loéj kha"
     },
@@ -579,6 +604,7 @@
       "th": "แมลงวันตอมอาหารครับ",
       "cz": "Moucha létá kolem jídla.",
       "sk": "Mucha lieta okolo jedla.",
+      "en": "The fly flies around the food.",
       "czph": "maléng van tóm á hán khrap",
       "skph": "maléng van tóm á hán khrap"
     }

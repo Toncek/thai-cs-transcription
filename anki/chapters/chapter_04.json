@@ -2,6 +2,7 @@
   "id": 4,
   "blockId": 1,
   "name": "Rodina",
+  "name_en": "Family",
   "orderIndex": 3,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ครอบครัว",
       "cz": "rodina",
       "sk": "rodina",
+      "en": "family",
       "czph": "khrób khrúa",
       "skph": "khrób khrúa",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "พ่อ",
       "cz": "otec",
       "sk": "otec",
+      "en": "Father",
       "czph": "phó",
       "skph": "phó",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "แม่",
       "cz": "matka",
       "sk": "matka",
+      "en": "Mother",
       "czph": "mé",
       "skph": "mé",
       "syllables": [
@@ -71,6 +75,7 @@
       "th": "ลูก",
       "cz": "dítě",
       "sk": "dieťa",
+      "en": "child",
       "czph": "lúk",
       "skph": "lúk",
       "syllables": [
@@ -89,6 +94,7 @@
       "th": "ลูกชาย",
       "cz": "syn",
       "sk": "syn",
+      "en": "Son",
       "czph": "lúk čáj",
       "skph": "lúk čáj",
       "syllables": [
@@ -115,6 +121,7 @@
       "th": "ลูกสาว",
       "cz": "dcera",
       "sk": "dcéra",
+      "en": "Daughter",
       "czph": "lúk sáu",
       "skph": "lúk sáu",
       "syllables": [
@@ -141,6 +148,7 @@
       "th": "พี่ชาย",
       "cz": "starší bratr",
       "sk": "starší brat",
+      "en": "older brother",
       "czph": "phý čáj",
       "skph": "phý čáj",
       "syllables": [
@@ -167,6 +175,7 @@
       "th": "น้องชาย",
       "cz": "mladší bratr",
       "sk": "mladší brat",
+      "en": "younger brother",
       "czph": "nóng čáj",
       "skph": "nóng čáj",
       "syllables": [
@@ -193,6 +202,7 @@
       "th": "พี่สาว",
       "cz": "starší sestra",
       "sk": "staršia sestra",
+      "en": "older sister",
       "czph": "phý sáu",
       "skph": "phý sáu",
       "syllables": [
@@ -219,6 +229,7 @@
       "th": "น้องสาว",
       "cz": "mladší sestra",
       "sk": "mladšia sestra",
+      "en": "younger sister",
       "czph": "nóng sáu",
       "skph": "nóng sáu",
       "syllables": [
@@ -245,6 +256,7 @@
       "th": "ปู่",
       "cz": "dědeček (z otcovy strany)",
       "sk": "dedko (z otcovej strany)",
+      "en": "Grandpa (father's side)",
       "czph": "pú",
       "skph": "pú",
       "syllables": [
@@ -263,6 +275,7 @@
       "th": "ย่า",
       "cz": "babička (z otcovy strany)",
       "sk": "babka (z otcovej strany)",
+      "en": "Grandmother (from my father's side)",
       "czph": "já",
       "skph": "já",
       "syllables": [
@@ -281,6 +294,7 @@
       "th": "ตา",
       "cz": "dědeček (z matčiny strany)",
       "sk": "dedko (z matkinej strany)",
+      "en": "grandfather (from mother's side)",
       "czph": "tá",
       "skph": "tá",
       "syllables": [
@@ -299,6 +313,7 @@
       "th": "ยาย",
       "cz": "babička (z matčiny strany)",
       "sk": "babka (z matkinej strany)",
+      "en": "grandmother (from mother's side)",
       "czph": "jáj",
       "skph": "jáj",
       "syllables": [
@@ -317,6 +332,7 @@
       "th": "สามี",
       "cz": "manžel",
       "sk": "manžel",
+      "en": "spouse",
       "czph": "sá mí",
       "skph": "sá mí",
       "syllables": [
@@ -343,6 +359,7 @@
       "th": "ภรรยา",
       "cz": "manželka",
       "sk": "manželka",
+      "en": "Wife",
       "czph": "phanrajá",
       "skph": "phanrajá",
       "syllables": [
@@ -369,6 +386,7 @@
       "th": "แฟน",
       "cz": "přítel / přítelkyně",
       "sk": "priateľ / priateľka",
+      "en": "friend / girlfriend",
       "czph": "fén",
       "skph": "fén",
       "syllables": [
@@ -387,6 +405,7 @@
       "th": "เพื่อน",
       "cz": "kamarád",
       "sk": "kamarát",
+      "en": "friend",
       "czph": "phúan",
       "skph": "phúan",
       "syllables": [
@@ -405,6 +424,7 @@
       "th": "มี",
       "cz": "mít",
       "sk": "mať",
+      "en": "have",
       "czph": "mí",
       "skph": "mí",
       "syllables": [
@@ -423,6 +443,7 @@
       "th": "รัก",
       "cz": "milovat",
       "sk": "milovať",
+      "en": "love",
       "czph": "rak",
       "skph": "rak",
       "syllables": [
@@ -443,6 +464,7 @@
       "th": "ฉันรักครอบครัว",
       "cz": "Miluji svou rodinu.",
       "sk": "Milujem svoju rodinu.",
+      "en": "I love my family.",
       "czph": "čan rak khrób khrúa",
       "skph": "čan rak khrób khrúa"
     },
@@ -451,6 +473,7 @@
       "th": "ผมมีพี่ชาย",
       "cz": "Mám staršího bratra.",
       "sk": "Mám staršieho brata.",
+      "en": "I have an older brother.",
       "czph": "phom mí phý čáj",
       "skph": "phom mí phý čáj"
     },
@@ -459,6 +482,7 @@
       "th": "เขามีน้องสาว",
       "cz": "On má mladší sestru.",
       "sk": "On má mladšiu sestru.",
+      "en": "He has a younger sister.",
       "czph": "khau mí nóng sáu",
       "skph": "khau mí nóng sáu"
     },
@@ -467,6 +491,7 @@
       "th": "พ่อรักแม่",
       "cz": "Otec miluje matku.",
       "sk": "Otec miluje matku.",
+      "en": "Father loves mother.",
       "czph": "phó rak mé",
       "skph": "phó rak mé"
     },
@@ -475,6 +500,7 @@
       "th": "ตากับยาย",
       "cz": "Dědeček a babička.",
       "sk": "Dedko a babka.",
+      "en": "Grandpa and Grandma.",
       "czph": "tá kap jáj",
       "skph": "tá kap jáj"
     },
@@ -483,6 +509,7 @@
       "th": "ฉันมีลูกชายสองคน",
       "cz": "Mám dva syny.",
       "sk": "Mám dvoch synov.",
+      "en": "I have two sons.",
       "czph": "čan mí lúk čáj sóng khon",
       "skph": "čan mí lúk čáj sóng khon"
     },
@@ -491,6 +518,7 @@
       "th": "แฟนของผม",
       "cz": "Moje přítelkyně.",
       "sk": "Moja priateľka.",
+      "en": "My girlfriend.",
       "czph": "fén khóng phom",
       "skph": "fén khóng phom"
     },
@@ -499,6 +527,7 @@
       "th": "ครอบครัวของฉัน",
       "cz": "Moje rodina.",
       "sk": "Moja rodina.",
+      "en": "My family.",
       "czph": "khrób khrúa khóng čan",
       "skph": "khrób khrúa khóng čan"
     },
@@ -507,6 +536,7 @@
       "th": "เราเป็นเพื่อนกัน",
       "cz": "Jsme přátelé.",
       "sk": "Sme priatelia.",
+      "en": "We're friends.",
       "czph": "rao pen phúan kan",
       "skph": "rao pen phúan kan"
     },
@@ -515,6 +545,7 @@
       "th": "คุณมีพี่น้องไหม",
       "cz": "Máte sourozence?",
       "sk": "Máte súrodencov?",
+      "en": "Do you have siblings?",
       "czph": "khun mí phí nóng maj",
       "skph": "khun mí phí nóng maj"
     }

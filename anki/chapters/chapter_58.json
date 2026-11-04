@@ -2,6 +2,7 @@
   "id": 58,
   "blockId": 6,
   "name": "Zdravotní péče - stavy, příznaky",
+  "name_en": "Health care - conditions, symptoms",
   "orderIndex": 57,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "การรักษาพยาบาล",
       "cz": "zdravotní péče",
       "sk": "zdravotná starostlivosť",
+      "en": "health care",
       "czph": "kánraksá phajábán",
       "skph": "kánraksá phajábán",
       "syllables": [
@@ -67,6 +69,7 @@
       "th": "อาการป็วย",
       "cz": "stavy, pocity (med.)",
       "sk": "stavy, pocity (med.)",
+      "en": "conditions, feelings (honey.)",
       "czph": "ákán puaj",
       "skph": "ákán puaj",
       "syllables": [
@@ -101,6 +104,7 @@
       "th": "เหนื่อย",
       "cz": "unavený",
       "sk": "unavený",
+      "en": "Tired",
       "czph": "núaj",
       "skph": "núaj",
       "syllables": [
@@ -119,6 +123,7 @@
       "th": "อ่อนเพลีย",
       "cz": "vyčerpaný",
       "sk": "vyčerpaný",
+      "en": "exhausted",
       "czph": "ón plíja",
       "skph": "ón plíja",
       "syllables": [
@@ -145,6 +150,7 @@
       "th": "หน้าซีด",
       "cz": "bledý",
       "sk": "bledý",
+      "en": "pale",
       "czph": "ná sít",
       "skph": "ná sít",
       "syllables": [
@@ -171,6 +177,7 @@
       "th": "ปวดหัว",
       "cz": "bolest hlavy",
       "sk": "bolesť hlavy",
+      "en": "headache",
       "czph": "puat hua",
       "skph": "puat hua",
       "syllables": [
@@ -197,6 +204,7 @@
       "th": "ปวดท้อง",
       "cz": "bolest břicha (žaludku)",
       "sk": "bolesť brucha (žalúdka)",
+      "en": "abdominal pain (stomach)",
       "czph": "puat thóng",
       "skph": "puat thóng",
       "syllables": [
@@ -223,6 +231,7 @@
       "th": "หน้ามืด",
       "cz": "mdloby",
       "sk": "mdloby",
+      "en": "fainting",
       "czph": "ná mút",
       "skph": "ná mút",
       "syllables": [
@@ -249,6 +258,7 @@
       "th": "หูอื้อ",
       "cz": "zvonit v uších",
       "sk": "zvonit v uších",
+      "en": "ring in your ears",
       "czph": "hú ú",
       "skph": "hú ú",
       "syllables": [
@@ -275,6 +285,7 @@
       "th": "คลื่นไส้",
       "cz": "nevolno, mdlo",
       "sk": "nevoľno, mdlá",
+      "en": "nausea, malaise",
       "czph": "khlún saj",
       "skph": "khlún saj",
       "syllables": [
@@ -301,6 +312,7 @@
       "th": "อาเจียน",
       "cz": "zvracet",
       "sk": "vrátiť",
+      "en": "vomiting",
       "czph": "ádžijan",
       "skph": "ádžijan",
       "syllables": [
@@ -327,6 +339,7 @@
       "th": "อาหารไม่ย่อย",
       "cz": "trávicí potíže",
       "sk": "tráviace ťažkosti",
+      "en": "indigestion",
       "czph": "áhán maj jój",
       "skph": "áhán maj jój",
       "syllables": [
@@ -369,6 +382,7 @@
       "th": "หมดสต ิ",
       "cz": "ztratit vědomí",
       "sk": "stratiť vedomie",
+      "en": "pass out",
       "czph": "mot saty",
       "skph": "mot saty",
       "syllables": [
@@ -403,6 +417,7 @@
       "th": "ได้สติ / ฟั๊น",
       "cz": "probrat se z bezvědomí",
       "sk": "prebudiť sa z bezvedomia",
+      "en": "wake up from unconsciousness",
       "czph": "dáj saty / fún",
       "skph": "dáj saty / fún",
       "syllables": [
@@ -453,6 +468,7 @@
       "th": "อึดอัด / แน่นหน้าอก",
       "cz": "tlak na prsou",
       "sk": "tlak na prsou",
+      "en": "chest pressure",
       "czph": "út at / nén náok",
       "skph": "út at / nén náok",
       "syllables": [
@@ -511,6 +527,7 @@
       "th": "เบื่ออาหาร",
       "cz": "nechutenství",
       "sk": "nechutenstvo",
+      "en": "loss of appetite",
       "czph": "búa áhán",
       "skph": "búa áhán",
       "syllables": [
@@ -545,6 +562,7 @@
       "th": "ท้องผูก",
       "cz": "zácpa",
       "sk": "zácpa",
+      "en": "constipation",
       "czph": "thóng phúk",
       "skph": "thóng phúk",
       "syllables": [
@@ -571,6 +589,7 @@
       "th": "ท้องร่วง",
       "cz": "průjem",
       "sk": "průjem",
+      "en": "diarrhoea",
       "czph": "thóng ruang",
       "skph": "thóng ruang",
       "syllables": [
@@ -597,6 +616,7 @@
       "th": "หนาวสั่น",
       "cz": "třást se, chvět",
       "sk": "trasieť sa, chvet",
+      "en": "♪ Shake, shake ♪",
       "czph": "náu san",
       "skph": "náu san",
       "syllables": [
@@ -623,6 +643,7 @@
       "th": "คัน",
       "cz": "svědět",
       "sk": "svedieť",
+      "en": "itching",
       "czph": "khan",
       "skph": "khan",
       "syllables": [
@@ -643,6 +664,7 @@
       "th": "ฉันรู้สึกหน้ามืดและเวียนหัวค่ะ",
       "cz": "Cítím závrať a točí se mi hlava.",
       "sk": "Cítim závrat a točí sa mi hlava.",
+      "en": "I feel dizzy and dizzy.",
       "czph": "čan rú suk ná mút le vian húa kha",
       "skph": "čan rú suk ná mút le vian húa kha"
     },
@@ -651,6 +673,7 @@
       "th": "เขามีไข้สูงมากครับ",
       "cz": "Má vysokou horečku.",
       "sk": "Má vysokú horúčku.",
+      "en": "He has a high fever.",
       "czph": "khau mí khaj súng mák khrap",
       "skph": "khau mí khaj súng mák khrap"
     },
@@ -659,6 +682,7 @@
       "th": "ปวดหลังจังเลย",
       "cz": "Hrozně mě bolí záda.",
       "sk": "Hrozne ma bolí chrbát.",
+      "en": "My back is killing me.",
       "czph": "puat lang džang loéj",
       "skph": "puat lang džang loéj"
     },
@@ -667,6 +691,7 @@
       "th": "ร่างกายอ่อนเพลียไม่มีแรงค่ะ",
       "cz": "Mé tělo je vyčerpané a bez síly.",
       "sk": "Moje telo je vyčerpané a bez sily.",
+      "en": "My body is exhausted and powerless.",
       "czph": "ráng káj ón plíja maj mí réng kha",
       "skph": "ráng káj ón plíja maj mí réng kha"
     },
@@ -675,6 +700,7 @@
       "th": "มีผื่นแดงขึ้นตามแขนครับ",
       "cz": "Na pažích se objevila červená vyrážka.",
       "sk": "Na rukách sa objavila červená vyrážka.",
+      "en": "There was a red rash on the arms.",
       "czph": "mí phún déng khun thám khén khrap",
       "skph": "mí phún déng khun thám khén khrap"
     }

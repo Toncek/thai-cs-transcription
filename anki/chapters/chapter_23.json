@@ -2,6 +2,7 @@
   "id": 23,
   "blockId": 3,
   "name": "Abeceda - samohlásky",
+  "name_en": "Alphabet - vowels",
   "orderIndex": 22,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "อักขระ",
       "cz": "abeceda",
       "sk": "abeceda",
+      "en": "alphabet",
       "czph": "ak kcha rá",
       "skph": "ak kcha rá",
       "syllables": [
@@ -43,6 +45,7 @@
       "th": "สระ",
       "cz": "samohlásky",
       "sk": "samohlásky",
+      "en": "vowels",
       "czph": "sa ra",
       "skph": "sa ra",
       "syllables": [
@@ -71,6 +74,7 @@
       "th": "สระอา เขียนแบบนี้ครับ",
       "cz": "Samohláska 'a' se píše takto.",
       "sk": "Samohláska 'a' sa píše takto.",
+      "en": "The vowel 'a' is written like this.",
       "czph": "sa ra á khýjan bép ný khrap",
       "skph": "sa ra á khýjan bép ný khrap"
     },
@@ -79,6 +83,7 @@
       "th": "สระอี อยู่บนพยัญชนะค่ะ",
       "cz": "Samohláska 'i' se píše nad souhlásku.",
       "sk": "Samohláska 'i' sa píše nad spoluhlásku.",
+      "en": "The vowel 'i' is written above the consonant.",
       "czph": "sa ra í jú bon phajan čona kha",
       "skph": "sa ra í jú bon phajan čona kha"
     },
@@ -87,6 +92,7 @@
       "th": "นี่คือสระอะไรครับ",
       "cz": "Co je to za samohlásku?",
       "sk": "Čo je to za samohlásku?",
+      "en": "Who is this vowel?",
       "czph": "ný khü sa ra a raj khrap",
       "skph": "ný khü sa ra a raj khrap"
     },
@@ -95,6 +101,7 @@
       "th": "สระในภาษาไทยมีหลายตัว",
       "cz": "V thajštině je mnoho samohlásek.",
       "sk": "V thajčine je veľa samohlások.",
+      "en": "There are many vowels in Thai.",
       "czph": "sa ra naj phá sá thaj mí láj túa",
       "skph": "sa ra naj phá sá thaj mí láj túa"
     },
@@ -103,6 +110,7 @@
       "th": "ฉันจำสระได้หมดแล้วค่ะ",
       "cz": "Už si pamatuji všechny samohlásky.",
       "sk": "Už si pamätám všetky samohlásky.",
+      "en": "I remember all the vowels.",
       "czph": "čan džam sa ra daj mot léu kha",
       "skph": "čan džam sa ra daj mot léu kha"
     }

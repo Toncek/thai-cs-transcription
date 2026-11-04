@@ -2,6 +2,7 @@
   "id": 45,
   "blockId": 5,
   "name": "Restaurace II",
+  "name_en": "Restaurant II",
   "orderIndex": 44,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ไนท์คลับ",
       "cz": "noční klub",
       "sk": "nočný klub",
+      "en": "night club",
       "czph": "naj khlab",
       "skph": "naj khlab",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "ฝา",
       "cz": "víčko, uzávěr",
       "sk": "víčko, uzávěr",
+      "en": "cap, cap",
       "czph": "fá",
       "skph": "fá",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "เบียร์สด",
       "cz": "pivo (točené)",
       "sk": "pivo (čapované)",
+      "en": "beer (spun)",
       "czph": "bija sot",
       "skph": "bija sot",
       "syllables": [
@@ -87,6 +91,7 @@
       "th": "บาร์เทนเดอร์",
       "cz": "barman",
       "sk": "barman",
+      "en": "Bartender",
       "czph": "báthendé",
       "skph": "báthendé",
       "syllables": [
@@ -137,6 +142,7 @@
       "th": "เคาน์เตอร์",
       "cz": "barový pult",
       "sk": "barový pult",
+      "en": "bar counter",
       "czph": "kháu té",
       "skph": "kháu té",
       "syllables": [
@@ -179,6 +185,7 @@
       "th": "เก้าอี้หน้าเคาน์เตอร์",
       "cz": "stolička (barová)",
       "sk": "stolička (barová)",
+      "en": "stool (bar)",
       "czph": "kau í ná kháu té",
       "skph": "kau í ná kháu té",
       "syllables": [
@@ -245,6 +252,7 @@
       "th": "นํ้าอัดลม",
       "cz": "soft drink",
       "sk": "nealkoholický nápoj",
+      "en": "soft drink",
       "czph": "nám atlom",
       "skph": "nám atlom",
       "syllables": [
@@ -279,6 +287,7 @@
       "th": "นํ้าผลไม้",
       "cz": "džus (ovocný)",
       "sk": "džus (ovocný)",
+      "en": "juice (fruit)",
       "czph": "nám phonlamáj",
       "skph": "nám phonlamáj",
       "syllables": [
@@ -313,6 +322,7 @@
       "th": "นํ้าโซดา",
       "cz": "soda",
       "sk": "sóda",
+      "en": "soda",
       "czph": "nam sódá",
       "skph": "nam sódá",
       "syllables": [
@@ -347,6 +357,7 @@
       "th": "เหล้าฝรั่ง",
       "cz": "lihovina, likér",
       "sk": "liehovina, likér",
+      "en": "spirit drinks, liqueur",
       "czph": "lao farang",
       "skph": "lao farang",
       "syllables": [
@@ -381,6 +392,7 @@
       "th": "หลอด",
       "cz": "brčko (na pití)",
       "sk": "slamka (na pitie)",
+      "en": "straw (for drinking)",
       "czph": "lót",
       "skph": "lót",
       "syllables": [
@@ -399,6 +411,7 @@
       "th": "นํ้าแข็ง",
       "cz": "led",
       "sk": "ľad",
+      "en": "Ice",
       "czph": "nám kheng",
       "skph": "nám kheng",
       "syllables": [
@@ -425,6 +438,7 @@
       "th": "สเต็คเนึ้อ",
       "cz": "biftek",
       "sk": "biftek",
+      "en": "Beetroot",
       "czph": "saték núa",
       "skph": "saték núa",
       "syllables": [
@@ -467,6 +481,7 @@
       "th": "แฮมเบอร์เกอร์",
       "cz": "hamburger",
       "sk": "hamburger",
+      "en": "hamburger",
       "czph": "hémbéké",
       "skph": "hémbéké",
       "syllables": [
@@ -517,6 +532,7 @@
       "th": "สปาเกตตี้",
       "cz": "špagety",
       "sk": "špagety",
+      "en": "spaghetti",
       "czph": "sapáket tý",
       "skph": "sapáket tý",
       "syllables": [
@@ -567,6 +583,7 @@
       "th": "สตูเนึ้อ",
       "cz": "biftek dušený",
       "sk": "biftek dusený",
+      "en": "Barley",
       "czph": "satú núa",
       "skph": "satú núa",
       "syllables": [
@@ -609,6 +626,7 @@
       "th": "ไข่เจียว",
       "cz": "omeleta",
       "sk": "omeleta",
+      "en": "omelet",
       "czph": "khaj džijao",
       "skph": "khaj džijao",
       "syllables": [
@@ -635,6 +653,7 @@
       "th": "สลัด",
       "cz": "salát",
       "sk": "šalát",
+      "en": "Salad",
       "czph": "salat",
       "skph": "salat",
       "syllables": [
@@ -661,6 +680,7 @@
       "th": "ข้าวแกงกะหรี่",
       "cz": "rýže s duš.mas. na kari (Jap)",
       "sk": "ryža s duš. mäsom na kari (Jap)",
+      "en": "Rice with rain.mas. on curry (Jap)",
       "czph": "kháo kéng karý",
       "skph": "kháo kéng karý",
       "syllables": [
@@ -711,6 +731,7 @@
       "th": "หอยนางรนชุบแปงทอด",
       "cz": "smažené ústřice",
       "sk": "smažené ústřice",
+      "en": "Fried oysters",
       "czph": "hój náng rom čup péng thót",
       "skph": "hój náng rom čup péng thót",
       "syllables": [
@@ -771,6 +792,7 @@
       "th": "จองโต๊ะสำหรับสองที่ครับ",
       "cz": "Mám rezervaci pro dva.",
       "sk": "Mám rezerváciu pre dvoch.",
+      "en": "I have a reservation for two.",
       "czph": "džóng to sam rap sóng thí khrap",
       "skph": "džóng to sam rap sóng thí khrap"
     },
@@ -779,6 +801,7 @@
       "th": "มีโต๊ะว่างไหมคะ",
       "cz": "Máte volný stůl?",
       "sk": "Máte voľný stôl?",
+      "en": "Do you have a table?",
       "czph": "mí to váng maj kha",
       "skph": "mí to váng maj kha"
     },
@@ -787,6 +810,7 @@
       "th": "ห้องน้ำอยู่ทางไหนครับ",
       "cz": "Kde je toaleta?",
       "sk": "Kde je toaleta?",
+      "en": "Where's the bathroom?",
       "czph": "hóng nam jú tháng naj khrap",
       "skph": "hóng nam jú tháng naj khrap"
     },
@@ -795,6 +819,7 @@
       "th": "ขอส้อมและมีดเพิ่มได้ไหมคะ",
       "cz": "Mohu dostat další nůž a vidličku?",
       "sk": "Môžem dostať ďalší nôž a vidličku?",
+      "en": "Can I have another knife and fork?",
       "czph": "khó sóm le mít phöm daj maj kha",
       "skph": "khó sóm le mít phöm daj maj kha"
     },
@@ -803,6 +828,7 @@
       "th": "อาหารอร่อยมาก ขอบคุณครับ",
       "cz": "Jídlo bylo výborné, děkuji.",
       "sk": "Jedlo bolo výborné, ďakujem.",
+      "en": "The food was delicious, thank you.",
       "czph": "á hán arój mák khóp khun khrap",
       "skph": "á hán arój mák khóp khun khrap"
     }

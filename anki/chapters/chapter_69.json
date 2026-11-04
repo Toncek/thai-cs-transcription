@@ -2,6 +2,7 @@
   "id": 69,
   "blockId": 7,
   "name": "Úřady",
+  "name_en": "Authorities",
   "orderIndex": 68,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ติดต่อสถานที่ราชการ",
       "cz": "na úřadech",
       "sk": "na úradoch",
+      "en": "in the offices",
       "czph": "tyt tó sathán thý ráčakán",
       "skph": "tyt tó sathán thý ráčakán",
       "syllables": [
@@ -75,6 +77,7 @@
       "th": "ศาลากลางจังหวัด",
       "cz": "obecní úřad",
       "sk": "obecný úrad",
+      "en": "Municipal Office",
       "czph": "sálá kláng džangvat",
       "skph": "sálá kláng džangvat",
       "syllables": [
@@ -125,6 +128,7 @@
       "th": "สํานักงานเขต",
       "cz": "okrskový úřad",
       "sk": "okrskový úřad",
+      "en": "District Office",
       "czph": "samnák ngán khét",
       "skph": "samnák ngán khét",
       "syllables": [
@@ -167,6 +171,7 @@
       "th": "ที่ว่าการอําเภอ",
       "cz": "městský (okres.) úřad",
       "sk": "mestský (okresný) úrad",
+      "en": "Urban (county) office",
       "czph": "thý vákán amphé",
       "skph": "thý vákán amphé",
       "syllables": [
@@ -225,6 +230,7 @@
       "th": "โรงพยาบาล",
       "cz": "nemocnice",
       "sk": "nemocnica",
+      "en": "Hospital",
       "czph": "róng pha já bán",
       "skph": "róng pha já bán",
       "syllables": [
@@ -267,6 +273,7 @@
       "th": "รถพยาบาล",
       "cz": "ambulance",
       "sk": "ambulancia",
+      "en": "ambulance",
       "czph": "rot phajábán",
       "skph": "rot phajábán",
       "syllables": [
@@ -309,6 +316,7 @@
       "th": "หมอ/แพทย์",
       "cz": "doktor",
       "sk": "doktor",
+      "en": "Doctor",
       "czph": "mó / phét",
       "skph": "mó / phét",
       "syllables": [
@@ -343,6 +351,7 @@
       "th": "นางพยาบาล",
       "cz": "ošetřovatel, sestra",
       "sk": "ošetrovateľ, sestra",
+      "en": "nurse, nurse",
       "czph": "náng phajábán",
       "skph": "náng phajábán",
       "syllables": [
@@ -385,6 +394,7 @@
       "th": "บัตรตรวจโรค",
       "cz": "lékařská zpráva",
       "sk": "lékařská zpráva",
+      "en": "medical report",
       "czph": "bat truat rók",
       "skph": "bat truat rók",
       "syllables": [
@@ -427,6 +437,7 @@
       "th": "ผู้ป็วย",
       "cz": "pacient",
       "sk": "pacient",
+      "en": "Patient",
       "czph": "phú puaj",
       "skph": "phú puaj",
       "syllables": [
@@ -453,6 +464,7 @@
       "th": "เข้าโรงพยาบาล",
       "cz": "hospitalizace",
       "sk": "hospitalizácia",
+      "en": "hospitalisation",
       "czph": "kháu róng pha já bán",
       "skph": "kháu róng pha já bán",
       "syllables": [
@@ -503,6 +515,7 @@
       "th": "ออกจากโรงพยาบาล",
       "cz": "propuštění z nemoc.",
       "sk": "prepustenie z nemocnice",
+      "en": "Released from the disease.",
       "czph": "ók džák róng pha já bán",
       "skph": "ók džák róng pha já bán",
       "syllables": [
@@ -561,6 +574,7 @@
       "th": "ห้องตรวจโรค",
       "cz": "ordinace",
       "sk": "ordinácia",
+      "en": "surgery",
       "czph": "hong truat rók",
       "skph": "hong truat rók",
       "syllables": [
@@ -595,6 +609,7 @@
       "th": "ห้องพู้ป็วย",
       "cz": "nemocniční pokoj",
       "sk": "nemocničná izba",
+      "en": "Hospital room",
       "czph": "hóng phú puaj",
       "skph": "hóng phú puaj",
       "syllables": [
@@ -629,6 +644,7 @@
       "th": "เยี่ยมไข้",
       "cz": "návštěva nemocného",
       "sk": "návštěva nemocného",
+      "en": "sick visit",
       "czph": "jijam khaj",
       "skph": "jijam khaj",
       "syllables": [
@@ -655,6 +671,7 @@
       "th": "ฉีดยา",
       "cz": "dát injekci",
       "sk": "dať injekciu",
+      "en": "give an injection",
       "czph": "čít já",
       "skph": "čít já",
       "syllables": [
@@ -681,6 +698,7 @@
       "th": "ตรวจเลือด",
       "cz": "krevní zkouška",
       "sk": "krvný test",
+      "en": "Blood test",
       "czph": "truat lúat",
       "skph": "truat lúat",
       "syllables": [
@@ -707,6 +725,7 @@
       "th": "ตรวจปัสสาวะ",
       "cz": "rozbor moči",
       "sk": "rozbor moču",
+      "en": "urine analysis",
       "czph": "truat patsava",
       "skph": "truat patsava",
       "syllables": [
@@ -757,6 +776,7 @@
       "th": "สถานีตํารวจ",
       "cz": "policejní stanice",
       "sk": "policajná stanica",
+      "en": "Police stations",
       "czph": "satháný tamruat",
       "skph": "satháný tamruat",
       "syllables": [
@@ -807,6 +827,7 @@
       "th": "ปอมตํารวจ",
       "cz": "policejní hlásič",
       "sk": "policajný hlásič",
+      "en": "Police announcer",
       "czph": "póm tamruat",
       "skph": "póm tamruat",
       "syllables": [
@@ -851,6 +872,7 @@
       "th": "ฉันมาทำบัตรประชาชนใหม่ค่ะ",
       "cz": "Přišla jsem si vyřídit nový občanský průkaz.",
       "sk": "Prišla som si vybaviť nový občiansky preukaz.",
+      "en": "I'm here to get a new ID.",
       "czph": "čan má tham bat pračáčon maj kha",
       "skph": "čan má tham bat pračáčon maj kha"
     },
@@ -859,6 +881,7 @@
       "th": "กรุณากรอกแบบฟอร์มนี้ด้วยครับ",
       "cz": "Prosím, vyplňte tento formulář.",
       "sk": "Prosím, vyplňte tento formulár.",
+      "en": "Please fill in this form.",
       "czph": "kun ná krók bép fóma ný dúaj khrap",
       "skph": "kun ná krók bép fóma ný dúaj khrap"
     },
@@ -867,6 +890,7 @@
       "th": "ต้องใช้สำเนาทะเบียนบ้านไหมคะ",
       "cz": "Potřebuji kopii potvrzení o bydlišti?",
       "sk": "Potrebujem kópiu potvrdenia o bydlisku?",
+      "en": "Do I need a copy of the residence certificate?",
       "czph": "tóng čaj sam nao tha bian bán maj kha",
       "skph": "tóng čaj sam nao tha bian bán maj kha"
     },
@@ -875,6 +899,7 @@
       "th": "รอรับเอกสารที่ช่องที่สามครับ",
       "cz": "Počkejte na dokumenty u přepážky číslo tři.",
       "sk": "Počkajte na dokumenty pri priehradke číslo tri.",
+      "en": "Wait for the documents at counter three.",
       "czph": "ró rap ekasán thí čóng thí sám khrap",
       "skph": "ró rap ekasán thí čóng thí sám khrap"
     },
@@ -883,6 +908,7 @@
       "th": "จ่ายค่าธรรมเนียมตรงนี้ค่ะ",
       "cz": "Zaplaťte poplatek zde.",
       "sk": "Zaplaťte poplatok tu.",
+      "en": "Pay the fee here.",
       "czph": "džáj khá tham nyam trong ný kha",
       "skph": "džáj khá tham nyam trong ný kha"
     }

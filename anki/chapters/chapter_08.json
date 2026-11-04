@@ -2,6 +2,7 @@
   "id": 8,
   "blockId": 1,
   "name": "Tělo",
+  "name_en": "Body",
   "orderIndex": 7,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ร่างกาย",
       "cz": "tělo",
       "sk": "telo",
+      "en": "Body",
       "czph": "ráng káj",
       "skph": "ráng káj",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "หัว",
       "cz": "hlava",
       "sk": "hlava",
+      "en": "Head",
       "czph": "húa",
       "skph": "húa",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "ตา",
       "cz": "oko",
       "sk": "oko",
+      "en": "Eye",
       "czph": "tá",
       "skph": "tá",
       "syllables": [
@@ -71,6 +75,7 @@
       "th": "หู",
       "cz": "ucho",
       "sk": "ucho",
+      "en": "ear",
       "czph": "hú",
       "skph": "hú",
       "syllables": [
@@ -89,6 +94,7 @@
       "th": "จมูก",
       "cz": "nos",
       "sk": "nos",
+      "en": "nose",
       "czph": "džamúk",
       "skph": "džamúk",
       "syllables": [
@@ -115,6 +121,7 @@
       "th": "ปาก",
       "cz": "ústa",
       "sk": "ústa",
+      "en": "mouth",
       "czph": "pák",
       "skph": "pák",
       "syllables": [
@@ -133,6 +140,7 @@
       "th": "ฟัน",
       "cz": "zub",
       "sk": "zub",
+      "en": "tooth",
       "czph": "fan",
       "skph": "fan",
       "syllables": [
@@ -151,6 +159,7 @@
       "th": "ผม",
       "cz": "vlasy",
       "sk": "vlasy",
+      "en": "hair",
       "czph": "phom",
       "skph": "phom",
       "syllables": [
@@ -169,6 +178,7 @@
       "th": "มือ",
       "cz": "ruka",
       "sk": "ruka",
+      "en": "hand",
       "czph": "mü",
       "skph": "mü",
       "syllables": [
@@ -187,6 +197,7 @@
       "th": "แขน",
       "cz": "paže",
       "sk": "paže",
+      "en": "arms",
       "czph": "khén",
       "skph": "khén",
       "syllables": [
@@ -205,6 +216,7 @@
       "th": "ขา",
       "cz": "noha",
       "sk": "noha",
+      "en": "leg",
       "czph": "khá",
       "skph": "khá",
       "syllables": [
@@ -223,6 +235,7 @@
       "th": "เท้า",
       "cz": "chodidlo",
       "sk": "chodidlo",
+      "en": "foot",
       "czph": "thao",
       "skph": "thao",
       "syllables": [
@@ -241,6 +254,7 @@
       "th": "เจ็บ",
       "cz": "bolet",
       "sk": "bolieť",
+      "en": "hurt",
       "czph": "džep",
       "skph": "džep",
       "syllables": [
@@ -259,6 +273,7 @@
       "th": "ป่วย",
       "cz": "být nemocný",
       "sk": "byť chorý",
+      "en": "be sick",
       "czph": "puaj",
       "skph": "puaj",
       "syllables": [
@@ -277,6 +292,7 @@
       "th": "ยา",
       "cz": "lék",
       "sk": "liek",
+      "en": "medicine",
       "czph": "já",
       "skph": "já",
       "syllables": [
@@ -295,6 +311,7 @@
       "th": "หมอ",
       "cz": "doktor",
       "sk": "doktor",
+      "en": "Doctor",
       "czph": "mó",
       "skph": "mó",
       "syllables": [
@@ -313,6 +330,7 @@
       "th": "โรงพยาบาล",
       "cz": "nemocnice",
       "sk": "nemocnica",
+      "en": "Hospital",
       "czph": "róng pha já bán",
       "skph": "róng pha já bán",
       "syllables": [
@@ -355,6 +373,7 @@
       "th": "เหนื่อย",
       "cz": "unavený",
       "sk": "unavený",
+      "en": "Tired",
       "czph": "núaj",
       "skph": "núaj",
       "syllables": [
@@ -373,6 +392,7 @@
       "th": "พักผ่อน",
       "cz": "odpočívat",
       "sk": "odpočívať",
+      "en": "rest",
       "czph": "phak phón",
       "skph": "phak phón",
       "syllables": [
@@ -399,6 +419,7 @@
       "th": "ดีขึ้น",
       "cz": "zlepšit se",
       "sk": "zlepšiť sa",
+      "en": "improve",
       "czph": "dý khun",
       "skph": "dý khun",
       "syllables": [
@@ -427,6 +448,7 @@
       "th": "ผมเจ็บหัว",
       "cz": "Bolí mě hlava.",
       "sk": "Bolí ma hlava.",
+      "en": "My head hurts.",
       "czph": "phom džep húa",
       "skph": "phom džep húa"
     },
@@ -435,6 +457,7 @@
       "th": "ฉันป่วย",
       "cz": "Jsem nemocná.",
       "sk": "Som chorá.",
+      "en": "I'm sick.",
       "czph": "čan puaj",
       "skph": "čan puaj"
     },
@@ -443,6 +466,7 @@
       "th": "ไปหาหมอ",
       "cz": "Jít k doktorovi.",
       "sk": "Ísť k doktorovi.",
+      "en": "Go to the doctor.",
       "czph": "paj há mó",
       "skph": "paj há mó"
     },
@@ -451,6 +475,7 @@
       "th": "โรงพยาบาลอยู่ไหน",
       "cz": "Kde je nemocnice?",
       "sk": "Kde je nemocnica?",
+      "en": "Where's the hospital?",
       "czph": "róng pha já bán jú naj",
       "skph": "róng pha já bán jú naj"
     },
@@ -459,6 +484,7 @@
       "th": "กินยา",
       "cz": "Vzít si lék.",
       "sk": "Vziať si liek.",
+      "en": "Take a cure.",
       "czph": "kin já",
       "skph": "kin já"
     },
@@ -467,6 +493,7 @@
       "th": "ตาของเขา",
       "cz": "Jeho oči.",
       "sk": "Jeho oči.",
+      "en": "His eyes.",
       "czph": "tá khóng khau",
       "skph": "tá khóng khau"
     },
@@ -475,6 +502,7 @@
       "th": "เจ็บฟัน",
       "cz": "Bolí mě zub.",
       "sk": "Bolí ma zub.",
+      "en": "My tooth hurts.",
       "czph": "džep fan",
       "skph": "džep fan"
     },
@@ -483,6 +511,7 @@
       "th": "ผมเหนื่อยมาก",
       "cz": "Jsem velmi unavený.",
       "sk": "Som veľmi unavený.",
+      "en": "I'm very tired.",
       "czph": "phom núaj mák",
       "skph": "phom núaj mák"
     },
@@ -491,6 +520,7 @@
       "th": "พักผ่อนหน่อย",
       "cz": "Trochu si odpočiň.",
       "sk": "Trochu si odpočiň.",
+      "en": "Get some rest.",
       "czph": "phak phón nój",
       "skph": "phak phón nój"
     },
@@ -499,6 +529,7 @@
       "th": "ดีขึ้นไหม",
       "cz": "Je to lepší?",
       "sk": "Je to lepšie?",
+      "en": "Is that better?",
       "czph": "dý khun maj",
       "skph": "dý khun maj"
     }

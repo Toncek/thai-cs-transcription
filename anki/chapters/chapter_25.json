@@ -2,6 +2,7 @@
   "id": 25,
   "blockId": 3,
   "name": "Zvěrokruh",
+  "name_en": "Zodiac",
   "orderIndex": 24,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ราศี",
       "cz": "zvěrokruh",
       "sk": "zverokruh",
+      "en": "zodiac",
       "czph": "rásí",
       "skph": "rásí",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "12 นักษตร",
       "cz": "jména v 12-ti letém cyklu",
       "sk": "mená v 12-ročnom cykle",
+      "en": "Name in 12-year cycle",
       "czph": "sip sóng naksat",
       "skph": "sip sóng naksat",
       "syllables": [
@@ -77,6 +80,7 @@
       "th": "ปฺ",
       "cz": "rok",
       "sk": "rok",
+      "en": "year",
       "czph": "pí",
       "skph": "pí",
       "syllables": [
@@ -95,6 +99,7 @@
       "th": "ปฺชวด",
       "cz": "rok krysy",
       "sk": "rok potkana",
+      "en": "rat year",
       "czph": "pí čuat",
       "skph": "pí čuat",
       "syllables": [
@@ -121,6 +126,7 @@
       "th": "ปฺฉลู",
       "cz": "rok krávy",
       "sk": "rok kravy",
+      "en": "Year of cow",
       "czph": "pí čalú",
       "skph": "pí čalú",
       "syllables": [
@@ -155,6 +161,7 @@
       "th": "ปฺฃาล",
       "cz": "rok tygra",
       "sk": "rok tigra",
+      "en": "Tiger Year",
       "czph": "pí khán",
       "skph": "pí khán",
       "syllables": [
@@ -181,6 +188,7 @@
       "th": "ปฺเถาะ",
       "cz": "rok králíka",
       "sk": "rok králika",
+      "en": "Year of rabbit",
       "czph": "pí tho",
       "skph": "pí tho",
       "syllables": [
@@ -215,6 +223,7 @@
       "th": "ปฺมะโรง",
       "cz": "rok draka",
       "sk": "rok draka",
+      "en": "year of dragon",
       "czph": "pí maróng",
       "skph": "pí maróng",
       "syllables": [
@@ -257,6 +266,7 @@
       "th": "ปฺมะเส็ง",
       "cz": "rok hada",
       "sk": "rok hada",
+      "en": "Year of the Snake",
       "czph": "pí maseng",
       "skph": "pí maseng",
       "syllables": [
@@ -299,6 +309,7 @@
       "th": "ปฺมะมีย",
       "cz": "rok koně",
       "sk": "rok koňa",
+      "en": "Year of horse",
       "czph": "pí mamíja",
       "skph": "pí mamíja",
       "syllables": [
@@ -349,6 +360,7 @@
       "th": "ปฺมะแม",
       "cz": "rok kozy",
       "sk": "rok kozy",
+      "en": "Year of goat",
       "czph": "pí mamaé",
       "skph": "pí mamaé",
       "syllables": [
@@ -391,6 +403,7 @@
       "th": "ปฺวอก",
       "cz": "rok opice",
       "sk": "rok opice",
+      "en": "Year of Monkey",
       "czph": "pí vók",
       "skph": "pí vók",
       "syllables": [
@@ -417,6 +430,7 @@
       "th": "ปฺระกา",
       "cz": "rok kohouta",
       "sk": "rok kohúta",
+      "en": "year of cock",
       "czph": "pí raká",
       "skph": "pí raká",
       "syllables": [
@@ -451,6 +465,7 @@
       "th": "ปฺจอ",
       "cz": "rok psa",
       "sk": "rok psa",
+      "en": "year of dog",
       "czph": "pí džó",
       "skph": "pí džó",
       "syllables": [
@@ -469,6 +484,7 @@
       "th": "ปฺกุน",
       "cz": "rok prasete",
       "sk": "rok prasete",
+      "en": "year of pig",
       "czph": "pí kun",
       "skph": "pí kun",
       "syllables": [
@@ -495,6 +511,7 @@
       "th": "จักรราศี",
       "cz": "znamení zvěrokruhu",
       "sk": "znamenie zverokruhu",
+      "en": "Zodiac signs",
       "czph": "džaka rásí",
       "skph": "džaka rásí",
       "syllables": [
@@ -537,6 +554,7 @@
       "th": "ราศีเมษ",
       "cz": "znamení berana",
       "sk": "znamenie barana",
+      "en": "a ram sign",
       "czph": "rásí mét",
       "skph": "rásí mét",
       "syllables": [
@@ -579,6 +597,7 @@
       "th": "ราศีพฦษภ",
       "cz": "znamení býka",
       "sk": "znamenie býka",
+      "en": "sign of bull",
       "czph": "rásí phrút sop",
       "skph": "rásí phrút sop",
       "syllables": [
@@ -621,6 +640,7 @@
       "th": "ราศีเมถุน",
       "cz": "znamení blíženců",
       "sk": "znamenie blížencov",
+      "en": "A sign from the Gentiles.",
       "czph": "rásí méthun",
       "skph": "rásí méthun",
       "syllables": [
@@ -663,6 +683,7 @@
       "th": "ราศีกรกฎ",
       "cz": "znamení raka",
       "sk": "znamení raka",
+      "en": "sign of the rake",
       "czph": "rásí kórakot",
       "skph": "rásí kórakot",
       "syllables": [
@@ -707,6 +728,7 @@
       "th": "คุณเกิดปีอะไรครับ",
       "cz": "V jakém roce jste se narodil?",
       "sk": "V akom roku ste sa narodili?",
+      "en": "What year were you born?",
       "czph": "khun köt pí a raj khrap",
       "skph": "khun köt pí a raj khrap"
     },
@@ -715,6 +737,7 @@
       "th": "ฉันเกิดปีมะโรงค่ะ",
       "cz": "Narodila jsem se v roce draka.",
       "sk": "Narodila som sa v roku draka.",
+      "en": "I was born in the year of the dragon.",
       "czph": "čan köt pí ma róng kha",
       "skph": "čan köt pí ma róng kha"
     },
@@ -723,6 +746,7 @@
       "th": "ปีนี้เป็นปีเถาะครับ",
       "cz": "Tento rok je rok králíka.",
       "sk": "Tento rok je rok králika.",
+      "en": "This year is the year of the rabbit.",
       "czph": "pí ný pen pí thaoa khrap",
       "skph": "pí ný pen pí thaoa khrap"
     },
@@ -731,6 +755,7 @@
       "th": "นักษัตรของคุณคืออะไรคะ",
       "cz": "Jaké je vaše znamení zvěrokruhu?",
       "sk": "Aké je vaše znamenie zverokruhu?",
+      "en": "What is your sign of the zodiac?",
       "czph": "nak satra khóng khun khü a raj kha",
       "skph": "nak satra khóng khun khü a raj kha"
     },
@@ -739,6 +764,7 @@
       "th": "คนเกิดปีวอกใจดีมาก",
       "cz": "Lidé narození v roce opice jsou velmi milí.",
       "sk": "Ľudia narodení v roku opice sú veľmi milí.",
+      "en": "People born in monkey year are very nice.",
       "czph": "khon köt pí vók džaj dý mák",
       "skph": "khon köt pí vók džaj dý mák"
     }

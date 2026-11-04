@@ -2,6 +2,7 @@
   "id": 6,
   "blockId": 1,
   "name": "Čas a dny",
+  "name_en": "Time and days",
   "orderIndex": 5,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "เวลา",
       "cz": "čas",
       "sk": "čas",
+      "en": "Time",
       "czph": "velá",
       "skph": "velá",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "วัน",
       "cz": "den",
       "sk": "deň",
+      "en": "day",
       "czph": "van",
       "skph": "van",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "เดือน",
       "cz": "měsíc",
       "sk": "mesiac",
+      "en": "month",
       "czph": "dúan",
       "skph": "dúan",
       "syllables": [
@@ -71,6 +75,7 @@
       "th": "วันนี้",
       "cz": "dnes",
       "sk": "dnes",
+      "en": "Today",
       "czph": "van ný",
       "skph": "van ný",
       "syllables": [
@@ -97,6 +102,7 @@
       "th": "พรุ่งนี้",
       "cz": "zítra",
       "sk": "zajtra",
+      "en": "Tomorrow",
       "czph": "phrung ný",
       "skph": "phrung ný",
       "syllables": [
@@ -123,6 +129,7 @@
       "th": "เมื่อวาน",
       "cz": "včera",
       "sk": "včera",
+      "en": "Yesterday",
       "czph": "múa ván",
       "skph": "múa ván",
       "syllables": [
@@ -149,6 +156,7 @@
       "th": "เช้า",
       "cz": "ráno",
       "sk": "ráno",
+      "en": "morning",
       "czph": "čao",
       "skph": "čao",
       "syllables": [
@@ -167,6 +175,7 @@
       "th": "บ่าย",
       "cz": "odpoledne",
       "sk": "poobedie",
+      "en": "afternoon",
       "czph": "báj",
       "skph": "báj",
       "syllables": [
@@ -185,6 +194,7 @@
       "th": "เย็น",
       "cz": "večer",
       "sk": "večer",
+      "en": "evening",
       "czph": "jen",
       "skph": "jen",
       "syllables": [
@@ -203,6 +213,7 @@
       "th": "คืน",
       "cz": "noc",
       "sk": "noc",
+      "en": "night",
       "czph": "khún",
       "skph": "khún",
       "syllables": [
@@ -221,6 +232,7 @@
       "th": "วันจันทร์",
       "cz": "pondělí",
       "sk": "pondelok",
+      "en": "Monday",
       "czph": "van džan",
       "skph": "van džan",
       "syllables": [
@@ -255,6 +267,7 @@
       "th": "วันอังคาร",
       "cz": "úterý",
       "sk": "utorok",
+      "en": "Tuesday",
       "czph": "van anghán",
       "skph": "van anghán",
       "syllables": [
@@ -289,6 +302,7 @@
       "th": "วันพุธ",
       "cz": "středa",
       "sk": "streda",
+      "en": "Wednesday",
       "czph": "van phut",
       "skph": "van phut",
       "syllables": [
@@ -315,6 +329,7 @@
       "th": "วันพฤหัสบดี",
       "cz": "čtvrtek",
       "sk": "štvrtok",
+      "en": "Thursday",
       "czph": "van phin hat bodý",
       "skph": "van phin hat bodý",
       "syllables": [
@@ -365,6 +380,7 @@
       "th": "วันศุกร์",
       "cz": "pátek",
       "sk": "piatok",
+      "en": "Friday",
       "czph": "van suk",
       "skph": "van suk",
       "syllables": [
@@ -399,6 +415,7 @@
       "th": "วันเสาร์",
       "cz": "sobota",
       "sk": "sobota",
+      "en": "Saturday",
       "czph": "van sao",
       "skph": "van sao",
       "syllables": [
@@ -433,6 +450,7 @@
       "th": "วันอาทิตย์",
       "cz": "neděle",
       "sk": "nedeľa",
+      "en": "Sunday",
       "czph": "van áthyt",
       "skph": "van áthyt",
       "syllables": [
@@ -475,6 +493,7 @@
       "th": "ชั่วโมง",
       "cz": "hodina",
       "sk": "hodina",
+      "en": "hour",
       "czph": "čúa móng",
       "skph": "čúa móng",
       "syllables": [
@@ -501,6 +520,7 @@
       "th": "นาที",
       "cz": "minuta",
       "sk": "minúta",
+      "en": "minute",
       "czph": "náthý",
       "skph": "náthý",
       "syllables": [
@@ -527,6 +547,7 @@
       "th": "ตอนนี้",
       "cz": "teď",
       "sk": "teraz",
+      "en": "now",
       "czph": "tón ný",
       "skph": "tón ný",
       "syllables": [
@@ -555,6 +576,7 @@
       "th": "วันนี้วันจันทร์",
       "cz": "Dnes je pondělí.",
       "sk": "Dnes je pondelok.",
+      "en": "Today's Monday.",
       "czph": "van ný van džan",
       "skph": "van ný van džan"
     },
@@ -563,6 +585,7 @@
       "th": "พรุ่งนี้วันอังคาร",
       "cz": "Zítra je úterý.",
       "sk": "Zajtra je utorok.",
+      "en": "Tomorrow's Tuesday.",
       "czph": "phrung ný van anghán",
       "skph": "phrung ný van anghán"
     },
@@ -571,6 +594,7 @@
       "th": "ตอนเช้า",
       "cz": "Ráno.",
       "sk": "Ráno.",
+      "en": "Morning.",
       "czph": "tón čao",
       "skph": "tón čao"
     },
@@ -579,6 +603,7 @@
       "th": "เจอกันตอนบ่าย",
       "cz": "Uvidíme se odpoledne.",
       "sk": "Uvidíme sa poobede.",
+      "en": "I'll see you this afternoon.",
       "czph": "džéó kan tón báj",
       "skph": "džéó kan tón báj"
     },
@@ -587,6 +612,7 @@
       "th": "เมื่อวานสนุกมาก",
       "cz": "Včera to byla zábava.",
       "sk": "Včera to bola zábava.",
+      "en": "Last night was fun.",
       "czph": "múa ván sanuk mák",
       "skph": "múa ván sanuk mák"
     },
@@ -595,6 +621,7 @@
       "th": "ตอนนี้เวลาเท่าไหร่",
       "cz": "Kolik je teď hodin?",
       "sk": "Koľko je teraz hodín?",
+      "en": "What time is it now?",
       "czph": "tón ný velá thao raj",
       "skph": "tón ný velá thao raj"
     },
@@ -603,6 +630,7 @@
       "th": "สามชั่วโมง",
       "cz": "Tři hodiny.",
       "sk": "Tri hodiny.",
+      "en": "Three hours.",
       "czph": "sám čúa móng",
       "skph": "sám čúa móng"
     },
@@ -611,6 +639,7 @@
       "th": "เจอกันวันศุกร์",
       "cz": "Uvidíme se v pátek.",
       "sk": "Uvidíme sa v piatok.",
+      "en": "See you Friday.",
       "czph": "džéó kan van suk",
       "skph": "džéó kan van suk"
     },
@@ -619,6 +648,7 @@
       "th": "ตอนเย็นกินข้าว",
       "cz": "Večer jím jídlo.",
       "sk": "Večer jem jedlo.",
+      "en": "I eat food tonight.",
       "czph": "tón jen kin kháu",
       "skph": "tón jen kin kháu"
     },
@@ -627,6 +657,7 @@
       "th": "เดือนนี้",
       "cz": "Tento měsíc.",
       "sk": "Tento mesiac.",
+      "en": "This month.",
       "czph": "dúan ný",
       "skph": "dúan ný"
     }

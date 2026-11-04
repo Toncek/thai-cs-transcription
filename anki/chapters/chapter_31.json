@@ -2,6 +2,7 @@
   "id": 31,
   "blockId": 4,
   "name": "Kuchyně",
+  "name_en": "Kitchen",
   "orderIndex": 30,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ห้องครัว",
       "cz": "kuchyně",
       "sk": "kuchyň",
+      "en": "Kitchen",
       "czph": "hóng khrúa",
       "skph": "hóng khrúa",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "เตา",
       "cz": "sporák",
       "sk": "sporák",
+      "en": "stove",
       "czph": "tau",
       "skph": "tau",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "เตาอบ",
       "cz": "trouba (u kamen)",
       "sk": "trouba (u kamen)",
+      "en": "Oven (for stove)",
       "czph": "tau op",
       "skph": "tau op",
       "syllables": [
@@ -79,6 +83,7 @@
       "th": "เตาปู๊ง",
       "cz": "gril (u kamen)",
       "sk": "gril (pri kameni)",
+      "en": "Grill (for stove)",
       "czph": "tau ping",
       "skph": "tau ping",
       "syllables": [
@@ -105,6 +110,7 @@
       "th": "ถังขยะ",
       "cz": "odpadkový koš",
       "sk": "odpadkový kôš",
+      "en": "Waste basket",
       "czph": "thang khaja",
       "skph": "thang khaja",
       "syllables": [
@@ -139,6 +145,7 @@
       "th": "หัวแก๊ส",
       "cz": "hořák (u sporáku)",
       "sk": "horák (pri sporáku)",
+      "en": "burner (for stove)",
       "czph": "húa két",
       "skph": "húa két",
       "syllables": [
@@ -165,6 +172,7 @@
       "th": "กาต้มนํ้า",
       "cz": "konvice",
       "sk": "konvice",
+      "en": "kettle",
       "czph": "ká tom nám",
       "skph": "ká tom nám",
       "syllables": [
@@ -199,6 +207,7 @@
       "th": "กระทะ",
       "cz": "pánev na pečení",
       "sk": "panvica na pečenie",
+      "en": "baking pan",
       "czph": "kratha",
       "skph": "kratha",
       "syllables": [
@@ -241,6 +250,7 @@
       "th": "เตาไมโครเวฟ",
       "cz": "mikrovlnná trouba",
       "sk": "mikrovlnná trouba",
+      "en": "microwave",
       "czph": "tau majkhró vép",
       "skph": "tau majkhró vép",
       "syllables": [
@@ -283,6 +293,7 @@
       "th": "ครก",
       "cz": "moždíř",
       "sk": "mlynček",
+      "en": "Potential",
       "czph": "khrok",
       "skph": "khrok",
       "syllables": [
@@ -301,6 +312,7 @@
       "th": "สาก",
       "cz": "dřevěný tlouk",
       "sk": "drevený tlouč",
+      "en": "Wood fat",
       "czph": "sák",
       "skph": "sák",
       "syllables": [
@@ -319,6 +331,7 @@
       "th": "หม้อหุงข้าวไฟฟา",
       "cz": "el. hrnec na rýži",
       "sk": "el. hrniec na ryžu",
+      "en": "rice pot",
       "czph": "mó hung kháu fajfá",
       "skph": "mó hung kháu fajfá",
       "syllables": [
@@ -369,6 +382,7 @@
       "th": "เขียง",
       "cz": "prkénko na krájení",
       "sk": "doska na krájanie",
+      "en": "cutting board",
       "czph": "khyjang",
       "skph": "khyjang",
       "syllables": [
@@ -387,6 +401,7 @@
       "th": "นํ้าส้มสายช ู",
       "cz": "ocet",
       "sk": "ocot",
+      "en": "vinegar",
       "czph": "nám som sájčú",
       "skph": "nám som sájčú",
       "syllables": [
@@ -437,6 +452,7 @@
       "th": "มํ้าปลา",
       "cz": "rybí omáčka",
       "sk": "rybí omáčka",
+      "en": "fish sauce",
       "czph": "nám plá",
       "skph": "nám plá",
       "syllables": [
@@ -463,6 +479,7 @@
       "th": "ซีอวิ๊ ญี่ปุ็น",
       "cz": "sojová omáčka",
       "sk": "sójová omáčka",
+      "en": "Soya sauce",
       "czph": "sí íju jípun",
       "skph": "sí íju jípun",
       "syllables": [
@@ -521,6 +538,7 @@
       "th": "ซ้อส",
       "cz": "omáčka (obecně)",
       "sk": "omáčka (všeobecne)",
+      "en": "Sauce (in general)",
       "czph": "sót",
       "skph": "sót",
       "syllables": [
@@ -547,6 +565,7 @@
       "th": "มีด",
       "cz": "nůž",
       "sk": "nôž",
+      "en": "knife",
       "czph": "mít",
       "skph": "mít",
       "syllables": [
@@ -565,6 +584,7 @@
       "th": "เตาปู๊งขนมปัง",
       "cz": "toustovač",
       "sk": "toastovač",
+      "en": "Toaster",
       "czph": "tau ping khanom pang",
       "skph": "tau ping khanom pang",
       "syllables": [
@@ -607,6 +627,7 @@
       "th": "ชั้นวางของ",
       "cz": "police",
       "sk": "polica",
+      "en": "shelves",
       "czph": "čán váng khóng",
       "skph": "čán váng khóng",
       "syllables": [
@@ -643,6 +664,7 @@
       "th": "ฉันกำลังทำอาหารในห้องครัวค่ะ",
       "cz": "Právě vařím v kuchyni.",
       "sk": "Práve varím v kuchyni.",
+      "en": "I'm cooking in the kitchen right now.",
       "czph": "čan kam lang tham á hán naj hóng khrúa kha",
       "skph": "čan kam lang tham á hán naj hóng khrúa kha"
     },
@@ -651,6 +673,7 @@
       "th": "ตู้เย็นมีน้ำเย็นไหมครับ",
       "cz": "Je v lednici studená voda?",
       "sk": "Je v chladničke studená voda?",
+      "en": "Is the fridge cold water?",
       "czph": "tú jen mí nam jen maj khrap",
       "skph": "tú jen mí nam jen maj khrap"
     },
@@ -659,6 +682,7 @@
       "th": "จานอยู่บนโต๊ะกินข้าว",
       "cz": "Talíře jsou na jídelním stole.",
       "sk": "Taniere sú na jedálenskom stole.",
+      "en": "The plates are on the dining table.",
       "czph": "džán jú bon to kin kháu",
       "skph": "džán jú bon to kin kháu"
     },
@@ -667,6 +691,7 @@
       "th": "ช่วยล้างแก้วให้หน่อยค่ะ",
       "cz": "Prosím, umyj sklenice.",
       "sk": "Prosím, umy poháre.",
+      "en": "Please wash the glasses.",
       "czph": "čuaj láng kaéu haj nój kha",
       "skph": "čuaj láng kaéu haj nój kha"
     },
@@ -675,6 +700,7 @@
       "th": "เตาแก๊สใช้งานได้ดีครับ",
       "cz": "Plynový sporák funguje dobře.",
       "sk": "Plynový sporák funguje dobre.",
+      "en": "The gas cooker works fine.",
       "czph": "tau két čaj gán daj dý khrap",
       "skph": "tau két čaj gán daj dý khrap"
     }

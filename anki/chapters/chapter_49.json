@@ -2,6 +2,7 @@
   "id": 49,
   "blockId": 5,
   "name": "Cestování",
+  "name_en": "Travel",
   "orderIndex": 48,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "การท่องเที่ยว",
       "cz": "cestování",
       "sk": "cestovanie",
+      "en": "travel",
       "czph": "kán thóng thýjau",
       "skph": "kán thóng thýjau",
       "syllables": [
@@ -43,6 +45,7 @@
       "th": "ภูเขา",
       "cz": "hora",
       "sk": "hora",
+      "en": "Mountain",
       "czph": "phúkhao",
       "skph": "phúkhao",
       "syllables": [
@@ -69,6 +72,7 @@
       "th": "นํ้าตก",
       "cz": "vodopád",
       "sk": "vodopád",
+      "en": "waterfall",
       "czph": "nám tok",
       "skph": "nám tok",
       "syllables": [
@@ -95,6 +99,7 @@
       "th": "ป็า",
       "cz": "les",
       "sk": "les",
+      "en": "forest",
       "czph": "pá",
       "skph": "pá",
       "syllables": [
@@ -113,6 +118,7 @@
       "th": "ที่ราบสูง",
       "cz": "plošina (náhorní)",
       "sk": "platnica (horská)",
+      "en": "platform (upper)",
       "czph": "thý ráp súng",
       "skph": "thý ráp súng",
       "syllables": [
@@ -147,6 +153,7 @@
       "th": "แม่นํ้า",
       "cz": "řeka",
       "sk": "rieka",
+      "en": "River",
       "czph": "mé nám",
       "skph": "mé nám",
       "syllables": [
@@ -173,6 +180,7 @@
       "th": "ไร่",
       "cz": "pole",
       "sk": "pole",
+      "en": "Field",
       "czph": "raj",
       "skph": "raj",
       "syllables": [
@@ -191,6 +199,7 @@
       "th": "ทุงนา",
       "cz": "pole rýžové",
       "sk": "ryžové pole",
+      "en": "Rice field",
       "czph": "thung ná",
       "skph": "thung ná",
       "syllables": [
@@ -225,6 +234,7 @@
       "th": "ต้นไม้",
       "cz": "strom",
       "sk": "strom",
+      "en": "Tree",
       "czph": "ton máj",
       "skph": "ton máj",
       "syllables": [
@@ -251,6 +261,7 @@
       "th": "ทะเลสาบ",
       "cz": "jezero",
       "sk": "jazero",
+      "en": "Lake",
       "czph": "thalé sáp",
       "skph": "thalé sáp",
       "syllables": [
@@ -293,6 +304,7 @@
       "th": "เขื่อน",
       "cz": "hráz",
       "sk": "hráz",
+      "en": "barrier",
       "czph": "khúan",
       "skph": "khúan",
       "syllables": [
@@ -311,6 +323,7 @@
       "th": "โรงไฟฟา",
       "cz": "elektrárna",
       "sk": "elektráreň",
+      "en": "Power plant",
       "czph": "róng faj fá",
       "skph": "róng faj fá",
       "syllables": [
@@ -345,6 +358,7 @@
       "th": "ทะเล",
       "cz": "moře",
       "sk": "more",
+      "en": "Sea",
       "czph": "thalé",
       "skph": "thalé",
       "syllables": [
@@ -379,6 +393,7 @@
       "th": "หาดทราย",
       "cz": "pláž",
       "sk": "pláž",
+      "en": "beach",
       "czph": "hát sáj",
       "skph": "hát sáj",
       "syllables": [
@@ -413,6 +428,7 @@
       "th": "ทราย",
       "cz": "písek",
       "sk": "písek",
+      "en": "sand",
       "czph": "sáj",
       "skph": "sáj",
       "syllables": [
@@ -439,6 +455,7 @@
       "th": "โขดหิน",
       "cz": "kámen, balvan",
       "sk": "kameň, balvan",
+      "en": "stone, boulder",
       "czph": "khót hyn",
       "skph": "khót hyn",
       "syllables": [
@@ -465,6 +482,7 @@
       "th": "เปลือกหอย",
       "cz": "ulita ústřice",
       "sk": "ulita ústrice",
+      "en": "oyster shell",
       "czph": "plúak hój",
       "skph": "plúak hój",
       "syllables": [
@@ -491,6 +509,7 @@
       "th": "คลื่น",
       "cz": "vlna",
       "sk": "vlna",
+      "en": "wool",
       "czph": "khlún",
       "skph": "khlún",
       "syllables": [
@@ -509,6 +528,7 @@
       "th": "นํ้าทะเล",
       "cz": "mořská voda",
       "sk": "morská voda",
+      "en": "sea water",
       "czph": "nám thalé",
       "skph": "nám thalé",
       "syllables": [
@@ -551,6 +571,7 @@
       "th": "หน้ผา",
       "cz": "útes, skalní stěna",
       "sk": "útes, skalná stena",
+      "en": "cliff, rock wall",
       "czph": "ná phá",
       "skph": "ná phá",
       "syllables": [
@@ -579,6 +600,7 @@
       "th": "ฉันอยากไปเที่ยวทะเลที่ภูเก็ตค่ะ",
       "cz": "Chci jet na dovolenou k moři na Phuket.",
       "sk": "Chcem ísť na dovolenku k moru na Phuket.",
+      "en": "I want to go to Phuket for a holiday.",
       "czph": "čan ják paj thiau thalé thí phúket kha",
       "skph": "čan ják paj thiau thalé thí phúket kha"
     },
@@ -587,6 +609,7 @@
       "th": "เราจะเดินทางโดยเครื่องบินครับ",
       "cz": "Budeme cestovat letadlem.",
       "sk": "Budeme cestovať lietadlom.",
+      "en": "We're going on a plane.",
       "czph": "rao dža dön tháng dój khrúang bin khrap",
       "skph": "rao dža dön tháng dój khrúang bin khrap"
     },
@@ -595,6 +618,7 @@
       "th": "คุณมีพาสปอร์ตไหมคะ",
       "cz": "Máte cestovní pas?",
       "sk": "Máte cestovný pas?",
+      "en": "Do you have a passport?",
       "czph": "khun mí páspórt maj kha",
       "skph": "khun mí páspórt maj kha"
     },
@@ -603,6 +627,7 @@
       "th": "การเดินทางสนุกมากครับ",
       "cz": "Cesta byla velmi zábavná.",
       "sk": "Cesta bola veľmi zábavná.",
+      "en": "The road was very fun.",
       "czph": "kán dön tháng sanuk mák khrap",
       "skph": "kán dön tháng sanuk mák khrap"
     },
@@ -611,6 +636,7 @@
       "th": "ฉันทำกระเป๋าเดินทางหายค่ะ",
       "cz": "Ztratila jsem zavazadlo.",
       "sk": "Stratila som batožinu.",
+      "en": "I lost my luggage.",
       "czph": "čan tham krapau dön tháng háj kha",
       "skph": "čan tham krapau dön tháng háj kha"
     }

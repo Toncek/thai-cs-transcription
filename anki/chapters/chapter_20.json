@@ -2,6 +2,7 @@
   "id": 20,
   "blockId": 2,
   "name": "Čas",
+  "name_en": "Time",
   "orderIndex": 19,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "เวลา",
       "cz": "čas",
       "sk": "čas",
+      "en": "Time",
       "czph": "velá",
       "skph": "velá",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "นาฬิกา",
       "cz": "hodiny (nky) (…hodin)",
       "sk": "hodiny (nky) (…hodín)",
+      "en": "(hours) (... hours)",
       "czph": "náliká",
       "skph": "náliká",
       "syllables": [
@@ -69,6 +72,7 @@
       "th": "ชั่วโนง",
       "cz": "hodina",
       "sk": "hodina",
+      "en": "hour",
       "czph": "čúa móng",
       "skph": "čúa móng",
       "syllables": [
@@ -103,6 +107,7 @@
       "th": "นาที",
       "cz": "minuta",
       "sk": "minúta",
+      "en": "minute",
       "czph": "náthý",
       "skph": "náthý",
       "syllables": [
@@ -129,6 +134,7 @@
       "th": "วินาที",
       "cz": "vteřina",
       "sk": "sekunda",
+      "en": "One second",
       "czph": "vináthý",
       "skph": "vináthý",
       "syllables": [
@@ -163,6 +169,7 @@
       "th": "ตีหนฃ่ง",
       "cz": "jedna hodina",
       "sk": "jedna hodina",
+      "en": "One hour",
       "czph": "tý nung",
       "skph": "tý nung",
       "syllables": [
@@ -197,6 +204,7 @@
       "th": "ตีสอง",
       "cz": "dvě hodiny",
       "sk": "dve hodiny",
+      "en": "2 hours",
       "czph": "tý sóng",
       "skph": "tý sóng",
       "syllables": [
@@ -223,6 +231,7 @@
       "th": "ตีสาม",
       "cz": "tři hodiny",
       "sk": "tři hodiny",
+      "en": "Three hours",
       "czph": "tý sám",
       "skph": "tý sám",
       "syllables": [
@@ -249,6 +258,7 @@
       "th": "ตีสี",
       "cz": "čtyři hodiny",
       "sk": "štyri hodiny",
+      "en": "Four hours",
       "czph": "tý sí",
       "skph": "tý sí",
       "syllables": [
@@ -275,6 +285,7 @@
       "th": "ตีห้า",
       "cz": "pět hodin",
       "sk": "päť hodín",
+      "en": "5 hours",
       "czph": "tý há",
       "skph": "tý há",
       "syllables": [
@@ -301,6 +312,7 @@
       "th": "หกโมงเช้า",
       "cz": "šest hodin",
       "sk": "šesť hodín",
+      "en": "6 hours",
       "czph": "hok móng čau",
       "skph": "hok móng čau",
       "syllables": [
@@ -335,6 +347,7 @@
       "th": "เจ็ดโมงเช้า",
       "cz": "sedm hodin",
       "sk": "sedem hodín",
+      "en": "7 hours",
       "czph": "džet móng čau",
       "skph": "džet móng čau",
       "syllables": [
@@ -369,6 +382,7 @@
       "th": "แปดโมงเช้า",
       "cz": "osm hodin",
       "sk": "osem hodín",
+      "en": "8 hours",
       "czph": "paét móng čau",
       "skph": "paét móng čau",
       "syllables": [
@@ -403,6 +417,7 @@
       "th": "เก้าโมงเช้า",
       "cz": "devět hodin",
       "sk": "devět hodin",
+      "en": "9 hours",
       "czph": "kau móng čau",
       "skph": "kau móng čau",
       "syllables": [
@@ -437,6 +452,7 @@
       "th": "สิบโมงเช้า",
       "cz": "deset hodin",
       "sk": "desať hodín",
+      "en": "10 hours",
       "czph": "sip móng čau",
       "skph": "sip móng čau",
       "syllables": [
@@ -471,6 +487,7 @@
       "th": "สิบเอ็ดโมงเช้า",
       "cz": "jedenáct hodin",
       "sk": "jedenásť hodín",
+      "en": "11 hours",
       "czph": "sip et móng čau",
       "skph": "sip et móng čau",
       "syllables": [
@@ -513,6 +530,7 @@
       "th": "เทียง",
       "cz": "dvanáct hod., poledne",
       "sk": "dvanásť hod., polednie",
+      "en": "12: 00, noon",
       "czph": "thýjang",
       "skph": "thýjang",
       "syllables": [
@@ -539,6 +557,7 @@
       "th": "บ่ายโมง",
       "cz": "třináct hodin",
       "sk": "trinásť hodín",
+      "en": "13 hours",
       "czph": "báj móng",
       "skph": "báj móng",
       "syllables": [
@@ -565,6 +584,7 @@
       "th": "บ่ายสองโมง",
       "cz": "čtrnáct hodin",
       "sk": "štrnásť hodín",
+      "en": "14 hours",
       "czph": "báj sóng móng",
       "skph": "báj sóng móng",
       "syllables": [
@@ -599,6 +619,7 @@
       "th": "บ่ายสามโนง",
       "cz": "patnáct hodin",
       "sk": "patnáct hodin",
+      "en": "15 hours",
       "czph": "báj sám móng",
       "skph": "báj sám móng",
       "syllables": [
@@ -651,6 +672,7 @@
       "th": "คำนี้แปลว่าอะไรครับ",
       "cz": "Co znamená toto slovo?",
       "sk": "Čo znamená toto slovo?",
+      "en": "What does this word mean?",
       "czph": "kham ný pén vá a raj khrap",
       "skph": "kham ný pén vá a raj khrap"
     },
@@ -659,6 +681,7 @@
       "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
       "cz": "Učím se thajsky.",
       "sk": "Učím sa po thajsky.",
+      "en": "I'm learning Thai.",
       "czph": "čan kam lang rýjan phá sá thaj kha",
       "skph": "čan kam lang rýjan phá sá thaj kha"
     },
@@ -667,6 +690,7 @@
       "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
       "cz": "Thajská výslovnost je trochu těžká.",
       "sk": "Thajská výslovnosť je trochu ťažká.",
+      "en": "Thai pronunciation is a little heavy.",
       "czph": "phá sá thaj aok siang ják nyt nój",
       "skph": "phá sá thaj aok siang ják nyt nój"
     },
@@ -675,6 +699,7 @@
       "th": "ฉันเข้าใจแล้วครับ",
       "cz": "Už rozumím.",
       "sk": "Už rozumiem.",
+      "en": "I understand.",
       "czph": "čan khao džaj léu khrap",
       "skph": "čan khao džaj léu khrap"
     },
@@ -683,6 +708,7 @@
       "th": "ขอบคุณที่สอนฉันค่ะ",
       "cz": "Děkuji, že mě učíte.",
       "sk": "Ďakujem, že ma učíte.",
+      "en": "Thank you for teaching me.",
       "czph": "khóp khun thí són čan kha",
       "skph": "khóp khun thí són čan kha"
     }

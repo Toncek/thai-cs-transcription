@@ -2,6 +2,7 @@
   "id": 34,
   "blockId": 4,
   "name": "Úklid",
+  "name_en": "Cleaning",
   "orderIndex": 33,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ชําระล้าง",
       "cz": "úklid, praní",
       "sk": "upratovanie, pranie",
+      "en": "cleaning, washing",
       "czph": "čam ra láng",
       "skph": "čam ra láng",
       "syllables": [
@@ -51,6 +53,7 @@
       "th": "ที่รองรีด",
       "cz": "žehlící prkno",
       "sk": "žehliaca doska",
+      "en": "ironing board",
       "czph": "thý róng rýt",
       "skph": "thý róng rýt",
       "syllables": [
@@ -85,6 +88,7 @@
       "th": "เครื่องซักผ้า",
       "cz": "pračka",
       "sk": "pračka",
+      "en": "washing machine",
       "czph": "khrúang sak phá",
       "skph": "khrúang sak phá",
       "syllables": [
@@ -119,6 +123,7 @@
       "th": "เครื่องอบผ้า",
       "cz": "ždímačka",
       "sk": "šťavač",
+      "en": "Pitcher",
       "czph": "khrúang op phá",
       "skph": "khrúang op phá",
       "syllables": [
@@ -153,6 +158,7 @@
       "th": "ถังนํ้า",
       "cz": "vědro, kbelík",
       "sk": "vedro, kýbeľ",
+      "en": "bucket, bucket",
       "czph": "tháng nám",
       "skph": "tháng nám",
       "syllables": [
@@ -179,6 +185,7 @@
       "th": "ไม้กวาด",
       "cz": "koště, smeták",
       "sk": "metla, zametač",
+      "en": "broom, broom",
       "czph": "máj kvát",
       "skph": "máj kvát",
       "syllables": [
@@ -205,6 +212,7 @@
       "th": "ไม้ฦ๊พึ้น",
       "cz": "mop (hadrový smeták)",
       "sk": "mop (handrový zametač)",
+      "en": "mop",
       "czph": "máj thú phún",
       "skph": "máj thú phún",
       "syllables": [
@@ -239,6 +247,7 @@
       "th": "ไม้ขนไก่",
       "cz": "smeták z peří",
       "sk": "zametač z pier",
+      "en": "feathers broom",
       "czph": "máj khon kaj",
       "skph": "máj khon kaj",
       "syllables": [
@@ -273,6 +282,7 @@
       "th": "เตารีด",
       "cz": "žehlička",
       "sk": "žehlička",
+      "en": "iron",
       "czph": "tau rýt",
       "skph": "tau rýt",
       "syllables": [
@@ -299,6 +309,7 @@
       "th": "แปรง",
       "cz": "kartáč",
       "sk": "kefa",
+      "en": "brush",
       "czph": "préng",
       "skph": "préng",
       "syllables": [
@@ -317,6 +328,7 @@
       "th": "ผ้าขี้ริ้ว",
       "cz": "hadr (na mytí)",
       "sk": "handra (na umývanie)",
+      "en": "cloth (for washing)",
       "czph": "phá khý ryu",
       "skph": "phá khý ryu",
       "syllables": [
@@ -351,6 +363,7 @@
       "th": "ไม้หนีบผ้า",
       "cz": "kolík na prádlo",
       "sk": "špendlík na prádlo",
+      "en": "laundry pin",
       "czph": "máj nýp phá",
       "skph": "máj nýp phá",
       "syllables": [
@@ -385,6 +398,7 @@
       "th": "เครื่องดูดฝุ็น",
       "cz": "vysavač",
       "sk": "vysávač",
+      "en": "vacuum cleaner",
       "czph": "khrúang dút fun",
       "skph": "khrúang dút fun",
       "syllables": [
@@ -419,6 +433,7 @@
       "th": "ที่ตักผง",
       "cz": "lopatka na smetí",
       "sk": "lopatka na smetí",
+      "en": "waste shovel",
       "czph": "thý tak phong",
       "skph": "thý tak phong",
       "syllables": [
@@ -453,6 +468,7 @@
       "th": "สายยาง",
       "cz": "hadice",
       "sk": "hadice",
+      "en": "Hose",
       "czph": "sáj jáng",
       "skph": "sáj jáng",
       "syllables": [
@@ -479,6 +495,7 @@
       "th": "นํ้ายาฟอกขาว",
       "cz": "bělicí prostředek",
       "sk": "bieliaci prostriedok",
+      "en": "bleaching agent",
       "czph": "nám já fók kháu",
       "skph": "nám já fók kháu",
       "syllables": [
@@ -521,6 +538,7 @@
       "th": "สเปรย์อัดกลีบ",
       "cz": "rozprašovač",
       "sk": "rozprašovač",
+      "en": "sprayer",
       "czph": "sapré at klíp",
       "skph": "sapré at klíp",
       "syllables": [
@@ -563,6 +581,7 @@
       "th": "นํ้ายาซักแห้ง",
       "cz": "suchý čistič (chem.)",
       "sk": "suchý čistič (chem.)",
+      "en": "Dry cleaner (chem.)",
       "czph": "nám já sak héng",
       "skph": "nám já sak héng",
       "syllables": [
@@ -605,6 +624,7 @@
       "th": "นํ้ายาเช็ดกระจก",
       "cz": "čistič oken (chem.)",
       "sk": "čistič okien (chem.)",
+      "en": "window cleaner (chem.)",
       "czph": "nám já čet kradžok",
       "skph": "nám já čet kradžok",
       "syllables": [
@@ -663,6 +683,7 @@
       "th": "นํ้ายาปรับผ้านุ่ม",
       "cz": "změkčovadlo (chem.)",
       "sk": "zmierňovač (chem.)",
+      "en": "plasticiser (chem.)",
       "czph": "nam já prap phá num",
       "skph": "nam já prap phá num",
       "syllables": [
@@ -715,6 +736,7 @@
       "th": "ฉันกำลังกวาดพื้นอยู่ค่ะ",
       "cz": "Právě zametám podlahu.",
       "sk": "Práve zametám podlahu.",
+      "en": "I'm sweeping the floor right now.",
       "czph": "čan kam lang kvát phún jú kha",
       "skph": "čan kam lang kvát phún jú kha"
     },
@@ -723,6 +745,7 @@
       "th": "คุณช่วยถูบ้านหน่อยได้ไหมครับ",
       "cz": "Můžeš, prosím, vytřít dům?",
       "sk": "Môžeš, prosím, zotrieť dom?",
+      "en": "Can you please clean the house?",
       "czph": "khun čuaj thú bán nój daj maj khrap",
       "skph": "khun čuaj thú bán nój daj maj khrap"
     },
@@ -731,6 +754,7 @@
       "th": "ถังขยะเต็มแล้ว",
       "cz": "Odpadkový koš je plný.",
       "sk": "Odpadkový kôš je plný.",
+      "en": "The trash can is full.",
       "czph": "thang khaja tem léu",
       "skph": "thang khaja tem léu"
     },
@@ -739,6 +763,7 @@
       "th": "ไม้กวาดอยู่หลังประตูค่ะ",
       "cz": "Koště je za dveřmi.",
       "sk": "Metla je za dverami.",
+      "en": "The broom is at the door.",
       "czph": "máj kvát jú lang pona tú kha",
       "skph": "máj kvát jú lang pona tú kha"
     },
@@ -747,6 +772,7 @@
       "th": "เราต้องล้างจานทุกวันครับ",
       "cz": "Musíme mýt nádobí každý den.",
       "sk": "Musíme umývať riad každý deň.",
+      "en": "We have to wash dishes every day.",
       "czph": "rao tóng láng džán thuk van khrap",
       "skph": "rao tóng láng džán thuk van khrap"
     }

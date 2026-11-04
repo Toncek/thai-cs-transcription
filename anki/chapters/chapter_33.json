@@ -2,6 +2,7 @@
   "id": 33,
   "blockId": 4,
   "name": "Koupelna",
+  "name_en": "Bathroom",
   "orderIndex": 32,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ห้องนํ้า",
       "cz": "koupelna",
       "sk": "kúpeľňa",
+      "en": "bathroom",
       "czph": "hóng nám",
       "skph": "hóng nám",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "อ่างอาบนํ้า",
       "cz": "vana",
       "sk": "vaňa",
+      "en": "bath",
       "czph": "áng ápnám",
       "skph": "áng ápnám",
       "syllables": [
@@ -77,6 +80,7 @@
       "th": "ก๊อกปรับทางนํ้า",
       "cz": "kohoutek (vodovodní)",
       "sk": "kohoutek (vodovodní)",
+      "en": "tap (tap)",
       "czph": "kók phrap thang nám",
       "skph": "kók phrap thang nám",
       "syllables": [
@@ -119,6 +123,7 @@
       "th": "จุก",
       "cz": "zátka, špunt",
       "sk": "zátka, kolík",
+      "en": "stopper",
       "czph": "džuk",
       "skph": "džuk",
       "syllables": [
@@ -137,6 +142,7 @@
       "th": "ท่อนํ้าทิ้ง",
       "cz": "odpad (např. u vany)",
       "sk": "odpad (napr. pri vani)",
+      "en": "waste (e.g. in the case of a bath)",
       "czph": "thó nám thyg",
       "skph": "thó nám thyg",
       "syllables": [
@@ -171,6 +177,7 @@
       "th": "ฝกบัว",
       "cz": "sprcha (hlavice,tryska)",
       "sk": "sprcha (hlavice, tryska)",
+      "en": "shower (head, nozzle)",
       "czph": "fak bua",
       "skph": "fak bua",
       "syllables": [
@@ -197,6 +204,7 @@
       "th": "สปู็",
       "cz": "mýdlo",
       "sk": "mydlo",
+      "en": "soap",
       "czph": "sabú",
       "skph": "sabú",
       "syllables": [
@@ -231,6 +239,7 @@
       "th": "ฟองนํ้า",
       "cz": "houba (mycí)",
       "sk": "hubka (čistiaca)",
+      "en": "Fungi",
       "czph": "fóng nám",
       "skph": "fóng nám",
       "syllables": [
@@ -257,6 +266,7 @@
       "th": "แปรงขัดเล็บ",
       "cz": "kartáček (na nehty)",
       "sk": "kartáček (na nehty)",
+      "en": "brush (for nails)",
       "czph": "préng khat lep",
       "skph": "préng khat lep",
       "syllables": [
@@ -291,6 +301,7 @@
       "th": "โลชั่น",
       "cz": "pleťová voda (lotion)",
       "sk": "pleťová voda (lotion)",
+      "en": "Lotion water",
       "czph": "lóčan",
       "skph": "lóčan",
       "syllables": [
@@ -317,6 +328,7 @@
       "th": "สบู่หลว",
       "cz": "mýdlo (tekuté)",
       "sk": "mydlo (tekuté)",
+      "en": "Soap (liquid)",
       "czph": "sabú léu",
       "skph": "sabú léu",
       "syllables": [
@@ -359,6 +371,7 @@
       "th": "ครีมนวดผม",
       "cz": "kondicionér (na vlasy)",
       "sk": "kondicionér (na vlasy)",
+      "en": "conditioner (for hair)",
       "czph": "khrým nuat phom",
       "skph": "khrým nuat phom",
       "syllables": [
@@ -393,6 +406,7 @@
       "th": "แชมพู",
       "cz": "šampón",
       "sk": "šampón",
+      "en": "shampoo",
       "czph": "čemphú",
       "skph": "čemphú",
       "syllables": [
@@ -419,6 +433,7 @@
       "th": "ม่านห้องนํ้า",
       "cz": "závěs okolo sprchy",
       "sk": "záves okolo sprchy",
+      "en": "curtain around the shower",
       "czph": "mán hóng nám",
       "skph": "mán hóng nám",
       "syllables": [
@@ -453,6 +468,7 @@
       "th": "ราวผ้าม่าน",
       "cz": "tyč na závěs",
       "sk": "tyč na závěs",
+      "en": "curtain rod",
       "czph": "ráu phá mán",
       "skph": "ráu phá mán",
       "syllables": [
@@ -487,6 +503,7 @@
       "th": "กระจก",
       "cz": "zrcadlo",
       "sk": "zrkadlo",
+      "en": "mirror",
       "czph": "kradžok",
       "skph": "kradžok",
       "syllables": [
@@ -521,6 +538,7 @@
       "th": "แปรงโกมหนวด",
       "cz": "štětka na holení",
       "sk": "štetka na holenie",
+      "en": "shaving brush",
       "czph": "préng kón nuat",
       "skph": "préng kón nuat",
       "syllables": [
@@ -563,6 +581,7 @@
       "th": "ยาสีฟัน",
       "cz": "pasta na zuby",
       "sk": "zubná pasta",
+      "en": "toothpaste",
       "czph": "já sí fan",
       "skph": "já sí fan",
       "syllables": [
@@ -597,6 +616,7 @@
       "th": "แปรงสีฟัน",
       "cz": "kartáček na zuby",
       "sk": "zubná kefka",
+      "en": "Toothbrush",
       "czph": "préng sí fan",
       "skph": "préng sí fan",
       "syllables": [
@@ -631,6 +651,7 @@
       "th": "มีดโกน",
       "cz": "holicí strojek",
       "sk": "holiaci strojček",
+      "en": "razor blade",
       "czph": "mít kón",
       "skph": "mít kón",
       "syllables": [
@@ -659,6 +680,7 @@
       "th": "ห้องน้ำอยู่ทางไหนครับ",
       "cz": "Kde je koupelna?",
       "sk": "Kde je kúpeľňa?",
+      "en": "Where's the bathroom?",
       "czph": "hóng nam jú tháng naj khrap",
       "skph": "hóng nam jú tháng naj khrap"
     },
@@ -667,6 +689,7 @@
       "th": "ฉันกำลังจะไปอาบน้ำค่ะ",
       "cz": "Jdu se osprchovat.",
       "sk": "Idem sa osprchovať.",
+      "en": "I'm going to take a shower.",
       "czph": "čan kam lang dža paj áp nam kha",
       "skph": "čan kam lang dža paj áp nam kha"
     },
@@ -675,6 +698,7 @@
       "th": "สบู่อยู่ในตู้ครับ",
       "cz": "Mýdlo je ve skříňce.",
       "sk": "Mydlo je v skrinke.",
+      "en": "Soap's in the locker.",
       "czph": "sabú jú naj tú khrap",
       "skph": "sabú jú naj tú khrap"
     },
@@ -683,6 +707,7 @@
       "th": "ขอยืมผ้าเช็ดตัวหน่อยได้ไหม",
       "cz": "Mohu si půjčit ručník?",
       "sk": "Môžem si požičať uterák?",
+      "en": "Can I borrow a towel?",
       "czph": "khó júm phá čet tua nój daj maj",
       "skph": "khó júm phá čet tua nój daj maj"
     },
@@ -691,6 +716,7 @@
       "th": "ยาสีฟันหมดแล้วค่ะ",
       "cz": "Zubní pasta došla.",
       "sk": "Zubná pasta došla.",
+      "en": "We're out of toothpaste.",
       "czph": "já sí fan mot léu kha",
       "skph": "já sí fan mot léu kha"
     }

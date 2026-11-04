@@ -2,6 +2,7 @@
   "id": 5,
   "blockId": 1,
   "name": "Jídlo a pití",
+  "name_en": "Food and drink",
   "orderIndex": 4,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "อาหาร",
       "cz": "jídlo",
       "sk": "jedlo",
+      "en": "food",
       "czph": "á hán",
       "skph": "á hán",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "น้ำ",
       "cz": "voda",
       "sk": "voda",
+      "en": "water",
       "czph": "nam",
       "skph": "nam",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "ข้าว",
       "cz": "rýže",
       "sk": "ryža",
+      "en": "Rice",
       "czph": "kháu",
       "skph": "kháu",
       "syllables": [
@@ -71,6 +75,7 @@
       "th": "กิน",
       "cz": "jíst",
       "sk": "jesť",
+      "en": "eat",
       "czph": "kin",
       "skph": "kin",
       "syllables": [
@@ -89,6 +94,7 @@
       "th": "ดื่ม",
       "cz": "pít",
       "sk": "piť",
+      "en": "drink",
       "czph": "dúm",
       "skph": "dúm",
       "syllables": [
@@ -107,6 +113,7 @@
       "th": "อร่อย",
       "cz": "chutný",
       "sk": "chutný",
+      "en": "tasty",
       "czph": "arój",
       "skph": "arój",
       "syllables": [
@@ -133,6 +140,7 @@
       "th": "เผ็ด",
       "cz": "pálivý",
       "sk": "pikantný",
+      "en": "hot",
       "czph": "phet",
       "skph": "phet",
       "syllables": [
@@ -151,6 +159,7 @@
       "th": "หวาน",
       "cz": "sladký",
       "sk": "sladký",
+      "en": "Sweet",
       "czph": "ván",
       "skph": "ván",
       "syllables": [
@@ -169,6 +178,7 @@
       "th": "เค็ม",
       "cz": "slaný",
       "sk": "slaný",
+      "en": "Salty",
       "czph": "khem",
       "skph": "khem",
       "syllables": [
@@ -187,6 +197,7 @@
       "th": "เปรี้ยว",
       "cz": "kyselý",
       "sk": "kyslý",
+      "en": "Acid",
       "czph": "pryjao",
       "skph": "pryjao",
       "syllables": [
@@ -205,6 +216,7 @@
       "th": "หมู",
       "cz": "vepřové",
       "sk": "bravčové",
+      "en": "Pork",
       "czph": "mú",
       "skph": "mú",
       "syllables": [
@@ -223,6 +235,7 @@
       "th": "ไก่",
       "cz": "kuřecí",
       "sk": "kuracie",
+      "en": "chicken",
       "czph": "kaj",
       "skph": "kaj",
       "syllables": [
@@ -241,6 +254,7 @@
       "th": "ปลา",
       "cz": "ryba",
       "sk": "ryba",
+      "en": "Fish",
       "czph": "plá",
       "skph": "plá",
       "syllables": [
@@ -259,6 +273,7 @@
       "th": "ผัก",
       "cz": "zelenina",
       "sk": "zelenina",
+      "en": "vegetables",
       "czph": "phak",
       "skph": "phak",
       "syllables": [
@@ -277,6 +292,7 @@
       "th": "ผลไม้",
       "cz": "ovoce",
       "sk": "ovocie",
+      "en": "Fruit",
       "czph": "phonlamáj",
       "skph": "phonlamáj",
       "syllables": [
@@ -303,6 +319,7 @@
       "th": "กาแฟ",
       "cz": "káva",
       "sk": "káva",
+      "en": "coffee",
       "czph": "ká fé",
       "skph": "ká fé",
       "syllables": [
@@ -329,6 +346,7 @@
       "th": "ชา",
       "cz": "čaj",
       "sk": "čaj",
+      "en": "Tea",
       "czph": "čá",
       "skph": "čá",
       "syllables": [
@@ -347,6 +365,7 @@
       "th": "หิว",
       "cz": "mít hlad",
       "sk": "byť hladný",
+      "en": "be hungry",
       "czph": "hiu",
       "skph": "hiu",
       "syllables": [
@@ -365,6 +384,7 @@
       "th": "อิ่ม",
       "cz": "být sytý",
       "sk": "byť sýty",
+      "en": "be saturated",
       "czph": "im",
       "skph": "im",
       "syllables": [
@@ -383,6 +403,7 @@
       "th": "ร้านอาหาร",
       "cz": "restaurace",
       "sk": "reštaurácia",
+      "en": "restaurant",
       "czph": "rán á hán",
       "skph": "rán á hán",
       "syllables": [
@@ -419,6 +440,7 @@
       "th": "ฉันหิวข้าว",
       "cz": "Mám hlad.",
       "sk": "Som hladný.",
+      "en": "I'm hungry.",
       "czph": "čan hiu kháu",
       "skph": "čan hiu kháu"
     },
@@ -427,6 +449,7 @@
       "th": "อาหารอร่อยมาก",
       "cz": "Jídlo je velmi chutné.",
       "sk": "Jedlo je veľmi chutné.",
+      "en": "The food is very tasty.",
       "czph": "á hán arój mák",
       "skph": "á hán arój mák"
     },
@@ -435,6 +458,7 @@
       "th": "ผมไม่กินเผ็ด",
       "cz": "Nejím pálivé.",
       "sk": "Nejem pikantné.",
+      "en": "I don't eat hot.",
       "czph": "phom maj kin phet",
       "skph": "phom maj kin phet"
     },
@@ -443,6 +467,7 @@
       "th": "ขอน้ำครับ",
       "cz": "Prosím vodu.",
       "sk": "Prosím vodu.",
+      "en": "Water, please.",
       "czph": "khó nam khrap",
       "skph": "khó nam khrap"
     },
@@ -451,6 +476,7 @@
       "th": "ฉันชอบผลไม้",
       "cz": "Mám ráda ovoce.",
       "sk": "Mám rada ovocie.",
+      "en": "I like fruit.",
       "czph": "čan čóp phonlamáj",
       "skph": "čan čóp phonlamáj"
     },
@@ -459,6 +485,7 @@
       "th": "กาแฟร้อน",
       "cz": "Horká káva.",
       "sk": "Horúca káva.",
+      "en": "Hot coffee.",
       "czph": "ká fé rón",
       "skph": "ká fé rón"
     },
@@ -467,6 +494,7 @@
       "th": "กินข้าวกับไก่",
       "cz": "Jíst rýži s kuřecím.",
       "sk": "Jesť ryžu s kuracím.",
+      "en": "Eat rice with chicken.",
       "czph": "kin kháu kap kaj",
       "skph": "kin kháu kap kaj"
     },
@@ -475,6 +503,7 @@
       "th": "ปลาอร่อยไหม",
       "cz": "Je ryba dobrá?",
       "sk": "Je ryba dobrá?",
+      "en": "Is the fish good?",
       "czph": "plá arój maj",
       "skph": "plá arój maj"
     },
@@ -483,6 +512,7 @@
       "th": "ผมอิ่มแล้ว",
       "cz": "Jsem plný.",
       "sk": "Som plný.",
+      "en": "I'm full.",
       "czph": "phom im léu",
       "skph": "phom im léu"
     },
@@ -491,6 +521,7 @@
       "th": "ไปร้านอาหาร",
       "cz": "Jít do restaurace.",
       "sk": "Ísť do reštaurácie.",
+      "en": "Go to the restaurant.",
       "czph": "paj rán á hán",
       "skph": "paj rán á hán"
     }

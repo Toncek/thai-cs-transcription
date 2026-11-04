@@ -2,6 +2,7 @@
   "id": 7,
   "blockId": 1,
   "name": "Doprava",
+  "name_en": "Transport",
   "orderIndex": 6,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "รถ",
       "cz": "auto",
       "sk": "auto",
+      "en": "Car",
       "czph": "rot",
       "skph": "rot",
       "syllables": [
@@ -27,6 +29,7 @@
       "th": "รถเมล์",
       "cz": "autobus",
       "sk": "autobus",
+      "en": "bus",
       "czph": "rot mé",
       "skph": "rot mé",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "รถไฟ",
       "cz": "vlak",
       "sk": "vlak",
+      "en": "train",
       "czph": "rot faj",
       "skph": "rot faj",
       "syllables": [
@@ -79,6 +83,7 @@
       "th": "แท็กซี่",
       "cz": "taxi",
       "sk": "taxi",
+      "en": "taxi",
       "czph": "thek sí",
       "skph": "thek sí",
       "syllables": [
@@ -105,6 +110,7 @@
       "th": "เครื่องบิน",
       "cz": "letadlo",
       "sk": "lietadlo",
+      "en": "aircraft",
       "czph": "khrúang bin",
       "skph": "khrúang bin",
       "syllables": [
@@ -131,6 +137,7 @@
       "th": "ไป",
       "cz": "jít / jet",
       "sk": "ísť",
+      "en": "Go / Go",
       "czph": "paj",
       "skph": "paj",
       "syllables": [
@@ -149,6 +156,7 @@
       "th": "มา",
       "cz": "přijít",
       "sk": "prísť",
+      "en": "come",
       "czph": "má",
       "skph": "má",
       "syllables": [
@@ -167,6 +175,7 @@
       "th": "ซ้าย",
       "cz": "vlevo",
       "sk": "vľavo",
+      "en": "left",
       "czph": "sáj",
       "skph": "sáj",
       "syllables": [
@@ -185,6 +194,7 @@
       "th": "ขวา",
       "cz": "vpravo",
       "sk": "vpravo",
+      "en": "right",
       "czph": "kháu",
       "skph": "kháu",
       "syllables": [
@@ -203,6 +213,7 @@
       "th": "ตรงไป",
       "cz": "rovně",
       "sk": "rovno",
+      "en": "straight",
       "czph": "trong paj",
       "skph": "trong paj",
       "syllables": [
@@ -229,6 +240,7 @@
       "th": "ใกล้",
       "cz": "blízko",
       "sk": "blízko",
+      "en": "close",
       "czph": "klaj (vyslov klesající tón)",
       "skph": "klaj (vyslov klesající tón)",
       "syllables": [
@@ -247,6 +259,7 @@
       "th": "ไกล",
       "cz": "daleko",
       "sk": "ďaleko",
+      "en": "far",
       "czph": "klaj",
       "skph": "klaj",
       "syllables": [
@@ -265,6 +278,7 @@
       "th": "ที่ไหน",
       "cz": "kde",
       "sk": "kde",
+      "en": "where",
       "czph": "thí naj",
       "skph": "thí naj",
       "syllables": [
@@ -291,6 +305,7 @@
       "th": "ถนน",
       "cz": "ulice",
       "sk": "ulica",
+      "en": "street",
       "czph": "thanon",
       "skph": "thanon",
       "syllables": [
@@ -309,6 +324,7 @@
       "th": "สถานี",
       "cz": "stanice",
       "sk": "stanica",
+      "en": "Station",
       "czph": "sathá ný",
       "skph": "sathá ný",
       "syllables": [
@@ -343,6 +359,7 @@
       "th": "สนามบิน",
       "cz": "letiště",
       "sk": "letisko",
+      "en": "Airport",
       "czph": "sanám bin",
       "skph": "sanám bin",
       "syllables": [
@@ -377,6 +394,7 @@
       "th": "ขับรถ",
       "cz": "řídit",
       "sk": "šoférovať",
+      "en": "drive",
       "czph": "khap rot",
       "skph": "khap rot",
       "syllables": [
@@ -403,6 +421,7 @@
       "th": "เดิน",
       "cz": "chodit pěšky",
       "sk": "kráčať",
+      "en": "walk",
       "czph": "dön",
       "skph": "dön",
       "syllables": [
@@ -421,6 +440,7 @@
       "th": "จอด",
       "cz": "zastavit",
       "sk": "zastaviť",
+      "en": "Stop",
       "czph": "džót",
       "skph": "džót",
       "syllables": [
@@ -439,6 +459,7 @@
       "th": "ทาง",
       "cz": "cesta",
       "sk": "cesta",
+      "en": "path",
       "czph": "tháng",
       "skph": "tháng",
       "syllables": [
@@ -459,6 +480,7 @@
       "th": "รถไฟไปที่ไหน",
       "cz": "Kam jede vlak?",
       "sk": "Kam ide vlak?",
+      "en": "Where's the train going?",
       "czph": "rot faj paj thí naj",
       "skph": "rot faj paj thí naj"
     },
@@ -467,6 +489,7 @@
       "th": "สนามบินอยู่ไกลไหม",
       "cz": "Je letiště daleko?",
       "sk": "Je letisko ďaleko?",
+      "en": "Is the airport far away?",
       "czph": "sanám bin jú klaj maj",
       "skph": "sanám bin jú klaj maj"
     },
@@ -475,6 +498,7 @@
       "th": "สถานีอยู่ใกล้",
       "cz": "Stanice je blízko.",
       "sk": "Stanica je blízko.",
+      "en": "Station's close.",
       "czph": "sathá ný jú klaj (vyslov klesající tón)",
       "skph": "sathá ný jú klaj (vyslov klesající tón)"
     },
@@ -483,6 +507,7 @@
       "th": "เลี้ยวซ้าย",
       "cz": "Zahněte doleva.",
       "sk": "Odbočte doľava.",
+      "en": "Turn left.",
       "czph": "lyau sáj",
       "skph": "lyau sáj"
     },
@@ -491,6 +516,7 @@
       "th": "เลี้ยวขวา",
       "cz": "Zahněte doprava.",
       "sk": "Odbočte doprava.",
+      "en": "Turn right.",
       "czph": "lyau kháu",
       "skph": "lyau kháu"
     },
@@ -499,6 +525,7 @@
       "th": "เดินตรงไป",
       "cz": "Jděte rovně.",
       "sk": "Choďte rovno.",
+      "en": "Go straight.",
       "czph": "dön trong paj",
       "skph": "dön trong paj"
     },
@@ -507,6 +534,7 @@
       "th": "ผมขับรถ",
       "cz": "Řídím auto.",
       "sk": "Šoférujem auto.",
+      "en": "I drive a car.",
       "czph": "phom khap rot",
       "skph": "phom khap rot"
     },
@@ -515,6 +543,7 @@
       "th": "แท็กซี่มาแล้ว",
       "cz": "Taxík už přijel.",
       "sk": "Taxík už prišiel.",
+      "en": "The cab's arrived.",
       "czph": "thek sí má léu",
       "skph": "thek sí má léu"
     },
@@ -523,6 +552,7 @@
       "th": "จอดที่นี่ครับ",
       "cz": "Zastavte tady, prosím.",
       "sk": "Zastavte tu, prosím.",
+      "en": "Stop here, please.",
       "czph": "džót thí ný khrap",
       "skph": "džót thí ný khrap"
     },
@@ -531,6 +561,7 @@
       "th": "ไปรถเมล์",
       "cz": "Jet autobusem.",
       "sk": "Ísť autobusom.",
+      "en": "Take the bus.",
       "czph": "paj rot mé",
       "skph": "paj rot mé"
     }

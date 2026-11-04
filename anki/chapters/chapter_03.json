@@ -2,6 +2,7 @@
   "id": 3,
   "blockId": 1,
   "name": "Barvy",
+  "name_en": "Colours",
   "orderIndex": 2,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "สี",
       "cz": "barva",
       "sk": "farba",
+      "en": "colour",
       "czph": "sí",
       "skph": "sí",
       "syllables": [
@@ -27,6 +29,7 @@
       "th": "สีแดง",
       "cz": "červená",
       "sk": "červená",
+      "en": "red",
       "czph": "sí déng",
       "skph": "sí déng",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "สีน้ำเงิน",
       "cz": "modrá",
       "sk": "modrá",
+      "en": "blue",
       "czph": "sí nam gön",
       "skph": "sí nam gön",
       "syllables": [
@@ -87,6 +91,7 @@
       "th": "สีเขียว",
       "cz": "zelená",
       "sk": "zelená",
+      "en": "green",
       "czph": "sí khýjau",
       "skph": "sí khýjau",
       "syllables": [
@@ -113,6 +118,7 @@
       "th": "สีเหลือง",
       "cz": "žlutá",
       "sk": "žltá",
+      "en": "Yellow",
       "czph": "sí lúang",
       "skph": "sí lúang",
       "syllables": [
@@ -139,6 +145,7 @@
       "th": "สีดำ",
       "cz": "černá",
       "sk": "čierna",
+      "en": "black",
       "czph": "sí dam",
       "skph": "sí dam",
       "syllables": [
@@ -165,6 +172,7 @@
       "th": "สีขาว",
       "cz": "bílá",
       "sk": "biela",
+      "en": "white",
       "czph": "sí kháu",
       "skph": "sí kháu",
       "syllables": [
@@ -191,6 +199,7 @@
       "th": "สีส้ม",
       "cz": "oranžová",
       "sk": "oranžová",
+      "en": "orange",
       "czph": "sí som",
       "skph": "sí som",
       "syllables": [
@@ -217,6 +226,7 @@
       "th": "สีชมพู",
       "cz": "růžová",
       "sk": "ružová",
+      "en": "pink",
       "czph": "sí čom phú",
       "skph": "sí čom phú",
       "syllables": [
@@ -251,6 +261,7 @@
       "th": "สีม่วง",
       "cz": "fialová",
       "sk": "fialová",
+      "en": "purple",
       "czph": "sí muang",
       "skph": "sí muang",
       "syllables": [
@@ -277,6 +288,7 @@
       "th": "สีน้ำตาล",
       "cz": "hnědá",
       "sk": "hnedá",
+      "en": "Brown",
       "czph": "sí nam tán",
       "skph": "sí nam tán",
       "syllables": [
@@ -311,6 +323,7 @@
       "th": "สีเทา",
       "cz": "šedá",
       "sk": "sivá",
+      "en": "Grey",
       "czph": "sí thau",
       "skph": "sí thau",
       "syllables": [
@@ -337,6 +350,7 @@
       "th": "สีฟ้า",
       "cz": "světle modrá",
       "sk": "svetlomodrá",
+      "en": "light blue",
       "czph": "sí fá",
       "skph": "sí fá",
       "syllables": [
@@ -363,6 +377,7 @@
       "th": "ชอบ",
       "cz": "líbit se",
       "sk": "páčiť sa",
+      "en": "like",
       "czph": "čóp",
       "skph": "čóp",
       "syllables": [
@@ -381,6 +396,7 @@
       "th": "อะไร",
       "cz": "co / jaký",
       "sk": "čo / aký",
+      "en": "What?",
       "czph": "a raj",
       "skph": "a raj",
       "syllables": [
@@ -415,6 +431,7 @@
       "th": "อ่อน",
       "cz": "světlý",
       "sk": "svetlý",
+      "en": "light",
       "czph": "aon",
       "skph": "aon",
       "syllables": [
@@ -433,6 +450,7 @@
       "th": "เข้ม",
       "cz": "tmavý",
       "sk": "tmavý",
+      "en": "Dark",
       "czph": "khém",
       "skph": "khém",
       "syllables": [
@@ -451,6 +469,7 @@
       "th": "สวย",
       "cz": "krásný",
       "sk": "krásny",
+      "en": "beautiful",
       "czph": "suaj",
       "skph": "suaj",
       "syllables": [
@@ -469,6 +488,7 @@
       "th": "มาก",
       "cz": "velmi",
       "sk": "veľmi",
+      "en": "very",
       "czph": "mák",
       "skph": "mák",
       "syllables": [
@@ -487,6 +507,7 @@
       "th": "เสื้อ",
       "cz": "košile / tričko",
       "sk": "košeľa / tričko",
+      "en": "shirt / shirt",
       "czph": "súa",
       "skph": "súa",
       "syllables": [
@@ -507,6 +528,7 @@
       "th": "คุณชอบสีอะไรครับ",
       "cz": "Jakou barvu máte rádi?",
       "sk": "Akú farbu máte radi?",
+      "en": "What color do you like?",
       "czph": "khun čóp sí a raj khrap",
       "skph": "khun čóp sí a raj khrap"
     },
@@ -515,6 +537,7 @@
       "th": "ฉันชอบสีแดงค่ะ",
       "cz": "Mám ráda červenou.",
       "sk": "Mám rada červenú.",
+      "en": "I like red.",
       "czph": "čan čóp sí déng kha",
       "skph": "čan čóp sí déng kha"
     },
@@ -523,6 +546,7 @@
       "th": "เขาชอบสีน้ำเงิน",
       "cz": "On má rád modrou.",
       "sk": "On má rád modrú.",
+      "en": "He likes blue.",
       "czph": "khau čóp sí nam gön",
       "skph": "khau čóp sí nam gön"
     },
@@ -531,6 +555,7 @@
       "th": "เสื้อสีขาว",
       "cz": "Bílá košile.",
       "sk": "Biela košeľa.",
+      "en": "White shirt.",
       "czph": "súa sí kháu",
       "skph": "súa sí kháu"
     },
@@ -539,6 +564,7 @@
       "th": "สีดำสวยมาก",
       "cz": "Černá je velmi krásná.",
       "sk": "Čierna je veľmi krásna.",
+      "en": "Black is very beautiful.",
       "czph": "sí dam suaj mák",
       "skph": "sí dam suaj mák"
     },
@@ -547,6 +573,7 @@
       "th": "ผมชอบสีเขียว",
       "cz": "Mám rád zelenou.",
       "sk": "Mám rád zelenú.",
+      "en": "I like green.",
       "czph": "phom čóp sí khýjau",
       "skph": "phom čóp sí khýjau"
     },
@@ -555,6 +582,7 @@
       "th": "เสื้อสีเหลือง",
       "cz": "Žluté tričko.",
       "sk": "Žlté tričko.",
+      "en": "Yellow shirt.",
       "czph": "súa sí lúang",
       "skph": "súa sí lúang"
     },
@@ -563,6 +591,7 @@
       "th": "สีชมพูสวยค่ะ",
       "cz": "Růžová je hezká.",
       "sk": "Ružová je pekná.",
+      "en": "Pink is nice.",
       "czph": "sí čom phú suaj kha",
       "skph": "sí čom phú suaj kha"
     },
@@ -571,6 +600,7 @@
       "th": "สีส้มอ่อน",
       "cz": "Světle oranžová.",
       "sk": "Svetlo oranžová.",
+      "en": "Light orange.",
       "czph": "sí som aon",
       "skph": "sí som aon"
     },
@@ -579,6 +609,7 @@
       "th": "สีเทาเข้ม",
       "cz": "Tmavě šedá.",
       "sk": "Tmavosivá.",
+      "en": "Dark gray.",
       "czph": "sí thau khém",
       "skph": "sí thau khém"
     }

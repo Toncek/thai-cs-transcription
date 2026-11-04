@@ -2,6 +2,7 @@
   "id": 39,
   "blockId": 4,
   "name": "Počasí",
+  "name_en": "Weather",
   "orderIndex": 38,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "อากาศ",
       "cz": "počasí",
       "sk": "počasie",
+      "en": "weather",
       "czph": "ákát",
       "skph": "ákát",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "ฦดูใบไม้ผลิ",
       "cz": "jaro",
       "sk": "jar",
+      "en": "spring",
       "czph": "rudú bajmáj phli",
       "skph": "rudú bajmáj phli",
       "syllables": [
@@ -85,6 +88,7 @@
       "th": "ฦดูร้อน",
       "cz": "léto",
       "sk": "léto",
+      "en": "Summer",
       "czph": "rudú rón",
       "skph": "rudú rón",
       "syllables": [
@@ -119,6 +123,7 @@
       "th": "ฦดูฝน",
       "cz": "období dešťů",
       "sk": "dážďové obdobie",
+      "en": "rainy season",
       "czph": "rudú fon",
       "skph": "rudú fon",
       "syllables": [
@@ -153,6 +158,7 @@
       "th": "ฦดูใบไม้ร่วง",
       "cz": "podzim",
       "sk": "jeseň",
+      "en": "autumn",
       "czph": "rudú bajmáj ruang",
       "skph": "rudú bajmáj ruang",
       "syllables": [
@@ -203,6 +209,7 @@
       "th": "ฦดูหนาว",
       "cz": "zima",
       "sk": "zima",
+      "en": "winter",
       "czph": "rudú náu",
       "skph": "rudú náu",
       "syllables": [
@@ -237,6 +244,7 @@
       "th": "มีเมฆ",
       "cz": "oblačno",
       "sk": "oblačno",
+      "en": "cloudy",
       "czph": "mí mék",
       "skph": "mí mék",
       "syllables": [
@@ -263,6 +271,7 @@
       "th": "มีฝน",
       "cz": "deštivo",
       "sk": "daždivo",
+      "en": "raintivo",
       "czph": "mí fon",
       "skph": "mí fon",
       "syllables": [
@@ -289,6 +298,7 @@
       "th": "ท้องฟาแจ่มใส",
       "cz": "jasno",
       "sk": "jasno",
+      "en": "clear",
       "czph": "thóng fá džemsaj",
       "skph": "thóng fá džemsaj",
       "syllables": [
@@ -331,6 +341,7 @@
       "th": "มีลม",
       "cz": "větrno",
       "sk": "veterno",
+      "en": "Windy",
       "czph": "mí lom",
       "skph": "mí lom",
       "syllables": [
@@ -357,6 +368,7 @@
       "th": "มีหิมะ",
       "cz": "sněžení",
       "sk": "snehové zrážky",
+      "en": "snow",
       "czph": "mí hyma",
       "skph": "mí hyma",
       "syllables": [
@@ -399,6 +411,7 @@
       "th": "ฟาร้อง",
       "cz": "hrom, hromobití",
       "sk": "hromy",
+      "en": "Thunder, thunder",
       "czph": "fá róng",
       "skph": "fá róng",
       "syllables": [
@@ -425,6 +438,7 @@
       "th": "ฟาผ่า",
       "cz": "blesk",
       "sk": "blesk",
+      "en": "Flash",
       "czph": "fá phá",
       "skph": "fá phá",
       "syllables": [
@@ -451,6 +465,7 @@
       "th": "พาย ุ",
       "cz": "bouře",
       "sk": "búrka",
+      "en": "Storm",
       "czph": "pháju",
       "skph": "pháju",
       "syllables": [
@@ -477,6 +492,7 @@
       "th": "ลูกเห็บ",
       "cz": "krupobití",
       "sk": "krupobití",
+      "en": "hail",
       "czph": "lúkhep",
       "skph": "lúkhep",
       "syllables": [
@@ -503,6 +519,7 @@
       "th": "อุณหภูนิ",
       "cz": "teplota",
       "sk": "teplota",
+      "en": "temperature",
       "czph": "unhaphúm",
       "skph": "unhaphúm",
       "syllables": [
@@ -545,6 +562,7 @@
       "th": "ความกดอากาศสูง",
       "cz": "vysoký tlak, tlaková výše",
       "sk": "vysoký tlak",
+      "en": "high pressure, pressure level",
       "czph": "khvám kot ákát súng",
       "skph": "khvám kot ákát súng",
       "syllables": [
@@ -595,6 +613,7 @@
       "th": "ความกดอากาศตํ่า",
       "cz": "nízký tlak, tlaková níže",
       "sk": "nízky tlak",
+      "en": "low pressure, pressure below",
       "czph": "khvám kot ákát tam",
       "skph": "khvám kot ákát tam",
       "syllables": [
@@ -653,6 +672,7 @@
       "th": "ความชื้น",
       "cz": "vlhkost",
       "sk": "vlhkosť",
+      "en": "Humidity",
       "czph": "khvám čún",
       "skph": "khvám čún",
       "syllables": [
@@ -679,6 +699,7 @@
       "th": "อุ่น",
       "cz": "vlažný",
       "sk": "vlažný",
+      "en": "lukewarm",
       "czph": "un",
       "skph": "un",
       "syllables": [
@@ -699,6 +720,7 @@
       "th": "วันนี้อากาศดีมากเลยครับ",
       "cz": "Dnes je velmi pěkné počasí.",
       "sk": "Dnes je veľmi pekné počasie.",
+      "en": "It's a very nice weather today.",
       "czph": "van ný ákát dý mák loéj khrap",
       "skph": "van ný ákát dý mák loéj khrap"
     },
@@ -707,6 +729,7 @@
       "th": "ฝนตกหนักมากเมื่อคืนนี้",
       "cz": "Včera v noci silně pršelo.",
       "sk": "Včera v noci silno pršalo.",
+      "en": "It rained heavily last night.",
       "czph": "fon tok nak mák múa khún ný",
       "skph": "fon tok nak mák múa khún ný"
     },
@@ -715,6 +738,7 @@
       "th": "ฉันไม่ชอบอากาศหนาวค่ะ",
       "cz": "Nemám ráda chladné počasí.",
       "sk": "Nemám rada chladné počasie.",
+      "en": "I don't like cold weather.",
       "czph": "čan maj čóp ákát náu kha",
       "skph": "čan maj čóp ákát náu kha"
     },
@@ -723,6 +747,7 @@
       "th": "แดดร้อนจัดตอนบ่าย",
       "cz": "Odpoledne pálí slunce.",
       "sk": "Popoludní páli slnko.",
+      "en": "The sun burns this afternoon.",
       "czph": "dét rón džat tón báj",
       "skph": "dét rón džat tón báj"
     },
@@ -731,6 +756,7 @@
       "th": "มีพายุพัดแรงมากครับ",
       "cz": "Foukal velmi silný vítr od bouře.",
       "sk": "Fúkal veľmi silný vietor od búrky.",
+      "en": "There was a very strong wind from the storm.",
       "czph": "mí phá ju phat réng mák khrap",
       "skph": "mí phá ju phat réng mák khrap"
     }

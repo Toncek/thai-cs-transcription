@@ -2,6 +2,7 @@
   "id": 26,
   "blockId": 3,
   "name": "Rodina, příbuzenské vztahy",
+  "name_en": "Family, kinship",
   "orderIndex": 25,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ครอบครัว",
       "cz": "rodina",
       "sk": "rodina",
+      "en": "family",
       "czph": "khrób khrúa",
       "skph": "khrób khrúa",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "ปู็",
       "cz": "dědeček (z otcovy strany)",
       "sk": "dedko (z otcovej strany)",
+      "en": "Grandpa (father's side)",
       "czph": "pú",
       "skph": "pú",
       "syllables": [
@@ -61,6 +64,7 @@
       "th": "ย่า",
       "cz": "babička (z otcovy strany)",
       "sk": "babička (z otcovy strany)",
+      "en": "Grandmother (from my father's side)",
       "czph": "já",
       "skph": "já",
       "syllables": [
@@ -79,6 +83,7 @@
       "th": "ตา",
       "cz": "dědeček (z matčiny strany)",
       "sk": "dedko (z matkiny strany)",
+      "en": "grandfather (from mother's side)",
       "czph": "tá",
       "skph": "tá",
       "syllables": [
@@ -97,6 +102,7 @@
       "th": "ยาย",
       "cz": "babička (z matčiny strany)",
       "sk": "babička (z matkiny strany)",
+      "en": "grandmother (from mother's side)",
       "czph": "jáj",
       "skph": "jáj",
       "syllables": [
@@ -115,6 +121,7 @@
       "th": "ลุง",
       "cz": "strýc (starší bratr rodičů)",
       "sk": "strýko (starší brat rodičov)",
+      "en": "uncle (older brother of parents)",
       "czph": "lung",
       "skph": "lung",
       "syllables": [
@@ -133,6 +140,7 @@
       "th": "ปา",
       "cz": "teta (starší sestra rodičů)",
       "sk": "teta (staršia sestra rodičov)",
+      "en": "aunt (older sister of parents)",
       "czph": "pá",
       "skph": "pá",
       "syllables": [
@@ -151,6 +159,7 @@
       "th": "น้า",
       "cz": "teta, strýc (ml.bratr nebo sestra matky)",
       "sk": "teta, strýc (ml.bratr nebo sestra matky)",
+      "en": "Aunty, uncle (mother's brother or sister)",
       "czph": "ná",
       "skph": "ná",
       "syllables": [
@@ -169,6 +178,7 @@
       "th": "อา",
       "cz": "teta, strýc (ml.bratr nebo sestra otce)",
       "sk": "teta, strýc (ml.bratr nebo sestra otce)",
+      "en": "Aunty, uncle (brother or sister of father)",
       "czph": "á",
       "skph": "á",
       "syllables": [
@@ -187,6 +197,7 @@
       "th": "พ่อ",
       "cz": "otec",
       "sk": "otec",
+      "en": "Father",
       "czph": "phó",
       "skph": "phó",
       "syllables": [
@@ -205,6 +216,7 @@
       "th": "แม่",
       "cz": "matka",
       "sk": "matka",
+      "en": "Mother",
       "czph": "mé",
       "skph": "mé",
       "syllables": [
@@ -223,6 +235,7 @@
       "th": "ลูกชาย",
       "cz": "syn",
       "sk": "syn",
+      "en": "Son",
       "czph": "lúk čáj",
       "skph": "lúk čáj",
       "syllables": [
@@ -249,6 +262,7 @@
       "th": "ลูกสาว",
       "cz": "dcera",
       "sk": "dcéra",
+      "en": "Daughter",
       "czph": "lúk sáu",
       "skph": "lúk sáu",
       "syllables": [
@@ -275,6 +289,7 @@
       "th": "พี่ชาย",
       "cz": "bratr (starší)",
       "sk": "brat (starší)",
+      "en": "Brother (older)",
       "czph": "phý čáj",
       "skph": "phý čáj",
       "syllables": [
@@ -301,6 +316,7 @@
       "th": "พี่สาว",
       "cz": "sestra (starší)",
       "sk": "sestra (starší)",
+      "en": "nurse (older)",
       "czph": "phý sáu",
       "skph": "phý sáu",
       "syllables": [
@@ -327,6 +343,7 @@
       "th": "น้องชาย",
       "cz": "bratr (mladší)",
       "sk": "brat (mladší)",
+      "en": "Brother (younger)",
       "czph": "nóng čáj",
       "skph": "nóng čáj",
       "syllables": [
@@ -353,6 +370,7 @@
       "th": "น้องสาว",
       "cz": "sestra (mladší)",
       "sk": "sestra (mladší)",
+      "en": "nurse (younger)",
       "czph": "nóng sáu",
       "skph": "nóng sáu",
       "syllables": [
@@ -379,6 +397,7 @@
       "th": "ลูกพี่ ลูกน้อง",
       "cz": "sestřenice, bratranec",
       "sk": "sesternica, bratranec",
+      "en": "cousin, cousin",
       "czph": "lúk phý, lúk nóng",
       "skph": "lúk phý, lúk nóng",
       "syllables": [
@@ -421,6 +440,7 @@
       "th": "หลาน",
       "cz": "vnouče",
       "sk": "vnuk",
+      "en": "Grandchild",
       "czph": "lán",
       "skph": "lán",
       "syllables": [
@@ -439,6 +459,7 @@
       "th": "หลานชาย",
       "cz": "synovec",
       "sk": "synovec",
+      "en": "nephew",
       "czph": "lán čáj",
       "skph": "lán čáj",
       "syllables": [
@@ -467,6 +488,7 @@
       "th": "ครอบครัวของฉันมีสี่คนค่ะ",
       "cz": "Moje rodina má čtyři členy.",
       "sk": "Moja rodina má štyroch členov.",
+      "en": "My family has four members.",
       "czph": "khrób khrúa khóng čan mí sí khon kha",
       "skph": "khrób khrúa khóng čan mí sí khon kha"
     },
@@ -475,6 +497,7 @@
       "th": "พ่อของเขาเป็นหมอครับ",
       "cz": "Jeho otec je lékař.",
       "sk": "Jeho otec je lekár.",
+      "en": "His father is a doctor.",
       "czph": "phó khóng khau pen mó khrap",
       "skph": "phó khóng khau pen mó khrap"
     },
@@ -483,6 +506,7 @@
       "th": "คุณมีพี่น้องกี่คนคะ",
       "cz": "Kolik máte sourozenců?",
       "sk": "Koľko máte súrodencov?",
+      "en": "How many siblings do you have?",
       "czph": "khun mí phí nóng kí khon kha",
       "skph": "khun mí phí nóng kí khon kha"
     },
@@ -491,6 +515,7 @@
       "th": "แม่กำลังทำอาหารในครัว",
       "cz": "Matka vaří v kuchyni.",
       "sk": "Matka varí v kuchyni.",
+      "en": "Mother's cooking in the kitchen.",
       "czph": "mé kam lang tham á hán naj khrúa",
       "skph": "mé kam lang tham á hán naj khrúa"
     },
@@ -499,6 +524,7 @@
       "th": "พี่ชายของฉันเรียนอยู่มหาวิทยาลัย",
       "cz": "Můj starší bratr studuje na univerzitě.",
       "sk": "Môj starší brat študuje na univerzite.",
+      "en": "My older brother is a college student.",
       "czph": "phý čáj khóng čan rýjan jú mahá vit thajálaj",
       "skph": "phý čáj khóng čan rýjan jú mahá vit thajálaj"
     }

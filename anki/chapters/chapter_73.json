@@ -2,6 +2,7 @@
   "id": 73,
   "blockId": 8,
   "name": "Automobil - motor",
+  "name_en": "Car - engine",
   "orderIndex": 72,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "รถยนต์",
       "cz": "auto",
       "sk": "auto",
+      "en": "Car",
       "czph": "rot jon",
       "skph": "rot jon",
       "syllables": [
@@ -43,6 +45,7 @@
       "th": "เครื่องยนต ์",
       "cz": "motor",
       "sk": "motor",
+      "en": "Engine",
       "czph": "khrúang jon",
       "skph": "khrúang jon",
       "syllables": [
@@ -85,6 +88,7 @@
       "th": "หม้อกรองอากาศ",
       "cz": "filtr vzduchu",
       "sk": "filtr vzduchu",
+      "en": "air filter",
       "czph": "mók róng ákát",
       "skph": "mók róng ákát",
       "syllables": [
@@ -127,6 +131,7 @@
       "th": "จานจ่าย",
       "cz": "rozdělovač",
       "sk": "rozdelovač",
+      "en": "distributor",
       "czph": "džán džáj",
       "skph": "džán džáj",
       "syllables": [
@@ -153,6 +158,7 @@
       "th": "หัวเทียน",
       "cz": "zapalovací svíčka",
       "sk": "zapaľovacia sviečka",
+      "en": "ignition candle",
       "czph": "húa thyjan",
       "skph": "húa thyjan",
       "syllables": [
@@ -179,6 +185,7 @@
       "th": "แบตเตอรี่",
       "cz": "baterie",
       "sk": "batéria",
+      "en": "Battery",
       "czph": "béttérý",
       "skph": "béttérý",
       "syllables": [
@@ -213,6 +220,7 @@
       "th": "คาร์บูเรเตอร์",
       "cz": "karburátor",
       "sk": "karburátor",
+      "en": "carburetor",
       "czph": "khábúrété",
       "skph": "khábúrété",
       "syllables": [
@@ -271,6 +279,7 @@
       "th": "สายพาน",
       "cz": "řemen (motor)",
       "sk": "remien (motor)",
+      "en": "belt (engine)",
       "czph": "sáj phán",
       "skph": "sáj phán",
       "syllables": [
@@ -297,6 +306,7 @@
       "th": "ฝาสูบ",
       "cz": "hlava válce",
       "sk": "hlava válce",
+      "en": "cylinder head",
       "czph": "fá súp",
       "skph": "fá súp",
       "syllables": [
@@ -323,6 +333,7 @@
       "th": "หม้อนํ้า",
       "cz": "chladič (auta)",
       "sk": "chladič (autá)",
+      "en": "radiator (cars)",
       "czph": "mó nám",
       "skph": "mó nám",
       "syllables": [
@@ -349,6 +360,7 @@
       "th": "ฝาหม้อนํ้า",
       "cz": "víčko chladiče",
       "sk": "kryt chladiča",
+      "en": "radiator cap",
       "czph": "fá mó nám",
       "skph": "fá mó nám",
       "syllables": [
@@ -383,6 +395,7 @@
       "th": "สายวัดนํ้ามันเครื่อง",
       "cz": "měrka oleje",
       "sk": "merka oleja",
+      "en": "oil gauge",
       "czph": "sáj vát nám man khrúang",
       "skph": "sáj vát nám man khrúang",
       "syllables": [
@@ -435,6 +448,7 @@
       "th": "เครื่องยนต์มีปัญหาครับ",
       "cz": "Motor má problém.",
       "sk": "Motor má problém.",
+      "en": "The engine has a problem.",
       "czph": "khrúang jon mí pan há khrap",
       "skph": "khrúang jon mí pan há khrap"
     },
@@ -443,6 +457,7 @@
       "th": "ต้องเปลี่ยนน้ำมันเครื่องแล้วค่ะ",
       "cz": "Je nutné vyměnit motorový olej.",
       "sk": "Je nutné vymeniť motorový olej.",
+      "en": "The engine oil must be replaced.",
       "czph": "tóng pélíjn nam man khérüng léu kha",
       "skph": "tóng pélíjn nam man khérüng léu kha"
     },
@@ -451,6 +466,7 @@
       "th": "หม้อน้ำรถยนต์รั่ว",
       "cz": "Chladič auta teče.",
       "sk": "Chladič auta tečie.",
+      "en": "Car cooler's leaking.",
       "czph": "mó nam rot jon rúa",
       "skph": "mó nam rot jon rúa"
     },
@@ -459,6 +475,7 @@
       "th": "สตาร์ทรถไม่ติดครับ",
       "cz": "Auto nechce nastartovat.",
       "sk": "Auto nechce naštartovať.",
+      "en": "The car won't start.",
       "czph": "satá tha rot maj tyt khrap",
       "skph": "satá tha rot maj tyt khrap"
     },
@@ -467,6 +484,7 @@
       "th": "แบตเตอรี่รถหมดไฟค่ะ",
       "cz": "Baterie v autě je vybitá.",
       "sk": "Batéria v aute je vybitá.",
+      "en": "The battery in the car is dead.",
       "czph": "béttérý rot mot faj kha",
       "skph": "béttérý rot mot faj kha"
     }

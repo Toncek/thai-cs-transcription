@@ -2,6 +2,7 @@
   "id": 28,
   "blockId": 3,
   "name": "Byt",
+  "name_en": "Apartment",
   "orderIndex": 27,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ห้อง",
       "cz": "pokoj, místnost",
       "sk": "izba, miestnosť",
+      "en": "Room, room",
       "czph": "hóng",
       "skph": "hóng",
       "syllables": [
@@ -27,6 +29,7 @@
       "th": "ห้องรับแขก",
       "cz": "salón",
       "sk": "salón",
+      "en": "Salon",
       "czph": "hóng rap khék",
       "skph": "hóng rap khék",
       "syllables": [
@@ -61,6 +64,7 @@
       "th": "ห้องส้วม",
       "cz": "záchod",
       "sk": "záchod",
+      "en": "Toilet",
       "czph": "hóng súam",
       "skph": "hóng súam",
       "syllables": [
@@ -87,6 +91,7 @@
       "th": "ห้องสุขา",
       "cz": "záchod (veřejný)",
       "sk": "verejný záchod",
+      "en": "Toilet (public)",
       "czph": "hóng sukhá",
       "skph": "hóng sukhá",
       "syllables": [
@@ -121,6 +126,7 @@
       "th": "ห้องนํ้",
       "cz": "toaleta, záchod",
       "sk": "toaleta, záchod",
+      "en": "Toilet, toilet",
       "czph": "hóng nám",
       "skph": "hóng nám",
       "syllables": [
@@ -147,6 +153,7 @@
       "th": "ห้องทานข้าว",
       "cz": "jídelna",
       "sk": "jedáleň",
+      "en": "Dining room",
       "czph": "hóng thán kháu",
       "skph": "hóng thán kháu",
       "syllables": [
@@ -181,6 +188,7 @@
       "th": "ห้องครัว",
       "cz": "kuchyně",
       "sk": "kuchyňa",
+      "en": "Kitchen",
       "czph": "hóng khrúa",
       "skph": "hóng khrúa",
       "syllables": [
@@ -207,6 +215,7 @@
       "th": "ห้องเก็บของ",
       "cz": "komora",
       "sk": "komora",
+      "en": "chamber",
       "czph": "hóng kep khong",
       "skph": "hóng kep khong",
       "syllables": [
@@ -241,6 +250,7 @@
       "th": "ห้องนั่งล่น",
       "cz": "obývací pokoj",
       "sk": "obývací pokoj",
+      "en": "living room",
       "czph": "hóng nang len",
       "skph": "hóng nang len",
       "syllables": [
@@ -275,6 +285,7 @@
       "th": "ห้องหนังสือ",
       "cz": "studovna",
       "sk": "študovňa",
+      "en": "Study room",
       "czph": "hóng nangsú",
       "skph": "hóng nangsú",
       "syllables": [
@@ -309,6 +320,7 @@
       "th": "ห้องสมุด",
       "cz": "knihovna (místnost)",
       "sk": "knižnica (miestnosť)",
+      "en": "library (room)",
       "czph": "hóng samut",
       "skph": "hóng samut",
       "syllables": [
@@ -343,6 +355,7 @@
       "th": "ห้องด็ก",
       "cz": "dětský pokoj",
       "sk": "detská izba",
+      "en": "Children's room",
       "czph": "hóng dek",
       "skph": "hóng dek",
       "syllables": [
@@ -369,6 +382,7 @@
       "th": "ห้องนอน",
       "cz": "ložnice",
       "sk": "spálňa",
+      "en": "Bedroom",
       "czph": "hóng nón",
       "skph": "hóng nón",
       "syllables": [
@@ -395,6 +409,7 @@
       "th": "ห้องอาบนํ้า",
       "cz": "koupelna",
       "sk": "kúpeľňa",
+      "en": "bathroom",
       "czph": "hóng ápnám",
       "skph": "hóng ápnám",
       "syllables": [
@@ -437,6 +452,7 @@
       "th": "ทางเดิน",
       "cz": "chodba",
       "sk": "chodba",
+      "en": "corridor",
       "czph": "tháng dén",
       "skph": "tháng dén",
       "syllables": [
@@ -465,6 +481,7 @@
       "th": "ฉันเช่าอพาร์ตเมนต์อยู่ค่ะ",
       "cz": "Pronajímám si byt.",
       "sk": "Prenajímam si byt.",
+      "en": "I'm renting an apartment.",
       "czph": "čan čao apháta mén jú kha",
       "skph": "čan čao apháta mén jú kha"
     },
@@ -473,6 +490,7 @@
       "th": "ห้องพักของฉันอยู่ชั้นห้าครับ",
       "cz": "Můj byt je v pátém patře.",
       "sk": "Môj byt je na piatom poschodí.",
+      "en": "My apartment is on the fifth floor.",
       "czph": "hóng phak khóng čan jú čan há khrap",
       "skph": "hóng phak khóng čan jú čan há khrap"
     },
@@ -481,6 +499,7 @@
       "th": "ลิฟต์ในตึกนี้เสียบ่อย",
       "cz": "Výtah v této budově se často rozbíjí.",
       "sk": "Výťah v tejto budove sa často kazí.",
+      "en": "The elevator in this building is often broken.",
       "czph": "lyp naj tuk ný sia bój",
       "skph": "lyp naj tuk ný sia bój"
     },
@@ -489,6 +508,7 @@
       "th": "ระเบียงห้องฉันกว้างมากค่ะ",
       "cz": "Balkon mého bytu je velmi široký.",
       "sk": "Balkón môjho bytu je veľmi široký.",
+      "en": "My apartment balcony is very wide.",
       "czph": "rabíjang hóng čan kváng mák kha",
       "skph": "rabíjang hóng čan kváng mák kha"
     },
@@ -497,6 +517,7 @@
       "th": "ค่าเช่าห้องเดือนละเท่าไหร่ครับ",
       "cz": "Kolik činí měsíční nájem?",
       "sk": "Koľko je mesačný nájom?",
+      "en": "How much is a month's rent?",
       "czph": "khá čao hóng dúan la thao raj khrap",
       "skph": "khá čao hóng dúan la thao raj khrap"
     }

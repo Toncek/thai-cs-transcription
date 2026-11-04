@@ -2,6 +2,7 @@
   "id": 51,
   "blockId": 6,
   "name": "Letiště",
+  "name_en": "Airport",
   "orderIndex": 50,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ที่สนามบิน",
       "cz": "na letišti",
       "sk": "na letisku",
+      "en": "at the airport",
       "czph": "thý sanám bin",
       "skph": "thý sanám bin",
       "syllables": [
@@ -51,6 +53,7 @@
       "th": "ออกเดินทาง",
       "cz": "odlet",
       "sk": "odlet",
+      "en": "departure",
       "czph": "ók dént háng",
       "skph": "ók dént háng",
       "syllables": [
@@ -85,6 +88,7 @@
       "th": "ถึง",
       "cz": "přílet",
       "sk": "přílet",
+      "en": "arrival",
       "czph": "thúng",
       "skph": "thúng",
       "syllables": [
@@ -103,6 +107,7 @@
       "th": "รับผู้โดยสาร",
       "cz": "čekat na přílet",
       "sk": "čakať na prílet",
+      "en": "wait for arrival",
       "czph": "rap phú dój sán",
       "skph": "rap phú dój sán",
       "syllables": [
@@ -145,6 +150,7 @@
       "th": "ส่ง",
       "cz": "vyprovodit",
       "sk": "odviezť",
+      "en": "Escort",
       "czph": "song",
       "skph": "song",
       "syllables": [
@@ -163,6 +169,7 @@
       "th": "เครื่องบิน",
       "cz": "letadlo",
       "sk": "lietadlo",
+      "en": "aircraft",
       "czph": "khrúang bin",
       "skph": "khrúang bin",
       "syllables": [
@@ -189,6 +196,7 @@
       "th": "เครื่องบินโดยสาร",
       "cz": "letadlo osobní",
       "sk": "osobné lietadlo",
+      "en": "personal aircraft",
       "czph": "khrúang bin dój sán",
       "skph": "khrúang bin dój sán",
       "syllables": [
@@ -231,6 +239,7 @@
       "th": "สนามบิน",
       "cz": "letiště",
       "sk": "letisko",
+      "en": "Airport",
       "czph": "sanám bin",
       "skph": "sanám bin",
       "syllables": [
@@ -265,6 +274,7 @@
       "th": "ลอบบี้ขาออก",
       "cz": "departure lobby",
       "sk": "departure lobby",
+      "en": "departure lobby",
       "czph": "lopbí khá ók",
       "skph": "lopbí khá ók",
       "syllables": [
@@ -307,6 +317,7 @@
       "th": "ลอบบี้ขาเข้า",
       "cz": "arrival lobby",
       "sk": "arrival lobby",
+      "en": "arrival lobby",
       "czph": "lopbí khá khao",
       "skph": "lopbí khá khao",
       "syllables": [
@@ -349,6 +360,7 @@
       "th": "ตารางการบิน",
       "cz": "letový řád",
       "sk": "letový rozpis",
+      "en": "flight schedule",
       "czph": "taráng kán bin",
       "skph": "taráng kán bin",
       "syllables": [
@@ -391,6 +403,7 @@
       "th": "บิน",
       "cz": "let, letět",
       "sk": "let, lietať",
+      "en": "fly, fly",
       "czph": "bin",
       "skph": "bin",
       "syllables": [
@@ -409,6 +422,7 @@
       "th": "สายการบิน",
       "cz": "letecká linka",
       "sk": "letecká linka",
+      "en": "Aeroplane",
       "czph": "sáj kán bin",
       "skph": "sáj kán bin",
       "syllables": [
@@ -443,6 +457,7 @@
       "th": "กราวนดํโฮสเตส",
       "cz": "letuška",
       "sk": "letuška",
+      "en": "stewardess",
       "czph": "kráu hóstes",
       "skph": "kráu hóstes",
       "syllables": [
@@ -493,6 +508,7 @@
       "th": "แอรํโฮสเตส",
       "cz": "stevardka",
       "sk": "stevardka",
+      "en": "Steward",
       "czph": "éhóstét",
       "skph": "éhóstét",
       "syllables": [
@@ -535,6 +551,7 @@
       "th": "สจ๊วต",
       "cz": "stevard",
       "sk": "stevard",
+      "en": "steward",
       "czph": "sadžuat",
       "skph": "sadžuat",
       "syllables": [
@@ -561,6 +578,7 @@
       "th": "กัปตัน",
       "cz": "pilot, kapitán",
       "sk": "pilot, kapitán",
+      "en": "Pilot, Captain",
       "czph": "kaptan",
       "skph": "kaptan",
       "syllables": [
@@ -587,6 +605,7 @@
       "th": "ตั๋วเครื่องบิน",
       "cz": "letenka",
       "sk": "letenka",
+      "en": "ticket",
       "czph": "tua khrúang bin",
       "skph": "tua khrúang bin",
       "syllables": [
@@ -621,6 +640,7 @@
       "th": "บัตรขึ้นเครื่อง",
       "cz": "palubní lístek",
       "sk": "palubný lístok",
+      "en": "boarding pass",
       "czph": "bat khun khrúang",
       "skph": "bat khun khrúang",
       "syllables": [
@@ -663,6 +683,7 @@
       "th": "ลานบิน",
       "cz": "přistávací dráha",
       "sk": "pristávacia dráha",
+      "en": "runway",
       "czph": "lán bin",
       "skph": "lán bin",
       "syllables": [
@@ -691,6 +712,7 @@
       "th": "สนามบินสุวรรณภูมิใหญ่มากครับ",
       "cz": "Letiště Suvarnabhumi je velmi velké.",
       "sk": "Letisko Suvarnabhumi je veľmi veľké.",
+      "en": "Suvarnabhumi Airport is very large.",
       "czph": "sanám bin su van phúmi jaj mák khrap",
       "skph": "sanám bin su van phúmi jaj mák khrap"
     },
@@ -699,6 +721,7 @@
       "th": "กรุณาแสดงหนังสือเดินทางค่ะ",
       "cz": "Prosím, ukažte svůj cestovní pas.",
       "sk": "Prosím, ukážte svoj cestovný pas.",
+      "en": "Please show your passport.",
       "czph": "kun ná sédng nangsú dön tháng kha",
       "skph": "kun ná sédng nangsú dön tháng kha"
     },
@@ -707,6 +730,7 @@
       "th": "เครื่องบินจะลงจอดเวลาไหนครับ",
       "cz": "V kolik hodin letadlo přistane?",
       "sk": "O koľkej hodine lietadlo pristane?",
+      "en": "What time does the plane land?",
       "czph": "khrúang bin dža long džót velá naj khrap",
       "skph": "khrúang bin dža long džót velá naj khrap"
     },
@@ -715,6 +739,7 @@
       "th": "กระเป๋าใบนี้หนักเกินไปค่ะ",
       "cz": "Toto zavazadlo má nadváhu.",
       "sk": "Táto batožina má nadváhu.",
+      "en": "This luggage is overweight.",
       "czph": "krapau baj ný nak kön paj kha",
       "skph": "krapau baj ný nak kön paj kha"
     },
@@ -723,6 +748,7 @@
       "th": "เราต้องไปรอที่ประตูทางออกครับ",
       "cz": "Musíme jít čekat k odletové bráně.",
       "sk": "Musíme ísť čakať k odletovej bráne.",
+      "en": "We have to go wait for the gate.",
       "czph": "rao tóng paj ró thí pratú thángók khrap",
       "skph": "rao tóng paj ró thí pratú thángók khrap"
     }

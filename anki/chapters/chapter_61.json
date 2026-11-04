@@ -2,6 +2,7 @@
   "id": 61,
   "blockId": 7,
   "name": "Zvířata - plazi, savci",
+  "name_en": "Animals - reptiles, mammals",
   "orderIndex": 60,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "สัตว์",
       "cz": "zvířata",
       "sk": "zvieratá",
+      "en": "animals",
       "czph": "sat",
       "skph": "sat",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "สัตว์เลื้อยคลาน",
       "cz": "plazi",
       "sk": "plazy",
+      "en": "reptiles",
       "czph": "sat luaj khlán",
       "skph": "sat luaj khlán",
       "syllables": [
@@ -77,6 +80,7 @@
       "th": "จระเข้",
       "cz": "krokodýl",
       "sk": "krokodýl",
+      "en": "Crocodile",
       "czph": "džarakhé",
       "skph": "džarakhé",
       "syllables": [
@@ -111,6 +115,7 @@
       "th": "เต่าบก",
       "cz": "želva (sladkovodní)",
       "sk": "korytnačka (sladkovodná)",
+      "en": "Turtles (freshwater)",
       "czph": "tau bok",
       "skph": "tau bok",
       "syllables": [
@@ -137,6 +142,7 @@
       "th": "เต่าทะเล",
       "cz": "želva (mořská)",
       "sk": "korytnačka (morská)",
+      "en": "Sea turtle",
       "czph": "tau thalé",
       "skph": "tau thalé",
       "syllables": [
@@ -179,6 +185,7 @@
       "th": "กระดอง",
       "cz": "krunýř, ulita (zoo)",
       "sk": "krunýř, ulita (zoo)",
+      "en": "shell, shell (zoo)",
       "czph": "kradóng",
       "skph": "kradóng",
       "syllables": [
@@ -213,6 +220,7 @@
       "th": "ปลาไหล",
       "cz": "úhoř",
       "sk": "úhor",
+      "en": "eel",
       "czph": "plálai",
       "skph": "plálai",
       "syllables": [
@@ -239,6 +247,7 @@
       "th": "งู",
       "cz": "had",
       "sk": "had",
+      "en": "snake",
       "czph": "ngú",
       "skph": "ngú",
       "syllables": [
@@ -257,6 +266,7 @@
       "th": "งูเห่า",
       "cz": "kobra",
       "sk": "kobra",
+      "en": "Cobra",
       "czph": "ngú háu",
       "skph": "ngú háu",
       "syllables": [
@@ -283,6 +293,7 @@
       "th": "กิ้งก่า",
       "cz": "chameleon",
       "sk": "chameleon",
+      "en": "Chameleon",
       "czph": "kyng ká",
       "skph": "kyng ká",
       "syllables": [
@@ -309,6 +320,7 @@
       "th": "ตะกวด",
       "cz": "iguana",
       "sk": "iguana",
+      "en": "iguana",
       "czph": "takuat",
       "skph": "takuat",
       "syllables": [
@@ -343,6 +355,7 @@
       "th": "จิ้งจก",
       "cz": "ještěrka",
       "sk": "jašterica",
+      "en": "lizard",
       "czph": "džingdžok",
       "skph": "džingdžok",
       "syllables": [
@@ -369,6 +382,7 @@
       "th": "กบ",
       "cz": "žába",
       "sk": "žaba",
+      "en": "Frog",
       "czph": "kop",
       "skph": "kop",
       "syllables": [
@@ -387,6 +401,7 @@
       "th": "ลูกอ๊อด",
       "cz": "pulec",
       "sk": "pulec",
+      "en": "Tadpole",
       "czph": "lúk ót",
       "skph": "lúk ót",
       "syllables": [
@@ -413,6 +428,7 @@
       "th": "สัตว์เลี้ยงลกู ด้วยนม",
       "cz": "savci",
       "sk": "savce",
+      "en": "mammals",
       "czph": "sat líjang lúk duaj nom",
       "skph": "sat líjang lúk duaj nom",
       "syllables": [
@@ -479,6 +495,7 @@
       "th": "ช้าง",
       "cz": "slon",
       "sk": "slon",
+      "en": "Elephant",
       "czph": "čáng",
       "skph": "čáng",
       "syllables": [
@@ -497,6 +514,7 @@
       "th": "งวง",
       "cz": "chobot",
       "sk": "chobot",
+      "en": "Octopus",
       "czph": "nguang",
       "skph": "nguang",
       "syllables": [
@@ -515,6 +533,7 @@
       "th": "งา",
       "cz": "kel (sloní)",
       "sk": "kel (sloní)",
+      "en": "Kel",
       "czph": "ngá",
       "skph": "ngá",
       "syllables": [
@@ -533,6 +552,7 @@
       "th": "ยีราฟ",
       "cz": "žirafa",
       "sk": "žirafa",
+      "en": "giraffe",
       "czph": "jíráf",
       "skph": "jíráf",
       "syllables": [
@@ -559,6 +579,7 @@
       "th": "ม้าลาย",
       "cz": "zebra",
       "sk": "zebra",
+      "en": "zebra",
       "czph": "má láj",
       "skph": "má láj",
       "syllables": [
@@ -587,6 +608,7 @@
       "th": "งูตัวนั้นมีพิษอันตรายมากครับ",
       "cz": "Tento had je velmi jedovatý a nebezpečný.",
       "sk": "Tento had je veľmi jedovatý a nebezpečný.",
+      "en": "This snake is very poisonous and dangerous.",
       "czph": "ngú túa nan mí phit an tráj mák khrap",
       "skph": "ngú túa nan mí phit an tráj mák khrap"
     },
@@ -595,6 +617,7 @@
       "th": "ฉันไปดูช้างที่สวนสัตว์ค่ะ",
       "cz": "Šla jsem se podívat na slony v zoo.",
       "sk": "Išla som sa pozrieť na slony v zoo.",
+      "en": "I went to see the elephants at the zoo.",
       "czph": "čan paj dú čáng thí suan sat kha",
       "skph": "čan paj dú čáng thí suan sat kha"
     },
@@ -603,6 +626,7 @@
       "th": "เสือวิ่งเร็วมาก",
       "cz": "Tygr běží velmi rychle.",
       "sk": "Tiger beží veľmi rýchlo.",
+      "en": "The tiger runs very fast.",
       "czph": "súa ving reu mák",
       "skph": "súa ving reu mák"
     },
@@ -611,6 +635,7 @@
       "th": "เต่าคลานช้าๆ บนพื้นทรายครับ",
       "cz": "Želva se plazí pomalu po písku.",
       "sk": "Korytnačka sa plazí pomaly po piesku.",
+      "en": "The turtle crawls slowly on the sand.",
       "czph": "tao khlán čá čá bon phún sáj khrap",
       "skph": "tao khlán čá čá bon phún sáj khrap"
     },
@@ -619,6 +644,7 @@
       "th": "ลิงชอบกินกล้วยค่ะ",
       "cz": "Opice rády jedí banány.",
       "sk": "Opice rady jedia banány.",
+      "en": "Monkeys like to eat bananas.",
       "czph": "ling čóp kin kluaj kha",
       "skph": "ling čóp kin kluaj kha"
     }

@@ -2,6 +2,7 @@
   "id": 24,
   "blockId": 3,
   "name": "Kalendář",
+  "name_en": "Calendar",
   "orderIndex": 23,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ปฏิทิน",
       "cz": "kalendář",
       "sk": "kalendár",
+      "en": "calendar",
       "czph": "patythyn",
       "skph": "patythyn",
       "syllables": [
@@ -43,6 +45,7 @@
       "th": "เดือน",
       "cz": "měsíc",
       "sk": "mesiac",
+      "en": "month",
       "czph": "dúan",
       "skph": "dúan",
       "syllables": [
@@ -61,6 +64,7 @@
       "th": "เดือนมกราคม",
       "cz": "leden",
       "sk": "leden",
+      "en": "January",
       "czph": "dúan makarákhom",
       "skph": "dúan makarákhom",
       "syllables": [
@@ -103,6 +107,7 @@
       "th": "เดือนกุมภาพันธ์",
       "cz": "únor",
       "sk": "február",
+      "en": "February",
       "czph": "dúan kumpcháphan",
       "skph": "dúan kumpcháphan",
       "syllables": [
@@ -153,6 +158,7 @@
       "th": "เดือนมีนาคม",
       "cz": "březen",
       "sk": "marec",
+      "en": "March",
       "czph": "dúan mínákhom",
       "skph": "dúan mínákhom",
       "syllables": [
@@ -195,6 +201,7 @@
       "th": "เดือนเมษายน",
       "cz": "duben",
       "sk": "apríl",
+      "en": "April",
       "czph": "dúan mésájon",
       "skph": "dúan mésájon",
       "syllables": [
@@ -237,6 +244,7 @@
       "th": "เดือนพฦษภาคม",
       "cz": "květen",
       "sk": "máj",
+      "en": "May",
       "czph": "dúan phrútsaphákhom",
       "skph": "dúan phrútsaphákhom",
       "syllables": [
@@ -279,6 +287,7 @@
       "th": "เดือนมิถุนายน",
       "cz": "červen",
       "sk": "jún",
+      "en": "June",
       "czph": "dúan mithunájon",
       "skph": "dúan mithunájon",
       "syllables": [
@@ -329,6 +338,7 @@
       "th": "เดือนกรกฎาคม",
       "cz": "červenec",
       "sk": "červenec",
+      "en": "July",
       "czph": "dúan karakadákhom",
       "skph": "dúan karakadákhom",
       "syllables": [
@@ -371,6 +381,7 @@
       "th": "เดือนสิงหาคม",
       "cz": "srpen",
       "sk": "august",
+      "en": "August",
       "czph": "dúan singhákhom",
       "skph": "dúan singhákhom",
       "syllables": [
@@ -413,6 +424,7 @@
       "th": "เดือนกันยายน",
       "cz": "září",
       "sk": "september",
+      "en": "September",
       "czph": "dúan kanjájon",
       "skph": "dúan kanjájon",
       "syllables": [
@@ -455,6 +467,7 @@
       "th": "เดือนตุลาคม",
       "cz": "říjen",
       "sk": "október",
+      "en": "October",
       "czph": "dúan tulákhom",
       "skph": "dúan tulákhom",
       "syllables": [
@@ -497,6 +510,7 @@
       "th": "เดือนพฦศจิกายน",
       "cz": "listopad",
       "sk": "november",
+      "en": "November",
       "czph": "dúan phrutsadžikájon",
       "skph": "dúan phrutsadžikájon",
       "syllables": [
@@ -547,6 +561,7 @@
       "th": "เดือนธันวาคม",
       "cz": "prosinec",
       "sk": "december",
+      "en": "December",
       "czph": "dúan thanvákhom",
       "skph": "dúan thanvákhom",
       "syllables": [
@@ -589,6 +604,7 @@
       "th": "วัน",
       "cz": "den",
       "sk": "deň",
+      "en": "day",
       "czph": "van",
       "skph": "van",
       "syllables": [
@@ -607,6 +623,7 @@
       "th": "วันอาทิตย์",
       "cz": "neděle",
       "sk": "nedeľa",
+      "en": "Sunday",
       "czph": "van áthyt",
       "skph": "van áthyt",
       "syllables": [
@@ -649,6 +666,7 @@
       "th": "วันจันทร์",
       "cz": "pondělí",
       "sk": "pondelok",
+      "en": "Monday",
       "czph": "van džan",
       "skph": "van džan",
       "syllables": [
@@ -683,6 +701,7 @@
       "th": "วันอังคาร",
       "cz": "úterý",
       "sk": "utorok",
+      "en": "Tuesday",
       "czph": "van anghán",
       "skph": "van anghán",
       "syllables": [
@@ -717,6 +736,7 @@
       "th": "วันพุธ",
       "cz": "středa",
       "sk": "streda",
+      "en": "Wednesday",
       "czph": "van phut",
       "skph": "van phut",
       "syllables": [
@@ -743,6 +763,7 @@
       "th": "วันพฦหัสบดี",
       "cz": "čtvrtek",
       "sk": "čtvrtek",
+      "en": "Thursday",
       "czph": "van pharuhat sabodý",
       "skph": "van pharuhat sabodý",
       "syllables": [
@@ -795,6 +816,7 @@
       "th": "วันนี้เป็นวันจันทร์ครับ",
       "cz": "Dnes je pondělí.",
       "sk": "Dnes je pondelok.",
+      "en": "Today's Monday.",
       "czph": "van ný pen van džan khrap",
       "skph": "van ný pen van džan khrap"
     },
@@ -803,6 +825,7 @@
       "th": "ฉันเกิดเดือนมกราคมค่ะ",
       "cz": "Narodila jsem se v lednu.",
       "sk": "Narodila som sa v januári.",
+      "en": "I was born in January.",
       "czph": "čan köt dúan makarákhom kha",
       "skph": "čan köt dúan makarákhom kha"
     },
@@ -811,6 +834,7 @@
       "th": "พรุ่งนี้เป็นวันหยุดครับ",
       "cz": "Zítra je svátek.",
       "sk": "Zajtra je sviatok.",
+      "en": "Tomorrow's a holiday.",
       "czph": "phrung ný pen van jut khrap",
       "skph": "phrung ný pen van jut khrap"
     },
@@ -819,6 +843,7 @@
       "th": "ปีหน้าเราจะไปเที่ยว",
       "cz": "Příští rok pojedeme na výlet.",
       "sk": "Budúci rok pôjdeme na výlet.",
+      "en": "We're going on a trip next year.",
       "czph": "pí ná rao dža paj thiau",
       "skph": "pí ná rao dža paj thiau"
     },
@@ -827,6 +852,7 @@
       "th": "สัปดาห์นี้ฉันยุ่งมากค่ะ",
       "cz": "Tento týden jsem velmi zaneprázdněná.",
       "sk": "Tento týždeň som veľmi zaneprázdnená.",
+      "en": "I'm very busy this week.",
       "czph": "sapadá ný čan jung mák kha",
       "skph": "sapadá ný čan jung mák kha"
     }

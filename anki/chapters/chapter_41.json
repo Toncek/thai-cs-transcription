@@ -2,6 +2,7 @@
   "id": 41,
   "blockId": 5,
   "name": "Tradiční thajský kostým",
+  "name_en": "Traditional Thai costume",
   "orderIndex": 40,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "เครื่องแต่งกาย",
       "cz": "kostým (tradiční)",
       "sk": "kostým (tradičný)",
+      "en": "costume (traditional)",
       "czph": "khrúang téng káj",
       "skph": "khrúang téng káj",
       "syllables": [
@@ -43,6 +45,7 @@
       "th": "เครื่องแต่งญี่ปุ็น",
       "cz": "kostým (japonský trad.)",
       "sk": "kostým (japonský trad.)",
+      "en": "costume (Japanese trad.)",
       "czph": "khrúang téng káj jípun",
       "skph": "khrúang téng káj jípun",
       "syllables": [
@@ -93,6 +96,7 @@
       "th": "เสื้อคลุมกิโมโน",
       "cz": "plášť pánský, kimono",
       "sk": "plášť pánský, kimono",
+      "en": "Men's cloak, kimono",
       "czph": "súa khlum kymónó",
       "skph": "súa khlum kymónó",
       "syllables": [
@@ -143,6 +147,7 @@
       "th": "กางเกงฮากามะ",
       "cz": "kalhoty pánské (Jap.)",
       "sk": "pánske nohavice (jap.)",
+      "en": "Men's trousers (Jap.)",
       "czph": "káng kéng hakama",
       "skph": "káng kéng hakama",
       "syllables": [
@@ -201,6 +206,7 @@
       "th": "กิโมโน",
       "cz": "kimono (ženské, Jap.)",
       "sk": "kimono (ženské, jap.)",
+      "en": "kimono (female, Jap.)",
       "czph": "kymónó",
       "skph": "kymónó",
       "syllables": [
@@ -235,6 +241,7 @@
       "th": "ผ้าโอบิ",
       "cz": "šerpa ke kimonu",
       "sk": "šerpa ku kimonu",
+      "en": "sherpa to kimono",
       "czph": "phá óbi",
       "skph": "phá óbi",
       "syllables": [
@@ -269,6 +276,7 @@
       "th": "สายรัดโอบิ",
       "cz": "stuha na šerpě kimona",
       "sk": "stuha na šerpe kimona",
+      "en": "ribbon on sash kimono",
       "czph": "sájrat óbi",
       "skph": "sájrat óbi",
       "syllables": [
@@ -311,6 +319,7 @@
       "th": "เกี๊ยะ",
       "cz": "dřeváky",
       "sk": "drevené topánky",
+      "en": "Wood",
       "czph": "kýja",
       "skph": "kýja",
       "syllables": [
@@ -337,6 +346,7 @@
       "th": "ถุงเท้าทะบิ",
       "cz": "ponožky (Jap.)",
       "sk": "ponožky (Jap.)",
+      "en": "socks (Jap.)",
       "czph": "thung tháu thabi",
       "skph": "thung tháu thabi",
       "syllables": [
@@ -387,6 +397,7 @@
       "th": "รองเท้าแตะโซริ",
       "cz": "sandály (Jap.)",
       "sk": "sandále (jap.)",
+      "en": "Sandals (Jap.)",
       "czph": "róng tháu tae sóry",
       "skph": "róng tháu tae sóry",
       "syllables": [
@@ -445,6 +456,7 @@
       "th": "กิโมโนหน้าร้อน",
       "cz": "kimono (ženské, letní)",
       "sk": "kimono (ženské, letné)",
+      "en": "kimono (female, summer)",
       "czph": "kymónó ná rón",
       "skph": "kymónó ná rón",
       "syllables": [
@@ -495,6 +507,7 @@
       "th": "เสื้อคลุมทันเซ็น",
       "cz": "šaty taneční (Jap.)",
       "sk": "tanečné šaty (jap.)",
+      "en": "dress dancing (Jap.)",
       "czph": "súa khlum thansen",
       "skph": "súa khlum thansen",
       "syllables": [
@@ -537,6 +550,7 @@
       "th": "ชุดไทย",
       "cz": "kostým (thajský trad.)",
       "sk": "kostým (thajský trad.)",
+      "en": "costume (Thai trad.)",
       "czph": "čut thaj",
       "skph": "čut thaj",
       "syllables": [
@@ -563,6 +577,7 @@
       "th": "เสื้อราชปะแตน",
       "cz": "blůza mužská trad. thaj.",
       "sk": "blůza mužská trad. thaj.",
+      "en": "Man's blouse. Thai.",
       "czph": "súa rátčapaten",
       "skph": "súa rátčapaten",
       "syllables": [
@@ -613,6 +628,7 @@
       "th": "ผ้าม่วง",
       "cz": "kalhoty (k trad.th.oděvu)",
       "sk": "nohavice (k trad.th.oděvu)",
+      "en": "trousers (to trad.th.clothing)",
       "czph": "phá múang",
       "skph": "phá múang",
       "syllables": [
@@ -639,6 +655,7 @@
       "th": "ถุงท้า",
       "cz": "ponožky",
       "sk": "ponožky",
+      "en": "socks",
       "czph": "thung tháu",
       "skph": "thung tháu",
       "syllables": [
@@ -665,6 +682,7 @@
       "th": "รองเท้า",
       "cz": "boty",
       "sk": "topánky",
+      "en": "Shoes",
       "czph": "róng thau",
       "skph": "róng thau",
       "syllables": [
@@ -691,6 +709,7 @@
       "th": "ผ้าถุง",
       "cz": "šaty (ženské, trad. th.)",
       "sk": "šaty (ženské, trad. th.)",
+      "en": "dress (female, trad. th.)",
       "czph": "pháthung",
       "skph": "pháthung",
       "syllables": [
@@ -717,6 +736,7 @@
       "th": "เสื้อ",
       "cz": "blůza",
       "sk": "blúzka",
+      "en": "blouse",
       "czph": "súa",
       "skph": "súa",
       "syllables": [
@@ -735,6 +755,7 @@
       "th": "สไบ",
       "cz": "sabaj (šerpa k trad.th.oděvu)",
       "sk": "sabaj (šerpa k trad.th.oděvu)",
+      "en": "Sabai (sherpa to trad.th.clothing)",
       "czph": "sabaj",
       "skph": "sabaj",
       "syllables": [
@@ -763,6 +784,7 @@
       "th": "ชุดไทยสวยงามมากค่ะ",
       "cz": "Thajský tradiční oděv je velmi krásný.",
       "sk": "Thajský tradičný odev je veľmi krásny.",
+      "en": "Thai traditional dress is very beautiful.",
       "czph": "čut thaj suaj gám mák kha",
       "skph": "čut thaj suaj gám mák kha"
     },
@@ -771,6 +793,7 @@
       "th": "ผู้หญิงใส่ผ้าถุงไปวัดครับ",
       "cz": "Ženy nosí do chrámu tradiční sukni (pha nung).",
       "sk": "Ženy nosia do chrámu tradičnú sukňu (pha nung).",
+      "en": "Women wear traditional skirts to the temple (pho nung).",
       "czph": "phú jing saj pháthung paj vat khrap",
       "skph": "phú jing saj pháthung paj vat khrap"
     },
@@ -779,6 +802,7 @@
       "th": "ฉันเช่าชุดไทยไปถ่ายรูปที่อยุธยา",
       "cz": "Pronajala jsem si thajský oděv na focení v Ayutthayi.",
       "sk": "Prenajala som si thajský odev na fotenie v Ayutthayi.",
+      "en": "I rented Thai clothes for a photo shoot in Ayutthaya.",
       "czph": "čan čao čut thaj paj tháj rúp thí ajuthajá",
       "skph": "čan čao čut thaj paj tháj rúp thí ajuthajá"
     },
@@ -787,6 +811,7 @@
       "th": "เขาใส่เสื้อราชปะแตนไปงานแต่งงาน",
       "cz": "Na svatbu si vzal košili Raj Pattern.",
       "sk": "Na svadbu si obliekol košeľu Raj Pattern.",
+      "en": "He took Raj Patterson's shirt to the wedding.",
       "czph": "khau saj súa rátčapaten paj gán téng gán",
       "skph": "khau saj súa rátčapaten paj gán téng gán"
     },
@@ -795,6 +820,7 @@
       "th": "ผ้าไหมไทยมีชื่อเสียงทั่วโลกค่ะ",
       "cz": "Thajské hedvábí je známé po celém světě.",
       "sk": "Thajské hodváb je známe po celom svete.",
+      "en": "Thai silk is known all over the world.",
       "czph": "phá maj thaj mí čú sijang thúa lók kha",
       "skph": "phá maj thaj mí čú sijang thúa lók kha"
     }

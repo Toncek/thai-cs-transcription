@@ -2,6 +2,7 @@
   "id": 22,
   "blockId": 3,
   "name": "Abeceda - souhlásky",
+  "name_en": "Alphabet - consonants",
   "orderIndex": 21,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "อักขระ",
       "cz": "abeceda",
       "sk": "abeceda",
+      "en": "alphabet",
       "czph": "ak kcha rá",
       "skph": "ak kcha rá",
       "syllables": [
@@ -43,6 +45,7 @@
       "th": "อักษร",
       "cz": "souhlásky",
       "sk": "súhlásky",
+      "en": "Consonants",
       "czph": "ak son",
       "skph": "ak son",
       "syllables": [
@@ -69,6 +72,7 @@
       "th": "ก ไก่",
       "cz": "kó kaj",
       "sk": "kó kaj",
+      "en": "koo Kai",
       "czph": "kuře",
       "skph": "kuře",
       "syllables": [
@@ -95,6 +99,7 @@
       "th": "ข ไข่",
       "cz": "khó khaj",
       "sk": "khó khaj",
+      "en": "Khó khai",
       "czph": "vejce",
       "skph": "vejce",
       "syllables": [
@@ -121,6 +126,7 @@
       "th": "ฃ ฃวด",
       "cz": "khó khúat",
       "sk": "khó khúat",
+      "en": "kho khuat",
       "czph": "lahev (neužívá se)",
       "skph": "lahev (neužívá se)",
       "syllables": [
@@ -147,6 +153,7 @@
       "th": "ค ควาย",
       "cz": "khó khváj",
       "sk": "khó khváj",
+      "en": "Khó khváj",
       "czph": "bůvol",
       "skph": "bůvol",
       "syllables": [
@@ -173,6 +180,7 @@
       "th": "ฅ ฅน",
       "cz": "khó khon",
       "sk": "khó khon",
+      "en": "Khó khon",
       "czph": "osoba (neužívá se)",
       "skph": "osoba (neužívá se)",
       "syllables": [
@@ -199,6 +207,7 @@
       "th": "ฆ ระฆัง",
       "cz": "khó rakhang",
       "sk": "khó rakhang",
+      "en": "khó rakhang",
       "czph": "zvon",
       "skph": "zvon",
       "syllables": [
@@ -241,6 +250,7 @@
       "th": "ง งู",
       "cz": "ngó ngú",
       "sk": "ngó ngú",
+      "en": "Ngó ngu",
       "czph": "had",
       "skph": "had",
       "syllables": [
@@ -267,6 +277,7 @@
       "th": "จ จาน",
       "cz": "džó džán",
       "sk": "džó džán",
+      "en": "JO JAN",
       "czph": "talíř",
       "skph": "talíř",
       "syllables": [
@@ -293,6 +304,7 @@
       "th": "ฉ ฉิ่ง",
       "cz": "čó čing",
       "sk": "čó čing",
+      "en": "CHO CHING",
       "czph": "činel, zvonky",
       "skph": "činel, zvonky",
       "syllables": [
@@ -319,6 +331,7 @@
       "th": "ช ช้าง",
       "cz": "čó čáng",
       "sk": "čó čáng",
+      "en": "CHO CHANG",
       "czph": "slon",
       "skph": "slon",
       "syllables": [
@@ -345,6 +358,7 @@
       "th": "ซ โซ่",
       "cz": "só só",
       "sk": "só só",
+      "en": "Só só",
       "czph": "řetěz",
       "skph": "řetěz",
       "syllables": [
@@ -371,6 +385,7 @@
       "th": "ฌ กะเฌอ",
       "cz": "čó kačé",
       "sk": "čó kačé",
+      "en": "What's up?",
       "czph": "strom, rostlina",
       "skph": "strom, rostlina",
       "syllables": [
@@ -413,6 +428,7 @@
       "th": "ญ หญิง",
       "cz": "jó jing",
       "sk": "jó jing",
+      "en": "Yeah",
       "czph": "žena",
       "skph": "žena",
       "syllables": [
@@ -439,6 +455,7 @@
       "th": "ฎ ชฎา",
       "cz": "dó čadá",
       "sk": "dó čadá",
+      "en": "Dó chadá",
       "czph": "koruna tanečnic",
       "skph": "koruna tanečnic",
       "syllables": [
@@ -473,6 +490,7 @@
       "th": "ฏ ปฏัก (ประตัก)",
       "cz": "tó patak",
       "sk": "tó patak",
+      "en": "Tó patko",
       "czph": "kopí, bodec",
       "skph": "kopí, bodec",
       "syllables": [
@@ -547,6 +565,7 @@
       "th": "ฐ ฐาน",
       "cz": "tó thán",
       "sk": "tó thán",
+      "en": "Thane",
       "czph": "podstavec, základ",
       "skph": "podstavec, základ",
       "syllables": [
@@ -573,6 +592,7 @@
       "th": "ฑ มณโฑ",
       "cz": "thó monthó",
       "sk": "thó monthó",
+      "en": "Tho montho",
       "czph": "monthó (bájná postava)",
       "skph": "monthó (bájná postava)",
       "syllables": [
@@ -607,6 +627,7 @@
       "th": "ฒ ผู้เฒ่า",
       "cz": "thó phú thau",
       "sk": "thó phú thau",
+      "en": "Thó phu thau",
       "czph": "starý muž, vážená osoba",
       "skph": "starý muž, vážená osoba",
       "syllables": [
@@ -643,6 +664,7 @@
       "th": "ก ไก่ เป็นพยัญชนะตัวแรก",
       "cz": "Kor Kai je první souhláska.",
       "sk": "Kor Kai je prvá spoluhláska.",
+      "en": "Kor Kai is the first consonant.",
       "czph": "ka kaj pen phajan čona túa rék",
       "skph": "ka kaj pen phajan čona túa rék"
     },
@@ -651,6 +673,7 @@
       "th": "ข ไข่ เขียนอย่างไรคะ",
       "cz": "Jak se píše khor khai?",
       "sk": "Ako sa píše khor khai?",
+      "en": "How do you spell khora khai?",
       "czph": "kha khaj khýjan jáng raj kha",
       "skph": "kha khaj khýjan jáng raj kha"
     },
@@ -659,6 +682,7 @@
       "th": "ภาษาไทยมีสี่สิบสี่พยัญชนะครับ",
       "cz": "Thajština má 44 souhlásek.",
       "sk": "Thajčina má 44 spoluhlások.",
+      "en": "Thai has 44 consonants.",
       "czph": "phá sá thaj mí sí sip sí phajan čona khrap",
       "skph": "phá sá thaj mí sí sip sí phajan čona khrap"
     },
@@ -667,6 +691,7 @@
       "th": "อักษรนี้อ่านว่าอะไร",
       "cz": "Jak se čte toto písmeno?",
       "sk": "Ako sa číta toto písmeno?",
+      "en": "How do you read this letter?",
       "czph": "ak son ný án vá a raj",
       "skph": "ak son ný án vá a raj"
     },
@@ -675,6 +700,7 @@
       "th": "ฉันกำลังเรียนเขียนพยัญชนะไทยค่ะ",
       "cz": "Učím se psát thajské souhlásky.",
       "sk": "Učím sa písať thajské spoluhlásky.",
+      "en": "I'm learning to write Thai consonants.",
       "czph": "čan kam lang rýjan khýjan phajan čona thaj kha",
       "skph": "čan kam lang rýjan khýjan phajan čona thaj kha"
     }

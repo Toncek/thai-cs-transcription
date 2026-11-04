@@ -2,6 +2,7 @@
   "id": 32,
   "blockId": 4,
   "name": "Ložnice",
+  "name_en": "Bedroom",
   "orderIndex": 31,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ห้องนอน",
       "cz": "ložnice",
       "sk": "spálňa",
+      "en": "Bedroom",
       "czph": "hóng nón",
       "skph": "hóng nón",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "เตียง",
       "cz": "postel, lůžko",
       "sk": "posteľ, lôžko",
+      "en": "bed, bed",
       "czph": "týjang",
       "skph": "týjang",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "หัวเตียง",
       "cz": "čelo postele",
       "sk": "čelo postele",
+      "en": "bed forehead",
       "czph": "húa týjang",
       "skph": "húa týjang",
       "syllables": [
@@ -79,6 +83,7 @@
       "th": "หมอน",
       "cz": "polštář",
       "sk": "vankúš",
+      "en": "pillow",
       "czph": "món",
       "skph": "món",
       "syllables": [
@@ -97,6 +102,7 @@
       "th": "ปลอกหมอน",
       "cz": "povlak na polštář",
       "sk": "povlak na vankúš",
+      "en": "pillow coating",
       "czph": "plók món",
       "skph": "plók món",
       "syllables": [
@@ -123,6 +129,7 @@
       "th": "ผ้าปูที่นอน",
       "cz": "prostěradlo",
       "sk": "plachtá",
+      "en": "sheet",
       "czph": "phá phú thýnón",
       "skph": "phá phú thýnón",
       "syllables": [
@@ -165,6 +172,7 @@
       "th": "ที่นอน",
       "cz": "matrace",
       "sk": "matrac",
+      "en": "mattress",
       "czph": "thý nón",
       "skph": "thý nón",
       "syllables": [
@@ -191,6 +199,7 @@
       "th": "ผ้าห่ม",
       "cz": "přikrývka",
       "sk": "prikrývka",
+      "en": "Blanket",
       "czph": "phá hom",
       "skph": "phá hom",
       "syllables": [
@@ -217,6 +226,7 @@
       "th": "ผ้าคลุมเตียง",
       "cz": "přehoz na postel",
       "sk": "přehoz na postel",
+      "en": "bedspread",
       "czph": "phá khlum týjang",
       "skph": "phá khlum týjang",
       "syllables": [
@@ -251,6 +261,7 @@
       "th": "โต๊ะหัวเตียง",
       "cz": "noční stolek",
       "sk": "nočný stolík",
+      "en": "night table",
       "czph": "to hua týjang",
       "skph": "to hua týjang",
       "syllables": [
@@ -293,6 +304,7 @@
       "th": "นาฬิกาปลุก",
       "cz": "budík",
       "sk": "budík",
+      "en": "alarm clock",
       "czph": "náliká pluk",
       "skph": "náliká pluk",
       "syllables": [
@@ -335,6 +347,7 @@
       "th": "โคมไฟตั้งโต๊ะ",
       "cz": "lampa (stolní)",
       "sk": "lampa (stolová)",
+      "en": "Table lamp",
       "czph": "khóm faj tang to",
       "skph": "khóm faj tang to",
       "syllables": [
@@ -385,6 +398,7 @@
       "th": "ตู้เสึ้อผ้า",
       "cz": "skříň na šaty, šatník",
       "sk": "skriňa na šaty, šatník",
+      "en": "wardrobe, wardrobe",
       "czph": "tú súa phá",
       "skph": "tú súa phá",
       "syllables": [
@@ -427,6 +441,7 @@
       "th": "แอร้",
       "cz": "klimatizace",
       "sk": "klimatizácia",
+      "en": "Air conditioning",
       "czph": "é",
       "skph": "é",
       "syllables": [
@@ -453,6 +468,7 @@
       "th": "โต๊ะ",
       "cz": "stůl",
       "sk": "stůl",
+      "en": "Table",
       "czph": "to",
       "skph": "to",
       "syllables": [
@@ -479,6 +495,7 @@
       "th": "โต๊ะเครื่องแปง",
       "cz": "toaletní stolek",
       "sk": "toaletný stolík",
+      "en": "Toiletries",
       "czph": "to khrúang péng",
       "skph": "to khrúang péng",
       "syllables": [
@@ -521,6 +538,7 @@
       "th": "เก้าอี้โต๊ะเครื่องแปง",
       "cz": "stolička",
       "sk": "stolička",
+      "en": "stool",
       "czph": "kau í to khrúang péng",
       "skph": "kau í to khrúang péng",
       "syllables": [
@@ -579,6 +597,7 @@
       "th": "กระจก",
       "cz": "zrcadlo",
       "sk": "zrkadlo",
+      "en": "mirror",
       "czph": "kradžok",
       "skph": "kradžok",
       "syllables": [
@@ -613,6 +632,7 @@
       "th": "กล่องทิชชู",
       "cz": "krabice s papír. ubr.",
       "sk": "krabica s papierovou úpravou",
+      "en": "carton with paper.",
       "czph": "klóng thytčú",
       "skph": "klóng thytčú",
       "syllables": [
@@ -647,6 +667,7 @@
       "th": "แปรง",
       "cz": "kartáč na vlasy",
       "sk": "kefa na vlasy",
+      "en": "hairbrush",
       "czph": "préng",
       "skph": "préng",
       "syllables": [
@@ -667,6 +688,7 @@
       "th": "เตียงนอนของฉันกว้างมากค่ะ",
       "cz": "Moje postel je velmi široká.",
       "sk": "Moja posteľ je veľmi široká.",
+      "en": "My bed is very wide.",
       "czph": "týjang nón khóng čan kváng mák kha",
       "skph": "týjang nón khóng čan kváng mák kha"
     },
@@ -675,6 +697,7 @@
       "th": "ฉันอยากได้หมอนใบใหม่ครับ",
       "cz": "Chtěl bych nový polštář.",
       "sk": "Chcel by som nový vankúš.",
+      "en": "I'd like a new pillow.",
       "czph": "čan ják daj món baj maj khrap",
       "skph": "čan ják daj món baj maj khrap"
     },
@@ -683,6 +706,7 @@
       "th": "ผ้าห่มนี้อุ่นมาก",
       "cz": "Tato přikrývka je velmi teplá.",
       "sk": "Táto deka je veľmi teplá.",
+      "en": "This blanket is very warm.",
       "czph": "phá hom ný un mák",
       "skph": "phá hom ný un mák"
     },
@@ -691,6 +715,7 @@
       "th": "ปิดโคมไฟก่อนนอนนะคะ",
       "cz": "Před spaním zhasni lampu.",
       "sk": "Pred spaním zhasni lampu.",
+      "en": "Turn off the lamp before bedtime.",
       "czph": "pit khóm faj kón nón na kha",
       "skph": "pit khóm faj kón nón na kha"
     },
@@ -699,6 +724,7 @@
       "th": "นาฬิกาปลุกดังตอนหกโมงเช้า",
       "cz": "Budík zvoní v šest ráno.",
       "sk": "Budík zvoní o šiestej ráno.",
+      "en": "The alarm's at 6: 00 in the morning.",
       "czph": "náliká pluk dang tón hok móng čau",
       "skph": "náliká pluk dang tón hok móng čau"
     }

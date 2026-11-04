@@ -2,6 +2,7 @@
   "id": 55,
   "blockId": 6,
   "name": "Lidské tělo - kostra",
+  "name_en": "Human body - skeleton",
   "orderIndex": 54,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ร่างกายมนุษย์",
       "cz": "lidské tělo",
       "sk": "ľudské telo",
+      "en": "human body",
       "czph": "ráng káj manut",
       "skph": "ráng káj manut",
       "syllables": [
@@ -59,6 +61,7 @@
       "th": "โครงกระดกู",
       "cz": "kostra",
       "sk": "kostra",
+      "en": "skeleton",
       "czph": "khrong kradúk",
       "skph": "khrong kradúk",
       "syllables": [
@@ -109,6 +112,7 @@
       "th": "กระโหลกศีรษะ",
       "cz": "lebka",
       "sk": "lebka",
+      "en": "skull",
       "czph": "kralók sísa",
       "skph": "kralók sísa",
       "syllables": [
@@ -175,6 +179,7 @@
       "th": "กระดูกสะบัก",
       "cz": "lopatka",
       "sk": "lopatka",
+      "en": "Spade",
       "czph": "kradúk sabak",
       "skph": "kradúk sabak",
       "syllables": [
@@ -233,6 +238,7 @@
       "th": "กระดูกไหปลาร้า",
       "cz": "klíční kost",
       "sk": "klíčna kost",
+      "en": "collarbone",
       "czph": "kradúk hajplárá",
       "skph": "kradúk hajplárá",
       "syllables": [
@@ -291,6 +297,7 @@
       "th": "กระดูกหน้าอก",
       "cz": "prsní kost",
       "sk": "prsná kost",
+      "en": "Breast bone",
       "czph": "kradúk náok",
       "skph": "kradúk náok",
       "syllables": [
@@ -341,6 +348,7 @@
       "th": "กระดูกซี่โครง",
       "cz": "žebro",
       "sk": "žebro",
+      "en": "Rib",
       "czph": "kradúk síkhróng",
       "skph": "kradúk síkhróng",
       "syllables": [
@@ -391,6 +399,7 @@
       "th": "กระดูกสันหลัง",
       "cz": "páteř",
       "sk": "chrbtica",
+      "en": "spine",
       "czph": "kradúk sanlang",
       "skph": "kradúk sanlang",
       "syllables": [
@@ -441,6 +450,7 @@
       "th": "กระดูกบั้นเอว",
       "cz": "pánev",
       "sk": "pánev",
+      "en": "pelvis",
       "czph": "kradúk ban éu",
       "skph": "kradúk ban éu",
       "syllables": [
@@ -491,6 +501,7 @@
       "th": "ลูกสะบ้า",
       "cz": "koleno (jablko)",
       "sk": "koleno (jablko)",
+      "en": "Knee (apple)",
       "czph": "lúk sabá",
       "skph": "lúk sabá",
       "syllables": [
@@ -533,6 +544,7 @@
       "th": "ร่างกาย",
       "cz": "tělo",
       "sk": "telo",
+      "en": "Body",
       "czph": "ráng káj",
       "skph": "ráng káj",
       "syllables": [
@@ -559,6 +571,7 @@
       "th": "เส้นผม",
       "cz": "vlasy",
       "sk": "vlasy",
+      "en": "hair",
       "czph": "sen phom",
       "skph": "sen phom",
       "syllables": [
@@ -585,6 +598,7 @@
       "th": "ใบหน้า",
       "cz": "obličej",
       "sk": "tvár",
+      "en": "face",
       "czph": "baj ná",
       "skph": "baj ná",
       "syllables": [
@@ -611,6 +625,7 @@
       "th": "ปาก",
       "cz": "ústa",
       "sk": "ústa",
+      "en": "mouth",
       "czph": "pák",
       "skph": "pák",
       "syllables": [
@@ -629,6 +644,7 @@
       "th": "คาง",
       "cz": "brada",
       "sk": "brada",
+      "en": "chin",
       "czph": "kháng",
       "skph": "kháng",
       "syllables": [
@@ -647,6 +663,7 @@
       "th": "คอ",
       "cz": "krk",
       "sk": "krk",
+      "en": "Neck",
       "czph": "khó",
       "skph": "khó",
       "syllables": [
@@ -665,6 +682,7 @@
       "th": "ลูกกระเดือก",
       "cz": "ohryzek",
       "sk": "ohryzek",
+      "en": "Hybiscus",
       "czph": "lúk kradúak",
       "skph": "lúk kradúak",
       "syllables": [
@@ -707,6 +725,7 @@
       "th": "ไหล่ / บ่า",
       "cz": "rameno",
       "sk": "rameno",
+      "en": "shoulder",
       "czph": "laj / bá",
       "skph": "laj / bá",
       "syllables": [
@@ -741,6 +760,7 @@
       "th": "แขน",
       "cz": "paže (celá)",
       "sk": "ruka (celá)",
+      "en": "arm (whole)",
       "czph": "khén",
       "skph": "khén",
       "syllables": [
@@ -759,6 +779,7 @@
       "th": "ต้นแขน",
       "cz": "paže (horní část)",
       "sk": "paže (horní část)",
+      "en": "arm (upper part)",
       "czph": "ton khén",
       "skph": "ton khén",
       "syllables": [
@@ -787,6 +808,7 @@
       "th": "กระดูกแขนหักครับ",
       "cz": "Kost v paži je zlomená.",
       "sk": "Kosť v ruke je zlomená.",
+      "en": "The bone in the arm is broken.",
       "czph": "kona dúk khén hak khrap",
       "skph": "kona dúk khén hak khrap"
     },
@@ -795,6 +817,7 @@
       "th": "คุณหมอจะเอกซเรย์กระดูกสันหลังค่ะ",
       "cz": "Doktor udělá rentgen páteře.",
       "sk": "Doktor urobí röntgen chrbtice.",
+      "en": "The doctor will do an X-ray of the spine.",
       "czph": "khun mó dža ékt ré kradúk sanlang kha",
       "skph": "khun mó dža ékt ré kradúk sanlang kha"
     },
@@ -803,6 +826,7 @@
       "th": "ดื่มนมช่วยให้กระดูกแข็งแรง",
       "cz": "Pití mléka pomáhá posilovat kosti.",
       "sk": "Pitie mlieka pomáha posilňovať kosti.",
+      "en": "Drinking milk helps strengthen the bones.",
       "czph": "dúm nom čuaj haj kona dúk khéng réng",
       "skph": "dúm nom čuaj haj kona dúk khéng réng"
     },
@@ -811,6 +835,7 @@
       "th": "กระโหลกศีรษะป้องกันสมองครับ",
       "cz": "Lebka chrání mozek.",
       "sk": "Lebka chráni mozog.",
+      "en": "The skull protects the brain.",
       "czph": "kralók sísa póng kan samóng khrap",
       "skph": "kralók sísa póng kan samóng khrap"
     },
@@ -819,6 +844,7 @@
       "th": "ฉันปวดข้อเข่ามากค่ะ",
       "cz": "Velmi mě bolí kolenní kloub.",
       "sk": "Veľmi ma bolí kolenný kĺb.",
+      "en": "My knee joint is killing me.",
       "czph": "čan puat khó khao mák kha",
       "skph": "čan puat khó khao mák kha"
     }

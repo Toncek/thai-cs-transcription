@@ -2,6 +2,7 @@
   "id": 37,
   "blockId": 4,
   "name": "Sport",
+  "name_en": "Sport",
   "orderIndex": 36,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "กีฬา",
       "cz": "sport",
       "sk": "šport",
+      "en": "sport",
       "czph": "kýlá",
       "skph": "kýlá",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "มวยไทย",
       "cz": "box (thajský)",
       "sk": "box (thajský)",
+      "en": "box (Thai)",
       "czph": "muaj thaj",
       "skph": "muaj thaj",
       "syllables": [
@@ -61,6 +64,7 @@
       "th": "ตะกร้อ",
       "cz": "fotbal (thajský)",
       "sk": "fotbal (thajský)",
+      "en": "Football (Thai)",
       "czph": "takró",
       "skph": "takró",
       "syllables": [
@@ -95,6 +99,7 @@
       "th": "แข่งรือ",
       "cz": "závody lodí",
       "sk": "závody lodí",
+      "en": "boat races",
       "czph": "khéng rúa",
       "skph": "khéng rúa",
       "syllables": [
@@ -121,6 +126,7 @@
       "th": "ซูโม่",
       "cz": "sumo",
       "sk": "sumo",
+      "en": "Sumo",
       "czph": "súmó",
       "skph": "súmó",
       "syllables": [
@@ -147,6 +153,7 @@
       "th": "ยูโด",
       "cz": "judo",
       "sk": "judo",
+      "en": "judo",
       "czph": "júdó",
       "skph": "júdó",
       "syllables": [
@@ -173,6 +180,7 @@
       "th": "คาราเต้",
       "cz": "karate",
       "sk": "karate",
+      "en": "karate",
       "czph": "kháráté",
       "skph": "kháráté",
       "syllables": [
@@ -207,6 +215,7 @@
       "th": "ไอคิโด",
       "cz": "aikido (sport)",
       "sk": "aikido (šport)",
+      "en": "Aikido (sport)",
       "czph": "aikhydó",
       "skph": "aikhydó",
       "syllables": [
@@ -241,6 +250,7 @@
       "th": "เคนโด",
       "cz": "kendo (sport)",
       "sk": "kendo (sport)",
+      "en": "kendo (sport)",
       "czph": "khendó",
       "skph": "khendó",
       "syllables": [
@@ -267,6 +277,7 @@
       "th": "แข่งม้า",
       "cz": "závody na koních",
       "sk": "závody na koňoch",
+      "en": "horse racing",
       "czph": "khéng má",
       "skph": "khéng má",
       "syllables": [
@@ -293,6 +304,7 @@
       "th": "วอลเลย์บอล",
       "cz": "volejbal",
       "sk": "volejbal",
+      "en": "volleyball",
       "czph": "vonlé bón",
       "skph": "vonlé bón",
       "syllables": [
@@ -327,6 +339,7 @@
       "th": "บาสเกตบอล",
       "cz": "basketbal",
       "sk": "basketbal",
+      "en": "basketball",
       "czph": "báskét bón",
       "skph": "báskét bón",
       "syllables": [
@@ -369,6 +382,7 @@
       "th": "เบสบอล",
       "cz": "basebal",
       "sk": "basebal",
+      "en": "Baseball",
       "czph": "bés bón",
       "skph": "bés bón",
       "syllables": [
@@ -395,6 +409,7 @@
       "th": "แฮนด์บอล",
       "cz": "házená",
       "sk": "házená",
+      "en": "Handball",
       "czph": "hén bón",
       "skph": "hén bón",
       "syllables": [
@@ -429,6 +444,7 @@
       "th": "แบดมินตัน",
       "cz": "badminton",
       "sk": "badminton",
+      "en": "badminton",
       "czph": "bétmintan",
       "skph": "bétmintan",
       "syllables": [
@@ -463,6 +479,7 @@
       "th": "เทนนิส",
       "cz": "tenis",
       "sk": "tenis",
+      "en": "tennis",
       "czph": "thénýs",
       "skph": "thénýs",
       "syllables": [
@@ -489,6 +506,7 @@
       "th": "ฮอกกี้",
       "cz": "hokej",
       "sk": "hokej",
+      "en": "hockey",
       "czph": "hóký",
       "skph": "hóký",
       "syllables": [
@@ -515,6 +533,7 @@
       "th": "ฟุตบอล",
       "cz": "fotbal (evropský)",
       "sk": "futbal (európsky)",
+      "en": "Football (European)",
       "czph": "futbón",
       "skph": "futbón",
       "syllables": [
@@ -541,6 +560,7 @@
       "th": "อเมริกันฟุตบอล",
       "cz": "fotbal (americký)",
       "sk": "futbal (americký)",
+      "en": "Football (American)",
       "czph": "amerykan futbón",
       "skph": "amerykan futbón",
       "syllables": [
@@ -599,6 +619,7 @@
       "th": "ว่ยมํ้า",
       "cz": "plavání, plavat",
       "sk": "plávanie, plávať",
+      "en": "swimming, swimming",
       "czph": "váj nám",
       "skph": "váj nám",
       "syllables": [
@@ -627,6 +648,7 @@
       "th": "ฉันชอบเล่นแบดมินตันค่ะ",
       "cz": "Ráda hraju badminton.",
       "sk": "Rada hrám bedminton.",
+      "en": "I like to play badminton.",
       "czph": "čan čóp lén bétmintan kha",
       "skph": "čan čóp lén bétmintan kha"
     },
@@ -635,6 +657,7 @@
       "th": "เขาเป็นนักฟุตบอลที่เก่งมากครับ",
       "cz": "Je to velmi dobrý fotbalista.",
       "sk": "Je to veľmi dobrý futbalista.",
+      "en": "He's a very good football player.",
       "czph": "khau pen nak futbón thí kéng mák khrap",
       "skph": "khau pen nak futbón thí kéng mák khrap"
     },
@@ -643,6 +666,7 @@
       "th": "พรุ่งนี้เราจะไปว่ายน้ำ",
       "cz": "Zítra půjdeme plavat.",
       "sk": "Zajtra pôjdeme plávať.",
+      "en": "We're going swimming tomorrow.",
       "czph": "phrung ný rao dža paj váj nam",
       "skph": "phrung ný rao dža paj váj nam"
     },
@@ -651,6 +675,7 @@
       "th": "คุณออกกำลังกายบ่อยไหมคะ",
       "cz": "Cvičíš často?",
       "sk": "Cvičíš často?",
+      "en": "Do you practice often?",
       "czph": "khun aok kam lang káj bój maj kha",
       "skph": "khun aok kam lang káj bój maj kha"
     },
@@ -659,6 +684,7 @@
       "th": "ฉันชอบดูการแข่งขันเทนนิสครับ",
       "cz": "Rád sleduji tenisové zápasy.",
       "sk": "Rád sledujem tenisové zápasy.",
+      "en": "I like watching tennis games.",
       "czph": "čan čóp dú kán khéng khan thénýs khrap",
       "skph": "čan čóp dú kán khéng khan thénýs khrap"
     }

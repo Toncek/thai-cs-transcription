@@ -18,7 +18,7 @@ def test_chapter_files_valid_and_schema():
             chapter = json.load(f)
 
         # Top-level keys
-        for key in ['id', 'blockId', 'name', 'orderIndex', 'words']:
+        for key in ['id', 'blockId', 'name', 'name_en', 'orderIndex', 'words']:
             assert key in chapter, f"Missing {key} in {file}"
 
         assert isinstance(chapter['words'], list)
@@ -26,7 +26,7 @@ def test_chapter_files_valid_and_schema():
 
         seen_word_ids = set()
         for word in chapter['words']:
-            for w_key in ['th', 'cz', 'sk', 'czph', 'skph']:
+            for w_key in ['th', 'cz', 'sk', 'en', 'czph', 'skph']:
                 assert w_key in word, f"Missing {w_key} in word {word.get('id', 'unknown')} in {file}"
                 assert word[w_key] is not None and word[w_key] != "", f"Empty or null {w_key} in word {word.get('id', 'unknown')} in {file}"
 
@@ -35,6 +35,12 @@ def test_chapter_files_valid_and_schema():
             assert 'id' in word, f"Word missing 'id' in {file}"
             assert word['id'] not in seen_word_ids, f"Duplicate word id {word['id']} in {file}"
             seen_word_ids.add(word['id'])
+        if 'sentences' in chapter:
+            for sentence in chapter['sentences']:
+                for s_key in ['th', 'cz', 'sk', 'en', 'czph', 'skph']:
+                    assert s_key in sentence, f"Missing {s_key} in sentence {sentence.get('id', 'unknown')} in {file}"
+                    assert sentence[s_key] is not None and sentence[s_key] != "", f"Empty or null {s_key} in sentence {sentence.get('id', 'unknown')} in {file}"
+
 
 def test_manifest_file_exists():
     assert os.path.exists(MANIFEST_FILE), f"Manifest file {MANIFEST_FILE} not found"
@@ -42,3 +48,7 @@ def test_manifest_file_exists():
         manifest = json.load(f)
     assert isinstance(manifest, list)
     assert len(manifest) == 80, f"Expected 80 chapters in manifest, found {len(manifest)}"
+
+    for chapter in manifest:
+        assert 'name_en' in chapter, f"Missing name_en in manifest chapter {chapter.get('id', 'unknown')}"
+

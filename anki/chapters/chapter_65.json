@@ -2,6 +2,7 @@
   "id": 65,
   "blockId": 7,
   "name": "Škola",
+  "name_en": "School",
   "orderIndex": 64,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "โรงเรียน",
       "cz": "škola",
       "sk": "škola",
+      "en": "School",
       "czph": "róng rýjan",
       "skph": "róng rýjan",
       "syllables": [
@@ -35,6 +37,7 @@
       "th": "ครู",
       "cz": "učitel",
       "sk": "učiteľ",
+      "en": "Teacher",
       "czph": "khrú",
       "skph": "khrú",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "อาจารย์",
       "cz": "učitel, profesor",
       "sk": "učitel, profesor",
+      "en": "teacher, professor",
       "czph": "ádžán",
       "skph": "ádžán",
       "syllables": [
@@ -87,6 +91,7 @@
       "th": "นักเรียน",
       "cz": "žák, student",
       "sk": "žiak, študent",
+      "en": "student",
       "czph": "nak rýjan",
       "skph": "nak rýjan",
       "syllables": [
@@ -113,6 +118,7 @@
       "th": "นักศึกษา",
       "cz": "student, vysokoškolák",
       "sk": "študent, vysokoškolák",
+      "en": "student, college student",
       "czph": "nak suksá",
       "skph": "nak suksá",
       "syllables": [
@@ -147,6 +153,7 @@
       "th": "ท้องเรียน",
       "cz": "třída (ve škole)",
       "sk": "trieda (vo škole)",
+      "en": "Class (school)",
       "czph": "hóng rýjan",
       "skph": "hóng rýjan",
       "syllables": [
@@ -173,6 +180,7 @@
       "th": "กระดานดํา",
       "cz": "tabule (školní, černá)",
       "sk": "tabuľa (školská, čierna)",
+      "en": "Boards (school, black)",
       "czph": "kradán dam",
       "skph": "kradán dam",
       "syllables": [
@@ -215,6 +223,7 @@
       "th": "ชอล์ก",
       "cz": "křída",
       "sk": "krieda",
+      "en": "chalk",
       "czph": "čók",
       "skph": "čók",
       "syllables": [
@@ -241,6 +250,7 @@
       "th": "แปรงลบกระดาน",
       "cz": "houba (na tabuli)",
       "sk": "houba (na tabuli)",
+      "en": "Fungi (on the board)",
       "czph": "préng lop kradán",
       "skph": "préng lop kradán",
       "syllables": [
@@ -291,6 +301,7 @@
       "th": "บอร์ดประกาศ",
       "cz": "nástěnka",
       "sk": "nástenka",
+      "en": "board",
       "czph": "bót prakát",
       "skph": "bót prakát",
       "syllables": [
@@ -341,6 +352,7 @@
       "th": "สมุด",
       "cz": "sešit",
       "sk": "zošit",
+      "en": "workbook",
       "czph": "samut",
       "skph": "samut",
       "syllables": [
@@ -367,6 +379,7 @@
       "th": "หนังสือ",
       "cz": "kniha",
       "sk": "kniha",
+      "en": "book",
       "czph": "nangsú",
       "skph": "nangsú",
       "syllables": [
@@ -393,6 +406,7 @@
       "th": "ตํารา /เรียน/",
       "cz": "učebnice",
       "sk": "učebnica",
+      "en": "textbooks",
       "czph": "tamrá (rýjan)",
       "skph": "tamrá (rýjan)",
       "syllables": [
@@ -443,6 +457,7 @@
       "th": "ปากกาหมึกซึน",
       "cz": "pero (plnící)",
       "sk": "pero (plniaci)",
+      "en": "pen (filling)",
       "czph": "pák ká múksún",
       "skph": "pák ká múksún",
       "syllables": [
@@ -493,6 +508,7 @@
       "th": "ปากกาลูกลื่น",
       "cz": "pero (kuličkové)",
       "sk": "pero (kuličkové)",
+      "en": "pen (ball)",
       "czph": "pák ká lúk lún",
       "skph": "pák ká lúk lún",
       "syllables": [
@@ -535,6 +551,7 @@
       "th": "นํ้าหมึก",
       "cz": "inkoust",
       "sk": "inkoust",
+      "en": "ink",
       "czph": "nám múk",
       "skph": "nám múk",
       "syllables": [
@@ -561,6 +578,7 @@
       "th": "ดินสอ",
       "cz": "tužka",
       "sk": "ceruzka",
+      "en": "pencil",
       "czph": "dynsó",
       "skph": "dynsó",
       "syllables": [
@@ -587,6 +605,7 @@
       "th": "ปากกาดินสอ",
       "cz": "krajon (tužka)",
       "sk": "krajón (ceruzka)",
+      "en": "Shipyard",
       "czph": "pák ká dynsó",
       "skph": "pák ká dynsó",
       "syllables": [
@@ -629,6 +648,7 @@
       "th": "ยางลบ",
       "cz": "guma (školní)",
       "sk": "guma (školská)",
+      "en": "rubber (school)",
       "czph": "jáng lop",
       "skph": "jáng lop",
       "syllables": [
@@ -655,6 +675,7 @@
       "th": "ไม้บรรทัด",
       "cz": "pravítko",
       "sk": "pravidlo",
+      "en": "ruler",
       "czph": "máj banthat",
       "skph": "máj banthat",
       "syllables": [
@@ -691,6 +712,7 @@
       "th": "นักเรียนกำลังทำการบ้านครับ",
       "cz": "Studenti si dělají domácí úkoly.",
       "sk": "Študenti si robia domáce úlohy.",
+      "en": "Students do their homework.",
       "czph": "nak rýjan kam lang tham kán bán khrap",
       "skph": "nak rýjan kam lang tham kán bán khrap"
     },
@@ -699,6 +721,7 @@
       "th": "ฉันชอบวิชาคณิตศาสตร์ค่ะ",
       "cz": "Mám ráda matematiku.",
       "sk": "Mám rada matematiku.",
+      "en": "I like math.",
       "czph": "čan čóp vi čá khanyt sátta kha",
       "skph": "čan čóp vi čá khanyt sátta kha"
     },
@@ -707,6 +730,7 @@
       "th": "ห้องสมุดปิดกี่โมงคะ",
       "cz": "V kolik hodin zavírá knihovna?",
       "sk": "O koľkej hodine zatvára knižnica?",
+      "en": "What time does the library close?",
       "czph": "hóng samut pit kí móng kha",
       "skph": "hóng samut pit kí móng kha"
     },
@@ -715,6 +739,7 @@
       "th": "พรุ่งนี้มีสอบภาษาไทยครับ",
       "cz": "Zítra máme zkoušku z thajštiny.",
       "sk": "Zajtra máme skúšku z thajčiny.",
+      "en": "We have a Thai exam tomorrow.",
       "czph": "phrung ný mí sóp phá sá thaj khrap",
       "skph": "phrung ný mí sóp phá sá thaj khrap"
     },
@@ -723,6 +748,7 @@
       "th": "ครูประจำชั้นใจดีมาก",
       "cz": "Třídní učitel je velmi milý.",
       "sk": "Triedny učiteľ je veľmi milý.",
+      "en": "Class teacher is very nice.",
       "czph": "khrú pona džam čan džaj dý mák",
       "skph": "khrú pona džam čan džaj dý mák"
     }

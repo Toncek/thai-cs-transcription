@@ -2,6 +2,7 @@
   "id": 72,
   "blockId": 8,
   "name": "Automobil - vně",
+  "name_en": "Car - outside",
   "orderIndex": 71,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "รถยนต์",
       "cz": "auto",
       "sk": "auto",
+      "en": "Car",
       "czph": "rot jon",
       "skph": "rot jon",
       "syllables": [
@@ -43,6 +45,7 @@
       "th": "ปายทะเบียนรถ",
       "cz": "poznávací značka",
       "sk": "poznávacia značka",
+      "en": "registration number",
       "czph": "páj thabijan rot",
       "skph": "páj thabijan rot",
       "syllables": [
@@ -93,6 +96,7 @@
       "th": "ไฟหน้า",
       "cz": "světla přední",
       "sk": "světla přední",
+      "en": "front lights",
       "czph": "faj ná",
       "skph": "faj ná",
       "syllables": [
@@ -119,6 +123,7 @@
       "th": "ไฟเลี้ยว",
       "cz": "světla směrová",
       "sk": "smerové svetlá",
+      "en": "directional lights",
       "czph": "faj líjao",
       "skph": "faj líjao",
       "syllables": [
@@ -145,6 +150,7 @@
       "th": "ไฟจอดรถ",
       "cz": "světla parkovací",
       "sk": "parkovacie svetlá",
+      "en": "parking lights",
       "czph": "faj džót rot",
       "skph": "faj džót rot",
       "syllables": [
@@ -179,6 +185,7 @@
       "th": "กันชนหน้า",
       "cz": "nárazník přední",
       "sk": "predný nárazník",
+      "en": "front bumper",
       "czph": "kančon ná",
       "skph": "kančon ná",
       "syllables": [
@@ -213,6 +220,7 @@
       "th": "ฝากระโปรงหน้า",
       "cz": "kapota přední",
       "sk": "predná kapota",
+      "en": "Front hood",
       "czph": "fá krapróng ná",
       "skph": "fá krapróng ná",
       "syllables": [
@@ -263,6 +271,7 @@
       "th": "เสาอากาศ",
       "cz": "anténa",
       "sk": "anténa",
+      "en": "antenna",
       "czph": "sau ákát",
       "skph": "sau ákát",
       "syllables": [
@@ -297,6 +306,7 @@
       "th": "ยางรถยนต์ / ล้อรถ",
       "cz": "pneumatika / kolo",
       "sk": "pneumatika / kolo",
+      "en": "tyre / wheel",
       "czph": "jáng rot jon / ló rot",
       "skph": "jáng rot jon / ló rot",
       "syllables": [
@@ -363,6 +373,7 @@
       "th": "ล้อแม็ก",
       "cz": "disk kola",
       "sk": "disk kolesa",
+      "en": "wheel disc",
       "czph": "ló mék",
       "skph": "ló mék",
       "syllables": [
@@ -389,6 +400,7 @@
       "th": "ไฟเบรค",
       "cz": "světla brzdová",
       "sk": "brzdové svetlá",
+      "en": "Brake lights",
       "czph": "faj brék",
       "skph": "faj brék",
       "syllables": [
@@ -415,6 +427,7 @@
       "th": "ไฟท้าย",
       "cz": "světla koncová",
       "sk": "koncové svetlá",
+      "en": "End lights",
       "czph": "faj tháj",
       "skph": "faj tháj",
       "syllables": [
@@ -441,6 +454,7 @@
       "th": "ไฟถอยหลัง",
       "cz": "světla couvací",
       "sk": "cúvacie svetlá",
+      "en": "reversing lights",
       "czph": "fai thój lang",
       "skph": "fai thój lang",
       "syllables": [
@@ -475,6 +489,7 @@
       "th": "ถงั นํ้ามัน",
       "cz": "nádrž palivová",
       "sk": "palivová nádrž",
+      "en": "Fuel tank",
       "czph": "thang nam man",
       "skph": "thang nam man",
       "syllables": [
@@ -517,6 +532,7 @@
       "th": "ที่เก็บของท้ายรถ",
       "cz": "zavazadlový prostor",
       "sk": "zavazadlový prostor",
+      "en": "luggage compartment",
       "czph": "thý kep khóng tháj rot",
       "skph": "thý kep khóng tháj rot",
       "syllables": [
@@ -567,6 +583,7 @@
       "th": "สปอยเลอร์ท้าย",
       "cz": "spoiler zadní",
       "sk": "zadný spoiler",
+      "en": "rear spoiler",
       "czph": "sapójlé tháj",
       "skph": "sapójlé tháj",
       "syllables": [
@@ -617,6 +634,7 @@
       "th": "ท่อไอเสีย",
       "cz": "výfuk",
       "sk": "výfuk",
+      "en": "exhaust",
       "czph": "thó aj sija",
       "skph": "thó aj sija",
       "syllables": [
@@ -651,6 +669,7 @@
       "th": "รถสปอร์ต",
       "cz": "auto sportovní",
       "sk": "sportové auto",
+      "en": "Car sports",
       "czph": "rot sapót",
       "skph": "rot sapót",
       "syllables": [
@@ -685,6 +704,7 @@
       "th": "รถคูเป",
       "cz": "auto kupé",
       "sk": "kupé auto",
+      "en": "Car coupe",
       "czph": "rot khúpé",
       "skph": "rot khúpé",
       "syllables": [
@@ -719,6 +739,7 @@
       "th": "รถแวน",
       "cz": "auto dodávkové, van",
       "sk": "dodávkové auto, van",
+      "en": "car delivery, van",
       "czph": "rot vén",
       "skph": "rot vén",
       "syllables": [
@@ -747,6 +768,7 @@
       "th": "ฉันต้องไปเติมน้ำมันรถค่ะ",
       "cz": "Musím jet natankovat auto.",
       "sk": "Musím ísť natankovať auto.",
+      "en": "I have to go fill up the car.",
       "czph": "čan tóng paj töm nam man rot kha",
       "skph": "čan tóng paj töm nam man rot kha"
     },
@@ -755,6 +777,7 @@
       "th": "ยางรถยนต์แบนครับ",
       "cz": "Pneumatika je prázdná.",
       "sk": "Pneumatika je prázdna.",
+      "en": "The tire is empty.",
       "czph": "jáng rot jon bén khrap",
       "skph": "jáng rot jon bén khrap"
     },
@@ -763,6 +786,7 @@
       "th": "ไฟหน้ารถเสียหนึ่งข้าง",
       "cz": "Jedno přední světlo je rozbité.",
       "sk": "Jedno predné svetlo je pokazené.",
+      "en": "One front light is broken.",
       "czph": "faj ná rot sia nung kháng",
       "skph": "faj ná rot sia nung kháng"
     },
@@ -771,6 +795,7 @@
       "th": "ช่วยเปิดกระโปรงหลังรถให้หน่อยครับ",
       "cz": "Můžete, prosím, otevřít kufr?",
       "sk": "Môžete, prosím, otvoriť kufor?",
+      "en": "Can you please open the trunk?",
       "czph": "čuaj pöt krapróng lang rot haj nój khrap",
       "skph": "čuaj pöt krapróng lang rot haj nój khrap"
     },
@@ -779,6 +804,7 @@
       "th": "สีรถของเขาสวยมากค่ะ",
       "cz": "Barva jeho auta je velmi hezká.",
       "sk": "Farba jeho auta je veľmi pekná.",
+      "en": "The color of his car is very nice.",
       "czph": "sí rot khóng khau suaj mák kha",
       "skph": "sí rot khóng khau suaj mák kha"
     }

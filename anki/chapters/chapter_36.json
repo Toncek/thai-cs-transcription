@@ -2,6 +2,7 @@
   "id": 36,
   "blockId": 4,
   "name": "Koníčky, záliby",
+  "name_en": "Hobbies, hobbies",
   "orderIndex": 35,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "งานอดิเรก",
       "cz": "hobby, koníčky",
       "sk": "hobby, koníčky",
+      "en": "Hobbies, hobbies",
       "czph": "ngán adýrek",
       "skph": "ngán adýrek",
       "syllables": [
@@ -51,6 +53,7 @@
       "th": "สะสมแสตมป",
       "cz": "sbírat známky (pošt.)",
       "sk": "zbierať známky (pošt.)",
+      "en": "collect stamps (post office)",
       "czph": "sasom satém",
       "skph": "sasom satém",
       "syllables": [
@@ -117,6 +120,7 @@
       "th": "อ่านหนังสือ",
       "cz": "číst knihu",
       "sk": "číst knihu",
+      "en": "read book",
       "czph": "án nangsú",
       "skph": "án nangsú",
       "syllables": [
@@ -151,6 +155,7 @@
       "th": "ฟังดนตรี",
       "cz": "poslouchat hudbu",
       "sk": "počúvať hudbu",
+      "en": "Listen to music",
       "czph": "fang dontrý",
       "skph": "fang dontrý",
       "syllables": [
@@ -185,6 +190,7 @@
       "th": "ดูภาพยนตร์",
       "cz": "sledovat film (dívat se)",
       "sk": "sledovať film (pozerať sa)",
+      "en": "watch the movie (watch)",
       "czph": "dú pháphajon",
       "skph": "dú pháphajon",
       "syllables": [
@@ -227,6 +233,7 @@
       "th": "ทําอาหาร",
       "cz": "vařit",
       "sk": "variť",
+      "en": "Cook",
       "czph": "tham áhán",
       "skph": "tham áhán",
       "syllables": [
@@ -261,6 +268,7 @@
       "th": "เขียนพู่กันจีน",
       "cz": "psát (kaligraficky)",
       "sk": "písať (kaligraficky)",
+      "en": "Write (calibrated)",
       "czph": "khýjan phúkan džín",
       "skph": "khýjan phúkan džín",
       "syllables": [
@@ -303,6 +311,7 @@
       "th": "จัดดอกไม้",
       "cz": "aranžovat květiny",
       "sk": "aranžovať kvety",
+      "en": "arrange flowers",
       "czph": "džat dókmáj",
       "skph": "džat dókmáj",
       "syllables": [
@@ -337,6 +346,7 @@
       "th": "กีฬาทางนํ้า",
       "cz": "vodní sporty (dělat)",
       "sk": "vodní sporty (dělat)",
+      "en": "water sports (do)",
       "czph": "kýlá tháng nám",
       "skph": "kýlá tháng nám",
       "syllables": [
@@ -379,6 +389,7 @@
       "th": "หมากล้อม",
       "cz": "hrát go",
       "sk": "hrať go",
+      "en": "Play go",
       "czph": "mák lóm",
       "skph": "mák lóm",
       "syllables": [
@@ -405,6 +416,7 @@
       "th": "หมากรุก",
       "cz": "hrát šachy",
       "sk": "hrať šachy",
+      "en": "play chess",
       "czph": "mák ruk",
       "skph": "mák ruk",
       "syllables": [
@@ -431,6 +443,7 @@
       "th": "หมากฮอส",
       "cz": "hrát dámu",
       "sk": "hrať dámy",
+      "en": "play lady",
       "czph": "mák hót",
       "skph": "mák hót",
       "syllables": [
@@ -457,6 +470,7 @@
       "th": "ดํานํ้า",
       "cz": "potápět se",
       "sk": "potápať sa",
+      "en": "Sink",
       "czph": "dam nám",
       "skph": "dam nám",
       "syllables": [
@@ -483,6 +497,7 @@
       "th": "กระดานโต้คลื่น",
       "cz": "surfovat",
       "sk": "surfovať",
+      "en": "surf",
       "czph": "kradán tó khlún",
       "skph": "kradán tó khlún",
       "syllables": [
@@ -533,6 +548,7 @@
       "th": "สะสมเหรียญ",
       "cz": "sbírat mince",
       "sk": "sbírat mince",
+      "en": "collect coins",
       "czph": "sasom rýjan",
       "skph": "sasom rýjan",
       "syllables": [
@@ -575,6 +591,7 @@
       "th": "ดูโทรทัศน์",
       "cz": "sledovat TV (dívat se)",
       "sk": "sledovať TV (pozerať sa)",
+      "en": "watch TV (watch)",
       "czph": "dú thórathat",
       "skph": "dú thórathat",
       "syllables": [
@@ -617,6 +634,7 @@
       "th": "ตกปลา",
       "cz": "rybařit",
       "sk": "rybárčiť",
+      "en": "fish",
       "czph": "tok plá",
       "skph": "tok plá",
       "syllables": [
@@ -643,6 +661,7 @@
       "th": "ปลูกต้นไม้",
       "cz": "zahradničit",
       "sk": "záhradkárčiť",
+      "en": "gardening",
       "czph": "plúk tonmáj",
       "skph": "plúk tonmáj",
       "syllables": [
@@ -677,6 +696,7 @@
       "th": "เลี้ยงสัตว์",
       "cz": "chovat zvířata",
       "sk": "chovať zvieratá",
+      "en": "keep animals",
       "czph": "líjang sat",
       "skph": "líjang sat",
       "syllables": [
@@ -711,6 +731,7 @@
       "th": "ท่องเที่ยว",
       "cz": "cestovat",
       "sk": "cestovať",
+      "en": "travel",
       "czph": "thóng thýjau",
       "skph": "thóng thýjau",
       "syllables": [
@@ -739,6 +760,7 @@
       "th": "งานอดิเรกของฉันคือการวาดภาพค่ะ",
       "cz": "Mým koníčkem je malování.",
       "sk": "Mojím koníčkom je maľovanie.",
+      "en": "My hobby is painting.",
       "czph": "ngán adýrek khóng čan khü kán vát pháp kha",
       "skph": "ngán adýrek khóng čan khü kán vát pháp kha"
     },
@@ -747,6 +769,7 @@
       "th": "เขาชอบอ่านหนังสือเวลาว่างครับ",
       "cz": "Ve volném čase rád čte knihy.",
       "sk": "Vo voľnom čase rád číta knihy.",
+      "en": "He likes to read books in his spare time.",
       "czph": "khau čóp án nangsú velá váng khrap",
       "skph": "khau čóp án nangsú velá váng khrap"
     },
@@ -755,6 +778,7 @@
       "th": "ฉันชอบถ่ายรูปวิวสวยๆ",
       "cz": "Ráda fotím krásné scenérie.",
       "sk": "Rada fotím krásne scenérie.",
+      "en": "I like to photograph beautiful scenery.",
       "czph": "čan čóp tháj rúp viu suaj suaj",
       "skph": "čan čóp tháj rúp viu suaj suaj"
     },
@@ -763,6 +787,7 @@
       "th": "เราไปตกปลากันวันหยุดครับ",
       "cz": "Ve svátek jezdíme na ryby.",
       "sk": "Cez sviatok chodíme na ryby.",
+      "en": "We go fishing on holidays.",
       "czph": "rao paj tok plá kan van jut khrap",
       "skph": "rao paj tok plá kan van jut khrap"
     },
@@ -771,6 +796,7 @@
       "th": "คุณชอบทำสวนไหมคะ",
       "cz": "Baví tě zahradničení?",
       "sk": "Baví ťa záhradníčenie?",
+      "en": "Do you enjoy gardening?",
       "czph": "khun čóp tham suan maj kha",
       "skph": "khun čóp tham suan maj kha"
     }

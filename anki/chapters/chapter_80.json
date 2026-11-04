@@ -2,6 +2,7 @@
   "id": 80,
   "blockId": 8,
   "name": "Náboženství",
+  "name_en": "Religion",
   "orderIndex": 79,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "ศาสนา",
       "cz": "náboženství",
       "sk": "náboženstvo",
+      "en": "religion",
       "czph": "sátsaná",
       "skph": "sátsaná",
       "syllables": [
@@ -43,6 +45,7 @@
       "th": "สวดมนต์",
       "cz": "modlit se",
       "sk": "modliť sa",
+      "en": "pray",
       "czph": "súat mon",
       "skph": "súat mon",
       "syllables": [
@@ -77,6 +80,7 @@
       "th": "เชื่อ",
       "cz": "věřit (obecně)",
       "sk": "věřit (obecně)",
+      "en": "believe (in general)",
       "czph": "čúa",
       "skph": "čúa",
       "syllables": [
@@ -95,6 +99,7 @@
       "th": "ทําบุญ",
       "cz": "milodar (církvi)",
       "sk": "milodar (cirkev)",
+      "en": "Milodar (Church)",
       "czph": "tham bun",
       "skph": "tham bun",
       "syllables": [
@@ -121,6 +126,7 @@
       "th": "ตักบาตร",
       "cz": "dar (almužna buddh. mnichovi)",
       "sk": "dar (almužna buddh. mnichovi)",
+      "en": "gift (alms to buddh. Monk)",
       "czph": "tak bát",
       "skph": "tak bát",
       "syllables": [
@@ -155,6 +161,7 @@
       "th": "ปัจจัย",
       "cz": "dar (peněžní, církvi, mnichům)",
       "sk": "dar (peněžní, církvi, mnichům)",
+      "en": "gift (money, church, monks)",
       "czph": "pat džaj",
       "skph": "pat džaj",
       "syllables": [
@@ -181,6 +188,7 @@
       "th": "บวงสรวง",
       "cz": "obětovat (dát dary na oltář)",
       "sk": "obětovat (dát dary na oltář)",
+      "en": "sacrifice (give gifts on the altar)",
       "czph": "búang súang",
       "skph": "búang súang",
       "syllables": [
@@ -207,6 +215,7 @@
       "th": "ถวาย",
       "cz": "obětovat (dát dary mnichům)",
       "sk": "obětovat (dát dary mnichům)",
+      "en": "sacrifice (give gifts to monks)",
       "czph": "tha váj",
       "skph": "tha váj",
       "syllables": [
@@ -233,6 +242,7 @@
       "th": "นิกายมหายาน",
       "cz": "Mahajana (nábož.)",
       "sk": "Mahajana (nábož.)",
+      "en": "Mahajana",
       "czph": "nykáj maháján",
       "skph": "nykáj maháján",
       "syllables": [
@@ -283,6 +293,7 @@
       "th": "นิกายหินยาน",
       "cz": "Hinajana (nábož.)",
       "sk": "Hinajana (nábož.)",
+      "en": "Hinajana",
       "czph": "nykáj hynaján",
       "skph": "nykáj hynaján",
       "syllables": [
@@ -325,6 +336,7 @@
       "th": "นิกายโปรแตสแตนท์",
       "cz": "protestantství",
       "sk": "protestantizmus",
+      "en": "Protestantism",
       "czph": "nykáj prótéstén",
       "skph": "nykáj prótéstén",
       "syllables": [
@@ -383,6 +395,7 @@
       "th": "นิกายแคธอลิก",
       "cz": "katolicismus",
       "sk": "katolicizmus",
+      "en": "Catholicism",
       "czph": "nykáj khéthólik",
       "skph": "nykáj khéthólik",
       "syllables": [
@@ -441,6 +454,7 @@
       "th": "ศาสนาพุทธ",
       "cz": "buddhismus",
       "sk": "buddhizmus",
+      "en": "Buddhism",
       "czph": "sátsaná phut",
       "skph": "sátsaná phut",
       "syllables": [
@@ -491,6 +505,7 @@
       "th": "วัด",
       "cz": "chrám",
       "sk": "chrám",
+      "en": "Temple",
       "czph": "vat",
       "skph": "vat",
       "syllables": [
@@ -509,6 +524,7 @@
       "th": "พระ",
       "cz": "mnich",
       "sk": "mnich",
+      "en": "Monk",
       "czph": "phra",
       "skph": "phra",
       "syllables": [
@@ -535,6 +551,7 @@
       "th": "ชี",
       "cz": "mniška",
       "sk": "mníška",
+      "en": "Monk",
       "czph": "čí",
       "skph": "čí",
       "syllables": [
@@ -553,6 +570,7 @@
       "th": "หิ้งพระ",
       "cz": "oltář, svatyně",
       "sk": "oltár, svätyňa",
+      "en": "Altar, shrine",
       "czph": "hyng phra",
       "skph": "hyng phra",
       "syllables": [
@@ -587,6 +605,7 @@
       "th": "เทียน",
       "cz": "svíčka",
       "sk": "sviečka",
+      "en": "candle",
       "czph": "thýjan",
       "skph": "thýjan",
       "syllables": [
@@ -605,6 +624,7 @@
       "th": "ธูป",
       "cz": "tyčinka (vonná)",
       "sk": "tyčinka (voňavá)",
+      "en": "fragrance bar",
       "czph": "thúp",
       "skph": "thúp",
       "syllables": [
@@ -623,6 +643,7 @@
       "th": "พระพุทธรูป",
       "cz": "obraz Buddhy",
       "sk": "obraz Buddhu",
+      "en": "Buddha image",
       "czph": "phra phut tha rúp",
       "skph": "phra phut tha rúp",
       "syllables": [
@@ -675,6 +696,7 @@
       "th": "คนไทยส่วนใหญ่นับถือศาสนาพุทธครับ",
       "cz": "Většina Thajců jsou buddhisté.",
       "sk": "Väčšina Thajčanov sú budhisti.",
+      "en": "Most Thais are Buddhists.",
       "czph": "khon thaj suan jaj nap thü sátsaná phut khrap",
       "skph": "khon thaj suan jaj nap thü sátsaná phut khrap"
     },
@@ -683,6 +705,7 @@
       "th": "ฉันไปสวดมนต์ที่วัดทุกวันอาทิตย์ค่ะ",
       "cz": "Každou neděli chodím do chrámu odříkávat modlitby.",
       "sk": "Každú nedeľu chodím do chrámu odriekať modlitby.",
+      "en": "Every Sunday I go to the temple to recite prayers.",
       "czph": "čan paj súat mon thí vat thuk van áthyt kha",
       "skph": "čan paj súat mon thí vat thuk van áthyt kha"
     },
@@ -691,6 +714,7 @@
       "th": "พระสงฆ์กำลังบิณฑบาตตอนเช้า",
       "cz": "Mniši vybírají ranní almužny.",
       "sk": "Mnísi vyberajú ranné almužny.",
+      "en": "Monks collect morning alms.",
       "czph": "phra song kam lang bintha bát tón čao",
       "skph": "phra song kam lang bintha bát tón čao"
     },
@@ -699,6 +723,7 @@
       "th": "โบสถ์คริสต์อยู่ใกล้กับโรงเรียนครับ",
       "cz": "Křesťanský kostel je blízko školy.",
       "sk": "Kresťanský kostol je blízko školy.",
+      "en": "The Christian church is near the school.",
       "czph": "bót khrit jú klaj (vyslov klesající tón) kap róng rýjan khrap",
       "skph": "bót khrit jú klaj (vyslov klesající tón) kap róng rýjan khrap"
     },
@@ -707,6 +732,7 @@
       "th": "เราเคารพศาสนาของทุกคนค่ะ",
       "cz": "Respektujeme náboženství všech.",
       "sk": "Rešpektujeme náboženstvo všetkých.",
+      "en": "We respect everyone's religion.",
       "czph": "rao khao rop sátsaná khóng thuk khon kha",
       "skph": "rao khao rop sátsaná khóng thuk khon kha"
     }

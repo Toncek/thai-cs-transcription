@@ -2,6 +2,7 @@
   "id": 19,
   "blockId": 2,
   "name": "Barvy",
+  "name_en": "Colours",
   "orderIndex": 18,
   "words": [
     {
@@ -9,6 +10,7 @@
       "th": "สี",
       "cz": "barvy",
       "sk": "farby",
+      "en": "color",
       "czph": "sí",
       "skph": "sí",
       "syllables": [
@@ -27,6 +29,7 @@
       "th": "สีขาว",
       "cz": "bílý",
       "sk": "biely",
+      "en": "white",
       "czph": "sí kháu",
       "skph": "sí kháu",
       "syllables": [
@@ -53,6 +56,7 @@
       "th": "สีเหลือง",
       "cz": "žlutý",
       "sk": "žltý",
+      "en": "Yellow",
       "czph": "sí lúang",
       "skph": "sí lúang",
       "syllables": [
@@ -79,6 +83,7 @@
       "th": "สีกากี",
       "cz": "béžový",
       "sk": "béžový",
+      "en": "beige",
       "czph": "sí káký",
       "skph": "sí káký",
       "syllables": [
@@ -113,6 +118,7 @@
       "th": "สีส้ม",
       "cz": "oranžový, pomeranč.",
       "sk": "oranžový, pomarančový",
+      "en": "orange, orange.",
       "czph": "sí som",
       "skph": "sí som",
       "syllables": [
@@ -139,6 +145,7 @@
       "th": "สีชมพ ู",
       "cz": "růžový",
       "sk": "ružový",
+      "en": "pink",
       "czph": "sí čomphú",
       "skph": "sí čomphú",
       "syllables": [
@@ -181,6 +188,7 @@
       "th": "สีแดง",
       "cz": "červený",
       "sk": "červený",
+      "en": "red",
       "czph": "sí déng",
       "skph": "sí déng",
       "syllables": [
@@ -207,6 +215,7 @@
       "th": "สีม่วง",
       "cz": "fialový, purpurový",
       "sk": "fialový, purpurový",
+      "en": "purple, purple",
       "czph": "sí muang",
       "skph": "sí muang",
       "syllables": [
@@ -233,6 +242,7 @@
       "th": "สีนํ้า",
       "cz": "modrý, světle",
       "sk": "modrý, svetlý",
+      "en": "Blue, light",
       "czph": "sí nám",
       "skph": "sí nám",
       "syllables": [
@@ -259,6 +269,7 @@
       "th": "สีฟา",
       "cz": "modrý",
       "sk": "modrý",
+      "en": "blue",
       "czph": "sí fá",
       "skph": "sí fá",
       "syllables": [
@@ -285,6 +296,7 @@
       "th": "สีนํ้าเงิน",
       "cz": "modrý, tmavě",
       "sk": "modrý, tmavý",
+      "en": "blue, dark",
       "czph": "sí nám ngoén",
       "skph": "sí nám ngoén",
       "syllables": [
@@ -319,6 +331,7 @@
       "th": "สีเขียว",
       "cz": "zelený",
       "sk": "zelený",
+      "en": "green",
       "czph": "sí khýjau",
       "skph": "sí khýjau",
       "syllables": [
@@ -345,6 +358,7 @@
       "th": "สีนํ้าตาล",
       "cz": "hnědý",
       "sk": "hnedý",
+      "en": "Brown",
       "czph": "sí nám tán",
       "skph": "sí nám tán",
       "syllables": [
@@ -379,6 +393,7 @@
       "th": "สีเทา",
       "cz": "šedý",
       "sk": "šedý",
+      "en": "Grey",
       "czph": "sí thau",
       "skph": "sí thau",
       "syllables": [
@@ -405,6 +420,7 @@
       "th": "สีดํา",
       "cz": "černý",
       "sk": "čierny",
+      "en": "black",
       "czph": "sí dam",
       "skph": "sí dam",
       "syllables": [
@@ -439,6 +455,7 @@
       "th": "มืด",
       "cz": "tmavý",
       "sk": "tmavý",
+      "en": "Dark",
       "czph": "mút",
       "skph": "mút",
       "syllables": [
@@ -457,6 +474,7 @@
       "th": "สีเข้ม",
       "cz": "tmavší barva (odstín)",
       "sk": "tmavší farba (odtieň)",
+      "en": "darker color (shade)",
       "czph": "sí khém",
       "skph": "sí khém",
       "syllables": [
@@ -483,6 +501,7 @@
       "th": "สีอ่อน",
       "cz": "světlý (barva)",
       "sk": "svetlá (farba)",
+      "en": "Light (colour)",
       "czph": "sí ón",
       "skph": "sí ón",
       "syllables": [
@@ -509,6 +528,7 @@
       "th": "เขียวอ่อน",
       "cz": "světlezelený",
       "sk": "svetlozelený",
+      "en": "Light green",
       "czph": "khiau aon",
       "skph": "khiau aon",
       "syllables": [
@@ -535,6 +555,7 @@
       "th": "เขียวขจี",
       "cz": "zelený, sytě, čerstvě",
       "sk": "zelený, sýty, čerstvý",
+      "en": "green, rich, fresh",
       "czph": "khýjau khadží",
       "skph": "khýjau khadží",
       "syllables": [
@@ -571,6 +592,7 @@
       "th": "คำนี้แปลว่าอะไรครับ",
       "cz": "Co znamená toto slovo?",
       "sk": "Čo znamená toto slovo?",
+      "en": "What does this word mean?",
       "czph": "kham ný pén vá a raj khrap",
       "skph": "kham ný pén vá a raj khrap"
     },
@@ -579,6 +601,7 @@
       "th": "ฉันกำลังเรียนภาษาไทยค่ะ",
       "cz": "Učím se thajsky.",
       "sk": "Učím sa po thajsky.",
+      "en": "I'm learning Thai.",
       "czph": "čan kam lang rýjan phá sá thaj kha",
       "skph": "čan kam lang rýjan phá sá thaj kha"
     },
@@ -587,6 +610,7 @@
       "th": "ภาษาไทยออกเสียงยากนิดหน่อย",
       "cz": "Thajská výslovnost je trochu těžká.",
       "sk": "Thajská výslovnosť je trochu ťažká.",
+      "en": "Thai pronunciation is a little heavy.",
       "czph": "phá sá thaj aok siang ják nyt nój",
       "skph": "phá sá thaj aok siang ják nyt nój"
     },
@@ -595,6 +619,7 @@
       "th": "ฉันเข้าใจแล้วครับ",
       "cz": "Už rozumím.",
       "sk": "Už rozumiem.",
+      "en": "I understand.",
       "czph": "čan khao džaj léu khrap",
       "skph": "čan khao džaj léu khrap"
     },
@@ -603,6 +628,7 @@
       "th": "ขอบคุณที่สอนฉันค่ะ",
       "cz": "Děkuji, že mě učíte.",
       "sk": "Ďakujem, že ma učíte.",
+      "en": "Thank you for teaching me.",
       "czph": "khóp khun thí són čan kha",
       "skph": "khóp khun thí són čan kha"
     }

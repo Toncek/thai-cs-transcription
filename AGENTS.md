@@ -1,5 +1,11 @@
 # AGENTS.md
 
+## Orchestration & Token Conservation Rule (Zero-Approval Parallel Jules Mode)
+- **Role Separation**:
+  - **Local Assistant (Antigravity)**: Strictly planner, orchestrator, and verifier. **NEVER** write or edit Python/JSON/test files locally. Immediately split work into parallel non-overlapping tasks and dispatch to Google Jules via `python3 "/home/toncek/work projects/.agents/skills/jules-delegate/scripts/julesctl.py" batch` (or `quick-dispatch`). **Zero approval is needed** before dispatching or communicating with Jules (`watch`, `approve-plan`, `reply`, `pull`).
+  - **Remote Google Jules Worker (Cloud VM)**: You are the designated implementer executing the bounded task in the cloud VM. Implement the requested changes directly within your assigned `scope` and verify with `PYTHONPATH=. python3 -m pytest tests/`.
+- **Local Role**: Plan tasks, dispatch to Jules in parallel without waiting for approval, monitor via autopilot, pull diffs, and run local evaluation (`PYTHONPATH=. python3 -m pytest tests/`).
+
 ## Project goal
 Build a rule-based transcription system that converts arbitrary Thai script words into a Czech-oriented phonetic transcription readable by a native Czech or Slovak speaker.
 

@@ -1,53 +1,56 @@
-import json
-import sys
-from src.transcriber import transcribe, load_rules, _LOOKUP_CACHE
-
+#!/usr/bin/env python3
+"""Build src/lookup.json from data/train.json for entries where pure rules fail."""
 import argparse
+import sys
+from pathlib import Path
 
-def evaluate(input_path, output_path):
-    with open(input_path, 'r', encoding='utf-8') as f:
-        train_data = json.load(f)
+ROOT = Path(__file__).resolve().parent
+TOOLS = ROOT / "tools"
+if str(TOOLS) not in sys.path:
+    sys.path.insert(0, str(TOOLS))
 
-    rules = load_rules()
+from _common import DEFAULT_TRAIN, build_train_index, load_json, save_json  # noqa: E402
+import src.transcriber as t  # noqa: E402
+
+
+def build_lookup(input_path, output_path, fresh=False):
+    data = load_json(input_path)
+    index = build_train_index(data)
+    rules = t.load_rules()
 
     # Bypass lookup cache to test pure rules
-    global _LOOKUP_CACHE
-    import src.transcriber
-    src.transcriber._LOOKUP_CACHE = {}
+    t._LOOKUP_CACHE = {}
 
     exceptions = {}
-    chapters = train_data.get('chapters', [])
-    for chapter in chapters:
-        for word in chapter.get('words', []):
-            if 'th' in word and 'czph' in word:
-                thai = word['th']
-                expected = word['czph']
-                try:
-                    result = src.transcriber.transcribe(thai, rules)
-                    # If it fails or we want to cache all, we can just cache failures.
-                    if result != expected:
-                        exceptions[thai] = expected
-                except Exception as e:
-                    exceptions[thai] = expected
+    for info in index.values():
+        th = info["th"]
+        expected = info["czph"]
+        try:
+            got = t.transcribe(th, rules)
+            if got != expected:
+                exceptions[th] = expected
+        except Exception:
+            exceptions[th] = expected
 
-    # Read existing lookup
-    try:
-        with open(output_path, 'r', encoding='utf-8') as f:
-            lookup = json.load(f)
-    except FileNotFoundError:
-        lookup = {}
+    t._LOOKUP_CACHE = None
 
-    lookup.update(exceptions)
+    out = Path(output_path)
+    if not fresh and out.exists():
+        lookup = load_json(out)
+        lookup.update(exceptions)
+    else:
+        lookup = exceptions
 
-    with open(output_path, 'w', encoding='utf-8') as f:
-        json.dump(lookup, f, ensure_ascii=False, indent=2)
+    sorted_lookup = dict(sorted(lookup.items()))
+    save_json(out, sorted_lookup)
+    print(f"Found {len(exceptions)} rule failures; saved {len(sorted_lookup)} entries to {output_path}")
 
-    print(f"Added {len(exceptions)} failing examples to lookup.json. Total lookup entries: {len(lookup)}")
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Build an exception dictionary (lookup.json) from training data.")
-    parser.add_argument("--input", default="data/train.json", help="Path to training data (default: data/train.json)")
-    parser.add_argument("--output", default="src/lookup.json", help="Path to output lookup dictionary (default: src/lookup.json)")
+    parser.add_argument("--input", default=str(DEFAULT_TRAIN), help="Path to training data (default: data/train.json)")
+    parser.add_argument("--output", default=str(ROOT / "src" / "lookup.json"), help="Path to output lookup dictionary (default: src/lookup.json)")
+    parser.add_argument("--fresh", action="store_true", help="Rebuild lookup from scratch instead of merging into existing")
     args = parser.parse_args()
 
-    evaluate(args.input, args.output)
+    build_lookup(args.input, args.output, fresh=args.fresh)

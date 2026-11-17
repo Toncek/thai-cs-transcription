@@ -44,7 +44,7 @@ def test_regression_cases():
     assert transcribe('ดี', rules) == 'dý'
     assert transcribe('ที่', rules) == 'thí' # 'ท' is updated to 'th' so it stays 'thí' (doesn't trigger t/d/n/l normalization which turns í into ý)
     assert transcribe('นี้', rules) == 'ný'
-    assert transcribe('ลิขสิทธิ์', rules) == 'lyk sittha'
+    assert transcribe('ลิขสิทธิ์', rules) == 'lyk sit'
     assert transcribe('ทิศ', rules) == 'thyt' # exception based but works
 
     # 3. Mai taikhu ็

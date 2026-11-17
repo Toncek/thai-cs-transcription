@@ -1,83 +1,115 @@
-# Thai to Czech Phonetics Transcriber
+# Thai to Czech & Slovak Phonetics Transcriber (`thai-cs-transcription`)
 
-This is a rule-based transcription system that converts arbitrary Thai script words into a Czech-oriented phonetic transcription readable by a native Czech or Slovak speaker.
+Rule-based Thai-to-Czech/Slovak phonetic transcription system, syllable structure analyzer, and source-of-truth pipeline for `thai-vocab-pro-smart-srs`.
 
-## Prerequisites
+## Source of Truth
 
-Before running the application, make sure you have the required dependencies installed:
+- **`data/train.json`**: Canonical dataset of Thai words (`th`), Czech/Slovak meanings (`cz`, `sk`), and curated Czech/Slovak phonetic readings (`czph`, `skph`). `czph` and `skph` in `data/train.json` are the source of truth synced into `thai-vocab-pro-smart-srs`.
+- **`spec/rules.json` & `spec/transcription_rules.md`**: Machine- and human-readable phonological rules (initials, finals, vowels, compound vowels, Czech `d/t/n/l + i/í -> y/ý` normalization, `็`, leading `ห`/`อ`, `ฤ`/`ฦ`, `รร`, `์`).
+- **`src/lookup.json`**: Exception cache generated from `data/train.json` storing entries where the pure rule engine differs from the curated `czph` (so exact `train.json` readings always win at runtime).
+- **`src/transcriber.py`**: Deterministic transcription and syllable X-ray (`explain_word_structure`) engine. Zero LLM calls at runtime.
 
-```bash
-pip install -r requirements.txt
-```
+## Environment Setup
 
-**Environment Notes:**
-It is extremely important to run tests and scripts using the correct Python environment where `pythainlp` is installed. Running a bare `pytest` command may invoke a global interpreter that lacks `pythainlp`, causing the transcriber to silently fall back to character-level processing without spaces (e.g., producing `araj` instead of `a raj`).
-
-Always use `python3 -m pytest` or `PYTHONPATH=. python3 -m pytest tests/` for running tests, and `python3 <script_name>` for scripts.
-
-## Main Usage
-
-You can use the application via `app.py`. It accepts Thai text either as command-line arguments or via standard input (`stdin`).
-
-### Examples
-
-**Command-line argument:**
+Always run scripts and tests inside the local `.venv` where `pythainlp` is installed. Running bare `pytest` or system `python3` without `pythainlp` causes `subword_tokenize` to fail to import and silently fall back without word boundaries (e.g., `araj` instead of `a raj`).
 
 ```bash
-python3 app.py "สวัสดี"
-```
-Output:
-```
-savatdý
+make venv
+# or manually:
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python -c "import pythainlp; print(pythainlp.__version__)"
 ```
 
-**Standard input (interactive mode):**
+## Makefile Workflows
+
+Run `make help` for the quick list, or use the targets below (defaults: `PY=.venv/bin/python`, `VOCAB_PRO=../thai-vocab-pro-smart-srs`):
+
+- **`make venv`**: Creates `.venv` and installs `requirements.txt` (`pythainlp`, `pytest`).
+- **`make test`**: Runs `PYTHONPATH=. .venv/bin/python -m pytest tests/ -q`.
+- **`make audit`**: Runs `tools/audit_train.py` and writes `reports/train_audit.md`.
+- **`make audit-oov`**: Runs `tools/audit_train.py --oov` (includes `pythainlp` dictionary OOV check).
+- **`make fix-thai`**: Runs `tools/audit_train.py --fix` to apply mechanical Thai cleanups in `data/train.json`.
+- **`make lookup`**: Runs `build_lookup.py --fresh` to rebuild `src/lookup.json` from scratch.
+- **`make eval`**: Runs `tools/eval_rules.py` to compute rules-only and with-lookup accuracy -> `reports/eval.md`.
+- **`make word W=ครับ`**: Debugs a single Thai word via `tools/eval_rules.py --word` (prints rule transcription and syllable breakdown).
+- **`make sync-dry`**: Dry-run sync of `czph`/`skph` from `data/train.json` against `$(VOCAB_PRO)` -> `reports/vocab_pro_sync.md`.
+- **`make sync`**: Writes drifted `czph`/`skph` (and swapped `cz`/`czph` fields) into `$(VOCAB_PRO)/assets/chapters/chapter_*.json`.
+- **`make sync-check`**: Exits with code `1` if `$(VOCAB_PRO)` has any phonetic drift vs `data/train.json`.
+- **`make app-test`**: Runs Flutter content & syllable-integrity tests in `$(VOCAB_PRO)`.
+- **`make all`**: Runs `test`, `audit`, `lookup`, `eval`, and `sync-dry` in sequence.
+
+## Main CLI Usage (`app.py`)
 
 ```bash
-python3 app.py
-สวัสดี
-```
-*(Press Enter and it will print the output. Press `Ctrl+C` to exit.)*
+# Command-line argument
+.venv/bin/python app.py "สวัสดี"
 
-**Piping from other commands:**
+# Interactive stdin / piped input
+echo "ภาษาไทย" | .venv/bin/python app.py
 
-```bash
-echo "ภาษาไทย" | python3 app.py
-```
-
-### Help
-
-To see all available options, run:
-
-```bash
-python3 app.py --help
+# Custom rules file or help
+.venv/bin/python app.py "สวัสดี" --rules spec/rules.json
+.venv/bin/python app.py --help
 ```
 
-## Scripts
+## Complete Script Reference
 
-All the scripts have been updated to support standard `--help` arguments and parameterized inputs.
+### 1. Core Engine & CLI
 
-- **`app.py`**: The main transcription script. Transcribes Thai text to Czech phonetics.
-  - Usage: `python3 app.py "Thai text" [--rules spec/rules.json]`
-- **`build_lookup.py`**: Builds an exception dictionary (`lookup.json`) from training data.
-  - Usage: `python3 build_lookup.py [--input data/train.json] [--output src/lookup.json]`
-- **`evaluate_train.py`**: Evaluates transcription accuracy against training data.
-  - Usage: `python3 evaluate_train.py [--input data/train.json]`
-- **`build_goldens.py`**: Samples goldens from the lookup cache for testing.
-  - Usage: `python3 build_goldens.py [--input src/lookup.json] [--output tests/test_goldens.json] [--ratio 0.1]`
-- **`analyze_results_objective.py`**: Analyzes corpus test results to find unknown characters and errors.
-  - Usage: `python3 analyze_results_objective.py [--input data/corpus_test_results.json]`
-- **`transcribe_corpus.py`**: Transcribes the generated test corpus and natural text paragraphs.
-  - Usage: `python3 transcribe_corpus.py [--input data/corpus_test.json] [--output data/corpus_test_results.json]`
-- **`prepare_test.py`**: Tokenizes and prepares Thai source material for tests.
-  - Usage: `python3 prepare_test.py [--input data/wiki_source_raw.txt] [--output data/corpus_test.json]`
-- **`generate_test_data.py`**: Generates phonetic output for the top 200 Thai test words.
-  - Usage: `python3 generate_test_data.py [--input data/test200_thai.json] [--output data/test200_thai_cs.json]`
-- **`generate_report.py`**: Generates Markdown analytical reports from the test outputs.
-  - Usage: `python3 generate_report.py [--input data/test200_thai_cs.json] [--output reports/test200_table.md]`
-- **`generate_dataset.py`**: Generates a test dataset of top Thai words from frequencies.
-  - Usage: `python3 generate_dataset.py [--input tnc_freq_head.txt] [--output data/test200_thai.json]`
-- **`collect_data.py`**: Scrapes and collects wiki data for training and testing sources.
-  - Usage: `python3 collect_data.py`
+- **`src/transcriber.py`**: Core library implementing `normalize_thai_text()`, `parse_syllables()`, `transcribe()`, and `explain_word_structure()`.
+  - Normalizes legacy PUA tone/vowel glyphs (`\uf705`–`\uf71a`) and decomposed sara am (`\u0e4d\u0e32` -> `ำ`).
+  - Tokenizes Thai input with `pythainlp.tokenize.subword_tokenize`, merges longest matches from `src/lookup.json` and `spec/rules.json["exceptions"]`, and segments syllables handling consonant clusters, leading `ห`/`อ`, `รร` (ro han), `ฤ`/`ฦ`, compound vowels, `็` (mai taikhu), `์` (karant), `ๆ` (maiyamok), and punctuation spacing.
+  - `explain_word_structure()` returns per-syllable dictionaries (`raw_syllable`, `initial_consonant`, `vowel_pattern`, `final_consonant`, `tone_mark`, `transcribed_syllable`) used by `thai-vocab-pro-smart-srs`'s Syllable Lego game.
+- **`app.py`**: CLI wrapper around `src/transcriber.py`. Accepts Thai text via positional CLI args or `stdin` and prints Czech/Slovak phonetic transcription.
+  - Usage: `.venv/bin/python app.py ["Thai text"] [--rules spec/rules.json]`
 
-Run `python3 <script_name.py> -h` or `--help` for more information on the exact arguments and defaults for each script.
+### 2. Maintenance, Audit, Evaluation & Cross-Repo Sync (`tools/`, `build_lookup.py`)
+
+- **`tools/_common.py`**: Shared library used by `tools/*.py` and `build_lookup.py`. Provides `load_json()`, `save_json()`, `clean_thai()`, `norm_key()`, `iter_train_words()`, and `build_train_index()` (deduplicates `data/train.json` by normalized Thai key, picking the most frequent `czph` on conflicts and recording all `variants`).
+- **`tools/audit_train.py`**: Audits `data/train.json` for empty fields, PUA characters (`U+E000`–`U+F8FF`), decomposed sara am (`\u0e4d`), spaces before combining marks, tone/vowel ordering issues, Thai script leaking into `czph`/`skph`, `czph != skph`, suspected `cz` <-> `czph` swaps (via pure rule similarity), phonetic conflicts across chapters, and optional `pythainlp` dictionary OOV tokens. Writes `reports/train_audit.md`.
+  - Usage: `.venv/bin/python tools/audit_train.py [--input data/train.json] [--report reports/train_audit.md] [--oov] [--fix] [--fix-swaps] [--no-swap-check] [--strict]`
+  - `--fix` applies mechanical Thai normalization in-place; `--fix-swaps` swaps reversed `cz`/`czph` and `sk`/`skph`; `--strict` exits `1` if any `ERROR` remains.
+- **`tools/eval_rules.py`**: Evaluates `src/transcriber.py` against unique entries in `data/train.json` in two modes (`rules-only` with `_LOOKUP_CACHE = {}` and `with-lookup`), categorizes rule failures (`whitespace`, `vowel-length/diacritics`, `other`), and writes `reports/eval.md`. With `--word`, prints pure-rule output and syllable breakdown for one word.
+  - Usage: `.venv/bin/python tools/eval_rules.py [--input data/train.json] [--report reports/eval.md] [--top 80] [--word ครับ]`
+- **`tools/sync_vocab_pro.py`**: Syncs `czph`/`skph` (and fixes swapped `cz`/`czph`) from `data/train.json` into `../thai-vocab-pro-smart-srs/assets/chapters/chapter_*.json`. Dry-run by default; writes `reports/vocab_pro_sync.md`.
+  - Usage: `.venv/bin/python tools/sync_vocab_pro.py [--input data/train.json] [--vocab-pro ../thai-vocab-pro-smart-srs] [--report reports/vocab_pro_sync.md] [--apply] [--meaning-match] [--fix-thai] [--check]`
+  - Note: `--meaning-match` falls back to unique `(cz, sk)` pairs when Thai keys differ — inspect the dry-run report carefully before applying, because distinct Thai synonyms with identical Czech/Slovak glosses (e.g., `อ่อน` vs `สว่าง`) will also match by meaning. `--fix-thai` additionally replaces app `th` and regenerates `syllables` for meaning matches. `--check` exits `1` if any drift exists.
+- **`build_lookup.py`**: Runs the pure rule engine (`_LOOKUP_CACHE = {}`) over `data/train.json` via `tools._common.build_train_index` and stores every failing `th -> czph` pair into `src/lookup.json` (sorted by key).
+  - Usage: `.venv/bin/python build_lookup.py [--input data/train.json] [--output src/lookup.json] [--fresh]`
+  - Pass `--fresh` to discard stale entries (e.g., after repairing Thai spellings in `data/train.json`).
+
+### 3. Anki & Flutter Curriculum Generators (`anki/`)
+
+- **`anki/chapters_definitions.py`**: Python module defining `CHAPTERS` (80 chapters with Thai words, Czech/Slovak/English translations, and example sentences).
+- **`anki/generate_chapters.py`**: Reads `anki/chapters_definitions.py`, transcribes every word and sentence via `src.transcriber.transcribe()`, generates word `syllables` breakdowns via `explain_word_structure()`, strips `?` while logging warnings to `anki/transcription_warnings.json`, and writes `anki/chapters/chapter_01..80.json`, `anki/chapters.json`, and `anki/chapters_summary.md`.
+  - Usage: `.venv/bin/python anki/generate_chapters.py`
+- **`anki/generate_script_lessons.py`**: Builds `anki/script_curriculum.json` combining `spec/rules.json` mappings, hardcoded `CONSONANTS_META` / `VOWELS_META` metadata, character frequency counts from `anki/chapters/` (or `data/train.json`), and bullet-point rules parsed from `spec/transcription_rules.md` and `spec/EDGE_CASES.md`.
+  - Usage: `.venv/bin/python anki/generate_script_lessons.py`
+
+### 4. Evaluation, Golden Set & Corpus Pipeline
+
+- **`evaluate_train.py`**: Legacy quick evaluator that loops over every word row in `data/train.json` with default lookup enabled and prints `Total`, `Correct`, and `Accuracy` to stdout (for detailed breakdown use `tools/eval_rules.py`).
+  - Usage: `.venv/bin/python evaluate_train.py [--input data/train.json]`
+- **`build_goldens.py`**: Randomly samples a deterministic held-out evaluation set (`--seed 1337`, `--ratio 0.1`) from `src/lookup.json` into `tests/test_goldens.json`.
+  - Usage: `.venv/bin/python build_goldens.py [--input src/lookup.json] [--output tests/test_goldens.json] [--seed 1337] [--ratio 0.1]`
+- **`collect_data.py`**: Downloads Thai Wikipedia pages (`ประเทศไทย`, `ภาษาไทย`) and the PyThaiNLP `tnc_freq.txt` wordlist via HTTP (`requests`, `beautifulsoup4`), writing `data/wiki_source_raw.txt`, `data/natural_paragraph.txt`, `data/extended_vocab.json`, and `data/corpus_sources.json` (filtering out words already in `train.json` or `test200_thai.json`).
+  - Usage: `.venv/bin/python collect_data.py`
+- **`prepare_test.py`**: Tokenizes `data/wiki_source_raw.txt` with `pythainlp.tokenize.word_tokenize(..., engine='newmm')`, saves pure-Thai tokens to `data/wiki_words.json`, excludes words in `data/train.json` / `data/test200_thai.json` to prevent leakage, and merges up to 300 wiki + 300 `extended_vocab.json` words into `data/corpus_test.json`.
+  - Usage: `.venv/bin/python prepare_test.py [--input data/wiki_source_raw.txt] [--output data/corpus_test.json]`
+- **`transcribe_corpus.py`**: Transcribes `data/corpus_test.json` into `data/corpus_test_results.json` (recording `method_used`, `syllable_count`, `has_unknown_char`, and structural `flags`) and also transcribes `data/natural_paragraph.txt` into `reports/paragraph_transcription.md`.
+  - Usage: `.venv/bin/python transcribe_corpus.py [--input data/corpus_test.json] [--output data/corpus_test_results.json]`
+- **`analyze_results_objective.py`**: Reads `data/corpus_test_results.json` and `reports/unknown_chars.md`, computes rule/lookup/exception counts and 1–4+ syllable complexity buckets, and writes `reports/corpus_analysis.md`.
+  - Usage: `.venv/bin/python analyze_results_objective.py [--input data/corpus_test_results.json]`
+- **`generate_dataset.py`**: Parses `tnc_freq_head.txt`, translates up to `--limit` (default 200) Thai words to English via `deep_translator.GoogleTranslator`, and writes `data/test200_thai.json`.
+  - Usage: `.venv/bin/python generate_dataset.py [--input tnc_freq_head.txt] [--output data/test200_thai.json] [--limit 200]`
+- **`generate_test_data.py`**: Transcribes `data/test200_thai.json` with `src.transcriber`, records `method_used` and `syllable_breakdown`, and writes `data/test200_thai_cs.json`.
+  - Usage: `.venv/bin/python generate_test_data.py [--input data/test200_thai.json] [--output data/test200_thai_cs.json]`
+- **`generate_report.py`**: Summarizes `data/test200_thai_cs.json` into a Markdown word table (`--output-table`, default `reports/test200_table.md`) and an analytical breakdown (`--output-analysis`, default `reports/test200_analysis.md`).
+  - Usage: `.venv/bin/python generate_report.py [--input data/test200_thai_cs.json] [--output-table reports/test200_table.md] [--output-analysis reports/test200_analysis.md]`
+
+### 5. Legacy Historical Report Scripts (Do Not Use in Routine Pipelines)
+
+- **`append.py`**: One-off historical script that appends a hardcoded Top-5 error pattern analysis section (`## D`–`## G`) directly to `reports/corpus_analysis.md`.
+- **`append_top20.py`**: One-off historical script that truncates `reports/corpus_analysis.md` at `## G) Top 5 Most Interesting Failures` and replaces it with a hardcoded Top-20 failure analysis.
+
+Run `.venv/bin/python <script.py> --help` for exact CLI options on parameterized scripts.

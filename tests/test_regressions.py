@@ -1,6 +1,6 @@
 import json
 from pathlib import Path
-from src.transcriber import transcribe, load_rules
+from src.transcriber import transcribe, load_rules, parse_syllables
 import src.transcriber
 
 def test_regression_cases():
@@ -47,8 +47,8 @@ def test_multiword_transcription():
 
     cases = {
         "วันนี้": "van ný",
-        "วันนี้วันจันทร์": "van ný van džantha",
-        "เจอกันตอนบ่าย": "džéó kan tón báj",
+        "วันนี้วันจันทร์": "van ný van džan",
+        "เจอกันตอนบ่าย": "džé kan tón báj",
         "สวัสดีครับ": "savat dý khrap",
         "สามชั่วโมง": "sám čúa móng"
     }
@@ -71,3 +71,15 @@ def test_special_chars():
     # Tests that parentheses, brackets, and Latin letters passthrough without ?
     out = transcribe("A(ทดสอบ)[x]/…", rules)
     assert "?" not in out, f"Expected no '?' in output, got: {out}"
+
+
+def test_karant_parsing():
+    rules = load_rules()
+    src.transcriber._LOOKUP_CACHE = {}
+
+    assert parse_syllables("จันทร์") == ["จัน", "ทร์"]
+    assert parse_syllables("เสิร์ฟ") == ["เสิร์ฟ"]
+    assert parse_syllables("รถยนต์") == ["รถ", "ยนต์"]
+    assert transcribe("จันทร์", rules) == "džan"
+    assert transcribe("เสิร์ฟ", rules) == "söp"
+    assert transcribe("รถยนต์", rules) == "rot jon"

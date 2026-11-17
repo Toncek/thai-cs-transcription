@@ -18,7 +18,7 @@ def build_lookup(input_path, output_path, fresh=False):
     index = build_train_index(data)
     rules = t.load_rules()
 
-    # Bypass lookup cache to test pure rules
+    # Pass 1: pure rules (empty lookup cache)
     t._LOOKUP_CACHE = {}
 
     exceptions = {}
@@ -32,18 +32,38 @@ def build_lookup(input_path, output_path, fresh=False):
         except Exception:
             exceptions[th] = expected
 
-    t._LOOKUP_CACHE = None
-
     out = Path(output_path)
     if not fresh and out.exists():
         lookup = load_json(out)
         lookup.update(exceptions)
     else:
-        lookup = exceptions
+        lookup = dict(exceptions)
+
+    # Pass 2: evaluate WITH the newly built lookup active so multi-word entries whose pure-rule output
+    # passed (e.g. หมายถึง) are also captured if sub-token lookup hits cause a mismatch at runtime.
+    extra = 0
+    for _ in range(3):
+        t._LOOKUP_CACHE = dict(lookup)
+        added_this_round = 0
+        for info in index.values():
+            th = info["th"]
+            expected = info["czph"]
+            try:
+                got = t.transcribe(th, rules)
+            except Exception:
+                got = None
+            if got != expected:
+                lookup[th] = expected
+                added_this_round += 1
+        extra += added_this_round
+        if added_this_round == 0:
+            break
+
+    t._LOOKUP_CACHE = None
 
     sorted_lookup = dict(sorted(lookup.items()))
     save_json(out, sorted_lookup)
-    print(f"Found {len(exceptions)} rule failures; saved {len(sorted_lookup)} entries to {output_path}")
+    print(f"Found {len(exceptions)} pure-rule failures (+{extra} with-lookup fixes); saved {len(sorted_lookup)} entries to {output_path}")
 
 
 if __name__ == "__main__":

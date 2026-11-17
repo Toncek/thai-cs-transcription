@@ -287,8 +287,8 @@
           "cz": "rozdíl (mat.)",
           "sk": "rozdiel (mat.)",
           "th": "ผลต่าง",
-          "czph": "phon lob",
-          "skph": "phon lob"
+          "czph": "phon táng",
+          "skph": "phon táng"
         }
       ]
     },
@@ -348,8 +348,8 @@
           "cz": "on, ona",
           "sk": "on, ona",
           "th": "เขา",
-          "czph": "khao",
-          "skph": "khao"
+          "czph": "khau",
+          "skph": "khau"
         },
         {
           "cz": "on",
@@ -599,7 +599,7 @@
           "sk": "lízť",
           "th": "เลีย",
           "czph": "líja",
-          "skph": "líja"
+          "skph": "lýja"
         },
         {
           "cz": "vidět, dívat se",
@@ -1156,15 +1156,19 @@
           "cz": "daleko",
           "sk": "ďalej",
           "th": "ไกล",
-          "czph": "klaj (vyslov střední tón)",
-          "skph": "klaj (vyslov střední tón)"
+          "czph": "klaj",
+          "skph": "klaj",
+          "note_cz": "vyslov střední tón",
+          "note_sk": "vyslov stredný tón"
         },
         {
           "cz": "blízko",
           "sk": "blízko",
           "th": "ใกล้",
-          "czph": "klaj (vyslov klesající tón)",
-          "skph": "klaj (vyslov klesající tón)"
+          "czph": "klaj",
+          "skph": "klaj",
+          "note_cz": "vyslov klesající tón",
+          "note_sk": "vyslov klesajúci tón"
         },
         {
           "cz": "zajímavý",
@@ -1332,7 +1336,7 @@
           "sk": "škaredý",
           "th": "น่าเกลียด",
           "czph": "ná klijat",
-          "skph": "ná klijat"
+          "skph": "ná klyjat"
         },
         {
           "cz": "hezký, krásný",
@@ -1381,7 +1385,7 @@
           "sk": "odporný, nenávidený",
           "th": "เกลียด",
           "czph": "klijat",
-          "skph": "klijat"
+          "skph": "klyjat"
         },
         {
           "cz": "vynikající, výborný",
@@ -2000,7 +2004,9 @@
           "sk": "ďalej",
           "th": "ไกล",
           "czph": "klaj",
-          "skph": "klaj"
+          "skph": "klaj",
+          "note_cz": "vyslov střední tón",
+          "note_sk": "vyslov stredný tón"
         },
         {
           "cz": "před (časově)",
@@ -2325,7 +2331,7 @@
           "sk": "hodiny (nky) (…hodín)",
           "th": "นาฬิกา",
           "czph": "náliká",
-          "skph": "náliká"
+          "skph": "nályká"
         },
         {
           "cz": "hodina",
@@ -2624,7 +2630,9 @@
           "sk": "blízko",
           "th": "ใกล้",
           "czph": "klaj",
-          "skph": "klaj"
+          "skph": "klaj",
+          "note_cz": "vyslov klesající tón",
+          "note_sk": "vyslov klesajúci tón"
         },
         {
           "cz": "kdo, někdo",
@@ -3098,7 +3106,7 @@
           "sk": "opice",
           "th": "ล ลิง",
           "czph": "ló ling",
-          "skph": "ló ling"
+          "skph": "ló lyng"
         },
         {
           "cz": "prsten",
@@ -3857,8 +3865,8 @@
           "cz": "anténa",
           "sk": "anténa",
           "th": "เสาอากาศ",
-          "czph": "sáu ákát",
-          "skph": "sáu ákát"
+          "czph": "sau ákát",
+          "skph": "sau ákát"
         },
         {
           "cz": "anténa satelitní",
@@ -4224,8 +4232,8 @@
           "cz": "rohožka",
           "sk": "rohožka",
           "th": "พรมเช็ดเท้า",
-          "czph": "phrom čét tháu",
-          "skph": "phrom čét tháu"
+          "czph": "phrom čet tháu",
+          "skph": "phrom čet tháu"
         },
         {
           "cz": "koberec",
@@ -4369,8 +4377,8 @@
           "cz": "popelník",
           "sk": "popelník",
           "th": "ที่เขี่ยบุหรี่",
-          "czph": "thýkhyja burý",
-          "skph": "thýkhyja burý"
+          "czph": "thý khyja burý",
+          "skph": "thý khyja burý"
         },
         {
           "cz": "police",
@@ -4612,8 +4620,8 @@
           "cz": "police",
           "sk": "polica",
           "th": "ชั้นวางของ",
-          "czph": "čán váng khóng",
-          "skph": "čán váng khóng"
+          "czph": "čan váng khóng",
+          "skph": "čan váng khóng"
         },
         {
           "cz": "lžíce",
@@ -4884,7 +4892,7 @@
           "sk": "budík",
           "th": "นาฬิกาปลุก",
           "czph": "náliká pluk",
-          "skph": "náliká pluk"
+          "skph": "nályká pluk"
         },
         {
           "cz": "lampa (stolní)",
@@ -5217,8 +5225,8 @@
           "cz": "koupelnová rohož",
           "sk": "kúpeľňová rohož",
           "th": "พรมเช็ดเท้า",
-          "czph": "phrom četháu",
-          "skph": "phrom četháu"
+          "czph": "phrom čet tháu",
+          "skph": "phrom čet tháu"
         },
         {
           "cz": "koš (prádelní)",
@@ -5349,7 +5357,7 @@
           "sk": "rozprašovač",
           "th": "สเปรย์อัดกลีบ",
           "czph": "sapré at klíp",
-          "skph": "sapré at klíp"
+          "skph": "sapré at klýp"
         },
         {
           "cz": "suchý čistič (chem.)",
@@ -5514,8 +5522,8 @@
           "cz": "vědro, kbelík",
           "sk": "vedro, kýbel",
           "th": "ถังน้ำ",
-          "czph": "tháng nám",
-          "skph": "tháng nám"
+          "czph": "thang nám",
+          "skph": "thang nám"
         },
         {
           "cz": "koš, košíček",
@@ -5528,8 +5536,8 @@
           "cz": "zás. na papír.ubrousky",
           "sk": "zás. na papierové obrúsky",
           "th": "กล่องทิชชู",
-          "czph": "klóng thytčú",
-          "skph": "klóng thytčú"
+          "czph": "klóng thyt čú",
+          "skph": "klóng thyt čú"
         },
         {
           "cz": "přepravka (dřevěná)",
@@ -5542,8 +5550,8 @@
           "cz": "taška (nákupní)",
           "sk": "taška (nákupná)",
           "th": "ถุงช้อปปิ้ง",
-          "czph": "klóng čóping",
-          "skph": "klóng čóping"
+          "czph": "thung čóping",
+          "skph": "thung čóping"
         },
         {
           "cz": "kufr",
@@ -5730,7 +5738,7 @@
           "sk": "chovať zvieratá",
           "th": "เลี้ยงสัตว์",
           "czph": "líjang sat",
-          "skph": "líjang sat"
+          "skph": "lýjang sat"
         },
         {
           "cz": "cestovat",
@@ -5966,7 +5974,7 @@
           "sk": "bowling, kuželky",
           "th": "โบว์ลิ่ง",
           "czph": "bóling",
-          "skph": "bóling"
+          "skph": "bólyng"
         },
         {
           "cz": "gymnastika",
@@ -6118,7 +6126,7 @@
           "sk": "husle",
           "th": "ไวโอลิน",
           "czph": "vajólin",
-          "skph": "vajólin"
+          "skph": "vajólyn"
         },
         {
           "cz": "kytara",
@@ -6186,7 +6194,7 @@
           "sk": "jar",
           "th": "ฤดูใบไม้ผลิ",
           "czph": "rudú bajmáj phli",
-          "skph": "rudú bajmáj phli"
+          "skph": "rudú bajmáj phly"
         },
         {
           "cz": "léto",
@@ -6754,7 +6762,7 @@
           "sk": "hruška",
           "th": "สาลี่",
           "czph": "sálí",
-          "skph": "sálí"
+          "skph": "sálý"
         },
         {
           "cz": "pomeranč",
@@ -6943,7 +6951,7 @@
           "sk": "linčí",
           "th": "ลิ้นจี่",
           "czph": "lindží",
-          "skph": "lindží"
+          "skph": "lyndží"
         },
         {
           "cz": "sapodilla",
@@ -7067,7 +7075,7 @@
           "sk": "zelí",
           "th": "กะหล่ำปลี",
           "czph": "kalamplí",
-          "skph": "kalamplí"
+          "skph": "kalamplý"
         },
         {
           "cz": "květák",
@@ -7088,7 +7096,7 @@
           "sk": "brokolica",
           "th": "บรอคเคอลี่",
           "czph": "brók khélí",
-          "skph": "brók khélí"
+          "skph": "brók khélý"
         },
         {
           "cz": "špenát",
@@ -7375,7 +7383,7 @@
           "sk": "arašíd",
           "th": "ถั่วลิสง",
           "czph": "thua lisong",
-          "skph": "thua lisong"
+          "skph": "thua lysong"
         },
         {
           "cz": "kešu oříšek",
@@ -7603,15 +7611,15 @@
           "cz": "slánka",
           "sk": "soľnička",
           "th": "ขวดเกลือ",
-          "czph": "khúat klúa",
-          "skph": "khúat klúa"
+          "czph": "khuat klúa",
+          "skph": "khuat klúa"
         },
         {
           "cz": "pepřenka",
           "sk": "čiernička",
           "th": "ขวดพริกไทย",
-          "czph": "khúat phryk thaj",
-          "skph": "khúat phryk thaj"
+          "czph": "khuat phryk thaj",
+          "skph": "khuat phryk thaj"
         },
         {
           "cz": "víno",
@@ -7946,8 +7954,8 @@
           "cz": "jídlo mražené",
           "sk": "jídlo mražené",
           "th": "อาหารแช่แข็ง",
-          "czph": "áhán čí kheng",
-          "skph": "áhán čí kheng"
+          "czph": "áhán čé kheng",
+          "skph": "áhán čé kheng"
         },
         {
           "cz": "jídlo konzervované",
@@ -8203,8 +8211,8 @@
           "cz": "mražené potraviny",
           "sk": "mrazené potraviny",
           "th": "อาหารแช่แข็ง",
-          "czph": "áhán čé khéng",
-          "skph": "áhán čé khéng"
+          "czph": "áhán čé kheng",
+          "skph": "áhán čé kheng"
         },
         {
           "cz": "maso",
@@ -8308,8 +8316,8 @@
           "cz": "ocet",
           "sk": "ocot",
           "th": "น้ำส้มสายชู",
-          "czph": "nám som sájčú",
-          "skph": "nám som sájčú"
+          "czph": "nám som sáj čú",
+          "skph": "nám som sáj čú"
         },
         {
           "cz": "cukr",
@@ -9391,7 +9399,7 @@
           "sk": "limousine bus",
           "th": "รถบัสลิมูซีน",
           "czph": "rotbas límúsín",
-          "skph": "rotbas límúsín"
+          "skph": "rotbas lýmúsín"
         },
         {
           "cz": "destinace",
@@ -9667,7 +9675,7 @@
           "sk": "jazyk",
           "th": "ลิ้น",
           "czph": "lin",
-          "skph": "lin"
+          "skph": "lyn"
         },
         {
           "cz": "zub, zuby",
@@ -10332,15 +10340,15 @@
           "cz": "vyšetřovna",
           "sk": "vyšetřovna",
           "th": "ห้องตรวจโรค",
-          "czph": "hong truat rók",
-          "skph": "hong truat rók"
+          "czph": "hóng truat rók",
+          "skph": "hóng truat rók"
         },
         {
           "cz": "klinika",
           "sk": "klinika",
           "th": "คลีนิค",
           "czph": "khlínyk",
-          "skph": "khlínyk"
+          "skph": "khlýnyk"
         },
         {
           "cz": "zdravotní pojištění",
@@ -10353,8 +10361,8 @@
           "cz": "nemocniční léčba",
           "sk": "nemocničná liečba",
           "th": "การรักษาพยาบาล",
-          "czph": "kánraksá phajábán",
-          "skph": "kánraksá phajábán"
+          "czph": "kán raksá phajábán",
+          "skph": "kán raksá phajábán"
         },
         {
           "cz": "nemocný",
@@ -10653,7 +10661,7 @@
           "sk": " obrna",
           "th": "โรคโปลิโอ",
           "czph": "rók pólió",
-          "skph": "rók pólió"
+          "skph": "rók pólyó"
         },
         {
           "cz": "červené oči (zánět)",
@@ -10723,7 +10731,7 @@
           "sk": "syfilis",
           "th": "โรคซิฟิลิส",
           "czph": "rók sifilis",
-          "skph": "rók sifilis"
+          "skph": "rók sifilys"
         },
         {
           "cz": "zkažené zuby",
@@ -10833,7 +10841,7 @@
           "sk": "vyčerpaný",
           "th": "อ่อนเพลีย",
           "czph": "ón plíja",
-          "skph": "ón plíja"
+          "skph": "ón plýja"
         },
         {
           "cz": "bledý",
@@ -11160,7 +11168,7 @@
           "sk": "vata (mul)",
           "th": "ก้อนสำลี",
           "czph": "kón samlí",
-          "skph": "kón samlí"
+          "skph": "kón samlý"
         },
         {
           "cz": "náplast, leukoplast",
@@ -11436,7 +11444,7 @@
           "sk": "savce",
           "th": "สัตว์เลี้ยงลูกด้วยนม",
           "czph": "sat líjang lúk duaj nom",
-          "skph": "sat líjang lúk duaj nom"
+          "skph": "sat lýjang lúk duaj nom"
         },
         {
           "cz": "slon",
@@ -11583,7 +11591,7 @@
           "sk": "opice",
           "th": "ลิง",
           "czph": "ling",
-          "skph": "ling"
+          "skph": "lyng"
         },
         {
           "cz": "lev",
@@ -11985,7 +11993,7 @@
           "sk": "savce",
           "th": "สัตว์เลี้ยงลูกด้วยนม",
           "czph": "sat líjang lúk duaj nom",
-          "skph": "sat líjang lúk duaj nom"
+          "skph": "sat lýjang lúk duaj nom"
         },
         {
           "cz": "vlk",
@@ -12173,8 +12181,8 @@
           "cz": "datel",
           "sk": "datel",
           "th": "นกหัวขวาน",
-          "czph": "nok hua khwán",
-          "skph": "nok hua khwán"
+          "czph": "nok hua khván",
+          "skph": "nok hua khván"
         },
         {
           "cz": "kachna divoká",
@@ -12437,8 +12445,8 @@
           "cz": "doktor, lékař",
           "sk": "doktor, lekár",
           "th": "หมอ/ แพทย์",
-          "czph": "mó, phét",
-          "skph": "mó, phét"
+          "czph": "mó / phét",
+          "skph": "mó / phét"
         },
         {
           "cz": "ošetřovatelka, sestra",
@@ -12458,8 +12466,8 @@
           "cz": "zubař, dentista",
           "sk": "zubár, dentista",
           "th": "หมอฟัน/ ทันตแพทย์",
-          "czph": "mó fan, than taphét",
-          "skph": "mó fan, than taphét"
+          "czph": "mó fan / thantaphét",
+          "skph": "mó fan / thantaphét"
         },
         {
           "cz": "sekretářka",
@@ -12701,8 +12709,8 @@
           "cz": "štětec (malířský)",
           "sk": "štetec (maliarsky)",
           "th": "พู่กัน",
-          "czph": "phúkan",
-          "skph": "phúkan"
+          "czph": "phú kan",
+          "skph": "phú kan"
         },
         {
           "cz": "paleta (malířská)",
@@ -12860,8 +12868,8 @@
           "cz": "adresa",
           "sk": "adresa",
           "th": "ที่อยู่",
-          "czph": "thýjú",
-          "skph": "thýjú"
+          "czph": "thý jú",
+          "skph": "thý jú"
         },
         {
           "cz": "odesílatel",
@@ -13244,7 +13252,7 @@
           "sk": "devízový kurz",
           "th": "อัตราแลกเปลี่ยน",
           "czph": "atrá lék plíjan",
-          "skph": "atrá lék plíjan"
+          "skph": "atrá lék plýjan"
         },
         {
           "cz": "japonský jen",
@@ -13290,8 +13298,8 @@
           "cz": "stůl, psací stůl",
           "sk": "stôl, písací stôl",
           "th": "โต๊ะ",
-          "czph": "tó",
-          "skph": "tó"
+          "czph": "to",
+          "skph": "to"
         },
         {
           "cz": "židle",
@@ -13326,7 +13334,7 @@
           "sk": "zásuvka (pri stole)",
           "th": "ลิ้นชัก",
           "czph": "linčak",
-          "skph": "linčak"
+          "skph": "lynčak"
         },
         {
           "cz": "skříň na spisy",
@@ -13431,7 +13439,7 @@
           "sk": "sponka (kancelárska)",
           "th": "คลิป /หนีบกระดาษ/",
           "czph": "khlip (nýp kradát)",
-          "skph": "khlip (nýp kradát)"
+          "skph": "khlyp (nýp kradát)"
         },
         {
           "cz": "sešívačka (kanc.)",
@@ -13554,15 +13562,15 @@
           "cz": "nemocnice",
           "sk": "nemocnica",
           "th": "โรงพยาบาล",
-          "czph": "róng pha já bán",
-          "skph": "róng pha já bán"
+          "czph": "róng phajábán",
+          "skph": "róng phajábán"
         },
         {
           "cz": "ambulance",
           "sk": "ambulancia",
           "th": "รถพยาบาล",
-          "czph": "rot pha já bán",
-          "skph": "rot pha já bán"
+          "czph": "rot phajábán",
+          "skph": "rot phajábán"
         },
         {
           "cz": "doktor",
@@ -13575,8 +13583,8 @@
           "cz": "ošetřovatel, sestra",
           "sk": "ošetrovateľ, sestra",
           "th": "นางพยาบาล",
-          "czph": "náng pha já bán",
-          "skph": "náng pha já bán"
+          "czph": "náng phajábán",
+          "skph": "náng phajábán"
         },
         {
           "cz": "lékařská zpráva",
@@ -14036,7 +14044,7 @@
           "sk": "milimeter",
           "th": "มิลลิเมตร",
           "czph": "mitlimét",
-          "skph": "mitlimét"
+          "skph": "mitlymét"
         },
         {
           "cz": "centimetr",
@@ -14092,7 +14100,7 @@
           "sk": "miligram",
           "th": "มิลลิกรัม",
           "czph": "mit li kram",
-          "skph": "mit li kram"
+          "skph": "mit ly kram"
         },
         {
           "cz": "gram",
@@ -14141,21 +14149,21 @@
           "sk": "mililiter",
           "th": "มิลลิลิตร",
           "czph": "mit li lit",
-          "skph": "mit li lit"
+          "skph": "mit ly lyt"
         },
         {
           "cz": "centilitr",
           "sk": "centiliter",
           "th": "เซนติลิตร",
           "czph": "sán ty lit",
-          "skph": "sán ty lit"
+          "skph": "sán ty lyt"
         },
         {
           "cz": "litr",
           "sk": "liter",
           "th": "ลิตร",
           "czph": "lit",
-          "skph": "lit"
+          "skph": "lyt"
         },
         {
           "cz": "centimetr kubický (zkr.)",
@@ -14183,7 +14191,7 @@
           "sk": "milibar (jednotka tlaku)",
           "th": "มิลลิบาร์",
           "czph": "mit li bá",
-          "skph": "mit li bá"
+          "skph": "mit ly bá"
         }
       ]
     },
@@ -14328,7 +14336,7 @@
           "sk": "prepínač smer. svetiel",
           "th": "ที่ปิดเปิดไฟเลี้ยว",
           "czph": "thý pit pét faj lijau",
-          "skph": "thý pit pét faj lijau"
+          "skph": "thý pit pét faj lyjau"
         },
         {
           "cz": "spínací skříňka zapal.",
@@ -14383,8 +14391,8 @@
           "cz": "akcelerátor, „plyn“",
           "sk": "akcelerátor, „plyn“",
           "th": "คันเร่ง",
-          "czph": "khanreng",
-          "skph": "khanreng"
+          "czph": "khan reng",
+          "skph": "khan reng"
         },
         {
           "cz": "brzda ruční",
@@ -14405,7 +14413,7 @@
           "sk": "radičová páka predlohy",
           "th": "ที่เปลี่ยนเกียร์",
           "czph": "thý plijan kyja",
-          "skph": "thý plijan kyja"
+          "skph": "thý plyjan kyja"
         },
         {
           "cz": "hlava řadicí páky",
@@ -14445,7 +14453,7 @@
           "sk": "smerové svetlá",
           "th": "ไฟเลี้ยว",
           "czph": "faj líjao",
-          "skph": "faj líjao"
+          "skph": "faj lýjao"
         },
         {
           "cz": "světla parkovací",
@@ -15068,8 +15076,8 @@
           "cz": "dálnice",
           "sk": "diaľnica",
           "th": "ทางด่วน",
-          "czph": "tháng dúan",
-          "skph": "tháng dúan"
+          "czph": "tháng duan",
+          "skph": "tháng duan"
         },
         {
           "cz": "dálnice, výpadovka",
@@ -15118,7 +15126,7 @@
           "sk": "rybník (chovný)",
           "th": "บ่อเลี้ยงปลา",
           "czph": "bó líjang plá",
-          "skph": "bó líjang plá"
+          "skph": "bó lýjang plá"
         },
         {
           "cz": "vodní nádrž (větší)",
@@ -15270,7 +15278,7 @@
           "sk": "Austrália",
           "th": "ทวีปออสเตรเลีย",
           "czph": "thvíp óstrélija",
-          "skph": "thvíp óstrélija"
+          "skph": "thvíp óstrélyja"
         },
         {
           "cz": "Antarktida",
@@ -15527,14 +15535,14 @@
           "sk": "Rub´al Khali",
           "th": "ทะเลทรายรุบแอลคาลี",
           "czph": "thalé sáj rúp él khálí",
-          "skph": "thalé sáj rúp él khálí"
+          "skph": "thalé sáj rúp él khálý"
         },
         {
           "cz": "řeka",
           "sk": "řeka",
           "th": "แม่น้ำ",
-          "czph": "ménám",
-          "skph": "ménám"
+          "czph": "mé nám",
+          "skph": "mé nám"
         },
         {
           "cz": "Mississippi",
@@ -15659,8 +15667,8 @@
           "cz": "jih",
           "sk": "juh",
           "th": "ใต้",
-          "czph": "táj",
-          "skph": "táj"
+          "czph": "taj",
+          "skph": "taj"
         }
       ]
     },
@@ -15671,8 +15679,8 @@
           "cz": "provincie",
           "sk": "provincie",
           "th": "จังหวัด",
-          "czph": "džangvat",
-          "skph": "džangvat"
+          "czph": "džang vat",
+          "skph": "džang vat"
         },
         {
           "cz": "Amnat Charoen",
@@ -16396,7 +16404,7 @@
           "sk": "katolicizmus",
           "th": "นิกายแคธอลิก",
           "czph": "nykáj khéthólik",
-          "skph": "nykáj khéthólik"
+          "skph": "nykáj khéthólyk"
         },
         {
           "cz": "buddhismus",
@@ -16607,6 +16615,543 @@
           "th": "มัสยิด",
           "czph": "matsajit",
           "skph": "matsajit"
+        }
+      ]
+    },
+    {
+      "title": "Základní slovíčka (Thai Vocab Pro)",
+      "words": [
+        {
+          "cz": "dobrý den",
+          "sk": "dobrý deň",
+          "th": "สวัสดี",
+          "czph": "savat dý",
+          "skph": "savat dý"
+        },
+        {
+          "cz": "ano / částice (muži)",
+          "sk": "áno / častica (muži)",
+          "th": "ครับ",
+          "czph": "khrap",
+          "skph": "khrap"
+        },
+        {
+          "cz": "ano / částice (ženy)",
+          "sk": "áno / častica (ženy)",
+          "th": "ค่ะ",
+          "czph": "kha",
+          "skph": "kha"
+        },
+        {
+          "cz": "děkuji",
+          "sk": "ďakujem",
+          "th": "ขอบคุณ",
+          "czph": "khóp khun",
+          "skph": "khóp khun"
+        },
+        {
+          "cz": "promiňte",
+          "sk": "prepáčte",
+          "th": "ขอโทษ",
+          "czph": "khó thót",
+          "skph": "khó thót"
+        },
+        {
+          "cz": "to nic, není zač",
+          "sk": "to nič, niet za čo",
+          "th": "ไม่เป็นไร",
+          "czph": "maj pen raj",
+          "skph": "maj pen raj"
+        },
+        {
+          "cz": "na shledanou",
+          "sk": "dovidenia",
+          "th": "ลาก่อน",
+          "czph": "lá kón",
+          "skph": "lá kón"
+        },
+        {
+          "cz": "jak se máte?",
+          "sk": "ako sa máte?",
+          "th": "สบายดีไหม",
+          "czph": "sabáj dý maj",
+          "skph": "sabáj dý maj"
+        },
+        {
+          "cz": "mám se dobře",
+          "sk": "mám sa dobre",
+          "th": "สบายดี",
+          "czph": "sabáj dý",
+          "skph": "sabáj dý"
+        },
+        {
+          "cz": "těší mě",
+          "sk": "teší ma",
+          "th": "ยินดีที่ได้รู้จัก",
+          "czph": "jin dý thý daj rú džak",
+          "skph": "jin dý thý daj rú džak"
+        },
+        {
+          "cz": "ne",
+          "sk": "nie",
+          "th": "ไม่ใช่",
+          "czph": "maj čaj",
+          "skph": "maj čaj"
+        },
+        {
+          "cz": "na viděnou",
+          "sk": "do videnia",
+          "th": "พบกันใหม่",
+          "czph": "phop kan maj",
+          "skph": "phop kan maj"
+        },
+        {
+          "cz": "hodně štěstí",
+          "sk": "veľa šťastia",
+          "th": "โชคดี",
+          "czph": "čók dý",
+          "skph": "čók dý"
+        },
+        {
+          "cz": "potkat",
+          "sk": "stretnúť",
+          "th": "พบ",
+          "czph": "phop",
+          "skph": "phop"
+        },
+        {
+          "cz": "jeden (v číslovkách)",
+          "sk": "jeden (v číslovkách)",
+          "th": "เอ็ด",
+          "czph": "et",
+          "skph": "et"
+        },
+        {
+          "cz": "čtrnáct",
+          "sk": "štrnásť",
+          "th": "สิบสี่",
+          "czph": "sip sí",
+          "skph": "sip sí"
+        },
+        {
+          "cz": "kolik",
+          "sk": "koľko",
+          "th": "เท่าไหร่",
+          "czph": "thau raj",
+          "skph": "thau raj"
+        },
+        {
+          "cz": "věk",
+          "sk": "vek",
+          "th": "อายุ",
+          "czph": "á ju",
+          "skph": "á ju"
+        },
+        {
+          "cz": "co / jaký",
+          "sk": "čo / aký",
+          "th": "อะไร",
+          "czph": "a raj",
+          "skph": "a raj"
+        },
+        {
+          "cz": "světlý",
+          "sk": "svetlý",
+          "th": "อ่อน",
+          "czph": "ón",
+          "skph": "ón"
+        },
+        {
+          "cz": "tmavý",
+          "sk": "tmavý",
+          "th": "เข้ม",
+          "czph": "khém",
+          "skph": "khém"
+        },
+        {
+          "cz": "velmi",
+          "sk": "veľmi",
+          "th": "มาก",
+          "czph": "mák",
+          "skph": "mák"
+        },
+        {
+          "cz": "přítel / přítelkyně",
+          "sk": "priateľ / priateľka",
+          "th": "แฟน",
+          "czph": "fén",
+          "skph": "fén"
+        },
+        {
+          "cz": "kamarád",
+          "sk": "kamarát",
+          "th": "เพื่อน",
+          "czph": "phúan",
+          "skph": "phúan"
+        },
+        {
+          "cz": "milovat",
+          "sk": "milovať",
+          "th": "รัก",
+          "czph": "rak",
+          "skph": "rak"
+        },
+        {
+          "cz": "jídlo",
+          "sk": "jedlo",
+          "th": "อาหาร",
+          "czph": "áhán",
+          "skph": "áhán"
+        },
+        {
+          "cz": "voda",
+          "sk": "voda",
+          "th": "น้ำ",
+          "czph": "nám",
+          "skph": "nám"
+        },
+        {
+          "cz": "rýže",
+          "sk": "ryža",
+          "th": "ข้าว",
+          "czph": "kháu",
+          "skph": "kháu"
+        },
+        {
+          "cz": "jíst",
+          "sk": "jesť",
+          "th": "กิน",
+          "czph": "kyn",
+          "skph": "kyn"
+        },
+        {
+          "cz": "chutný",
+          "sk": "chutný",
+          "th": "อร่อย",
+          "czph": "arój",
+          "skph": "arój"
+        },
+        {
+          "cz": "káva",
+          "sk": "káva",
+          "th": "กาแฟ",
+          "czph": "káfé",
+          "skph": "káfé"
+        },
+        {
+          "cz": "čaj",
+          "sk": "čaj",
+          "th": "ชา",
+          "czph": "čá",
+          "skph": "čá"
+        },
+        {
+          "cz": "mít hlad",
+          "sk": "byť hladný",
+          "th": "หิว",
+          "czph": "hyu",
+          "skph": "hyu"
+        },
+        {
+          "cz": "být sytý",
+          "sk": "byť sýty",
+          "th": "อิ่ม",
+          "czph": "im",
+          "skph": "im"
+        },
+        {
+          "cz": "restaurace",
+          "sk": "reštaurácia",
+          "th": "ร้านอาหาร",
+          "czph": "rán áhán",
+          "skph": "rán áhán"
+        },
+        {
+          "cz": "včera",
+          "sk": "včera",
+          "th": "เมื่อวาน",
+          "czph": "múa ván",
+          "skph": "múa ván"
+        },
+        {
+          "cz": "ráno",
+          "sk": "ráno",
+          "th": "เช้า",
+          "czph": "čau",
+          "skph": "čau"
+        },
+        {
+          "cz": "odpoledne",
+          "sk": "poobedie",
+          "th": "บ่าย",
+          "czph": "báj",
+          "skph": "báj"
+        },
+        {
+          "cz": "auto",
+          "sk": "auto",
+          "th": "รถ",
+          "czph": "rot",
+          "skph": "rot"
+        },
+        {
+          "cz": "taxi",
+          "sk": "taxi",
+          "th": "แท็กซี่",
+          "czph": "théksí",
+          "skph": "théksí"
+        },
+        {
+          "cz": "vlevo",
+          "sk": "vľavo",
+          "th": "ซ้าย",
+          "czph": "sáj",
+          "skph": "sáj"
+        },
+        {
+          "cz": "vpravo",
+          "sk": "vpravo",
+          "th": "ขวา",
+          "czph": "khvá",
+          "skph": "khvá"
+        },
+        {
+          "cz": "rovně",
+          "sk": "rovno",
+          "th": "ตรงไป",
+          "czph": "trong paj",
+          "skph": "trong paj"
+        },
+        {
+          "cz": "kde",
+          "sk": "kde",
+          "th": "ที่ไหน",
+          "czph": "thý naj",
+          "skph": "thý naj"
+        },
+        {
+          "cz": "stanice",
+          "sk": "stanica",
+          "th": "สถานี",
+          "czph": "satháný",
+          "skph": "satháný"
+        },
+        {
+          "cz": "chodit pěšky",
+          "sk": "kráčať",
+          "th": "เดิน",
+          "czph": "dén",
+          "skph": "dén"
+        },
+        {
+          "cz": "zastavit",
+          "sk": "zastaviť",
+          "th": "จอด",
+          "czph": "džót",
+          "skph": "džót"
+        },
+        {
+          "cz": "hlava",
+          "sk": "hlava",
+          "th": "หัว",
+          "czph": "húa",
+          "skph": "húa"
+        },
+        {
+          "cz": "ruka",
+          "sk": "ruka",
+          "th": "มือ",
+          "czph": "mú",
+          "skph": "mú"
+        },
+        {
+          "cz": "chodidlo",
+          "sk": "chodidlo",
+          "th": "เท้า",
+          "czph": "tháu",
+          "skph": "tháu"
+        },
+        {
+          "cz": "bolet",
+          "sk": "bolieť",
+          "th": "เจ็บ",
+          "czph": "džep",
+          "skph": "džep"
+        },
+        {
+          "cz": "být nemocný",
+          "sk": "byť chorý",
+          "th": "ป่วย",
+          "czph": "puaj",
+          "skph": "puaj"
+        },
+        {
+          "cz": "doktor",
+          "sk": "doktor",
+          "th": "หมอ",
+          "czph": "mó",
+          "skph": "mó"
+        },
+        {
+          "cz": "odpočívat",
+          "sk": "odpočívať",
+          "th": "พักผ่อน",
+          "czph": "phak phón",
+          "skph": "phak phón"
+        },
+        {
+          "cz": "zlepšit se",
+          "sk": "zlepšiť sa",
+          "th": "ดีขึ้น",
+          "czph": "dý khun",
+          "skph": "dý khun"
+        },
+        {
+          "cz": "peníze",
+          "sk": "peniaze",
+          "th": "เงิน",
+          "czph": "ngén",
+          "skph": "ngén"
+        },
+        {
+          "cz": "baht",
+          "sk": "baht",
+          "th": "บาท",
+          "czph": "bát",
+          "skph": "bát"
+        },
+        {
+          "cz": "cena",
+          "sk": "cena",
+          "th": "ราคา",
+          "czph": "rákhá",
+          "skph": "rákhá"
+        },
+        {
+          "cz": "obchod",
+          "sk": "obchod",
+          "th": "ร้านค้า",
+          "czph": "rán khá",
+          "skph": "rán khá"
+        },
+        {
+          "cz": "trh",
+          "sk": "trh",
+          "th": "ตลาด",
+          "czph": "talát",
+          "skph": "talát"
+        },
+        {
+          "cz": "taška",
+          "sk": "taška",
+          "th": "กระเป๋า",
+          "czph": "krapau",
+          "skph": "krapau"
+        },
+        {
+          "cz": "oblečení",
+          "sk": "oblečenie",
+          "th": "เสื้อผ้า",
+          "czph": "súa phá",
+          "skph": "súa phá"
+        },
+        {
+          "cz": "klasifikátor (oblečení, zvířata)",
+          "sk": "klasifikátor (oblečenie, zvieratá)",
+          "th": "ตัว",
+          "czph": "túa",
+          "skph": "túa"
+        },
+        {
+          "cz": "chtít (věc)",
+          "sk": "chcieť (vec)",
+          "th": "อยากได้",
+          "czph": "ják daj",
+          "skph": "ják daj"
+        },
+        {
+          "cz": "příroda",
+          "sk": "príroda",
+          "th": "ธรรมชาติ",
+          "czph": "thammačát",
+          "skph": "thammačát"
+        },
+        {
+          "cz": "déšť",
+          "sk": "dážď",
+          "th": "ฝน",
+          "czph": "fon",
+          "skph": "fon"
+        },
+        {
+          "cz": "slunce (svit)",
+          "sk": "slnko (svit)",
+          "th": "แดด",
+          "czph": "dét",
+          "skph": "dét"
+        },
+        {
+          "cz": "vítr",
+          "sk": "vietor",
+          "th": "ลม",
+          "czph": "lom",
+          "skph": "lom"
+        },
+        {
+          "cz": "padat (pršet)",
+          "sk": "padať (pršať)",
+          "th": "ตก",
+          "czph": "tok",
+          "skph": "tok"
+        },
+        {
+          "cz": "květina",
+          "sk": "kvetina",
+          "th": "ดอกไม้",
+          "czph": "dókmáj",
+          "skph": "dókmáj"
+        },
+        {
+          "cz": "obloha",
+          "sk": "obloha",
+          "th": "ท้องฟ้า",
+          "czph": "thóng fá",
+          "skph": "thóng fá"
+        },
+        {
+          "cz": "slunce",
+          "sk": "slnko",
+          "th": "ดวงอาทิตย์",
+          "czph": "duang áthyt",
+          "skph": "duang áthyt"
+        },
+        {
+          "cz": "měsíc",
+          "sk": "mesiac",
+          "th": "ดวงจันทร์",
+          "czph": "duang džan",
+          "skph": "duang džan"
+        },
+        {
+          "cz": "hvězda",
+          "sk": "hviezda",
+          "th": "ดาว",
+          "czph": "dáu",
+          "skph": "dáu"
+        },
+        {
+          "cz": "roční období",
+          "sk": "ročné obdobie",
+          "th": "ฤดู",
+          "czph": "rudú",
+          "skph": "rudú"
+        },
+        {
+          "cz": "cestovat / výlet",
+          "sk": "cestovať / výlet",
+          "th": "เที่ยว",
+          "czph": "thýjau",
+          "skph": "thýjau"
         }
       ]
     }

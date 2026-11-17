@@ -4,9 +4,10 @@ import re
 from pathlib import Path
 
 try:
-    from pythainlp.tokenize import subword_tokenize
+    from pythainlp.tokenize import subword_tokenize, word_tokenize
 except ImportError:
     subword_tokenize = None
+    word_tokenize = None
 
 logger = logging.getLogger(__name__)
 
@@ -30,6 +31,7 @@ TRUE_CLUSTERS = {
     "ขร", "ขล", "ขว",
     "คร", "คล", "คว",
     "ตร",
+    "ทว",
     "ปร", "ปล",
     "ผร", "ผล",
     "พร", "พล",
@@ -39,9 +41,18 @@ TRUE_CLUSTERS = {
 }
 
 # False clusters where ทร sounds like s (handled contextually)
-FALSE_S_TR_STEMS = ("ทราย", "ทรง", "ทราบ", "ทรัพ", "ทรวง", "ไทร", "ทรุด", "โทรม", "อินทรี", "พุทรา", "มัทรี")
 SILENT_R_CLUSTERS = {"ศร", "สร", "จร", "ซร"}
 HO_NAM_SONORANTS = set("งญนมยรลว")
+# Czech "hard" consonants are followed by y/ý (not i/í) in Czech spelling; train.json follows this
+# convention (thý, khýjan, rýt, nýp, kyn) while soft/neutral consonants keep i (sip, lin, mí, čú, džin).
+# Slovak also palatalizes l before i/í (li -> ľi), so Slovak uses y/ý after l as well.
+HARD_CONSONANT_ENDINGS_CZ = set("hkrdtng")
+HARD_CONSONANT_ENDINGS_SK = set("hkrdtnlg")
+
+# Prefix consonants that commonly take a displaced leading vowel (เ/แ/โ) in อักษรนำ
+DISPLACED_PREFIX_CONSONANTS = set("ขฉถผฝส")
+# False ทร -> s stems (matched anywhere inside a word token)
+FALSE_S_TR_STEMS = ("ทราย", "ทรง", "ทราบ", "ทรัพ", "ทรวง", "ไทร", "ทรุด", "โทรม", "อินทรี", "พุทรา", "มัทรี", "แทรก", "ทราม")
 
 PUA_MAP = {
     "\uf705": "่",
@@ -101,6 +112,8 @@ def normalize_thai_text(text: str) -> str:
     # Decomposed sara am: nikhahit (\u0e4d) + optional tone + sara aa (\u0e32)
     text = re.sub(r"\u0e4d([่้๊๋]?)\u0e32", r"\1ำ", text)
     text = re.sub(r"([่้๊๋])\u0e4d\u0e32", r"\1ำ", text)
+    # Strip stray spaces before Thai combining vowels, tone marks, or karant
+    text = re.sub(r"\s+([\u0e31\u0e34-\u0e3a\u0e47-\u0e4e])", r"\1", text)
     return text
 
 
@@ -152,9 +165,11 @@ def _can_form_initial_cluster(word: str, idx_c1: int, has_leading_vowel: bool) -
                 return False
             # At end of word with leading vowel: ไ/ใ -> ห นำ (ไหม, ไหล); เ/แ/โ -> final (โหน)
             return idx_c1 > 0 and word[idx_c1 - 1] in ("ใ", "ไ")
-        # Without leading vowel: ห นำ if followed by vowel/tone/final (e.g. หมอ, หมา, หมด, หลับ, หวี)
+        # Without leading vowel: ห + ว + final consonant (หวง, หวน, หวด) uses ว as medial 'úa', not onset หว
         if idx_c1 + 2 < len(word):
             nxt = word[idx_c1 + 2]
+            if c2 == "ว":
+                return nxt in FOLLOWING_VOWELS or nxt in TONE_MARKS or nxt == "อ"
             if nxt in FOLLOWING_VOWELS or nxt in TONE_MARKS or nxt in ("อ", "ย", "ว"):
                 return True
             if nxt in CONSONANTS and not (idx_c1 + 3 < len(word) and word[idx_c1 + 3] == SILENT_MARK):
@@ -173,9 +188,11 @@ def _can_form_initial_cluster(word: str, idx_c1: int, has_leading_vowel: bool) -
 
     # 3. Silent-R clusters (สร้าง, สระ, สร้อย, เศร้า, ศรี, จริง)
     if pair in SILENT_R_CLUSTERS:
+        if pair == "จร":
+            return word[idx_c1:].startswith("จริง")
         if idx_c1 + 2 < len(word):
             nxt = word[idx_c1 + 2]
-            # สรุป / เจริญ / จริต: รุ/เริ is its own syllable; สร้าง/สระ/จริง/ศรี/เศร้า/สร้อย is cluster
+            # สรุป / เจริญ / จริต: รุ/เริ is its own syllable; สร้าง/สระ/ศรี/เศร้า/สร้อย is cluster
             if nxt in ("า", "ะ", "ี", "ิ", "่", "้", "๊", "๋") or (has_leading_vowel and word[idx_c1 - 1] in ("เ", "แ", "โ", "ไ", "ใ")):
                 return True
         return False
@@ -193,14 +210,37 @@ def _can_form_initial_cluster(word: str, idx_c1: int, has_leading_vowel: bool) -
                     return True
             return False
 
-        # For ร/ล clusters (กร, กล, ขร, คร, ตร, ปร, ปล, พร, พล, ผล, etc.)
+        # Guard ผล/ผร: only cluster when followed by an explicit vowel/tone or leading vowel (ผลัก, ผลิ, โผล่),
+        # never when ล is final consonant (ผล, ผลบวก, ผลต่าง, ผลไม้ -> phon).
+        if pair in ("ผล", "ผร"):
+            if has_leading_vowel:
+                return True
+            return idx_c1 + 2 < len(word) and (word[idx_c1 + 2] in FOLLOWING_VOWELS or word[idx_c1 + 2] in TONE_MARKS)
+
+        # Guard ทว: only cluster before explicit vowel (ทวีป -> thvíp, ทวาร -> thván), not medial ว (ทวน -> thúan)
+        if pair == "ทว":
+            return idx_c1 + 2 < len(word) and word[idx_c1 + 2] in FOLLOWING_VOWELS
+
+        # Guard บร: avoid false clustering in โบราณ and บริ- (บริจาค, บริษัท) while keeping เบรก, บรอคเคอลี่
+        if pair == "บร":
+            if has_leading_vowel and idx_c1 > 0 and word[idx_c1 - 1 : idx_c1 + 4] == "โบราณ":
+                return False
+            if idx_c1 + 2 < len(word) and word[idx_c1 + 2] == "ิ":
+                return False
+
+        # Guard ทร: โทร- (โทรศัพท์, โทรทัศน์) is ท+โ followed by linking ร (thóra-), never cluster ทร
+        if pair == "ทร" and has_leading_vowel and idx_c1 > 0 and word[idx_c1 - 1] == "โ":
+            return False
+
+        # For ร/ล clusters (กร, กล, ขร, คร, ตร, ปร, ปล, พร, พล, etc.)
         if has_leading_vowel:
             return True
         if idx_c1 + 2 < len(word):
             nxt = word[idx_c1 + 2]
-            # Followed by explicit vowel, tone, or final consonant (e.g. ปลา, ครับ, กลม, กรม, ผลัก)
-            # Exception: ผลิต (ผลิ -> ผ+ลิ? No, ผลิต is pha-lit), ตลาด/ตลอด (ตล not in TRUE_CLUSTERS)
+            # Followed by explicit vowel, tone, or medial ว + final consonant (e.g. ปลา, ครับ, ตรวจ, กรวด)
             if nxt in FOLLOWING_VOWELS or nxt in TONE_MARKS or nxt in ("อ", SILENT_MARK):
+                return True
+            if nxt == "ว" and idx_c1 + 3 < len(word) and word[idx_c1 + 3] in CONSONANTS:
                 return True
             # 3 unvowelled consonants like กลม, กรม, พรต -> keep cluster if last consonant is final
             if nxt in CONSONANTS and (idx_c1 + 3 == len(word) or word[idx_c1 + 3] in LEADING_VOWELS):
@@ -293,8 +333,9 @@ def parse_syllables(word: str) -> list[str]:
                 syllable += word[i]
                 i += 1
         elif i < length and word[i] == "อ":
-            # อ is vowel nucleus in: เ-ือ, ือ, เ-อ, or C+อ(C) when no other vowel present (except อร่อย -> อ+ร่อย)
-            if (has_leading and leading_v == "เ") or has_sara_ue_for_uea:
+            # อ is vowel nucleus in: เ-ือ, ือ, เ-อ, ็-อ (ล็อค, ช็อก), or C+อ(C) when no other vowel present (except อร่อย -> อ+ร่อย)
+            has_only_taikhu = syllable.endswith("็") and not has_leading and not has_mai_han_akat and not has_sara_i_above_for_ia and not has_sara_ue_for_uea
+            if (has_leading and leading_v == "เ") or has_sara_ue_for_uea or (has_only_taikhu and i + 1 < length and word[i + 1] in CONSONANTS):
                 has_explicit_vowel = True
                 syllable += word[i]
                 i += 1
@@ -349,57 +390,27 @@ def parse_syllables(word: str) -> list[str]:
 
         took_final = False
         if not cannot_take_final and i < length and word[i] in CONSONANTS and word[i] != "ห":
-            # Internal silent karant followed by real final consonant (e.g. เสิร์ฟ, การ์ด, กอล์ฟ, โยเกิร์ต)
-            if (
-                i + 2 < length
-                and word[i + 1] == SILENT_MARK
-                and word[i + 2] in CONSONANTS
-                and word[i + 2] != "ห"
-                and not _has_vowel_or_tone_after(word, i + 2)
-                and (
-                    i + 3 == length
-                    or word[i + 3] in LEADING_VOWELS
-                    or _has_vowel_or_tone_after(word, i + 3)
-                    or word[i + 3] not in CONSONANTS
-                )
-            ):
-                syllable += word[i : i + 3]
-                i += 3
-                took_final = True
-            else:
-                # Do not steal a consonant that has its own combining/following vowel or tone mark or karant
-                next_has_mark = _has_vowel_or_tone_after(word, i)
-                if not next_has_mark:
-                    # Special check for อ as next syllable's initial (e.g. สะอาด -> สะ + อาด, ไม่เอา -> ไม่ + เอา)
-                    if word[i] == "อ" and (i + 1 < length and word[i + 1] in ("า", "ิ", "ี", "ึ", "ื", "ุ", "ู", "ะ", "ั", "ำ", "เ", "แ", "โ", "ใ", "ไ", "ย")):
-                        pass
-                    elif i + 1 == length or word[i + 1] in CONSONANTS or word[i + 1] in LEADING_VOWELS:
-                        # Wait: for unvowelled C1 followed by C2 + C3 (e.g. ถนน -> ถ+นน, ขนม -> ข+นม, นคร -> น+คร, มกรา -> ม+ก+รา)
-                        # If current syllable has NO explicit vowel yet, and C2 is followed by another consonant (which itself has no vowel, e.g. ถนน),
-                        # or C2 is followed by a vowel (handled by next_has_mark above, wait: what if C2 is followed by C3+vowel? e.g. สบาย: ส + บาย -> บ has า so next_has_mark is True; what about มกรา -> ม + ก + รา!)
-                        if not has_explicit_vowel and i + 1 < length and word[i + 1] in CONSONANTS:
-                            # Check for 'ทร' karant cluster at end like จันทร์ -> จัน + ทร์
-                            if i + 2 < length and word[i + 2] == SILENT_MARK:
-                                pass  # e.g. สัตว์ -> สัต + ว์, wait: at i='ต', word[i+1]='ว', word[i+2]='์', so ต IS final of สัต!
-                            # If 3 unvowelled consonants in a row (C1 C2 C3), split C1 / C2+C3 (ถนน -> ถ + นน, มกรา -> ม + ก + รา)
+            # Do not steal a consonant that has its own combining/following vowel or tone mark or karant
+            next_has_mark = _has_vowel_or_tone_after(word, i)
+            if not next_has_mark:
+                # Special check for อ as next syllable's initial (e.g. สะอาด -> สะ + อาด, ไม่เอา -> ไม่ + เอา)
+                if word[i] == "อ" and (i + 1 < length and word[i + 1] in ("า", "ิ", "ี", "ึ", "ื", "ุ", "ู", "ะ", "ั", "ำ", "เ", "แ", "โ", "ใ", "ไ", "ย")):
+                    pass
+                elif i + 1 == length or word[i + 1] in CONSONANTS or word[i + 1] in LEADING_VOWELS:
+                    if not has_explicit_vowel and i + 1 < length and word[i + 1] in CONSONANTS:
+                        # If รร (ro han) starts at i+1 (e.g. สวรรค์, ธรรม), leave word[i] to open the รร syllable
+                        if i + 2 < length and word[i + 1] == "ร" and word[i + 2] == "ร":
+                            pass
+                        else:
                             c_cur = word[i]
                             c_nxt = word[i + 1]
                             if not (c_cur == "ห" and c_nxt in HO_NAM_SONORANTS):
-                                # Check if C1 was unvowelled and C2+C3 form a closed syllable at end or before leading vowel
-                                # Wait: if word is ถนน: start at ถ (i='น'). word[i+1]='น', word[i+2] is end. Keep ถ separate!
-                                # What if word is อักษร: อัก (has_explicit_vowel=True), then ษร (i='ร', end).
-                                # What if word is รถยนต์: start at ร (i='ถ'). word[i+1]='ย' which is followed by 'น' and 'ต์'.
-                                # In รถยนต์, รถ IS a closed syllable! Look: word[i+1]='ย', word[i+2]='น', word[i+3]='ต', word[i+4]='์'.
-                                # Whereas in ถนน: word[i]='น', word[i+1]='น' (end of word -> 3-cons word!).
-                                # Heuristic: if entire remaining run of unvowelled consonants from `start` has length == 3 (like ถนน, ขนม, นคร, ตลก),
-                                # leave C2+C3 for the next syllable!
                                 rem_cons = 0
                                 k = i
                                 while k < length and word[k] in CONSONANTS and not _has_vowel_or_tone_after(word, k):
                                     rem_cons += 1
                                     k += 1
                                 if rem_cons == 2 and (k == length or word[k] in LEADING_VOWELS):
-                                    # e.g. ถนน (at ถ, rem_cons=2 -> นน), นคร (at น, rem_cons=2 -> คร), มกราคม (at ม, rem_cons=1? No, ก followed by ร which has า)
                                     pass
                                 elif rem_cons >= 2 and word[start : start + 2] == "มก":
                                     pass
@@ -411,23 +422,35 @@ def parse_syllables(word: str) -> list[str]:
                                 syllable += word[i]
                                 i += 1
                                 took_final = True
-                        else:
-                            # Normal explicit-vowel syllable taking a final consonant
-                            # Exception: C2 followed by ์ at end (e.g. เบียร์ -> เบีย + ร์; จันทร์ -> จัน + ทร์; การ์ด -> กา + ร์ + ด)
-                            if i + 2 < length and word[i + 2] == SILENT_MARK and not _has_vowel_or_tone_after(word, i + 1):
-                                # Take current consonant as final ONLY if current consonant isn't itself the one with ์
-                                syllable += word[i]
-                                i += 1
-                                took_final = True
-                            else:
-                                syllable += word[i]
-                                i += 1
-                                took_final = True
-
-        # Attach trailing single silent C + ์ after a final consonant (e.g. รถยนต์ -> รถ + ยนต์, สัตว์)
-        if took_final and i + 1 < length and word[i] in CONSONANTS and word[i + 1] == SILENT_MARK:
-            syllable += word[i : i + 2]
-            i += 2
+                    else:
+                        # Explicit-vowel syllable taking a final consonant: do not steal the onset of a trailing
+                        # unvowelled CoC syllable (e.g. ภา+คม, กา+ยน, กา+กร), except silent-ร tails (บัตร, เพชร, จักร)
+                        is_trailing_coc = (
+                            has_explicit_vowel
+                            and i + 1 < length
+                            and word[i + 1] in CONSONANTS
+                            and not _has_vowel_or_tone_after(word, i + 1)
+                            and (i + 2 == length or word[i + 2] in LEADING_VOWELS or word[i + 2] not in CONSONANTS)
+                            and not (word[i + 1] == "ร" and (word[i] in ("ต", "ท", "ช") or (word[i] == "ก" and "ั" in syllable)))
+                        )
+                        # In polysyllabic Sanskrit โทร- compounds (โทรศัพท์, โทรทัศน์, โทรเลข), ร is linking -ra-, not final -n
+                        is_thora_prefix = (
+                            syllable == "โท"
+                            and word[i] == "ร"
+                            and i + 1 < length
+                            and (word[i + 1] in CONSONANTS or word[i + 1] in LEADING_VOWELS)
+                        )
+                        # After a long open vowel (า, ี, ู, เ, แ, โ), do not steal C1 of a following cluster (ราตรี -> รา+ตรี)
+                        starts_cluster = (
+                            has_explicit_vowel
+                            and any(v in syllable for v in ("า", "ี", "ู", "เ", "แ", "โ"))
+                            and not has_mai_han_akat
+                            and _can_form_initial_cluster(word, i, False)
+                        )
+                        if not is_trailing_coc and not is_thora_prefix and not starts_cluster:
+                            syllable += word[i]
+                            i += 1
+                            took_final = True
 
         if i == start:
             syllable += word[i]
@@ -449,13 +472,14 @@ def _split_onset_vowel_final(syllable: str):
     if SILENT_MARK in syllable:
         # Strip silent consonant + optional combining vowel + karant (e.g. ร์, ต์, ธิ์)
         stripped = re.sub(r"[ก-ฮ][\u0e31\u0e34-\u0e3a]?์", "", syllable)
-        # If nothing meaningful remains (e.g. ร์, ธิ์, ทร์ -> "ท", ตร์ -> "ต"), entire syllable is silent
+        # If nothing meaningful remains (e.g. ร์, ดิ์, ทร์ -> "ท", ตร์ -> "ต"), entire syllable is silent
         if not stripped or (len(stripped) == 1 and stripped in CONSONANTS):
             cons = [c for c in syllable if c in CONSONANTS]
+            comb_v = "".join(c for c in syllable if c in COMBINING_VOWELS)
             if len(cons) >= 2:
-                return cons[0], "", cons[-1], SILENT_MARK, True
+                return cons[0], comb_v, cons[-1], SILENT_MARK, True
             elif len(cons) == 1:
-                return cons[0], "", "", SILENT_MARK, True
+                return cons[0], comb_v, "", SILENT_MARK, True
             return "", syllable, "", SILENT_MARK, True
         syllable = stripped
 
@@ -473,12 +497,33 @@ def _split_onset_vowel_final(syllable: str):
     if rest and rest[0] in CONSONANTS:
         if len(rest) >= 2 and rest[1] in CONSONANTS:
             pair = rest[:2]
-            if (
-                (pair[0] == "ห" and pair[1] in HO_NAM_SONORANTS and (len(rest) > 2 or leading_v in ("ใ", "ไ")))
+            # If a tone mark separates rest[0] and rest[1] in the original syllable (e.g. แก้ว), it's not a cluster
+            c1_pos = orig_syllable.find(rest[0])
+            c2_pos = orig_syllable.find(rest[1], c1_pos + 1) if c1_pos != -1 else -1
+            has_mid_tone = c1_pos != -1 and c2_pos != -1 and any(ch in TONE_MARKS for ch in orig_syllable[c1_pos + 1 : c2_pos])
+            allow_pair = not has_mid_tone and (leading_v != "" or len(rest) > 2)
+            if allow_pair and (
+                (
+                    pair[0] == "ห"
+                    and pair[1] in HO_NAM_SONORANTS
+                    and (len(rest) > 2 or leading_v in ("ใ", "ไ"))
+                    and (pair[1] != "ว" or leading_v or (len(rest) > 2 and (rest[2] in FOLLOWING_VOWELS or rest[2] == "อ")))
+                )
                 or (pair == "อย" and not leading_v and len(rest) > 2)
-                or (pair in SILENT_R_CLUSTERS and (len(rest) > 2 or leading_v))
-                or (pair in TRUE_CLUSTERS and (pair[1] != "ว" or leading_v or (len(rest) > 2 and rest[2] in FOLLOWING_VOWELS)))
-                or (pair == "ทร" and (len(rest) > 2 and (rest[2] in FOLLOWING_VOWELS or leading_v)))
+                or (
+                    pair in SILENT_R_CLUSTERS
+                    and (pair != "จร" or orig_syllable.startswith("จริง"))
+                    and (len(rest) > 2 or leading_v)
+                )
+                or (
+                    pair in TRUE_CLUSTERS
+                    and (pair[1] != "ว" or leading_v or (len(rest) > 2 and rest[2] in FOLLOWING_VOWELS))
+                    and (pair != "ทว" or (len(rest) > 2 and rest[2] in FOLLOWING_VOWELS))
+                    and (pair not in ("ผล", "ผร") or leading_v or (len(rest) > 2 and rest[2] in FOLLOWING_VOWELS))
+                    and (pair != "บร" or (orig_syllable != "โบราณ" and not (len(rest) > 2 and rest[2] == "ิ")))
+                    and (pair != "ทร" or not (leading_v == "โ"))
+                )
+                or (pair == "ทร" and leading_v != "โ" and (len(rest) > 2 and (rest[2] in FOLLOWING_VOWELS or leading_v)))
             ):
                 initial_char = pair
                 rest = rest[2:]
@@ -533,7 +578,27 @@ def _transcribe_initial(initial_char: str, syllable: str, initials: dict) -> str
     return initials.get(initial_char, "?")
 
 
-def _analyze_syllable(syllable: str, rules: dict, is_last_syl: bool = False, next_syl: str | None = None) -> dict:
+def _hard_consonants(rules: dict, lang: str = "cz") -> set[str]:
+    key = "hard_consonants_sk" if lang == "sk" else "hard_consonants_cz"
+    configured = rules.get(key)
+    if configured:
+        return set(configured)
+    return HARD_CONSONANT_ENDINGS_SK if lang == "sk" else HARD_CONSONANT_ENDINGS_CZ
+
+
+def czph_to_skph(text: str) -> str:
+    """Convert Czech phonetic output to Slovak by hardening li/lí -> ly/lý (Slovak softens li -> ľi)."""
+    return re.sub(r"l([ií])", lambda m: "ly" if m.group(1) == "i" else "lý", text)
+
+
+def _analyze_syllable(
+    syllable: str,
+    rules: dict,
+    is_last_syl: bool = False,
+    next_syl: str | None = None,
+    prev_syl: str | None = None,
+    lang: str = "cz",
+) -> dict:
     initials = rules.get("initials", {})
     finals = rules.get("finals", {})
     vowels = rules.get("vowels", {})
@@ -553,22 +618,47 @@ def _analyze_syllable(syllable: str, rules: dict, is_last_syl: bool = False, nex
             "transcribed_syllable": out,
         }
 
+    # Silent trailing Sanskrit ร after dental/palatal stops (บัตร, เพชร, สมุทร, เมตร, ลิตร, สูตร) or จักร
+    if syllable == "ร" and is_last_syl and prev_syl and (
+        prev_syl[-1] in ("ต", "ท", "ช") or (prev_syl[-1] == "ก" and "ั" in prev_syl)
+    ):
+        return {
+            "raw_syllable": syllable,
+            "initial_consonant": "ร ()",
+            "vowel_pattern": "",
+            "final_consonant": "",
+            "tone_mark": "",
+            "transcribed_syllable": "",
+        }
+
+    # Final coda consonant split off after a karant syllable (e.g. เสิ+ร์+ฟ, กอ+ล์+ฟ, กา+ร์+ด, โย+เกิ+ร์+ต)
+    if prev_syl and SILENT_MARK in prev_syl and len(syllable) == 1 and syllable in CONSONANTS:
+        fin_s = finals.get(syllable, initials.get(syllable, ""))
+        return {
+            "raw_syllable": syllable,
+            "initial_consonant": "",
+            "vowel_pattern": "",
+            "final_consonant": f"{syllable} ({fin_s})",
+            "tone_mark": "",
+            "transcribed_syllable": fin_s,
+        }
+
     # Handle ฤ / ฤๅ / ฦ
     if "ฤ" in syllable or "ฦ" in syllable:
-        sub = syllable.replace("ฤๅ", "รือ").replace("ฦๅ", "รือ").replace("ฤ", "ริ").replace("ฦ", "ริ")
+        sub = syllable.replace("ฤๅ", "รู").replace("ฦๅ", "รู").replace("ฤ", "รุ").replace("ฦ", "รุ")
         # Re-analyze normalized form while preserving raw_syllable and constructive Thai slots
-        res = _analyze_syllable(sub, rules, is_last_syl, next_syl)
+        res = _analyze_syllable(sub, rules, is_last_syl, next_syl, prev_syl=prev_syl, lang=lang)
         res["raw_syllable"] = syllable
         if syllable.startswith(("ฤๅ", "ฦๅ")):
             res["initial_consonant"] = f"{syllable[0]} (r)"
-            res["vowel_pattern"] = "ๅ (ü)"
+            res["vowel_pattern"] = "ๅ (ú)"
         elif syllable[0] in ("ฤ", "ฦ"):
             res["initial_consonant"] = f"{syllable[0]} (r)"
-            res["vowel_pattern"] = "(implicit 'i') (i)"
+            res["vowel_pattern"] = "(implicit 'u') (u)"
         elif len(syllable) == 2 and syllable[1] in ("ฤ", "ฦ"):
             ini_s = initials.get(syllable[0], "")
             res["initial_consonant"] = f"{syllable[0]} ({ini_s})"
-            res["vowel_pattern"] = "(implicit 'i') (ri)"
+            res["vowel_pattern"] = "(implicit 'u') (ru)"
             res["final_consonant"] = f"{syllable[1]} (r)"
         return res
 
@@ -649,27 +739,10 @@ def _analyze_syllable(syllable: str, rules: dict, is_last_syl: bool = False, nex
         elif v_work == "เาะ":
             v_snd = "o"
         elif v_work == "เอะ":
-            v_snd = "ö"
-        elif v_work == "เียะ":
-            v_snd = "ija"
-        elif v_work == "เีย":
-            v_snd = "ia"
-        elif v_work == "เือะ":
-            v_snd = "uja"
-        elif v_work == "เือ":
-            v_snd = "úa"
-        elif v_work == "ัวะ":
-            v_snd = "ua"
-        elif v_work == "ัว":
-            v_snd = "úa"
-        elif v_work == "ว":
-            v_snd = "ua"
-        elif v_work == "เิ":
-            v_snd = "ö"
-        elif v_work == "เอา" or v_work == "เา":
-            v_snd = "ao"
-        elif v_work == "ือ":
-            v_snd = "ü"
+            v_snd = "e"
+        elif v_work in compound_vowels:
+            # Whole-pattern compound vowels (เ-ีย, เ-ือ, ั-ว, medial ว, เ-ิ, เ-า, ือ) come from spec/rules.json
+            v_snd = compound_vowels[v_work]
         else:
             tmp = v_work
             for v_match, v_rep in sorted(all_vowels.items(), key=lambda x: len(x[0]), reverse=True):
@@ -697,8 +770,8 @@ def _analyze_syllable(syllable: str, rules: dict, is_last_syl: bool = False, nex
         if vowel_chars != "็":
             vowel_pattern_disp = f"{vowel_chars} ({v_snd})"
 
-    # Czech d/t/n/l + i/í -> y/ý normalization
-    if ini_str in ("d", "t", "n", "l"):
+    # Czech/Slovak hard-consonant spelling: i/í -> y/ý after hard consonants
+    if ini_str and ini_str[-1] in _hard_consonants(rules, lang):
         if v_snd.startswith("i"):
             v_snd = "y" + v_snd[1:]
         elif v_snd.startswith("í"):
@@ -734,6 +807,94 @@ def _analyze_syllable(syllable: str, rules: dict, is_last_syl: bool = False, nex
     }
 
 
+# Word segmentation. pythainlp "newmm" yields semantic words (สำคัญ -> samkhan, not sam khan, which the
+# syllable-level "dict" subword engine produced), but it also glues lexicalised compounds
+# (สีชมพู, ตัวเลข, ขับรถ) that train.json spaces. Each newmm token is therefore further split when it
+# decomposes completely into >= 2 dictionary words (fewest pieces wins, applied recursively).
+WORD_ENGINE = "newmm"
+_MAX_WORD_LEN = 20
+_THAI_WORDS = None
+
+
+def _thai_words() -> set:
+    """Dictionary used to split newmm compounds, minus bound syllables listed in spec/rules.json."""
+    global _THAI_WORDS
+    if _THAI_WORDS is None:
+        try:
+            from pythainlp.corpus import thai_words
+
+            words = set(thai_words())
+        except ImportError:
+            words = set()
+        bound = load_rules().get("segmentation", {}).get("bound_syllables", [])
+        _THAI_WORDS = words - set(bound)
+    return _THAI_WORDS
+
+
+def _is_valid_split_piece(piece: str) -> bool:
+    """Reject tiny 1-2 char orthographic fragments that pythainlp's dictionary includes."""
+    if len(piece) <= 1:
+        return False
+    if len(piece) == 2:
+        # Reject 2-char เ/แ+C bound prefixes (เส, แส, เพ, ...), tone-marked 2-char fragments (บ่), and non-word pairs
+        if piece[0] in ("เ", "แ") or piece[1] in TONE_MARKS:
+            return False
+        if piece in ("อย", "มก"):
+            return False
+    return True
+
+
+def _split_compound(tok: str, depth: int = 0) -> list[str]:
+    """Split tok into the fewest (>= 2) dictionary words that cover it exactly, recursively."""
+    words = _thai_words()
+    keep = set(load_rules().get("segmentation", {}).get("keep_compounds", []))
+    n = len(tok)
+    if n < 3 or depth > 3 or not words or tok in keep:
+        return [tok]
+    tok_syls = parse_syllables(tok)
+    if len(tok_syls) <= 1:
+        return [tok]
+    best = [None] * (n + 1)
+    best[0] = []
+    for i in range(n):
+        if best[i] is None:
+            continue
+        for j in range(i + 1, min(n, i + _MAX_WORD_LEN) + 1):
+            piece = tok[i:j]
+            if (i, j) == (0, n) or piece not in words or not _is_valid_split_piece(piece):
+                continue
+            cand = best[i] + [piece]
+            if best[j] is None or len(cand) < len(best[j]):
+                best[j] = cand
+    parts = best[n]
+    if not parts or len(parts) < 2:
+        return [tok]
+    # Reject splits that tear a single syllable across two pieces (e.g. บรอค -> บร+อค)
+    if sum(len(parse_syllables(p)) for p in parts) != len(tok_syls):
+        return [tok]
+    out = []
+    for p in parts:
+        out.extend(_split_compound(p, depth + 1))
+    return out
+
+
+def segment_words(text: str) -> list[str]:
+    """Split Thai text into word tokens (whitespace dropped, ๆ kept as its own token)."""
+    tokens = []
+    for sw in text.replace("ๆ", " ๆ ").split():
+        if sw == "ๆ":
+            tokens.append(sw)
+        elif WORD_ENGINE == "newmm" and word_tokenize:
+            for tok in word_tokenize(sw, engine="newmm", keep_whitespace=False):
+                if tok.strip():
+                    tokens.extend(_split_compound(tok))
+        elif subword_tokenize:
+            tokens.extend(subword_tokenize(sw, engine="dict"))
+        else:
+            tokens.append(sw)
+    return tokens
+
+
 def _join_tokens_cleanly(tokens: list[str]) -> str:
     """Join transcribed word/punctuation tokens without stray spaces around punctuation."""
     out = ""
@@ -744,7 +905,7 @@ def _join_tokens_cleanly(tokens: list[str]) -> str:
             out = tok
         elif tok in (",", ".", ")", "]", "?", "!", "…"):
             out += tok
-        elif out.endswith(("(", "[")):
+        elif out.endswith(("(", "[", "…")):
             out += tok
         elif tok == "/" or out.endswith("/"):
             out += f" {tok}" if not out.endswith(" ") else tok
@@ -758,18 +919,7 @@ def _join_tokens_cleanly(tokens: list[str]) -> str:
 
 def _tokenize_thai_input(thai_word: str, lookup: dict, rules: dict) -> list[str]:
     cleaned_word = normalize_thai_text(thai_word.strip()).replace(PHINTHU, "")
-    thai_word_spaced = cleaned_word.replace("ๆ", " ๆ ")
-    spaced_words = thai_word_spaced.split()
-
-    tokens = []
-    for sw in spaced_words:
-        if sw == "ๆ":
-            tokens.append(sw)
-        else:
-            if subword_tokenize:
-                tokens.extend(subword_tokenize(sw, engine="dict"))
-            else:
-                tokens.append(sw)
+    tokens = segment_words(cleaned_word)
 
     # Greedy longest match against lookup / exceptions
     exceptions = rules.get("exceptions", {})
@@ -793,29 +943,97 @@ def _tokenize_thai_input(thai_word: str, lookup: dict, rules: dict) -> list[str]
     return merged_tokens
 
 
-def transcribe(thai_word, rules):
+def _expand_ro_han(word: str) -> str:
+    """Expand รร (ro han) into phonetic Thai spelling prior to syllable parsing."""
+    if "รร" not in word:
+        return word
+    if "ภรรยา" in word:
+        word = word.replace("ภรรยา", "พันระยา")
+    out = []
+    i = 0
+    n = len(word)
+    while i < n:
+        if i + 2 < n and word[i] in CONSONANTS and word[i + 1 : i + 3] == "รร":
+            # Do not expand when the second ร carries its own vowel/tone (e.g. จักรราศี)
+            if i + 3 < n and (word[i + 3] in FOLLOWING_VOWELS or word[i + 3] in TONE_MARKS):
+                out.append(word[i])
+                i += 1
+                continue
+            c1 = word[i]
+            after = i + 3
+            # C1 + รร + C2 + ์ (ครรภ์, สวรรค์, อัศจรรย์) -> C1 + ัน
+            if after + 1 < n and word[after] in CONSONANTS and word[after + 1] == SILENT_MARK:
+                out.append(c1 + "ัน")
+                i = after + 2
+                continue
+            # C1 + รร + C2 (where C2 is unvowelled and not followed by karant)
+            if after < n and word[after] in CONSONANTS and not _has_vowel_or_tone_after(word, after):
+                c2 = word[after]
+                if after + 1 == n or word[after + 1] in LEADING_VOWELS or word[after + 1] not in CONSONANTS:
+                    # Final C2 (กรรม, วรรษ, พรรณ) -> C1 + ั + C2
+                    out.append(c1 + "ั" + c2)
+                    i = after + 1
+                    continue
+                # Medial C2 followed by another syllable (ธรรมชาติ, สรรพนาม, วรรณยุกต์) -> C1 + ั + C2 + C2 + ะ
+                out.append(c1 + "ั" + c2 + c2 + "ะ")
+                i = after + 1
+                continue
+            # C1 + รร followed by another syllable or end (บรรทุก, บรรทัด, กรรไกร) -> C1 + ัน
+            out.append(c1 + "ัน")
+            i = after
+            continue
+        out.append(word[i])
+        i += 1
+    return "".join(out)
+
+
+def _preprocess_for_rules(w: str) -> str:
+    """Apply phonological normalizations (false ทร, รร, displaced leading vowels) before syllable parsing."""
+    if len(w) > 1 and w.endswith("ฯ") and w != "ฯลฯ":
+        w = w.rstrip("ฯ")
+    for stem in FALSE_S_TR_STEMS:
+        if stem in w:
+            w = w.replace(stem, "ซ" + stem[2:])
+    w = _expand_ro_han(w)
+    # Displaced leading vowel in อักษรนำ (e.g. แผนก -> ผะแนก, แมลง -> มะแลง, แสดง -> สะแดง, เสมอ -> สะเมอ, เจริญ -> จะเริญ)
+    if len(w) >= 4 and w[0] in ("เ", "แ", "โ") and (
+        w[1] in DISPLACED_PREFIX_CONSONANTS
+        or (w[1] == "ม" and w[2] == "ล")
+        or (w[1] == "จ" and w[2] == "ร")
+    ) and w[2] in CONSONANTS:
+        if not _can_form_initial_cluster(w, 1, True):
+            if w[3] in FOLLOWING_VOWELS or w[3] in TONE_MARKS or w[3] in CONSONANTS:
+                w = w[1] + "ะ" + w[0] + w[2:]
+    return w
+
+
+def transcribe(thai_word, rules, lang: str = "cz"):
     thai_word = thai_word.strip()
     if not thai_word:
         return ""
 
+    def _finish(txt: str) -> str:
+        return czph_to_skph(txt) if lang == "sk" else txt
+
     lookup = load_lookup()
     if thai_word in lookup:
-        return lookup[thai_word]
+        return _finish(lookup[thai_word])
 
     exceptions = rules.get("exceptions", {})
     if thai_word in exceptions:
-        return exceptions[thai_word]
+        return _finish(exceptions[thai_word])
 
     # Also check normalized form in lookup/exceptions (handles PUA/decomposed inputs)
     norm_word = normalize_thai_text(thai_word)
     if norm_word in lookup:
-        return lookup[norm_word]
+        return _finish(lookup[norm_word])
     if norm_word in exceptions:
-        return exceptions[norm_word]
+        return _finish(exceptions[norm_word])
 
     logger.info(f"Rule engine applied for: {thai_word.replace(chr(10), '').replace(chr(13), '')}")
 
     merged_tokens = _tokenize_thai_input(thai_word, lookup, rules)
+    initials = rules.get("initials", {})
     res = []
 
     for w in merged_tokens:
@@ -829,24 +1047,32 @@ def transcribe(thai_word, rules):
             continue
 
         if w in lookup:
-            res.append(lookup[w])
+            res.append(_finish(lookup[w]))
             continue
 
         if w in exceptions:
-            res.append(exceptions[w])
+            res.append(_finish(exceptions[w]))
             continue
 
-        # False ทร -> s stems check at token level
-        if w.startswith(FALSE_S_TR_STEMS):
-            w_proc = "ซ" + w[2:]
-        else:
-            w_proc = w
+        # Standalone single consonant letter (e.g. ก ไก่ -> kó kaj)
+        if len(w) == 1 and w in CONSONANTS:
+            res.append("ó" if w == "อ" else initials.get(w, "?") + "ó")
+            continue
 
+        w_proc = _preprocess_for_rules(w)
         syllables = parse_syllables(w_proc)
         out_word = ""
         for idx, syl in enumerate(syllables):
             nxt = syllables[idx + 1] if idx + 1 < len(syllables) else None
-            info = _analyze_syllable(syl, rules, is_last_syl=(idx == len(syllables) - 1), next_syl=nxt)
+            prv = syllables[idx - 1] if idx > 0 else None
+            info = _analyze_syllable(
+                syl,
+                rules,
+                is_last_syl=(idx == len(syllables) - 1),
+                next_syl=nxt,
+                prev_syl=prv,
+                lang=lang,
+            )
             out_word += info["transcribed_syllable"]
 
         if out_word:
@@ -855,20 +1081,9 @@ def transcribe(thai_word, rules):
     return _join_tokens_cleanly(res)
 
 
-def explain_word_structure(thai_word, rules):
+def explain_word_structure(thai_word, rules, lang: str = "cz"):
     thai_word = normalize_thai_text(thai_word.strip()).replace(PHINTHU, "")
-    thai_word_spaced = thai_word.replace("ๆ", " ๆ ")
-    spaced_words = thai_word_spaced.split()
-
-    tokens = []
-    for sw in spaced_words:
-        if sw == "ๆ":
-            tokens.append(sw)
-        else:
-            if subword_tokenize:
-                tokens.extend(subword_tokenize(sw, engine="dict"))
-            else:
-                tokens.append(sw)
+    tokens = segment_words(thai_word)
 
     breakdown = []
     for word_token in tokens:
@@ -891,7 +1106,15 @@ def explain_word_structure(thai_word, rules):
             if not syl.strip():
                 continue
             nxt = syllables[idx + 1] if idx + 1 < len(syllables) else None
-            info = _analyze_syllable(syl, rules, is_last_syl=(idx == len(syllables) - 1), next_syl=nxt)
+            prv = syllables[idx - 1] if idx > 0 else None
+            info = _analyze_syllable(
+                syl,
+                rules,
+                is_last_syl=(idx == len(syllables) - 1),
+                next_syl=nxt,
+                prev_syl=prv,
+                lang=lang,
+            )
             breakdown.append(info)
 
     return breakdown

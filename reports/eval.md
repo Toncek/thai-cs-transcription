@@ -1,112 +1,99 @@
 # Evaluation vs data/train.json
 
-Unique Thai entries: 2155
+Unique Thai entries: 2231
 
 | Mode | Correct | Accuracy |
 |---|---|---|
-| rules-only | 803 | 37.26% |
-| with-lookup | 2147 | 99.63% |
+| rules-only | 1676 | 75.12% |
+| with-lookup | 2231 | 100.00% |
 
 ## Rules-only failure categories
 
-- other: 814
-- whitespace: 328
-- vowel-length/diacritics: 210
+- other: 288
+- vowel-length/diacritics: 141
+- whitespace: 126
 
 ## First 80 rules-only failures
 
 | th | expected | got | category |
 |---|---|---|---|
-| แปด | paét | pét | other |
-| เก้า | kau | kao | other |
-| ร้อยเอ็ด | rój ét | rój et | vowel-length/diacritics |
-| แสน | saén | sén | other |
-| ครึ่ง | khrúng | khrung | vowel-length/diacritics |
-| เศษหนึ่งส่วนสอง | sét nung súan sóng | sét nung suan sóng | vowel-length/diacritics |
-| สองเท่า | sóng thau | sóng thao | other |
-| เท่ากับ | tháu kap | thao kap | other |
 | สามทับสี่ | sám thab sí | sám thap sí | other |
-| เศษสามส่วนสี่ | sét sám súan sí | sét sám suan sí | vowel-length/diacritics |
-| บวก | búak | buak | vowel-length/diacritics |
 | ลบ | lob | lop | other |
-| ผลบวก | phon búak | phla buak | other |
-| ผลต่าง | phon lob | phla táng | other |
-| สรรพนาม | sap phanám | sónrop nám | other |
-| พวกเรา | phúak rao | phuak rao | vowel-length/diacritics |
-| พวกคุณ | phúak khun | phuak khun | vowel-length/diacritics |
-| พวกเขา | phúak khao | phuak khao | vowel-length/diacritics |
-| กริยา | kryjá | kri já | other |
+| เขาผู้ชาย | khao phú čáj | khau phú čáj | other |
+| เขาผู้หญิง | khao phú jing | khau phújing | other |
+| พวกเขา | phúak khao | phúak khau | other |
 | ชอบ / รัก | čób, rak | čóp / rak | other |
-| ทำ (งาน) | tham (ngán) | tham (gán) | other |
 | รู้จัก | rú (džak) | rú džak | other |
-| คิด | khyd | khit | other |
-| เดิน (ไป) | doén (paj) | dön (paj) | other |
+| เดิน (ไป) | doén (paj) | dén (paj) | other |
 | นอนหลับ | nón lab | nón lap | other |
-| กิน / ทาน | kyn / thán | kin / thán | other |
-| เลีย | líja | lya | other |
 | ยิน, ได้ยิน | jin, dáj jin | jin, daj jin | vowel-length/diacritics |
-| หัวเราะ | hua ro | húa ro | vowel-length/diacritics |
-| เต้น (รำ) | ten (ram) | tén (ram) | vowel-length/diacritics |
-| เขียน | khýjan | khian | other |
-| อาบน้ำ | áp nám | áp nam | vowel-length/diacritics |
-| รีด | rýt | rít | other |
-| เปิด | pét | pöt | other |
-| ซื้อ | sú | sü | vowel-length/diacritics |
-| หิ้ว | hýju | hiu | other |
-| เป่า | pau | pao | other |
-| แตะ | té | te | vowel-length/diacritics |
-| ว่ายน้ำ | váj nám | váj nam | vowel-length/diacritics |
-| กระโดด | kradót | kra dót | whitespace |
-| คุกเข่า | khuk khau | khuk khao | other |
-| พูดโกหก | phút kóhok | phút kó hok | whitespace |
-| คุณศัพท์ | khunasap | khun sap | other |
-| เตี้ย | tyja | tya | other |
-| เก่า | kau | kao | other |
-| ง่าย | ngáj | gáj | other |
-| ไกล | klaj (vyslov střední tón) | klaj | other |
-| ใกล้ | klaj (vyslov klesající tón) | klaj | other |
-| น่าสนใจ | ná sondžaj | ná son džaj | whitespace |
-| แข็ง | khéng | kheng | vowel-length/diacritics |
-| เปรี้ยว | pryjao | priau | other |
-| น่าเกลียด | ná klijat | ná kliat | other |
-| สกปรก | sok kaprok | sok prok | other |
-| เงียบ | ngyjap | giap | other |
-| อึกทึก, จอแจ | úk kathúk, džódžé | uk thuk, džó džé | other |
-| เกลียด | klijat | kliat | other |
-| เรียบ, ขรึม | rýjap, khrúm | riap, khrum | other |
-| สำคัญ | samkhan | sam khan | whitespace |
-| มีชื่อเสียง | mí čú sijang | mí čü siang | other |
-| หึงหวง | hung húang | hung vong | other |
-| เจ้าชู้ | džau čú | džao čú | other |
-| สมัย | sa maj | samaj | whitespace |
-| ทื่อ | thú | thü | vowel-length/diacritics |
-| ฉลาด | čalád | čalát | other |
-| โง่เง่า | ngó ngau | gó gao | other |
-| รวย | rúaj | ruaj | vowel-length/diacritics |
-| หรือ | rú | rü | vowel-length/diacritics |
-| ที | thý | thí | other |
-| ตาม | thám | tám | other |
-| ด้วย | dúaj | duaj | vowel-length/diacritics |
-| ทำด้วย | tham dúaj | tham duaj | vowel-length/diacritics |
-| สำหรับ | samrap | sam rap | whitespace |
-| ทั้ง…ทั้ง | thang…thang | thang… thang | whitespace |
-| ยิ่ง … ยิ่ง | jing … jing | jing… jing | whitespace |
-| กริยาวิเศษณ์ | kryjá visét | kri já vi sét | other |
-| ข้างใต้ | kháng táj | kháng taj | vowel-length/diacritics |
+| เรียบ, ขรึม | rýjap, khrúm | rýjap, khrum | vowel-length/diacritics |
+| มีชื่อเสียง | mí čú sijang | mí čú síjang | vowel-length/diacritics |
+| หึงหวง | hung húang | hung huang | vowel-length/diacritics |
+| สันธาน, บุพบท | san thán, bup bot | santhán, bup bot | whitespace |
+| ใต้ | taj | táj | vowel-length/diacritics |
+| ยิ่ง … ยิ่ง | jing … jing | jing…jing | whitespace |
 | ข้าง ๆ | khang kháng | kháng kháng | vowel-length/diacritics |
-| ที่นี่ | thý ný | thí ný | other |
-| ที่นั่น | thý nan | thí nan | other |
-| ที่โน่น | thý nón | thí nón | other |
-
-## With-lookup failures (should be 0 after `make lookup`)
-
-| th | expected | got |
-|---|---|---|
-| หมายถึง | máj thung | máj thúng |
-| ใกล้ ๆ | klaj klaj | klaj (vyslov klesající tón) klaj (vyslov klesající tón) |
-| กล่องจดหมาย | klóng džot máj | klóng džotmáj |
-| ขวดเกลือ | khuat klúa | khúat klúa |
-| หน่อไม้ฝรั่ง | nó maj farang | nómaj farang |
-| ยางลบ | jáng lop | jáng lob |
-| ถังน้ำมัน | thang nam man | thang nám man |
-| วันครอบครัว | van khróp khrúa | van khrób khrúa |
+| ตรงนี้ | trong ný | tónnganý | other |
+| ตรงมุม | trongmum | trong mum | whitespace |
+| ตรงกลาง | trong kláng | tónngokláng | other |
+| ฝั่งตรงข้าม | fang trong khám | fang tónngakhám | other |
+| เวลา | velá | vélá | vowel-length/diacritics |
+| สองทุ่ม | són thum | sóng thum | other |
+| อักขระ | ak kcha rá | akkhra | other |
+| สะใภ้ | sa phaj | saphaj | whitespace |
+| ฃ ฃวด | khó khúat | khó khuat | vowel-length/diacritics |
+| ฌ กะเฌอ | čó kačé | čó ka čé | whitespace |
+| ฏ ปฏัก (ประตัก) | tó patak | tó patak (pratak) | other |
+| ฐ ฐาน | tó thán | thó thán | other |
+| บ ใบไม้ | bó baj maj | bó bajmáj | vowel-length/diacritics |
+| ษ ฤษี | só rúsí | só rusí | vowel-length/diacritics |
+| ห หีบ | hó hýb | hó hýp | other |
+| เดือนกุมภาพันธ์ | dúan kumpcháphan | dúan kumpháphan | other |
+| วันอังคาร | van anghán | van angkhán | other |
+| วันเสาร์ | van sao | van sau | other |
+| 12 นักษัตร | sip sóng naksat | 12 naksat | other |
+| ปีฉลู | pí čalú | píčlú | other |
+| ปีมะแม | pí mamaé | pí mamé | other |
+| จักรราศี | džaka rásí | džak rásí | other |
+| ราศีกรกฎ | rásí kórakot | rásí kón kot | other |
+| ราศีธนู | rásí thanú | rásítnú | other |
+| ราศีนังกร | rásí nang kon | rásí nang kón | vowel-length/diacritics |
+| ครอบครัว | khrób khrúa | khróp khrúa | other |
+| ลูกพี่ ลูกน้อง | lúk phý, lúk nóng | lúk phý lúk nóng | other |
+| ลูกสาวคนโต | lúk sau khontó | lúk sáu khontó | vowel-length/diacritics |
+| ลูกเขย | lúk khej | lúk khéj | vowel-length/diacritics |
+| ดาดฟ้า | dád fá | dát fá | other |
+| ห้องเก็บของ | hóng kep khong | hóng kep khóng | vowel-length/diacritics |
+| ห้องอาบน้ำ | hóng ápnám | hóng áp nám | whitespace |
+| แม่กุญแจ | maé kundžaé | mé kundžaé | other |
+| ขั้นบันได | khán bandaj | khan bandaj | vowel-length/diacritics |
+| ฝาผนัง | fá phanang | fáphnang | other |
+| ที่วางนิตยสาร | thý váng nytajasán | thý váng nytoj sán | other |
+| นิตยสาร | nytajasán | nytoj sán | other |
+| วิทยุเทป | víthaju thép | vitju thép | other |
+| ซีอิ๊วญี่ปุ่น | sí íju jípun | síiu jípun | other |
+| ซ้อส | sót | só só | other |
+| กระป๋อง | krapóng | krapong | vowel-length/diacritics |
+| เคาน์เตอร์ทำอาหาร | khau té tham áhán | kháu té tham áhán | vowel-length/diacritics |
+| โถน้ำตาล | thó námtán | thó nám tán | whitespace |
+| ผ้าปูที่นอน | phá phú thýnón | phá pú thý nón | other |
+| โต๊ะหัวเตียง | to hua týjang | to húa týjang | vowel-length/diacritics |
+| อ่างอาบน้ำ | áng ápnám | áng áp nám | whitespace |
+| ก๊อกปรับทางน้ำ | kók phrap thang nám | kót prap tháng nám | other |
+| ท่อน้ำทิ้ง | thó nám thyg | thó nám thyng | other |
+| แชมพู | čemphú | čémphú | vowel-length/diacritics |
+| โถส้วม | thó suam | thó súam | vowel-length/diacritics |
+| ชำระล้าง | čam ra láng | čam rá láng | vowel-length/diacritics |
+| แขวนผ้า | khvaen phá | khvén phá | other |
+| ภาชนะ | pháčana | phátna | other |
+| ขวด | khúat | khuat | vowel-length/diacritics |
+| ถุงช้อปปิ้ง | thung čóping | thung čópping | other |
+| งานอดิเรก | ngán adýrek | ngán adyrék | vowel-length/diacritics |
+| ดูภาพยนตร์ | dú pháphajon | dú phápjon | other |
+| เขียนพู่กันจีน | khýjan phúkan džín | khýjan phú kan džín | whitespace |
+| ปลูกต้นไม้ | plúk tonmáj | plúk ton máj | whitespace |
+| สะสมของเก่า | sasom khong kau | sasom khóng kau | vowel-length/diacritics |
+| วอลเลย์บอล | vonlé bón | vónlé bón | vowel-length/diacritics |
+| เบสบอล | bés bón | bét bón | other |
+| เทนนิส | thénýs | thénnyt | other |

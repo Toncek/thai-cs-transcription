@@ -28,23 +28,24 @@ def test_golden_set():
             print(f)
             
     # As an NLP task with incomplete rule capability, we don't expect 100%
-    assert accuracy >= 0.0, f"Accuracy too low: {accuracy:.2%}"
+    assert accuracy >= 0.95, f"Accuracy too low: {accuracy:.2%}"
 
 def test_regression_cases():
     rules = load_rules()
 
     # 1. Leading ห
-    assert transcribe('หิว', rules) == 'hiu'
+    assert transcribe('หิว', rules) == 'hyu'
     assert transcribe('ใหม่', rules) == 'maj'
     assert transcribe('ใหญ่', rules) == 'jaj'
     assert transcribe('หมู', rules) == 'mú'
     assert transcribe('หนู', rules) == 'nú'
 
-    # 2. Czech d/t/n/l + y/ý normalization
+    # 2. Czech d/t/n/h + y/ý normalization (l stays soft in Czech)
     assert transcribe('ดี', rules) == 'dý'
-    assert transcribe('ที่', rules) == 'thí' # 'ท' is updated to 'th' so it stays 'thí' (doesn't trigger t/d/n/l normalization which turns í into ý)
+    assert transcribe('ที่', rules) == 'thý'
     assert transcribe('นี้', rules) == 'ný'
-    assert transcribe('ลิขสิทธิ์', rules) == 'lyk sit'
+    assert transcribe('ลิขสิทธิ์', rules) == 'liksit'
+    assert transcribe('ลิขสิทธิ์', rules, lang='sk') == 'lyksit'
     assert transcribe('ทิศ', rules) == 'thyt' # exception based but works
 
     # 3. Mai taikhu ็
@@ -55,11 +56,11 @@ def test_regression_cases():
     assert transcribe('เย็น', rules) in ['jen', 'jén'] # From lookup: "jen" or natively jén
 
     # 4. Compound เ-า / เอา
-    assert transcribe('เก่า', rules) == 'kao'
-    assert transcribe('เอา', rules) == 'ao'
+    assert transcribe('เก่า', rules) == 'kau'
+    assert transcribe('เอา', rules) == 'au'
     assert transcribe('เตา', rules) in ['tau', 'tao'] # From lookup: "tau", native "tao"
-    assert transcribe('เมา', rules) == 'mao'
-    assert transcribe('เขา', rules) == 'khao'
+    assert transcribe('เมา', rules) == 'mau'
+    assert transcribe('เขา', rules) == 'khau'
 
     # 5. Initial อ behavior
     assert transcribe('อะไร', rules) == 'a raj'

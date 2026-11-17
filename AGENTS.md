@@ -72,7 +72,7 @@ Convenience entrypoint using `PY ?= .venv/bin/python` and `VOCAB_PRO ?= ../thai-
 - **`anki/generate_script_lessons.py`**: Generates `anki/script_curriculum.json` from `spec/rules.json`, hardcoded `CONSONANTS_META` / `VOWELS_META`, chapter character frequencies, and rule bullets extracted from `spec/transcription_rules.md` and `spec/EDGE_CASES.md`. Note: `thai-vocab-pro-smart-srs/assets/script_curriculum.json` extends this schema with OBEC stages — do not overwrite it blindly.
 
 ### Evaluation, Golden Set & Corpus Scripts (Root)
-- **`evaluate_train.py`**: Simple row-by-row accuracy check of `transcribe()` (with lookup) over `data/train.json` printed to stdout.
+- **`evaluate_train.py`**: Thin CLI wrapper delegating to `tools/eval_rules.run()` over `data/train.json` (`rules-only` and `with-lookup` accuracy printed to stdout).
 - **`build_goldens.py`**: Samples a seeded 10% (`--ratio 0.1`, `--seed 1337`) gold set from `src/lookup.json` into `tests/test_goldens.json`.
 - **`collect_data.py`**: Scrapes Thai Wikipedia (`ประเทศไทย`, `ภาษาไทย`) and PyThaiNLP `tnc_freq.txt` into `data/wiki_source_raw.txt`, `data/natural_paragraph.txt`, `data/extended_vocab.json`, and `data/corpus_sources.json`.
 - **`prepare_test.py`**: Tokenizes `data/wiki_source_raw.txt` (`word_tokenize(..., engine='newmm')`), writes `data/wiki_words.json`, filters out `train.json` & `test200_thai.json` words, and merges with `data/extended_vocab.json` into `data/corpus_test.json`.
@@ -81,7 +81,6 @@ Convenience entrypoint using `PY ?= .venv/bin/python` and `VOCAB_PRO ?= ../thai-
 - **`generate_dataset.py`**: Translates up to `--limit` (200) Thai words from `tnc_freq_head.txt` via GoogleTranslator into `data/test200_thai.json`.
 - **`generate_test_data.py`**: Runs `transcribe()` and `parse_syllables()` on `data/test200_thai.json` -> `data/test200_thai_cs.json`.
 - **`generate_report.py`**: Converts `data/test200_thai_cs.json` into `reports/test200_table.md` and `reports/test200_analysis.md`.
-- **`append.py` / `append_top20.py`**: Deprecated one-off historical scripts with hardcoded error summaries targeting `reports/corpus_analysis.md`. Do not run in automated pipelines.
 
 ## Input
 - Training data & source of truth: `data/train.json`

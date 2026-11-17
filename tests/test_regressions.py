@@ -1,7 +1,14 @@
 import json
 from pathlib import Path
+import pytest
 from src.transcriber import transcribe, load_rules, parse_syllables
 import src.transcriber
+
+
+@pytest.fixture(autouse=True)
+def _restore_lookup_cache():
+    yield
+    src.transcriber._LOOKUP_CACHE = None
 
 def test_regression_cases():
     rules = load_rules()
@@ -15,24 +22,24 @@ def test_regression_cases():
         "เล็ก": "lek",
         "เป็น": "pen",
         "เห็น": "hen",
-        "หิว": "hiu",
+        "หิว": "hyu",
         "ใหญ่": "jaj",
         "ใหม่": "maj",
         "อะไร": "a raj",
-        "เก่า": "kao",
-        "เอา": "ao",
-        "เงิน": "gön",
+        "เก่า": "kau",
+        "เอา": "au",
+        "เงิน": "ngén",
         "อร่อย": "arój",
         "อย่างไร": "jáng raj",
         "อ่าน": "án",
-            "ที่นั่น": "thí nan",
-        "ระบบ": "ra bob",
-        "เสีย": "sia",
-            "ไทย": "thaj",
-        "คือ": "khü",
-            "ทำให้": "tham haj",
+        "ที่นั่น": "thý nan",
+        "ระบบ": "rabob",
+        "เสีย": "síja",
+        "ไทย": "thaj",
+        "คือ": "khú",
+        "ทำให้": "tham haj",
         "กฎหมาย": "kot máj",
-            "ทำงาน": "tham gán",
+        "ทำงาน": "tham ngán",
         "เดือนพฦษภาคม": "dúan phrútsaphákhom"
     }
 
@@ -49,7 +56,7 @@ def test_multiword_transcription():
         "วันนี้": "van ný",
         "วันนี้วันจันทร์": "van ný van džan",
         "เจอกันตอนบ่าย": "džé kan tón báj",
-        "สวัสดีครับ": "savat dý khrap",
+        "สวัสดีครับ": "savatdý khrap",
         "สามชั่วโมง": "sám čúa móng"
     }
 
@@ -61,7 +68,7 @@ def test_multiword_transcription():
 def test_rare_and_pua_characters():
     rules = load_rules()
     assert transcribe('ปฺน', rules) == 'pín'
-    assert transcribe('หม้อหุงข้าวไฟฟา', rules) == 'mó hung kháu faj fá'
+    assert transcribe('หม้อหุงข้าวไฟฟา', rules) == 'mó hung kháu fajfá'
     assert transcribe('กระปอง', rules) == 'krapóng'
 
 def test_special_chars():
@@ -78,8 +85,8 @@ def test_karant_parsing():
     src.transcriber._LOOKUP_CACHE = {}
 
     assert parse_syllables("จันทร์") == ["จัน", "ทร์"]
-    assert parse_syllables("เสิร์ฟ") == ["เสิร์ฟ"]
-    assert parse_syllables("รถยนต์") == ["รถ", "ยนต์"]
+    assert parse_syllables("เสิร์ฟ") == ["เสิ", "ร์", "ฟ"]
+    assert parse_syllables("รถยนต์") == ["รถ", "ยน", "ต์"]
     assert transcribe("จันทร์", rules) == "džan"
-    assert transcribe("เสิร์ฟ", rules) == "söp"
+    assert transcribe("เสิร์ฟ", rules) == "sép"
     assert transcribe("รถยนต์", rules) == "rot jon"

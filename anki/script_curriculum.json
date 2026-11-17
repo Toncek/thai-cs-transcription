@@ -71,10 +71,10 @@
       "name": "ง งู (ng nguu)",
       "meaning": "had/snake",
       "class": "low",
-      "initial": "g",
+      "initial": "ng",
       "final": "ng",
       "hint": "Simple hook starting with a top loop.",
-      "explanation": "Na začátku slabiky čteme jako G, na konci jako NG. | Initial G, final NG.",
+      "explanation": "Na začátku i na konci slabiky čteme jako NG. | Initial NG, final NG.",
       "freq": 457
     },
     {
@@ -250,7 +250,7 @@
       "initial": "th",
       "final": "t",
       "hint": "Loop top left, down, slanting up and curving right.",
-      "explanation": "Nízká souhláska, naše T na začátku. | Low class, initial T (often romanized as TH), final T.",
+      "explanation": "Nízká souhláska, TH (T na konci). | Low class, initial TH, final T.",
       "freq": 235
     },
     {
@@ -680,8 +680,8 @@
       "pattern": "เ◌า",
       "position": "surrounding",
       "length": "short",
-      "transcription": "ao",
-      "explanation": "AO / AO.",
+      "transcription": "au",
+      "explanation": "AU / AU.",
       "freq": 460
     },
     {
@@ -698,8 +698,8 @@
       "pattern": "เ◌ีย",
       "position": "surrounding",
       "length": "long",
-      "transcription": "ia",
-      "explanation": "Dlouhé IA / Long IA.",
+      "transcription": "íja",
+      "explanation": "Dlouhé ÍJA / Long ÍJA.",
       "freq": 460
     },
     {
@@ -725,8 +725,8 @@
       "pattern": "◌ือ",
       "position": "surrounding",
       "length": "long",
-      "transcription": "ü",
-      "explanation": "Ü / Ü (přehlasované U).",
+      "transcription": "ú",
+      "explanation": "Dlouhé Ú / Long Ú.",
       "freq": 125
     },
     {
@@ -743,8 +743,8 @@
       "pattern": "◌ัว",
       "position": "surrounding",
       "length": "long",
-      "transcription": "úa",
-      "explanation": "Dlouhé ÚA / Long ÚA.",
+      "transcription": "ua",
+      "explanation": "UA / UA.",
       "freq": 364
     },
     {
@@ -761,8 +761,8 @@
       "pattern": "เ◌ิ",
       "position": "surrounding",
       "length": "long",
-      "transcription": "ö",
-      "explanation": "Ö / Ö.",
+      "transcription": "é",
+      "explanation": "É / É.",
       "freq": 460
     },
     {
@@ -770,8 +770,8 @@
       "pattern": "เ◌า",
       "position": "surrounding",
       "length": "short",
-      "transcription": "ao",
-      "explanation": "AO / AO.",
+      "transcription": "au",
+      "explanation": "AU / AU.",
       "freq": 460
     }
   ],
@@ -787,8 +787,8 @@
       ],
       "rules": [
         {
-          "rule_name": "d, t, n, l + i/í normalization",
-          "rule_description": " After the consonants `d`, `t`, `n`, `l` (which natively soften `i` to `ď, ť, ň` or change pronunciation in Czech), Thai phonetics are usually hard. Therefore, any short `i` or long `í` following these consonants is normalized to `y` and `ý` respectively to preserve the hard pronunciation appropriate for Thai loanwords."
+          "rule_name": "Hard-consonant + `i/í -> y/ý` normalization",
+          "rule_description": " In Czech (`czph`), after hard consonants (`h, k, r, d, t, n, g`, including `kh, th, ph, ng`), short `i` and long `í` normalize to `y` and `ý` (`ดี -> dý`, `ที่ -> thý`, `นี้ -> ný`, `เขียน -> khýjan`, `รีด -> rýt`), while neutral `l` preserves `i/í` (`ลิง -> ling`, `เลีย -> líja`). In Slovak (`skph`), `l` also palatalizes before `i/í` (`li -> ľi`), so Slovak normalizes `l + i/í` to `ly/lý` (`ลิง -> lyng`, `เลีย -> lýja`)."
         }
       ]
     },
@@ -804,7 +804,7 @@
       "rules": [
         {
           "rule_name": "Leading ห suppression",
-          "rule_description": " If `ห` (ho hip) appears at the start of a syllable as a tone-class modifier and is followed immediately by a low sonorant (`ง`, `ญ`, `น`, `ม`, `ย`, `ร`, `ล`, `ว`), it is not pronounced and should be completely removed from the phonetic output."
+          "rule_description": " If `ห` (ho hip) appears at the start of a syllable as a tone-class modifier before a low sonorant (`ง, ญ, น, ม, ย, ร, ล, ว`), it is silent (`หมู -> mú`, `หนู -> nú`, `ใหม่ -> maj`, `ใหญ่ -> jaj`), except when `ว` is the medial vowel `ua` before a final consonant without a following vowel (`หวง -> huang`)."
         }
       ]
     },
@@ -820,7 +820,7 @@
       "rules": [
         {
           "rule_name": "Mai taikhu (็)",
-          "rule_description": " This character functions as a vowel-shortening marker. When it is present in a syllable, the vowel output must be converted to its SHORT form (e.g., `á` -> `a`, `é` -> `e`, `í` -> `i`, `ó` -> `o`, `ú` -> `u`, `ý` -> `y`)."
+          "rule_description": " Shortens the syllable vowel (`á -> a`, `é -> e`, `í -> i`, `ó -> o`, `ú -> u`, `ý -> y`; e.g., `เล็ก -> lek`, `เป็น -> pen`, `ก็ -> ko`)."
         }
       ]
     },
@@ -835,8 +835,8 @@
       ],
       "rules": [
         {
-          "rule_name": "Compound vowel เ-า / เอา and เ-ิ",
-          "rule_description": " Handled together at the syllable level so `เ` and `า` properly resolve to `ao` instead of being read independently. `เ-ิ` combinations (like in `เงิน`) are normalized to a single vowel sound (e.g., `ö` -> `ngön`)."
+          "rule_name": "Compound vowel เ-า / เอา",
+          "rule_description": " Maps to `au` (`เก่า -> kau`, `เอา -> au`, `เขา -> khau`)."
         }
       ]
     },
@@ -850,8 +850,8 @@
       ],
       "rules": [
         {
-          "rule_name": "Compound vowel เ-ีย",
-          "rule_description": " This compound vowel explicitly maps to `ia` (e.g., `เสีย` -> `sia`, `เขียน` -> `khian`)."
+          "rule_name": "Compound vowel เ-ิ",
+          "rule_description": " Maps to `é` (`เงิน -> ngén`, `เดิน -> dén` / `doén`)."
         }
       ]
     },
@@ -865,8 +865,8 @@
       ],
       "rules": [
         {
-          "rule_name": "Compound vowel ือ",
-          "rule_description": " This compound vowel explicitly maps to the Czech `ü` (e.g., `คือ` -> `khü`)."
+          "rule_name": "Compound vowel เ-ีย",
+          "rule_description": " Maps to `íja` (`เสีย -> síja`, `เขียน -> khýjan`, `เลีย -> líja`)."
         }
       ]
     },
@@ -880,8 +880,8 @@
       ],
       "rules": [
         {
-          "rule_name": "Initial อ (o ang)",
-          "rule_description": " When `อ` functions as a silent vowel carrier at the beginning of a syllable or before `ย`, it is not pronounced as `ó` if followed by an actual vowel sound. For example, `อะไร` becomes `araj` (not `óaraj`), and `อยู่` becomes `jú` (not `jóú`). When `อ` precedes a consonant without an explicit vowel marking, it can act as an unwritten short `a` prefix (e.g. `อร่อย` -> `arój`)."
+          "rule_name": "Compound vowel ือ",
+          "rule_description": " Maps to `ú` (`คือ -> khú`, `ซื้อ -> sú`)."
         }
       ]
     },
@@ -895,8 +895,8 @@
       ],
       "rules": [
         {
-          "rule_name": "Double consonants",
-          "rule_description": " When the same consonant appears twice in a row in the Thai script (e.g., `บบ`, `รร`), it implies an implicit `o` between them and both outputs map to the initial consonant sound (e.g., `ระบบ` -> `rabob`)."
+          "rule_name": "Compound vowel ั-ว and medial ว",
+          "rule_description": " Maps to `ua` (`หัว -> hua`, `ขวด -> khuat`)."
         }
       ]
     },
@@ -910,8 +910,8 @@
       ],
       "rules": [
         {
-          "rule_name": "Thai (ไทย) deduplication",
-          "rule_description": " When the vowel already encodes a `j` sound (like from `ไ` mapping to `aj`), the final `ย` does not emit an extra `j`. Thus, `ไทย` becomes `thaj` or `taj` (based on `ท` mapping) and not `thajj`."
+          "rule_name": "Initial อ (o ang)",
+          "rule_description": " When `อ` functions as a silent vowel carrier at the start of a syllable or in `อย` (`อยู่ -> jú`, `อยาก -> ják`), it emits no `ó`. Preceding an unvowelled consonant, it yields short `a` (`อร่อย -> arój`)."
         }
       ]
     },
@@ -925,8 +925,8 @@
       ],
       "rules": [
         {
-          "rule_name": "Initial ท preference",
-          "rule_description": " `ท` always maps to `t` instead of `th` to better align with user preferences for Czech readers (e.g., `ทำงาน` -> `tamgán`, `ทำให้` -> `tamhaj`)."
+          "rule_name": "Double consonants",
+          "rule_description": " Repeated consonants imply `o` between them (`ระบบ -> rabob`)."
         }
       ]
     },
@@ -940,8 +940,8 @@
       ],
       "rules": [
         {
-          "rule_name": "Initial ง preference",
-          "rule_description": " `ง` maps to `g` when functioning as the initial consonant of a syllable instead of `ng`, as `ng` is unnatural for a Czech reader at the start of a syllable (e.g., `ทำงาน` -> `tamgán`)."
+          "rule_name": "Thai (ไทย) deduplication",
+          "rule_description": " When a vowel already ends in `j` (`ไ`, `ใ`), a trailing `ย` does not emit a duplicate `j` (`ไทย -> thaj`)."
         }
       ]
     },
@@ -955,8 +955,8 @@
       ],
       "rules": [
         {
-          "rule_name": "ฎ consonant",
-          "rule_description": " `ฎ` maps to `d` as an initial consonant, and `t` as a final consonant (e.g., `กฎหมาย` -> `kotmáj`)."
+          "rule_name": "Initial ท",
+          "rule_description": " Maps to `th` (`ทำ -> tham`, `ที่ -> thý`, `ทวีป -> thvíp`), matching 121/121 `ท` words in `data/train.json`."
         }
       ]
     },
@@ -970,8 +970,8 @@
       ],
       "rules": [
         {
-          "rule_name": "Maiyamok (ๆ)",
-          "rule_description": " The repetition symbol `ๆ` directly maps to the Czech representation `jamok`."
+          "rule_name": "Initial ง",
+          "rule_description": " Maps to `ng` (`ง่าย -> ngáj`, `เงียบ -> ngyjap`, `เงิน -> ngén`), matching 9/9 `ง`-initial words in `data/train.json`."
         }
       ]
     },
@@ -985,8 +985,8 @@
       ],
       "rules": [
         {
-          "rule_name": "Mai taikhu (็)",
-          "rule_description": " Treated as a vowel-shortening marker; discarded explicitly during parsing to avoid generating invalid output markers."
+          "rule_name": "ฎ consonant",
+          "rule_description": " Maps to `d` initially and `t` finally (`กฎหมาย -> kotmáj`)."
         }
       ]
     },
@@ -1000,8 +1000,8 @@
       ],
       "rules": [
         {
-          "rule_name": "Leading ห suppression",
-          "rule_description": " Orthographic tone modifier removed directly during parsing if followed by `ง`, `ญ`, `น`, `ม`, `ย`, `ร`, `ล`, or `ว`."
+          "rule_name": "Maiyamok (ๆ)",
+          "rule_description": " Repeats the previous transcribed word (`เด็กๆ -> dek dek`, `ใกล้ ๆ -> klaj klaj`)."
         }
       ]
     },
@@ -1015,8 +1015,8 @@
       ],
       "rules": [
         {
-          "rule_name": "Silent initial อ vs. Implicit 'a'",
-          "rule_description": " Avoids emitting `ó` if followed by a vowel, matching phonetic pronunciation instead of orthographic rendering. If `อ` acts as a prefix before another initial consonant without explicit vowels (e.g. `อร่อย`), it is resolved to the implicit vowel `a` (e.g. `arój`) while single carrier usage (e.g. `อ่าน`) drops it (`án`)."
+          "rule_name": "Mai taikhu (็)",
+          "rule_description": " Treated as a vowel-shortening marker; discarded explicitly during parsing to avoid generating invalid output markers."
         }
       ]
     },
@@ -1030,8 +1030,8 @@
       ],
       "rules": [
         {
-          "rule_name": "Compound เ-า vs. เอา",
-          "rule_description": " Both now correctly parse directly as `ao` due to syllable-level normalization."
+          "rule_name": "Leading ห suppression",
+          "rule_description": " Orthographic tone modifier removed directly during parsing if followed by `ง`, `ญ`, `น`, `ม`, `ย`, `ร`, `ล`, or `ว`."
         }
       ]
     },
@@ -1043,7 +1043,12 @@
       "vowels": [
         "ิ"
       ],
-      "rules": []
+      "rules": [
+        {
+          "rule_name": "Silent initial อ vs. Implicit 'a'",
+          "rule_description": " Avoids emitting `ó` if followed by a vowel, matching phonetic pronunciation instead of orthographic rendering. If `อ` acts as a prefix before another initial consonant without explicit vowels (e.g. `อร่อย`), it is resolved to the implicit vowel `a` (e.g. `arój`) while single carrier usage (e.g. `อ่าน`) drops it (`án`)."
+        }
+      ]
     },
     {
       "chapter_id": 19,
@@ -1053,7 +1058,12 @@
       "vowels": [
         "แะ"
       ],
-      "rules": []
+      "rules": [
+        {
+          "rule_name": "Compound เ-า vs. เอา",
+          "rule_description": " Both now correctly parse directly as `ao` due to syllable-level normalization."
+        }
+      ]
     },
     {
       "chapter_id": 20,

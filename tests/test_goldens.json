@@ -1,870 +1,238 @@
 [
   {
-    "thai": "กระเพาะอาหาร",
-    "phonetic_cs": "krapho áhán"
+    "thai": "แม่น้ำไนล์",
+    "phonetic_cs": "ménám náj"
   },
   {
-    "thai": "น้า",
-    "phonetic_cs": "ná"
-  },
-  {
-    "thai": "ติดต่อสถานที่ราชการ",
-    "phonetic_cs": "tyt tó sathán thý ráčakán"
-  },
-  {
-    "thai": "หูตอนกลางอักเสบ",
-    "phonetic_cs": "hú tón kláng aksép"
-  },
-  {
-    "thai": "ม่านตา",
-    "phonetic_cs": "mán tá"
-  },
-  {
-    "thai": "อนุสาวรีย์",
-    "phonetic_cs": "anusávarý"
-  },
-  {
-    "thai": "ท้องผูก",
-    "phonetic_cs": "thóng phúk"
-  },
-  {
-    "thai": "ช่างไม้",
-    "phonetic_cs": "čáng máj"
-  },
-  {
-    "thai": "ปอด",
-    "phonetic_cs": "pót"
-  },
-  {
-    "thai": "เครื่องขยายเสียง",
-    "phonetic_cs": "khrúang khajáj síjang"
-  },
-  {
-    "thai": "นกคีรีบูน",
-    "phonetic_cs": "nok khýrýbún"
-  },
-  {
-    "thai": "พลาสเตอร์ปูดแผล",
-    "phonetic_cs": "phlásté pit phlé"
-  },
-  {
-    "thai": "ห้า",
-    "phonetic_cs": "há"
-  },
-  {
-    "thai": "จืด",
-    "phonetic_cs": "džút"
-  },
-  {
-    "thai": "โครงกระดกู",
-    "phonetic_cs": "khrong kradúk"
-  },
-  {
-    "thai": "ยาลดไข้",
-    "phonetic_cs": "já lot khaj"
-  },
-  {
-    "thai": "ยาปฏิชีวนะ",
-    "phonetic_cs": "já pathyčívaná"
-  },
-  {
-    "thai": "ด่านเก็บค่าผานทาง",
-    "phonetic_cs": "dán kep khá phántháng"
-  },
-  {
-    "thai": "ชัยภูมิ",
-    "phonetic_cs": "čajaphúmi"
-  },
-  {
-    "thai": "รักแร้",
-    "phonetic_cs": "rakré"
-  },
-  {
-    "thai": "ผ้าเช็ดมือ",
-    "phonetic_cs": "phá čet mú"
-  },
-  {
-    "thai": "ต เต่า",
-    "phonetic_cs": "želva"
-  },
-  {
-    "thai": "เค้ก",
-    "phonetic_cs": "khék"
-  },
-  {
-    "thai": "ลูกชายคนรอง",
-    "phonetic_cs": "lúk čáj khon róng"
-  },
-  {
-    "thai": "โขดหิน",
-    "phonetic_cs": "khót hyn"
-  },
-  {
-    "thai": "ฆ ระฆัง",
-    "phonetic_cs": "zvon"
-  },
-  {
-    "thai": "มะม่วง",
-    "phonetic_cs": "mamuang"
-  },
-  {
-    "thai": "ชุดไทย",
-    "phonetic_cs": "čut thaj"
-  },
-  {
-    "thai": "สิบสาม",
-    "phonetic_cs": "sip sám"
-  },
-  {
-    "thai": "ตรงปลาย",
-    "phonetic_cs": "trong pláj"
-  },
-  {
-    "thai": "มีเมฆ",
-    "phonetic_cs": "mí mék"
-  },
-  {
-    "thai": "เสษสามส่วนสี่",
-    "phonetic_cs": "sét sám súan sí"
-  },
-  {
-    "thai": "จิ้งจก",
-    "phonetic_cs": "džingdžok"
-  },
-  {
-    "thai": "ราศีธนู",
-    "phonetic_cs": "rásí thanú"
-  },
-  {
-    "thai": "บุรีรัมย",
-    "phonetic_cs": "burý ram"
-  },
-  {
-    "thai": "ถุงท้ายาว",
-    "phonetic_cs": "thung tháu jáu"
-  },
-  {
-    "thai": "ชุดว่ยมํ้า",
-    "phonetic_cs": "čut váj nám"
-  },
-  {
-    "thai": "ห้องน่งั ลน่",
-    "phonetic_cs": "hóng nang len"
-  },
-  {
-    "thai": "ใบสั่งอาหาร",
-    "phonetic_cs": "baj sang áhán"
-  },
-  {
-    "thai": "ถุงท้า",
-    "phonetic_cs": "thung tháu"
-  },
-  {
-    "thai": "บังโคลนหลัง",
-    "phonetic_cs": "bangkhlón lang"
-  },
-  {
-    "thai": "คลื่น",
-    "phonetic_cs": "khlún"
-  },
-  {
-    "thai": "แม่นํ้าไนเจอร์",
-    "phonetic_cs": "ménám najdžé"
-  },
-  {
-    "thai": "ที่ว่าการอําเภอ",
-    "phonetic_cs": "thý vákán amphé"
-  },
-  {
-    "thai": "นกเป่ดนํ้า",
-    "phonetic_cs": "nok pet nám"
-  },
-  {
-    "thai": "ตู้โทรศัพท์",
-    "phonetic_cs": "tú thórasap"
-  },
-  {
-    "thai": "ลูกเห็บ",
-    "phonetic_cs": "lúkhep"
-  },
-  {
-    "thai": "คนเดินถนน",
-    "phonetic_cs": "khon dén thanon"
-  },
-  {
-    "thai": "โรงเรียน",
-    "phonetic_cs": "róng rýjan"
-  },
-  {
-    "thai": "ศาลเจ้า",
-    "phonetic_cs": "sán džáu"
-  },
-  {
-    "thai": "บ่อย",
-    "phonetic_cs": "bój"
-  },
-  {
-    "thai": "รอบ",
-    "phonetic_cs": "róp"
-  },
-  {
-    "thai": "เลยไป",
-    "phonetic_cs": "lé paj"
-  },
-  {
-    "thai": "มิลลิเมตร",
-    "phonetic_cs": "mitlimét"
-  },
-  {
-    "thai": "ปฺมะแม",
-    "phonetic_cs": "pí mamaé"
-  },
-  {
-    "thai": "เตะ",
-    "phonetic_cs": "te"
-  },
-  {
-    "thai": "คันสตาร์ทรถ",
-    "phonetic_cs": "khan satát rot"
-  },
-  {
-    "thai": "นนทบุรี",
-    "phonetic_cs": "nonthaburý"
-  },
-  {
-    "thai": "ข้าง ๆ",
-    "phonetic_cs": "khang kháng"
-  },
-  {
-    "thai": "โกน",
-    "phonetic_cs": "kón"
-  },
-  {
-    "thai": "ขอศอก",
-    "phonetic_cs": "khósók"
-  },
-  {
-    "thai": "ลูกท้อ",
-    "phonetic_cs": "lúkthó"
-  },
-  {
-    "thai": "มะละกอ",
-    "phonetic_cs": "malakó"
-  },
-  {
-    "thai": "สิบเอ็ด",
-    "phonetic_cs": "sip et"
-  },
-  {
-    "thai": "แปรงสีฟัน",
-    "phonetic_cs": "préng sí fan"
-  },
-  {
-    "thai": "วันอังคาร",
-    "phonetic_cs": "van anghán"
-  },
-  {
-    "thai": "ลูก",
-    "phonetic_cs": "lúk"
-  },
-  {
-    "thai": "การรถไฟ",
-    "phonetic_cs": "kán rot faj"
-  },
-  {
-    "thai": "เขียวขจี",
-    "phonetic_cs": "khýjau khadží"
-  },
-  {
-    "thai": "เสื้อเชิ้ต",
-    "phonetic_cs": "súa (čoét)"
-  },
-  {
-    "thai": "ที่เปลี่ยนเกียร์",
-    "phonetic_cs": "thý plijan kyja"
-  },
-  {
-    "thai": "นํ้าปลา",
-    "phonetic_cs": "nám plá"
-  },
-  {
-    "thai": "ราศีพิจิก",
-    "phonetic_cs": "rásí phydžik"
-  },
-  {
-    "thai": "สะสมของเก่า",
-    "phonetic_cs": "sasom khong kau"
-  },
-  {
-    "thai": "กระรอก",
-    "phonetic_cs": "krarók"
-  },
-  {
-    "thai": "กระดูกซี่โครง",
-    "phonetic_cs": "kradúk síkhróng"
-  },
-  {
-    "thai": "ฦดูร้อน",
-    "phonetic_cs": "rudú rón"
-  },
-  {
-    "thai": "นกพิราบ",
-    "phonetic_cs": "nok phyráp"
-  },
-  {
-    "thai": "ไนท์คลับ",
-    "phonetic_cs": "naj khlab"
-  },
-  {
-    "thai": "ว่ยมํ้า",
-    "phonetic_cs": "váj nám"
-  },
-  {
-    "thai": "เดือนเมษายน",
-    "phonetic_cs": "dúan mésájon"
-  },
-  {
-    "thai": "ท ทหาร",
-    "phonetic_cs": "voják"
-  },
-  {
-    "thai": "หนังสือมอบอํานาจ",
-    "phonetic_cs": "nangsú móp amnát"
-  },
-  {
-    "thai": "ปอดอักเสบ",
-    "phonetic_cs": "pót aksép"
-  },
-  {
-    "thai": "ร้อย",
-    "phonetic_cs": "rój"
-  },
-  {
-    "thai": "นักหนังสือพิมพ ์",
-    "phonetic_cs": "nak nangsú phym"
-  },
-  {
-    "thai": "ต้นแขน",
-    "phonetic_cs": "ton khén"
-  },
-  {
-    "thai": "ละมุด",
-    "phonetic_cs": "lamut"
-  },
-  {
-    "thai": "กระโปรง",
-    "phonetic_cs": "krapróng"
-  },
-  {
-    "thai": "ไม้ฦ๊พึ้น",
-    "phonetic_cs": "máj thú phún"
-  },
-  {
-    "thai": "พูด",
-    "phonetic_cs": "phút"
-  },
-  {
-    "thai": "หนาวสั่น",
-    "phonetic_cs": "náu san"
-  },
-  {
-    "thai": "รังนก",
-    "phonetic_cs": "rang nok"
-  },
-  {
-    "thai": "นํ้าสลัด",
-    "phonetic_cs": "nám salat"
-  },
-  {
-    "thai": "ฉิ่ง",
-    "phonetic_cs": "čing"
-  },
-  {
-    "thai": "ไปรษณีย ์",
-    "phonetic_cs": "prajsaný"
-  },
-  {
-    "thai": "หมอ/แพทย์",
-    "phonetic_cs": "mó / phét"
-  },
-  {
-    "thai": "ไอ",
-    "phonetic_cs": "aj"
-  },
-  {
-    "thai": "หมวกแก๊ป",
-    "phonetic_cs": "múak kaép"
-  },
-  {
-    "thai": "แมลงปอ",
-    "phonetic_cs": "maléng pó"
-  },
-  {
-    "thai": "ระนาด",
-    "phonetic_cs": "ranát"
-  },
-  {
-    "thai": "ใบ",
-    "phonetic_cs": "baj"
-  },
-  {
-    "thai": "ส่ง",
-    "phonetic_cs": "song"
-  },
-  {
-    "thai": "ทะเลสาบ",
-    "phonetic_cs": "thalé sáp"
-  },
-  {
-    "thai": "สระบุร ี",
-    "phonetic_cs": "sara burý"
-  },
-  {
-    "thai": "เสื้อเชิ้ตแขนสั้น",
-    "phonetic_cs": "súa čoét khaén san"
-  },
-  {
-    "thai": "กุญแจรถ",
-    "phonetic_cs": "kundžaé rot"
-  },
-  {
-    "thai": "ปายรถเมล์",
-    "phonetic_cs": "páj rot mé"
-  },
-  {
-    "thai": "ชุดว่ายนํ้า",
-    "phonetic_cs": "čut váj nám"
-  },
-  {
-    "thai": "วิตามิน",
-    "phonetic_cs": "vitamin"
-  },
-  {
-    "thai": "ริมฝฺปาก",
-    "phonetic_cs": "rym fí pák"
-  },
-  {
-    "thai": "พัสดุไปรษณยี ์",
-    "phonetic_cs": "phatsadu prajsaný"
-  },
-  {
-    "thai": "ร้านขายของ",
-    "phonetic_cs": "rán kháj khóng"
-  },
-  {
-    "thai": "ปายทะเบียนรถ",
-    "phonetic_cs": "páj thabijan rot"
-  },
-  {
-    "thai": "เชื้อไวรัส",
-    "phonetic_cs": "čúa vajras"
-  },
-  {
-    "thai": "ต่อมทอลซิลอักเสบ",
-    "phonetic_cs": "tomthónsin aksép"
-  },
-  {
-    "thai": "กระเปาเดินทาง",
-    "phonetic_cs": "krapau déntháng"
-  },
-  {
-    "thai": "กระเทียม",
-    "phonetic_cs": "krathyjam"
-  },
-  {
-    "thai": "เงินบาท",
-    "phonetic_cs": "ngén bát"
-  },
-  {
-    "thai": "ฟันปลอม",
-    "phonetic_cs": "fan plom"
-  },
-  {
-    "thai": "บ่ายสามโนง",
-    "phonetic_cs": "báj sám móng"
-  },
-  {
-    "thai": "ทวีปแอนตาร์กติกา",
-    "phonetic_cs": "thvíp éntáktiká"
-  },
-  {
-    "thai": "ไหม้ / เผา",
-    "phonetic_cs": "maj / phau"
-  },
-  {
-    "thai": "กุยช่าย",
-    "phonetic_cs": "kujčáj"
-  },
-  {
-    "thai": "เก็บ",
-    "phonetic_cs": "kep"
-  },
-  {
-    "thai": "(เมื่อ) ก่อน",
-    "phonetic_cs": "(múa) kón"
-  },
-  {
-    "thai": "ปวดหัว",
-    "phonetic_cs": "puat hua"
-  },
-  {
-    "thai": "แผงไฟฟา",
-    "phonetic_cs": "phéng fajfá"
-  },
-  {
-    "thai": "อําเภอ",
-    "phonetic_cs": "amphé"
-  },
-  {
-    "thai": "คับ",
-    "phonetic_cs": "khap"
-  },
-  {
-    "thai": "เชื้อรา",
-    "phonetic_cs": "čúa rá"
-  },
-  {
-    "thai": "เสื้อยืด",
-    "phonetic_cs": "súa jút"
-  },
-  {
-    "thai": "รถแวน",
-    "phonetic_cs": "rot vén"
-  },
-  {
-    "thai": "หม้อหุงข้าวไฟฟา",
-    "phonetic_cs": "mó hung kháu fajfá"
-  },
-  {
-    "thai": "เครื่องคิดเลข",
-    "phonetic_cs": "khrúang khyt lék"
-  },
-  {
-    "thai": "ฉากละคร",
-    "phonetic_cs": "čák lakhón"
-  },
-  {
-    "thai": "ราศีเมถุน",
-    "phonetic_cs": "rásí méthun"
-  },
-  {
-    "thai": "ผูก",
-    "phonetic_cs": "phúk"
-  },
-  {
-    "thai": "นักเรียน",
-    "phonetic_cs": "nak rýjan"
-  },
-  {
-    "thai": "น่อง",
-    "phonetic_cs": "nóng"
-  },
-  {
-    "thai": "วีซ่า",
-    "phonetic_cs": "vísá"
-  },
-  {
-    "thai": "ถั่วลันเตา",
-    "phonetic_cs": "thua lantau"
-  },
-  {
-    "thai": "พรมเช๊ดเท้า",
-    "phonetic_cs": "phrom čét tháu"
-  },
-  {
-    "thai": "คาราเต้",
-    "phonetic_cs": "kháráté"
-  },
-  {
-    "thai": "จัด",
-    "phonetic_cs": "džat"
-  },
-  {
-    "thai": "ฦดูใบไม้ร่วง",
-    "phonetic_cs": "rudú bajmáj ruang"
-  },
-  {
-    "thai": "พูดโกหก",
-    "phonetic_cs": "phút kóhok"
-  },
-  {
-    "thai": "แปง",
-    "phonetic_cs": "péng"
-  },
-  {
-    "thai": "ใต้",
-    "phonetic_cs": "táj"
-  },
-  {
-    "thai": "ตกปลา",
-    "phonetic_cs": "tok plá"
-  },
-  {
-    "thai": "กระดานโต้คลื่น",
-    "phonetic_cs": "kradán tó khlún"
-  },
-  {
-    "thai": "ฬ จฬา",
-    "phonetic_cs": "drak - hvězda"
-  },
-  {
-    "thai": "นักวาดรูป",
-    "phonetic_cs": "nak vát rúp"
-  },
-  {
-    "thai": "ต้ม",
-    "phonetic_cs": "tom"
-  },
-  {
-    "thai": "จ จาน",
-    "phonetic_cs": "talíř"
-  },
-  {
-    "thai": "ลําพูน",
-    "phonetic_cs": "lamphún"
-  },
-  {
-    "thai": "ปัจจัย",
-    "phonetic_cs": "pat džaj"
-  },
-  {
-    "thai": "กางเกง",
-    "phonetic_cs": "káng kéng"
-  },
-  {
-    "thai": "กีตาร์",
-    "phonetic_cs": "kýtá"
-  },
-  {
-    "thai": "ดอกเบี้ย",
-    "phonetic_cs": "dók bíja"
-  },
-  {
-    "thai": "จดหมายอากาศ",
-    "phonetic_cs": "džotmáj ákát"
-  },
-  {
-    "thai": "อากาศ",
-    "phonetic_cs": "ákát"
+    "thai": "สะอึก",
+    "phonetic_cs": "saúk"
   },
   {
     "thai": "ไฟเลี้ยว",
     "phonetic_cs": "faj líjao"
   },
   {
-    "thai": "ถ ถุง",
-    "phonetic_cs": "pytel"
+    "thai": "นกนางแอ่น",
+    "phonetic_cs": "nok nángén"
+  },
+  {
+    "thai": "วันมาฆบูชา",
+    "phonetic_cs": "van má khabúčá"
+  },
+  {
+    "thai": "ห หีบ",
+    "phonetic_cs": "hó hýb"
+  },
+  {
+    "thai": "สระแกว",
+    "phonetic_cs": "sa kéo"
+  },
+  {
+    "thai": "รู้จัก",
+    "phonetic_cs": "rú (džak)"
+  },
+  {
+    "thai": "หัวเทียน",
+    "phonetic_cs": "húa thyjan"
   },
   {
     "thai": "ปลาไหล",
     "phonetic_cs": "plálai"
   },
   {
-    "thai": "เขื่อน",
-    "phonetic_cs": "khúan"
-  },
-  {
-    "thai": "ปตั ตานี",
-    "phonetic_cs": "paththáný"
-  },
-  {
-    "thai": "สุนัข / หมา",
-    "phonetic_cs": "sunak / má"
-  },
-  {
-    "thai": "ชั้นบน",
-    "phonetic_cs": "čan bon"
-  },
-  {
-    "thai": "พ่อแม่",
-    "phonetic_cs": "phó mé"
-  },
-  {
-    "thai": "เวลา",
-    "phonetic_cs": "velá"
-  },
-  {
-    "thai": "ตะวันตก",
-    "phonetic_cs": "tavan tok"
-  },
-  {
-    "thai": "โรงภาพยนตร ์",
-    "phonetic_cs": "róng pháp phajon"
-  },
-  {
-    "thai": "การแต่งกาย",
-    "phonetic_cs": "kán taéng káj"
-  },
-  {
-    "thai": "โบว์ลิ่ง",
-    "phonetic_cs": "bóling"
-  },
-  {
-    "thai": "โซฟา",
-    "phonetic_cs": "sófá"
-  },
-  {
-    "thai": "เขียวอ่อม",
-    "phonetic_cs": "khýjau ón"
-  },
-  {
-    "thai": "กลองไทย",
-    "phonetic_cs": "klóng thaj"
-  },
-  {
-    "thai": "สัตว์",
-    "phonetic_cs": "sat"
-  },
-  {
-    "thai": "ถุง",
-    "phonetic_cs": "thung"
-  },
-  {
-    "thai": "นกนางนวล",
-    "phonetic_cs": "nok nángnuan"
-  },
-  {
-    "thai": "โทรศัพท์ทางไกลในประเทศ",
-    "phonetic_cs": "thórasapthángklajnajprathét"
+    "thai": "สะสมของเก่า",
+    "phonetic_cs": "sasom khong kau"
   },
   {
     "thai": "ตัวดักแด้",
     "phonetic_cs": "tua dak dé"
   },
   {
-    "thai": "บินขึ้น",
-    "phonetic_cs": "bin kchún"
+    "thai": "อ่าวเบงกอล",
+    "phonetic_cs": "áu bengkól"
   },
   {
-    "thai": "ธ ธง",
-    "phonetic_cs": "vlajka"
+    "thai": "ออกจากโรงพยาบาล",
+    "phonetic_cs": "ók džák róng pha já bán"
   },
   {
-    "thai": "อ่",
-    "phonetic_cs": "máj ék"
+    "thai": "คุก / ห้องขัง",
+    "phonetic_cs": "khuk / hong khang"
   },
   {
-    "thai": "หมวก",
-    "phonetic_cs": "múak"
+    "thai": "แครอท",
+    "phonetic_cs": "khérót"
   },
   {
-    "thai": "สี",
-    "phonetic_cs": "sí"
+    "thai": "ศาสนาพุทธ",
+    "phonetic_cs": "sátsaná phut"
   },
   {
-    "thai": "ยี่สิบเอ็ด",
-    "phonetic_cs": "jí sip et"
-  },
-  {
-    "thai": "ข้อนิ้วมือ",
-    "phonetic_cs": "khó njú mú"
-  },
-  {
-    "thai": "หน่อไม้",
-    "phonetic_cs": "nómaj"
-  },
-  {
-    "thai": "เชื้อโรค",
-    "phonetic_cs": "čúa rók"
-  },
-  {
-    "thai": "ประจวบคีรีขนั ธ",
-    "phonetic_cs": "prádžuap khýrý khan"
-  },
-  {
-    "thai": "โลก",
-    "phonetic_cs": "lók"
-  },
-  {
-    "thai": "ซื้อของ",
-    "phonetic_cs": "sú khóng"
-  },
-  {
-    "thai": "วันพุธ",
-    "phonetic_cs": "van phut"
-  },
-  {
-    "thai": "มีด",
-    "phonetic_cs": "mít"
-  },
-  {
-    "thai": "ผ้าพันแผล",
-    "phonetic_cs": "phá phan phlé"
-  },
-  {
-    "thai": "งา",
-    "phonetic_cs": "ngá"
-  },
-  {
-    "thai": "ข้างหลัง",
-    "phonetic_cs": "kháng lang"
+    "thai": "อายุ",
+    "phonetic_cs": "á ju"
   },
   {
     "thai": "ร้านก๋วยเตี๋ยว",
     "phonetic_cs": "rán kuajtyjao"
   },
   {
-    "thai": "กอล์ฟ",
-    "phonetic_cs": "kóp"
+    "thai": "กันชนหน้า",
+    "phonetic_cs": "kančon ná"
   },
   {
-    "thai": "ทะเลแบริ่ง",
-    "phonetic_cs": "thalé béryng"
+    "thai": "สงขลา",
+    "phonetic_cs": "songhlá"
   },
   {
-    "thai": "แรด",
-    "phonetic_cs": "rét"
+    "thai": "ติดเชื้อ",
+    "phonetic_cs": "tytčúa"
   },
   {
-    "thai": "ที่ขายตั๋ว",
-    "phonetic_cs": "thý kháj tua"
+    "thai": "เดินทางออกนอกประเทศ",
+    "phonetic_cs": "dén tháng ók prathét"
   },
   {
-    "thai": "ร้องเพลง",
-    "phonetic_cs": "róng phléng"
+    "thai": "ฟันปลอม",
+    "phonetic_cs": "fan plom"
   },
   {
-    "thai": "แผนกหู คอ จมูก",
-    "phonetic_cs": "phanék hú, khó, džamúk"
+    "thai": "นครปฐม",
+    "phonetic_cs": "nakhon pathom"
   },
   {
-    "thai": "ทางรถไฟ",
-    "phonetic_cs": "tháng rot faj"
+    "thai": "ลบ",
+    "phonetic_cs": "lob"
   },
   {
-    "thai": "สนามบิน",
-    "phonetic_cs": "sanám bin"
+    "thai": "เซนติเมตร",
+    "phonetic_cs": "sén ty mét"
   },
   {
-    "thai": "แม่นํ้าคองโก",
-    "phonetic_cs": "ménám khongkó"
+    "thai": "มัสยิด",
+    "phonetic_cs": "matsajit"
   },
   {
-    "thai": "เดือนมิถุนายน",
-    "phonetic_cs": "dúan mithunájon"
+    "thai": "ประเทศเวียดนาม",
+    "phonetic_cs": "prathét vijetnám"
   },
   {
-    "thai": "วันนี้",
-    "phonetic_cs": "van ný"
+    "thai": "โทรศัพท์ทางไกลในประเทศ",
+    "phonetic_cs": "thórasapthángklajnajprathét"
   },
   {
-    "thai": "เครื่องฟังหัวใจ",
-    "phonetic_cs": "khrúang fang huadžaj"
+    "thai": "ค่าปรับ",
+    "phonetic_cs": "kháprap"
   },
   {
-    "thai": "เข็มวัดความเร็ว",
-    "phonetic_cs": "khem vát khvám reu"
+    "thai": "แม่น้ำมิสซิสซิปปี",
+    "phonetic_cs": "ménám míssíssíppí"
   },
   {
-    "thai": "นกอินทรี",
-    "phonetic_cs": "nok insí"
+    "thai": "ไอศกรีม",
+    "phonetic_cs": "ajskrým"
   },
   {
-    "thai": "การเย็บแผล",
-    "phonetic_cs": "kán jep phlé"
+    "thai": "ขั้วโลกใต้",
+    "phonetic_cs": "khua lók táj"
   },
   {
-    "thai": "อ้",
-    "phonetic_cs": "máj thó"
+    "thai": "จดหมายอากาศ",
+    "phonetic_cs": "džotmáj ákát"
+  },
+  {
+    "thai": "อาหารเช้า",
+    "phonetic_cs": "áhán čáo"
+  },
+  {
+    "thai": "ครอบครัว",
+    "phonetic_cs": "khrób khrúa"
+  },
+  {
+    "thai": "กองตรวจคนเข้าเมือง",
+    "phonetic_cs": "kóng truat khon kháu múang"
+  },
+  {
+    "thai": "ประจวบคีรีขันธ์",
+    "phonetic_cs": "prádžuap khýrý khan"
+  },
+  {
+    "thai": "ตรงนี้",
+    "phonetic_cs": "trong ný"
+  },
+  {
+    "thai": "รถจักรยาน, มอเตอร์ไซค์",
+    "phonetic_cs": "rot džakkraján, mótósaj"
+  },
+  {
+    "thai": "เชียงใหม่",
+    "phonetic_cs": "čiang maj"
+  },
+  {
+    "thai": "ไปรษณียบัตร",
+    "phonetic_cs": "prajsaný jabat"
+  },
+  {
+    "thai": "กระโหลกศีรษะ",
+    "phonetic_cs": "kralók sísa"
+  },
+  {
+    "thai": "วันรัฐธรรมนูญ",
+    "phonetic_cs": "van rat thatham manún"
+  },
+  {
+    "thai": "เก้าอี้เข็นคนไข้",
+    "phonetic_cs": "kauí khen khon khaj"
+  },
+  {
+    "thai": "ไฟแช็ค",
+    "phonetic_cs": "fajčék"
+  },
+  {
+    "thai": "ฝาผนัง",
+    "phonetic_cs": "fá phanang"
+  },
+  {
+    "thai": "โนริ",
+    "phonetic_cs": "nóry"
+  },
+  {
+    "thai": "ข้าง ๆ",
+    "phonetic_cs": "khang kháng"
+  },
+  {
+    "thai": "โรคเบาหวาน",
+    "phonetic_cs": "rók báu ván"
+  },
+  {
+    "thai": "ริดสีดวงทวาร",
+    "phonetic_cs": "ryt sí duang thaván"
+  },
+  {
+    "thai": "ปิงปอง",
+    "phonetic_cs": "ping pong"
+  },
+  {
+    "thai": "นิกายโปรแตสแตนท์",
+    "phonetic_cs": "nykáj prótéstén"
+  },
+  {
+    "thai": "แม่น้ำฮวงโห",
+    "phonetic_cs": "ménám huanghó"
+  },
+  {
+    "thai": "แม่น้ำสินธุ",
+    "phonetic_cs": "ménám sinthu"
+  },
+  {
+    "thai": "น้ำหมึก",
+    "phonetic_cs": "nám múk"
+  },
+  {
+    "thai": "คมขายดอกไม้",
+    "phonetic_cs": "khon kháj dok máj"
+  },
+  {
+    "thai": "เสื้อเชิ้ต",
+    "phonetic_cs": "súa (čoét)"
   }
 ]

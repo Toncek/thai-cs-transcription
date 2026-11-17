@@ -11,7 +11,7 @@ CONSONANTS_META = {
     'ค': {'name': 'ค ควาย (kh khwaai)', 'meaning': 'buvol/water buffalo', 'class': 'low', 'hint': 'Loop outside left, down, up and curve right.', 'expl_cs': 'Nízká souhláska, čte se jako KH.', 'expl_en': 'Low class consonant, read as KH.'},
     'ฅ': {'name': 'ฅ คน (kh khon)', 'meaning': 'osoba/person (obsolete)', 'class': 'low', 'hint': 'Like ค but with an indented top curve.', 'expl_cs': 'Zastaralá nízká souhláska (nahrazena ค).', 'expl_en': 'Obsolete low class consonant (replaced by ค).'},
     'ฆ': {'name': 'ฆ ระฆัง (kh rá-khang)', 'meaning': 'zvon/bell', 'class': 'low', 'hint': 'Double loop at top, down and loop at bottom right.', 'expl_cs': 'Nízká souhláska (zřídkavá), čte se jako KH.', 'expl_en': 'Rare low class consonant, read as KH.'},
-    'ง': {'name': 'ง งู (ng nguu)', 'meaning': 'had/snake', 'class': 'low', 'hint': 'Simple hook starting with a top loop.', 'expl_cs': 'Na začátku slabiky čteme jako G, na konci jako NG.', 'expl_en': 'Initial G, final NG.'},
+    'ง': {'name': 'ง งู (ng nguu)', 'meaning': 'had/snake', 'class': 'low', 'hint': 'Simple hook starting with a top loop.', 'expl_cs': 'Na začátku i na konci slabiky čteme jako NG.', 'expl_en': 'Initial NG, final NG.'},
     'จ': {'name': 'จ จาน (j jaan)', 'meaning': 'talíř/plate', 'class': 'mid', 'hint': 'Loop at bottom left, slanting up and curving left.', 'expl_cs': 'Střední souhláska, čte se jako DŽ na začátku a T na konci.', 'expl_en': 'Mid class, initial DŽ, final T.'},
     'ฉ': {'name': 'ฉ ฉิ่ง (ch chìng)', 'meaning': 'činelky/cymbals', 'class': 'high', 'hint': 'Like จ but with an extra lower loop on the right.', 'expl_cs': 'Vysoká souhláska, čte se jako Č.', 'expl_en': 'High class, initial Č.'},
     'ช': {'name': 'ช ช้าง (ch cháang)', 'meaning': 'slon/elephant', 'class': 'low', 'hint': 'Like ข but with a tail swinging up for the elephant trunk.', 'expl_cs': 'Nízká souhláska, čte se jako Č (T na konci).', 'expl_en': 'Low class, initial Č, final T.'},
@@ -27,7 +27,7 @@ CONSONANTS_META = {
     'ด': {'name': 'ด เด็ก (d dèk)', 'meaning': 'dítě/child', 'class': 'mid', 'hint': 'Loop inside top, slanting down and curving right.', 'expl_cs': 'Střední souhláska, D (T na konci).', 'expl_en': 'Mid class, initial D, final T.'},
     'ต': {'name': 'ต เต่า (t dtào)', 'meaning': 'želva/turtle', 'class': 'mid', 'hint': 'Like ด but with an indented top curve.', 'expl_cs': 'Střední souhláska, T.', 'expl_en': 'Mid class, initial T, final T.'},
     'ถ': {'name': 'ถ ถุง (th thŭng)', 'meaning': 'pytel/sack', 'class': 'high', 'hint': 'Loop inside bottom, going up like a beak, curving right and down.', 'expl_cs': 'Vysoká souhláska, TH (T na konci).', 'expl_en': 'High class, initial TH, final T.'},
-    'ท': {'name': 'ท ทหาร (th thá-hăan)', 'meaning': 'voják/soldier', 'class': 'low', 'hint': 'Loop top left, down, slanting up and curving right.', 'expl_cs': 'Nízká souhláska, naše T na začátku.', 'expl_en': 'Low class, initial T (often romanized as TH), final T.'},
+    'ท': {'name': 'ท ทหาร (th thá-hăan)', 'meaning': 'voják/soldier', 'class': 'low', 'hint': 'Loop top left, down, slanting up and curving right.', 'expl_cs': 'Nízká souhláska, TH (T na konci).', 'expl_en': 'Low class, initial TH, final T.'},
     'ธ': {'name': 'ธ ธง (th thong)', 'meaning': 'vlajka/flag', 'class': 'low', 'hint': 'No loop, starts at top right, down, up and curve right with flag tip.', 'expl_cs': 'Nízká souhláska, TH (T na konci).', 'expl_en': 'Low class, initial TH, final T.'},
     'น': {'name': 'น หนู (n nŭu)', 'meaning': 'myš/mouse', 'class': 'low', 'hint': 'Loop top left, down, up to loop right.', 'expl_cs': 'Nízká souhláska, N.', 'expl_en': 'Low class, initial N, final N.'},
     'บ': {'name': 'บ ใบไม้ (b bai-máai)', 'meaning': 'list/leaf', 'class': 'mid', 'hint': 'Loop outside top, down, right, straight up.', 'expl_cs': 'Střední souhláska, B (P na konci).', 'expl_en': 'Mid class, initial B, final P.'},
@@ -77,17 +77,17 @@ VOWELS_META = {
     'ํ': {'pattern': '◌ํ', 'position': 'above', 'length': 'short', 'expl': 'AM (část) / Part of AM.'},
     'ไ': {'pattern': 'ไ◌', 'position': 'prefix', 'length': 'short', 'expl': 'AJ / AJ (dlouhý ocásek).'},
     'ใ': {'pattern': 'ใ◌', 'position': 'prefix', 'length': 'short', 'expl': 'AJ / AJ (kroužek).'},
-    'เา': {'pattern': 'เ◌า', 'position': 'surrounding', 'length': 'short', 'expl': 'AO / AO.'},
+    'เา': {'pattern': 'เ◌า', 'position': 'surrounding', 'length': 'short', 'expl': 'AU / AU.'},
     'เียะ': {'pattern': 'เ◌ียะ', 'position': 'surrounding', 'length': 'short', 'expl': 'Krátké IJA / Short IJA.'},
-    'เีย': {'pattern': 'เ◌ีย', 'position': 'surrounding', 'length': 'long', 'expl': 'Dlouhé IA / Long IA.'},
+    'เีย': {'pattern': 'เ◌ีย', 'position': 'surrounding', 'length': 'long', 'expl': 'Dlouhé ÍJA / Long ÍJA.'},
     'เือะ': {'pattern': 'เ◌ือะ', 'position': 'surrounding', 'length': 'short', 'expl': 'Krátké UJA / Short UJA.'},
     'เือ': {'pattern': 'เ◌ือ', 'position': 'surrounding', 'length': 'long', 'expl': 'Dlouhé ÚA / Long ÚA.'},
     'ัวะ': {'pattern': '◌ัวะ', 'position': 'surrounding', 'length': 'short', 'expl': 'Krátké UA / Short UA.'},
-    'ัว': {'pattern': '◌ัว', 'position': 'surrounding', 'length': 'long', 'expl': 'Dlouhé ÚA / Long ÚA.'},
+    'ัว': {'pattern': '◌ัว', 'position': 'surrounding', 'length': 'long', 'expl': 'UA / UA.'},
     'ว': {'pattern': '◌ว◌', 'position': 'surrounding', 'length': 'long', 'expl': 'UA (skryté) / Hidden UA.'},
-    'เิ': {'pattern': 'เ◌ิ', 'position': 'surrounding', 'length': 'long', 'expl': 'Ö / Ö.'},
-    'เอา': {'pattern': 'เ◌า', 'position': 'surrounding', 'length': 'short', 'expl': 'AO / AO.'},
-    'ือ': {'pattern': '◌ือ', 'position': 'surrounding', 'length': 'long', 'expl': 'Ü / Ü (přehlasované U).'}
+    'เิ': {'pattern': 'เ◌ิ', 'position': 'surrounding', 'length': 'long', 'expl': 'É / É.'},
+    'เอา': {'pattern': 'เ◌า', 'position': 'surrounding', 'length': 'short', 'expl': 'AU / AU.'},
+    'ือ': {'pattern': '◌ือ', 'position': 'surrounding', 'length': 'long', 'expl': 'Dlouhé Ú / Long Ú.'}
 }
 
 def load_rules():

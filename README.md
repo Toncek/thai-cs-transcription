@@ -88,7 +88,7 @@ echo "ภาษาไทย" | .venv/bin/python app.py
 
 ### 4. Evaluation, Golden Set & Corpus Pipeline
 
-- **`evaluate_train.py`**: Legacy quick evaluator that loops over every word row in `data/train.json` with default lookup enabled and prints `Total`, `Correct`, and `Accuracy` to stdout (for detailed breakdown use `tools/eval_rules.py`).
+- **`evaluate_train.py`**: Thin CLI wrapper delegating to `tools/eval_rules.run()` over `data/train.json` and printing `Total`, `Correct`, `Accuracy`, and `Rules-only` summary to stdout (for detailed breakdown use `tools/eval_rules.py`).
   - Usage: `.venv/bin/python evaluate_train.py [--input data/train.json]`
 - **`build_goldens.py`**: Randomly samples a deterministic held-out evaluation set (`--seed 1337`, `--ratio 0.1`) from `src/lookup.json` into `tests/test_goldens.json`.
   - Usage: `.venv/bin/python build_goldens.py [--input src/lookup.json] [--output tests/test_goldens.json] [--seed 1337] [--ratio 0.1]`
@@ -106,10 +106,5 @@ echo "ภาษาไทย" | .venv/bin/python app.py
   - Usage: `.venv/bin/python generate_test_data.py [--input data/test200_thai.json] [--output data/test200_thai_cs.json]`
 - **`generate_report.py`**: Summarizes `data/test200_thai_cs.json` into a Markdown word table (`--output-table`, default `reports/test200_table.md`) and an analytical breakdown (`--output-analysis`, default `reports/test200_analysis.md`).
   - Usage: `.venv/bin/python generate_report.py [--input data/test200_thai_cs.json] [--output-table reports/test200_table.md] [--output-analysis reports/test200_analysis.md]`
-
-### 5. Legacy Historical Report Scripts (Do Not Use in Routine Pipelines)
-
-- **`append.py`**: One-off historical script that appends a hardcoded Top-5 error pattern analysis section (`## D`–`## G`) directly to `reports/corpus_analysis.md`.
-- **`append_top20.py`**: One-off historical script that truncates `reports/corpus_analysis.md` at `## G) Top 5 Most Interesting Failures` and replaces it with a hardcoded Top-20 failure analysis.
 
 Run `.venv/bin/python <script.py> --help` for exact CLI options on parameterized scripts.

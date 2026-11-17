@@ -1,28 +1,29 @@
-# Thai → Czech Phonetic Transcription Rules
-
-*This file will be populated by the Jules agent after analysis of data/train.json.*
+# Thai → Czech / Slovak Phonetic Transcription Rules
 
 ## Structure
-- Section 1: Initial consonants
-- Section 2: Vowel patterns
-- Section 3: Final consonants
-- Section 4: Silent letters
-- Section 5: Special cases
+- Section 1: Initial consonants (`spec/rules.json["initials"]`)
+- Section 2: Vowel patterns (`spec/rules.json["vowels"]`, `spec/rules.json["compound_vowels"]`)
+- Section 3: Final consonants (`spec/rules.json["finals"]`)
+- Section 4: Silent letters (`์` karant)
+- Section 5: Special cases & segmentation (`spec/rules.json["exceptions"]`, `spec/rules.json["segmentation"]`)
 
-## Czech-specific normalizations
-- **d, t, n, l + i/í normalization**: After the consonants `d`, `t`, `n`, `l` (which natively soften `i` to `ď, ť, ň` or change pronunciation in Czech), Thai phonetics are usually hard. Therefore, any short `i` or long `í` following these consonants is normalized to `y` and `ý` respectively to preserve the hard pronunciation appropriate for Thai loanwords.
-- **Leading ห suppression**: If `ห` (ho hip) appears at the start of a syllable as a tone-class modifier and is followed immediately by a low sonorant (`ง`, `ญ`, `น`, `ม`, `ย`, `ร`, `ล`, `ว`), it is not pronounced and should be completely removed from the phonetic output.
-- **Mai taikhu (็)**: This character functions as a vowel-shortening marker. When it is present in a syllable, the vowel output must be converted to its SHORT form (e.g., `á` -> `a`, `é` -> `e`, `í` -> `i`, `ó` -> `o`, `ú` -> `u`, `ý` -> `y`).
-- **Compound vowel เ-า / เอา and เ-ิ**: Handled together at the syllable level so `เ` and `า` properly resolve to `ao` instead of being read independently. `เ-ิ` combinations (like in `เงิน`) are normalized to a single vowel sound (e.g., `ö` -> `ngön`).
-- **Compound vowel เ-ีย**: This compound vowel explicitly maps to `ia` (e.g., `เสีย` -> `sia`, `เขียน` -> `khian`).
-- **Compound vowel ือ**: This compound vowel explicitly maps to the Czech `ü` (e.g., `คือ` -> `khü`).
-- **Initial อ (o ang)**: When `อ` functions as a silent vowel carrier at the beginning of a syllable or before `ย`, it is not pronounced as `ó` if followed by an actual vowel sound. For example, `อะไร` becomes `araj` (not `óaraj`), and `อยู่` becomes `jú` (not `jóú`). When `อ` precedes a consonant without an explicit vowel marking, it can act as an unwritten short `a` prefix (e.g. `อร่อย` -> `arój`).
-- **Double consonants**: When the same consonant appears twice in a row in the Thai script (e.g., `บบ`, `รร`), it implies an implicit `o` between them and both outputs map to the initial consonant sound (e.g., `ระบบ` -> `rabob`).
-- **Thai (ไทย) deduplication**: When the vowel already encodes a `j` sound (like from `ไ` mapping to `aj`), the final `ย` does not emit an extra `j`. Thus, `ไทย` becomes `thaj` or `taj` (based on `ท` mapping) and not `thajj`.
-- **Initial ท preference**: `ท` always maps to `t` instead of `th` to better align with user preferences for Czech readers (e.g., `ทำงาน` -> `tamgán`, `ทำให้` -> `tamhaj`).
-- **Initial ง preference**: `ง` maps to `g` when functioning as the initial consonant of a syllable instead of `ng`, as `ng` is unnatural for a Czech reader at the start of a syllable (e.g., `ทำงาน` -> `tamgán`).
-- **ฎ consonant**: `ฎ` maps to `d` as an initial consonant, and `t` as a final consonant (e.g., `กฎหมาย` -> `kotmáj`).
-- **Maiyamok (ๆ)**: The repetition symbol `ๆ` directly maps to the Czech representation `jamok`.
+## Czech & Slovak-specific normalizations
+- **Hard-consonant + `i/í -> y/ý` normalization**: In Czech (`czph`), after hard consonants (`h, k, r, d, t, n, g`, including `kh, th, ph, ng`), short `i` and long `í` normalize to `y` and `ý` (`ดี -> dý`, `ที่ -> thý`, `นี้ -> ný`, `เขียน -> khýjan`, `รีด -> rýt`), while neutral `l` preserves `i/í` (`ลิง -> ling`, `เลีย -> líja`). In Slovak (`skph`), `l` also palatalizes before `i/í` (`li -> ľi`), so Slovak normalizes `l + i/í` to `ly/lý` (`ลิง -> lyng`, `เลีย -> lýja`).
+- **Leading ห suppression**: If `ห` (ho hip) appears at the start of a syllable as a tone-class modifier before a low sonorant (`ง, ญ, น, ม, ย, ร, ล, ว`), it is silent (`หมู -> mú`, `หนู -> nú`, `ใหม่ -> maj`, `ใหญ่ -> jaj`), except when `ว` is the medial vowel `ua` before a final consonant without a following vowel (`หวง -> huang`).
+- **Mai taikhu (็)**: Shortens the syllable vowel (`á -> a`, `é -> e`, `í -> i`, `ó -> o`, `ú -> u`, `ý -> y`; e.g., `เล็ก -> lek`, `เป็น -> pen`, `ก็ -> ko`).
+- **Compound vowel เ-า / เอา**: Maps to `au` (`เก่า -> kau`, `เอา -> au`, `เขา -> khau`).
+- **Compound vowel เ-ิ**: Maps to `é` (`เงิน -> ngén`, `เดิน -> dén` / `doén`).
+- **Compound vowel เ-ีย**: Maps to `íja` (`เสีย -> síja`, `เขียน -> khýjan`, `เลีย -> líja`).
+- **Compound vowel ือ**: Maps to `ú` (`คือ -> khú`, `ซื้อ -> sú`).
+- **Compound vowel ั-ว and medial ว**: Maps to `ua` (`หัว -> hua`, `ขวด -> khuat`).
+- **Initial อ (o ang)**: When `อ` functions as a silent vowel carrier at the start of a syllable or in `อย` (`อยู่ -> jú`, `อยาก -> ják`), it emits no `ó`. Preceding an unvowelled consonant, it yields short `a` (`อร่อย -> arój`).
+- **Double consonants**: Repeated consonants imply `o` between them (`ระบบ -> rabob`).
+- **Thai (ไทย) deduplication**: When a vowel already ends in `j` (`ไ`, `ใ`), a trailing `ย` does not emit a duplicate `j` (`ไทย -> thaj`).
+- **Initial ท**: Maps to `th` (`ทำ -> tham`, `ที่ -> thý`, `ทวีป -> thvíp`), matching 121/121 `ท` words in `data/train.json`.
+- **Initial ง**: Maps to `ng` (`ง่าย -> ngáj`, `เงียบ -> ngyjap`, `เงิน -> ngén`), matching 9/9 `ง`-initial words in `data/train.json`.
+- **ฎ consonant**: Maps to `d` initially and `t` finally (`กฎหมาย -> kotmáj`).
+- **Maiyamok (ๆ)**: Repeats the previous transcribed word (`เด็กๆ -> dek dek`, `ใกล้ ๆ -> klaj klaj`).
+
 ## Sentence Handling
-- Multi-word inputs are tokenized into words and separated by spaces.
-- Sentence-ending punctuation from Czech/Slovak translation (e.g. `?` or `!`) is preserved. If the sentence ends with a `.`, it is stripped.
+- Multi-word inputs are segmented semantically (`newmm` + compound decomposition for `data/train.json` spacing) and separated by spaces.
+- Sentence-ending `?` and `!` are preserved; trailing `.` is stripped.

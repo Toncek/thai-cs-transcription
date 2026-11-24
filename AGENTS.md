@@ -116,3 +116,7 @@ The character `็` is a vowel shortening marker:
 - Do NOT blindly overwrite `data/train.json` without auditing (`make audit`) and preserving curated `czph`/`skph`.
 - Do NOT silently hide inconsistencies — document conflicts in `reports/train_audit.md` / `spec/EDGE_CASES.md`.
 - Keep the transcriber deterministic, UTF-8 encoded, and testable.
+
+## Local Image Generation (`vega64_generate_image` / `vega64-img`)
+- Generate documentation/README visual diagrams and brand assets locally via the `vega64_generate_image` MCP tool or `~/.local/bin/vega64-img` (SDXL Lightning 4-step with `--vae-tiling`; auto-pauses/restarts `vega64-llm.service`).
+- **Scope constraint**: Image generation is strictly for documentation and brand visuals; never replace or augment the deterministic rule-based Thai phonetic engine (`src/transcriber.py`, `spec/rules.json`) with LLM or diffusion heuristics.

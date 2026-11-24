@@ -1,5 +1,7 @@
 # Thai to Czech & Slovak Phonetics Transcriber (`thai-cs-transcription`)
 
+![Thai to Czech & Slovak Phonetics Banner](docs/assets/readme_banner.png)
+
 Rule-based Thai-to-Czech/Slovak phonetic transcription system, syllable structure analyzer, and source-of-truth pipeline for `thai-vocab-pro-smart-srs`.
 
 ## Source of Truth

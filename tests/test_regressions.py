@@ -90,3 +90,34 @@ def test_karant_parsing():
     assert transcribe("จันทร์", rules) == "džan"
     assert transcribe("เสิร์ฟ", rules) == "sép"
     assert transcribe("รถยนต์", rules) == "rot jon"
+
+
+def test_resolve_segment_ph_for_sentence_tiles():
+    from pathlib import Path
+    import sys
+
+    tools_dir = str(Path(__file__).resolve().parent.parent / "tools")
+    if tools_dir not in sys.path:
+        sys.path.insert(0, tools_dir)
+    from sync_vocab_pro import _resolve_segment_ph  # noqa: E402
+
+    rules = load_rules()
+    train_index = {
+        "สวัสดี": {"th": "สวัสดี", "czph": "savat dý", "skph": "savat dý"},
+    }
+    vocab_index = {
+        "ตลาด": ("ta lát", "ta lát"),
+    }
+
+    assert _resolve_segment_ph("สวัสดี", train_index, vocab_index, rules) == (
+        "savat dý",
+        "savat dý",
+    )
+    assert _resolve_segment_ph("ตลาด", train_index, vocab_index, rules) == (
+        "ta lát",
+        "ta lát",
+    )
+    czph, skph = _resolve_segment_ph("กินข้าว", train_index, vocab_index, rules)
+    assert czph and skph
+    assert not any("\u0e00" <= ch <= "\u0e7f" for ch in czph + skph)
+    assert "?" not in czph and "?" not in skph

@@ -1,8 +1,16 @@
 # Thai to Czech & Slovak Phonetics Transcriber (`thai-cs-transcription`)
 
+[![CI](https://github.com/Toncek/thai-cs-transcription/actions/workflows/ci.yml/badge.svg)](https://github.com/Toncek/thai-cs-transcription/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB.svg?logo=python&logoColor=white)](requirements.txt)
+
 ![Thai to Czech & Slovak Phonetics Banner](docs/assets/readme_banner.png)
 
-Rule-based Thai-to-Czech/Slovak phonetic transcription system, syllable structure analyzer, and source-of-truth pipeline for `thai-vocab-pro-smart-srs`.
+Deterministic, zero-LLM Thai-to-Czech/Slovak phonetic transcription engine, syllable-structure X-ray analyzer, and data-quality pipeline powering [`thai-vocab-pro-smart-srs`](https://github.com/Toncek/thai-vocab-pro-smart-srs).
+
+- **Try the live interactive demo:** [Thai Syllable X-Ray](https://toncek.github.io/anton_skapik_cv/apps/) — inspect live Thai-to-Czech/Slovak phonetics and syllable decomposition in the browser.
+- **Hybrid deterministic architecture:** Combines a curated phonological rule engine (`spec/rules.json`, `75.12%` rules-only on 2,231 unique entries in `data/train.json`) with an exact exception cache (`src/lookup.json`, `100.00%` with-lookup coverage) and `pythainlp` word/subword segmentation.
+- **End-to-end engineering rigor:** Includes strict dataset auditing (`tools/audit_train.py --strict`), cross-repo phonetic drift detection (`tools/sync_vocab_pro.py`), Anki/Flutter curriculum generation, and automated CI on Python 3.12.
 
 ## Source of Truth
 

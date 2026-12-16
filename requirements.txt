@@ -1,2 +1,2 @@
 pythainlp==5.4.0
-pytest==9.0.2
+pytest==9.2.0
